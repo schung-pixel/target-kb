@@ -1,0 +1,3822 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "GLP1R",
+    "hgnc_id": "HGNC:4324",
+    "approved_name": "glucagon like peptide 1 receptor",
+    "aliases": [
+      "GLP-1 receptor",
+      "GLP-1R",
+      "GLP-1-R",
+      "GLP1 receptor",
+      "GLP-1",
+      "seven transmembrane helix receptor"
+    ],
+    "isoform_focus": "해당 없음. 단일 수용체이며 약물과 적응증을 가르는 아형 구분은 확인하지 못했다. 모달리티와 공동 표적으로 구분한다",
+    "ensembl_gene_id": "ENSG00000112164",
+    "uniprot": [
+      "P43220"
+    ],
+    "locus": "6번 염색체 39,048,562-39,091,303(Open Targets 26.12 기준)",
+    "protein_family": "Family B(secretin 계열) G 단백질 연결 수용체, 글루카곤 유사 펩타이드 수용체"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "FOUNDAYO": "2026-12-11 승인 s002",
+      "GLEMWAY": "2026-12-17",
+      "WEGOVY": "2026-12-18 s051",
+      "MOUNJARO": "2026-09-01 s044 s045",
+      "ZEPBOUND": "2026-12-17 s048 s066",
+      "OZEMPIC 정제": "2026-12-07 s032 s035",
+      "OZEMPIC 주사(openFDA)": "2026-07-30",
+      "TRULICITY(openFDA)": "2026-11-17",
+      "VICTOZA(openFDA)": "2025-10-14",
+      "SAXENDA(openFDA)": "2026-02-25"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "getData(P43220) 조회일 2026-12-24. 관계 15건 반환",
+      "wikipathways": "조회 실패(구 API 접근 불가). 미확인"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000112164",
+      "title": "Open Targets Platform GLP1R 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000112164"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "UniProt P43220",
+      "title": "UniProtKB GLP1R_HUMAN 엔트리(길이 463 아미노산, 서열 버전 및 주석 2026-11-04)",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P43220.json"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "33567185",
+      "title": "Once-Weekly Semaglutide in Adults with Overweight or Obesity. N Engl J Med 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33567185/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "37952131",
+      "title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes. N Engl J Med 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "38785209",
+      "title": "Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes. N Engl J Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38785209/"
+    },
+    {
+      "id": "S6",
+      "type": "fda_label",
+      "value": "NDA215256 WEGOVY s051 라벨",
+      "title": "WEGOVY 주사와 정제 처방정보(심혈관, 체중, MASH 적응증)",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "26132939",
+      "title": "A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management. N Engl J Med 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26132939/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "27295427",
+      "title": "Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes. N Engl J Med 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27295427/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "35658024",
+      "title": "Tirzepatide Once Weekly for the Treatment of Obesity. N Engl J Med 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35658024/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "34170647",
+      "title": "Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes. N Engl J Med 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34170647/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "40960239",
+      "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40960239/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "40544435",
+      "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist, in Early Type 2 Diabetes. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40544435/"
+    },
+    {
+      "id": "S13",
+      "type": "fda_approval",
+      "value": "NDA220934",
+      "title": "Drugs@FDA FOUNDAYO. ORIG 2026-04-01 승인(신규 분자 실체), SUPPL 2 효능 2026-12-11 승인",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220934%22"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "40353578",
+      "title": "Tirzepatide as Compared with Semaglutide for the Treatment of Obesity. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40353578/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "40305708",
+      "title": "Phase 3 Trial of Semaglutide in Metabolic Dysfunction-Associated Steatohepatitis. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40305708/"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT04822181",
+      "title": "Research Study on Whether Semaglutide Works in People With Non-alcoholic Steatohepatitis (NASH) (ESSENCE)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04822181"
+    },
+    {
+      "id": "S17",
+      "type": "company_release",
+      "value": "Novo Nordisk 2025-11-24",
+      "title": "Novo Nordisk 보도자료. evoke와 evoke+ 3상 주요 평가변수 미충족(경구 semaglutide 14 mg, 초기 알츠하이머병)",
+      "accessed": "2026-12-24",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916462"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT04777396",
+      "title": "A Research Study Investigating Semaglutide in People With Early Alzheimer's Disease (EVOKE)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04777396"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT04777409",
+      "title": "A Research Study Investigating Semaglutide in People With Early Alzheimer's Disease (EVOKE Plus)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04777409"
+    },
+    {
+      "id": "S20",
+      "type": "fda_label",
+      "value": "NDA209637 OZEMPIC 라벨(openFDA, 효력 2026-07-30)",
+      "title": "OZEMPIC 주사 처방정보. 혈당, 심혈관, 신장 적응증",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA209637%22"
+    },
+    {
+      "id": "S21",
+      "type": "fda_label",
+      "value": "NDA220934 FOUNDAYO s002 라벨",
+      "title": "FOUNDAYO(orforglipron) 처방정보. 비만과 2형 당뇨 적응증, 갑상선 C세포 종양 boxed warning",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "41406444",
+      "title": "Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41406444/"
+    },
+    {
+      "id": "S23",
+      "type": "fda_label",
+      "value": "NDA213051 OZEMPIC 정제 s032 s035 라벨",
+      "title": "OZEMPIC 정제(구 RYBELSUS 경구 semaglutide) 처방정보",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf"
+    },
+    {
+      "id": "S24",
+      "type": "fda_label",
+      "value": "NDA022341 VICTOZA 라벨(openFDA, 효력 2025-10-14)",
+      "title": "VICTOZA(liraglutide) 처방정보",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA022341%22"
+    },
+    {
+      "id": "S25",
+      "type": "fda_label",
+      "value": "NDA206321 SAXENDA 라벨(openFDA, 효력 2026-02-25)",
+      "title": "SAXENDA(liraglutide 3.0 mg) 처방정보",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA206321%22"
+    },
+    {
+      "id": "S26",
+      "type": "fda_label",
+      "value": "BLA125469 TRULICITY 라벨(openFDA, 효력 2026-11-17)",
+      "title": "TRULICITY(dulaglutide) 처방정보",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22BLA125469%22"
+    },
+    {
+      "id": "S27",
+      "type": "fda_label",
+      "value": "NDA215866 MOUNJARO s044 s045 라벨",
+      "title": "MOUNJARO 처방정보(2형 당뇨 혈당 조절, 심혈관 사건 감소)",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s044s045lbl.pdf"
+    },
+    {
+      "id": "S28",
+      "type": "fda_label",
+      "value": "NDA217806 ZEPBOUND s048 s066 라벨",
+      "title": "ZEPBOUND 처방정보(체중 감량, 중등도에서 중증 폐쇄성 수면무호흡)",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf"
+    },
+    {
+      "id": "S29",
+      "type": "fda_approval",
+      "value": "NDA220573",
+      "title": "Drugs@FDA GLEMWAY. ORIG 2026-12-17 승인(신규 분자 실체)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220573%22"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT05929066",
+      "title": "A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight (TRIUMPH-1)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05929066"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT06066515",
+      "title": "A Study to Test Whether Survodutide Helps People Living With Overweight or Obesity Who do Not Have Diabetes (SYNCHRONIZE-1)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06066515"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT06858839",
+      "title": "Evaluation of Maridebart Cafraglutide in Adult Participants Without Type 2 Diabetes Mellitus Who Have Obesity or Overweight (MARITIME-1)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06858839"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT07285902",
+      "title": "A Study Comparing the Efficacy and Safety of HRS9531 Injection With Semaglutide Injection in Subjects With Obesity",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07285902"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT05813795",
+      "title": "A Phase 3 Study to Evaluate the Efficacy of XW003 in Adults With Overweight or Obesity",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05813795"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT07654361",
+      "title": "Efficacy and Safety of Aleniglipron in Participants With Obesity or Overweight With a Weight-Related Comorbidity",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07654361"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT07795164",
+      "title": "PERFORMA: Phase 3 Study of the Efficacy, Safety, and Clinical Outcomes of Pemvidutide in MASH",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07795164"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT07823608",
+      "title": "A Study to Learn About the Monthly Dosing Study Medicine Called Berobenatide in Adults With Breathing Problems",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07823608"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT05607680",
+      "title": "A Study of IBI362 in Participants With Obesity or Overweight (GLORY-1)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05607680"
+    },
+    {
+      "id": "S39",
+      "type": "fda_approval",
+      "value": "ANDA liraglutide 및 ANDA220314 semaglutide",
+      "title": "Drugs@FDA liraglutide ANDA 다수 승인(2024-12 이후)과 semaglutide ANDA220314 잠정 승인(TA) 2026-04-07",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22ANDA220314%22"
+    },
+    {
+      "id": "S40",
+      "type": "fda_label",
+      "value": "NDA220573 GLEMWAY Orig1s000 라벨",
+      "title": "GLEMWAY(cagrilintide와 semaglutide 복합) 처방정보",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf"
+    },
+    {
+      "id": "S41",
+      "type": "company_release",
+      "value": "Pfizer 2025-04-14",
+      "title": "Pfizer Provides Update on Oral GLP-1 Receptor Agonist Danuglipron. 개발 중단",
+      "accessed": "2026-12-24",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-provides-update-oral-glp-1-receptor-agonist"
+    },
+    {
+      "id": "S42",
+      "type": "company_release",
+      "value": "Lilly 2026-07-23",
+      "title": "Lilly 보도자료. retatrutide TRIUMPH-2와 TRIUMPH-3 주요 결과(상위 결과), 2027년 1분기 FDA 신청 계획",
+      "accessed": "2026-12-24",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional"
+    },
+    {
+      "id": "S43",
+      "type": "press",
+      "value": "TRIUMPH-5 주요 결과 보도 2026-12-07",
+      "title": "HCPLive 2026-12-07 TRIUMPH-5 retatrutide 대 tirzepatide 체중 감소 25.7% 대 20.3%(2차 출처, Lilly 보도자료 원문 미확인)",
+      "accessed": "2026-12-24",
+      "url": "https://www.hcplive.com/view/triumph-5-retatrutide-tops-tirzepatide-on-weight-loss-in-obesity"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT06632457",
+      "title": "LIVERAGE-Cirrhosis: A Study to Test Whether Survodutide Helps People With NASH/MASH and Cirrhosis",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06632457"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "39555826",
+      "title": "Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39555826/"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT05556512",
+      "title": "A Study of Tirzepatide on the Reduction on Morbidity and Mortality in Adults With Obesity (SURMOUNT-MMO)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05556512"
+    },
+    {
+      "id": "S47",
+      "type": "pmid",
+      "value": "28514449",
+      "title": "Human GLP-1 receptor transmembrane domain structure in complex with allosteric modulators. Nature 2017",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28514449/"
+    },
+    {
+      "id": "S48",
+      "type": "pmid",
+      "value": "33177239",
+      "title": "Structural basis for GLP-1 receptor activation by LY3502970, an orally active nonpeptide agonist. Proc Natl Acad Sci U S A 2020",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33177239/"
+    },
+    {
+      "id": "S49",
+      "type": "reactome",
+      "value": "R-HSA-381676",
+      "title": "Glucagon-like Peptide-1 (GLP1) regulates insulin secretion",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-381676"
+    },
+    {
+      "id": "S50",
+      "type": "pmid",
+      "value": "24467746",
+      "title": "GLP-1 receptor localization in monkey and human tissue: novel distribution revealed with extensively validated monoclonal antibody. Endocrinology 2014",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24467746/"
+    },
+    {
+      "id": "S51",
+      "type": "pmid",
+      "value": "8898756",
+      "title": "Glucose intolerance but normal satiety in mice with a null mutation in the glucagon-like peptide 1 receptor gene. Nat Med 1996",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8898756/"
+    },
+    {
+      "id": "S52",
+      "type": "company_release",
+      "value": "Innovent 2025-09-19",
+      "title": "Innovent 보도자료. mazdutide NMPA 2형 당뇨 혈당 조절 승인",
+      "accessed": "2026-12-24",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-mazdutide-received-approval-from-chinas-nmpa-for-glycemic-control-in-adults-with-type-2-diabetes-302561434.html"
+    },
+    {
+      "id": "S53",
+      "type": "pmid",
+      "value": "38912654",
+      "title": "Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity. N Engl J Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38912654/"
+    },
+    {
+      "id": "S54",
+      "type": "signor",
+      "value": "P43220",
+      "title": "SIGNOR getData GLP1R(P43220) 관계 목록",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=P43220"
+    },
+    {
+      "id": "S55",
+      "type": "reactome",
+      "value": "R-HSA-418555",
+      "title": "G alpha (s) signalling events",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-418555"
+    },
+    {
+      "id": "S56",
+      "type": "reactome",
+      "value": "R-HSA-420092",
+      "title": "Glucagon-type ligand receptors",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-420092"
+    },
+    {
+      "id": "S57",
+      "type": "pmid",
+      "value": "37366315",
+      "title": "Triple-Hormone-Receptor Agonist Retatrutide for Obesity - A Phase 2 Trial. N Engl J Med 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37366315/"
+    },
+    {
+      "id": "S58",
+      "type": "pmid",
+      "value": "40544433",
+      "title": "Coadministered Cagrilintide and Semaglutide in Adults with Overweight or Obesity. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40544433/"
+    },
+    {
+      "id": "S59",
+      "type": "pmid",
+      "value": "41637494",
+      "title": "In vivo functional profiling and structural characterization of the human GLP1R A316T variant. Sci Adv 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41637494/"
+    },
+    {
+      "id": "S60",
+      "type": "fda_approval",
+      "value": "NDA215256 및 NDA218316",
+      "title": "Drugs@FDA WEGOVY 주사(NDA215256, 2021-06-04 최초 승인)와 WEGOVY 정제(NDA218316, 2025-12-22 승인)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA218316%22"
+    },
+    {
+      "id": "S61",
+      "type": "pmid",
+      "value": "42989433",
+      "title": "Glucagon-like Peptide-1 Receptor Agonists and Thyroid Cancer: Review of Preclinical and Human Data. Endocr Rev 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42989433/"
+    },
+    {
+      "id": "S62",
+      "type": "company_release",
+      "value": "Innovent 2025-06-27",
+      "title": "Innovent 보도자료. mazdutide NMPA 체중 관리 승인",
+      "accessed": "2026-12-24",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-mazdutide-first-dual-gcgglp-1-receptor-agonist-received-approval-from-chinas-nmpa-for-chronic-weight-management-302493152.html"
+    },
+    {
+      "id": "S63",
+      "type": "fda_approval",
+      "value": "NDA215866 및 NDA217806",
+      "title": "Drugs@FDA MOUNJARO(2022-05-13 승인)와 ZEPBOUND(2023-11-08 승인)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA217806%22"
+    },
+    {
+      "id": "S64",
+      "type": "pmid",
+      "value": "40421736",
+      "title": "Once-Weekly Mazdutide in Chinese Adults with Obesity or Overweight. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40421736/"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT05929079",
+      "title": "A Study of Retatrutide in Participants With Type 2 Diabetes Mellitus Who Have Obesity or Overweight (TRIUMPH-2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05929079"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT05882045",
+      "title": "A Study of Retatrutide in Participants With Obesity and Cardiovascular Disease (TRIUMPH-3)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05882045"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT05931367",
+      "title": "A Study of Retatrutide Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee (TRIUMPH-4)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05931367"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT06662383",
+      "title": "A Study of Retatrutide Compared to Tirzepatide in Adults Who Have Obesity (TRIUMPH-5)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06662383"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT06066528",
+      "title": "A Study to Test Whether Survodutide Helps People Living With Overweight or Obesity Who Also Have Diabetes (SYNCHRONIZE-2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06066528"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT06077864",
+      "title": "A Study to Test the Effect of Survodutide on Cardiovascular Safety in People With Overweight or Obesity (SYNCHRONIZE-CVOT)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06077864"
+    },
+    {
+      "id": "S71",
+      "type": "pmid",
+      "value": "42253238",
+      "title": "Survodutide Once Weekly for the Treatment of Adults with Obesity. N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42253238/"
+    },
+    {
+      "id": "S72",
+      "type": "pmid",
+      "value": "38847460",
+      "title": "A Phase 2 Randomized Trial of Survodutide in MASH and Fibrosis. N Engl J Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38847460/"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT07622810",
+      "title": "BALANCE-OBS: Bofanglutide (GZR18) Versus Semaglutide in Latin American Adults With Overweight or Obesity",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07622810"
+    },
+    {
+      "id": "S74",
+      "type": "company_release",
+      "value": "Pfizer 2025-11-13",
+      "title": "Pfizer Completes Acquisition of Metsera. 주당 현금 65.60달러, CVR 최대 주당 20.65달러, 기업가치 약 70억 달러",
+      "accessed": "2026-12-24",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera"
+    },
+    {
+      "id": "S75",
+      "type": "company_release",
+      "value": "AbbVie 2026-12-21",
+      "title": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline (PR Newswire 배포본)",
+      "accessed": "2026-12-24",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261221cg24141/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline"
+    },
+    {
+      "id": "S76",
+      "type": "company_release",
+      "value": "Novo Nordisk 2026-09-29",
+      "title": "Novo Nordisk 보도자료. Hengrui Pharma의 HRS-1596 라이선스. 선급 3억 달러, 총 최대 26억 달러",
+      "accessed": "2026-12-24",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=917052"
+    },
+    {
+      "id": "S77",
+      "type": "company_release",
+      "value": "Novo Nordisk 2025-03-24",
+      "title": "Novo Nordisk 보도자료. The United Laboratories의 UBT251 라이선스. 선급 2억 달러, 마일스톤 최대 18억 달러",
+      "accessed": "2026-12-24",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915958"
+    },
+    {
+      "id": "S78",
+      "type": "company_release",
+      "value": "Novo Nordisk 2026-02-24",
+      "title": "Novo Nordisk 보도자료. UBT251 중국 2상 24주 평균 체중 감소 최대 19.7%",
+      "accessed": "2026-12-24",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916503"
+    },
+    {
+      "id": "S79",
+      "type": "company_release",
+      "value": "Pfizer 2025-12-09",
+      "title": "Pfizer Enters into Exclusive Collaboration and License Agreement with YaoPharma (YP05002)",
+      "accessed": "2026-12-24",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement"
+    },
+    {
+      "id": "S80",
+      "type": "company_release",
+      "value": "Innogen 2026-11-19",
+      "title": "Innogen Pharmaceuticals Enters into Licensing Agreement with Arcera Life Sciences for Efsubaglutide Alfa (PR Newswire)",
+      "accessed": "2026-12-24",
+      "url": "https://www.prnewswire.com/news-releases/innogen-pharmaceuticals-enters-into-licensing-agreement-with-arcera-life-sciences-for-efsubaglutide-alfa-accelerating-international-expansion-302945265.html"
+    },
+    {
+      "id": "S81",
+      "type": "press",
+      "value": "Fierce Pharma 2026-11-19",
+      "title": "Fierce Pharma. Arcera가 Innogen의 중국 승인 GLP-1(efsubaglutide alfa) 라이선스(2차 출처)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercepharma.com/pharma/arcera-ponies-1b-innogens-china-approved-glp-1"
+    },
+    {
+      "id": "S82",
+      "type": "nct",
+      "value": "NCT04255433",
+      "title": "A Study of Tirzepatide Compared With Dulaglutide on Major Cardiovascular Events in Participants With Type 2 Diabetes (SURPASS-CVOT)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04255433"
+    },
+    {
+      "id": "S83",
+      "type": "company_release",
+      "value": "Regeneron 2025-06-02",
+      "title": "Regeneron Expands Clinical-Stage Obesity Portfolio with Strategic In-Licensing of Novel Dual GLP-1/GIP Receptor Agonist (HS-20094)",
+      "accessed": "2026-12-24",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-expands-clinical-stage-obesity-portfolio-strategic"
+    },
+    {
+      "id": "S84",
+      "type": "nct",
+      "value": "NCT06884293",
+      "title": "A Study Comparing IBI362 vs Semaglutide in Chinese Overweight or Obese Adults With Metabolic Dysfunction-associated Steatotic Liver Disease",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06884293"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "GLP1R은 주사 펩타이드와 경구 소분자 모두에서 무작위 3상과 FDA 승인으로 검증이 끝난 표적이지만 대형사가 선점했고, 신규 진입 여지는 효능 상위 다중 작용제, 경구와 월 1회 제형, 확증이 필요한 확대 적응증(MASH, 심부전, 신장)으로 좁혀졌다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S21",
+        "S14",
+        "S6"
+      ],
+      "note": "제안, 사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다. 다중 작용제는 GIPR, CALCR 파일과 중복 수록되어 판단이 GLP1R 단독에 귀속되는지 상위 모델 검토가 필요하다."
+    },
+    "key_risks": [
+      {
+        "text": "경쟁 포화와 가격 압력. 승인 약물이 많고 liraglutide 복제약이 승인되었으며 semaglutide 복제약도 잠정 승인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "text": "효능 기준이 상향 중이다. 후발 약물은 tirzepatide 72주 -20%대, 다중 작용제 -25% 수준과 비교된다. 서로 다른 시험 수치이므로 직접 비교가 아니다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S43"
+        ]
+      },
+      {
+        "text": "분자 특이 안전성 위험. 경구 소분자 danuglipron은 간 안전성으로 개발 중단되었고 FOUNDAYO도 간효소 상승이 라벨에 있다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41",
+          "S21"
+        ]
+      },
+      {
+        "text": "적응증 확장 가설이 일부 깨졌다. 초기 알츠하이머병 3상 실패.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "retatrutide FDA 허가 신청(회사 계획)",
+        "expected_date": "2027년 1분기(회사 계획)",
+        "basis": "Lilly 2026-07-23 보도자료의 BLA 제출 계획",
+        "certainty": "estimate",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "event": "MARITIME-1 maridebart cafraglutide 3상 1차 평가 완료",
+        "expected_date": "2027-01-21(ClinicalTrials.gov 예정일)",
+        "basis": "등록 정보. 상태 active, not recruiting",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "event": "SURMOUNT-MMO tirzepatide 비만 이환율 사망률 결과 1차 평가 완료",
+        "expected_date": "2027-10(ClinicalTrials.gov 예정일)",
+        "basis": "등록 정보. 상태 active, not recruiting",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "event": "ESSENCE semaglutide MASH 간 사건 확증 1차 평가 완료",
+        "expected_date": "2029-04-25(ClinicalTrials.gov 예정일)",
+        "basis": "가속승인 확증 단계",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "GLP1R 작용제는 여러 무작위 3상에서 사전 설정 1차 평가변수를 충족했고 FDA 승인을 받았다. STEP 1은 semaglutide 2.4 mg의 68주 체중 변화가 -14.9% 대 -2.4%(차이 -12.4%p), SELECT는 비당뇨 비만 심혈관 질환에서 주요 심혈관 사건 위험비 0.80, FLOW는 당뇨와 만성 신장병에서 신장 복합 평가변수 위험비 0.76이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S5",
+              "S6"
+            ]
+          },
+          {
+            "text": "독립 약물이 같은 표적에서 재현했다. liraglutide는 SCALE과 LEADER, tirzepatide는 SURMOUNT-1과 SURPASS-2, 경구 소분자 orforglipron은 ATTAIN-1(72주 -11.2% 대 -2.1%, 36 mg)과 ACHIEVE-1에서 1차 평가변수를 충족했고 FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S8",
+              "S9",
+              "S10",
+              "S11",
+              "S12",
+              "S13"
+            ]
+          },
+          {
+            "text": "GLP1R 단독 가설은 펩타이드(semaglutide)와 비펩타이드 경구 소분자(orforglipron) 두 모달리티에서 모두 3상으로 확인되어 표적 가설 입증도는 상으로 제안한다. 다중 작용제 효과는 GLP1R 기여분을 분리할 수 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S11",
+              "S14"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "MASH 적응증은 ESSENCE 1부(조직학 평가변수)에 근거한 가속승인이며 임상 결과(간 관련 사건) 확증은 진행 중이다(주요 평가 완료 예정 2029-04-25).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S16",
+              "S6"
+            ]
+          },
+          {
+            "text": "알츠하이머병은 반대 사례다. 경구 semaglutide 14 mg의 evoke와 evoke+ 3상(총 3,808명)에서 CDR-SB 1차 평가변수를 충족하지 못했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S18",
+              "S19"
+            ],
+            "note": "회사 발표 기준. 상세 논문은 확인하지 못했다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "비만, 2형 당뇨, 심혈관, 신장의 펩타이드 적응증은 상이다. 승인 근거가 대부분 단독 GLP1R 작용제 3상이며 독립 재현이 있어 상으로 제안한다. MASH(가속승인)는 중, 알츠하이머병은 하이므로 적응증별 범위를 by_scope에 나눴다. 대표 범위는 비만과 2형 당뇨의 펩타이드 단독 작용제로 두었으며, 적응증별 등급이 갈릴 때 낮은 쪽을 대표로 삼는 규칙을 문자 그대로 적용하면 노드 등급이 하가 되어 표적 전체의 검증 정도를 과소 표현하므로 예외로 두었다. 상위 모델 검토 필요. 규제 지역은 FDA 기준이며 EMA 라벨은 접근 불가로 확인하지 못했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "펩타이드 단독 GLP1R 작용제, 비만과 2형 당뇨",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "STEP 1, SELECT, FLOW 등 무작위 3상 충족과 FDA 승인(WEGOVY, OZEMPIC, VICTOZA, SAXENDA, TRULICITY).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S5",
+                  "S6",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 비펩타이드 소분자(orforglipron)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "ATTAIN-1 무작위 3상 충족, FOUNDAYO FDA 승인(비만 2026-04-01, 2형 당뇨 2026-12-11).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S13",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "GLP-1과 GIP 이중 작용제(tirzepatide)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "SURMOUNT-1과 SURPASS-2 충족과 SURPASS-CVOT의 dulaglutide 대비 비열등. GIPR 기여분을 분리할 수 없어 GLP1R 단독 검증에는 쓰지 않았다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S10",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "GIPR 파일에도 중복 수록"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "MASH(가속승인)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "ESSENCE 1부에서 MASH 소실 62.9% 대 34.3%, 섬유화 개선 36.8% 대 22.4%. 임상 결과 확증 전.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "초기 알츠하이머병",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "evoke와 evoke+ 3상이 1차 평가변수 미충족.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "펩타이드 단독 GLP1R 작용제, 비만과 2형 당뇨"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "초기 알츠하이머병"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "FDA 승인 GLP1R 작용제가 다수다. semaglutide(WEGOVY 주사와 정제, OZEMPIC 주사와 정제), liraglutide(VICTOZA, SAXENDA), dulaglutide(TRULICITY), tirzepatide(MOUNJARO, ZEPBOUND), orforglipron(FOUNDAYO), cagrilintide와 semaglutide 복합(GLEMWAY, 2026-12-17).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S20",
+              "S23",
+              "S24",
+              "S25",
+              "S26",
+              "S27",
+              "S28",
+              "S21",
+              "S29"
+            ]
+          },
+          {
+            "text": "3상 경쟁 프로그램이 승인 약물 외에도 여럿이다(집계 기준 2026-12-24, 약물 단위). retatrutide(TRIUMPH 시리즈), survodutide(SYNCHRONIZE), maridebart cafraglutide(MARITIME), mazdutide(중국 외 미확인), HRS9531, ecnoglutide, aleniglipron, pemvidutide, berobenatide가 ClinicalTrials.gov에 3상으로 등록되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S31",
+              "S32",
+              "S33",
+              "S34",
+              "S35",
+              "S36",
+              "S37",
+              "S38"
+            ]
+          },
+          {
+            "text": "대형 제약사(Novo Nordisk, Eli Lilly, Pfizer, AbbVie, Regeneron, Amgen, Boehringer Ingelheim)가 모두 진입했고 승인 약물에 후발 복제약 경쟁이 시작되었다(liraglutide ANDA 다수 승인, semaglutide ANDA 잠정 승인).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S39"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "연구자 주도 임상은 집계에서 제외했다. 3상 목록은 ClinicalTrials.gov 약물명 검색(AREA[Phase]PHASE3)이며 해당 약물의 일부 등록 임상만 열람했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "note": "쿼리 예: query.intr=survodutide, filter.advanced=AREA[Phase]PHASE3. 3상 진행 중(모집 중, 모집 후 관찰, 모집 예정, 초청 모집) 등록 건수(2026-12-24): orforglipron 17, tirzepatide 29, semaglutide 73, cagrilintide 또는 CagriSema 11."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "승인 약물 1개 이상과 3상 경쟁 2개 이상이라는 기준을 모두 충족한다. 가장 경쟁이 약한 하위 구획(경구 소분자)도 승인 1개(FOUNDAYO)와 3상 경쟁 1개 이상(aleniglipron)이 있다. 소분자 구획을 엄격히 세면 중이 될 수 있어 by_scope에 분리했다. 대표 범위는 펩타이드와 주사 중심의 전체 GLP1R 시장이다. 상위 모델 검토 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "펩타이드와 Fc 융합 단백질(주사 및 경구 펩타이드)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 약물 6종 이상과 3상 다수.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S27",
+                  "S26"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 비펩타이드 소분자",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 orforglipron 1종, 3상은 aleniglipron 등 소수. 다른 3상 소분자(HRS-7535 등)는 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S21",
+                  "S35"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "소분자 구획에서 3상 경쟁이 2개 이상임을 확인하지 못해 낮은 쪽인 중으로 둔다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "다중 작용제(GIPR, GCGR, CALCR 공동 표적)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "tirzepatide, GLEMWAY 승인, retatrutide와 survodutide 3상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S28",
+                  "S29",
+                  "S30",
+                  "S31"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "GIPR 파일과 CALCR 파일에도 같은 약물이 수록된다."
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "계열 경고가 라벨에 있다. FOUNDAYO와 GLEMWAY 라벨은 갑상선 C세포 종양 boxed warning을 둔다(설치류 근거. orforglipron은 쥐와 생쥐에서 약리학적 활성이 없어 해당 종양 근거가 다르게 기술됨). 흔한 이상반응은 위장관이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S40"
+            ]
+          },
+          {
+            "text": "위장관 이상반응은 예측 가능하고 용량 증량 중심이다. SELECT에서 이상반응으로 인한 영구 중단은 semaglutide 16.6% 대 위약 8.2%였고, STEP 1의 위장관 사유 중단은 4.5% 대 0.8%였다. FOUNDAYO 라벨의 이상반응 중단은 8% 대 위약 3%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S3",
+              "S21"
+            ]
+          },
+          {
+            "text": "안전성 신호는 계열 차원에서 관리 가능하다. 승인 약물이 장기 심혈관 결과 시험에서 이득을 보였고(SELECT 위험비 0.80, FLOW 신장 위험비 0.76), 생명 유지 조직 독성으로 계열이 중단된 사례는 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S5"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "분자 특이 중단 사례가 있다. Pfizer는 danuglipron의 한 참여자에서 약물 유발 간 손상 가능성이 보고되어 개발을 중단했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S41"
+            ],
+            "note": "on-target 독성이 아니라 분자 특이 독성인지는 확인하지 못했다."
+          },
+          {
+            "text": "이상반응 중단이 10% 이상인 시험이 있어 중 기준(중단율 10% 미만)을 일부 넘는다. SELECT 16.6%, GLEMWAY 라벨의 복합 결과는 오심 52%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S40"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "위장관 독성과 예측 가능한 경고가 있으나 용량 조절로 관리되고 계열 전체 중단은 없다. 중단율이 기준(10% 미만)을 일부 시험에서 넘고 경구 소분자 1종이 간 안전성으로 중단되어 중으로 제안한다. 하로 내리지 않은 이유는 on-target 중대 독성으로 사망이나 계열 개발 중단을 부른 사례를 확인하지 못했기 때문이다. 분기: 다중 작용제(GCGR)는 심박수 증가와 dysesthesia 신호가 별도로 있어 모달리티별 차이를 note에 둔다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "펩타이드 단독 작용제(승인 약물)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "위장관 중심 이상반응, 갑상선 C세포 boxed warning, 장기 심혈관 이득.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "FOUNDAYO 이상반응 중단 8% 대 3%, 간효소 3배 초과 상승 2.2% 대 0.7%(라벨 요약). 간 안전성 후속 관찰 필요.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "GCGR 공동 표적 다중 작용제(retatrutide)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "TRIUMPH-2와 3에서 이상반응 중단 3.8%에서 13.5%, dysesthesia 4.5%에서 7.3%(위약 0.7%에서 1.3%). 회사 상위 결과로 논문 미확인.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S42"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "회사 주장 단계이며 중 또는 하 가능성이 열려 있다."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "가장 큰 선점은 1주 1회 주사의 비만과 2형 당뇨 효능이다. tirzepatide는 72주 -20.2%로 semaglutide -13.7%를 직접 비교(SURMOUNT-5)에서 앞섰고, 새 기준은 25% 안팎의 체중 감소 다중 작용제(retatrutide TRIUMPH-5 회사 발표 25.7% 대 20.3%, 2차 출처)다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S14",
+              "S43"
+            ],
+            "note": "수치는 서로 다른 시험이며 직접 비교가 아니다."
+          },
+          {
+            "text": "남은 공백은 편의성(경구, 월 1회), 위장관 내약성, 근육량과 체중 유지, 새 적응증이다. 경구 소분자와 월 1회 제형이 진입했거나 3상에 있으나(FOUNDAYO 승인, MARITIME-1 3상, berobenatide 3상) 대부분 대형사가 선점했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S21",
+              "S32",
+              "S37"
+            ]
+          },
+          {
+            "text": "후보 미충족 공백 중 일부는 이미 시험에 들어갔다. MASH(survodutide LIVERAGE, pemvidutide PERFORMA), 심부전(SUMMIT 충족), 수면무호흡(승인), 알츠하이머병은 실패했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S44",
+              "S36",
+              "S45",
+              "S28"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "선도 약물은 효능, 투여 편의, 심혈관 이득을 대체로 충족한다. 알츠하이머병 가설은 3상에서 실패했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "미충족은 명확하나 주요 경쟁자가 대부분 선점한 중으로 제안한다. 비만 1차 효능만 보면 하에 가깝다. 신규 진입 여지는 소분자의 비용과 제조, 경구 생체이용률, 월 1회 이상 제형, 근육 보존, 유지 요법, 소아와 신장, 심부전 등 확대 적응증이다. 이 판단은 추정이며 사용자 확정이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "비만과 2형 당뇨 주사 1차 효능",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "tirzepatide와 semaglutide가 선점. 후발은 retatrutide 수준 효능이 필요.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S14"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구, 월 1회, 비용(소분자)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "FOUNDAYO 승인으로 소분자 개념은 입증되었으나 다수 3상이 진행 중.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S21",
+                  "S35"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "MASH, 심부전, 신장 등 확대 적응증",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "semaglutide MASH 승인(가속), tirzepatide SUMMIT 충족. 신약 후발은 임상 결과 확증이 필요.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S45"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "GLP1R은 463개 아미노산의 Family B(secretin 계열) G 단백질 연결 수용체이며 세포막 수용체다. 리간드는 장 L세포가 분비하는 GLP-1이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S1"
+        ]
+      },
+      {
+        "text": "Open Targets는 GLP1R을 막 수용체, Family B GPCR, 글루카곤 유사 펩타이드 수용체로 분류한다. 약물성 면에서 소분자 고품질 리간드와 리간드 결합 구조가 있고, 항체 모달리티는 승인 약물이 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "GLP-1 수용체 막관통 영역 구조(알로스테릭 조절자와 복합체)와 경구 비펩타이드 작용제 LY3502970(orforglipron)과의 구조 기반 활성화 기전이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S47",
+          "S48"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "GLP-1은 장 L세포가 포도당과 지방산에 반응해 분비하며 췌장 베타세포의 GLP1R에 결합해 Gs를 활성화하고 adenylyl cyclase를 통해 cAMP를 올려 PKA와 Epac을 활성화함으로써 포도당 의존 인슐린 분비를 조절한다(Reactome 요약).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S49"
+        ]
+      },
+      {
+        "text": "GLP1R은 췌장 외에도 여러 조직에 발현한다. 단클론 항체로 검증한 원숭이와 사람 조직 분포 연구가 있으며 조직별 상세 분포는 이 파일에서 정량하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S50"
+        ],
+        "note": "조직별 정량값은 미확인."
+      },
+      {
+        "text": "결손 마우스는 포도당 내성 이상과 혈중 인슐린 변화를 보이나 만복감은 정상으로 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S51",
+          "S1"
+        ],
+        "note": "Open Targets 마우스 표현형: abnormal glucose tolerance, impaired glucose tolerance, abnormal circulating insulin level, increased circulating glucose level."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "GLP1R은 기능 획득이나 상실로 질환을 일으키는 드라이버 유전자가 아니다. 이 표적은 정상 수용체를 약물로 활성화해 포도당 의존 인슐린 분비, 식욕과 위 배출 조절을 통해 대사 질환을 교정하는 구조이며, 병태 기전은 표적이 아니라 질환(2형 당뇨, 비만) 쪽에 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S49"
+        ],
+        "note": "질환 기전은 이 파일 범위 밖이며 분석 의견이다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "2형 당뇨병 (유전적 연관 근거)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "Open Targets에서 GLP1R과 2형 당뇨병 연관 점수는 0.763이며 genetic_association 데이터유형 점수가 0.752다. 인과 방향과 변이 단위 근거는 이 파일에서 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "점수는 근거 수준 지표이며 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "비만 (유전적 연관 근거)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "Open Targets에서 비만과 연관 점수 0.710이며 genetic_association 점수가 0.605다. 변이 단위 근거는 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "점수는 근거 수준 지표이며 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "비만과 과체중 체중 감량 및 유지",
+        "stage": "승인",
+        "basis": {
+          "text": "FDA 라벨: WEGOVY(semaglutide 주사와 정제), SAXENDA(liraglutide), ZEPBOUND(tirzepatide), FOUNDAYO(orforglipron, 경구 소분자), GLEMWAY(cagrilintide와 semaglutide)가 식이와 신체활동 병행 체중 감량과 유지 장기 유지를 적응증으로 갖는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S25",
+            "S28",
+            "S21",
+            "S40"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "2형 당뇨병 혈당 조절",
+        "stage": "승인",
+        "basis": {
+          "text": "FDA 라벨: OZEMPIC(주사와 정제), VICTOZA, TRULICITY, MOUNJARO, FOUNDAYO(2026-12-11 추가). mazdutide는 중국 NMPA 승인(2025-09-19).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S23",
+            "S24",
+            "S26",
+            "S27",
+            "S13",
+            "S52"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)",
+          "중국(NMPA, mazdutide)"
+        ]
+      },
+      {
+        "name": "심혈관: 주요 심혈관 사건 위험 감소",
+        "stage": "승인",
+        "basis": {
+          "text": "FDA 라벨: WEGOVY(확립된 심혈관 질환과 비만 또는 과체중), OZEMPIC, VICTOZA, TRULICITY, MOUNJARO. GLEMWAY는 semaglutide 성분의 심혈관 적응증을 언급하나 GLEMWAY 자체의 심혈관 사건 감소 효과는 확립되지 않았다고 라벨에 적혀 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S20",
+            "S24",
+            "S26",
+            "S27",
+            "S40"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "신장: 당뇨와 만성 신장병의 신장 및 심혈관 사건 감소",
+        "stage": "승인",
+        "basis": {
+          "text": "OZEMPIC 라벨에 지속적 eGFR 감소, 말기 신장병, 심혈관 사망 위험 감소 적응증이 있다. 근거 시험은 FLOW(위험비 0.76).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S5"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "MASH(비경변성, 중등도에서 진행성 섬유화 F2 F3)",
+        "stage": "승인",
+        "basis": {
+          "text": "WEGOVY 라벨의 가속승인 적응증. MASH 소실과 섬유화 개선(ESSENCE 1부)에 근거하며 임상 결과 확증이 필요하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S15"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA, 가속승인)"
+        ]
+      },
+      {
+        "name": "폐쇄성 수면무호흡(비만 동반)",
+        "stage": "승인",
+        "basis": {
+          "text": "ZEPBOUND 라벨 적응증(중등도에서 중증, 성인 비만).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S53"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "심부전(HFpEF와 비만)",
+        "stage": "임상",
+        "basis": {
+          "text": "tirzepatide SUMMIT: 심혈관 사망 또는 심부전 악화 위험비 0.62. 현재 확인한 FDA 라벨(ZEPBOUND, MOUNJARO)에는 심부전 적응증이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S28",
+            "S27"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "초기 알츠하이머병",
+        "stage": "임상",
+        "basis": {
+          "text": "경구 semaglutide 14 mg의 3상 evoke와 evoke+가 1차 평가변수 미충족으로 보고되었다(회사 발표). 적응증으로서의 가설은 사실상 기각 단계이나 연구는 완료 상태다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MASH 경변 단계, 기타(약물별 확대 적응증)",
+        "stage": "임상",
+        "basis": {
+          "text": "survodutide LIVERAGE-Cirrhosis 3상이 모집 중이다(1차 평가 예정 2029-06-05). 다른 확대 적응증 등록 임상이 다수이나 이 파일에서 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "수용체를 활성화하는 작용제가 치료 원리다. 펩타이드(GLP-1 유사체, Fc 융합, 지질 부착), 경구 펩타이드, 경구 비펩타이드 소분자, 공동 작용제(GIPR, GCGR, CALCR)가 있다. 승인 약물 중 어떤 것도 억제 모달리티가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S21",
+          "S28",
+          "S40"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR는 GCG(proglucagon 유래 펩타이드)가 GLP1R에 결합해 활성을 올리는 관계(점수 0.794)와 GLP1R이 GNAS(점수 0.501), GNAI1, GNAI2, GNAO1, GNA13(각 0.2), GNA15(0.256)에 결합하는 관계를 기재한다. 대부분 HEK293T 세포 맥락의 G 단백질 결합 프로파일링이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54"
+          ],
+          "note": "괄호 수치는 SIGNOR 관계 점수이며 근거 수준 지표이지 효능 지표가 아니다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets는 GLP1R을 Reactome 경로 R-HSA-381676(GLP1 regulates insulin secretion), R-HSA-418555(G alpha (s) signalling events), R-HSA-420092(Glucagon-type ligand receptors)에 배정한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S49",
+            "S55",
+            "S56"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 4건: abnormal circulating insulin level, abnormal glucose tolerance, impaired glucose tolerance, increased circulating glucose level.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성(DepMap)은 이 표적에서 해당 사항이 없다. 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "암세포 생존 의존 표적이 아니므로 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "작용제는 베타세포 cAMP 증가에 의한 포도당 의존 인슐린 분비, 중추 식욕 억제, 위 배출 지연으로 혈당과 체중을 낮춘다. 승인 약물의 체중 감소는 최대 -20.9%(tirzepatide 72주)까지 보고되었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9",
+            "S49"
+          ]
+        },
+        {
+          "text": "경구 비펩타이드 소분자는 펩타이드와 같은 방향의 작용을 내며 ATTAIN-1에서 72주 최대 -11.2%였다. 투여 편의와 제조비가 장점이고 결합 부위가 달라 생물학적 편향(biased agonism)과 약동학이 달라질 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11",
+            "S48"
+          ]
+        },
+        {
+          "text": "GIPR, GCGR, CALCR 공동 작용제는 체중 감소 효과를 키우지만 GLP1R 단독 기여분은 분리되지 않으며 심박수, dysesthesia 같은 별도 신호가 보고되었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S57",
+            "S42"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "Gs 단백질(GNAS), adenylyl cyclase, cAMP, PKA와 Epac2가 핵심 하류다(Reactome 요약). 베타 억제 단백질 경로와 편향 작용이 약물 설계 변수다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S49",
+            "S55"
+          ]
+        },
+        {
+          "text": "신호는 인슐린 분비, 글루카곤 억제, 위 배출 지연, 중추 만복감으로 이어진다. 약물별 상대 기여는 이 파일에서 분리하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S49"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "체중 변화율, HbA1c, 공복 혈당, 식후 혈당이 임상 PD로 쓰인다(STEP 1, ACHIEVE-1 평가변수). cAMP 수준은 세포 수준 PD다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S12"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "내성보다 내약성과 효과 정체(체중 정체기), 투여 중단 후 체중 재증가가 임상 쟁점이다. 우회 경로로 GIPR, GCGR, 아밀린(CALCR) 경로 병용이 개발되고 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S58"
+          ],
+          "note": "체중 재증가 근거는 이 파일에서 개별 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "GLP-1(또는 작용제) → GLP1R → Gs → adenylyl cyclase → cAMP → PKA와 Epac → 인슐린 분비, 식욕과 위 배출 조절.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S49",
+            "S55"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR getData(P43220)에서 점수 0.2에서 0.794의 관계를 가져왔다. 점수 변환 규칙은 0.7 이상 상, 0.4 이상 중, 미만 하로 임의 적용했다(스키마에 규칙 없음). Reactome 간선은 R-HSA-381676 요약문에서 직접 정리했으며 점수가 없어 수준 없음으로 표기했다. WikiPathways는 접근 실패로 미조회.",
+        "edges": [
+          {
+            "source": "GCG",
+            "target": "GLP1R",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-34855",
+            "context_dependent": false,
+            "note": "proglucagon 유래 GLP-1이 수용체에 결합. SIGNOR 점수 0.794",
+            "score": 0.794,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "MAFA",
+            "target": "GLP1R",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-254563",
+            "context_dependent": true,
+            "note": "MAFA가 발현을 올림(전사 조절). SIGNOR 점수 0.33이라 하로 변환",
+            "score": 0.33,
+            "interaction_type": "transcriptional regulation"
+          },
+          {
+            "source": "GLP1R",
+            "target": "GNAS",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-282402",
+            "context_dependent": true,
+            "note": "Gs 결합. SIGNOR 점수 0.501(중간). 세포 맥락 BTO:0002524",
+            "score": 0.501,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "GLP1R",
+            "target": "GNAI1",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-281803",
+            "context_dependent": true,
+            "note": "G 단백질 결합 프로파일링. SIGNOR 점수 0.2. HEK293T 세포 맥락 BTO:0002524",
+            "score": 0.2,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "GLP1R",
+            "target": "GNAI2",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-281804",
+            "context_dependent": true,
+            "note": "G 단백질 결합 프로파일링. SIGNOR 점수 0.2. HEK293T 세포 맥락 BTO:0002524",
+            "score": 0.2,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "GLP1R",
+            "target": "GNAO1",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-282137",
+            "context_dependent": true,
+            "note": "G 단백질 결합 프로파일링. SIGNOR 점수 0.2. HEK293T 세포 맥락 BTO:0002524",
+            "score": 0.2,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "GLP1R",
+            "target": "GNA13",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-281805",
+            "context_dependent": true,
+            "note": "G 단백질 결합 프로파일링. SIGNOR 점수 0.2. HEK293T 세포 맥락 BTO:0002524",
+            "score": 0.2,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "GLP1R",
+            "target": "GNA15",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-282138",
+            "context_dependent": true,
+            "note": "G 단백질 결합 프로파일링. SIGNOR 점수 0.256. HEK293T 세포 맥락 BTO:0002524",
+            "score": 0.256,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "GLP1R",
+            "target": "GNAS",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-381676",
+            "context_dependent": false,
+            "note": "Reactome는 GLP-1이 결합하면 Gs가 활성화된다고 기술. 점수 없음(멤버십 수준)"
+          },
+          {
+            "source": "GNAS",
+            "target": "ADCY8",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-381676",
+            "context_dependent": false,
+            "note": "Gs 알파가 adenylyl cyclase VIII을 활성화한다고 Reactome 요약에 기술"
+          },
+          {
+            "source": "ADCY8",
+            "target": "cAMP",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-381676",
+            "context_dependent": false,
+            "note": "cAMP 생성. cAMP는 유전자가 아닌 소분자"
+          },
+          {
+            "source": "cAMP",
+            "target": "PKA",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-381676",
+            "context_dependent": false,
+            "note": "cAMP가 PKA를 활성화(Reactome 요약)"
+          },
+          {
+            "source": "cAMP",
+            "target": "EPAC",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-381676",
+            "context_dependent": false,
+            "note": "cAMP가 Epac1과 Epac2를 활성화(Reactome 요약)"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "GLP1R 신호를 정상 생리와 약물 작용 상태로 나란히 비교하는 그림. GLP-1이 Gs, cAMP, PKA와 Epac를 거쳐 인슐린 분비로 이어지는 경로와 펩타이드, 경구 소분자, 공동 작용제의 작용 지점을 함께 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Open Targets 유전자-질환 연관의 genetic_association 점수가 2형 당뇨 0.752, 당뇨병 0.674, 제1형 당뇨 0.568, 비만 0.605, 고도 비만(morbid obesity) 0.615다. 변이 단위와 공동국재화 결과는 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "GLP1R A316T 변이의 생체 내 기능과 구조 특성을 규명한 논문이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59"
+          ],
+          "note": "결과 상세는 확인하지 못했다."
+        },
+        {
+          "text": "Open Targets 제약 지표에서 기능 상실 관찰 대 기대비(oe) 0.468로 기능 상실에 일부 제약이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "희귀변이의 인과 방향(기능 상실이나 획득이 당뇨와 비만에 미치는 방향)과 독립 재현을 이 파일에서 확인하지 못했다. 이에 상 기준을 충족한다고 단정하지 않는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "인과(유전자와 질환) 근거가 아니라 적응증 지지에 가까운 연관 근거다. 변이 구체와 공동국재화 확인이 필요해 상 가능성을 열어 둔다. 상위 모델 검토 필요."
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "Glp1r 결손 마우스가 포도당 내성 이상을 보이고 Open Targets의 마우스 표현형 4건이 혈당과 인슐린 이상을 가리켜 유전적 제거 근거가 있다. 약리학적 활성화는 다종 모델이 있었으나 이 파일에서는 임상 근거로 대체했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S51",
+            "S1"
+          ]
+        },
+        {
+          "text": "수용체의 구조가 결합 상태까지 여러 PDB 구조로 풀려 있고(Open Targets PDB 상호참조), 펩타이드와 소분자 결합 구조 논문이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S47",
+            "S48"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "결손 마우스는 만복감이 정상이어서 체중 조절 약효의 필요조건이 아님을 시사한다. 설치류는 갑상선 C세포 반응이 사람과 달라 종간 해석에 한계가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S51",
+            "S21"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "임상 PoC가 압도적이므로 전임상 등급은 실질적으로 보강적이다. 약리학적 활성화 전임상의 직접 논문은 이번에 확인하지 못해 estimate 성격이다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "무작위 3상이 다수이며 승인과 독립 재현이 있다(STEP 1, SELECT, FLOW, SURMOUNT-1, SURMOUNT-5, ATTAIN-1, ACHIEVE-1, REDEFINE 1).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5",
+            "S9",
+            "S14",
+            "S11",
+            "S12",
+            "S58"
+          ]
+        },
+        {
+          "text": "경구 소분자와 펩타이드 두 모달리티가 FDA 승인을 받았다(FOUNDAYO 2026-04-01, WEGOVY 정제 2025-12-22 외).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S60"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "알츠하이머병 3상이 실패했고 MASH는 가속승인 단계다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S6"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "비만과 2형 당뇨 중심으로 상. 확대 적응증은 적응증별 판정이 필요하다."
+    },
+    "animal_model_limits": [
+      {
+        "text": "설치류 갑상선 C세포 종양은 GLP-1 수용체 의존적이며 사람 관련성이 결정되지 않았다. orforglipron은 쥐와 생쥐에서 약리학적 활성이 없어 설치류 종양 시험을 수행할 수 없는 종 특이성이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21",
+          "S61"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "FDA 라벨은 orforglipron이 사람 GLP-1 수용체에서 활성이 있고 설치류에서 활성이 없다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "체중, HbA1c, 간 조직 소견(MASH), 심혈관 사건이 임상 평가 지표다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S15",
+          "S4"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "결손 마우스는 정상 만복감을 보이는데 작용제는 사람에서 큰 체중 감소를 낸다. 작용제 효과와 생리적 결손 표현형이 일치하지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S51",
+          "S3"
+        ]
+      },
+      {
+        "text": "알츠하이머병은 생물표지자가 개선되었으나 임상 평가변수를 충족하지 못했다(회사 발표).",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "GLP1R 단독 기여와 GIPR, GCGR, CALCR 공동 작용의 상대 기여를 어떻게 나눌 것인가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S57"
+        ]
+      },
+      {
+        "text": "경구 소분자의 장기 간 안전성(간효소 상승)과 대사 경로가 계열 위험인지 분자 특이 위험인지.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S41"
+        ]
+      },
+      {
+        "text": "체중 유지와 중단 후 재증가, 근육량 보존, 확대 적응증(MASH 간 사건, 심부전, 신장)의 임상 결과 확증.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15",
+          "S45"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "펩타이드와 Fc 융합 단백질 작용제 (semaglutide, liraglutide, dulaglutide, tirzepatide 등, 주사)",
+        "binding_site": "수용체 세포외 영역과 막관통 영역을 잇는 오르소스테릭 리간드 결합부. GLP-1 유사체와 지질 부착이나 Fc 융합으로 반감기를 늘림",
+        "resistance": "내성 기전은 임상적으로 문제가 아니다. 효과 정체와 중단 후 재증가는 보고 쟁점이나 이 파일에서 개별 확인하지 못했다",
+        "assessment": {
+          "text": "검증이 끝난 모달리티다. 무작위 3상 다수와 FDA 승인 6종 이상이 있고 심혈관과 신장 이득까지 확인되었다. 주사 투여와 위장관 이상반응이 한계다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S27",
+            "S26",
+            "S4",
+            "S5"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "경구 펩타이드 (oral semaglutide, WEGOVY 정제와 OZEMPIC 정제)",
+        "binding_site": "펩타이드 작용제와 동일. 흡수 촉진제를 쓰는 제형",
+        "resistance": "해당 없음(제형 문제). 공복 복용 규정이 있다",
+        "assessment": {
+          "text": "OZEMPIC 정제와 WEGOVY 정제가 FDA 승인을 받았다. 복용 조건(공복, 30분 대기)이 있는 제형이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S6",
+            "S60"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "경구 비펩타이드 소분자 (orforglipron, aleniglipron, danuglipron 중단)",
+        "binding_site": "펩타이드와 다른 결합 포켓. orforglipron의 활성화 구조가 보고됨(LY3502970)",
+        "resistance": "미확인. 설치류에서 비활성이라 설치류 안전성 시험에 제한이 있다",
+        "assessment": {
+          "text": "FOUNDAYO가 비만(2026-04-01)과 2형 당뇨(2026-12-11)로 승인되어 개념이 증명되었다. 다만 danuglipron은 간 안전성으로 중단되었고 FOUNDAYO도 간효소 상승이 라벨에 있어 분자별 간 안전성 확인이 필요하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S48",
+            "S41",
+            "S21"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "다중 작용제 (GLP1R와 GIPR, GCGR, CALCR 공동 표적. tirzepatide, retatrutide, survodutide, mazdutide, CagriSema, maridebart cafraglutide)",
+        "binding_site": "GLP1R 오르소스테릭 부위에 공동 표적 수용체를 함께 겨냥. MariTide는 GIPR 항체와 GLP-1 펩타이드 결합체",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "tirzepatide(GIPR)와 GLEMWAY(CALCR)가 FDA 승인, mazdutide(GCGR)가 NMPA 승인, retatrutide와 survodutide는 3상이다. 다중 작용제는 GIPR 파일, GCGR 계열, CALCR 파일에도 수록되는 중복 항목이며 GLP1R 파일의 주 항목은 GLP1R 단독 작용제다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S29",
+            "S62",
+            "S30",
+            "S31"
+          ],
+          "note": "GIPR 파일과 중복 수록"
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "GLP1R은 췌장 베타세포 외에도 여러 조직에 발현한다는 보고가 있다. 검증된 단클론 항체로 원숭이와 사람 조직의 분포가 조사되었다(조직별 정량은 이 파일에서 미확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50",
+            "S49"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "위장관 이상반응(오심, 구토, 설사, 변비)이 흔하고 용량 증량기에 모인다. STEP 1에서 위장관 사유 중단 4.5% 대 0.8%. GLEMWAY 라벨의 오심은 52% 대 위약 12%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S40"
+          ]
+        },
+        {
+          "text": "갑상선 C세포 종양 boxed warning(설치류 근거)과 수질성 갑상선암 금기가 계열 라벨에 있다. 사람 관련성은 결정되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S40",
+            "S61"
+          ]
+        },
+        {
+          "text": "라벨 경고에 급성 담낭 질환, 췌장염, 급성 신손상(체액 감소), 당뇨망막병증, 비동맥염성 전방 허혈성 시신경병증(NAION), 마취 중 폐 흡인이 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S40"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "위 경고는 계열 전반에 적용된다. 경구 소분자에서는 간효소 상승이, 다중 작용제(GCGR 포함)에서는 심박수 증가와 dysesthesia가 추가 관찰되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S57",
+            "S42"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거는 이 파일에서 확인하지 못했다. 용량 증량 일정으로 위장관 이상반응을 관리하는 용량 반응 구조이며, 용량별 효능은 SURMOUNT-1(5, 10, 15 mg)과 ATTAIN-1(6, 12, 36 mg)에서 나타난다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      },
+      "toxicity_items": [
+        {
+          "event": "위장관 이상반응으로 인한 치료 중단",
+          "rate": "4.5% 대 위약 0.8%(STEP 1, 68주)",
+          "drug": "semaglutide 2.4 mg",
+          "attribution": "on_target",
+          "basis": {
+            "text": "GLP1R 작용에 의한 위장관 증상이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "이상반응으로 인한 영구 중단",
+          "rate": "16.6% 대 위약 8.2%(SELECT, 평균 노출 34.2개월)",
+          "drug": "semaglutide 2.4 mg",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "위장관 증상이 주 원인으로 추정되나 SELECT 논문 요약에서 원인별 비율은 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "이상반응으로 인한 영구 중단",
+          "rate": "8% 대 위약 3%(라벨 풀링, 5.5 mg 6%, 9 mg 9%, 17.2 mg 10%)",
+          "drug": "orforglipron (FOUNDAYO)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "중단 사유의 다수(5%)가 위장관 이상반응이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "아미노전이효소 상승(정상 상한 3배 초과, 빌리루빈 2배 미만)",
+          "rate": "2.2% 대 위약 0.7%",
+          "drug": "orforglipron (FOUNDAYO)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨은 약물 기인 4건이며 중증이나 황달은 없고 중단 후 정상화되었다고 기재한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "약물 유발 간 손상 가능성(1명)",
+          "drug": "danuglipron",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "한 용량 최적화 시험의 무증상 참여자에서 보고되었고 Pfizer는 개발을 중단했다. 분자 특이인지 계열 효과인지 결론을 내지 못했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S41"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "dysesthesia",
+          "rate": "4.5%에서 7.3%(TRIUMPH-2), 6.4%(TRIUMPH-3) 대 위약 0.7%에서 1.3%",
+          "drug": "retatrutide",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "회사 상위 결과이며 GCGR 또는 GIPR 공동 작용 관련성은 확인하지 못했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S42"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "비만 성인 유병률",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처를 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "2형 당뇨 성인 유병률",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처를 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "WEGOVY, ZEPBOUND, FOUNDAYO, GLEMWAY(체중 감량)",
+          "criterion": "비만 또는 과체중에 체중 관련 동반질환 1개 이상(성인). 라벨은 BMI 수치 대신 이 표현을 쓴다",
+          "assay": "체질량지수와 동반질환 평가(임상 평가)",
+          "source_ids": [
+            "S6",
+            "S21",
+            "S28",
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "FOUNDAYO, OZEMPIC, MOUNJARO(2형 당뇨)",
+          "criterion": "2형 당뇨. ACHIEVE-1 대상은 HbA1c 7.0%에서 9.5%, BMI 23.0 이상(식이와 운동만 하는 환자)",
+          "assay": "HbA1c 측정",
+          "source_ids": [
+            "S12",
+            "S21"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "WEGOVY(MASH)",
+          "criterion": "비경변성 MASH, 중등도에서 진행성 섬유화(F2에서 F3)",
+          "assay": "간 생검 조직 평가",
+          "source_ids": [
+            "S6",
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 라벨은 생체표지자 동반진단 대신 BMI, 동반질환, HbA1c, 간 생검 같은 임상 기준을 쓴다. GLP1R 발현 기반 환자 선택은 쓰이지 않는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6",
+            "S21"
+          ],
+          "note": "라벨에 동반진단이 명시되지 않았다는 점에 근거한 분석."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처 확인 전이라 추정하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준 2026-12-24. 승인 상태는 Drugs@FDA와 openFDA 라벨로 확인했다. EMA 라벨은 접근 불가라 확인하지 못했다. 프로그램은 약물 단위로 세며 3상 판정은 ClinicalTrials.gov 등록 단계 기준이다. 다중 작용제는 GIPR 파일, CALCR 파일과 중복 수록된다.",
+      "programs": [
+        {
+          "drug": "semaglutide (OZEMPIC, WEGOVY 주사, OZEMPIC 정제, WEGOVY 정제)",
+          "company": "Novo Nordisk",
+          "modality": "펩타이드 작용제, 경구 펩타이드 제형 포함",
+          "highest_phase": "승인",
+          "indication": "2형 당뇨, 비만, 심혈관, 신장, MASH(가속승인)",
+          "status": "FDA 승인. WEGOVY 정제 2025-12-22, 주사 2021-06-04",
+          "source_ids": [
+            "S6",
+            "S20",
+            "S23",
+            "S60"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT03548935",
+            "NCT03574597",
+            "NCT03819153",
+            "NCT04822181",
+            "NCT01720446"
+          ],
+          "note": "GLP1R 단독. ANDA semaglutide 잠정 승인(Apotex, 2026-04-07)이 있다. EMA 라벨은 확인하지 못했다.",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "liraglutide (VICTOZA, SAXENDA)",
+          "company": "Novo Nordisk",
+          "modality": "펩타이드 작용제",
+          "highest_phase": "승인",
+          "indication": "2형 당뇨, 심혈관, 비만",
+          "status": "FDA 승인. ANDA liraglutide 다수 승인",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S39"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT01272219",
+            "NCT01179048"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "dulaglutide (TRULICITY)",
+          "company": "Eli Lilly",
+          "modality": "Fc 융합 단백질",
+          "highest_phase": "승인",
+          "indication": "2형 당뇨, 심혈관",
+          "status": "FDA 승인(BLA125469)",
+          "source_ids": [
+            "S26"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04255433"
+          ],
+          "note": "SURPASS-CVOT 비교군",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "tirzepatide (MOUNJARO, ZEPBOUND)",
+          "company": "Eli Lilly",
+          "modality": "펩타이드 이중 작용제(GLP1R와 GIPR)",
+          "highest_phase": "승인",
+          "indication": "2형 당뇨, 심혈관, 비만, 수면무호흡",
+          "status": "FDA 승인. MOUNJARO 2022-05-13, ZEPBOUND 2023-11-08",
+          "source_ids": [
+            "S27",
+            "S28",
+            "S63"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04184622",
+            "NCT03987919",
+            "NCT05822830",
+            "NCT04255433",
+            "NCT04847557"
+          ],
+          "note": "공동 표적 GIPR. GIPR 파일과 중복 수록",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "orforglipron (FOUNDAYO)",
+          "company": "Eli Lilly",
+          "modality": "경구 비펩타이드 소분자",
+          "highest_phase": "승인",
+          "indication": "비만, 2형 당뇨",
+          "status": "FDA 승인. 비만 2026-04-01, 2형 당뇨 2026-12-11",
+          "source_ids": [
+            "S21",
+            "S13"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05869903",
+            "NCT05971940",
+            "NCT05872620",
+            "NCT06045221",
+            "NCT06584916"
+          ],
+          "note": "소분자 첫 승인",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "cagrilintide와 semaglutide 복합 (GLEMWAY)",
+          "company": "Novo Nordisk",
+          "modality": "펩타이드 병용(GLP1R와 아밀린 CALCR)",
+          "highest_phase": "승인",
+          "indication": "비만",
+          "status": "FDA 승인 2026-12-17",
+          "source_ids": [
+            "S40",
+            "S29"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05567796",
+            "NCT05394519"
+          ],
+          "note": "공동 표적 CALCR(아밀린). CALCR 파일과 중복 수록. 심혈관 사건 감소 효과는 이 복합제로는 확립되지 않았다고 라벨 기재",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "mazdutide",
+          "company": "Innovent Biologics (Eli Lilly 라이선스 제공)",
+          "modality": "펩타이드 이중 작용제(GLP1R와 GCGR)",
+          "highest_phase": "승인",
+          "indication": "비만(2025-06-27), 2형 당뇨(2025-09-19), 중국",
+          "status": "중국 NMPA 승인(회사 발표). FDA 미승인",
+          "source_ids": [
+            "S62",
+            "S52",
+            "S64"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05607680",
+            "NCT06884293"
+          ],
+          "note": "공동 표적 GCGR. 승인은 중국 단독. 해외 개발은 미확인",
+          "approved_regions": [
+            "중국(NMPA)"
+          ]
+        },
+        {
+          "drug": "retatrutide",
+          "company": "Eli Lilly",
+          "modality": "펩타이드 삼중 작용제(GLP1R, GIPR, GCGR)",
+          "highest_phase": "3상",
+          "indication": "비만, 2형 당뇨, 심혈관, 골관절염 등",
+          "status": "3상 다수 완료. FDA 신청 2027년 1분기 계획(회사)",
+          "source_ids": [
+            "S30",
+            "S65",
+            "S66",
+            "S67",
+            "S68",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05929066",
+            "NCT05929079",
+            "NCT05882045",
+            "NCT05931367",
+            "NCT06662383"
+          ],
+          "note": "공동 표적 GIPR와 GCGR. GIPR 파일과 중복 수록. TRIUMPH-5(대 tirzepatide) 결과는 2차 출처만 확인"
+        },
+        {
+          "drug": "survodutide",
+          "company": "Boehringer Ingelheim",
+          "modality": "펩타이드 이중 작용제(GLP1R와 GCGR)",
+          "highest_phase": "3상",
+          "indication": "비만, MASH, 심혈관",
+          "status": "SYNCHRONIZE-1과 2 완료. NEJM 발표(SYNCHRONIZE-1). LIVERAGE 3상 모집 중",
+          "source_ids": [
+            "S31",
+            "S69",
+            "S70",
+            "S44",
+            "S71",
+            "S72"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06066515",
+            "NCT06066528",
+            "NCT06077864",
+            "NCT06632457"
+          ],
+          "note": "공동 표적 GCGR"
+        },
+        {
+          "drug": "maridebart cafraglutide (MariTide)",
+          "company": "Amgen",
+          "modality": "GIPR 길항 항체와 GLP-1 펩타이드 결합체",
+          "highest_phase": "3상",
+          "indication": "비만, 2형 당뇨, 심부전",
+          "status": "MARITIME-1 등 3상 진행 중(MARITIME-1은 active, not recruiting)",
+          "source_ids": [
+            "S32"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06858839",
+            "NCT06858878"
+          ],
+          "note": "공동 표적 GIPR(길항). GIPR 파일 주 항목 후보"
+        },
+        {
+          "drug": "HRS9531",
+          "company": "Fujian Shengdi Pharmaceutical (Hengrui 계열, 스폰서명 기준)",
+          "modality": "주사 및 정제 제형(표적 구성은 등록 제목으로 확인하지 못함)",
+          "highest_phase": "3상",
+          "indication": "비만, 2형 당뇨, 중국",
+          "status": "3상 다수(주사, 정제)",
+          "source_ids": [
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07285902"
+          ],
+          "note": "GLP1R 관련 약물로 분류했으나 공동 표적은 이번에 확인하지 못함. GIPR 파일과의 중복 여부 미확인"
+        },
+        {
+          "drug": "ecnoglutide (XW003)",
+          "company": "Hangzhou Sciwind Biosciences",
+          "modality": "펩타이드 작용제",
+          "highest_phase": "3상",
+          "indication": "비만, 2형 당뇨, 수면무호흡",
+          "status": "3상 완료 및 신규 3상 모집",
+          "source_ids": [
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05813795"
+          ],
+          "note": "중국 중심. 승인 여부는 미확인"
+        },
+        {
+          "drug": "bofanglutide (GZR18)",
+          "company": "Gan & Lee (CT.gov 스폰서 Carnot Laboratories)",
+          "modality": "펩타이드 작용제",
+          "highest_phase": "3상",
+          "indication": "비만, 2형 당뇨, 중남미",
+          "status": "3상 등록(모집 전)",
+          "source_ids": [
+            "S73"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07622810"
+          ]
+        },
+        {
+          "drug": "aleniglipron",
+          "company": "Gasherbrum Bio (CT.gov 스폰서명)",
+          "modality": "경구 비펩타이드 소분자",
+          "highest_phase": "3상",
+          "indication": "비만, 2형 당뇨",
+          "status": "3상 모집 중",
+          "source_ids": [
+            "S35"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07654361"
+          ]
+        },
+        {
+          "drug": "berobenatide",
+          "company": "Pfizer",
+          "modality": "주사 펩타이드(Metsera MET-097i와의 동일성은 미확인)",
+          "highest_phase": "3상",
+          "indication": "수면무호흡 등 비만 관련",
+          "status": "3상 모집 중. 월 1회 투여",
+          "source_ids": [
+            "S37",
+            "S74"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07823608"
+          ],
+          "note": "CT.gov 제목의 약물명. 인수한 MET-097i와 같은 자산인지 이 파일에서 확인하지 못함"
+        },
+        {
+          "drug": "pemvidutide",
+          "company": "Altimmune",
+          "modality": "펩타이드 이중 작용제(GLP1R와 GCGR)",
+          "highest_phase": "3상",
+          "indication": "MASH",
+          "status": "3상 모집 중(PERFORMA)",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07795164"
+          ],
+          "note": "공동 표적 GCGR"
+        },
+        {
+          "drug": "RAY1225",
+          "company": "Raynovent (AbbVie 라이선스, 2026-12-21)",
+          "modality": "펩타이드 이중 작용제(GLP1R와 GIPR, 약 10일 반감기)",
+          "highest_phase": "미확인",
+          "indication": "비만",
+          "status": "단계는 보도자료에서 확인하지 못함(중국 개발 중)",
+          "source_ids": [
+            "S75"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "공동 표적 GIPR. GIPR 파일과 중복 수록"
+        },
+        {
+          "drug": "HRS-1596",
+          "company": "Hengrui Pharma (Novo Nordisk 라이선스, 2026-09-29)",
+          "modality": "경구 이중 작용제(GLP1R와 GIPR)",
+          "highest_phase": "전임상",
+          "indication": "비만, 2형 당뇨",
+          "status": "1상 준비 완료(보도자료). 임상 개시 승인은 중국",
+          "source_ids": [
+            "S76"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "공동 표적 GIPR. GIPR 파일과 중복 수록"
+        },
+        {
+          "drug": "UBT251",
+          "company": "The United Laboratories (Novo Nordisk 라이선스, 2025-03-24)",
+          "modality": "펩타이드 삼중 작용제(GLP1R, GIPR, GCGR)",
+          "highest_phase": "2상",
+          "indication": "비만, 2형 당뇨",
+          "status": "중국 2상 24주 최대 19.7% 체중 감소(회사 발표, 위약 대비 값 아님)",
+          "source_ids": [
+            "S77",
+            "S78"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "공동 표적 GIPR와 GCGR. GIPR 파일과 중복 수록"
+        },
+        {
+          "drug": "YP05002",
+          "company": "YaoPharma (Fosun 계열, Pfizer 라이선스, 2025-12-09)",
+          "modality": "경구 소분자 GLP-1 수용체 작용제",
+          "highest_phase": "1상",
+          "indication": "체중 관리",
+          "status": "1상 진행(보도자료)",
+          "source_ids": [
+            "S79"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "efsubaglutide alfa",
+          "company": "Innogen Pharmaceuticals (Arcera 라이선스, 2026-11-19)",
+          "modality": "펩타이드 작용제",
+          "highest_phase": "미확인",
+          "indication": "2형 당뇨, 중국",
+          "status": "중국 승인은 2차 출처(Fierce Pharma)만 확인. 규제 문서는 미확인",
+          "source_ids": [
+            "S80",
+            "S81"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "승인 여부 미확인으로 처리"
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "tirzepatide",
+        "trial_id": "NCT05822830",
+        "metrics": [
+          {
+            "name": "체중 변화 72주(최소제곱 평균)",
+            "value": "-20.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -21.4 ~ -19.1",
+            "arm": "tirzepatide 10 또는 15 mg 최대 내약 용량",
+            "population": "비만, 당뇨 없음 (n=751)",
+            "trial_id": "NCT05822830",
+            "source_ids": [
+              "S14"
+            ],
+            "effect_measure": "other",
+            "comparator": "semaglutide 최대 내약 용량",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "체중 변화 72주(최소제곱 평균)",
+            "value": "-13.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -14.9 ~ -12.6",
+            "arm": "semaglutide 1.7 또는 2.4 mg 최대 내약 용량",
+            "population": "비만, 당뇨 없음 (n=751)",
+            "trial_id": "NCT05822830",
+            "source_ids": [
+              "S14"
+            ],
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위장관 이상반응이 주이며 대부분 경증에서 중등도, 용량 증량기에 발생했다. 개방표지 3b상이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "semaglutide 2.4 mg",
+        "trial_id": "NCT03574597",
+        "metrics": [
+          {
+            "name": "주요 심혈관 사건 위험비",
+            "value": "0.80",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.72 ~ 0.90",
+            "arm": "semaglutide 2.4 mg",
+            "population": "비만 또는 과체중과 확립된 심혈관 질환, 당뇨 없음 (n=17,604)",
+            "trial_id": "NCT03574597",
+            "source_ids": [
+              "S4"
+            ],
+            "effect_measure": "hazard_ratio",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응으로 인한 영구 중단 16.6% 대 8.2%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "orforglipron (FOUNDAYO)",
+        "trial_id": "NCT05869903",
+        "metrics": [
+          {
+            "name": "체중 변화 72주",
+            "value": "-11.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -12.0 ~ -10.4",
+            "arm": "orforglipron 36 mg",
+            "population": "비만, 당뇨 없음 (n=3,127 전체)",
+            "trial_id": "NCT05869903",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 -2.1%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위장관 이상반응이 주이며 라벨 풀링 중단율 8% 대 3%. 간효소 상승이 라벨에 기재.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "cagrilintide와 semaglutide (GLEMWAY)",
+        "trial_id": "NCT05567796",
+        "metrics": [
+          {
+            "name": "체중 변화 68주",
+            "value": "-20.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "cagrilintide 2.4 mg와 semaglutide 2.4 mg",
+            "population": "과체중 또는 비만 (n=3,417 전체)",
+            "trial_id": "NCT05567796",
+            "source_ids": [
+              "S58"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 -3.0%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위장관 이상반응 79.6% 대 위약 39.9%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S58"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "survodutide",
+        "trial_id": "NCT06066515",
+        "metrics": [
+          {
+            "name": "체중 변화 76주(치료 계획 추정량)",
+            "value": "-13.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -14.4 ~ -11.6",
+            "arm": "survodutide 6.0 mg",
+            "population": "비만, 당뇨 없음 (n=725)",
+            "trial_id": "NCT06066515",
+            "source_ids": [
+              "S71"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 -5.4%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위장관 이상반응 89.7%(6.0 mg) 대 47.9%(위약), 대부분 경증에서 중등도.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S71"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "mazdutide",
+        "trial_id": "NCT05607680",
+        "metrics": [
+          {
+            "name": "체중 변화 48주",
+            "value": "-14.01",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -15.36 ~ -12.66",
+            "arm": "mazdutide 6 mg",
+            "population": "중국 성인 비만 또는 과체중 (n=610 전체)",
+            "trial_id": "NCT05607680",
+            "source_ids": [
+              "S64"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 +0.30%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위장관 이상반응이 주이며 이상반응 중단 0.5%에서 1.5%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S64"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "retatrutide",
+        "trial_id": "NCT05882045",
+        "metrics": [
+          {
+            "name": "체중 변화 80주",
+            "value": "-22.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "retatrutide 12 mg",
+            "population": "중증 비만과 심혈관 질환 (n=1,949)",
+            "trial_id": "NCT05882045",
+            "source_ids": [
+              "S42"
+            ],
+            "note": "회사 발표 상위 결과. 논문 미확인",
+            "effect_measure": "other",
+            "comparator": "위약 -3.2%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 중단 13.5%(12 mg) 대 4.8%, dysesthesia 6.4% 대 1.3%.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S42"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "semaglutide 2.4 mg 주 1회 (비만 체중 감량 기준 치료)",
+        "trial_id": "NCT03548935",
+        "metrics": [
+          {
+            "name": "체중 변화 68주",
+            "value": "-14.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "차이 -12.4%p, 95% CI -13.4 ~ -11.5",
+            "arm": "semaglutide 2.4 mg",
+            "population": "비만 또는 과체중 (n=1,961)",
+            "trial_id": "NCT03548935",
+            "source_ids": [
+              "S3"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 -2.4%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "regimen": "tirzepatide 15 mg 주 1회 (비만 체중 감량 기준 치료)",
+        "trial_id": "NCT04184622",
+        "metrics": [
+          {
+            "name": "체중 변화 72주",
+            "value": "-20.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -21.8 ~ -19.9",
+            "arm": "tirzepatide 15 mg",
+            "population": "비만 또는 과체중 (n=2,539 전체)",
+            "trial_id": "NCT04184622",
+            "source_ids": [
+              "S9"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 -3.1%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "semaglutide(경구 14 mg) 초기 알츠하이머병 evoke와 evoke+",
+        "stage_stopped": "3상 완료, 1차 평가변수 미충족",
+        "reason": {
+          "text": "CDR-SB 기준선 대비 변화가 위약과 유의하게 다르지 않았다. 바이오마커는 개선되었으나 임상 진행 지연으로 이어지지 않았다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S19"
+          ]
+        },
+        "source_ids": [
+          "S17",
+          "S18",
+          "S19"
+        ]
+      },
+      {
+        "program": "danuglipron (Pfizer, 경구 소분자)",
+        "stage_stopped": "2상과 제형 연구 단계, 개발 중단",
+        "reason": {
+          "text": "한 참여자의 약물 유발 간 손상 가능성과 규제 의견을 검토해 Pfizer가 개발을 중단했다. 1,400명 이상 안전성 자료의 간효소 상승은 계열 수준이라고 회사는 설명했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41"
+          ]
+        },
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "program": "tirzepatide 대 dulaglutide SURPASS-CVOT 우월성",
+        "stage_stopped": "3상 완료, 비열등 충족과 우월성 미충족",
+        "reason": {
+          "text": "심혈관 사망, 심근경색, 뇌졸중 복합 위험비 0.92(95.3% CI 0.83 ~ 1.01), 비열등 P=0.003, 우월성 P=0.09.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S82"
+          ]
+        },
+        "source_ids": [
+          "S22",
+          "S82"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "주사 1차 비만 효능은 tirzepatide와 다중 작용제가 선점해 후발 진입의 1차 효능 공백이 작다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S43"
+        ]
+      },
+      {
+        "text": "비어 있거나 덜 채워진 영역은 경구 소분자(승인 1종, 3상 소수), 월 1회 이상 투여, 근육 보존, 중단 후 체중 유지, 간 안전성이 입증된 소분자다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S35",
+          "S37"
+        ]
+      },
+      {
+        "text": "확대 적응증은 MASH 임상 결과 확증(ESSENCE, LIVERAGE), 심부전(SUMMIT 충족 후 라벨 확장), 신장, 수면무호흡이며 일부는 이미 승인되었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S45",
+          "S44"
+        ]
+      },
+      {
+        "text": "동아시아와 중국 개발 약물(mazdutide, ecnoglutide, HRS9531)이 해외 라이선스를 통해 글로벌 경쟁에 진입하고 있다. 라이선스 거래가 이를 보여 준다(AbbVie, Novo Nordisk, Pfizer, Regeneron).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S75",
+          "S76",
+          "S79",
+          "S83"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "GLEMWAY(cagrilintide와 semaglutide) FDA 승인 2026-12-17",
+        "why_it_matters": "아밀린 공동 표적 병용이 처음 승인되어 단일 GLP1R 약물 대비 효능 기준이 상향되었다.",
+        "expected_date": "2026-12-17",
+        "source_ids": [
+          "S29",
+          "S58"
+        ]
+      },
+      {
+        "event": "FOUNDAYO 2형 당뇨 적응증 추가 승인 2026-12-11",
+        "why_it_matters": "경구 소분자가 비만에 이어 당뇨까지 확장되어 소분자 모달리티 경쟁이 본격화되었다.",
+        "expected_date": "2026-12-11",
+        "source_ids": [
+          "S13",
+          "S21"
+        ]
+      },
+      {
+        "event": "retatrutide FDA 신청(회사 계획)",
+        "why_it_matters": "GLP1R, GIPR, GCGR 삼중 작용제의 첫 규제 제출이며 효능 기준을 25% 안팎으로 올릴 수 있다.",
+        "expected_date": "2027년 1분기(회사 계획)",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "event": "liraglutide 복제약 승인과 semaglutide 복제약 잠정 승인",
+        "why_it_matters": "계열 가격 압력이 시작되었다.",
+        "expected_date": "2024-12 이후 진행",
+        "source_ids": [
+          "S39"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Guangdong Raynovent Biotech",
+        "country": "중국",
+        "stage": "AbbVie에 RAY1225 라이선스 제공(2026-12-21)",
+        "listing": "미확인",
+        "source_ids": [
+          "S75"
+        ]
+      },
+      {
+        "company": "Innogen Pharmaceuticals",
+        "country": "중국(보도자료상 HKEX 상장 표기)",
+        "stage": "efsubaglutide alfa 라이선스 제공",
+        "listing": "상장",
+        "source_ids": [
+          "S80"
+        ]
+      },
+      {
+        "company": "Hangzhou Sciwind Biosciences",
+        "country": "중국",
+        "stage": "ecnoglutide 3상(ClinicalTrials.gov 스폰서명)",
+        "listing": "미확인",
+        "source_ids": [
+          "S34"
+        ]
+      },
+      {
+        "company": "Gasherbrum Bio",
+        "country": "미확인",
+        "stage": "aleniglipron 3상 모집 중(스폰서명)",
+        "listing": "미확인",
+        "source_ids": [
+          "S35"
+        ]
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-21",
+        "licensor": "Guangdong Raynovent Biotech",
+        "licensee": "AbbVie",
+        "asset": "RAY1225(GLP-1과 GIP 이중 작용제, 약 2주 1회 투여 주장). 권리 범위: 중국 본토, 홍콩, 마카오, 대만 제외 전 세계",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S75"
+        ],
+        "note": "보도자료 합계 금액 없음(선급과 마일스톤 최대치를 더하면 약 22억 달러이나 계산값이며 발표 합계가 아님). 공동 표적 GIPR이므로 GIPR 파일과 중복 수록. 1차 출처는 AbbVie 발표(PR Newswire 배포본)",
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "선급 1.5억 달러",
+        "milestones": "개발, 허가, 상업 마일스톤 합계 최대 20.5억 달러. 순매출 로열티는 최대 두 자릿수 비율"
+      },
+      {
+        "date": "2026-09-29",
+        "licensor": "Hengrui Pharma",
+        "licensee": "Novo Nordisk",
+        "asset": "HRS-1596(경구 GLP-1과 GIP 이중 작용제, 1상 준비). 권리 범위: 중국 본토, 홍콩, 마카오, 대만 제외",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S76"
+        ],
+        "note": "거래 종결은 Q4 2026 예상이며 HSR 승인 조건. 종결 여부는 이번에 확인하지 못했다. 공동 표적 GIPR이므로 GIPR 파일과 중복 수록",
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "선급 3억 달러",
+        "milestones": "총 최대 26억 달러에 이르는 개발, 허가, 상업 마일스톤(세부 미발표). 순매출 로열티(비율 미발표)",
+        "value_total": "총 최대 26억 달러"
+      },
+      {
+        "date": "2026-11-19",
+        "licensor": "Innogen Pharmaceuticals",
+        "licensee": "Arcera Life Sciences",
+        "asset": "efsubaglutide alfa(GLP-1 계열). 권리 범위: 아프리카, 동유럽, 중남미, 중동 일부 국가. 나머지 지역은 Innogen 보유",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S80",
+          "S81"
+        ],
+        "note": "총 가치 10억 달러 초과(발표). 중국 승인 사실은 2차 출처에서만 확인",
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "선급 1,500만 달러(환불 불가)",
+        "milestones": "근접 마일스톤 포함 3,800만 달러, 매출 연동 마일스톤(금액 미발표). 순매출 단계별 로열티 최대 두 자릿수",
+        "value_total": "10억 달러 초과"
+      },
+      {
+        "date": "2025-12-09",
+        "licensor": "YaoPharma(Fosun Pharma 계열)",
+        "licensee": "Pfizer",
+        "asset": "YP05002(경구 소분자 GLP-1 수용체 작용제, 1상). 전 세계 독점 개발, 제조, 상업화",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S79"
+        ],
+        "note": "합계 금액은 보도자료에 없고 선급과 마일스톤 최대치를 더한 값은 약 20.85억 달러(계산값)",
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "선급 1.5억 달러",
+        "milestones": "개발, 허가, 상업 마일스톤 최대 19.35억 달러. 승인 시 단계별 로열티"
+      },
+      {
+        "date": "2025-11-13",
+        "licensor": "Metsera(피인수사)",
+        "licensee": "Pfizer",
+        "asset": "Metsera 전체 인수. MET-097i(GLP-1 수용체 작용제, 주사), MET-233i(아밀린 유사체, 1상), 경구 GLP-1 수용체 작용제(1상)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S74"
+        ],
+        "note": "인수 종결 발표일. 최초 합의 발표일과 경쟁 입찰 경과는 이번에 확인하지 못했다. 아밀린 자산은 CALCR 파일과 중복 수록. 기업가치 기준이며 CVR 포함 합계는 보도자료에 없음",
+        "deal_type": "acquisition",
+        "date_precision": "day",
+        "upfront": "주당 현금 65.60달러(기업가치 약 70억 달러)",
+        "milestones": "CVR 주당 최대 20.65달러. 임상과 규제 마일스톤 3개에 연동",
+        "value_total": "기업가치 약 70억 달러(CVR 제외)"
+      },
+      {
+        "date": "2025-06-02",
+        "licensor": "Hansoh Pharmaceutical",
+        "licensee": "Regeneron",
+        "asset": "HS-20094(주 1회 GLP-1과 GIP 이중 작용제). 권리 범위: 중국 본토, 홍콩, 마카오 제외",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S83"
+        ],
+        "note": "보도자료 본문에 임상 단계 서술이 일관되지 않다(2상과 3상 표현이 혼재). 공동 표적 GIPR이므로 GIPR 파일과 중복 수록",
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "선급 8,000만 달러",
+        "milestones": "개발, 허가, 판매 마일스톤 최대 19.3억 달러. 로열티 낮은 두 자릿수 비율"
+      },
+      {
+        "date": "2025-03-24",
+        "licensor": "The United Laboratories(United Biotechnology)",
+        "licensee": "Novo Nordisk",
+        "asset": "UBT251(주 1회 GLP-1, GIP, 글루카곤 삼중 작용제). 권리 범위: 중국 본토, 홍콩, 마카오, 대만 제외",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S77",
+          "S78"
+        ],
+        "note": "합계 금액은 보도자료에 없고 선급과 마일스톤 최대치를 더한 값은 약 20억 달러(계산값). 공동 표적 GIPR와 GCGR이므로 GIPR 파일과 중복 수록",
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "선급 2억 달러",
+        "milestones": "마일스톤 최대 18억 달러. 단계별 로열티(비율 미발표)"
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과(2027-01-22 초기화). 특허 조회를 수행하지 못했고 patents는 비웠다. Orange Book 조회도 하지 않았다. 후속 조사 필요."
+    },
+    "thesis_breakers": [
+      {
+        "text": "경구 소분자의 장기 간 안전성이 계열 문제로 확인되거나 FOUNDAYO 라벨 확장에서 간 안전성 제한이 생기면 소분자 진입 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S41"
+        ]
+      },
+      {
+        "text": "다중 작용제(retatrutide 등)가 승인되면 기준 효능이 25% 안팎으로 올라 GLP1R 단독과 소분자의 상업적 여지가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S42",
+          "S43"
+        ]
+      },
+      {
+        "text": "MASH 임상 결과 확증(ESSENCE)이나 신장, 심부전 확대 적응증이 실패하면 확장 가치 논리가 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15",
+          "S45"
+        ]
+      },
+      {
+        "text": "복제약과 약가 압력이 승인 약물의 매출을 빠르게 낮추면 후발 약물의 투자 회수 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "MARITIME-1 maridebart cafraglutide 3상 1차 평가 완료 예정",
+        "expected_date": "2027-01-21",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "event": "retatrutide FDA 신청(회사 계획)",
+        "expected_date": "2027년 1분기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "event": "mazdutide 대 semaglutide MASLD 3상(중국) 1차 평가 완료 예정",
+        "expected_date": "2026-12-31",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S84"
+        ]
+      },
+      {
+        "event": "SURMOUNT-MMO tirzepatide 비만 이환율 사망률 시험 1차 평가 완료 예정",
+        "expected_date": "2027-10",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S46"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "경구 소분자(orforglipron, aleniglipron 등)의 장기 간 안전성과 대사 경로 자료는 어디까지 공개되었는가.",
+      "다중 작용제의 효과 중 GLP1R 단독 기여와 공동 표적(GIPR, GCGR, CALCR) 기여를 시험 설계로 분리한 자료가 있는가.",
+      "신규 후보가 tirzepatide 72주 -20%대와 retatrutide 수준의 효능 기준을 넘는다는 직접 비교 자료가 있는가.",
+      "월 1회 투여와 경구 제형에서 체중 유지, 근육량, 중단 후 재증가 자료가 있는가.",
+      "MASH, 심부전, 신장 등 확대 적응증의 임상 결과 확증 일정과 규제 경로는 무엇인가.",
+      "특허 만료와 제조비(펩타이드 대 소분자), 복제약 진입 시점 자료는 무엇인가(이번 조사에서 특허 접근 불가).",
+      "중국 외 지역 개발 권리와 라이선스 조건(선급, 마일스톤, 로열티)이 다른 중국발 후보와 비교해 어떤 수준인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "GLP1R은 이미 검증된 표적인데 왜 신규 진입이 가능한가?",
+        "answer_logic": {
+          "text": "검증은 끝났으나 효능과 편의성 기준이 계속 올라가고 있어 진입 논리는 차별화 근거에 달려 있다. 경구 소분자, 월 1회, 다중 작용제, 확대 적응증이 후보 구간이며 대형사 선점이 큰 진입 장벽이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S21",
+            "S14",
+            "S6"
+          ]
+        },
+        "source_ids": [
+          "S21",
+          "S14"
+        ]
+      },
+      {
+        "question": "다중 작용제는 GLP1R 파일에 넣는가 공동 표적 파일에 넣는가?",
+        "answer_logic": {
+          "text": "GLP1R 작용을 포함하므로 GLP1R 파일의 programs에 넣고 공동 표적(GIPR, GCGR, CALCR)을 note에 적는다. GIPR 파일에도 중복 수록되며 중복 수록은 의도된 구조이므로 한 파일을 주 항목으로 정하고 다른 파일에 교차 참조를 둔다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S28",
+            "S29"
+          ]
+        },
+        "source_ids": [
+          "S28",
+          "S29"
+        ]
+      },
+      {
+        "question": "경구 소분자는 펩타이드와 같은 시장인가?",
+        "answer_logic": {
+          "text": "작용 표적은 같으나 모달리티, 제조, 안전성(간효소), 설치류 활성 부재가 달라 modality_fit과 by_scope에서 분리한다. FOUNDAYO가 승인되어 개념은 검증되었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S21",
+            "S13"
+          ]
+        },
+        "source_ids": [
+          "S21",
+          "S13"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "릴리스 26.12. 연관 점수는 임상 성공확률이 아니다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "UniProt",
+        "type": "단백질 주석",
+        "vendor_or_source": "UniProt Consortium",
+        "note": "GLP1R_HUMAN P43220",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Reactome",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "R-HSA-381676 외 2건",
+        "source_ids": [
+          "S49",
+          "S55",
+          "S56"
+        ]
+      },
+      {
+        "name": "SIGNOR",
+        "type": "신호 관계 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "점수 0.2에서 0.794",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "name": "Drugs@FDA와 openFDA 라벨",
+        "type": "규제 문서",
+        "vendor_or_source": "FDA",
+        "note": "승인과 라벨 확인에 사용. 속도 제한 있음",
+        "source_ids": [
+          "S13",
+          "S29",
+          "S60"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "33567185",
+        "title": "Once-Weekly Semaglutide in Adults with Overweight or Obesity",
+        "why": "semaglutide 2.4 mg 비만 체중 감량 3상(STEP 1). 68주 -14.9% 대 -2.4%.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "37952131",
+        "title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
+        "why": "GLP1R 작용제의 비당뇨 비만 심혈관 이득(SELECT). 위험비 0.80.",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "38785209",
+        "title": "Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes",
+        "why": "신장 적응증 근거(FLOW).",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "35658024",
+        "title": "Tirzepatide Once Weekly for the Treatment of Obesity",
+        "why": "이중 작용제 SURMOUNT-1. 72주 최대 -20.9%.",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "40353578",
+        "title": "Tirzepatide as Compared with Semaglutide for the Treatment of Obesity",
+        "why": "승인 약물 간 직접 비교(SURMOUNT-5).",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "40960239",
+        "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment",
+        "why": "경구 소분자 모달리티의 비만 3상(ATTAIN-1).",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "33177239",
+        "title": "Structural basis for GLP-1 receptor activation by LY3502970, an orally active nonpeptide agonist",
+        "why": "비펩타이드 작용제의 구조 기반 활성화 기전.",
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "pmid": "40544433",
+        "title": "Coadministered Cagrilintide and Semaglutide in Adults with Overweight or Obesity",
+        "why": "아밀린 병용(REDEFINE 1). 68주 -20.4% 대 -3.0%.",
+        "source_ids": [
+          "S58"
+        ]
+      },
+      {
+        "pmid": "40305708",
+        "title": "Phase 3 Trial of Semaglutide in Metabolic Dysfunction-Associated Steatohepatitis",
+        "why": "MASH 가속승인 근거(ESSENCE 1부).",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "8898756",
+        "title": "Glucose intolerance but normal satiety in mice with a null mutation in the glucagon-like peptide 1 receptor gene",
+        "why": "유전적 제거 전임상 근거와 작용제 효과와의 불일치.",
+        "source_ids": [
+          "S51"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "GLP1R은 약물과 적응증을 가르는 변이, 증폭, 융합 구분이 없는 정상 서열 수용체 표적이다. 약물 간 차이는 변이가 아니라 모달리티(펩타이드, 경구 소분자)와 공동 표적(GIPR, GCGR, CALCR)에서 생긴다. 이 파일은 그 차이를 modality_fit과 by_scope(모달리티)로 나눈다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "note": "변이 구분이 없어 V1 하나만 둔다. A316T 같은 인구 변이의 기능 논문은 있으나 약물 선택이나 적응증 구분에 쓰인 근거는 확인하지 못했다."
+      },
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "modalities": [
+        "펩타이드 작용제",
+        "Fc 융합 단백질",
+        "경구 소분자",
+        "경구 펩타이드",
+        "다중 작용제(GIPR, GCGR, CALCR 공동 표적)"
+      ]
+    }
+  ]
+}

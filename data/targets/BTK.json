@@ -1,0 +1,4919 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "BTK",
+    "hgnc_id": "HGNC:1133",
+    "approved_name": "Bruton tyrosine kinase",
+    "aliases": [
+      "AGMX1",
+      "ATK",
+      "BPK",
+      "XLA",
+      "IMD1",
+      "PSCTK1",
+      "Tyrosine-protein kinase BTK",
+      "Agammaglobulinemia tyrosine kinase",
+      "B-cell progenitor kinase"
+    ],
+    "isoform_focus": "해당 없음. 이 타깃은 아형이 아니라 변이(C481 변이, 비C481 변이)와 모달리티(공유결합, 비공유결합, 분해제)로 약물과 적응증이 갈리므로 variants[]와 by_scope로 구분했다.",
+    "ensembl_gene_id": "ENSG00000010671",
+    "uniprot": [
+      "Q06187"
+    ],
+    "locus": "X 염색체, GRCh38 X:101349338-101390796(음성 가닥). 세포유전학 밴드 표기는 이번 조회에서 확인하지 못함",
+    "protein_family": "TEC 계열 비수용체 티로신 키나아제(TK 그룹 단백질 키나아제)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 거래 3건은 당사자 보도자료와 SEC 공시로 재확인했으나 WebFetch 요약을 거쳐 읽었으므로 수치는 원문 대조가 권장된다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "IMBRUVICA": "2025-10-21",
+      "CALQUENCE": "2026-02-19",
+      "BRUKINSA": "2026-09-04",
+      "JAYPIRCA": "2026-10-02",
+      "RHAPSIDO": "2026-11-16",
+      "WAYRILZ": "2025-08-26"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "getData(Q06187, 사람) 49행 반환, 조회일 2026-12-24",
+      "wikipathways": "WP23 B cell receptor signaling, 개정 WP23_r137492(GPML 최종 수정 2025-03-03), 조회일 2026-12-24"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "accessed": "2026-12-24",
+      "type": "open_targets",
+      "value": "ENSG00000010671",
+      "title": "Open Targets Platform BTK 타깃 레코드, 릴리스 26.12 (연관 질환, 약물, 마우스 표현형, tractability)",
+      "url": "https://platform.opentargets.org/target/ENSG00000010671"
+    },
+    {
+      "id": "S2",
+      "accessed": "2026-12-24",
+      "type": "other",
+      "value": "UniProt Q06187",
+      "title": "UniProt Q06187(BTK_HUMAN): HGNC:1133 상호참조, 도메인 위치, 조직 특이성, 질환 항목(XLA, IGHD3)",
+      "url": "https://rest.uniprot.org/uniprotkb/Q06187"
+    },
+    {
+      "id": "S3",
+      "accessed": "2026-12-24",
+      "type": "signor",
+      "value": "Q06187",
+      "title": "SIGNOR getData BTK(Q06187, 사람) 조회, 49행 반환",
+      "url": "https://signor.uniroma2.it/"
+    },
+    {
+      "id": "S4",
+      "accessed": "2026-12-24",
+      "type": "reactome",
+      "value": "R-HSA-983695",
+      "title": "Reactome UniProt Q06187 경로 매핑 14건(R-HSA-983695, R-HSA-8964315, R-HSA-2871809 등), 데이터베이스 버전 99",
+      "url": "https://reactome.org/content/detail/R-HSA-983695"
+    },
+    {
+      "id": "S5",
+      "accessed": "2026-12-24",
+      "type": "wikipathways",
+      "value": "WP23",
+      "title": "WikiPathways WP23 B cell receptor signaling, 개정 WP23_r137492, BTK 노드(Entrez 695) 확인",
+      "url": "https://www.wikipathways.org/pathways/WP23.html"
+    },
+    {
+      "id": "S6",
+      "accessed": "2026-12-24",
+      "type": "fda_label",
+      "value": "IMBRUVICA (NDA205552)",
+      "title": "IMBRUVICA 라벨(openFDA effective_time 2025-10-21). Drugs@FDA 최초 승인 제출 2013-11-13",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ibrutinib%22"
+    },
+    {
+      "id": "S7",
+      "accessed": "2026-12-24",
+      "type": "fda_label",
+      "value": "CALQUENCE (NDA210259)",
+      "title": "CALQUENCE 라벨(openFDA effective_time 2026-02-19). Drugs@FDA 최초 승인 2017-10-31",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22acalabrutinib%22"
+    },
+    {
+      "id": "S8",
+      "accessed": "2026-12-24",
+      "type": "fda_label",
+      "value": "BRUKINSA (NDA213217)",
+      "title": "BRUKINSA 라벨(openFDA effective_time 2026-09-04). Drugs@FDA 최초 승인 2019-11-14",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22zanubrutinib%22"
+    },
+    {
+      "id": "S9",
+      "accessed": "2026-12-24",
+      "type": "fda_label",
+      "value": "JAYPIRCA (NDA216059)",
+      "title": "JAYPIRCA 라벨(openFDA effective_time 2026-10-02). Drugs@FDA 최초 승인 2023-01-27",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22pirtobrutinib%22"
+    },
+    {
+      "id": "S10",
+      "accessed": "2026-12-24",
+      "type": "fda_label",
+      "value": "RHAPSIDO (NDA218436)",
+      "title": "RHAPSIDO 라벨(openFDA effective_time 2026-11-16). Drugs@FDA 최초 승인 2025-09-30",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22remibrutinib%22"
+    },
+    {
+      "id": "S11",
+      "accessed": "2026-12-24",
+      "type": "fda_label",
+      "value": "WAYRILZ (NDA219685)",
+      "title": "WAYRILZ 라벨(openFDA effective_time 2025-08-26). Drugs@FDA 최초 승인 2025-08-29. LUNA-3 임상 연구 절 포함",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22rilzabrutinib%22"
+    },
+    {
+      "id": "S12",
+      "accessed": "2026-12-24",
+      "type": "ema",
+      "value": "Cenrifki (tolebrutinib)",
+      "title": "EMA EPAR Cenrifki: nrSPMS, 허가 2026-06-19, CHMP 의견 2026-04-23, 간손상 경고, 추가 모니터링",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
+    },
+    {
+      "id": "S13",
+      "accessed": "2026-12-24",
+      "type": "ema",
+      "value": "Wayrilz (rilzabrutinib)",
+      "title": "EMA EPAR Wayrilz: 성인 ITP, 허가 2025-12-22, 희귀의약품 지정 2020-06-04",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wayrilz"
+    },
+    {
+      "id": "S14",
+      "accessed": "2026-12-24",
+      "type": "ema",
+      "value": "Rhapsido (remibrutinib)",
+      "title": "EMA EPAR Rhapsido: 성인 CSU, 허가 2026-04-23, CHMP 의견 2026-02-26",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rhapsido"
+    },
+    {
+      "id": "S15",
+      "accessed": "2026-12-24",
+      "type": "ema",
+      "value": "Jaypirca (pirtobrutinib)",
+      "title": "EMA EPAR Jaypirca: R/R MCL, R/R CLL(BTK 억제제 치료력), 조건부 허가 2023-10-30",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jaypirca"
+    },
+    {
+      "id": "S16",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Roche 2026-09-30",
+      "title": "Roche 보도자료 2026-09-30: fenebrutinib NDA 우선심사 수락(RMS, PPMS)",
+      "url": "https://www.roche.com/media/releases/med-cor-2026-09-30"
+    },
+    {
+      "id": "S17",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Roche 2026-04-21",
+      "title": "Roche 보도자료 2026-04-21: FENhance 1과 2 결과, 간효소와 사망 불균형",
+      "url": "https://www.roche.com/media/releases/med-cor-2026-04-21c"
+    },
+    {
+      "id": "S18",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Nurix 8-K Ex.99.1 2026-06",
+      "title": "Nurix Therapeutics 8-K 보도자료(SEC Ex.99.1): Roche와 bexobrutideg 협력",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001549595/000154959526000030/ex991_nurixpressrelease202.htm"
+    },
+    {
+      "id": "S19",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Roche 2026-06-08",
+      "title": "Roche 보도자료 2026-06-08: Nurix 협력 조건",
+      "url": "https://www.roche.com/media/releases/med-cor-2026-06-08"
+    },
+    {
+      "id": "S20",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Travere 8-K 2026-06-02",
+      "title": "Travere Therapeutics Form 8-K(SEC): Everest와 civorebrutinib 라이선스 계약(2026-06-01 체결)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001438533/000119312526252474/d107618d8k.htm"
+    },
+    {
+      "id": "S21",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "BusinessWire 20260602830373",
+      "title": "Travere와 Everest 보도자료(BusinessWire 2026-06-02): civorebrutinib 1/2상 PMN, 조건",
+      "url": "https://www.businesswire.com/news/home/20260602830373/en"
+    },
+    {
+      "id": "S22",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Zenas 8-K Ex.99.1 2025-10-08",
+      "title": "Zenas BioPharma 8-K 보도자료(SEC Ex.99.1): InnoCare 3개 자산 라이선스",
+      "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465925097663/tm2528075d1_ex99-1.htm"
+    },
+    {
+      "id": "S23",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Sanofi 2025-12-24",
+      "title": "Sanofi 보도자료 2025-12-24: tolebrutinib nrSPMS FDA 완전 응답 서한(CRL)",
+      "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-12-24-06-00-00-3210238"
+    },
+    {
+      "id": "S24",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Sanofi 2025-12-15",
+      "title": "Sanofi 보도자료 2025-12-15: FDA 심사 목표일 연장, 확대 접근 프로토콜 제출",
+      "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-12-15-06-00-00-3205091"
+    },
+    {
+      "id": "S25",
+      "accessed": "2026-12-24",
+      "type": "company_release",
+      "value": "Merck KGaA 2023-12-05",
+      "title": "Merck KGaA 보도자료 2023-12-05: evolutionRMS 1과 2 1차 평가변수 미충족",
+      "url": "https://www.businesswire.com/news/home/20231205685930/en/"
+    },
+    {
+      "id": "S26",
+      "accessed": "2026-12-24",
+      "type": "press",
+      "value": "OncLive 2023-04-07",
+      "title": "OncLive 2023-04-07: AbbVie, 이브루티닙 MCL과 MZL 가속승인 적응증 자진 철회 의사 발표(SHINE, SELENE 확증 결과)",
+      "url": "https://onclive.com/view/abbvie-withdraws-ibrutinib-mcl-and-mzl-indications-in-the-united-states"
+    },
+    {
+      "id": "S27",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "24869598",
+      "title": "Resistance mechanisms for the Bruton's tyrosine kinase inhibitor ibrutinib. N Engl J Med 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24869598/"
+    },
+    {
+      "id": "S28",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "36511784",
+      "title": "Zanubrutinib or Ibrutinib in Relapsed or Refractory Chronic Lymphocytic Leukemia. N Engl J Med 2023 (ALPINE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36511784/"
+    },
+    {
+      "id": "S29",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "34310172",
+      "title": "Acalabrutinib Versus Ibrutinib in Previously Treated CLL: Results of the First Randomized Phase III Trial. J Clin Oncol 2021 (ELEVATE-RR)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34310172/"
+    },
+    {
+      "id": "S30",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "40198878",
+      "title": "Acalabrutinib-obinutuzumab improves survival vs chemoimmunotherapy in treatment-naive CLL in the 6-year follow-up of ELEVATE-TN. Blood 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40198878/"
+    },
+    {
+      "id": "S31",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "35810754",
+      "title": "Zanubrutinib versus bendamustine and rituximab in untreated CLL and SLL (SEQUOIA). Lancet Oncol 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35810754/"
+    },
+    {
+      "id": "S32",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "26639149",
+      "title": "Ibrutinib as Initial Therapy for Patients with Chronic Lymphocytic Leukemia. N Engl J Med 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26639149/"
+    },
+    {
+      "id": "S33",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "37407001",
+      "title": "Pirtobrutinib after a Covalent BTK Inhibitor in Chronic Lymphocytic Leukemia. N Engl J Med 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37407001/"
+    },
+    {
+      "id": "S34",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "40479620",
+      "title": "Phase III Trial of Pirtobrutinib Versus Idelalisib/Rituximab or Bendamustine/Rituximab in cBTKi-Pretreated CLL/SLL (BRUIN CLL-321). J Clin Oncol 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40479620/"
+    },
+    {
+      "id": "S35",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "41353787",
+      "title": "Pirtobrutinib Versus Ibrutinib in Treatment-Naive and Relapsed/Refractory CLL/SLL. J Clin Oncol 2026 (BRUIN CLL-314)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41353787/"
+    },
+    {
+      "id": "S36",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "41055698",
+      "title": "Genomic determinants of response and resistance to pirtobrutinib in relapsed/refractory CLL. Blood 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41055698/"
+    },
+    {
+      "id": "S37",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "36287227",
+      "title": "Pirtobrutinib targets BTK C481S in ibrutinib-resistant CLL but second-site BTK mutations lead to resistance. Blood Adv 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36287227/"
+    },
+    {
+      "id": "S38",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "35901282",
+      "title": "Enrichment of BTK Leu528Trp mutations in patients with CLL on zanubrutinib: potential for pirtobrutinib cross-resistance. Blood Adv 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35901282/"
+    },
+    {
+      "id": "S39",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "42484277",
+      "title": "Molecular and Structural Basis of Pan-Resistance to BTK Degraders and Inhibitors. Cancer Discov 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42484277/"
+    },
+    {
+      "id": "S40",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "43192596",
+      "title": "Tacabrutideg, a novel BTK degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results. Lancet 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192596/"
+    },
+    {
+      "id": "S41",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "42860822",
+      "title": "Emerging drug profile: bexobrutideg. Leuk Lymphoma 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42860822/"
+    },
+    {
+      "id": "S42",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "40043237",
+      "title": "Remibrutinib in Chronic Spontaneous Urticaria. N Engl J Med 2025 (REMIX-1, REMIX-2)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40043237/"
+    },
+    {
+      "id": "S43",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "42915009",
+      "title": "Remibrutinib versus teriflunomide in relapsing multiple sclerosis (REMODEL-1 and REMODEL-2). Lancet 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42915009/"
+    },
+    {
+      "id": "S44",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "40202696",
+      "title": "Tolebrutinib in Nonrelapsing Secondary Progressive Multiple Sclerosis. N Engl J Med 2025 (HERCULES)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40202696/"
+    },
+    {
+      "id": "S45",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "40202623",
+      "title": "Tolebrutinib versus Teriflunomide in Relapsing Multiple Sclerosis. N Engl J Med 2025 (GEMINI 1, 2)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40202623/"
+    },
+    {
+      "id": "S46",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "40683275",
+      "title": "Safety and efficacy of fenebrutinib in relapsing multiple sclerosis (FENopta). Lancet Neurol 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40683275/"
+    },
+    {
+      "id": "S47",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "42546561",
+      "title": "Tolebrutinib liver safety: A detailed overview. Mult Scler Relat Disord 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42546561/"
+    },
+    {
+      "id": "S48",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "42753771",
+      "title": "Rilzabrutinib in previously treated ITP (LUNA3): open-label period of a phase 3 trial. Lancet Haematol 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42753771/"
+    },
+    {
+      "id": "S49",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "42568037",
+      "title": "Bruton's tyrosine kinase inhibitors and cardiovascular risk: a meta-analysis. Eur Heart J 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42568037/"
+    },
+    {
+      "id": "S50",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "20615965",
+      "title": "The Bruton tyrosine kinase inhibitor PCI-32765 blocks B-cell activation and is efficacious in models of autoimmune disease and B-cell malignancy. PNAS 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20615965/"
+    },
+    {
+      "id": "S51",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "22442491",
+      "title": "Deficient expression of a B cell cytoplasmic tyrosine kinase in human X-linked agammaglobulinemia. J Immunol 2012 (1993 Cell 재수록)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22442491/"
+    },
+    {
+      "id": "S52",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "25972157",
+      "title": "Hypermorphic mutation of phospholipase C, gamma2 acquired in ibrutinib-resistant CLL confers BTK independency upon BCR activation. Blood 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25972157/"
+    },
+    {
+      "id": "S53",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "42879080",
+      "title": "Rocbrutinib: First Approval. Drugs 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42879080/"
+    },
+    {
+      "id": "S54",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "41284222",
+      "title": "Tolebrutinib: First Approval. Drugs 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41284222/"
+    },
+    {
+      "id": "S55",
+      "accessed": "2026-12-24",
+      "type": "pmid",
+      "value": "33704654",
+      "title": "Orelabrutinib: First Approval. Drugs 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33704654/"
+    },
+    {
+      "id": "S56",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT05254743",
+      "title": "BRUIN CLL-314: pirtobrutinib versus ibrutinib, CLL/SLL, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT05254743"
+    },
+    {
+      "id": "S57",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT04662255",
+      "title": "BRUIN MCL-321: pirtobrutinib versus 승인 BTK 억제제, MCL, 3상",
+      "url": "https://clinicaltrials.gov/study/NCT04662255"
+    },
+    {
+      "id": "S58",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06136559",
+      "title": "nemtabrutinib versus ibrutinib 또는 acalabrutinib, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT06136559"
+    },
+    {
+      "id": "S59",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT05947851",
+      "title": "nemtabrutinib+venetoclax versus VR, 2차 이상 CLL, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT05947851"
+    },
+    {
+      "id": "S60",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT05624554",
+      "title": "nemtabrutinib versus 화학면역요법, 미치료 CLL, 3상",
+      "url": "https://clinicaltrials.gov/study/NCT05624554"
+    },
+    {
+      "id": "S61",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06973187",
+      "title": "tacabrutideg(BGB-16673) versus pirtobrutinib, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT06973187"
+    },
+    {
+      "id": "S62",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06846671",
+      "title": "tacabrutideg versus 연구자 선택, CLL, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT06846671"
+    },
+    {
+      "id": "S63",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06970743",
+      "title": "BGB-16673 versus 연구자 선택, R/R CLL, 3상",
+      "url": "https://clinicaltrials.gov/study/NCT06970743"
+    },
+    {
+      "id": "S64",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07997977",
+      "title": "tacabrutideg+sonrotoclax versus 연구자 선택, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07997977"
+    },
+    {
+      "id": "S65",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07516093",
+      "title": "bexobrutideg(NX-5948) versus pirtobrutinib, R/R CLL, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07516093"
+    },
+    {
+      "id": "S66",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT05131022",
+      "title": "NX-5948 1상 용량 증량과 확장, B세포 악성종양",
+      "url": "https://clinicaltrials.gov/study/NCT05131022"
+    },
+    {
+      "id": "S67",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07221500",
+      "title": "NX-5948 2상 단일군, BTK 억제제와 BCL2 억제제 치료 후 CLL/SLL",
+      "url": "https://clinicaltrials.gov/study/NCT07221500"
+    },
+    {
+      "id": "S68",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07342478",
+      "title": "ROCKET-CLL: rocbrutinib versus pirtobrutinib, cBTKi 치료 후 CLL/SLL, 3상",
+      "url": "https://clinicaltrials.gov/study/NCT07342478"
+    },
+    {
+      "id": "S69",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07377578",
+      "title": "rocbrutinib versus 연구자 선택 BTK 억제제, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07377578"
+    },
+    {
+      "id": "S70",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06363994",
+      "title": "orelabrutinib+BR versus BR, 미치료 MCL, 3상",
+      "url": "https://clinicaltrials.gov/study/NCT06363994"
+    },
+    {
+      "id": "S71",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06868212",
+      "title": "remibrutinib versus dupilumab 조기 시점, CSU, 3상",
+      "url": "https://clinicaltrials.gov/study/NCT06868212"
+    },
+    {
+      "id": "S72",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06799000",
+      "title": "remibrutinib 화농성 한선염 3상(2개 용량, 68주)",
+      "url": "https://clinicaltrials.gov/study/NCT06799000"
+    },
+    {
+      "id": "S73",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07768371",
+      "title": "remibrutinib IgE 매개 식품 알레르기 52주 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07768371"
+    },
+    {
+      "id": "S74",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07225504",
+      "title": "remibrutinib SPMS 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07225504"
+    },
+    {
+      "id": "S75",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07007962",
+      "title": "LUNA 4: rilzabrutinib ITP 조기 치료, 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07007962"
+    },
+    {
+      "id": "S76",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07086976",
+      "title": "rilzabrutinib 온난자가면역용혈빈혈(wAIHA) 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07086976"
+    },
+    {
+      "id": "S77",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07190196",
+      "title": "rilzabrutinib IgG4 관련 질환 52주 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07190196"
+    },
+    {
+      "id": "S78",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06975865",
+      "title": "rilzabrutinib 겸상적혈구병 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT06975865"
+    },
+    {
+      "id": "S79",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT03762265",
+      "title": "PRN1008(rilzabrutinib) 천포창 3상, 종료됨(TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT03762265"
+    },
+    {
+      "id": "S80",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT04458051",
+      "title": "PERSEUS: tolebrutinib PPMS, 3상, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT04458051"
+    },
+    {
+      "id": "S81",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT05132569",
+      "title": "tolebrutinib 전신 중증근무력증 3상, 종료됨(TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT05132569"
+    },
+    {
+      "id": "S82",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT04544449",
+      "title": "FENtrepid: fenebrutinib versus ocrelizumab, PPMS, 3상",
+      "url": "https://clinicaltrials.gov/study/NCT04544449"
+    },
+    {
+      "id": "S83",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07299019",
+      "title": "orelabrutinib SPMS 3상(Zenas), 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07299019"
+    },
+    {
+      "id": "S84",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07067463",
+      "title": "orelabrutinib PPMS 3상(Zenas), 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07067463"
+    },
+    {
+      "id": "S85",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT06004856",
+      "title": "orelabrutinib 만성 원발 ITP 3상(InnoCare), 상태 UNKNOWN",
+      "url": "https://clinicaltrials.gov/study/NCT06004856"
+    },
+    {
+      "id": "S86",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT04338022",
+      "title": "evolutionRMS 1: evobrutinib RMS 3상, 종료됨(TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT04338022"
+    },
+    {
+      "id": "S87",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT04338061",
+      "title": "evolutionRMS 2: evobrutinib RMS 3상, 종료됨(TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT04338061"
+    },
+    {
+      "id": "S88",
+      "accessed": "2026-12-24",
+      "type": "nct",
+      "value": "NCT07614477",
+      "title": "EVER001(civorebrutinib) 단백뇨 사구체질환 1b/2상 하위연구 3: MCD, IgAN, FSGS, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07614477"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "name": "야생형 BTK(C481 보존)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "BTK 유전자에 약물 결합 부위 변이가 없는 상태다. 공유결합 억제제의 승인 적응증, 면역질환 적응증, 대부분의 비공유결합 억제제와 분해제 임상은 이 상태를 기본으로 한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S27"
+        ]
+      },
+      "biomarker": "별도 변이 선별 없음(라벨은 BTK 변이 검사를 요구하지 않음)",
+      "modalities": [
+        "공유결합 억제제",
+        "비공유결합 억제제",
+        "분해제",
+        "가역 공유결합 억제제"
+      ],
+      "source_ids": [
+        "S2",
+        "S6",
+        "S9"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "C481 변이(C481S가 대부분, C481R, C481F, C481Y)",
+      "category": "변이",
+      "description": {
+        "text": "키나아제 도메인의 C481 시스테인이 치환되면 이브루티닙은 비가역 결합을 하지 못하고 가역적으로만 억제한다. 공유결합 BTK 억제제 획득 내성의 대표 기전이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27",
+          "S36"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "이브루티닙 재발 환자 중 BTK C481S 보유",
+          "value": "5",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "명",
+          "population": "이브루티닙 획득 내성 재발 CLL 환자 6명의 엑솜 시퀀싱",
+          "note": "표본이 6명이라 빈도 추정에는 쓸 수 없고 기전의 존재 증명으로만 해석한다.",
+          "numerator": "5",
+          "denominator": "6",
+          "effect_measure": "count",
+          "source_ids": [
+            "S27"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "pirtobrutinib 투여 전 BTK 변이 보유자 중 C481S 비율",
+          "value": "85",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "%",
+          "population": "BRUIN 1/2상, cBTKi 치료 후 R/R CLL의 기준선 BTK 변이 보유자",
+          "trial_id": "NCT03740529",
+          "note": "같은 논문에서 C481R 10%, C481F 6%, C481Y 4%(중복 보유 가능). 기준선 BTK 변이는 전체 환자의 43%.",
+          "effect_measure": "proportion",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker": "BTK 키나아제 도메인 시퀀싱(NGS 등). 라벨 기준 적응증은 변이 검사가 아니라 공유결합 BTK 억제제 치료력으로 정의된다.",
+      "modalities": [
+        "비공유결합 억제제",
+        "분해제",
+        "가역 공유결합 억제제"
+      ],
+      "source_ids": [
+        "S27",
+        "S36",
+        "S33"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "비C481 BTK 변이(게이트키퍼 T474I 등, kinase-impaired L528W, V416L)",
+      "category": "변이",
+      "description": {
+        "text": "pirtobrutinib 같은 비공유결합 억제제 치료 후 진행 시 획득된 BTK 변이로 게이트키퍼 T474 계열과 L528W가 대표적이다. L528W는 zanubrutinib 치료 환자에서도 농축되어 pirtobrutinib 교차내성 가능성이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S36",
+          "S38",
+          "S37"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "pirtobrutinib 진행 시점에 획득 BTK 변이를 가진 환자 비율",
+          "value": "44",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "%",
+          "population": "BRUIN 1/2상 진행 환자 88명 중 획득 BTK 변이 보유",
+          "trial_id": "NCT03740529",
+          "note": "진행 환자 88명 중 68%가 1개 이상의 변이를 획득했고 그중 BTK 변이가 44%. 게이트키퍼 T474I/F/S/Y/L 26%, L528W 16%, V416L 2%의 분모는 초록 표기상 불명확하다.",
+          "effect_measure": "proportion",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "biomarker": "BTK 키나아제 도메인 시퀀싱(고감도 검출법에서 일부 변이가 기준선에 저빈도로 존재)",
+      "modalities": [
+        "분해제",
+        "차세대 비공유결합 억제제(rocbrutinib 등)"
+      ],
+      "source_ids": [
+        "S36",
+        "S38"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "A428D(억제제와 분해제 범내성 변이)",
+      "category": "변이",
+      "description": {
+        "text": "BTK 분해제 임상(zelebrudomide, bexobrutideg 1상) 재발 CLL 검체에서 기존 A428D 변이 클론이 팽창했다. A428D는 ATP의 아데닌 고리와 억제제와 분해제의 아데닌 모방 부위에 입체 충돌을 일으켜 억제제와 분해제에 모두 내성을 준다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      "biomarker": "BTK A428D 시퀀싱(연구 단계)",
+      "modalities": [
+        "분해제",
+        "venetoclax 병용"
+      ],
+      "source_ids": [
+        "S39",
+        "S36"
+      ],
+      "note": "빈도는 이번 조회에서 미확인이다. pirtobrutinib 진행 환자에서 A428D가 1%로 보고되었다(획득 변이 분모 불명확)."
+    },
+    {
+      "id": "V5",
+      "name": "생식세포 기능 상실 변이(X연관 무감마글로불린혈증, XLA)",
+      "category": "결실",
+      "description": {
+        "text": "BTK의 생식세포 기능 상실 변이는 X연관 무감마글로불린혈증을 일으킨다. 환자는 골수에 pre-B 세포가 정상으로 있으나 순환 성숙 B 림프구가 거의 없고 모든 면역글로불린 종류가 결핍된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S1",
+          "S51"
+        ]
+      },
+      "biomarker": "BTK 유전자 검사(진단용)",
+      "source_ids": [
+        "S2",
+        "S1",
+        "S51"
+      ],
+      "note": "치료 대상이 아니라 인간 유전학 근거와 on-target 약리 효과를 가늠하는 변이 단위다."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "BTK는 혈액암의 공유결합과 비공유결합 억제제, 그리고 만성 두드러기와 면역혈소판감소증에서 무작위 3상과 승인으로 검증이 끝난 표적이지만 계열 안의 경쟁이 매우 치열하고 안전성(심방세동, 출혈, 간독성)이 계열 이슈로 남아 있으며, 남은 공백은 C481 이후 비C481 변이와 범내성(A428D), 분해제의 3상 입증, 다발경화증과 면역성 신장질환 같은 면역질환 확장이다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S28",
+        "S42",
+        "S11",
+        "S36",
+        "S39"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다. 혈액암과 면역질환, 모달리티별 성숙도가 달라 한 줄로 합치는 것이 적절한지 상위 모델 검토가 필요하다."
+    },
+    "key_risks": [
+      {
+        "text": "계열 안전성: 승인된 공유결합 억제제 라벨에 출혈, 심방세동 등 부정맥이 경고로 있다. 이브루티닙 라벨 기준 주요 출혈 4.2%, 3등급 이상 심방세동과 조동 3.7%이며, 제3상 17건 메타분석에서 허혈성 주요 심혈관 사건 위험비 1.66(95% CI 1.09-2.53).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S49"
+        ]
+      },
+      {
+        "text": "간독성: tolebrutinib 3상 노출자 2958명 중 4.7%가 ALT 3배 초과, Hy 법칙 6건(0.20%)이며 1명은 간이식 후 사망했다. 미국 FDA는 2025-12-24 완전 응답 서한(CRL)을 보냈다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S47",
+          "S23"
+        ]
+      },
+      {
+        "text": "획득 내성: 공유결합 억제제는 C481S, 비공유결합 억제제는 T474와 L528W, 분해제는 A428D 범내성으로 내성 경로가 차례로 열렸다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27",
+          "S36",
+          "S39"
+        ]
+      },
+      {
+        "text": "다발경화증에서는 결과가 엇갈렸다. tolebrutinib GEMINI와 evobrutinib evolutionRMS는 대조약 대비 연간 재발률 우월성을 보이지 못했고 PERSEUS는 실패했다. 반면 remibrutinib REMODEL과 fenebrutinib FENhance는 teriflunomide 대비 충족했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S45",
+          "S25",
+          "S43",
+          "S17"
+        ]
+      },
+      {
+        "text": "fenebrutinib FENhance 1과 2에서 사망이 fenebrutinib군 7명(0.9%) 대 teriflunomide군 1명(0.1%)으로 불균형이 보고되었고 각 시험에 Hy 법칙 사례가 1건씩 있었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17"
+        ],
+        "note": "회사 보도자료이며 WebFetch 요약을 거친 수치다. 원문 대조 필요."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "fenebrutinib FDA 심사 결정(RMS와 PPMS, 우선심사)",
+        "expected_date": "미확인(PDUFA 날짜 미공개)",
+        "basis": "Roche 보도자료 2026-09-30에 NDA 수락과 우선심사 기재, 목표일은 기재되지 않음",
+        "certainty": "unverified",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "event": "remibrutinib 대 dupilumab 조기 시점 CSU 3상(NCT06868212) 1차 완료",
+        "expected_date": "2027-02-22",
+        "basis": "ClinicalTrials.gov 등록 정보, 상태 active not recruiting",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S71"
+        ]
+      },
+      {
+        "event": "nemtabrutinib 대 화학면역요법 3상(NCT05624554, 미치료 CLL) 1차 완료",
+        "expected_date": "2027-05-19",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S60"
+        ]
+      },
+      {
+        "event": "BRUIN CLL-314(pirtobrutinib 대 ibrutinib) 1차 완료",
+        "expected_date": "2027-10",
+        "basis": "ClinicalTrials.gov 등록 정보. 1차 ORR 비열등성은 이미 보고되었고(JCO 2026) 이는 PFS 등 후속 평가",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56"
+        ]
+      },
+      {
+        "event": "tacabrutideg 3상 첫 결과(NCT06973187, pirtobrutinib 대조)",
+        "expected_date": "2028-04-17(1차 완료 예정일)",
+        "basis": "ClinicalTrials.gov 등록 정보. 이 날짜는 완료 예정일이며 결과 공개일이 아니다",
+        "certainty": "estimate",
+        "source_ids": [
+          "S61"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "혈액암에서 야생형 BTK를 조절하는 약물이 무작위 3상 1차 평가변수를 충족하고 FDA 승인을 받았다. ALPINE은 zanubrutinib이 ibrutinib보다 무진행생존이 길었고(위험비 0.65, 95% CI 0.49-0.86), ELEVATE-RR은 acalabrutinib의 비열등성을 확인했으며, BRUIN CLL-321은 pirtobrutinib이 대조군보다 길었다(위험비 0.54).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28",
+              "S29",
+              "S34",
+              "S8",
+              "S7"
+            ]
+          },
+          {
+            "text": "면역질환에서도 승인이 있다. REMIX-1과 REMIX-2 위약 대조 3상에서 remibrutinib이 12주 UAS7 감소폭을 개선했고(-20.0 대 -13.8, -19.4 대 -11.7), LUNA-3에서 rilzabrutinib의 지속 혈소판 반응이 23.3% 대 0%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S42",
+              "S11",
+              "S10"
+            ]
+          },
+          {
+            "text": "다발경화증에서는 remibrutinib REMODEL-1과 2가 teriflunomide 대비 연간 재발률을 낮췄고(위험비 0.648, 0.688), tolebrutinib HERCULES는 nrSPMS 장애 진행을 줄였다(위험비 0.69).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43",
+              "S44"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "tolebrutinib GEMINI 1과 2는 연간 재발률에서 teriflunomide와 차이가 없었고(비 1.06, 1.00), evobrutinib evolutionRMS 1과 2는 1차 평가변수를 충족하지 못했으며, tolebrutinib PERSEUS(PPMS)는 유의한 이익이 없었다. 다발경화증 가설은 약물과 병형에 따라 갈린다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S45",
+              "S25",
+              "S47"
+            ]
+          },
+          {
+            "text": "분해제는 1상 단일군 자료만 있다(tacabrutideg 반응률 CLL/SLL 85%). 비C481 변이(V3)와 A428D(V4)에는 무작위 자료가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40",
+              "S39"
+            ]
+          }
+        ],
+        "note": "진도가 가장 앞선 모달리티(공유결합 억제제, 혈액암, 야생형 V1) 기준으로 상으로 제안한다. 인간 유전학 기둥은 상향 보정에 쓰지 않았다. 대표 범위를 낮은 쪽(분해제 하, V3 하)으로 잡을지는 상위 모델 검토가 필요하다. ibrutinib의 MCL과 MZL 가속승인은 확증 3상 결과가 지지하지 못해 철회되었다는 점도 승인 근거 해석에서 고려했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "공유결합 억제제, 혈액암(야생형 BTK)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "ALPINE, ELEVATE-RR, ELEVATE-TN, SEQUOIA, RESONATE-2 등 무작위 3상과 FDA 승인.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S28",
+                  "S29",
+                  "S30",
+                  "S31",
+                  "S32"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "C481 변이 이후 pirtobrutinib",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "BRUIN CLL-321은 cBTKi 치료 후 환자에서 대조군 대비 PFS를 개선했으나 C481 변이 하위집단 결과는 이번 조회에서 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S34",
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "판단이 갈려 낮은 쪽으로 적었다."
+          },
+          {
+            "scope_type": "variant",
+            "scope": "비C481 변이와 A428D",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 자료가 없고 획득 내성으로만 보고되었다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S36",
+                  "S39"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "분해제(tacabrutideg, bexobrutideg)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상 또는 1/2상 단일군. 3상(NCT06973187, NCT07516093)은 진행 중이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S40",
+                  "S61",
+                  "S65"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 자발성 두드러기와 면역혈소판감소증",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "REMIX-1과 2, LUNA-3 위약 대조 3상 충족과 FDA, EU 승인.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S42",
+                  "S11",
+                  "S10",
+                  "S13",
+                  "S14"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "다발경화증",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "REMODEL과 HERCULES는 충족, GEMINI와 evolutionRMS는 미충족, PERSEUS 실패. 재현과 승인(미국 CRL)은 갈린다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S43",
+                  "S44",
+                  "S45",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "판단이 갈려 낮은 쪽으로 적었다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "면역성 신장질환(civorebrutinib)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1/2상 단계이며 회사 발표는 수치 없이 정성적이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S21",
+                  "S88"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "공유결합 억제제, 혈액암(야생형 BTK)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "비C481 변이와 A428D"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "승인 약물이 여러 개다. FDA 승인은 ibrutinib(2013), acalabrutinib(2017), zanubrutinib(2019), pirtobrutinib(2023), rilzabrutinib(2025), remibrutinib(2025)이고, 중국에서는 orelabrutinib(2020)과 rocbrutinib(2026), EU와 UAE에서는 tolebrutinib이 승인되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7",
+              "S8",
+              "S9",
+              "S11",
+              "S10",
+              "S55",
+              "S53",
+              "S12",
+              "S54"
+            ]
+          },
+          {
+            "text": "3상 경쟁이 다수다. 혈액암에서 nemtabrutinib 3건, tacabrutideg 4건, bexobrutideg 1건, rocbrutinib 2건, orelabrutinib 병용 등이 진행 중이다. 다발경화증에서는 fenebrutinib NDA 우선심사, remibrutinib SPMS 3상, orelabrutinib PPMS와 SPMS 3상이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S59",
+              "S61",
+              "S65",
+              "S68",
+              "S83",
+              "S16"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "면역질환 적응증별로는 BTK 승인 약물이 각 1개에 그친다. 만성 자발성 두드러기는 remibrutinib만, ITP는 rilzabrutinib만 승인되었고 미국 다발경화증 승인은 아직 없다. 3상 경쟁이 적은 적응증은 아래 by_scope에 중 이하로 적었다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S10",
+              "S11",
+              "S23"
+            ]
+          }
+        ],
+        "note": "집계 기준일 2026-12-24, ClinicalTrials.gov 약물명 검색(pirtobrutinib, nemtabrutinib, BGB-16673, NX-5948, orelabrutinib, remibrutinib, rilzabrutinib, tolebrutinib, fenebrutinib, evobrutinib). 연구자 주도 임상은 제외하고 약물 단위로 센다. 같은 BTK 약물의 적응증 확장은 경쟁 프로그램으로 중복 집계하지 않았다. 보조 지표: 대형 제약사(AbbVie, AstraZeneca, BeOne, Lilly, Novartis, Sanofi, Roche, Merck 보유), 동반진단 요구 없음.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "공유결합 억제제, 혈액암",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 4개(ibrutinib, acalabrutinib, zanubrutinib, orelabrutinib 중국)와 3상 다수.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S7",
+                  "S8"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비공유결합 억제제, 혈액암",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "pirtobrutinib 승인(미국, EU)과 nemtabrutinib 3상 3건, rocbrutinib 3상 2건.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9",
+                  "S15",
+                  "S58",
+                  "S69"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "분해제",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 없고 3상이 tacabrutideg 4건과 bexobrutideg 1건이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S61",
+                  "S62",
+                  "S65"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2",
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "다발경화증",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "EU와 UAE에서 tolebrutinib 승인, fenebrutinib과 remibrutinib과 orelabrutinib 3상.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S12",
+                  "S54",
+                  "S16",
+                  "S74",
+                  "S83"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 자발성 두드러기",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "remibrutinib만 승인. 경쟁 BTK 3상은 이번 조회에서 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S14"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "면역혈소판감소증",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "rilzabrutinib 승인과 orelabrutinib 중국 3상(상태 UNKNOWN).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S11",
+                  "S85"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "면역성 신장질환",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "civorebrutinib 1b/2상 1개.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S88"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "공유결합 억제제는 예측되는 독성이 라벨에 있다. ibrutinib 주요 출혈 4.2%(사망 0.4%), 3등급 이상 심방세동과 조동 3.7%. acalabrutinib 주요 출혈 4.7%, 심방세동 전체 7%. zanubrutinib 심방세동 4.4%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7",
+              "S8"
+            ]
+          },
+          {
+            "text": "선택성이 높은 약물은 심방세동이 적었다. ALPINE에서 zanubrutinib이 ibrutinib보다 심장 사건이 적었고, ELEVATE-RR에서 acalabrutinib의 심방세동은 9.4% 대 16.0%, BRUIN CLL-314에서 pirtobrutinib은 ibrutinib보다 심방세동과 고혈압이 적었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28",
+              "S29",
+              "S35"
+            ]
+          },
+          {
+            "text": "면역질환용 약물은 출혈이 점막 수준이다. remibrutinib 라벨에서 점막피부 출혈 9%, 심방세동 경고는 없고, REMODEL에서 이상반응으로 인한 중단 3.1%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S43"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "계열 간독성이 제기되었다. tolebrutinib은 ALT 3배 초과 4.7%, Hy 법칙 6건, 간이식 후 사망 1명이며 EU 라벨에 간손상 경고가 있다. 승인된 pirtobrutinib, rilzabrutinib, zanubrutinib 라벨에도 약물 유발 간손상 경고가 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S47",
+              "S12",
+              "S9",
+              "S11",
+              "S8"
+            ]
+          },
+          {
+            "text": "만성 투여하는 혈액암에서 이상반응 중단률이 높다. ELEVATE-RR에서 acalabrutinib 14.7%, ibrutinib 21.3%, BRUIN CLL-321에서 pirtobrutinib 17.2%로 판정 기준(중단율 10% 미만)을 넘는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29",
+              "S34"
+            ]
+          }
+        ],
+        "note": "진도가 가장 앞선 모달리티(공유결합 억제제) 기준으로 중을 제안하나 판단이 갈린다. 이상반응 중단율이 10%를 넘고 간독성이 계열 경고로 확산되어 하로 낮출 근거도 있다(상위 모델 검토 필요). 심방세동과 출혈의 on-target 대 off-target 귀속은 미해결이라 toxicity_items에서 unresolved로 두었다. 낮은 쪽은 by_scope에 적었다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "공유결합 억제제, 혈액암",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "심방세동, 출혈은 모니터링과 용량 조절로 관리되나 중단률이 높다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비공유결합 억제제, 혈액암(pirtobrutinib)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "라벨상 심방세동 3.1%(3-4등급 1.6%), 주요 출혈 3.1%.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "분해제(tacabrutideg)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상에서 3등급 이상 호중구감소 22%, 치료 관련 사망 4명(2%). 초기 자료라 불확실.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S40"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "면역질환, 선택성 높은 약물(remibrutinib, rilzabrutinib)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "출혈 점막 수준, rilzabrutinib 간효소 상승은 경도에서 중등도.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S11",
+                  "S48"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "다발경화증, CNS 투과형(tolebrutinib, fenebrutinib)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "tolebrutinib 간손상과 미국 CRL, fenebrutinib 사망 불균형과 Hy 법칙 사례.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S47",
+                  "S23",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "귀속(on-target 여부)이 미해결이다."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "혈액암의 미충족은 내성과 안전성이다. 비C481 변이와 A428D에는 승인 약물이 없고, 분해제도 A428D에는 내성이다. BTK 분해제와 venetoclax 병용이 A428D 클론 팽창을 완화했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36",
+              "S39"
+            ]
+          },
+          {
+            "text": "면역질환에서는 미진입 적응증이 남아 있다. 면역성 신장질환(civorebrutinib 1b/2상), 식품 알레르기, 화농성 한선염, wAIHA, IgG4 관련 질환, 겸상적혈구병이 3상 또는 1/2상 단계로 선점되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S88",
+              "S73",
+              "S72",
+              "S76",
+              "S77",
+              "S78"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "혈액암의 분해제와 차세대 비공유결합 억제제는 이미 3상에 들어와 있고(Roche가 bexobrutideg에 선급 7억 달러), 면역질환의 두 적응증(CSU, ITP)은 승인 약물이 선점했다. 후발 주자가 들어갈 공백은 좁은 편이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S18",
+              "S19",
+              "S10",
+              "S11"
+            ]
+          }
+        ],
+        "note": "진도가 가장 앞선 혈액암 기준으로 중을 제안한다. 미충족은 명확하나 경쟁자가 같은 축에 들어와 있다. 낮은 쪽 선택 사유는 아래 by_scope에 적었다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "혈액암(야생형과 C481 변이)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "선도 약물의 심방세동, 출혈, 내성이 미충족이나 비공유결합과 분해제가 선점.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S29",
+                  "S36",
+                  "S61"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "비C481 변이와 A428D",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물이 없으나 분해제도 A428D에 내성이라 진입 방식이 불명확.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S36",
+                  "S39"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3",
+              "V4"
+            ],
+            "note": "상으로 볼 여지가 있으나 판단이 갈려 낮은 쪽으로 적었다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "다발경화증",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "PPMS와 SPMS 진행형이 미충족이나 tolebrutinib, fenebrutinib, remibrutinib, orelabrutinib가 이미 3상.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S74",
+                  "S83",
+                  "S84",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 자발성 두드러기와 면역혈소판감소증",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "각각 remibrutinib, rilzabrutinib이 승인되어 선점.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S11"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "면역성 신장질환과 기타 신규 면역 적응증",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "미진입 적응증이 2개 이상이다(신장질환, 식품 알레르기, 화농성 한선염 등).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S88",
+                  "S73",
+                  "S72"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "BTK는 659개 아미노산의 TEC 계열 비수용체 티로신 키나아제로, N 말단부터 PH(3-133), SH3(214-274), SH2(281-377), 키나아제(402-655) 도메인을 가진다. 정지 상태에서는 주로 세포질에 있고 B세포 수용체(BCR) 신호 후 PH 도메인으로 세포막에 이동한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "공유결합 억제제의 결합 잔기는 키나아제 도메인의 C481이다. C481S 치환체는 이브루티닙에 가역적으로만 억제된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "text": "UniProt 조직 특이성은 B 림프구 우세 발현이다. 골수계 세포, 비만세포, 혈소판 발현은 UniProt 조직 특이성 항목에 기재되어 있지 않고 이번 조회에서 별도로 확인하지 못했다. 다발경화증 임상 논문은 tolebrutinib이 말초와 중추의 골수계 세포(미세아교세포 포함)와 B세포를 표적한다고 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S44"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "BTK는 B 림프구 발달, 분화, 신호에 필수인 비수용체 티로신 키나아제이며, BCR 활성화 후 PLCG2를 여러 부위에서 인산화해 칼슘 동원과 하류 신호를 켠다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "BTK 기능 상실은 사람에서 순환 성숙 B 림프구가 거의 없는 X연관 무감마글로불린혈증(XLA)을 일으키고, 마우스 Btk 결손과 xid 변이체는 B세포 분화 이상, IgM 감소, 비장 형성부전 표현형을 보인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S1",
+          "S51"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "B세포 악성종양은 BCR 신호에 의존하므로 BTK 억제로 신호가 차단된다. 약물 선택압에서는 BTK C481S와 BTK 하류 PLCG2의 기능 획득 변이(R665W, L845F)가 획득 내성을 만든다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27",
+          "S52"
+        ]
+      },
+      {
+        "text": "자가면역과 알레르기 질환에서는 BCR 외에 Fc 수용체(FCERI) 칼슘 동원과 FCGR3A 매개 식세포작용 경로에 BTK가 소속된다(Reactome).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "면역혈소판감소증은 BTK가 B세포 자가항체 생산과 대식세포 Fc 수용체 신호에 관여하는 다중 기전이 제안되며, 이는 이번 조회에서 1차 문헌으로 확인하지 못한 해석이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "rilzabrutinib 임상 논문의 기전 문장은 이번에 열람하지 않았다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "X연관 무감마글로불린혈증(XLA, Bruton형)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "BTK 생식세포 기능 상실 변이가 인과이며 Open Targets 유전적 연관 점수 0.95, UniProt에 다수 논문이 기재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "성장호르몬 결핍증 3형, 무감마글로불린혈증 동반(IGHD3)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "UniProt는 이 질환이 BTK 변이로 생길 수 있다고 기재하나 근거 논문이 1건(PMID 8013627)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "만성 림프구성 백혈병과 소림프구성 림프종(CLL/SLL)",
+        "stage": "승인",
+        "basis": {
+          "text": "ibrutinib, acalabrutinib, zanubrutinib, pirtobrutinib이 FDA 승인 적응증으로 갖고 있다. pirtobrutinib 라벨은 미치료 CLL(17p 결실 없음)과 공유결합 BTK 억제제 치료 후 CLL을 포함한다. pirtobrutinib EU 허가는 BTK 억제제 치료력이 있는 R/R CLL이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S15",
+            "S55"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "regions": [
+          "미국",
+          "EU(pirtobrutinib)",
+          "중국(orelabrutinib)"
+        ]
+      },
+      {
+        "name": "외투세포 림프종(MCL), 현재 승인 약물",
+        "stage": "승인",
+        "basis": {
+          "text": "acalabrutinib(BR 병용 미치료와 재발 불응), zanubrutinib(가속승인), pirtobrutinib(2차 이상 BTK 억제제 치료 후, 가속승인)이 FDA 라벨에 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S8",
+            "S9"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "외투세포 림프종과 변연부 림프종, ibrutinib의 가속승인",
+        "stage": "승인 철회",
+        "basis": {
+          "text": "AbbVie가 ibrutinib의 MCL과 MZL 가속승인 적응증을 자진 철회하겠다고 2023-04에 발표했다. 확증 3상 SHINE과 SELENE이 지지하지 못했고 현재 라벨에 이 적응증은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S6"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "발덴스트룀 마크로글로불린혈증, 변연부 림프종, 여포 림프종(zanubrutinib), cGVHD(ibrutinib)",
+        "stage": "승인",
+        "basis": {
+          "text": "zanubrutinib 라벨에 WM, MZL(가속승인), FL(obinutuzumab 병용, 가속승인)이 있고 ibrutinib 라벨에 WM과 만성 이식편대숙주병이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S6"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "만성 자발성 두드러기(CSU)와 증상성 피부묘기증",
+        "stage": "승인",
+        "basis": {
+          "text": "remibrutinib이 H1 항히스타민에도 증상이 남는 성인 CSU와 증상성 피부묘기증으로 FDA 승인(최초 2025-09-30)을 받았고 EU는 CSU로 2026-04-23 허가되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국",
+          "EU"
+        ]
+      },
+      {
+        "name": "면역혈소판감소증(ITP)",
+        "stage": "승인",
+        "basis": {
+          "text": "rilzabrutinib이 이전 치료에 불충분 반응한 지속성 또는 만성 ITP 성인에서 FDA 승인(2025-08-29), EU 허가(2025-12-22)를 받았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국",
+          "EU"
+        ]
+      },
+      {
+        "name": "비재발성 이차진행형 다발경화증(nrSPMS), tolebrutinib",
+        "stage": "승인",
+        "basis": {
+          "text": "EU는 2026-06-19에 허가했다. UAE는 2025-08-26에 첫 승인했다. 미국은 2025-12-24 완전 응답 서한을 받아 미승인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S54",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "EU",
+          "UAE"
+        ]
+      },
+      {
+        "name": "재발형 다발경화증(RMS)과 일차진행형(PPMS), 이차진행형 확장",
+        "stage": "임상",
+        "basis": {
+          "text": "remibrutinib REMODEL이 RMS에서 teriflunomide 대비 충족했고, fenebrutinib은 RMS와 PPMS로 NDA가 우선심사 수락되었으며, remibrutinib SPMS와 orelabrutinib SPMS, PPMS 3상이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S16",
+            "S74",
+            "S83",
+            "S84"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "면역성 신장질환(PMN, FSGS, MCD, IgAN), civorebrutinib",
+        "stage": "임상",
+        "basis": {
+          "text": "Travere와 Everest 발표에 따르면 civorebrutinib은 원발막성신병증(PMN)에서 1/2상 개념입증 결과가 있고 FSGS와 MCD가 계획되어 있다. 별도 1b/2상 하위연구가 MCD, IgAN, FSGS를 등록 중이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S88"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "온난자가면역용혈빈혈, IgG4 관련 질환, 겸상적혈구병(rilzabrutinib), 식품 알레르기와 화농성 한선염(remibrutinib)",
+        "stage": "임상",
+        "basis": {
+          "text": "rilzabrutinib 3상이 wAIHA, IgG4 관련 질환, 겸상적혈구병에서, remibrutinib 3상이 IgE 매개 식품 알레르기와 화농성 한선염에서 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S76",
+            "S77",
+            "S78",
+            "S73",
+            "S72"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "억제(공유결합 비가역: ibrutinib, acalabrutinib, zanubrutinib, remibrutinib 등. 가역 공유결합: civorebrutinib. 비공유결합: pirtobrutinib, nemtabrutinib, fenebrutinib)와 분해(tacabrutideg, bexobrutideg)로 나뉜다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S9",
+          "S20",
+          "S40",
+          "S41"
+        ]
+      },
+      {
+        "text": "분해제는 키나아제 활성뿐 아니라 BTK의 비키나아제(스캐폴드) 기능도 제거하는 것을 목표로 한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "text": "다발경화증용은 뇌 투과성이 설계 요소다. tolebrutinib은 뇌 투과성이고 remibrutinib도 CNS 투과성으로 기술된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S44",
+          "S43"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR 직접 관계: BTK가 PLCG2(Tyr753, Tyr759, Tyr1197, Tyr1217 인산화, 점수 0.789)와 WAS(Tyr291, 0.755)를 인산화하고, LYN(0.562)과 SYK(0.606)과 SRC(0.547)가 BTK Tyr551을 인산화해 활성화한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "SIGNOR에는 ITK, TEC(Tyr223), ABL1, PTPRG가 BTK Tyr223을 조절하는 관계, BTK가 TEC와 ITK를 인산화하는 관계도 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 소속 경로는 14개이며 BCR 활성화 2차 신호(R-HSA-983695), FCERI 칼슘 동원(R-HSA-2871809), G beta:gamma의 BTK 신호(R-HSA-8964315), FCGR3A 식세포작용(R-HSA-9664422), MyD88 TLR 경로 결핍 질환 등이 있다. WikiPathways WP23 B cell receptor signaling에 BTK 노드가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S5"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 48건 중 확인한 10건: xid 변이 마우스에서 골수 세포 수 이상, 호중구 감소, 비장 형성부전, 자가면역 반응. Btk 결손 수컷에서 IgM 감소, B세포 분화 이상, 체액성 면역 반응 이상.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "반환은 10건으로 제한되었다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성(DepMap)은 이번 조회에서 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "Open Targets depMapEssentiality를 조회하지 않았다. 재조회 필요."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "공유결합 억제제: C481에 비가역 결합해 BCR 하류 PLCG2 신호를 차단. C481S 획득 시 가역 억제로 약해져 내성.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S27"
+          ]
+        },
+        {
+          "text": "비공유결합 억제제: C481과 무관하게 결합하므로 C481 변이 환자에 활성을 유지하나 게이트키퍼 T474와 L528W로 내성.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S36",
+            "S37"
+          ]
+        },
+        {
+          "text": "분해제: 야생형과 변이 BTK를 모두 분해한다(tacabrutideg는 200 mg 이상에서 혈액과 종양 조직의 BTK를 완전 분해). A428D는 분해제에도 내성이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S40",
+            "S39"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "PLCG2(BTK의 직접 기질, 하류 신호 개시, 기능 획득 PLCG2 변이는 BTK 비의존 신호를 만든다).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S52"
+          ]
+        },
+        {
+          "text": "WAS(Tyr291 인산화, SIGNOR 점수 0.755), BLNK와 PRKCB(WikiPathways WP23에서 BTK의 하류 화살표).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        },
+        {
+          "text": "RELA와 STAT5A, STAT3, IKZF1 등은 SIGNOR에 BTK 기질로 있으나 점수가 0.2-0.5 수준이다(RELA 0.394, STAT5A 0.456, IKZF1 0.425).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "BTK 단백질 수준: tacabrutideg 임상에서 혈액과 종양 조직의 BTK 분해율을 약력학 지표로 측정했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40"
+          ]
+        },
+        {
+          "text": "BTK 점유율과 BTK 인산화(Tyr223, Tyr551)는 억제제의 약력학 지표 후보이나 이번 조회에서 임상 논문으로 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S50"
+          ],
+          "note": "PCI-32765(ibrutinib) 전임상 논문이 BTK 억제와 B세포 활성화 차단을 보였다는 점만 확인."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "PLCG2 기능 획득 변이(R665W, L845F)가 BTK 비의존 BCR 신호를 만들어 이브루티닙 내성을 일으킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S52"
+          ]
+        },
+        {
+          "text": "비공유결합 억제제 내성으로 BTK 게이트키퍼 T474와 kinase-impaired L528W가 선택되고, 일부 변이는 기준선에 저빈도로 존재한다. 진행 환자의 24%는 BTK 외 변이를 획득했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36"
+          ]
+        },
+        {
+          "text": "분해제 내성으로 A428D가 확인되었고 venetoclax 병용이 클론 팽창을 완화했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 항원이 BCR에 결합하면 LYN과 SYK가 BTK Tyr551을 인산화해 BTK를 활성화한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        },
+        {
+          "text": "2단계. 활성화된 BTK가 PLCG2를 인산화해 칼슘 동원과 PKCβ(PRKCB) 경로로 신호를 전달하고 BLNK가 연결한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5",
+            "S2"
+          ]
+        },
+        {
+          "text": "3단계. 하류에서 B세포 생존, 증식, 활성화(NF-κB 경로 포함)가 일어난다. NF-κB 연결은 SIGNOR의 BTK에서 RELA 인산화(점수 0.394)로만 확인했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR 점수 0.7 이상 상, 0.4 이상 중, 미만 하로 임의 변환했다(KRAS 파일과 같은 규칙). WikiPathways는 멤버십 수준이라 수준 없음. Reactome은 경로 소속만 확인해 edges를 만들지 않았다. SIGNOR 49행 중 대표 관계만 수록.",
+        "edges": [
+          {
+            "source": "BTK",
+            "target": "PLCG2",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-109750",
+            "note": "Tyr1217 인산화. 점수 0.789. 같은 점수의 Tyr753, Tyr759, Tyr1197 관계도 있음",
+            "interaction_type": "phosphorylation",
+            "score": 0.789
+          },
+          {
+            "source": "BTK",
+            "target": "WAS",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-273958",
+            "note": "Tyr291 인산화. 점수 0.755. 세포 맥락 BTO:0000007 기재",
+            "interaction_type": "phosphorylation",
+            "score": 0.755
+          },
+          {
+            "source": "SYK",
+            "target": "BTK",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-247586",
+            "note": "Tyr551 인산화. 점수 0.606",
+            "interaction_type": "phosphorylation",
+            "score": 0.606
+          },
+          {
+            "source": "LYN",
+            "target": "BTK",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-41607",
+            "note": "Tyr551 인산화. 점수 0.562. 세포 맥락 기재",
+            "interaction_type": "phosphorylation",
+            "score": 0.562
+          },
+          {
+            "source": "SRC",
+            "target": "BTK",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-251100",
+            "note": "Tyr551 인산화. 점수 0.547",
+            "interaction_type": "phosphorylation",
+            "score": 0.547
+          },
+          {
+            "source": "BTK",
+            "target": "DAPP1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-250602",
+            "note": "Tyr139 인산화. 점수 0.686. 근거 문장에 BTK의 생체 내 인산화는 불확실하다는 부정 증거가 병기됨",
+            "interaction_type": "phosphorylation",
+            "score": 0.686
+          },
+          {
+            "source": "BTK",
+            "target": "TEC",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-98086",
+            "note": "Tyr206 인산화. 점수 0.515",
+            "interaction_type": "phosphorylation",
+            "score": 0.515
+          },
+          {
+            "source": "BTK",
+            "target": "ITK",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-98036",
+            "note": "Tyr180 인산화. 점수 0.516",
+            "interaction_type": "phosphorylation",
+            "score": 0.516
+          },
+          {
+            "source": "ITK",
+            "target": "BTK",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-251333",
+            "note": "Tyr223 인산화로 활성 감소. 점수 0.516",
+            "interaction_type": "phosphorylation",
+            "score": 0.516
+          },
+          {
+            "source": "BTK",
+            "target": "RELA",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-280197",
+            "note": "점수 0.394",
+            "interaction_type": "phosphorylation",
+            "score": 0.394
+          },
+          {
+            "source": "PRKCB",
+            "target": "BTK",
+            "effect": "억제",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-249110",
+            "note": "Ser180 인산화로 활성 감소(음성 되먹임). 점수 0.374. 세포 맥락 기재",
+            "interaction_type": "phosphorylation",
+            "score": 0.374
+          },
+          {
+            "source": "BTK",
+            "target": "PRKCB1",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "wikipathways",
+            "context_dependent": false,
+            "db_id": "WP23",
+            "note": "WP23에서 BTK에서 PRKCB1로 화살표. 멤버십 수준"
+          },
+          {
+            "source": "BTK",
+            "target": "BLNK",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "wikipathways",
+            "context_dependent": false,
+            "db_id": "WP23",
+            "note": "WP23에서 BTK에서 BLNK로 화살표. 멤버십 수준"
+          },
+          {
+            "source": "LYN",
+            "target": "BTK",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "wikipathways",
+            "context_dependent": false,
+            "db_id": "WP23",
+            "note": "WP23에서 LYN에서 BTK로 화살표. 멤버십 수준"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "BTK 신호 경로를 BCR 활성화 후 BTK의 PLCG2 인산화로 보여주는 그림. 공유결합 억제제는 C481, 비공유결합 억제제는 ATP 포켓, 분해제는 BTK 단백질 제거, 내성 변이(C481S, T474, L528W, A428D)의 위치를 겹쳐 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "유전자와 질환의 인과는 강하다. 생식세포 BTK 기능 상실 변이가 XLA를 일으키고 Open Targets 유전적 연관 점수 0.95, 문헌 근거가 다수다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1",
+            "S51"
+          ]
+        },
+        {
+          "text": "그러나 치료 적응증(CLL, MCL, 자가면역)을 직접 지지하는 인간 유전학은 없다. BTK 변이는 CLL에서 구동 변이가 아니라 약물 선택압의 획득 내성 변이다. Open Targets의 CLL 근거에는 유전적 연관 항목이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S27"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "XLA는 BTK 기능 상실이 B세포를 없앤다는 것이어서 B세포 의존 질환에서 BTK 억제의 on-target 효과 방향성을 뒷받침하지만, 승인 적응증의 효능을 인간 유전학이 입증하지는 않는다(v1.1 의미 규칙: 인과와 적응증 지지를 분리).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S1"
+          ]
+        }
+      ],
+      "note": "v1.1 규칙에 따라 유전자와 질환의 인과(XLA 생식세포 기능 상실, 상)와 적응증 지지(하)를 by_scope로 나누고 대표는 낮은 쪽인 적응증 지지로 두었다. 검증 수준 축의 상향 보정에는 쓰지 않았다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "XLA(생식세포 기능 상실, 인과)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "BTK 기능 상실이 성숙 B세포 결핍을 일으킨다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S2",
+                "S1"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "indication",
+          "scope": "치료 적응증 지지(CLL, MCL, 자가면역, MS 등)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "치료 적응증을 직접 지지하는 유전학은 없고 BTK 변이는 획득 내성이다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S27"
+              ]
+            }
+          ],
+          "representative": true
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "상",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "유전적 제거 모델이 있다. xid 변이체와 Btk 결손 마우스가 B세포 분화 이상, IgM 감소를 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "약리 억제가 B세포 악성종양과 자가면역 질환 모델에서 효과를 보였다. PCI-32765(ibrutinib)가 B세포 활성화를 막고 자가면역 모델과 B세포 악성종양 모델에서 효과를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50"
+          ]
+        },
+        {
+          "text": "환자 유래 검체로 약물 작용과 내성이 재현되었다. C481S는 이브루티닙을 가역적으로만 억제하고 PLCG2 변이는 BTK 비의존 신호를 만든다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S52"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "xid는 저형성(hypomorph) 변이체이고 사람의 XLA와 마우스 표현형이 같지 않다. 이번 조회에서 독립된 2개 이상 모델의 개별 논문은 PCI-32765 논문 1편만 직접 열람했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S50"
+          ]
+        }
+      ]
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "혈액암에서 무작위 3상 충족과 승인(ALPINE, ELEVATE-RR, BRUIN CLL-321).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S29",
+            "S34"
+          ]
+        },
+        {
+          "text": "CSU와 ITP에서 위약 대조 무작위 3상 충족과 승인(REMIX-1과 2, LUNA-3).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42",
+            "S11"
+          ]
+        },
+        {
+          "text": "다발경화증에서는 REMODEL과 HERCULES가 충족했으나 GEMINI, evolutionRMS, PERSEUS는 실패해 결과가 갈린다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S44",
+            "S45",
+            "S25"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "분해제와 비C481 변이 환자에는 무작위 자료가 없고(1상 단일군 ORR 85%), 면역성 신장질환은 1/2상 정성 결과뿐이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S21"
+          ]
+        }
+      ],
+      "note": "대표는 진도가 가장 앞선 혈액암 공유결합 억제제이며 다른 범위는 by_scope에 적었다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "공유결합 억제제, 혈액암",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 다수와 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S28",
+                "S29"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "CSU와 ITP",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "위약 대조 3상과 FDA, EU 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S42",
+                "S11"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "다발경화증",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "재현은 약물에 따라 갈린다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S43",
+                "S45"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "분해제와 비C481 변이",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "1상 단일군.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S40",
+                "S36"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3",
+            "V4"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 xid와 Btk 결손은 B세포 분화 표현형을 보이나 사람 XLA와 같은 정도의 면역 결핍을 보이는지는 이번에 확인하지 못했다. 가역과 비가역 억제제의 약리와 CNS 노출은 마우스에서 사람으로 직접 외삽하기 어렵다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "종간 교차반응성과 마우스 대 사람 BTK 약물 결합 차이는 이번 조회에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "tacabrutideg는 BTK 분해율을 혈액과 종양 조직에서 측정했고 200 mg 이상에서 완전 분해되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "text": "억제제의 BTK 점유율 지표는 이번 조회에서 1차 문헌으로 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "다발경화증: tolebrutinib GEMINI 1과 2는 연간 재발률에서 teriflunomide와 같았으나(0.13 대 0.12, 0.11 대 0.11) 장애 악화는 낮췄다(위험비 0.71, 다중성 보정 없음). remibrutinib REMODEL은 teriflunomide 대비 재발률이 낮았다(0.073 대 0.112).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45",
+          "S43"
+        ]
+      },
+      {
+        "text": "evobrutinib evolutionRMS 1과 2는 teriflunomide 대비 연간 재발률(0.11 대 0.11, 0.15 대 0.14)이 같았다. 회사는 teriflunomide군 값이 다른 3상보다 낮았다고 설명했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "text": "ibrutinib의 MCL, MZL 가속승인은 확증 3상 결과로 철회되었다. 적응증별로 승인 근거가 단일 BTK 억제 가설로 일반화되지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "다발경화증의 BTK 억제 효능이 재발 억제인지 진행 억제인지, 약물의 CNS 노출 대 효과 관계가 어떠한지 불명확하다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "HERCULES와 GEMINI의 장애 진행 결과가 서로 다른 약물과 병형에서 갈린다."
+      },
+      {
+        "text": "심방세동과 간독성이 BTK 억제의 on-target 효과인지 약물별 off-target인지 불명확하다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "A428D 범내성 이후 어떤 접근(다른 키나아제 표적, BCL2 병용, 신규 결합 방식)이 가능한지 열려 있다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "공유결합 비가역 소분자(ibrutinib, acalabrutinib, zanubrutinib, orelabrutinib, remibrutinib)",
+        "binding_site": "키나아제 도메인 C481 시스테인 공유결합",
+        "resistance": "C481S 등 C481 변이(V2). C481S는 가역 억제만 남는다",
+        "assessment": {
+          "text": "5개 약물이 이 방식으로 승인되었거나 승인 단계다. ibrutinib, acalabrutinib, zanubrutinib은 혈액암, remibrutinib은 CSU 승인. 선택성이 높은 약물은 심방세동이 적다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8",
+            "S10",
+            "S27"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "비공유결합 가역 소분자(pirtobrutinib, nemtabrutinib, fenebrutinib)",
+        "binding_site": "C481 비의존 ATP 포켓",
+        "resistance": "게이트키퍼 T474 계열, L528W, V416L(V3), A428D(V4)",
+        "assessment": {
+          "text": "pirtobrutinib은 공유결합 억제제 치료 후 CLL에서 3상 PFS를 개선했다. 다발경화증 fenebrutinib은 가역 비공유결합으로 기술된다. 진행 시 비C481 변이가 선택된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S46",
+            "S36"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "modality": "가역 공유결합 소분자(civorebrutinib)",
+        "binding_site": "공유결합(가역), 세부 잔기는 미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "Travere 공시는 civorebrutinib을 covalent reversible BTK 억제제로 기술한다. 면역성 신장질환 1/2상 단계.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S21"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "표적 단백질 분해제(tacabrutideg, bexobrutideg)",
+        "binding_site": "BTK 결합부와 E3 리가아제 모집부를 연결해 프로테아솜으로 분해",
+        "resistance": "A428D는 억제제와 분해제에 범내성(V4). venetoclax 병용이 클론 팽창을 완화",
+        "assessment": {
+          "text": "tacabrutideg는 야생형과 변이 BTK를 모두 분해하며 CLL/SLL 반응률 85%(1상). 3상 5건이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S39",
+            "S61",
+            "S65"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 BTK가 주로 B 림프구에서 발현된다고 기재한다. 생명 유지 조직 발현은 기재되어 있지 않다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "골수계 세포, 혈소판, 비만세포의 발현 분포는 이번 조회에서 1차 자료로 확인하지 못했다. 출혈(점막, 혈소판 기능)의 on-target 여부와 직결되므로 재조회가 필요하다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "BTK 결손은 사람에서 XLA(성숙 B세포 부재)를 만든다. 라벨은 BTK 억제제 계열의 감염 위험(중증과 기회감염)을 경고한다. ibrutinib 라벨은 발열과 감염 모니터링을 요구하고, rilzabrutinib 라벨은 중증 감염 위험 증가를 경고하며, acalabrutinib 라벨은 3등급 이상 감염 29%(2,055명)를 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S6",
+            "S7",
+            "S11"
+          ]
+        },
+        {
+          "text": "약리 억제는 부분적이고 가역(비공유결합)일 수 있어 XLA 표현형이 그대로 재현된다고 볼 수는 없다. 면역글로불린 저하는 이번에 1차 자료로 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "출혈: ibrutinib 주요 출혈 4.2%(사망 0.4%, 2,838명), acalabrutinib 4.7%(사망 0.1%), zanubrutinib 3등급 이상 3.8%, pirtobrutinib 3.1%(사망 0.3%), remibrutinib 점막피부 출혈 9%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S10"
+          ]
+        },
+        {
+          "text": "부정맥: ibrutinib 3등급 이상 심방세동과 조동 3.7%, acalabrutinib 3-4등급 2.2%(전체 7%), zanubrutinib 4.4%(3등급 이상 1.9%), pirtobrutinib 3.1%(3-4등급 1.6%).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8",
+            "S9"
+          ]
+        },
+        {
+          "text": "약물 유발 간손상은 pirtobrutinib, rilzabrutinib, zanubrutinib, acalabrutinib 라벨에 경고로 있고, tolebrutinib은 ALT 3배 초과 4.7%, Hy 법칙 0.20%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S8",
+            "S7",
+            "S47"
+          ]
+        },
+        {
+          "text": "이차 원발 악성종양(피부암 포함)이 ibrutinib, acalabrutinib, zanubrutinib, pirtobrutinib 라벨에 경고로 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8",
+            "S9"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 수치는 확인하지 못해 미확인. 심방세동과 출혈은 용량 의존이 아니라 선택성(zanubrutinib, acalabrutinib, pirtobrutinib이 ibrutinib보다 적음)에 따라 달라진다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S28",
+          "S29",
+          "S35"
+        ],
+        "note": "치료역을 산출한 근거 문헌은 이번 조회에서 확인하지 못했다. 모달리티별 서술은 불가."
+      },
+      "toxicity_items": [
+        {
+          "event": "심방세동과 조동",
+          "drug": "ibrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 기준 3등급 이상 4,896명 중 3.7%, 심혈관 사망과 돌연사 1%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          "rate": "3등급 이상 3.7%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "심방세동과 조동",
+          "drug": "acalabrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "ELEVATE-RR에서 전체 등급 9.4% 대 ibrutinib 16.0%(p=0.02). 라벨 3-4등급 2.2%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29",
+              "S7"
+            ]
+          },
+          "rate": "전체 9.4%(ELEVATE-RR)",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "심방세동과 조동",
+          "drug": "zanubrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 4.4%, 3등급 이상 1.9%. ALPINE에서 ibrutinib보다 심장 사건 적음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S28"
+            ]
+          },
+          "rate": "4.4%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "심방세동과 조동, 고혈압",
+          "drug": "pirtobrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 3.1%(3-4등급 1.6%). BRUIN CLL-314에서 ibrutinib보다 심방세동과 고혈압이 적었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S35"
+            ]
+          },
+          "rate": "3.1%",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "주요 출혈",
+          "drug": "ibrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 4.2%, 사망 0.4%. 항응고제 또는 항혈소판제 병용으로 위험 증가.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          "rate": "4.2%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "점막피부 출혈과 점상출혈",
+          "drug": "remibrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 점막피부 출혈 9%. REMIX 병합에서 점상출혈 3.8% 대 0.3%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S42"
+            ]
+          },
+          "rate": "9%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "점상출혈",
+          "drug": "tolebrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "GEMINI에서 점상출혈 4.5% 대 0.3%, 월경과다 2.6% 대 1.0%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S45"
+            ]
+          },
+          "rate": "점상출혈 4.5%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "약물 유발 간손상(ALT 3배 초과, Hy 법칙)",
+          "drug": "tolebrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "3상 노출 2958명 중 ALT 3배 초과 4.7%, 8배 초과 1.66%, 20배 초과 0.57%, Hy 법칙 6건(0.20%), 간이식 후 사망 1명. 모든 사례가 90일 이내. 강화된 간검사 이후 노출 920명 중 Hy 법칙 1건(0.11%). HERCULES에서 ALT 3배 초과 4.0% 대 1.6%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S47",
+              "S44"
+            ]
+          },
+          "rate": "ALT 3배 초과 4.7%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "간효소 상승, Hy 법칙",
+          "drug": "fenebrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "FENhance 1에서 ALT 3배 초과 7.3% 대 teriflunomide 5.7%, FENhance 2에서 5.6% 대 5.6%. 각 시험에 Hy 법칙 1건. FENtrepid에서 ocrelizumab보다 간효소 상승이 많았다. 사망은 FENhance 1과 2 합쳐 fenebrutinib 7명 대 teriflunomide 1명.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S16"
+            ],
+            "note": "Roche 보도자료. WebFetch 요약을 거침."
+          },
+          "rate": "ALT 3배 초과 7.3%와 5.6%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "간효소 상승",
+          "drug": "rilzabrutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨: 임상시험에서 간 트랜스아미나제 상승이 발생했고 대체로 경도에서 중등도.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "중증 감염과 기회감염",
+          "drug": "acalabrutinib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨: 3등급 이상 감염 29%(2,055명), 치명적 감염 포함.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          "rate": "3등급 이상 29%",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "3등급 이상 호중구감소",
+          "drug": "tacabrutideg",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "CaDAnCe-101 228명 중 22%. 폐렴 10%, 빈혈 7%. 치료 관련 사망 4명(2%). 용량 제한 독성은 200 mg에서 3등급 반점구진 발진 1건.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40"
+            ]
+          },
+          "rate": "호중구감소 22%",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "pirtobrutinib 투여 전 BTK 변이 보유 환자 비율",
+          "value": "43",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "%",
+          "population": "BRUIN 1/2상 cBTKi 치료 후 R/R CLL",
+          "trial_id": "NCT03740529",
+          "note": "기준선 BTK 변이 보유자. 같은 환자군의 TP53 38%, SF3B1 25%, 17p 결실 28%.",
+          "effect_measure": "proportion",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "진행 시점 획득 BTK 변이 보유 비율",
+          "value": "44",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "%",
+          "population": "BRUIN 진행 환자 88명",
+          "trial_id": "NCT03740529",
+          "effect_measure": "proportion",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "pirtobrutinib(JAYPIRCA)",
+          "criterion": "공유결합 BTK 억제제 치료력이 있는 R/R CLL/SLL(BTK 변이 검사를 요구하지 않음). 미치료 CLL은 17p 결실 없음.",
+          "assay": "병력 기반, 변이 검사 없음(라벨)",
+          "source_ids": [
+            "S9"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "program": "remibrutinib(RHAPSIDO)",
+          "criterion": "H1 항히스타민에도 증상이 남는 성인 CSU 또는 증상성 피부묘기증",
+          "assay": "임상 진단(UAS7 등), 바이오마커 선별 없음",
+          "source_ids": [
+            "S10",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "rilzabrutinib(WAYRILZ)",
+          "criterion": "이전 치료에 불충분 반응한 지속성 또는 만성 원발 ITP 성인(LUNA-3: 혈소판 수 기준 포함)",
+          "assay": "혈소판 수, 임상 진단",
+          "source_ids": [
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "tolebrutinib(Cenrifki, EU)",
+          "criterion": "최근 2년간 재발이 없는 이차진행형 MS 성인",
+          "assay": "임상 진단(EDSS 등), 바이오마커 선별 없음",
+          "source_ids": [
+            "S12",
+            "S44"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "tacabrutideg와 bexobrutideg 3상",
+          "criterion": "pirtobrutinib 대조 또는 연구자 선택 대조의 R/R CLL(세부 변이 조건은 미확인)",
+          "assay": "미확인",
+          "source_ids": [
+            "S61",
+            "S65"
+          ],
+          "variant_ids": [
+            "V2",
+            "V3"
+          ],
+          "note": "3상 선택 기준의 BTK 변이 요건은 등록 정보에서 확인하지 않았다."
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 라벨(JAYPIRCA, RHAPSIDO, WAYRILZ)은 BTK 변이 동반진단을 요구하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10",
+            "S11"
+          ]
+        },
+        {
+          "text": "BTK 변이(C481, T474, L528, A428) 검사의 규제 승인 동반진단 제품은 이번 조회에서 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "unit": "명",
+          "note": "질환별 연간 환자 수 1차 자료를 이번 조회에서 확인하지 않았다. 변이 비율은 variants의 prevalence 참조."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov 약물명 검색과 FDA, EMA 문서, 회사 보도자료 기준. 연구자 주도 임상은 제외. ritlecitinib은 JAK3/TEC 계열 억제제로 Open Targets에 BTK 약물로 나오나 BTK 선택적 프로그램이 아니라 제외했다. Open Targets는 35개 후보 중 10개만 반환했다. 중국과 기타 지역의 추가 BTK 프로그램은 일부만 조회했다.",
+      "programs": [
+        {
+          "drug": "ibrutinib(IMBRUVICA)",
+          "company": "Pharmacyclics(AbbVie)",
+          "modality": "공유결합 억제제",
+          "highest_phase": "승인",
+          "indication": "CLL/SLL, WM, 만성 이식편대숙주병",
+          "status": "FDA 승인(최초 2013-11-13 제출 기준). MCL, MZL 가속승인은 철회",
+          "source_ids": [
+            "S6",
+            "S26",
+            "S32"
+          ],
+          "line": "1차와 이후(CLL)",
+          "key_trials": [
+            "NCT01722487"
+          ],
+          "approved_regions": [
+            "미국"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "acalabrutinib(CALQUENCE)",
+          "company": "AstraZeneca",
+          "modality": "공유결합 억제제",
+          "highest_phase": "승인",
+          "indication": "CLL/SLL, MCL(BR 병용 미치료 포함)",
+          "status": "FDA 승인(최초 2017-10-31)",
+          "source_ids": [
+            "S7",
+            "S29",
+            "S30"
+          ],
+          "line": "1차와 이후",
+          "key_trials": [
+            "NCT02477696",
+            "NCT02475681"
+          ],
+          "approved_regions": [
+            "미국"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "zanubrutinib(BRUKINSA)",
+          "company": "BeOne Medicines",
+          "modality": "공유결합 억제제",
+          "highest_phase": "승인",
+          "indication": "CLL/SLL, MCL, WM, MZL, FL(obinutuzumab 병용)",
+          "status": "FDA 승인(최초 2019-11-14). MCL, MZL, FL은 가속승인",
+          "source_ids": [
+            "S8",
+            "S28",
+            "S31"
+          ],
+          "line": "1차와 이후",
+          "key_trials": [
+            "NCT03734016",
+            "NCT03336333"
+          ],
+          "approved_regions": [
+            "미국"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "orelabrutinib",
+          "company": "InnoCare(중국 상장)",
+          "modality": "공유결합 억제제",
+          "highest_phase": "승인",
+          "indication": "MCL, CLL/SLL(중국), MS와 ITP 3상",
+          "status": "중국 첫 승인 2020-12. MS 3상은 Zenas가 개발(NCT07299019, NCT07067463)",
+          "source_ids": [
+            "S55",
+            "S22",
+            "S83",
+            "S84",
+            "S85",
+            "S70"
+          ],
+          "key_trials": [
+            "NCT06363994",
+            "NCT07299019",
+            "NCT07067463"
+          ],
+          "approved_regions": [
+            "중국"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "미국 승인은 없다."
+        },
+        {
+          "drug": "pirtobrutinib(JAYPIRCA)",
+          "company": "Eli Lilly",
+          "modality": "비공유결합 억제제",
+          "highest_phase": "승인",
+          "indication": "R/R MCL, R/R CLL/SLL(cBTKi 치료 후), 미치료 CLL/SLL(17p 결실 없음)",
+          "status": "FDA 승인(2023-01-27), EU 조건부 허가(2023-10-30). 3상 BRUIN CLL-314, CLL-313, MCL-321, 병용 3상 진행",
+          "source_ids": [
+            "S9",
+            "S15",
+            "S34",
+            "S35",
+            "S56"
+          ],
+          "line": "cBTKi 이후와 1차",
+          "key_trials": [
+            "NCT04666038",
+            "NCT05254743",
+            "NCT05023980",
+            "NCT04965493",
+            "NCT04662255"
+          ],
+          "approved_regions": [
+            "미국",
+            "EU"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "nemtabrutinib(MK-1026)",
+          "company": "Merck(MSD)",
+          "modality": "비공유결합 억제제",
+          "highest_phase": "3상",
+          "indication": "CLL/SLL",
+          "status": "3상 3건 진행. 1차 완료 예정 2027-05(NCT05624554)",
+          "source_ids": [
+            "S58",
+            "S59",
+            "S60"
+          ],
+          "line": "1차와 2차",
+          "key_trials": [
+            "NCT06136559",
+            "NCT05947851",
+            "NCT05624554"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "drug": "rocbrutinib(LP-168)",
+          "company": "Lupeng Pharmaceuticals(중국)",
+          "modality": "공유결합과 비공유결합 이중 결합 억제제",
+          "highest_phase": "승인",
+          "indication": "BTK 억제제 치료 후 R/R MCL(중국)",
+          "status": "중국 최초 승인 2026-06. 3상(NCT07377578, 글로벌 NCT07342478) 진행",
+          "source_ids": [
+            "S53",
+            "S69",
+            "S68"
+          ],
+          "line": "2개 이상 전신 치료와 BTK 억제제 후(MCL)",
+          "key_trials": [
+            "NCT07377578",
+            "NCT07342478"
+          ],
+          "approved_regions": [
+            "중국"
+          ],
+          "variant_ids": [
+            "V2",
+            "V3"
+          ],
+          "note": "NCT07342478의 후원자는 Newave Pharmaceutical로 Lupeng와의 관계는 미확인."
+        },
+        {
+          "drug": "tacabrutideg(BGB-16673)",
+          "company": "BeOne Medicines",
+          "modality": "분해제",
+          "highest_phase": "3상",
+          "indication": "R/R CLL",
+          "status": "3상 4건(NCT06973187, NCT06846671, NCT06970743, NCT07997977) 진행. 1/2상 CaDAnCe-101 Lancet 2026",
+          "source_ids": [
+            "S40",
+            "S61",
+            "S62",
+            "S63",
+            "S64"
+          ],
+          "line": "pirtobrutinib 대조와 이후",
+          "key_trials": [
+            "NCT05006716",
+            "NCT06973187",
+            "NCT06846671",
+            "NCT06970743",
+            "NCT07997977"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "drug": "bexobrutideg(NX-5948)",
+          "company": "Nurix Therapeutics와 Roche",
+          "modality": "분해제",
+          "highest_phase": "3상",
+          "indication": "R/R CLL, CSU 2상, MS 2상 계획",
+          "status": "3상 NCT07516093(pirtobrutinib 대조) 모집 중, 2026-06 Roche 협력",
+          "source_ids": [
+            "S65",
+            "S66",
+            "S67",
+            "S18",
+            "S19"
+          ],
+          "line": "2차 이상",
+          "key_trials": [
+            "NCT05131022",
+            "NCT07516093",
+            "NCT07221500"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "drug": "remibrutinib(RHAPSIDO)",
+          "company": "Novartis",
+          "modality": "공유결합 억제제",
+          "highest_phase": "승인",
+          "indication": "CSU, 증상성 피부묘기증, RMS와 SPMS 3상, 식품 알레르기와 한선염 3상",
+          "status": "FDA 승인(2025-09-30), EU 허가(CSU 2026-04-23). MS REMODEL 충족(Lancet 2026)",
+          "source_ids": [
+            "S10",
+            "S14",
+            "S42",
+            "S43",
+            "S74",
+            "S73",
+            "S72"
+          ],
+          "line": "H1 항히스타민 불충분 후",
+          "key_trials": [
+            "NCT05030311",
+            "NCT05032157",
+            "NCT05147220",
+            "NCT05156281",
+            "NCT07225504",
+            "NCT06868212"
+          ],
+          "approved_regions": [
+            "미국",
+            "EU"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "rilzabrutinib(WAYRILZ)",
+          "company": "Sanofi(Genzyme)",
+          "modality": "BTK 억제제(결합 방식 미확인)",
+          "highest_phase": "승인",
+          "indication": "ITP, wAIHA, IgG4 관련 질환, 겸상적혈구병 3상",
+          "status": "FDA 승인(2025-08-29), EU 허가(2025-12-22). 천포창 3상은 종료",
+          "source_ids": [
+            "S11",
+            "S13",
+            "S48",
+            "S76",
+            "S77",
+            "S78",
+            "S79"
+          ],
+          "line": "이전 치료 불충분 후",
+          "key_trials": [
+            "NCT04562766",
+            "NCT07007962",
+            "NCT07086976",
+            "NCT07190196",
+            "NCT06975865"
+          ],
+          "approved_regions": [
+            "미국",
+            "EU"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "tolebrutinib(Cenrifki)",
+          "company": "Sanofi",
+          "modality": "BTK 억제제(CNS 투과)",
+          "highest_phase": "승인",
+          "indication": "nrSPMS",
+          "status": "EU 허가(2026-06-19), UAE 승인(2025-08-26), 미국은 2025-12-24 CRL. PERSEUS(PPMS)는 이익 없음. 장기 안전성 연장시험 진행",
+          "source_ids": [
+            "S12",
+            "S54",
+            "S23",
+            "S47",
+            "S44"
+          ],
+          "line": "이차진행형(2년 무재발)",
+          "key_trials": [
+            "NCT04411641",
+            "NCT04410978",
+            "NCT04410991",
+            "NCT04458051"
+          ],
+          "approved_regions": [
+            "EU",
+            "UAE"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "fenebrutinib",
+          "company": "Roche(Genentech)",
+          "modality": "비공유결합 억제제(CNS 투과)",
+          "highest_phase": "3상",
+          "indication": "RMS, PPMS",
+          "status": "NDA 우선심사 수락(2026-09-30). FENhance 1과 2, FENtrepid 충족",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S46",
+            "S82"
+          ],
+          "line": "재발형, 일차진행형",
+          "key_trials": [
+            "NCT04586010",
+            "NCT04586023",
+            "NCT04544449"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "CT.gov 조회 단계 표기는 3상이며 FDA 심사 중이므로 highest_phase는 3상으로 둔다."
+        },
+        {
+          "drug": "civorebrutinib(EVER001)",
+          "company": "Everest Medicines와 Travere",
+          "modality": "가역 공유결합 억제제",
+          "highest_phase": "2상",
+          "indication": "PMN, FSGS, MCD, IgAN",
+          "status": "1/2상 PMN 개념입증(수치 미공개). 2026-06 Travere 라이선스. 1b/2상 하위연구 모집 중",
+          "source_ids": [
+            "S20",
+            "S21",
+            "S88"
+          ],
+          "key_trials": [
+            "NCT07614477",
+            "NCT05800873"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "evobrutinib",
+          "company": "Merck KGaA",
+          "modality": "BTK 억제제",
+          "highest_phase": "3상",
+          "indication": "RMS",
+          "status": "evolutionRMS 1과 2 미충족 후 종료(개발 상태는 실패로 분류)",
+          "source_ids": [
+            "S25",
+            "S86",
+            "S87"
+          ],
+          "key_trials": [
+            "NCT04338022",
+            "NCT04338061"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "zanubrutinib(ALPINE)",
+        "trial_id": "NCT03734016",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비(zanubrutinib 대 ibrutinib)",
+            "value": "0.65",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.49-0.86",
+            "arm": "zanubrutinib 대 ibrutinib",
+            "population": "R/R CLL/SLL 652명(추적 중앙값 29.6개월)",
+            "trial_id": "NCT03734016",
+            "effect_measure": "hazard_ratio",
+            "comparator": "ibrutinib",
+            "source_ids": [
+              "S28"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "24개월 무진행생존율",
+            "value": "78.4 대 65.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "zanubrutinib 대 ibrutinib",
+            "trial_id": "NCT03734016",
+            "effect_measure": "rate",
+            "comparator": "ibrutinib",
+            "source_ids": [
+              "S28"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "zanubrutinib군에서 이상반응 중단과 심장 사건이 ibrutinib보다 적었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "acalabrutinib(ELEVATE-RR)",
+        "trial_id": "NCT02477696",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "38.4 대 38.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "위험비 1.00(95% CI 0.79-1.27)",
+            "arm": "acalabrutinib 대 ibrutinib",
+            "population": "del(17p) 또는 del(11q) 이전 치료 CLL 533명",
+            "trial_id": "NCT02477696",
+            "effect_measure": "median",
+            "comparator": "ibrutinib",
+            "source_ids": [
+              "S29"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "심방세동 또는 조동(전체 등급)",
+            "value": "9.4 대 16.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "acalabrutinib 대 ibrutinib",
+            "trial_id": "NCT02477696",
+            "effect_measure": "rate",
+            "comparator": "ibrutinib",
+            "source_ids": [
+              "S29"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "이상반응으로 인한 중단",
+            "value": "14.7 대 21.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "acalabrutinib 대 ibrutinib",
+            "trial_id": "NCT02477696",
+            "effect_measure": "rate",
+            "comparator": "ibrutinib",
+            "source_ids": [
+              "S29"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 감염 30.8% 대 30.0%, 리히터 변환 3.8% 대 4.9%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "pirtobrutinib(BRUIN CLL-321)",
+        "trial_id": "NCT04666038",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.54",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.39-0.75",
+            "arm": "pirtobrutinib 대 idelalisib+rituximab 또는 BR",
+            "population": "cBTKi 치료 후 R/R CLL/SLL 238명",
+            "trial_id": "NCT04666038",
+            "effect_measure": "hazard_ratio",
+            "comparator": "연구자 선택(IdelaR 또는 BR)",
+            "source_ids": [
+              "S34"
+            ],
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "14.0 대 8.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "pirtobrutinib 대 연구자 선택",
+            "trial_id": "NCT04666038",
+            "effect_measure": "median",
+            "comparator": "연구자 선택",
+            "source_ids": [
+              "S34"
+            ],
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          },
+          {
+            "name": "전체생존 위험비(비보정)",
+            "value": "1.09",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.68-1.75",
+            "arm": "pirtobrutinib 대 연구자 선택",
+            "trial_id": "NCT04666038",
+            "note": "전체생존은 개선되지 않았다(교차 투여 등 해석은 열람하지 않음).",
+            "effect_measure": "hazard_ratio",
+            "comparator": "연구자 선택",
+            "source_ids": [
+              "S34"
+            ],
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 57.7% 대 73.4%, 이상반응으로 인한 중단 17.2% 대 34.9%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "pirtobrutinib(BRUIN CLL-314)",
+        "trial_id": "NCT05254743",
+        "metrics": [
+          {
+            "name": "독립 심사 ORR(전체 ITT)",
+            "value": "87.0 대 78.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "ORR 비 1.11(95% CI 1.03-1.19)",
+            "arm": "pirtobrutinib 대 ibrutinib",
+            "population": "BTK 억제제 미치료 CLL/SLL 662명",
+            "trial_id": "NCT05254743",
+            "effect_measure": "proportion",
+            "comparator": "ibrutinib",
+            "source_ids": [
+              "S35"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "심방세동과 조동, 고혈압이 pirtobrutinib군에서 더 적었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S35"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tacabrutideg(CaDAnCe-101)",
+        "trial_id": "NCT05006716",
+        "metrics": [
+          {
+            "name": "객관적 반응률, CLL/SLL",
+            "value": "85",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI 74-93",
+            "population": "R/R CLL/SLL(이전 치료 중앙값 4회)",
+            "trial_id": "NCT05006716",
+            "effect_measure": "proportion",
+            "source_ids": [
+              "S40"
+            ],
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "name": "객관적 반응률, WM",
+            "value": "81",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI 67-92",
+            "population": "R/R WM(이전 치료 중앙값 3회)",
+            "trial_id": "NCT05006716",
+            "effect_measure": "proportion",
+            "source_ids": [
+              "S40"
+            ],
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 호중구감소 22%, 폐렴 10%, 빈혈 7%, 치료 관련 사망 4명(2%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "remibrutinib(REMIX-1)",
+        "trial_id": "NCT05030311",
+        "metrics": [
+          {
+            "name": "12주 UAS7 변화(최소제곱 평균)",
+            "value": "-20.0 대 -13.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "remibrutinib 25 mg 하루 2회 대 위약",
+            "population": "H1 항히스타민 후 증상 있는 CSU 470명",
+            "trial_id": "NCT05030311",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "source_ids": [
+              "S42"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "12주 UAS7 6 이하",
+            "value": "49.8 대 24.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "remibrutinib 대 위약",
+            "trial_id": "NCT05030311",
+            "effect_measure": "proportion",
+            "comparator": "위약",
+            "source_ids": [
+              "S42"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "점상출혈 3.8% 대 0.3%(REMIX-1과 2 병합).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S42"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "remibrutinib(REMIX-2)",
+        "trial_id": "NCT05032157",
+        "metrics": [
+          {
+            "name": "12주 UAS7 변화(최소제곱 평균)",
+            "value": "-19.4 대 -11.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "remibrutinib 대 위약",
+            "population": "CSU 455명",
+            "trial_id": "NCT05032157",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "source_ids": [
+              "S42"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "12주 UAS7 6 이하",
+            "value": "46.8 대 19.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "remibrutinib 대 위약",
+            "trial_id": "NCT05032157",
+            "effect_measure": "proportion",
+            "comparator": "위약",
+            "source_ids": [
+              "S42"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 전체와 중대 이상반응 비율은 위약과 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S42"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "rilzabrutinib(LUNA-3)",
+        "trial_id": "NCT04562766",
+        "metrics": [
+          {
+            "name": "지속 혈소판 반응(24주 이중맹검)",
+            "value": "23.3 대 0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "위험차 23.1(95% CI 15.95-30.31), p<0.0001",
+            "arm": "rilzabrutinib 400 mg 하루 2회 대 위약",
+            "population": "지속성 또는 만성 ITP 202명(133 대 69)",
+            "trial_id": "NCT04562766",
+            "numerator": "31",
+            "denominator": "133",
+            "effect_measure": "proportion",
+            "comparator": "위약",
+            "source_ids": [
+              "S11"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "공개표지 기간 치료 관련 3등급 이상 이상반응 4명(2%): 고혈압, 점상출혈, 간질성 폐질환, 기관지폐 아스페르길루스증과 CMV. 라벨은 중증 감염과 간손상을 경고한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S48",
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "remibrutinib(REMODEL-1)",
+        "trial_id": "NCT05147220",
+        "metrics": [
+          {
+            "name": "연간 재발률",
+            "value": "0.073 대 0.112",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "비 0.648(95% CI 0.453-0.927), p=0.018",
+            "arm": "remibrutinib 100 mg 하루 2회 대 teriflunomide 14 mg",
+            "population": "RMS 1000명",
+            "trial_id": "NCT05147220",
+            "effect_measure": "rate",
+            "comparator": "teriflunomide",
+            "source_ids": [
+              "S43"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 중단 3.1% 대 5.8%(REMODEL 병합), 논문은 간 안전성 우려가 없다고 기술.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tolebrutinib(HERCULES)",
+        "trial_id": "NCT04411641",
+        "metrics": [
+          {
+            "name": "6개월 확정 장애 진행",
+            "value": "22.6 대 30.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "위험비 0.69(95% CI 0.55-0.88), p=0.003",
+            "arm": "tolebrutinib 60 mg 대 위약",
+            "population": "nrSPMS 1131명",
+            "trial_id": "NCT04411641",
+            "effect_measure": "proportion",
+            "comparator": "위약",
+            "source_ids": [
+              "S44"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 이상반응 15.0% 대 10.4%, ALT 3배 초과 4.0% 대 1.6%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S44"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tolebrutinib(GEMINI 1)",
+        "trial_id": "NCT04410978",
+        "metrics": [
+          {
+            "name": "연간 재발률",
+            "value": "0.13 대 0.12",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "비 1.06(95% CI 0.81-1.39), p=0.67",
+            "arm": "tolebrutinib 대 teriflunomide",
+            "population": "RMS 974명",
+            "trial_id": "NCT04410978",
+            "effect_measure": "rate",
+            "comparator": "teriflunomide",
+            "source_ids": [
+              "S45"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "점상출혈 4.5% 대 0.3%, 월경과다 2.6% 대 1.0%(GEMINI 1과 2 병합).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S45"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "fenebrutinib(FENhance 1)",
+        "trial_id": "NCT04586010",
+        "metrics": [
+          {
+            "name": "연간 재발률 감소",
+            "value": "51.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "p<0.001",
+            "arm": "fenebrutinib 대 teriflunomide",
+            "trial_id": "NCT04586010",
+            "note": "Roche 보도자료(WebFetch 요약). 원문 대조 필요. 감소율의 정의와 신뢰구간은 미확인.",
+            "effect_measure": "other",
+            "comparator": "teriflunomide",
+            "source_ids": [
+              "S17"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ALT 3배 초과 7.3% 대 5.7%, Hy 법칙 1건. 사망은 FENhance 1과 2 합쳐 7명(0.9%) 대 1명(0.1%).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "fenebrutinib(FENhance 2)",
+        "trial_id": "NCT04586023",
+        "metrics": [
+          {
+            "name": "연간 재발률 감소",
+            "value": "58.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "p<0.0001",
+            "arm": "fenebrutinib 대 teriflunomide",
+            "trial_id": "NCT04586023",
+            "note": "Roche 보도자료(WebFetch 요약). 원문 대조 필요.",
+            "effect_measure": "other",
+            "comparator": "teriflunomide",
+            "source_ids": [
+              "S17"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ALT 3배 초과 5.6% 대 5.6%, Hy 법칙 1건.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "teriflunomide 14 mg(재발형 MS 활성 대조)",
+        "trial_id": "NCT04410978",
+        "metrics": [
+          {
+            "name": "연간 재발률(대조군)",
+            "value": "0.12",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "teriflunomide",
+            "population": "GEMINI 1",
+            "trial_id": "NCT04410978",
+            "effect_measure": "rate",
+            "source_ids": [
+              "S45"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "regimen": "idelalisib+rituximab 또는 bendamustine+rituximab(cBTKi 치료 후 CLL 대조)",
+        "trial_id": "NCT04666038",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(대조군)",
+            "value": "8.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 8.1-10.4",
+            "arm": "연구자 선택",
+            "trial_id": "NCT04666038",
+            "effect_measure": "median",
+            "source_ids": [
+              "S34"
+            ],
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "evobrutinib(RMS)",
+        "stage_stopped": "3상 evolutionRMS 1과 2, 종료(TERMINATED)",
+        "reason": {
+          "text": "teriflunomide 대비 연간 재발률 0.11 대 0.11과 0.15 대 0.14로 1차 평가변수 미충족. 회사 발표에 따르면 teriflunomide군 연간 재발률이 다른 3상보다 낮았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S86",
+            "S87"
+          ]
+        },
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "program": "tolebrutinib(PPMS, PERSEUS)",
+        "stage_stopped": "3상 완료, 의미 있는 이익 없음",
+        "reason": {
+          "text": "PERSEUS(PPMS)에서 의미 있는 이익이 없었다(tolebrutinib 간 안전성 개요 논문). PPMS 허가 신청을 하지 않는다는 보도는 2차 출처로만 접했고 1차 확인은 미확인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S80"
+          ]
+        },
+        "source_ids": [
+          "S47",
+          "S80"
+        ]
+      },
+      {
+        "program": "tolebrutinib(nrSPMS, 미국)",
+        "stage_stopped": "FDA 완전 응답 서한(CRL), 2025-12-24 발표",
+        "reason": {
+          "text": "FDA가 CRL을 발행했으며 사유는 Sanofi 발표에 명시되지 않았다. Sanofi는 FDA의 이전 피드백과 달라진 방향이라고 밝혔다. 간손상은 3상 안전성 분석에서 확인된 주요 위험이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S47"
+          ]
+        },
+        "source_ids": [
+          "S23",
+          "S24"
+        ]
+      },
+      {
+        "program": "tolebrutinib(RMS, GEMINI 1과 2)",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "연간 재발률이 teriflunomide와 차이가 없었다(비 1.06, 1.00).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "program": "ibrutinib(MCL, MZL 가속승인)",
+        "stage_stopped": "미국 적응증 철회",
+        "reason": {
+          "text": "확증 3상 SHINE은 PFS를 충족했으나 독성이 컸고 SELENE은 PFS를 충족하지 못해 AbbVie가 2023-04 철회 의사를 발표했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "program": "rilzabrutinib(천포창)과 tolebrutinib(중증근무력증)",
+        "stage_stopped": "3상 종료(TERMINATED)",
+        "reason": {
+          "text": "두 시험의 종료 사유는 ClinicalTrials.gov 상태만 확인했고 사유는 미확인이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "NCT03762265, NCT05132569(n=6)."
+        },
+        "source_ids": [
+          "S79",
+          "S81"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "혈액암에서 후발 진입은 분해제(이미 3상)와 차세대 비공유결합 억제제(3상)가 선점해 좁다. 공백은 비C481 변이와 A428D 범내성 환자, BCL2 병용 고정기간 요법이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S61",
+          "S65",
+          "S39"
+        ]
+      },
+      {
+        "text": "면역질환에서는 CSU와 ITP는 승인 약물이 선점했고, 다발경화증은 CNS 투과 약물 4개가 3상에서 경쟁한다. 면역성 신장질환, 식품 알레르기, 화농성 한선염은 아직 3상 초기이거나 1/2상이라 진입 여지가 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S88",
+          "S73",
+          "S72"
+        ]
+      },
+      {
+        "text": "신약 후보가 안전성(간독성, 사망 불균형)에서 계열 경고를 피할 수 있다는 근거를 제시하는 것이 승인 가능성에 중요하다. tolebrutinib 미국 CRL과 fenebrutinib의 사망 불균형이 이를 시사한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S23",
+          "S17"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "fenebrutinib FDA 결정(RMS와 PPMS)",
+        "why_it_matters": "승인되면 미국 최초의 BTK 억제제 다발경화증 승인이 되며 간독성과 사망 불균형 때문에 라벨 문구가 계열 전체의 기준이 된다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "event": "분해제 3상 첫 결과(tacabrutideg, bexobrutideg)",
+        "why_it_matters": "pirtobrutinib 대조군 대비 우월성이 확인되면 BTK 억제제 이후 치료의 표준이 바뀌고 Roche와 BeOne 프로그램 가치가 정해진다.",
+        "expected_date": "2028(1차 완료 예정 2028-04, 2029-10)",
+        "source_ids": [
+          "S61",
+          "S65"
+        ]
+      },
+      {
+        "event": "civorebrutinib 1b/2상과 PMN 자료 공개",
+        "why_it_matters": "Travere 계약(선급 1.125억 달러)의 근거인 PMN 개념입증이 수치로 확인되어야 면역성 신장질환 확장 가치가 정해진다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S21",
+          "S88"
+        ]
+      },
+      {
+        "event": "orelabrutinib의 SPMS와 PPMS 3상",
+        "why_it_matters": "PERSEUS 실패 이후 진행형 MS에서 BTK 억제의 효능이 재입증되는지 결정한다.",
+        "expected_date": "2030-06(1차 완료 예정)",
+        "source_ids": [
+          "S83",
+          "S84"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Lupeng Pharmaceuticals(rocbrutinib)",
+        "country": "중국",
+        "stage": "중국 승인(MCL, 2026-06), 3상 진행",
+        "funding": {
+          "text": "투자 유치 내역은 이번 조회에서 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S53",
+          "S69"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Newave Pharmaceutical(rocbrutinib 글로벌 3상 ROCKET-CLL 후원)",
+        "country": "미확인",
+        "stage": "3상(NCT07342478, 모집 중)",
+        "funding": {
+          "text": "투자 유치 내역은 이번 조회에서 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S68"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-06-08",
+        "date_precision": "day",
+        "licensor": "Nurix Therapeutics",
+        "licensee": "Roche",
+        "asset": "bexobrutideg(NX-5948), BTK 분해제. 혈액악성종양(CLL), 면역(CSU), 신경(MS) 전 적응증",
+        "deal_type": "collaboration",
+        "upfront": "USD 700 million(현금, Nurix 수령)",
+        "milestones": "개발, 규제, 매출 마일스톤 합산으로 선급 포함 총 최대 USD 2.3 billion. 개별 금액은 미공개. 개발비 분담 Nurix 40%, Roche 60%. 미국 손익 균등 분담과 공동 상업화. 미국 외 Roche가 상업화하고 Nurix는 낮은 10%대에서 높은 10%대 로열티",
+        "value_total": "최대 23억 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S19"
+        ],
+        "note": "Nurix 8-K 보도자료(SEC Ex.99.1)는 2026-06-07 발표로, Roche 보도자료는 2026-06-08로 표기되어 있다. 후보 파일의 날짜(06-08)는 Roche 기준이다. 종결은 2026 3분기 예상이었고 HSR 승인 발표 보도(제목)는 있으나 종결일은 확인하지 않았다. 후보 파일의 총액 23.0억 달러는 1차 출처와 일치한다. 2건의 1차 출처가 일치하나 WebFetch 요약을 거쳤다."
+      },
+      {
+        "date": "2026-06-02",
+        "date_precision": "day",
+        "licensor": "Everest Medicines",
+        "licensee": "Travere Therapeutics",
+        "asset": "civorebrutinib(EVER001), 가역 공유결합 BTK 억제제. 면역매개 신장질환",
+        "deal_type": "license",
+        "upfront": "USD 112.5 million(Travere 지급)",
+        "milestones": "임상, 규제, 상업 마일스톤 합계 약 USD 1.03 billion(최대 5개 적응증). 단계별 금액 미공개. 로열티는 순매출 구간별로 높은 한 자릿수에서 두 자릿수 퍼센트. 지역은 중국과 일부 동아시아와 동남아시아를 제외한 전 세계",
+        "value_total": "약 11.4억 달러(선급 1.125억과 마일스톤 약 10.3억의 합, 산술 합계)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S21"
+        ],
+        "note": "계약 체결일은 8-K상 2026-06-01, 8-K 서명과 보도자료는 2026-06-02다. 후보 파일의 BTK inhibitor(covalent reversible) 표기는 일치한다. 적응증은 공시에 'immune-mediated kidney diseases'로만 있고 PMN 1/2상 개념입증, FSGS와 MCD 계획은 보도자료 기준이다(수치 미공개). 발효는 HSR 대기기간 만료가 조건이었고 발효일은 확인하지 않았다."
+      },
+      {
+        "date": "2025-10-08",
+        "date_precision": "day",
+        "licensor": "InnoCare Pharma",
+        "licensee": "Zenas BioPharma",
+        "asset": "orelabrutinib(BTK, MS 전 세계 독점, 비종양 분야는 중화권과 동남아 제외) 외 IL-17AA/AF 억제제와 TYK2 억제제 등 총 3개 자산",
+        "deal_type": "license",
+        "upfront": "선급과 단기 마일스톤을 합쳐 최대 USD 100 million 현금과 Zenas 보통주 최대 7,000,000주(분리된 선급액은 미공개)",
+        "milestones": "3개 자산의 선급, 단기, 개발과 규제, 매출 마일스톤 합계가 USD 2 billion 초과. 로열티는 순매출 기준 최대 10%대 후반(tiered). InnoCare는 orelabrutinib의 종양 분야 전 세계 권리 보유",
+        "value_total": "2 billion 달러 초과(3개 자산 합계, BTK 단독 금액 아님)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22"
+        ],
+        "note": "후보 파일은 이 건을 BTK inhibitor 20.0억 달러로 적었으나 1차 출처는 3개 자산 패키지 총액이다. BTK 단독 가치로 인용하면 안 된다. 같은 날 Zenas의 약 1.2억 달러 사모 유상증자 발표는 계약 조건이 아니다. 1차 출처는 Zenas 8-K 보도자료 1건(WebFetch 요약)이며 InnoCare HKEX 공시는 조회하지 않았다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도가 소진되어(2027-01-22 초기화 안내) 조회하지 못했다. Firecrawl도 크레딧이 소진되었다. Orange Book은 조회하지 않았다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "fenebrutinib 또는 후속 CNS 투과형 약물이 간독성이나 사망 불균형으로 FDA 승인에 실패하면 다발경화증 가설이 계열 안전성 문제로 약화된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S17",
+          "S23"
+        ]
+      },
+      {
+        "text": "분해제 3상이 pirtobrutinib 대조군 대비 우월성을 보이지 못하거나 A428D 범내성 클론이 임상적으로 빠르게 선택되면 혈액암 후속 모달리티 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39",
+          "S61"
+        ]
+      },
+      {
+        "text": "면역성 신장질환(civorebrutinib)에서 PMN 외 FSGS, MCD, IgAN의 반응이 확인되지 않으면 면역질환 확장 가설이 약화된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S88"
+        ]
+      },
+      {
+        "text": "BTK 억제 관련 심방세동, 출혈, 간독성이 on-target으로 확인되면 선택성 개선만으로는 안전성 차별화가 불가능하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S49",
+          "S47"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "fenebrutinib FDA 심사 결정(우선심사)",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "event": "remibrutinib 대 dupilumab CSU 3상(NCT06868212) 1차 완료",
+        "expected_date": "2027-02-22",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S71"
+        ]
+      },
+      {
+        "event": "nemtabrutinib 미치료 CLL 3상(NCT05624554) 1차 완료",
+        "expected_date": "2027-05-19",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S60"
+        ]
+      },
+      {
+        "event": "BRUIN CLL-314(pirtobrutinib 대 ibrutinib) 1차 완료",
+        "expected_date": "2027-10",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56"
+        ]
+      },
+      {
+        "event": "LUNA 4(rilzabrutinib 조기 ITP) 1차 완료",
+        "expected_date": "2027-11-05",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S75"
+        ]
+      },
+      {
+        "event": "BRUIN MCL-321(pirtobrutinib 대 승인 BTK 억제제) 1차 완료",
+        "expected_date": "2027-11",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S57"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "C481 변이 환자만 따로 본 pirtobrutinib BRUIN CLL-321 하위집단과 비C481 변이 환자의 반응은 어떻게 다른가.",
+      "tacabrutideg와 bexobrutideg 3상의 대조군(pirtobrutinib)과 환자 선택 기준은 BTK 변이를 요구하는가, 요구하지 않는가.",
+      "A428D와 L528W 같은 범내성 변이가 분해제 치료 후 얼마나 자주 선택되며 venetoclax 병용이 이를 막는가.",
+      "다발경화증 BTK 억제제의 간독성과 사망 불균형이 약물 고유(대사체)인지 계열 효과인지, 간검사 감시 일정이 허용 가능한 라벨인가.",
+      "civorebrutinib의 PMN 1/2상 정량 자료(항PLA2R 항체 반응, 단백뇨 관해율)와 FSGS, MCD, IgAN 확장 근거는 무엇인가.",
+      "BTK 선택성과 심방세동, 출혈의 관계를 별도 비교한 무작위 자료가 있는가(ALPINE, ELEVATE-RR, BRUIN CLL-314 외)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "BTK 억제제가 혈액암과 면역질환에서 공통으로 작동하는 근거는 무엇인가.",
+        "answer_logic": {
+          "text": "BCR과 Fc 수용체 신호의 공통 노드가 BTK다. 혈액암은 BCR 신호 의존, 면역질환은 B세포와 골수계 세포 활성화로 설명되며 CSU와 ITP는 위약 대조 3상으로 확인되었다. 다발경화증은 결과가 갈린다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S42",
+            "S11",
+            "S45",
+            "S43"
+          ]
+        },
+        "source_ids": [
+          "S42",
+          "S11"
+        ]
+      },
+      {
+        "question": "C481 변이가 있으면 BTK 억제는 끝난 것인가.",
+        "answer_logic": {
+          "text": "C481S는 공유결합 억제제 내성이지만 비공유결합 pirtobrutinib은 이후 3상 PFS를 개선했다. 이후 비C481 변이와 A428D가 새 내성이므로 BTK 계열의 순차 치료와 분해제, BCL2 병용이 대응이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S27",
+            "S34",
+            "S36",
+            "S39"
+          ]
+        },
+        "source_ids": [
+          "S34",
+          "S36"
+        ]
+      },
+      {
+        "question": "Nurix-Roche, Everest-Travere, InnoCare-Zenas 거래의 가치는 얼마인가.",
+        "answer_logic": {
+          "text": "Nurix-Roche는 선급 7억 달러에 총 최대 23억 달러, Everest-Travere는 선급 1.125억 달러에 총 약 11.4억 달러, InnoCare-Zenas는 3개 자산 패키지 총 20억 달러 초과이며 BTK 단독 가치가 아니다. 모두 마일스톤 포함 최대액이고 확정액이 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S18",
+            "S19",
+            "S20",
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S18",
+          "S20",
+          "S22"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환, 마우스 표현형, 약물 후보(35개 중 10개 반환)",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "SIGNOR와 Reactome, WikiPathways WP23",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "SIGNOR, Reactome, WikiPathways",
+        "note": "BTK 인산화 기질과 상류 키나아제, BCR 경로 소속",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "name": "BTK 키나아제 도메인 시퀀싱(C481, T474, L528, A428)",
+        "type": "변이 검사",
+        "vendor_or_source": "BRUIN 임상 분석에서 사용된 DNA 시퀀싱",
+        "note": "동반진단 승인 제품은 미확인",
+        "source_ids": [
+          "S36",
+          "S39"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "24869598",
+        "title": "Resistance mechanisms for the BTK inhibitor ibrutinib (NEJM 2014)",
+        "why": "C481S와 PLCG2 변이라는 획득 내성 기전을 처음 보였다.",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "36511784",
+        "title": "Zanubrutinib or Ibrutinib in R/R CLL (ALPINE, NEJM 2023)",
+        "why": "BTK 억제제 간 직접 비교에서 선택성 높은 약물의 PFS와 심장 안전성 우위를 보였다.",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "40479620",
+        "title": "BRUIN CLL-321, pirtobrutinib 3상 (JCO 2025)",
+        "why": "비공유결합 억제제가 cBTKi 치료 후 CLL에서 PFS를 개선한 무작위 3상이다.",
+        "source_ids": [
+          "S34"
+        ]
+      },
+      {
+        "pmid": "41055698",
+        "title": "Genomic determinants of response and resistance to pirtobrutinib (Blood 2026)",
+        "why": "C481 변이와 비C481 획득 변이(T474, L528W)의 빈도를 정량했다.",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "pmid": "42484277",
+        "title": "Molecular and Structural Basis of Pan-Resistance to BTK Degraders and Inhibitors (Cancer Discov 2026)",
+        "why": "A428D 범내성과 venetoclax 병용 완화를 보여 분해제 내성 가설을 제공한다.",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "pmid": "43192596",
+        "title": "Tacabrutideg CaDAnCe-101 phase 1 (Lancet 2026)",
+        "why": "BTK 분해제의 1상 반응률과 안전성 첫 대규모 보고다.",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "pmid": "40043237",
+        "title": "Remibrutinib in Chronic Spontaneous Urticaria (NEJM 2025)",
+        "why": "면역질환(CSU)에서 위약 대조 3상 충족과 승인의 근거다.",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "pmid": "42915009",
+        "title": "Remibrutinib versus teriflunomide in RMS (REMODEL, Lancet 2026)",
+        "why": "다발경화증에서 활성 대조 대비 재발률 우월성을 보인 3상이다.",
+        "source_ids": [
+          "S43"
+        ]
+      },
+      {
+        "pmid": "40202696",
+        "title": "Tolebrutinib in nrSPMS (HERCULES, NEJM 2025)",
+        "why": "진행형 MS에서 BTK 억제의 장애 진행 효과와 간효소 상승 위험을 함께 보였다.",
+        "source_ids": [
+          "S44"
+        ]
+      },
+      {
+        "pmid": "42546561",
+        "title": "Tolebrutinib liver safety: A detailed overview (2026)",
+        "why": "계열 간독성 위험의 정량 근거(ALT 3배 초과 4.7%, Hy 법칙 0.20%)다.",
+        "source_ids": [
+          "S47"
+        ]
+      }
+    ]
+  }
+}

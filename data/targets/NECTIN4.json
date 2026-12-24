@@ -1,0 +1,3527 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "NECTIN4",
+    "hgnc_id": "HGNC:19688",
+    "approved_name": "nectin cell adhesion molecule 4",
+    "aliases": [
+      "Nectin-4",
+      "PVRL4",
+      "PRR4",
+      "LNIR",
+      "EDSS1"
+    ],
+    "isoform_focus": "해당 없음",
+    "ensembl_gene_id": "ENSG00000143217",
+    "uniprot": [
+      "Q96NY8"
+    ],
+    "locus": "1번 염색체 161,070,988-161,090,045 (Open Targets 26.12 기재, 음성 가닥)",
+    "protein_family": "nectin 세포 접착 분자 계열의 제1형 단일 막관통 면역글로불린 슈퍼패밀리 단백질. 세포막과 부착 연접에 위치하고 분비형도 보고됨"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": "2026-08-04",
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "Open Targets 26.12 경로 필드 경유로 R-HSA-418990, R-HSA-420597 2건 확인. Reactome ContentService 직접 조회는 접근 거부(403)",
+      "signor": "조회 시도했으나 응답이 비어 있어 확인하지 못함(미확인)",
+      "wikipathways": "조회하지 못함(미확인)"
+    },
+    "note": "fda_label_effective에는 PADCEV 라벨 발효일 2026-08-04(openFDA 라벨 effective_time)를 적었다. Drugs@FDA 제출 이력은 2026-07-10 효능 보충까지 확인했다."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "fda_label",
+      "value": "b5631d3e-4604-4363-8f20-11dfc5a4a8ed",
+      "title": "PADCEV (enfortumab vedotin-ejfv) FDA label, 발효 2026-08-04 (openFDA label API, BLA761137)",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:b5631d3e-4604-4363-8f20-11dfc5a4a8ed",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S2",
+      "type": "fda_approval",
+      "value": "BLA761137",
+      "title": "Drugs@FDA 제출 이력(openFDA drugsfda API): ORIG-1 2019-12-18, 효능 보충 2021-07-09, 2023-12-15, 2025-11-21, 2026-07-10",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:padcev",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "38446675",
+      "title": "Enfortumab Vedotin and Pembrolizumab in Untreated Advanced Urothelial Cancer (EV-302). N Engl J Med 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38446675/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "42485627",
+      "title": "Enfortumab Vedotin and Pembrolizumab in Cisplatin-Eligible Bladder Cancer (EV-304). N Engl J Med 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42485627/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S5",
+      "type": "nct",
+      "value": "NCT06933329",
+      "title": "Zelenectide Pevedotin in NECTIN4 Amplified Advanced or Metastatic Non-small Cell Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06933329",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "41707170",
+      "title": "Perioperative Enfortumab Vedotin and Pembrolizumab in Bladder Cancer (cisplatin-ineligible MIBC, EV-303). N Engl J Med 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41707170/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "40288679",
+      "title": "Bulumtatug Fuvedotin (BFv, 9MW2821), a next-generation Nectin-4 targeting antibody-drug conjugate, in patients with advanced solid tumors: a first-in-human phase I/II study. Ann Oncol 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40288679/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S8",
+      "type": "nct",
+      "value": "NCT06692166",
+      "title": "A Study to Evaluate 9MW2821 Versus Treatment of Physician's Choice for Subjects With Recurrent or Metastatic Cervical Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06692166",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT06738251",
+      "title": "A Phase III Study of SHR-A2102 Versus Investigator-selected Therapy in Advanced Urothelial Carcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT06738251",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "42754439",
+      "title": "Enfortumab vedotin-related cutaneous toxicity: Clinical features, pathogenesis and management. J Dermatol Sci 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42754439/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "41197088",
+      "title": "First-in-Human, Phase I/II Dose Escalation and Expansion Study of Zelenectide Pevedotin in Patients With Advanced Solid Tumors: Results From Monotherapy Dose Escalation. J Clin Oncol 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41197088/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT04225117",
+      "title": "EV-202: A Study to Evaluate Enfortumab Vedotin in Subjects With Locally Advanced or Metastatic Malignant Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT04225117",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S13",
+      "type": "nct",
+      "value": "NCT06196736",
+      "title": "A Study to Evaluate 9MW2821 Versus Chemotherapy in Subjects With Previously Treated Locally Advanced or Metastatic Urothelial Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06196736",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT07526792",
+      "title": "SYS6002 vs Chemotherapy in Patients With Locally Advanced or Metastatic Urothelial Carcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT07526792",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S15",
+      "type": "fda_approval",
+      "value": "2026-07-10",
+      "title": "FDA: pembrolizumab or pembrolizumab and berahyaluronidase alfa-pmph each with enfortumab vedotin-ejfv for MIBC (cisplatin-eligible 포함), 2026-07-10",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-enfortumab-vedotin",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "38384285",
+      "title": "A pharmacovigilance study on antibody-drug conjugate (ADC)-related neurotoxicity based on the FDA adverse event reporting system (FAERS). Front Pharmacol 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38384285/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT06592326",
+      "title": "9MW2821 in Combination With Toripalimab vs Standard Chemotherapy in Locally Advanced or Metastatic Urothelial Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06592326",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT06225596",
+      "title": "Study BT8009-230 in Participants With Locally Advanced or Metastatic Urothelial Cancer (Duravelo-2)",
+      "url": "https://clinicaltrials.gov/study/NCT06225596",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S19",
+      "type": "company_release",
+      "value": "Bicycle ASCO 2026",
+      "title": "Bicycle Therapeutics 보도자료 표제: to Present Initial Duravelo-2 Data at 2026 ASCO Annual Meeting (본문 미열람)",
+      "url": "https://investors.bicycletherapeutics.com/news-releases/news-release-details/bicycle-therapeutics-present-initial-duravelo-2-data-2026-asco",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "33577729",
+      "title": "Enfortumab Vedotin in Previously Treated Advanced Urothelial Carcinoma (EV-301). N Engl J Med 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33577729/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S21",
+      "type": "fda_approval",
+      "value": "2025-11-21",
+      "title": "FDA: pembrolizumab with enfortumab vedotin-ejfv for muscle invasive bladder cancer (cisplatin-ineligible), 2025-11-21",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT07556848",
+      "title": "A Study of 9MW2821 Versus Chemotherapy in Participants With Previously Treated Locally Advanced or Metastatic Triple-Negative Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07556848",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT07393542",
+      "title": "A Trial of SHR-A2102 With Adebrelimab in Locally Advanced or Metastatic Urothelial Carcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT07393542",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT07418749",
+      "title": "A Study of SHR-A2102 Versus Investigator's Choice of Chemotherapy in Patients With Platinum-based Chemotherapy and PD-(L)1 Inhibitor Treatment Failed Recurrent or Metastatic Cervical Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07418749",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT06879145",
+      "title": "Clinical Study on the Treatment of MIBC Patients With SHR-A2102 Injection Combined With Adebrelimab (SHR-1316)",
+      "url": "https://clinicaltrials.gov/study/NCT06879145",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT07230626",
+      "title": "SYS6002 vs Chemotherapy in Recurrent or Metastatic Cervical Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07230626",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT06840483",
+      "title": "Study of Zelenectide Pevedotin in Participants With Advanced Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06840483",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "36112771",
+      "title": "BT8009; A Nectin-4 Targeting Bicycle Toxin Conjugate for Treatment of Solid Tumors. Mol Cancer Ther 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36112771/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT07374549",
+      "title": "SYS6002 vs PADCEV in Patients With Advanced Urothelial Carcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT07374549",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT04561362",
+      "title": "Study BT8009-100 in Subjects With Nectin-4 Expressing Advanced Malignancies (Duravelo-1)",
+      "url": "https://clinicaltrials.gov/study/NCT04561362",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S31",
+      "type": "open_targets",
+      "value": "ENSG00000143217",
+      "title": "Open Targets Platform 26.12, NECTIN4 (ENSG00000143217) 타깃 페이지 질의",
+      "url": "https://platform.opentargets.org/target/ENSG00000143217",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "20691405",
+      "title": "Mutations in PVRL4, encoding cell adhesion molecule nectin-4, cause ectodermal dysplasia-syndactyly syndrome. Am J Hum Genet 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20691405/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "27013195",
+      "title": "Enfortumab Vedotin Antibody-Drug Conjugate Targeting Nectin-4 Is a Highly Potent Therapeutic Agent in Multiple Preclinical Cancer Models. Cancer Res 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27013195/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "17474988",
+      "title": "Nectin-4 is a new histological and serological tumor associated marker for breast cancer. BMC Cancer 2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17474988/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT06492005",
+      "title": "A Clinical Study of 9MW2821 (and PD-1 Inhibitor) in Locally Advanced or Metastatic Triple-Negative Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06492005",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "42636836",
+      "title": "SHR-A2102, a nectin-4 directed antibody-drug conjugate, in patients with pretreated advanced solid tumours: a multicentre, single-arm, phase 1 trial. Lancet Oncol 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42636836/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "42084607",
+      "title": "Enfortumab Vedotin plus Pembrolizumab as First-line Treatment in Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma: Results from EV-202. Clin Cancer Res 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42084607/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "41135379",
+      "title": "Phase II trial of enfortumab vedotin in patients with previously treated gastric and esophageal cancers. ESMO Open 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41135379/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT05879627",
+      "title": "To Evaluate the Safety, Tolerance and Pharmacokinetics of BAT8007 for Injection in Patients With Advanced Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT05879627",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S40",
+      "type": "reactome",
+      "value": "R-HSA-420597",
+      "title": "Reactome R-HSA-420597 Nectin/Necl trans heterodimerization 및 R-HSA-418990 Adherens junctions interactions (Open Targets 경로 필드 경유)",
+      "url": "https://reactome.org/content/detail/R-HSA-420597",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "40401457",
+      "title": "Zelenectide pevedotin (BT-8009): a bicyclic peptide toxin conjugate targeting nectin-4 for the treatment of bladder cancer. Expert Opin Investig Drugs 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40401457/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT05322512",
+      "title": "Nectin-4 Targeting ADC Probe for PET Imaging in Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT05322512",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06465069",
+      "title": "NEXUS-01: A Study of LY4052031 in Participants With Advanced or Metastatic Urothelial Cancer or Other Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06465069",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S44",
+      "type": "pmid",
+      "value": "40358559",
+      "title": "Increased Risk of Hyperglycemia in Advanced Urothelial Cancer Patients Treated with Enfortumab Vedotin: A Systematic Review and Meta-Analysis. Cancer Invest 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40358559/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT04223856",
+      "title": "EV-302: Enfortumab Vedotin and Pembrolizumab vs. Chemotherapy Alone in Untreated Locally Advanced or Metastatic Urothelial Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT04223856",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT03924895",
+      "title": "KEYNOTE-905/EV-303: Perioperative Pembrolizumab Plus Cystectomy or Perioperative Pembrolizumab Plus Enfortumab Vedotin Plus Cystectomy Versus Cystectomy Alone (cisplatin-ineligible MIBC)",
+      "url": "https://clinicaltrials.gov/study/NCT03924895",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT04700124",
+      "title": "KEYNOTE-B15/EV-304: Perioperative Enfortumab Vedotin Plus Pembrolizumab Versus Neoadjuvant Chemotherapy for Cisplatin-Eligible MIBC",
+      "url": "https://clinicaltrials.gov/study/NCT04700124",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT03474107",
+      "title": "EV-301: Enfortumab Vedotin Versus Chemotherapy in Previously Treated Locally Advanced or Metastatic Urothelial Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT03474107",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT03219333",
+      "title": "EV-201: A Study of Enfortumab Vedotin for Patients With Locally Advanced or Metastatic Urothelial Bladder Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT03219333",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S50",
+      "type": "press",
+      "value": "OncLive 9MW2821 BTD",
+      "title": "OncLive 기사 표제: China's NMPA grants breakthrough therapy designation to 9MW2821 in advanced urothelial cancer (본문 미열람, 2차 출처)",
+      "url": "https://onclive.com/view/china-s-nmpa-grants-breakthrough-therapy-designation-to-9mw2821-in-advanced-urothelial-cancer",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT06265727",
+      "title": "A Phase 1/2 Study to Investigate CRB-701 in Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06265727",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S52",
+      "type": "press",
+      "value": "BioWorld 694219",
+      "title": "BioWorld 기사 표제: After Padcev, Corbus Nectin line potential $692M-plus; CSPC deal brings phase I prospect aboard (본문 미열람, 2차 출처)",
+      "url": "https://www.bioworld.com/articles/694219-after-padcev-corbus-nectin-line-potential-692m-plus-cspc-deal-brings-phase-i-prospect-aboard",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT06036121",
+      "title": "A Study of ADRX-0706 in Select Advanced Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06036121",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "NECTIN4(Nectin-4)는 기능을 억제하는 표적이 아니라 MMAE 같은 페이로드를 상피성 종양에 전달하는 표면 항원이다. enfortumab vedotin이 요로상피암에서 무작위 3상 다수와 FDA 승인(전이성 1차, 수술 전후 MIBC)으로 임상 검증을 끝냈지만 효과가 표적 때문인지 페이로드 때문인지는 분리되지 않았고, 유방암과 자궁경부암 등 비요로상피암은 단일군 자료와 진행 중인 3상뿐이다. 중국발 ADC 여러 개가 3상에 들어와 있어 신규 진입 여지는 피부와 신경병증 독성 개선, 비요로상피암 적응증, 비항체 모달리티로 좁혀진다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S6",
+        "S4",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "note": "제안, 사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다."
+    },
+    "key_risks": [
+      {
+        "text": "on-target 피부 독성이 구조적 위험이다. Nectin-4는 각질세포와 피부 부속기에 발현하고, PADCEV 라벨에는 SJS와 TEN을 포함한 중증 피부 반응의 상자 경고가 있다. 같은 표적의 후발 ADC도 피부 이상을 공유할 가능성이 높다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S10"
+        ]
+      },
+      {
+        "text": "효과의 표적 의존성이 검증되지 않았다. Nectin-4 발현을 선별 기준으로 쓰지 않고 승인되었고 비표적 대조 ADC와의 비교도 없어, 효능이 표적 매개인지 MMAE 전달의 일반 효과인지 구분되지 않는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "text": "비요로상피암 적응증의 무작위 자료가 없다. 유방암, 자궁경부암, 폐암은 EV-202와 9MW2821, zelenectide의 단일군 반응률만 있고 3상은 진행 중이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7",
+          "S11",
+          "S12",
+          "S8"
+        ]
+      },
+      {
+        "text": "선도 약물이 이미 요로상피암 1차와 수술 전후 MIBC를 선점했고 후발 3상(9MW2821, SHR-A2102, SYS6002)이 중국 중심으로 다수 진행 중이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S9",
+          "S14",
+          "S15"
+        ]
+      },
+      {
+        "text": "MMAE 계열 신경병증은 누적되고 회복이 낮다. 라벨 기준 병용 la/mUC에서 신경병증 환자의 87퍼센트가 마지막 평가 시점에 잔존 증상이 있었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S16"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "9MW2821 단독 vs 화학요법 전이성 요로상피암 3상(NCT06196736) 1차 평가 완료",
+        "expected_date": "2026-09",
+        "basis": "ClinicalTrials.gov primary completion date(추정). 기준일 현재 상태 모집 중이라 일정이 지연되었을 수 있음",
+        "source_ids": [
+          "S13"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "SHR-A2102 요로상피암 3상(NCT06738251) 1차 평가 완료",
+        "expected_date": "2027-07",
+        "basis": "ClinicalTrials.gov primary completion date(추정). 상태 진행 중, 모집 종료",
+        "source_ids": [
+          "S9"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "9MW2821 + toripalimab 1차 요로상피암 3상(NCT06592326) 1차 평가 완료",
+        "expected_date": "2027-09",
+        "basis": "ClinicalTrials.gov primary completion date(추정)",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "9MW2821 자궁경부암 3상(NCT06692166) 1차 평가 완료",
+        "expected_date": "2027-12-09",
+        "basis": "ClinicalTrials.gov primary completion date(추정)",
+        "source_ids": [
+          "S8"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "Duravelo-2(NCT06225596) zelenectide pevedotin 요로상피암 시험 1차 평가 완료",
+        "expected_date": "2028-03",
+        "basis": "ClinicalTrials.gov primary completion date(추정). 초기 자료는 ASCO 2026 발표 예정 공지만 확인",
+        "source_ids": [
+          "S18",
+          "S19"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "enfortumab vedotin은 무작위 3상에서 사전 지정 1차 평가변수를 충족하고 FDA 승인을 받았다. 1차 치료 EV-302(n=886)에서 전체생존 중앙값 31.5개월 대 16.1개월(HR 0.47), 무진행생존 12.5개월 대 6.3개월(HR 0.45)이었고, 후기 라인 EV-301(n=608)에서 전체생존 12.9개월 대 9.0개월(HR 0.70)이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S20",
+              "S1"
+            ]
+          },
+          {
+            "text": "수술 전후 MIBC에서도 무작위 3상 2건이 EFS와 OS를 개선했다. EV-303(시스플라틴 부적격, n=344)은 EFS HR 0.40, OS HR 0.50, EV-304(시스플라틴 적격, n=808)는 EFS HR 0.53, OS HR 0.65이며 FDA 승인은 2025-11-21과 2026-07-10이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S4",
+              "S21",
+              "S15",
+              "S1"
+            ]
+          },
+          {
+            "text": "비요로상피암은 단일군 자료만 있다. bulumtatug fuvedotin(9MW2821) 1/2상에서 1.25 mg/kg군 객관적 반응률은 요로상피암 54.1퍼센트, 자궁경부암 32.1퍼센트, 삼중음성 유방암 50퍼센트였고, zelenectide pevedotin 1상 전체 24퍼센트였다. 대조군 비교 자료는 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S11"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "효과의 표적 의존성이 분리되지 않았다. 승인 근거 3상은 모두 Nectin-4 발현 선별 없이 설계되었고, Nectin-4를 겨냥하지 않는 동일 페이로드 ADC 대조는 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S3"
+            ]
+          },
+          {
+            "text": "EV-304의 전체생존 p값이 라벨(0.0029)과 NEJM 초록(양측 0.006)에서 다르게 표기되어 있다. 방향과 HR은 같으며 분석 시점 또는 검정 방식 차이로 추정되나 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S4"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "범위별로 나누었다. 요로상피암 범위는 기준 문면상 상(무작위 3상 충족과 승인, 가장 앞선 범위)이다. 판정 기준 0절 7항에 따라 ADC 전달형 효과의 표적 의존성 미분리는 중, 비요로상피암(유방암, 자궁경부암, 폐암 등)은 단일군뿐이어서 하로 두고, 추가 규칙에 따라 가장 낮은 범위를 대표로 두었다. 대표 하는 비요로상피암 기준이며 요로상피암만 보면 상이다. 사용자 확정과 상위 모델 검토 필요.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "요로상피암(1차 전이성, 후기 라인, 수술 전후 MIBC)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "EV-301, EV-302, EV-303, EV-304 무작위 3상 충족과 FDA 승인이 확인된다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S20",
+                  "S3",
+                  "S6",
+                  "S4",
+                  "S1"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "가장 앞선(승인) 범위. 등급 상."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ADC 전달형 전체(표적 발현 의존성 미분리)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "효과가 Nectin-4 발현 때문인지 MMAE 페이로드 때문인지 분리되지 않아 낮은 쪽으로 적었다. 사용자 확정과 상위 모델 검토 필요.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S3"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비요로상피암(유방암, 자궁경부암, 폐암, 두경부암 등)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "EV-202 2상과 9MW2821, zelenectide 1상은 단일군 반응률이며 무작위 대조 자료는 확인하지 못했다. 9MW2821 자궁경부암 3상(NCT06692166)과 삼중음성 유방암 3상(NCT07556848)은 결과 전이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S7",
+                  "S11",
+                  "S12",
+                  "S8",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "요로상피암(1차 전이성, 후기 라인, 수술 전후 MIBC)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "비요로상피암(유방암, 자궁경부암, 폐암, 두경부암 등)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 1개 있다. enfortumab vedotin(PADCEV)이 요로상피암에서 FDA 승인되었다(BLA761137, 라벨 발효 2026-08-04).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "text": "연구자 주도를 제외한 3상 경쟁 프로그램이 2개 이상이다. 9MW2821(NCT06196736, NCT06592326, NCT06692166)과 SHR-A2102(NCT06738251, NCT07393542, NCT07418749, NCT06879145 2/3상)가 3상 진행 중이고, SYS6002(NCT07526792, NCT07230626)는 3상이 등록되었으나 모집 전이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S17",
+              "S8",
+              "S9",
+              "S23",
+              "S24",
+              "S25",
+              "S14",
+              "S26"
+            ]
+          },
+          {
+            "text": "선도 약물은 Seagen(라벨 제조사 표기)과 Astellas 개발이고 pembrolizumab 병용으로 1차와 수술 전후를 선점했다. 후발 3상은 대부분 중국 기업 주도다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S3",
+              "S9"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "자궁경부암과 유방암은 승인 약물이 없어 경쟁 강도가 상대적으로 낮다. 3상 프로그램 수는 자궁경부암 3개(9MW2821, SHR-A2102, SYS6002)로 적지 않으나 모두 결과 전이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8",
+              "S24",
+              "S26"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 규칙에 따라 약물 단위로 세었고 연구자 주도 임상은 제외했다. 기준일 2026-12-24. 쿼리와 제외 후보는 competition.pipeline.note에 적었다. 요로상피암 범위는 상, 자궁경부암과 유방암 범위는 중이며 경쟁은 신규 진입자에게 더 불리한 범위인 요로상피암을 대표로 두었다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "요로상피암",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 약물 1개(PADCEV)와 3상 경쟁 2개 이상(9MW2821, SHR-A2102)이 확인된다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S13",
+                  "S9"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "자궁경부암",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물은 없고 3상이 3개 프로그램(9MW2821, SHR-A2102, SYS6002)에서 등록되었다. 승인 약물이 없어 상 기준에 미달한다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S24",
+                  "S26"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "삼중음성 유방암과 기타 유방암",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물은 없고 3상은 9MW2821 삼중음성 유방암 1개(NCT07556848, 모집 전)다. zelenectide는 2상(NCT06840483)이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S27"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "PADCEV 라벨에 SJS와 TEN을 포함한 중증 피부 반응의 상자 경고가 있다. 단독 투여 720명에서 피부 반응 58퍼센트(3-4등급 14퍼센트), 병용 la/mUC 70퍼센트(3-4등급 17퍼센트)이며 치명 사례가 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "text": "이상반응으로 PADCEV를 중단한 비율이 10퍼센트를 넘는다. 라벨 기재 병용 la/mUC 시험에서 35퍼센트와 36퍼센트, 그 밖의 시험 3개에서 16퍼센트에서 20퍼센트이며 MIBC 수술 전 단계에서 21퍼센트와 22퍼센트다. 주 원인은 말초신경병증과 발진이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "시험별 대응은 라벨 본문 단락 순서로만 구분되어 개별 시험명을 붙이지 않았다."
+          },
+          {
+            "text": "고혈당과 당뇨병성 케톤산증(치명 사례 포함), 폐렴과 ILD, 안구 장애(단독 40퍼센트), 말초신경병증(단독 53퍼센트)이 라벨 경고 사항이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "같은 표적과 약물이 전이성과 수술 전후 MIBC까지 승인 확대되어 관리 가능한 독성으로 판단되었다. 피부 반응의 대부분은 발진이며 MIBC 병용에서 회복 자료가 있는 환자의 87퍼센트가 완전 회복했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S4"
+            ]
+          },
+          {
+            "text": "Bicycle toxin conjugate zelenectide는 신장 배설과 짧은 반감기로 전신 노출이 낮아 독성이 줄 수 있다는 전임상 주장이 있고 1상에서 신경병증 33퍼센트(3/4등급 2퍼센트), 피부 반응 22퍼센트(3/4등급 2퍼센트)였으나 49명 규모이고 PADCEV와 직접 비교가 아니다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S28",
+              "S11"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "하로 적은 근거는 두 가지다. 판정 기준상 중은 독성에 따른 중단율 10퍼센트 미만이어야 하는데 PADCEV는 10퍼센트를 넘고, 치명 SJS와 TEN 상자 경고가 있다. 반대로 하의 정의(생명 유지 조직 발현, 개발 중단을 부른 on-target 독성)에는 엄밀히 해당하지 않는다. 판단이 갈려 낮은 쪽을 택했고 상위 모델 검토 필요. 가장 앞선(승인) 모달리티 기준이며 on-target(피부)과 payload(신경병증) 기여는 toxicity_items에 분리했다. Bicycle 모달리티의 안전성은 소규모 1상뿐이다."
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "요로상피암에서 선도 약물이 효능을 대체로 충족했다. EV-302는 대조군 대비 사망 위험 53퍼센트 감소, EV-303과 EV-304로 수술 전후까지 확장되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S6",
+              "S4"
+            ]
+          },
+          {
+            "text": "남은 공백은 독성(피부, 신경병증, 고혈당)과 EV 이후 치료다. 라벨의 병용 la/mUC 신경병증 잔존율이 87퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "text": "후발 프로그램이 이미 같은 공백(독성 개선, 중국 내 요로상피암, 자궁경부암)을 겨냥해 3상에 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S13",
+              "S9",
+              "S29"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "비요로상피암(유방암, 자궁경부암, 폐암, 두경부암)과 비항체 모달리티(Bicycle toxin conjugate)는 아직 승인 약물이 없다. 다만 9MW2821, SHR-A2102, SYS6002가 자궁경부암과 유방암에서 3상을 시작했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8",
+              "S22",
+              "S24",
+              "S26",
+              "S30"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "범위별로 나누었다. 요로상피암 범위는 하, 비요로상피암 범위는 중이며 추가 규칙에 따라 가장 낮은 범위를 대표로 두었다. 가장 앞선(승인) 범위의 등급은 하다. 비요로상피암은 미충족이 명확하나 후발 약물이 이미 3상에 진입해 주요 경쟁자가 선점한 것으로 보아 중으로 두었다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "요로상피암(1차, 수술 전후 MIBC)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선도 약물이 효능을 대체로 충족하고 수술 전후까지 확장되어 남은 공백이 독성과 EV 이후 치료로 한정된다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S6",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비요로상피암(유방암, 자궁경부암, 폐암, 두경부암 등)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물이 없고 미충족은 명확하나 중국발 후발 약물이 자궁경부암과 삼중음성 유방암 3상에 이미 진입했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S8",
+                  "S22",
+                  "S24"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "NECTIN4(Nectin-4, PVRL4)는 세포 접착을 맡는 nectin 계열의 제1형 단일 막관통 단백질이다. 세포막과 부착 연접(adherens junction)에 위치하고 분비형도 기재되어 있으며, Open Targets는 UniProt 기능 서술로 NECTIN1과의 이질성 결합과 홍역 바이러스 수용체 역할을 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31"
+        ]
+      },
+      {
+        "text": "PADCEV 라벨은 Nectin-4를 세포 표면의 부착 단백질로 서술하고, enfortumab vedotin의 항체를 Nectin-4에 대한 인간 IgG1 kappa로 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "Open Targets 26.12의 유전적 제약 점수는 기능 상실 0.862(oe 0.368), 동의 0.138, 오접 0.718이다. 점수 척도의 정의는 본 작성에서 확인하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31"
+        ],
+        "note": "점수는 임상 성공확률이 아니다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "각질세포와 모낭 같은 피부 부속기에서 부착 연접 형성에 관여한다. EDSS 환자의 변이 Nectin-4는 Nectin-1 결합 능력을 잃었고 모낭의 afadin 복합체 막 국재가 변했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "text": "마우스에서는 모낭과 분리되는 발가락 구조에 고발현이 확인되었다. Open Targets의 마우스 표현형 5건에는 불완전 침투도의 이유기 이전 치사가 포함된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S31"
+        ],
+        "note": "마우스 표현형은 5건 반환 기준이며 전체를 대표하는지 확인하지 못했다."
+      },
+      {
+        "text": "Open Targets 26.12에서 NECTIN4는 필수 유전자가 아니다(isEssential 거짓).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "생식세포 기능 상실 변이는 외배엽 이형성증과 합지증(EDSS)을 일으킨다. 암에서는 NECTIN4가 체세포 드라이버라는 근거를 확인하지 못했고, 상피성 종양에서의 과발현이 ADC 표적이 된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S31",
+          "S33"
+        ]
+      },
+      {
+        "text": "2,394개 종양 검체 면역조직화학에서 69퍼센트가 Nectin-4 양성이었고 방광암 60퍼센트, 유방암 53퍼센트가 중등도에서 강한 염색이었다. 정상 조직 발현은 더 제한적이라고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33"
+        ],
+        "note": "단일 연구, 단일 항체 기반 수치이며 판정 기준은 원문 기준이다."
+      },
+      {
+        "text": "Nectin-4는 유방암 조직에서 종양 관련 표지자이며 혈청 가용형도 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "ectodermal dysplasia-syndactyly syndrome 1 (EDSS1)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "PVRL4(NECTIN4) 동형접합 또는 복합 이형접합 기능 상실 변이가 상염색체 열성 EDSS를 일으킨다. 원 논문은 알제리 가계의 엑손 건너뛰기를 유발한 변이와 이탈리아 가계의 오접 및 틀이동 변이를 보고했다. Open Targets 26.12에서 이 질환의 연관 점수가 0.776으로 최상위다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S31"
+          ],
+          "note": "치료 대상 질환(암)과 별개다. ADC는 이 질환의 치료제가 아니며 근거 수준 상은 유전자와 질환의 인과에 대한 것이다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "요로상피암 1차 치료(국소 진행 또는 전이성, enfortumab vedotin + pembrolizumab)",
+        "stage": "승인",
+        "basis": {
+          "text": "EV-302(NCT04223856, n=886)에서 PFS와 OS를 모두 개선했고 PADCEV는 pembrolizumab 병용으로 la/mUC 전체 1차 치료가 라벨에 기재되어 있다. FDA 효능 보충 승인은 2023-12-15이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S1",
+            "S2"
+          ],
+          "note": "2023-12-15 승인이 EV-302 근거 보충인지는 Drugs@FDA 효능 보충 날짜와 라벨 적응증으로 추정했고 FDA 승인 안내문은 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      {
+        "name": "요로상피암 후기 라인(단독, PD-1 또는 PD-L1 억제제와 백금 이후, 또는 시스플라틴 부적격 후 1개 이상 이전 치료)",
+        "stage": "승인",
+        "basis": {
+          "text": "EV-301(NCT03474107, n=608)에서 화학요법 대비 OS HR 0.70이었다. 최초 FDA 승인은 2019-12-18(Drugs@FDA ORIG-1, 가속승인 여부는 확인하지 못함)이고 2021-07-09 효능 보충이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S1",
+            "S2"
+          ],
+          "note": "가속승인에서 정규승인으로의 전환은 효능 보충 날짜로만 추정했다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      {
+        "name": "근침윤성 방광암(MIBC) 수술 전후(enfortumab vedotin + pembrolizumab)",
+        "stage": "승인",
+        "basis": {
+          "text": "시스플라틴 부적격 환자는 EV-303(NCT03924895)으로 2025-11-21, 시스플라틴 적격 환자까지 EV-304(NCT04700124)로 2026-07-10 FDA 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S4",
+            "S21",
+            "S15",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      {
+        "name": "유방암(삼중음성, HR 양성 HER2 음성 포함)",
+        "stage": "임상",
+        "basis": {
+          "text": "EV-202 2상에 유방암 코호트가 있고 9MW2821은 삼중음성 유방암 3상(NCT07556848, 모집 전)과 2상(NCT06492005), zelenectide pevedotin은 유방암 2상(NCT06840483)이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S22",
+            "S35",
+            "S27"
+          ],
+          "note": "EV-202 유방암 코호트 결과는 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "자궁경부암(재발 또는 전이성)",
+        "stage": "임상",
+        "basis": {
+          "text": "9MW2821(NCT06692166), SHR-A2102(NCT07418749), SYS6002(NCT07230626)가 3상 등록 중이며 9MW2821 1/2상 객관적 반응률은 32.1퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S24",
+            "S26",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "비소세포폐암(NECTIN4 증폭 포함)",
+        "stage": "임상",
+        "basis": {
+          "text": "zelenectide pevedotin 2상(NCT06933329)이 NECTIN4 증폭 비소세포폐암을 대상으로 하고 SHR-A2102 1상에 비소세포폐암 197명이 포함되었다. EV-202에도 폐암 코호트가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S36",
+            "S12"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "name": "두경부 편평세포암, 식도 및 위암, 식도 편평세포암",
+        "stage": "임상",
+        "basis": {
+          "text": "EV-202의 HNSCC 코호트 결과가 보고되었고 위식도암 2상 결과도 발표되었으나 수치는 확인하지 못했다. 9MW2821 1/2상의 식도암 객관적 반응률은 14.0퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S38",
+            "S7"
+          ],
+          "note": "EV-202 HNSCC와 위식도암 2상의 효능 수치는 초록을 열람하지 못해 적지 않았다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "Nectin-4 자체를 차단하거나 억제하는 약이 아니라 표면 항원을 통해 세포독성 페이로드를 종양 세포로 전달하는 약물 전달 전략이다. 승인된 enfortumab vedotin은 MMAE를 프로테아제 절단 링커로 연결한 항체 약물 접합체이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "후발 접근은 항체 기반 ADC(MMAE 또는 topoisomerase I 억제제 페이로드)와 비항체 Bicycle toxin conjugate(zelenectide pevedotin)로 갈린다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S36",
+          "S28",
+          "S39"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Open Targets의 UniProt 기능 서술에 따르면 NECTIN4는 NECTIN1과 이질성 결합을 하고 자기 자신과 동질성 결합을 한다. EDSS 환자 각질세포에서 변이 Nectin-4는 Nectin-1 결합 능력을 잃었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32"
+          ]
+        },
+        {
+          "text": "홍역 바이러스 수용체로 기능한다고 UniProt 기능 서술에 기재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ],
+          "note": "치료 가설과 직접 관련은 없다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome에서 'Adherens junctions interactions'(R-HSA-418990)와 'Nectin/Necl trans heterodimerization'(R-HSA-420597) 2개 경로가 NECTIN4에 매핑된다. 상위 항목은 세포 간 소통이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S31"
+          ],
+          "note": "Reactome 직접 조회는 접근 거부여서 Open Targets 경로 필드로 확인했다. SIGNOR와 WikiPathways는 확인하지 못했다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 26.12의 마우스 표현형은 5건이며 새 환경 탐색 감소, 악력 이상과 감소, 제1형 과민반응 감수성 감소, 불완전 침투도의 이유기 이전 치사가 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ],
+          "note": "반환 5건이 전체를 대표하는지는 확인하지 못했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets 26.12에서 NECTIN4는 필수 유전자가 아니다(isEssential 거짓). DepMap 세부 점수는 조회하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ]
+        },
+        {
+          "text": "표면 항원으로 쓰이는 표적이므로 세포주 의존성은 타당성 판단에서 비중이 작다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ]
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "ADC는 발현 세포를 페이로드로 제거한다. 효능은 표적 발현, 내재화, 링커 절단, 페이로드 투과성에 좌우된다. 표적 발현 조직인 피부 각질세포에서 on-target 독성이 따른다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S10"
+          ]
+        },
+        {
+          "text": "비항체 Bicycle toxin conjugate는 작고 친수성이어서 신장으로 배설되고 반감기가 랫드와 비인간 영장류에서 1~2시간이라 종양 침투가 빠르고 전신 노출이 낮을 수 있다는 것이 개발사 가설이다. 사람에서의 비교 우위는 입증되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S28",
+            "S41"
+          ]
+        },
+        {
+          "text": "차단 항체, 세포치료, 방사성의약품, 이중특이 모달리티의 Nectin-4 임상은 이번 조사에서 확인하지 못했다. PET 영상 프로브 시험(NCT05322512)만 등록되어 있다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S42"
+          ],
+          "note": "조사 범위 밖이어서 누락되었을 수 있다."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "ADC의 약리 효과는 하류 신호가 아니라 MMAE가 미세소관 네트워크를 파괴해 세포주기 정지와 세포사를 일으키는 데서 나온다. Nectin-4 하류 분자는 표적의 자연 기능에 관한 것이며 치료 효과의 매개자가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "부착 연접 구성 요소인 afadin 복합체와 cadherin-catenin 복합체가 Nectin-4 기능 소실 시 모낭에서 막 국재가 달라진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        {
+          "text": "NECTIN1은 Nectin-4와 이질성 결합하는 상대이며 Nectin-1 기능 소실은 다른 외배엽 이형성증(CLPED1)을 일으킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "규제 승인된 PD 마커는 확인하지 못했다. 라벨에서 약력학 반응 지표를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "치료 전후 종양 조직 Nectin-4 막 발현 변화와 혈장 비결합 MMAE 농도가 후보로 생각되나 검증된 바는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후보 제안이며 근거 출처 없음."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "ADC 내성 기전(Nectin-4 발현 소실, 약물 배출, 내재화 장애)은 일반 ADC 가설이며 enfortumab vedotin에서 확인한 근거는 본 작성에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        {
+          "text": "enfortumab vedotin 이후 다른 Nectin-4 ADC로의 순차 투여 자료는 확인하지 못했다. 교차 내성 가능성은 열린 질문이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "9MW2821 3상(NCT06196736)이 이전 치료 요로상피암 대상이나 EV 이전 노출 허용 여부는 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 종양 세포막의 Nectin-4에 ADC의 항체 부분이 결합한다. Nectin-4는 각질세포에도 발현하므로 선택성은 발현량 차이에 의존한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S10"
+          ]
+        },
+        {
+          "text": "2단계. 결합한 ADC가 내재화되어 프로테아제 절단 링커가 잘리고 MMAE가 방출된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "3단계. MMAE가 미세소관 네트워크를 파괴해 세포주기 정지와 세포사를 일으킨다. 라벨은 PD-1 차단 항체와의 병용이 마우스 모델에서 면역 기능 상향과 항종양 활성 증가를 보였다고 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome 경로 2건(R-HSA-418990, R-HSA-420597)과 Open Targets 기능 서술에서 확인되는 NECTIN4 결합 1건만 수록했다. SIGNOR는 응답이 비어 있었고 WikiPathways는 조회하지 못했다. 이 경로망은 Nectin-4 자연 기능이며 ADC 약리 기전이 아니다.",
+        "edges": [
+          {
+            "source": "NECTIN4",
+            "target": "NECTIN1",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-420597",
+            "context_dependent": false,
+            "note": "Nectin/Necl trans heterodimerization 경로 멤버십 수준이며 효과 방향과 근거 점수는 없다. EDSS 각질세포에서 변이 Nectin-4가 Nectin-1 결합 능력을 잃은 연구와 일치(PMID 20691405)."
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "종양 세포와 각질세포에서 Nectin-4 발현 차이, ADC 내재화와 MMAE 방출, 피부 on-target 독성 경로를 나란히 비교하는 기전 그림. 발현량 차이와 페이로드 기여를 구분해 그린다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "생식세포 NECTIN4 기능 상실이 EDSS를 일으킨다는 인과 근거는 강하다. Open Targets 26.12에서 연관 점수 0.776이며 genetic_association 0.795, genetic_literature 0.832다. 이 질환 기준으로는 상에 해당한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S31"
+          ]
+        },
+        {
+          "text": "그러나 이 유전학은 암 적응증을 지지하지 않는다. EDSS는 기능 상실 질환이고 ADC는 Nectin-4 발현 세포를 제거하는 방식이며, 암에서 NECTIN4 체세포 드라이버 근거는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S32",
+            "S31"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Open Targets 26.12의 NECTIN4 유전적 제약은 기능 상실 점수 0.862(oe 0.368)로 제약이 있는 편이나 척도 정의는 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ],
+          "note": "점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "판정 기준 5-1은 유전자와 질환의 인과를 묻는 것인지 치료 적응증에 대한 유전학 지지를 묻는 것인지 정하지 않았다. 전자는 상, 후자는 자료 없음이며 TACSTD2와 같은 방식으로 중으로 적었다. 이 등급은 기준 문면에 없는 절충이며 생식세포 인과와 체세포 드라이버를 by_scope로 나누려 했으나 후자가 자료 없음이라 대표 범위를 정할 수 없어 단일 등급으로 두었다. 상위 모델 검토 필요."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "enfortumab vedotin(ASG-22ME)이 Nectin-4 발현 유방암, 방광암, 췌장암, 폐암 이종이식 모델 4종에서 종양 성장을 억제했고 유방암과 방광암에서 종양 퇴행을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ]
+        },
+        {
+          "text": "BT8009는 다양한 적응증의 전임상 종양 모델에서 항종양 활성을 보였고 일부 모델에서 EV 유사체와 같거나 우수했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "약리학적 억제만 확인되었고 유전적 제거로 표현형 개선을 보인 근거는 확인하지 못했다. 표적이 신호 의존성 유전자가 아니라는 점에서 유전적 제거 모델의 의미가 작다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S31",
+            "S33"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "약리학적 방식만, 다수 이종이식 모델에서 확인되어 중으로 적었다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "요로상피암에서 무작위 3상(EV-301, EV-302, EV-303, EV-304)이 1차 평가변수를 충족하고 FDA 승인을 받았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S3",
+            "S6",
+            "S4",
+            "S1"
+          ]
+        },
+        {
+          "text": "비요로상피암은 단일군 자료만 있다. 9MW2821 1/2상 객관적 반응률(1.25 mg/kg군): 요로상피암 54.1퍼센트, 자궁경부암 32.1퍼센트, 식도암 14.0퍼센트, 삼중음성 유방암 50퍼센트.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "text": "zelenectide pevedotin 1상 용량 증량 결과 객관적 반응률 24퍼센트(10/42), 요로상피암 38퍼센트(8/21).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "승인 3상은 표적 발현 선별과 비표적 대조 ADC 없이 설계되어 Nectin-4 가설 자체의 입증과 ADC 약물 효능의 입증이 분리되지 않는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S3"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "범위별로 나누었다. 요로상피암 범위는 상(가장 앞선 승인 범위), 비요로상피암은 하(단일군), Bicycle toxin conjugate는 요로상피암 2상 진행 중이라 자료 없음이다. 추가 규칙에 따라 가장 낮은 범위인 비요로상피암을 대표로 두었다. 사용자 확정 필요.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "요로상피암",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 4건에서 1차 평가변수 충족과 FDA 승인이 확인된다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S20",
+                "S3",
+                "S6",
+                "S4",
+                "S1"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "가장 앞선(승인) 범위. 등급 상."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "비요로상피암(유방암, 자궁경부암, 폐암 등)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군 반응률만 있고 대조군 비교 자료는 확인하지 못했다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S7",
+                "S11",
+                "S12"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "Bicycle toxin conjugate(zelenectide pevedotin)",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "1상 단일군 객관적 반응률 자료만 있으며 무작위 2상(Duravelo-2) 결과는 확인하지 못했다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S11",
+                "S18"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "대조군 비교 자료가 없어 대표로 두지 않았다."
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "이종이식 전임상 모델(면역결핍 마우스)은 Nectin-4 발현 종양에 대한 ADC 효과만 보며 면역계와 PD-1 병용 효과는 별도 동계 모델이 필요하다. PADCEV 라벨은 병용 효과를 동계 마우스 종양 모델에서 관찰했다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33",
+          "S1"
+        ]
+      },
+      {
+        "text": "동물 모델에서 피부 on-target 독성이 재현되는지와 Nectin-4 항체의 종간 교차반응성은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "enfortumab vedotin 항체가 랫드, 시노몰구스 원숭이 Nectin-4와 교차반응하는지 확인하지 못했다. 라벨 비임상 독성은 랫드 시험을 기재한다. 교차반응이 없으면 동물 독성 자료로 on-target 독성을 평가할 수 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "BT8009는 랫드와 비인간 영장류에서 약동학이 보고되었으나 결합 교차반응성은 확인하지 못했다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "승인된 PD 마커는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "Nectin-4 발현을 선별 기준으로 쓰지 않고 승인되어 발현과 반응의 관계가 임상적으로 확립되지 않았다. 반대로 요로상피암의 고발현이 효능을 설명한다는 가설이 있으나 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S33"
+        ]
+      },
+      {
+        "text": "9MW2821 1/2상 객관적 반응률이 종양별로 크게 갈린다(요로상피암 54.1, 자궁경부암 32.1, 식도암 14.0, 삼중음성 유방암 50퍼센트). 표본 크기와 선별 기준이 다르다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7"
+        ],
+        "note": "단일 시험 내 하위군이며 직접 비교용이 아니다."
+      },
+      {
+        "text": "EV-304 OS p값이 라벨과 NEJM에서 다르게 표기된다(0.0029 대 0.006).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "Nectin-4 발현 수준이 enfortumab vedotin 반응을 예측하는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "text": "EV 이후 다른 Nectin-4 ADC나 Bicycle toxin conjugate가 활성을 보이는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "text": "비요로상피암(유방암, 자궁경부암)에서 무작위 3상이 요로상피암 수준의 이득을 재현하는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S8",
+          "S22"
+        ]
+      },
+      {
+        "text": "피부 독성과 신경병증을 줄이면서 효능을 유지하는 모달리티 또는 투여법이 있는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "text": "항체 에피토프, 링커, 약물항체비 차이가 효능과 독성에 어떻게 반영되는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S7",
+          "S36"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "ADC (MMAE, 프로테아제 절단 링커) - enfortumab vedotin",
+        "binding_site": "Nectin-4 세포외 영역. 정확한 에피토프는 미확인",
+        "resistance": "Nectin-4 발현 감소, MMAE 배출과 미세소관 관련 내성은 일반 가설이며 enfortumab vedotin에서의 확인은 미확인",
+        "assessment": {
+          "text": "검증이 끝난 조합이다. 인간 IgG1 항체에 MMAE를 절단 링커로 결합한 ADC가 요로상피암 1차, 후기 라인, 수술 전후 MIBC에서 승인되었다. 독성은 피부(상자 경고), 말초신경병증, 고혈당, 안구 장애, ILD가 두드러진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S6",
+            "S4"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "ADC (MMAE) - bulumtatug fuvedotin (9MW2821, BFv)",
+        "binding_site": "Nectin-4 세포외 영역. 에피토프와 링커 구조는 미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "개발사가 차세대 Nectin-4 MMAE ADC로 기재했다. 1/2상에서 권고 2상 용량 1.25 mg/kg(1, 8, 15일, 28일 주기)이 정해졌고 요로상피암 3상 2건과 자궁경부암, 삼중음성 유방암 3상이 진행 중이다. 3등급 이상 치료 관련 이상반응은 호중구 감소, 백혈구 감소, 빈혈, 발진과 동반된 GGT 상승, 말초 감각신경병증이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S13",
+            "S17",
+            "S8",
+            "S22"
+          ],
+          "note": "논문은 동료심사 발표이나 개발사 주도 단일군 결과다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "ADC (topoisomerase I 억제제 페이로드, 절단 링커) - SHR-A2102, BAT8007(종료), LY4052031(페이로드 미확인)",
+        "binding_site": "Nectin-4 세포외 영역. 에피토프는 미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "SHR-A2102는 인간 항Nectin-4 항체에 topoisomerase I 억제제 페이로드를 절단 링커로 결합한 ADC로 1상(395명)에서 3-4등급 치료 관련 이상반응 54퍼센트(호중구 감소 30퍼센트)였다. BAT8007은 exatecan 접합체로 1상이 조기 종료되었다. LY4052031은 Nectin-4 결합 ADC 1상이며 페이로드는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S39",
+            "S43"
+          ],
+          "note": "SHR-A2102 수치는 초록 기준이다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "Bicycle toxin conjugate (이환 펩타이드 + MMAE) - zelenectide pevedotin",
+        "binding_site": "Nectin-4에 결합하는 Bicycle 펩타이드. 결합 부위는 미확인",
+        "resistance": "미확인. 내재화 비의존 효능이 가설로 제시됨",
+        "assessment": {
+          "text": "비항체 모달리티로 작은 친수성 펩타이드이며 신장 배설, 반감기 1~2시간(랫드, 비인간 영장류)이다. 1상 용량 증량에서 요로상피암 객관적 반응률 38퍼센트였고 요로상피암 2상(Duravelo-2)이 진행 중이다. 개발 리뷰는 대조군 설계와 EV 직접 비교 부재를 우려로 지적했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S11",
+            "S41",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "그 밖의 모달리티(방사성의약품, 세포치료, 이중특이)",
+        "binding_site": "미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "이번 조사에서 임상 단계 프로그램을 확인하지 못했다. 등록된 영상 프로브 시험만 있다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S42"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "Nectin-4는 각질세포와 피부 부속기에서 발현한다. 마우스 배아 분리 발가락과 모낭에서도 고발현이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S32"
+          ]
+        },
+        {
+          "text": "2,394개 종양 검체 연구는 정상 조직 발현이 종양보다 제한적이라고 보고했으나 조직별 분포 수치는 본 작성에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ]
+        },
+        {
+          "text": "정상 조직 발현 분포(단일세포, 면역조직화학 전체 조직 패널)는 확인하지 못했다. 조직별 상세는 미확인이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S33"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "피부 이상반응은 Nectin-4가 각질세포와 피부 부속기에 발현하는 것과 연결되는 on-target, 기전 기반 독성으로 서술된다. 라벨에 SJS와 TEN을 포함하는 상자 경고와 영구 중단 규칙(확진 SJS 또는 TEN, 4등급 또는 재발 3등급)이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S1"
+          ]
+        },
+        {
+          "text": "안구 장애(단독 40퍼센트, 건성안과 각막 관련 사건이 많음)가 표적 발현 조직과 관련된 on-target인지 페이로드 때문인지는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "미세소관 중합 억제 페이로드(MMAE 등)를 쓰는 ADC(brentuximab vedotin, enfortumab vedotin, polatuzumab vedotin, trastuzumab emtansine)는 FAERS에서 신경독성 신호가 있고 미세소관 억제 페이로드가 신경독성을 일으키기 쉽다고 서술된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "text": "Nectin-4 MMAE ADC 후발 약물(9MW2821)에서도 말초 감각신경병증과 발진, 호중구 감소가 3등급 이상 이상반응으로 보고되어 페이로드 계열 독성이 공유되는 것으로 보인다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "text": "topoisomerase I 억제제 페이로드 ADC(SHR-A2102)는 호중구 감소 중심의 다른 독성 양상이다. 직접 비교 자료는 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S36"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "동물 NOAEL 대비 임상 노출 비율을 산출할 공개 자료를 확보하지 못했다. 라벨은 1.25 mg/kg 용량과 용량 감량, 중단 규칙으로 독성을 관리한다."
+      },
+      "toxicity_items": [
+        {
+          "event": "중증 피부 반응(SJS, TEN 포함, 상자 경고)",
+          "rate": "단독 720명: 전체 58퍼센트, 3-4등급 14퍼센트. 병용 la/mUC 564명: 70퍼센트(3-4등급 17퍼센트, 치명 0.2퍼센트). 병용 MIBC 570명: 65퍼센트(3-4등급 13퍼센트, 치명 TEN 0.2퍼센트). 중단 3.1퍼센트(단독)",
+          "drug": "enfortumab vedotin",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨 상자 경고와 5.1항. SJS와 TEN은 주로 첫 주기에 발생. 병용 시 피부 반응 발생률이 단독보다 높다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "on_target 귀속은 각질세포 Nectin-4 발현과 일치하는 리뷰 서술에 근거하며 사람에서 페이로드 기여를 분리한 자료는 확인하지 못했다. PD-1 억제제 병용의 면역 기여도 있다(PMID 42768457)."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "말초신경병증",
+          "rate": "단독 720명: 53퍼센트(2등급 30퍼센트, 3-4등급 5퍼센트), 중단 6퍼센트. 병용 la/mUC: 67퍼센트(3등급 7퍼센트), 마지막 평가 시 잔존 87퍼센트. 병용 MIBC: 42퍼센트(3등급 3퍼센트)",
+          "drug": "enfortumab vedotin",
+          "attribution": "payload",
+          "basis": {
+            "text": "라벨 5.4항. 미세소관 억제 페이로드 계열의 신경독성 신호가 FAERS에서 보고된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S16"
+            ],
+            "note": "payload 귀속은 계열 효과에 근거한 추정이다. Nectin-4가 말초신경에 발현하는지는 확인하지 못했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "고혈당과 당뇨병성 케톤산증",
+          "rate": "단독 720명: 17퍼센트(3-4등급 7퍼센트), 치명 각 0.1퍼센트, 인슐린 시작 5퍼센트, 중단 0.7퍼센트. 메타분석 7개 연구 2,138명: 전체 10.3퍼센트, 고등급 5.7퍼센트",
+          "drug": "enfortumab vedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 5.2항과 메타분석. 비만과 높은 기저 A1C에서 3-4등급 증가. 기저 A1C 8퍼센트 이상 환자는 시험에서 제외.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S44"
+            ],
+            "note": "기전은 확인하지 못했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "안구 장애(건성안, 각막병증, 흐린 시야)",
+          "rate": "단독 안과 검사 시행 384명: 40퍼센트(건성안 증상 30퍼센트, 시야 흐림 10퍼센트)",
+          "drug": "enfortumab vedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 5.5항.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "on_target 또는 payload 귀속은 확인하지 못했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "폐렴과 간질성 폐질환(ILD)",
+          "rate": "단독 720명: 3퍼센트(3-4등급 0.8퍼센트). 병용 la/mUC: 10퍼센트(3-4등급 4퍼센트, 치명 0.4퍼센트). 병용 MIBC: 7퍼센트(3-4등급 1.8퍼센트)",
+          "drug": "enfortumab vedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 5.3항. 병용에서 발생률이 높아 PD-1 억제제 기여가 겹친다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "ADC 단독 기여와 면역 기여를 분리하지 못했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주입 부위 유출 반응",
+          "rate": "단독 720명 중 1퍼센트(3-4등급 0.3퍼센트)",
+          "drug": "enfortumab vedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 5.6항.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "기전 귀속은 확인하지 못했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "말초 감각신경병증(3등급 이상)",
+          "rate": "1.25 mg/kg군의 3등급 이상 치료 관련 이상반응 중 하나로 보고(비율은 초록에 없음)",
+          "drug": "bulumtatug fuvedotin",
+          "attribution": "payload",
+          "basis": {
+            "text": "PMID 40288679 초록은 3등급 이상 치료 관련 이상반응 중 말초 감각신경병증을 기재한다.",
+            "kind": "company",
+            "certainty": "estimate",
+            "source_ids": [
+              "S7"
+            ],
+            "note": "비율은 초록에서 확인하지 못했다. MMAE 계열 효과로 보는 payload 귀속은 추정이다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "호중구 감소, 백혈구 감소, 빈혈, 발진과 동반된 GGT 상승",
+          "rate": "1.25 mg/kg군의 3등급 이상 치료 관련 이상반응 상위 항목. 비율은 초록에 없음",
+          "drug": "bulumtatug fuvedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "PMID 40288679 초록의 3등급 이상 치료 관련 이상반응 목록.",
+            "kind": "company",
+            "certainty": "estimate",
+            "source_ids": [
+              "S7"
+            ],
+            "note": "혈액학적 독성은 payload로 추정되나 GGT 상승과 발진의 귀속은 확인하지 못했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "말초신경병증(전체)",
+          "rate": "49명 중 33퍼센트(3/4등급 2퍼센트)",
+          "drug": "zelenectide pevedotin",
+          "attribution": "payload",
+          "basis": {
+            "text": "PMID 41197088 단독 용량 증량 결과.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "note": "payload 귀속은 MMAE 계열 효과로 추정."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "호중구 감소",
+          "rate": "22퍼센트(3/4등급 16퍼센트)",
+          "drug": "zelenectide pevedotin",
+          "attribution": "payload",
+          "basis": {
+            "text": "PMID 41197088.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "note": "payload 귀속 추정."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "피부 반응",
+          "rate": "22퍼센트(3/4등급 2퍼센트)",
+          "drug": "zelenectide pevedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "PMID 41197088.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "note": "on-target과 payload 기여를 분리하지 못했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "호중구 감소",
+          "rate": "3-4등급 118명(30퍼센트)/395명",
+          "drug": "SHR-A2102",
+          "attribution": "payload",
+          "basis": {
+            "text": "PMID 42636836 초록. 3-4등급 치료 관련 이상반응은 395명 중 212명(54퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36"
+            ],
+            "note": "topoisomerase I 억제제 페이로드 계열 효과로 추정."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "Nectin-4 면역조직화학 양성 검체 비율",
+          "value": "69",
+          "unit": "퍼센트(검체 기준)",
+          "arm": "Nectin-4 면역조직화학",
+          "population": "2,394개 환자 종양 검체(방광, 유방, 폐, 췌장, 난소, 두경부, 식도)",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ],
+          "note": "단일 연구, 단일 항체. 양성 판정 기준은 원문 기준이며 임상 시험의 선별 기준과 다르다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "Nectin-4 중등도에서 강한 염색 비율(방광암)",
+          "value": "60",
+          "unit": "퍼센트",
+          "arm": "Nectin-4 면역조직화학",
+          "population": "방광 종양 검체",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "Nectin-4 중등도에서 강한 염색 비율(유방암)",
+          "value": "53",
+          "unit": "퍼센트",
+          "arm": "Nectin-4 면역조직화학",
+          "population": "유방 종양 검체",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "enfortumab vedotin (PADCEV)",
+          "criterion": "Nectin-4 발현 기준 없음. 선별은 요로상피암 치료 단계, PD-1 또는 PD-L1 억제제와 백금 치료 이력, 시스플라틴 적격 여부, MIBC 수술 대상 여부",
+          "assay": "Nectin-4 검사 해당 없음",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S6",
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "zelenectide pevedotin Duravelo-1 (NCT04561362)",
+          "criterion": "Nectin-4 발현 진행성 악성 종양(등록 제목 기준). 발현 판정 기준은 미확인",
+          "assay": "미확인",
+          "source_ids": [
+            "S30"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "zelenectide pevedotin NSCLC (NCT06933329)",
+          "criterion": "NECTIN4 증폭 비소세포폐암. 증폭 판정 기준은 미확인",
+          "assay": "미확인",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "bulumtatug fuvedotin, SHR-A2102, SYS6002",
+          "criterion": "미확인. 본 작성에서 임상별 Nectin-4 발현 선별 여부를 확인하지 못했다",
+          "assay": "미확인",
+          "source_ids": [
+            "S7",
+            "S36",
+            "S14"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "PADCEV 라벨의 적응증에 Nectin-4 동반진단 요건이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "후발 약물의 Nectin-4 동반진단 개발 여부는 확인하지 못했다. 영상 프로브 시험(NCT05322512)이 있다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S42"
+          ]
+        },
+        {
+          "text": "프로그램마다 선별 기준이 달라 반응률을 같은 모집단으로 비교할 수 없다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S11",
+            "S1"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "population": "요로상피암, 유방암, 자궁경부암, 폐암 등",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "국가별 발생률과 라인별 진입 비율을 확보하지 못해 추정하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov v2 API에서 intervention 질의로 9MW2821, bulumtatug, BT8009, zelenectide, SHR-A2102, BAT8007, ADRX-0706, SYS6002, EBC-129, 'Nectin-4 ADC'를 검색했고 Open Targets 26.12 약물 3건(enfortumab vedotin, zelenectide pevedotin, bulumtatug fuvedotin)과 대조했다. 집계는 약물 단위이며 연구자 주도 임상은 제외했다. 제외한 후보: AVZO-103, EBC-129(대상 표적이 등록 정보에서 확인되지 않음), LY4101174(표적 미확인). SYS6002와 CRB-701은 BioWorld 표제에 근거해 같은 자산으로 보았으나 원문을 열람하지 못해 estimate다. 중국 외 지역 승인(EU, 일본, 중국)은 접근 제한으로 확인하지 못했다. 질의에 포함하지 않은 후발 약물은 누락되었을 수 있다. 후보 보고서의 EV-302 장기추적(mOS 33.8개월 대 15.9개월, HR 0.51)과 ASCO 2026 Nectin-4 ADC 7개 프로그램은 2차 출처뿐이라 반영하지 않았다.",
+      "programs": [
+        {
+          "drug": "enfortumab vedotin (PADCEV)",
+          "company": "Seagen(라벨 제조사 표기), Astellas",
+          "modality": "ADC, MMAE, 프로테아제 절단 링커",
+          "highest_phase": "승인",
+          "line": "요로상피암 1차(pembrolizumab 병용), 후기 라인(단독), 수술 전후 MIBC(시스플라틴 적격과 부적격)",
+          "indication": "요로상피암. 유방암, 폐암, 두경부암, 식도암, 위암은 EV-202 등 임상",
+          "key_trials": [
+            "NCT04223856",
+            "NCT03924895",
+            "NCT04700124",
+            "NCT03474107",
+            "NCT03219333",
+            "NCT04225117"
+          ],
+          "status": "FDA 최초 승인 2019-12-18, 2021-07-09, 2023-12-15, 2025-11-21(EV-303), 2026-07-10(EV-304) 효능 보충. 라벨 발효 2026-08-04. 미국 외 승인은 확인하지 못함",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S21",
+            "S15",
+            "S45",
+            "S46",
+            "S47",
+            "S48",
+            "S49",
+            "S12"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "US"
+          ]
+        },
+        {
+          "drug": "bulumtatug fuvedotin (9MW2821, BFv)",
+          "company": "Mabwell (Shanghai) Bioscience",
+          "modality": "ADC, MMAE",
+          "highest_phase": "3상",
+          "line": "요로상피암 후기 라인과 1차(toripalimab 병용), 자궁경부암, 삼중음성 유방암",
+          "indication": "요로상피암, 자궁경부암, 삼중음성 유방암",
+          "key_trials": [
+            "NCT06196736",
+            "NCT06592326",
+            "NCT06692166",
+            "NCT07556848"
+          ],
+          "status": "3상 모집 중 3건(요로상피암 2, 자궁경부암 1)과 모집 전 1건(삼중음성 유방암). 중국 NMPA 혁신 치료제 지정 보도가 있으나 원문 미열람",
+          "source_ids": [
+            "S13",
+            "S17",
+            "S8",
+            "S22",
+            "S7",
+            "S50"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "SHR-A2102",
+          "company": "Jiangsu HengRui Medicine (Shanghai Hengrui, Suncadia)",
+          "modality": "ADC, topoisomerase I 억제제 페이로드, 절단 링커",
+          "highest_phase": "3상",
+          "line": "요로상피암 후기 라인과 1차(adebrelimab 병용), 자궁경부암, MIBC 수술 전(2/3상)",
+          "indication": "요로상피암, 자궁경부암, MIBC, 비소세포폐암과 유방암 2상",
+          "key_trials": [
+            "NCT06738251",
+            "NCT07393542",
+            "NCT07418749",
+            "NCT06879145"
+          ],
+          "status": "3상 진행 중 또는 모집 중. 1상은 395명에서 보고",
+          "source_ids": [
+            "S9",
+            "S23",
+            "S24",
+            "S25",
+            "S36"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "SYS6002 (CRB-701로 추정)",
+          "company": "CSPC Megalith Biopharmaceutical (중국), Corbus Pharmaceuticals(중국 외 라이선스로 보도)",
+          "modality": "ADC, Nectin-4 표적, 페이로드 미확인",
+          "highest_phase": "3상",
+          "line": "요로상피암, 자궁경부암(화학요법 대조), 요로상피암 대 PADCEV 2상",
+          "indication": "요로상피암, 자궁경부암, 두경부암",
+          "key_trials": [
+            "NCT07526792",
+            "NCT07230626",
+            "NCT07374549",
+            "NCT06265727"
+          ],
+          "status": "3상 2건은 등록되었으나 모집 전. CRB-701 1/2상(NCT06265727)은 모집 중. SYS6002와 CRB-701 동일성은 2차 출처 기반 estimate",
+          "source_ids": [
+            "S14",
+            "S26",
+            "S29",
+            "S51",
+            "S52"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "zelenectide pevedotin (BT8009)",
+          "company": "Bicycle Therapeutics (BicycleTx)",
+          "modality": "Bicycle toxin conjugate, MMAE",
+          "highest_phase": "2/3상",
+          "line": "요로상피암 1차(pembrolizumab 병용)와 후기 라인, 유방암, NECTIN4 증폭 비소세포폐암",
+          "indication": "요로상피암, 유방암, 비소세포폐암",
+          "key_trials": [
+            "NCT06225596",
+            "NCT04561362",
+            "NCT06840483",
+            "NCT06933329"
+          ],
+          "status": "Duravelo-2는 개발 리뷰가 2/3상으로 서술하나 ClinicalTrials.gov 등록은 2상(PHASE2)으로 표기, 모집 종료 후 진행 중. 초기 자료 ASCO 2026 발표 공지",
+          "source_ids": [
+            "S18",
+            "S30",
+            "S27",
+            "S5",
+            "S41",
+            "S19"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "LY4052031",
+          "company": "Eli Lilly",
+          "modality": "ADC, Nectin-4 결합(페이로드 미확인)",
+          "highest_phase": "1상",
+          "line": "진행성 요로상피암과 기타 고형암(pembrolizumab 병용 코호트 포함)",
+          "indication": "요로상피암 등",
+          "key_trials": [
+            "NCT06465069"
+          ],
+          "status": "1상 모집 중",
+          "source_ids": [
+            "S43"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "ADRX-0706",
+          "company": "Adcentrx Therapeutics",
+          "modality": "ADC, Nectin-4 표적",
+          "highest_phase": "1상",
+          "line": "삼중음성 유방암, 요로상피암, 자궁경부암 등 선택 고형암",
+          "indication": "요로상피암, 삼중음성 유방암, 자궁경부암",
+          "key_trials": [
+            "NCT06036121"
+          ],
+          "status": "1상 진행 중(모집 종료)",
+          "source_ids": [
+            "S53"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "enfortumab vedotin + pembrolizumab, 1차 la/mUC",
+        "trial_id": "NCT04223856",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "31.5",
+            "unit": "개월",
+            "ci": "95% CI 25.4-NE",
+            "arm": "EV + pembrolizumab (n=442)",
+            "population": "미치료 la/mUC",
+            "trial_id": "NCT04223856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "16.1",
+            "unit": "개월",
+            "ci": "95% CI 13.9-18.3",
+            "arm": "gemcitabine + 백금 (n=444)",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT04223856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.47",
+            "ci": "95% CI 0.38-0.58",
+            "arm": "EV + pembrolizumab 대 화학요법",
+            "population": "EV-302 전체",
+            "trial_id": "NCT04223856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ],
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "12.5",
+            "unit": "개월",
+            "ci": "95% CI 10.4-16.6",
+            "arm": "EV + pembrolizumab",
+            "population": "EV-302",
+            "trial_id": "NCT04223856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "6.3",
+            "unit": "개월",
+            "ci": "95% CI 6.2-6.5",
+            "arm": "gemcitabine + 백금",
+            "population": "EV-302 대조군",
+            "trial_id": "NCT04223856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "확정 객관적 반응률",
+            "value": "67.7",
+            "unit": "퍼센트",
+            "ci": "95% CI 63.1-72.1",
+            "arm": "EV + pembrolizumab (n=437)",
+            "population": "측정 가능 병변 환자",
+            "trial_id": "NCT04223856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "라벨 병용 la/mUC 564명 통합: 피부 반응 70퍼센트, 신경병증 67퍼센트, 폐렴 10퍼센트. 병용 시험 안전성 절에 PADCEV 이상반응 중단 35퍼센트가 기재되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "35퍼센트가 EV-302에 해당하는지는 라벨 본문 순서만으로 확정하지 못했다."
+          }
+        ]
+      },
+      {
+        "drug": "enfortumab vedotin 단독, 후기 la/mUC",
+        "trial_id": "NCT03474107",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "12.9",
+            "unit": "개월",
+            "ci": "95% CI 10.6-15.2",
+            "arm": "enfortumab vedotin (n=301)",
+            "population": "PD-1 또는 PD-L1 억제제와 백금 이후",
+            "trial_id": "NCT03474107",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S1"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "9.0",
+            "unit": "개월",
+            "ci": "95% CI 8.1-10.7",
+            "arm": "화학요법 (n=307)",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT03474107",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S1"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.70",
+            "ci": "95% CI 0.56-0.89",
+            "arm": "EV 대 화학요법",
+            "population": "EV-301",
+            "trial_id": "NCT03474107",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S1"
+            ],
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "단독 투여 라벨 통합 720명: 신경병증 53퍼센트, 피부 반응 58퍼센트, 고혈당 17퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "enfortumab vedotin + pembrolizumab, MIBC 시스플라틴 부적격",
+        "trial_id": "NCT03924895",
+        "metrics": [
+          {
+            "name": "사건 없는 생존 위험비",
+            "value": "0.40",
+            "ci": "95% CI 0.28-0.57",
+            "arm": "EV + pembrolizumab + 수술 (n=170) 대 수술 단독 (n=174)",
+            "population": "시스플라틴 부적격 MIBC",
+            "trial_id": "NCT03924895",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S1"
+            ],
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.50",
+            "ci": "95% CI 0.33-0.74",
+            "arm": "EV + pembrolizumab 대 수술 단독",
+            "population": "EV-303",
+            "trial_id": "NCT03924895",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S1"
+            ],
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "병리학적 완전 반응률",
+            "value": "57.1",
+            "unit": "퍼센트",
+            "arm": "EV + pembrolizumab",
+            "population": "EV-303",
+            "trial_id": "NCT03924895",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "병리학적 완전 반응률",
+            "value": "8.6",
+            "unit": "퍼센트",
+            "arm": "수술 단독",
+            "population": "EV-303 대조군",
+            "trial_id": "NCT03924895",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "EV-303 NEJM: 3등급 이상 이상반응 71.3퍼센트 대 45.9퍼센트(대조군).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "enfortumab vedotin + pembrolizumab, MIBC 시스플라틴 적격",
+        "trial_id": "NCT04700124",
+        "metrics": [
+          {
+            "name": "사건 없는 생존 위험비",
+            "value": "0.53",
+            "ci": "95% CI 0.41-0.70",
+            "arm": "EV + pembrolizumab (n=405) 대 gemcitabine + cisplatin (n=403)",
+            "population": "시스플라틴 적격 MIBC",
+            "trial_id": "NCT04700124",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S1"
+            ],
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.65",
+            "ci": "95% CI 0.48-0.89",
+            "arm": "EV + pembrolizumab 대 gemcitabine + cisplatin",
+            "population": "EV-304",
+            "trial_id": "NCT04700124",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S1"
+            ],
+            "effect_measure": "hazard_ratio",
+            "note": "라벨 p=0.0029, NEJM 양측 p=0.006으로 표기가 다르다."
+          },
+          {
+            "name": "병리학적 완전 반응률",
+            "value": "55.8",
+            "unit": "퍼센트",
+            "arm": "EV + pembrolizumab",
+            "population": "EV-304",
+            "trial_id": "NCT04700124",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S1"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "병리학적 완전 반응률",
+            "value": "32.5",
+            "unit": "퍼센트",
+            "arm": "gemcitabine + cisplatin",
+            "population": "EV-304 대조군",
+            "trial_id": "NCT04700124",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S1"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "EV-304 NEJM: 3등급 이상 이상반응 75.7퍼센트 대 67.2퍼센트(대조군).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "bulumtatug fuvedotin (9MW2821)",
+        "trial_id": "NCT05216965",
+        "metrics": [
+          {
+            "name": "객관적 반응률",
+            "value": "54.1",
+            "unit": "퍼센트",
+            "arm": "1.25 mg/kg군",
+            "population": "요로상피암(1.25 mg/kg군 평가 가능 221명 중 일부)",
+            "trial_id": "NCT05216965",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "proportion",
+            "note": "종양별 n은 초록에 없다."
+          },
+          {
+            "name": "객관적 반응률",
+            "value": "32.1",
+            "unit": "퍼센트",
+            "arm": "1.25 mg/kg군",
+            "population": "자궁경부암",
+            "trial_id": "NCT05216965",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "객관적 반응률",
+            "value": "50",
+            "unit": "퍼센트",
+            "arm": "1.25 mg/kg군",
+            "population": "삼중음성 유방암(소규모)",
+            "trial_id": "NCT05216965",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "객관적 반응률",
+            "value": "14.0",
+            "unit": "퍼센트",
+            "arm": "1.25 mg/kg군",
+            "population": "식도암",
+            "trial_id": "NCT05216965",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "MTD 미도달. 용량 제한 독성은 1.5 mg/kg군의 4등급 호중구 감소 1건.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "zelenectide pevedotin",
+        "trial_id": "NCT04561362",
+        "metrics": [
+          {
+            "name": "객관적 반응률",
+            "value": "24",
+            "unit": "퍼센트(10/42)",
+            "ci": "95% CI 12.1-39.5",
+            "arm": "용량 증량 전체",
+            "population": "진행성 고형암 전체(효능 평가 가능)",
+            "trial_id": "NCT04561362",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "객관적 반응률",
+            "value": "38",
+            "unit": "퍼센트(8/21)",
+            "ci": "95% CI 18.1-61.6",
+            "arm": "용량 증량 요로상피암",
+            "population": "요로상피암",
+            "trial_id": "NCT04561362",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "1상: 오심 49퍼센트, 피로 39퍼센트, 신경병증 33퍼센트, 호중구 감소 22퍼센트(3/4등급 16퍼센트), 피부 22퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "gemcitabine + cisplatin 또는 carboplatin, 미치료 la/mUC(EV-302 대조군)",
+        "trial_id": "NCT04223856",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "16.1",
+            "unit": "개월",
+            "ci": "95% CI 13.9-18.3",
+            "arm": "gemcitabine + 백금",
+            "population": "EV-302 대조군",
+            "trial_id": "NCT04223856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "source_ids": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "regimen": "화학요법(후기 la/mUC 대조군)",
+        "trial_id": "NCT03474107",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "9.0",
+            "unit": "개월",
+            "ci": "95% CI 8.1-10.7",
+            "arm": "화학요법",
+            "population": "EV-301 대조군",
+            "trial_id": "NCT03474107",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "regimen": "neoadjuvant gemcitabine + cisplatin 후 수술(시스플라틴 적격 MIBC 대조군)",
+        "trial_id": "NCT04700124",
+        "metrics": [
+          {
+            "name": "사건 없는 생존 중앙값",
+            "value": "48.5",
+            "unit": "개월",
+            "ci": "95% CI 43.3-NR",
+            "arm": "gemcitabine + cisplatin",
+            "population": "EV-304 대조군",
+            "trial_id": "NCT04700124",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "source_ids": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "regimen": "수술 단독(시스플라틴 부적격 MIBC 대조군)",
+        "trial_id": "NCT03924895",
+        "metrics": [
+          {
+            "name": "사건 없는 생존 중앙값",
+            "value": "15.7",
+            "unit": "개월",
+            "ci": "95% CI 10.3-20.5",
+            "arm": "근치적 방광절제 + 림프절 절제",
+            "population": "EV-303 대조군",
+            "trial_id": "NCT03924895",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "source_ids": [
+          "S1",
+          "S6"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "BAT8007 (Nectin-4 exatecan ADC), 1상",
+        "stage_stopped": "1상 조기 종료",
+        "reason": {
+          "text": "Bio-Thera가 연구개발 전략 조정을 이유로 1상(NCT05879627, 93명 등록)을 조기 종료했다. 안전성이나 효능 이유로 종료되었다는 근거는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ],
+          "note": "ClinicalTrials.gov whyStopped 기재 기준."
+        },
+        "source_ids": [
+          "S39"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "요로상피암 1차와 수술 전후는 선도 약물이 선점해 후발 진입은 EV 이후 치료나 독성 개선 차별화가 필요하다. 9MW2821 후기 라인 3상은 EV 노출 이후 환자를 포함하는지 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S13"
+        ]
+      },
+      {
+        "text": "자궁경부암, 삼중음성 유방암, 폐암은 승인 약물이 없으나 중국발 3상이 선행한다. 서구 진입은 무작위 임상 설계(예: 화학요법 대조)와 Nectin-4 발현 선별 전략이 관건이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S22",
+          "S24",
+          "S26"
+        ]
+      },
+      {
+        "text": "비항체 모달리티(Bicycle toxin conjugate)는 아직 요로상피암 2상 단계이며 안전성 우위를 사람에서 입증하는 것이 열려 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S41",
+          "S18"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "9MW2821 요로상피암 3상 결과(후기 라인, 1차 toripalimab 병용)",
+        "why_it_matters": "Nectin-4 ADC가 EV 외 약물로도 무작위 3상 이득을 재현하는지, 중국 외 개발 가치가 정해진다.",
+        "expected_date": "1차 평가 완료 2026-09(NCT06196736), 2027-09(NCT06592326) 추정",
+        "source_ids": [
+          "S13",
+          "S17"
+        ]
+      },
+      {
+        "event": "SHR-A2102 요로상피암 3상 결과",
+        "why_it_matters": "topoisomerase I 억제제 페이로드로 MMAE 신경병증과 피부 독성을 줄이는지 확인하는 계기다.",
+        "expected_date": "1차 평가 완료 2027-07(NCT06738251) 추정",
+        "source_ids": [
+          "S9",
+          "S36"
+        ]
+      },
+      {
+        "event": "자궁경부암 3상(9MW2821, SHR-A2102, SYS6002) 결과",
+        "why_it_matters": "비요로상피암에서 Nectin-4 ADC의 첫 무작위 검증이며 적응증 확장 가치를 결정한다.",
+        "expected_date": "1차 평가 완료 2027-12 전후(추정)",
+        "source_ids": [
+          "S8",
+          "S24",
+          "S26"
+        ]
+      },
+      {
+        "event": "Duravelo-2(zelenectide pevedotin) 결과",
+        "why_it_matters": "비항체 모달리티가 ADC보다 안전하고 동등 이상의 효능인지 사람에서 확인하는 시험이다.",
+        "expected_date": "1차 평가 완료 2028-03 추정",
+        "source_ids": [
+          "S18",
+          "S41"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Mabwell (Shanghai) Bioscience",
+        "country": "중국",
+        "stage": "3상 다수(요로상피암, 자궁경부암, 삼중음성 유방암)",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S13",
+            "S7"
+          ]
+        },
+        "source_ids": [
+          "S13",
+          "S7"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "BicycleTx (Bicycle Therapeutics)",
+        "country": "영국",
+        "stage": "2/3상(Duravelo-2)",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        "source_ids": [
+          "S18"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Corbus Pharmaceuticals",
+        "country": "미국",
+        "stage": "1/2상 CRB-701(중국 외 권리, 2차 출처)",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S51",
+            "S52"
+          ]
+        },
+        "source_ids": [
+          "S51",
+          "S52"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Adcentrx Therapeutics",
+        "country": "미국",
+        "stage": "1상 ADRX-0706",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S53"
+          ]
+        },
+        "source_ids": [
+          "S53"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2023-02",
+        "licensor": "CSPC Megalith Biopharmaceutical",
+        "licensee": "Corbus Pharmaceuticals",
+        "asset": "CRB-701 (SYS6002), Nectin-4 ADC, 중국 외 권리로 보도",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "source_ids": [
+          "S52"
+        ],
+        "certainty": "unverified",
+        "deal_type": "license",
+        "date_precision": "month",
+        "note": "2차 출처(BioWorld 표제)만 확인했다. 1차 출처인 Corbus의 SEC 8-K 보도자료(2023년 2월)는 접근이 막혀 열람하지 못해 금액을 적지 않는다. 표제에 '최대 6.92억 달러 이상'으로 읽히는 표현이 있으나 원문 미확인이라 채택하지 않았다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore와 Firecrawl 한도 소진과 접근 차단으로 특허를 조회하지 못했다. Purple Book과 특허 데이터베이스로 별도 확인이 필요하다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "Nectin-4 발현과 무관하게 MMAE 전달 ADC가 효과를 낸다는 근거가 쌓이면 표적 가설이 페이로드 전달 모델로 환원되어 Nectin-4 표적 차별 가치가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "text": "비요로상피암 3상(자궁경부암, 삼중음성 유방암)이 실패하면 적응증 확장 가치가 사라지고 Nectin-4는 요로상피암 단일 시장 표적에 머문다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S22"
+        ]
+      },
+      {
+        "text": "후발 Nectin-4 ADC가 피부 독성과 신경병증을 줄이지 못하면 차별화 근거가 없다. 반대로 개선하면 EV 대체 위험이 생긴다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7",
+          "S36"
+        ]
+      },
+      {
+        "text": "on-target 피부 독성(SJS, TEN)이 후발 약물에서도 중증으로 확인되면 표적의 구조적 한계가 확정된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S1"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "9MW2821 요로상피암 3상(NCT06196736) 1차 평가 완료(기준일 현재 지연 가능)",
+        "expected_date": "2026-09",
+        "source_ids": [
+          "S13"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "zelenectide pevedotin Duravelo-1(NCT04561362) 1차 평가 완료",
+        "expected_date": "2027-01",
+        "source_ids": [
+          "S30"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "SHR-A2102 요로상피암 3상(NCT06738251) 1차 평가 완료",
+        "expected_date": "2027-07",
+        "source_ids": [
+          "S9"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "9MW2821 + toripalimab 1차 요로상피암 3상(NCT06592326) 1차 평가 완료",
+        "expected_date": "2027-09",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "9MW2821 자궁경부암 3상(NCT06692166) 1차 평가 완료",
+        "expected_date": "2027-12-09",
+        "source_ids": [
+          "S8"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "SHR-A2102 자궁경부암 3상(NCT07418749)과 9MW2821 삼중음성 유방암 3상(NCT07556848) 1차 평가 완료",
+        "expected_date": "2027-12",
+        "source_ids": [
+          "S24",
+          "S22"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "후발 Nectin-4 ADC와 Bicycle toxin conjugate의 효능이 Nectin-4 표적화에서 나온다는 근거는 무엇인가. 비표적 대조 약물이나 발현 음성 모델의 비교 자료가 있는가.",
+      "Nectin-4 발현 수준과 반응의 관계는 무엇이며 선별 컷오프와 검사법(면역조직화학 항체, 판정 기준)은 독립 코호트에서 검증되었는가. NECTIN4 증폭 기준은 무엇인가.",
+      "피부 독성(SJS, TEN 포함)과 신경병증, 고혈당이 on-target인지 페이로드인지 어떻게 구분하고, 후발 약물에서 PADCEV 대비 줄었다는 비교 근거가 있는가.",
+      "Nectin-4 항체의 종간 교차반응성과 비임상 독성시험 종은 무엇이고 피부 on-target 독성이 동물에서 예측되었는가.",
+      "EV 선치료 이후 환자에서의 활성과 교차 내성 자료가 있는가. 3상 대상에 EV 노출 이력이 허용되는가.",
+      "자궁경부암, 삼중음성 유방암, 폐암에서 서구 진입 임상 설계와 대조군은 무엇이며 중국 외 규제 승인 가능성은 어떠한가.",
+      "핵심 특허의 항체 서열, 링커, 페이로드 청구항과 만료 시점은 무엇이며 PADCEV 및 후발 약물 특허와 충돌하는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "표적의 임상적 타당성이 충분히 입증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "요로상피암에서 무작위 3상 4건과 FDA 승인 5건이 있어 enfortumab vedotin 약물 단위 효능은 입증되었다고 답한다. 다만 표적 발현 선별이 없고 비표적 대조가 없어 효과가 Nectin-4 때문인지는 분리되지 않았고, 비요로상피암은 단일군뿐이라고 구분해 답한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S20",
+            "S3",
+            "S6",
+            "S4",
+            "S1",
+            "S7"
+          ]
+        }
+      },
+      {
+        "question": "피부 독성이 치명 사례를 포함하는데 안전성은 어떻게 설명하는가.",
+        "answer_logic": {
+          "text": "on-target 피부 독성을 인정하고 상자 경고, 전처치와 용량 조절, 영구 중단 규칙으로 관리한다고 답한다. 중단율이 10퍼센트를 넘는다는 사실과 신경병증의 낮은 회복률(병용 la/mUC 잔존 87퍼센트)을 함께 제시하고, 후발 약물의 개선은 사람 비교로 입증되지 않았다고 정직하게 밝힌다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S10",
+            "S16"
+          ]
+        }
+      },
+      {
+        "question": "이미 승인 ADC가 있는 표적에 뒤늦게 진입하는 근거는 무엇인가.",
+        "answer_logic": {
+          "text": "요로상피암 1차는 선점되었다고 인정하고, 진입 근거는 EV 이후 치료, 독성 개선(페이로드 교체 또는 비항체 모달리티), 비요로상피암(자궁경부암, 삼중음성 유방암)으로 한정한다. 다만 중국발 후발 3상이 선행한다는 점과 직접 비교 임상 부재를 약점으로 인정한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8",
+            "S22",
+            "S9",
+            "S41"
+          ]
+        }
+      },
+      {
+        "question": "Nectin-4 발현과 반응의 관계를 보여주는 자료가 있는가.",
+        "answer_logic": {
+          "text": "PADCEV는 발현 선별 없이 승인되었고 발현 대 반응 자료는 확인하지 못했다고 답한다. 2,394개 종양 검체 연구의 양성률(69퍼센트)은 적응증 선택 근거이며 반응 예측 근거는 아니라고 구분한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S33",
+            "S1"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets 26.12 NECTIN4",
+        "type": "통합 데이터베이스",
+        "vendor_or_source": "Open Targets Platform",
+        "note": "EDSS 연관(점수 0.776), 마우스 표현형 5건, tractability, 약물 3건(enfortumab vedotin, zelenectide pevedotin, bulumtatug fuvedotin)을 제공한다. 점수를 임상 성공확률로 해석하지 않는다.",
+        "source_ids": [
+          "S31"
+        ]
+      },
+      {
+        "name": "Nectin-4 PET 영상 프로브(NCT05322512)",
+        "type": "영상 바이오마커 시험",
+        "vendor_or_source": "Peking University Cancer Hospital",
+        "note": "ClinicalTrials.gov 상태 UNKNOWN. Nectin-4 발현을 비침습적으로 보는 용도이며 동반진단으로 검증된 바는 없다.",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "name": "Nectin-4 면역조직화학 패널(2,394개 종양 검체 연구)",
+        "type": "발현 지도",
+        "vendor_or_source": "Challita-Eid 등, Cancer Res 2016",
+        "note": "단일 항체 기반이며 임상 시험의 선별 기준과 일치 여부는 확인하지 못했다.",
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "38446675",
+        "title": "Enfortumab Vedotin and Pembrolizumab in Untreated Advanced Urothelial Cancer",
+        "why": "1차 la/mUC EV-302. OS HR 0.47",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "33577729",
+        "title": "Enfortumab Vedotin in Previously Treated Advanced Urothelial Carcinoma",
+        "why": "후기 라인 EV-301. 첫 무작위 3상 검증",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "41707170",
+        "title": "Perioperative Enfortumab Vedotin and Pembrolizumab in Bladder Cancer",
+        "why": "시스플라틴 부적격 MIBC EV-303. EFS HR 0.40",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "42485627",
+        "title": "Enfortumab Vedotin and Pembrolizumab in Cisplatin-Eligible Bladder Cancer",
+        "why": "시스플라틴 적격 MIBC EV-304. EFS HR 0.53",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "27013195",
+        "title": "Enfortumab Vedotin Antibody-Drug Conjugate Targeting Nectin-4 Is a Highly Potent Therapeutic Agent in Multiple Preclinical Cancer Models",
+        "why": "Nectin-4 발현 지도와 전임상 검증",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "pmid": "20691405",
+        "title": "Mutations in PVRL4, encoding cell adhesion molecule nectin-4, cause ectodermal dysplasia-syndactyly syndrome",
+        "why": "원인 질환(EDSS)의 인간 유전학 근거",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "pmid": "40288679",
+        "title": "Bulumtatug Fuvedotin (BFv, 9MW2821), a next-generation Nectin-4 targeting antibody-drug conjugate, in patients with advanced solid tumors",
+        "why": "후발 ADC 1/2상. 비요로상피암 반응률",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "41197088",
+        "title": "First-in-Human, Phase I/II Dose Escalation and Expansion Study of Zelenectide Pevedotin in Patients With Advanced Solid Tumors",
+        "why": "비항체 모달리티 1상. 안전성과 반응",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "42636836",
+        "title": "SHR-A2102, a nectin-4 directed antibody-drug conjugate, in patients with pretreated advanced solid tumours",
+        "why": "topoisomerase I 페이로드 ADC 1상 395명",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "pmid": "42754439",
+        "title": "Enfortumab vedotin-related cutaneous toxicity: Clinical features, pathogenesis and management",
+        "why": "피부 독성의 on-target 기전 서술",
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "Nectin-4 발현 선별 없음(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "승인된 enfortumab vedotin은 Nectin-4 발현 수준이나 유전자 변이로 환자를 고르지 않고 요로상피암의 치료 단계(1차, 후기 라인, 수술 전후)와 시스플라틴 적격 여부로 고른다. NECTIN4의 변이 단위 구분은 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "modalities": [
+        "ADC",
+        "Bicycle toxin conjugate"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "NECTIN4 유전자 증폭",
+      "category": "증폭 또는 과발현",
+      "description": {
+        "text": "zelenectide pevedotin의 비소세포폐암 2상은 NECTIN4 증폭 환자만 등록한다. 증폭 판정 기준과 검사법은 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      "source_ids": [
+        "S5"
+      ],
+      "modalities": [
+        "Bicycle toxin conjugate"
+      ],
+      "note": "증폭 환자 비율과 반응 자료는 확인하지 못했다. 이 구분은 임상 등록 기준으로만 둔 것이다."
+    }
+  ]
+}

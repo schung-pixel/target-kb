@@ -1,0 +1,4318 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "APP",
+    "hgnc_id": "HGNC:620",
+    "approved_name": "amyloid beta precursor protein",
+    "aliases": [
+      "A4",
+      "AD1",
+      "amyloid-beta precursor protein",
+      "Abeta precursor"
+    ],
+    "isoform_focus": "해당 없음. 전체 APP를 다룬다. 약물은 APP 자체(mRNA 저감), APP 가공 효소(BACE1, γ-secretase), 산물인 응집 Aβ(항체)로 나뉘므로 variants와 modality 단위 by_scope로 구분한다.",
+    "isoforms": [
+      {
+        "name": "APP770(정본, 770개 아미노산)",
+        "transcript": "P05067-1",
+        "expression": "뇌와 뇌척수액에서 단백질 수준으로 발현하고 태아 조직 전반에서 발현하며 성체 간에서는 약하다.",
+        "basis": {
+          "text": "UniProt P05067은 정본 770개 아미노산 서열, 조직 특이성(뇌, 뇌척수액, 태아 모든 조직, 간 약함)을 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      },
+      {
+        "name": "APP695(신경 조직 우세 아형)",
+        "transcript": "P05067-4",
+        "expression": "UniProt는 APP695가 신경 조직에서 우세한 아형이라고 기재한다. 그 밖에 APP305, L-APP677, L-APP696, APP714 등의 아형이 있다.",
+        "basis": {
+          "text": "UniProt P05067 선택적 접합 항목과 조직 특이성 항목.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000142192",
+    "uniprot": [
+      "P05067"
+    ],
+    "locus": "21번 염색체 25,880,535-26,171,128 (음의 가닥, Open Targets 26.12 기준 좌표)",
+    "protein_family": "I형 막통과 단백질이며 세포 표면 수용체로 기능하고(UniProt) 뉴런 표면에서 신경돌기 성장과 접착, 축삭 형성에 관여한다. 이 파일은 APP/APLP 계열 소속 여부를 별도로 조회하지 않았다(미확인). 절단되어 sAPPα, sAPPβ, C99, Aβ40, Aβ42, C31 등을 만든다."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "Leqembi": "2026-07-21 (openFDA 라벨 effective_time)",
+      "Kisunla": "2026-10-13 (openFDA 라벨 effective_time)",
+      "Aduhelm": "해당 없음. 상업화 중단, 라벨 미조회"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, UniProt P05067 사람 경로 매핑 20건, 조회일 2026-12-24",
+      "signor": "getData(P05067, 사람) 조회일 2026-12-24. APP 관련 관계 56행",
+      "wikipathways": "조회하지 않음"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "other",
+      "value": "P05067",
+      "title": "UniProt P05067 (A4_HUMAN). 기능, 조직 특이성, 아형, 절단 산물, 막통과 구간",
+      "url": "https://rest.uniprot.org/uniprotkb/P05067.json",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S2",
+      "type": "open_targets",
+      "value": "ENSG00000142192",
+      "title": "Open Targets Platform APP 타깃 레코드(릴리스 26.12). 연관 질환 1,266건, 임상 후보 18건, 유전적 제약. 점수는 임상 성공확률이 아님",
+      "url": "https://platform.opentargets.org/target/ENSG00000142192",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S3",
+      "type": "signor",
+      "value": "P05067",
+      "title": "SIGNOR getData(P05067, 사람) 조회 2026-12-24. APP 관련 관계 56행",
+      "url": "https://signor.uniroma2.it/getData.php?id=P05067&organism=9606",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "P05067",
+      "title": "Reactome ContentService 데이터베이스 버전 99, UniProt P05067 사람 경로 매핑 20건(Amyloid fiber formation 등)",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P05067/pathways?species=9606",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "1671712",
+      "title": "Goate 1991. Segregation of a missense mutation in the amyloid precursor protein gene with familial Alzheimer's disease (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1671712/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "1302033",
+      "title": "Mullan 1992. A pathogenic mutation for probable Alzheimer's disease in the APP gene at the N-terminus of beta-amyloid (Nat Genet)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1302033/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "16369530",
+      "title": "Rovelet-Lecrux 2006. APP locus duplication causes autosomal dominant early-onset Alzheimer disease with cerebral amyloid angiopathy (Nat Genet)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16369530/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "16921174",
+      "title": "Sleegers 2006. APP duplication is sufficient to cause early onset Alzheimer's dementia with cerebral amyloid angiopathy (Brain)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16921174/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "16959815",
+      "title": "Cabrejo 2006. Phenotype associated with APP duplication in five families (Brain)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16959815/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "9506555",
+      "title": "Prasher 1998. Molecular mapping of Alzheimer-type dementia in Down's syndrome (Ann Neurol). 부분 삼염색체 21 증례 1건",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9506555/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "32593336",
+      "title": "Fortea 2020. Clinical and biomarker changes of Alzheimer's disease in adults with Down syndrome: a cross-sectional study (Lancet)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32593336/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "34687637",
+      "title": "Fortea 2021. Alzheimer's disease associated with Down syndrome: a genetic form of dementia (Lancet Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34687637/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "26243569",
+      "title": "Wiseman 2015. A genetic cause of Alzheimer disease: mechanistic insights from Down syndrome (Nat Rev Neurosci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26243569/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "29945247",
+      "title": "Wiseman 2018. Trisomy of human chromosome 21 enhances amyloid-beta deposition independently of an extra copy of APP (Brain)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29945247/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "22801501",
+      "title": "Jonsson 2012. A mutation in APP protects against Alzheimer's disease and age-related cognitive decline (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22801501/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "25253696",
+      "title": "Maloney 2014. Molecular mechanisms of Alzheimer disease protection by the A673T allele of amyloid precursor protein (J Biol Chem)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25253696/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "2111584",
+      "title": "Levy 1990. Mutation of the Alzheimer's disease amyloid gene in hereditary cerebral hemorrhage, Dutch type (Science)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2111584/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "11528419",
+      "title": "Nilsberth 2001. The Arctic APP mutation (E693G) causes Alzheimer's disease by enhanced Abeta protofibril formation (Nat Neurosci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11528419/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "7758106",
+      "title": "Zheng 1995. beta-Amyloid precursor protein-deficient mice show reactive gliosis and decreased locomotor activity (Cell)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7758106/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "8001115",
+      "title": "Muller 1994. Behavioral and anatomical deficits in mice homozygous for a modified beta-amyloid precursor protein gene (Cell)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8001115/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "10408445",
+      "title": "Schenk 1999. Immunization with amyloid-beta attenuates Alzheimer-disease-like pathology in the PDAPP mouse (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10408445/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "7845465",
+      "title": "Games 1995. Alzheimer-type neuropathology in transgenic mice overexpressing V717F beta-amyloid precursor protein (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7845465/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "8810256",
+      "title": "Hsiao 1996. Correlative memory deficits, Abeta elevation, and amyloid plaques in transgenic mice (Science)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8810256/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "10531052",
+      "title": "Vassar 1999. Beta-secretase cleavage of Alzheimer's amyloid precursor protein by the transmembrane aspartic protease BACE (Science)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10531052/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "29628304",
+      "title": "Chang 2018. Targeting Amyloid-beta Precursor Protein, APP, Splicing with Antisense Oligonucleotides Reduces Toxic Amyloid-beta Production (Mol Ther)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29628304/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "1566067",
+      "title": "Hardy 1992. Alzheimer's disease: the amyloid cascade hypothesis (Science)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1566067/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "34456336",
+      "title": "Hampel 2021. The Amyloid-beta Pathway in Alzheimer's Disease (Mol Psychiatry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34456336/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "41599628",
+      "title": "Titze-de-Almeida 2025. C16-siRNAs in Focus: Development of ALN-APP, a Promising RNAi-Based Therapeutic for Alzheimer's Disease (Pharmaceuticals)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41599628/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "22286308",
+      "title": "Lei 2012. Tau deficiency induces parkinsonism with dementia by impairing APP-mediated iron export (Nat Med). MAPT 파일 S8과 동일",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22286308/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "17478722",
+      "title": "Roberson 2007. Reducing endogenous tau ameliorates amyloid beta-induced deficits in an Alzheimer's disease mouse model (Science). MAPT 파일 S52와 동일",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17478722/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "36449413",
+      "title": "van Dyck 2023. Lecanemab in Early Alzheimer's Disease (N Engl J Med). Clarity AD",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36449413/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "37459141",
+      "title": "Sims 2023. Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial (JAMA)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37459141/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "35542991",
+      "title": "Budd Haeberlein 2022. Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease (J Prev Alzheimers Dis). EMERGE와 ENGAGE",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35542991/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "37966285",
+      "title": "Bateman 2023. Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease (N Engl J Med). GRADUATE I와 II",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37966285/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "29365294",
+      "title": "Honig 2018. Trial of Solanezumab for Mild Dementia Due to Alzheimer's Disease (N Engl J Med). EXPEDITION3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29365294/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "37458272",
+      "title": "Sperling 2023. Trial of Solanezumab in Preclinical Alzheimer's Disease (N Engl J Med). A4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37458272/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "29719179",
+      "title": "Egan 2018. Randomized Trial of Verubecestat for Mild-to-Moderate Alzheimer's Disease (N Engl J Med). EPOCH",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29719179/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "30970186",
+      "title": "Egan 2019. Randomized Trial of Verubecestat for Prodromal Alzheimer's Disease (N Engl J Med). APECS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30970186/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "31764959",
+      "title": "Wessels 2020. Efficacy and Safety of Lanabecestat for Treatment of Early and Mild Alzheimer Disease: The AMARANTH and DAYBREAK-ALZ Randomized Clinical Trials (JAMA Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31764959/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "36121669",
+      "title": "Ostrowitzki 2022. Evaluating the Safety and Efficacy of Crenezumab vs Placebo in Adults With Early Alzheimer Disease: Two Phase 3 Randomized Placebo-Controlled Trials (JAMA Neurol). CREAD",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36121669/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "23883379",
+      "title": "Doody 2013. A phase 3 trial of semagacestat for treatment of Alzheimer's disease (N Engl J Med)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23883379/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S42",
+      "type": "pmid",
+      "value": "21784348",
+      "title": "Sperling 2011. Amyloid-related imaging abnormalities in amyloid-modifying therapeutic trials: recommendations from the Alzheimer's Association Research Roundtable Workgroup (Alzheimers Dement)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21784348/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "22305802",
+      "title": "Sperling 2012. Amyloid-related imaging abnormalities in patients with Alzheimer's disease treated with bapineuzumab: a retrospective analysis (Lancet Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22305802/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S44",
+      "type": "pmid",
+      "value": "37823690",
+      "title": "Grimm 2023. Delivery of the Brainshuttle amyloid-beta antibody fusion trontinemab to non-human primate brain and projected efficacious dose regimens in humans (MAbs)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37823690/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT03887455",
+      "title": "Clarity AD. lecanemab 조기 알츠하이머병 3상 (Eisai). CT.gov 상태 ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT03887455",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT04468659",
+      "title": "AHEAD 3-45. lecanemab 전임상 알츠하이머병 3상 (Eisai)",
+      "url": "https://clinicaltrials.gov/study/NCT04468659",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT05026866",
+      "title": "TRAILBLAZER-ALZ 3. donanemab 전임상 알츠하이머병 3상 (Lilly)",
+      "url": "https://clinicaltrials.gov/study/NCT05026866",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT03444870",
+      "title": "GRADUATE I. gantenerumab 조기 알츠하이머병 3상 (Roche), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT03444870",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT03443973",
+      "title": "GRADUATE II. gantenerumab 조기 알츠하이머병 3상 (Roche), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT03443973",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT05256134",
+      "title": "SKYLINE. gantenerumab 위험군과 초기 단계 3상 (Roche), 개발 종료 결정으로 종료",
+      "url": "https://clinicaltrials.gov/study/NCT05256134",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT01900665",
+      "title": "EXPEDITION3. solanezumab 경도 알츠하이머병 3상 (Lilly), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT01900665",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT02008357",
+      "title": "A4. solanezumab 전임상 알츠하이머병 3상 (Lilly), 완료",
+      "url": "https://clinicaltrials.gov/study/NCT02008357",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT01739348",
+      "title": "EPOCH. verubecestat 경도에서 중등도 알츠하이머병 2/3상 (Merck), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT01739348",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT01953601",
+      "title": "APECS. verubecestat 전구기 알츠하이머병 3상 (Merck), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT01953601",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT02245737",
+      "title": "AMARANTH. lanabecestat 조기 알츠하이머병 2/3상 (AstraZeneca), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT02245737",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT03131453",
+      "title": "Generation Study 2. umibecestat(CNP520) 위험군 2/3상 (Novartis), 안전성 문제로 종료",
+      "url": "https://clinicaltrials.gov/study/NCT03131453",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT02569398",
+      "title": "EARLY. atabecestat 무증상 위험군 2/3상 (Janssen), 간효소 상승으로 종료",
+      "url": "https://clinicaltrials.gov/study/NCT02569398",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT02956486",
+      "title": "MISSION AD. elenbecestat 조기 알츠하이머병 3상 (Eisai), 위험 대비 이익 불리로 종료",
+      "url": "https://clinicaltrials.gov/study/NCT02956486",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT02670083",
+      "title": "CREAD. crenezumab 전구기에서 경도 알츠하이머병 3상 (Roche), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT02670083",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT07170150",
+      "title": "TRONTIER 1. trontinemab 조기 증상성 알츠하이머병 3상 (Roche)",
+      "url": "https://clinicaltrials.gov/study/NCT07170150",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT07169578",
+      "title": "TRONTIER 2. trontinemab 조기 증상성 알츠하이머병 3상 (Roche)",
+      "url": "https://clinicaltrials.gov/study/NCT07169578",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT07717411",
+      "title": "trontinemab 인지 정상 위험군 3상 (Roche), 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07717411",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT04639050",
+      "title": "Brainshuttle AD. trontinemab 1/2상 반복 상승 용량 (Roche)",
+      "url": "https://clinicaltrials.gov/study/NCT04639050",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT05463731",
+      "title": "TRAILRUNNER-ALZ 1. remternetug 3상 (Lilly), CT.gov 완료",
+      "url": "https://clinicaltrials.gov/study/NCT05463731",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT06653153",
+      "title": "TRAILRUNNER-ALZ 3. remternetug 조기 알츠하이머병 3상 (Lilly)",
+      "url": "https://clinicaltrials.gov/study/NCT06653153",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT05231785",
+      "title": "mivelsiran(ALN-APP) 조기발병 알츠하이머병 1상 (Alnylam), 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT05231785",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT06393712",
+      "title": "cAPPricorn-1. mivelsiran 뇌아밀로이드혈관병증 2상 (Alnylam)",
+      "url": "https://clinicaltrials.gov/study/NCT06393712",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT07636811",
+      "title": "mivelsiran Down 증후군 연관 알츠하이머병 2상 (Alnylam), 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07636811",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT06406348",
+      "title": "ALIA-1758 건강인 1상 (AbbVie), 완료",
+      "url": "https://clinicaltrials.gov/study/NCT06406348",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT06335173",
+      "title": "ALTITUDE-AD. sabirnetug(ACU193) 조기 알츠하이머병 2상 (Acumen)",
+      "url": "https://clinicaltrials.gov/study/NCT06335173",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT04770220",
+      "title": "APOLLOE4. ALZ-801(valiltramiprosate) APOE4/4 조기 알츠하이머병 3상 (Alzheon), 완료",
+      "url": "https://clinicaltrials.gov/study/NCT04770220",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT05269394",
+      "title": "DIAN-TU Tau NexGen. 우성 유전 알츠하이머병 2/3상 (WashU). MAPT 파일 S23",
+      "url": "https://clinicaltrials.gov/study/NCT05269394",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT06602258",
+      "title": "E2814(etalanetug)와 lecanemab 병용 2상 (Eisai). MAPT 파일 S44",
+      "url": "https://clinicaltrials.gov/study/NCT06602258",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S74",
+      "type": "nct",
+      "value": "NCT06647498",
+      "title": "DIAN-TU. 우성 유전 알츠하이머병 2/3상 (WashU), remternetug 포함",
+      "url": "https://clinicaltrials.gov/study/NCT06647498",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S75",
+      "type": "fda_label",
+      "value": "BLA761269",
+      "title": "Leqembi 미국 라벨(openFDA, effective_time 2026-07-21). 경고, 용법, ARIA 빈도, 적응증",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:leqembi",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S76",
+      "type": "fda_label",
+      "value": "BLA761248",
+      "title": "Kisunla 미국 라벨(openFDA, effective_time 2026-10-13). 경고, ARIA 빈도, 적응증",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:kisunla",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S77",
+      "type": "fda_approval",
+      "value": "BLA761269",
+      "title": "Drugs@FDA BLA761269(Leqembi). ORIG 1 승인 2023-01-06, SUPPL 1 승인 2023-07-06(효능), SUPPL 5 2025-01-24, 2026-01-16 라벨 보충",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22leqembi%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S78",
+      "type": "fda_approval",
+      "value": "BLA761375",
+      "title": "Drugs@FDA BLA761375(Leqembi Iqlik 피하 자가주사). ORIG 1 승인 2025-08-29, SUPPL 1 승인 2026-07-13(효능)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22leqembi+iqlik%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S79",
+      "type": "fda_approval",
+      "value": "BLA761248",
+      "title": "Drugs@FDA BLA761248(Kisunla). ORIG 1 승인 2024-07-02, SUPPL 4 승인 2025-07-01(효능)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22kisunla%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S80",
+      "type": "fda_approval",
+      "value": "BLA761178",
+      "title": "Drugs@FDA BLA761178(Aduhelm). ORIG 1 승인 2021-06-07. 2026-12-24 조회 시 openFDA 마케팅 상태는 Prescription으로 남아 있음",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22aduhelm%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S81",
+      "type": "ema",
+      "value": "Leqembi EPAR",
+      "title": "EMA Leqembi 제품 페이지. 판매 허가 2025-04-15, CHMP 의견 2024-11-14, ApoE ε4 비보유자 또는 이형접합자로 제한, 추가 모니터링",
+      "url": "https://www.ema.europa.eu/medicines/human/EPAR/leqembi",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S82",
+      "type": "ema",
+      "value": "Kisunla EPAR",
+      "title": "EMA Kisunla 제품 페이지. 판매 허가 2025-09-24, CHMP 의견 2025-07-24, ApoE ε4 비보유자 또는 이형접합자로 제한",
+      "url": "https://www.ema.europa.eu/fr/medicines/human/EPAR/kisunla",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S83",
+      "type": "press",
+      "value": "Eisai 2023-09 일본 승인 보도",
+      "title": "Alzheimer Europe, Anti-amyloid drug Lecanemab is granted regulatory approval in Japan (2023-09-25). MHLW 승인. 정확한 승인일은 페이지에 없음",
+      "url": "https://www.alzheimer-europe.org/news/anti-amyloid-drug-lecanemab-granted-regulatory-approval-japan",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S84",
+      "type": "company_release",
+      "value": "Eisai와 Biogen 2024-01-10 중국 승인 발표",
+      "title": "Eisai: LEQEMBI (Lecanemab) Approved for the Treatment of Alzheimer's Disease in China (Scoop 전재). 승인일과 당국명은 본문에 없음",
+      "url": "https://www.scoop.co.nz/stories/WO2401/S00026.htm",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S85",
+      "type": "company_release",
+      "value": "Eisai와 Biogen 2024-05-28 한국 승인 발표",
+      "title": "LEQEMBI (lecanemab) approved for the treatment of Alzheimer's disease in South Korea (ACN Newswire, 2024-05-28). MFDS 승인, 적응증은 MCI 또는 경도 AD(조기 AD)",
+      "url": "https://www.acnnewswire.com/press-release/english/91013/leqembi-(lecanemab)-approved-for-the-treatment-of-alzheimer's-disease-in-south-korea",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S86",
+      "type": "company_release",
+      "value": "Lilly 2024-09-24 일본 승인 보도자료",
+      "title": "Lilly's Kisunla (donanemab-azbt) Approved in Japan for the Treatment of Early Symptomatic Alzheimer's Disease (BioSpace 전재). MHLW 승인",
+      "url": "https://www.biospace.com/press-releases/lillys-kisunla-donanemab-azbt-approved-in-japan-for-the-treatment-of-early-symptomatic-alzheimers-disease",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S87",
+      "type": "company_release",
+      "value": "Lilly 2024-12-17 중국 승인 보도자료",
+      "title": "Lilly's Kisunla (donanemab-azbt) Approved in China for the Treatment of Early Symptomatic Alzheimer's Disease. NMPA 승인",
+      "url": "https://lilly.gcs-web.com/news-releases/news-release-details/lillys-kisunlatm-donanemab-azbt-approved-china-treatment-early",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S88",
+      "type": "press",
+      "value": "데일리팜 2026-10-13 키썬라 허가 임박",
+      "title": "한국릴리가 2025년 11월 말 품목허가를 신청했고 이르면 2026년 11월 결정 예상이라는 보도. 이후 허가 완료로 읽히는 제목이 있으나 본문과 날짜는 열람하지 못함",
+      "url": "https://dailypharm.com/user/news/343319",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S89",
+      "type": "company_release",
+      "value": "Biogen 2024-01-31 Aduhelm 중단 발표",
+      "title": "Biogen to Realign Resources for Alzheimer's Disease Franchise (BioSpace 전재). Aduhelm 개발과 상업화 중단, 안전성이나 효능 사유 아님, Neurimmune에 권리 반환",
+      "url": "https://www.biospace.com/biogen-to-realign-resources-for-alzheimer-s-disease-franchise",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S90",
+      "type": "company_release",
+      "value": "Roche 2025-07-28 AAIC 보도자료",
+      "title": "Roche presents new insights in Alzheimer's disease research across its diagnostics and pharmaceutical portfolios at AAIC. trontinemab 데이터, TRONTIER 계획",
+      "url": "https://www.roche.com/media/releases/med-cor-2025-07-28",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S91",
+      "type": "company_release",
+      "value": "Alnylam과 Regeneron 2023-04-26 보도자료",
+      "title": "Alnylam and Regeneron Report Positive Interim Phase 1 Clinical Data on ALN-APP (Business Wire). sAPPα와 sAPPβ 감소, FDA 부분 임상 보류",
+      "url": "https://www.businesswire.com/news/home/20230426005802/en/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S92",
+      "type": "company_release",
+      "value": "Alnylam 2026년 3분기 결과 보도자료",
+      "title": "Alnylam Reports Third Quarter 2026 Financial Results. mivelsiran cAPPricorn-1 등록 완료, Down 증후군 2상 개시, AAIC 2026 1상 데이터",
+      "url": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S93",
+      "type": "company_release",
+      "value": "Alnylam과 Regeneron 2019-04-08 협력 보도자료",
+      "title": "Alnylam and Regeneron Announce Broad Collaboration (BioSpace 전재). 선급 4억 달러와 주식 4억 달러, 마일스톤 최대 2억 달러, 눈과 CNS 프로그램. 원문 호스트는 열람하지 못함",
+      "url": "https://www.biospace.com/alnylam-and-regeneron-announce-broad-collaboration-to-discover-develop-and-commercialize-rnai-therapeutics-focused-on-ocular-and-central-nervous-system-cns-diseases",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S94",
+      "type": "company_release",
+      "value": "AbbVie 2024-10-28 Aliada 인수 보도자료",
+      "title": "AbbVie to Acquire Aliada Therapeutics, Strengthening Focus in Alzheimer's Disease and Neuroscience Pipeline. 현금 14억 달러, ALIA-1758(항 3pE-Aβ, TfR 기반 BBB 통과)",
+      "url": "https://news.abbvie.com/2024-10-28-AbbVie-to-Acquire-Aliada-Therapeutics,-Strengthening-Focus-in-Alzheimers-Disease-and-Neuroscience-Pipeline",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S95",
+      "type": "company_release",
+      "value": "SciNeuro와 Novartis 2026-01-12 보도자료 전재본",
+      "title": "SciNeuro and Novartis Enter into a Licensing and Collaboration Agreement for Next Generation Therapeutics (Longbridge 전재). 선급 1.65억 달러, 마일스톤 최대 15억 달러. 원문 호스트 미열람",
+      "url": "https://longbridge.com/en/news/272265313",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S96",
+      "type": "press",
+      "value": "Goodwin 2026-01 SciNeuro 자문 공지",
+      "title": "Goodwin Advises SciNeuro in Entering into a Licensing and Collaboration Agreement with Novartis for $165 Million Upfront and Up to $1.5 Billion in Milestones. 법무법인 공지로 금액이 보도자료 전재본과 일치(본문 미열람, 제목 기준)",
+      "url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/01/announcements-lifesciences-goodwin-advises-scineuro-in-entering",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S97",
+      "type": "press",
+      "value": "SciNeuro와 Novartis 거래 2차 보도 묶음",
+      "title": "MedPath는 총 16.5억 달러, Yahoo와 SCMP는 17억 달러로 표기. 자체 계산(1.65억+15억=16.65억)과 표기가 서로 다름",
+      "url": "https://trial.medpath.com/news/scineuro-and-novartis-strike-1-65-billion-alzheimer-s-partnership-for-blood-brain-barrier-technology",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S98",
+      "type": "press",
+      "value": "NeurologyLive 2025-12-01 remternetug",
+      "title": "Early Phase 3 Data Highlight Convenience and Feasibility of Self-Administered Alzheimer Agent Remternetug. TRAILRUNNER-ALZ 1 1차 평가변수는 아밀로이드 제거 비율, 결과는 해당 기사에 없음",
+      "url": "https://www.neurologylive.com/view/early-phase-3-data-highlight-convenience-feasibility-self-administered-alzheimer-agent-remternetug",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. APP 계열은 Aβ 항체로 가설이 검증되고 5개 지역에서 승인되었으나 효과 크기가 작고 ARIA가 계열 독성이어서, 신규 진입 가치는 항체 자체보다 APP 발현 억제와 BBB 셔틀 같은 차별 모달리티에 있으며 두 모달리티의 임상 효능은 아직 입증되지 않았다.",
+      "kind": "analysis",
+      "certainty": "unverified"
+    },
+    "key_risks": [
+      {
+        "text": "ARIA는 계열 전체의 on_target 독성이고 치명 사례와 1 cm 초과 뇌내출혈이 라벨에 있다. 셔틀과 발현 억제가 ARIA를 줄이는지는 3상 결과 전까지 미확인.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "항체의 임상 효과가 작아(Clarity AD CDR-SB 차이 -0.45) 효과 크기가 보험과 치료 편익 판단에서 반복적으로 쟁점이 된다. 동일 기전의 solanezumab, gantenerumab, crenezumab은 실패했다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "APP 발현 억제는 APP 결손 마우스의 행동 이상과 반응성 신경교증, FDA의 1상 Part B 부분 보류(비임상 만성 독성 소견) 등 만성 저감 안전성이 미확인이다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "Aβ 제거 후에도 tau 병리가 진행할 수 있어 항 Aβ 단독의 효과 상한이 있을 수 있다. MAPT 파일(tau 표적)의 병용 시험(NCT06602258)이 이 가설을 시험한다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "Clarity AD(NCT03887455) 시험 종료(CT.gov 예정)",
+        "expected_date": "2026-12-31",
+        "basis": "CT.gov 1차 완료일과 완료일 모두 2026-12-31",
+        "certainty": "estimate",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "event": "E2814(tau)와 lecanemab 병용 2상 1차 완료(NCT06602258, MAPT 파일 교차)",
+        "expected_date": "2026-12-03",
+        "basis": "CT.gov 1차 완료 예정일",
+        "certainty": "estimate",
+        "source_ids": [
+          "S73"
+        ]
+      },
+      {
+        "event": "cAPPricorn-1(mivelsiran, CAA 2상) 1차 완료",
+        "expected_date": "2027-08-09",
+        "basis": "CT.gov 1차 완료 예정일. 등록 완료는 Alnylam 2026년 3분기 보도",
+        "certainty": "estimate",
+        "source_ids": [
+          "S67",
+          "S92"
+        ]
+      },
+      {
+        "event": "TRAILBLAZER-ALZ 3(donanemab, 전임상 AD 3상) 1차 완료",
+        "expected_date": "2027-11",
+        "basis": "CT.gov",
+        "certainty": "estimate",
+        "source_ids": [
+          "S47"
+        ]
+      },
+      {
+        "event": "TRONTIER 1과 2(trontinemab 3상) 1차 완료",
+        "expected_date": "2028-02-14",
+        "basis": "CT.gov 1차 완료 예정일",
+        "certainty": "estimate",
+        "source_ids": [
+          "S60",
+          "S61"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "승인 항체는 무작위 3상에서 1차 평가변수를 충족했다. Clarity AD의 18개월 CDR-SB 차이는 -0.45(95% CI -0.67에서 -0.23)이고 TRAILBLAZER-ALZ 2는 저중간 tau군 -0.67이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S32"
+            ]
+          },
+          {
+            "text": "그러나 APP 발현 억제(mivelsiran)는 CSF sAPPα와 sAPPβ 감소만 있고 임상 평가변수 자료가 없으며, BACE1 억제제는 3상에서 무익하거나 해로웠다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S91",
+              "S38"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 범위(항체)를 제외한 세 범위는 하다. 대표 범위를 가장 낮은 등급으로 두는 통일 규칙에 따라 APP 발현 억제(하)를 택했다.",
+            "kind": "analysis",
+            "certainty": "estimate"
+          },
+          {
+            "text": "aducanumab은 EMERGE는 충족, ENGAGE는 미충족으로 두 시험이 엇갈렸고 상업화는 중단되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33",
+              "S89"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 대표 범위는 APP 발현 억제(하). 가장 앞선 승인 범위(항 Aβ 항체)의 등급은 상이다(무작위 3상 2건 충족, FDA 외 EU, 일본, 중국, 한국 승인). BACE1 억제와 BBB 셔틀 항체도 하이다. 항체의 효과가 'APP 타깃' 가설인지 'Aβ 응집체 제거' 가설인지는 분리되지 않으므로 승인 범위의 상이 APP 발현 억제로 확장되지 않는다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항 Aβ 항체(응집 Aβ 표적, lecanemab과 donanemab)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "Clarity AD(n=1,795)와 TRAILBLAZER-ALZ 2(n=1,736)가 각각 1차 평가변수를 충족했고 FDA와 EU 등에서 승인되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S31",
+                  "S32",
+                  "S75",
+                  "S76"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ],
+            "note": "독립된 두 3상에서 재현되었다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BACE1과 γ-secretase 억제(APP 가공 억제 소분자)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "verubecestat은 EPOCH와 APECS 두 3상 모두 무용성으로 종료되었고 APECS에서 40 mg군이 위약보다 CDR-SB가 나빴다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S37",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "APP 발현 억제(siRNA mivelsiran, 척수강)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상에서 CSF sAPPα와 sAPPβ가 각각 최대 84퍼센트, 90퍼센트 감소했으나(n=20, 단일군) 임상 평가변수 대조 자료가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S91"
+                ],
+                "note": "2상 cAPPricorn-1(CAA)은 결과 미공개."
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ],
+            "note": "대표 범위."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BBB 셔틀 항체(trontinemab 등)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "trontinemab 1b/2a에서 3.6 mg/kg군 91퍼센트(49/54)가 28주에 24 센틸로이드 아래로 내려갔으나 단일군 바이오마커이며 3상은 진행 중이다.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S90"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "항 Aβ 항체"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "APP 발현 억제, BACE1 억제, BBB 셔틀 항체"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 2개(lecanemab, donanemab)이고 3상 프로그램이 trontinemab(3상 3건)과 remternetug(TRAILRUNNER-ALZ 1 완료, ALZ 3 진행)로 2개 이상이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S75",
+              "S76",
+              "S60",
+              "S64",
+              "S65"
+            ]
+          },
+          {
+            "text": "대형 제약사가 전부 참여한다(Eisai와 Biogen, Lilly, Roche, Novartis, AbbVie, Alnylam과 Regeneron).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S95",
+              "S94",
+              "S91"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "APP 발현 억제는 mivelsiran이 유일한 임상 프로그램(최고 2상)이어서 해당 범위의 경쟁은 낮다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S92",
+              "S67"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 대표 범위는 더 치열한 항 Aβ 항체(상). 집계 기준일 2026-12-24, ClinicalTrials.gov 조회와 보도 확인. 연구자 주도 시험(DIAN-TU 등)은 집계 제외. aducanumab은 상업화 중단이라 승인 약물 수에서 제외했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항 Aβ 항체(IV와 피하 포함)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2개, 3상 경쟁 2개 이상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S75",
+                  "S76",
+                  "S60",
+                  "S65"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BBB 셔틀 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 셔틀은 없고 3상 1개(trontinemab)이다. ALIA-1758은 1상, SciNeuro와 Novartis 프로그램은 임상 단계 미확인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S60",
+                  "S69",
+                  "S95"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "APP 발현 억제(siRNA, ASO)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "임상 프로그램은 mivelsiran 1개(2상 2건, 1상 1건)뿐이고 ASO는 임상 프로그램을 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S66",
+                  "S67",
+                  "S68",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BACE1과 γ-secretase 억제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "확인한 모든 BACE1 억제제 3상이 종료되었고 활성 프로그램은 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S53",
+                  "S54",
+                  "S55",
+                  "S56",
+                  "S57",
+                  "S58"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "항 Aβ 항체는 계열 전체에 ARIA 박스 경고가 있고 ARIA는 치명적일 수 있으며 1 cm 초과 뇌내출혈이 보고되었다. ApoE ε4 동형접합자(AD 환자의 약 15퍼센트)는 위험이 더 높다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S75",
+              "S76"
+            ]
+          },
+          {
+            "text": "BACE1 억제제는 안전성 문제로 개발이 중단된 사례가 있다(umibecestat은 안전성 문제로 종료, atabecestat은 간효소 상승, verubecestat은 40 mg군 악화).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56",
+              "S57",
+              "S38"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 항체의 ARIA는 MRI 감시와 ApoE 검사, 중단 규칙으로 관리되며 Leqembi에서 ARIA-H 미세출혈로 인한 중단은 2퍼센트(15/898)였다. 기준표 중(중단율 10퍼센트 미만)에 해당한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S75"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 대표 범위는 가장 낮은 BACE1과 γ-secretase 억제(하). 가장 앞선 승인 범위(항 Aβ 항체)의 등급은 중으로 제안한다(ARIA가 on_target 계열 독성이나 관리 가능, 박스 경고와 치명 사례가 있어 하에 가깝다는 의견도 가능). ARIA 귀속은 toxicity_items에 on_target으로 적었다. 안전성 축은 기준표가 말초 정상조직 발현 중심이라 뇌 단백질 APP에는 맞지 않는 부분이 있다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항 Aβ 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "ARIA-E 13퍼센트 대 2퍼센트(Leqembi 라벨), 24.0퍼센트 대 2.1퍼센트(donanemab TRAILBLAZER-ALZ 2). 박스 경고, 감시와 용량 규칙으로 관리.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S75",
+                  "S32"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ],
+            "note": "가장 앞선 승인 범위."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BACE1과 γ-secretase 억제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "umibecestat 2/3상은 안전성 문제로 종료, atabecestat은 간효소 상승으로 종료, semagacestat은 위약보다 피부암과 감염이 많았다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S56",
+                  "S57",
+                  "S41"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "대표 범위."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "APP 발현 억제(mivelsiran)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "1상 단회 투여는 이상반응이 경증에서 중등도였으나 FDA가 비임상 만성 독성 소견 때문에 1상 Part B를 부분 보류했다. 이후 2026 AAIC 자료는 약물 관련 중대 이상반응 없음을 보고.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S91",
+                  "S92"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ],
+            "note": "장기 안전성이 핵심 미확인이다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BBB 셔틀 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "trontinemab은 ARIA-E 5퍼센트 미만(4/149, 맹검 합산 자료), 모두 방사선학적으로 경증.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S90"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ],
+            "note": "맹검 합산 자료라 용량별 비교 불가."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 항체는 효과 크기가 작고(CDR-SB 18개월 -0.45) ARIA 감시와 정기 주입 부담이 남아 있어 미충족이 명확하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S75"
+            ]
+          },
+          {
+            "text": "그러나 피하 자가주사(Leqembi Iqlik 승인), BBB 셔틀(trontinemab 3상), 더 편한 투여(remternetug)로 주요 경쟁자가 같은 축을 선점해 진입했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S78",
+              "S60",
+              "S65"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "APP 발현 억제는 CAA와 Down 증후군 연관 AD 등 비어 있는 적응증이 있으나 이미 Alnylam이 두 2상을 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S67",
+              "S68"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 세 범위가 모두 중이어서 대표를 APP 발현 억제로 임의 지정했다(동일 등급 대표 규칙이 없음). 항체, 셔틀, 발현 억제 모두 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항 Aβ 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 SC 투여, 장기 유지, 셔틀 등 개선 축을 경쟁자가 이미 개발 중.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S78",
+                  "S60"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BBB 셔틀 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "ARIA와 투여 편의의 공백은 있으나 Roche가 3상(3건)에 선진입했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S60",
+                  "S61",
+                  "S62"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "APP 발현 억제(siRNA)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "CAA와 Down 증후군에서 비어 있으나 선도 프로그램이 존재하고 효능 입증이 선행되어야 한다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S67",
+                  "S68"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ],
+            "note": "대표 범위."
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "APP는 770개 아미노산의 막통과 단백질이며 β-secretase(BACE1)와 γ-secretase로 순차 절단되면 Aβ40과 Aβ42가 생기고, 대안 경로(α-secretase)는 비아밀로이드성 sAPPα와 p3를 만든다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S24"
+        ]
+      },
+      {
+        "text": "세포 표면 단백질이 빠르게 clathrin 피복 소포로 내재화되며 대부분은 세포 안 소포에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "UniProt는 γ-secretase C 말단 절편 CTF59, CTF57, CTF50과 caspase 절단 산물 C31(신경세포 사멸 증강)을 별도 사슬로 기재한다. 약물 개발이 APP 전체와 Aβ 산물을 구분하는 이유다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "UniProt는 APP를 신경돌기 성장, 신경 접착, 축삭 형성에 관여하는 세포 표면 수용체로 기술하며 이웃 세포의 APP 간 상호작용이 시냅스 형성을 촉진한다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "APP 결손 마우스는 반응성 신경교증과 보행 활동 저하(Zheng 1995), 행동과 해부학적 결함(Muller 1994)을 보인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S20"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "아밀로이드 연쇄 가설은 Aβ 침착이 알츠하이머병 병리의 시작이라고 본다. APP 변이와 중복이 Aβ 양이나 응집성을 높여 우성 유전 조기발병 AD를 일으키는 점이 이 가설의 유전적 근거다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "text": "Aβ 응집 이후 tau 병리와 신경 변성이 이어진다. 마우스에서 내재성 tau를 줄이면 Aβ 유발 결함이 완화되고(Roberson 2007), tau 결손은 APP 매개 철 배출을 손상한다(Lei 2012). MAPT 파일과 교차 참조: Aβ 제거 후 tau 병리 진행이 병용 시험의 근거다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S29"
+        ]
+      },
+      {
+        "text": "ARIA는 항 Aβ 항체 치료 중 MRI에서 보이는 부종과 출혈 소견이다. FDA 라벨은 ARIA가 CAA 소견이 있는 환자에서 자연 발생할 수도 있다고 기재하며, 혈관 Aβ의 제거와 관련된 가설이다(기전은 분석).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S76",
+          "S42"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "우성 유전 조기발병 알츠하이머병(APP 변이)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "APP 변이가 가계에서 AD와 분리되고(Goate 1991, Mullan 1992) APP 중복이 5개 가계에서 AD와 CAA를 일으켜(Rovelet-Lecrux 2006) 독립 보고로 재현되었다(Sleegers 2006, Cabrejo 2006).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9"
+          ]
+        },
+        "variant_ids": [
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "name": "유전성 대뇌 아밀로이드 혈관병증(Dutch와 Arctic 변이)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "Dutch 변이는 유전성 뇌출혈, Arctic E693G는 Aβ 프로토피브릴 형성 증가로 AD를 일으킨다고 보고되었으나 가계 수가 적다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "Down 증후군 연관 알츠하이머병",
+        "evidence_level": "중",
+        "basis": {
+          "text": "21번 염색체 삼염색체와 APP 3 복제가 알츠하이머병 병리와 관련되며 APP 없는 부분 삼염색체 증례 1건(Prasher 1998)이 있다. 다만 21번 염색체의 다른 유전자도 아밀로이드 침착을 높인다(Wiseman 2018).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S13",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "조기 알츠하이머병(MCI 또는 경도 치매 단계, 아밀로이드 확인) - 항 Aβ 항체",
+        "stage": "승인",
+        "regions": [
+          "미국",
+          "EU",
+          "일본",
+          "중국",
+          "한국"
+        ],
+        "basis": {
+          "text": "lecanemab은 미국, EU, 일본, 중국, 한국에서 승인되었다. donanemab은 미국, EU, 일본, 중국에서 승인되었고 한국은 미확인이다. 미국 라벨은 MCI 또는 경도 치매 단계에서 시작하도록 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75",
+            "S76",
+            "S81",
+            "S82",
+            "S83",
+            "S84",
+            "S85",
+            "S86",
+            "S87"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V5"
+        ]
+      },
+      {
+        "name": "조기 알츠하이머병 - aducanumab(승인 후 상업화 중단)",
+        "stage": "승인 철회",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "aducanumab은 2021-06-07 FDA 승인(Drugs@FDA)되었으나 Biogen이 2024-01-31 개발과 상업화 중단을 발표했다(안전성이나 효능 사유 아님). FDA의 승인 취소 여부는 확인하지 못했고 openFDA 마케팅 상태는 Prescription으로 남아 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S80",
+            "S89"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "전임상 알츠하이머병(무증상 아밀로이드 양성) 예방",
+        "stage": "임상",
+        "basis": {
+          "text": "lecanemab AHEAD 3-45, donanemab TRAILBLAZER-ALZ 3, trontinemab 예방 3상이 진행 중이다. solanezumab A4는 240주에서 1차 평가변수를 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46",
+            "S47",
+            "S62",
+            "S36"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V5"
+        ]
+      },
+      {
+        "name": "대뇌 아밀로이드 혈관병증(CAA) - APP 발현 억제",
+        "stage": "임상",
+        "basis": {
+          "text": "mivelsiran은 CAA 2상 cAPPricorn-1(n=210 계획, 등록 완료)을 진행한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S67",
+            "S92"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "name": "Down 증후군 연관 알츠하이머병 - APP 발현 억제",
+        "stage": "임상",
+        "basis": {
+          "text": "mivelsiran Down 증후군 연관 조기 AD 2상(NCT07636811)이 모집 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S68",
+            "S92"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "우성 유전 알츠하이머병 - 항 Aβ 항체와 병용",
+        "stage": "임상",
+        "basis": {
+          "text": "DIAN-TU 시험(remternetug 포함 NCT06647498, tau 항체 병용 NCT05269394)이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S74",
+            "S72"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "세 가지 접근이 있다. (1) APP 산물인 응집 Aβ를 항체로 제거, (2) APP 가공 효소(BACE1, γ-secretase)를 억제해 Aβ 생성을 줄임, (3) APP mRNA 자체를 siRNA나 ASO로 줄임. 이 파일은 APP 발현 억제를 목표 타깃 접근으로, 항체를 승인 선행 접근으로 구분한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S38",
+          "S91"
+        ]
+      },
+      {
+        "text": "A673T는 β 절단을 줄이는 변이가 보호적임을 보여 APP 가공 저하의 방향성을 지지하나, BACE1 억제제 임상은 실패했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S38"
+        ]
+      },
+      {
+        "text": "발현 억제는 APP 생성을 줄여 Aβ와 sAPP 등 모든 절단 산물을 함께 낮춘다. 항체보다 ARIA를 줄일 수 있다는 가설이 있으나 사람에서 입증되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(2026-12-24)는 APP를 표적으로 하는 절단 관계로 BACE1(0.805), CASP6(0.734), BACE2(0.532), ADAM17(0.527), γ-secretase(0.582), CTSD(0.478)를 기재하고 인산화 관계(MAPK8 0.725, MAPK10 0.602, CDK5 0.553, GSK3B 0.53)도 있다. 괄호 안은 SIGNOR 관계 점수로 근거 수준 지표이며 효능 지표가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome(v99)는 APP를 Amyloid fiber formation, 보체와 응고(Regulation of clotting cascade), NLRP3 inflammasome, Aggregated β-amyloid interacts with fibrinogen 등 20개 경로에 매핑한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "APP 결손 마우스는 반응성 신경교증과 보행 활동 저하(Zheng 1995), 행동과 해부학 결함(Muller 1994)을 보인다. Open Targets 마우스 표현형 질의는 이 환경의 스키마 오류로 조회하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S20"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "해당 없음. DepMap은 신경 질환 타깃이라 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "항체는 응집 Aβ를 제거해 아밀로이드 PET 센틸로이드를 낮춘다. Clarity AD에서 위약 대비 -59.1 센틸로이드이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ]
+        },
+        {
+          "text": "siRNA는 APP mRNA를 줄여 CSF sAPPα와 sAPPβ를 용량 의존적으로 낮춘다(최대 84퍼센트와 90퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S91"
+          ]
+        },
+        {
+          "text": "BACE1 억제는 Aβ 생성을 줄이나 verubecestat 3상에서 임상 개선이 없었고 고용량에서 악화 신호가 있었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S38"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "Aβ40과 Aβ42, sAPPβ, C99, 응집 Aβ(프로토피브릴, 플라크)가 핵심 하류 분자다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S27"
+          ]
+        },
+        {
+          "text": "tau 인산화와 응집이 하류 병리이므로 MAPT 파일과 같은 병리 축을 공유한다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "아밀로이드 PET 센틸로이드(Clarity AD, trontinemab), CSF sAPPα와 sAPPβ(mivelsiran), CSF Aβ42, 혈장 p-tau217(Roche TRAVELLER 사전 선별).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S91",
+            "S90"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "항체로 Aβ를 제거해도 임상 이득이 작고 gantenerumab은 센틸로이드를 크게 낮추고도 임상 차이를 보이지 않았다(GRADUATE I와 II).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        {
+          "text": "tau 병리와 비Aβ 경로가 보상으로 남을 수 있다. MAPT 파일의 E2814와 lecanemab 병용 2상이 시험한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S73"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. APP가 BACE1(β-secretase)에 절단되어 sAPPβ와 C99가 생긴다(대안은 α-secretase 경로).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S3"
+          ]
+        },
+        {
+          "text": "2단계. γ-secretase가 C99를 절단해 Aβ40과 Aβ42를 만든다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3"
+          ]
+        },
+        {
+          "text": "3단계. Aβ가 프로토피브릴, 플라크, 혈관 침착으로 응집하고 tau 병리와 염증, ARIA 위험으로 이어진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S42"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR APP 관련 56행 중 대표 관계만 옮겼다. 점수 0.7 이상을 상, 0.4 이상을 중, 미만을 하로 임의 변환했다(스키마에 변환 규칙 없음). effect는 SIGNOR의 up-regulates activity를 활성화로 매핑했고 인산화 중 효과 미상은 미확인으로 두었다. CTSD는 상반된 효과 항목이 함께 있어 direction_conflict로 표시했다. Reactome은 경로 멤버십이라 효과를 미확인으로 두었다. WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "BACE1",
+            "target": "APP",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-261763",
+            "context_dependent": false,
+            "interaction_type": "cleavage",
+            "score": 0.805,
+            "note": "β-secretase 절단(APP 가공 시작)."
+          },
+          {
+            "source": "gamma-secretase",
+            "target": "APP",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-251576",
+            "context_dependent": false,
+            "interaction_type": "cleavage",
+            "score": 0.582
+          },
+          {
+            "source": "BACE2",
+            "target": "APP",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-261773",
+            "context_dependent": false,
+            "interaction_type": "cleavage",
+            "score": 0.532
+          },
+          {
+            "source": "ADAM17",
+            "target": "APP",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-262829",
+            "context_dependent": false,
+            "interaction_type": "cleavage",
+            "score": 0.527,
+            "note": "비아밀로이드 경로(α-secretase 계열) 절단."
+          },
+          {
+            "source": "CASP6",
+            "target": "APP",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-261762",
+            "context_dependent": true,
+            "interaction_type": "cleavage",
+            "score": 0.734,
+            "note": "신경세포 사멸 중 caspase 절단(UniProt: C31 생성)."
+          },
+          {
+            "source": "CTSD",
+            "target": "APP",
+            "effect": "미확인",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-261768",
+            "context_dependent": true,
+            "interaction_type": "cleavage",
+            "score": 0.478,
+            "direction_conflict": true,
+            "note": "같은 절단에 destabilization과 up-regulates activity 항목이 함께 있다(SIGNOR-261778)."
+          },
+          {
+            "source": "MAPK8",
+            "target": "APP",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-117852",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.725
+          },
+          {
+            "source": "MAPK10",
+            "target": "APP",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-204671",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.602
+          },
+          {
+            "source": "CDK5",
+            "target": "APP",
+            "effect": "미확인",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-250651",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.553
+          },
+          {
+            "source": "GSK3B",
+            "target": "APP",
+            "effect": "미확인",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-251220",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.53
+          },
+          {
+            "source": "APP",
+            "target": "Amyloid_fibril_formation",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-251638",
+            "context_dependent": false,
+            "score": 0.7
+          },
+          {
+            "source": "APP",
+            "target": "NAE1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-251577",
+            "context_dependent": false,
+            "interaction_type": "binding",
+            "score": 0.739
+          },
+          {
+            "source": "APP",
+            "target": "GSK3A",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-144057",
+            "context_dependent": false,
+            "score": 0.4
+          },
+          {
+            "source": "APP",
+            "target": "Amyloid fiber formation",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-977225",
+            "context_dependent": false,
+            "note": "경로 멤버십."
+          },
+          {
+            "source": "APP",
+            "target": "Aggregated beta-amyloid interacts with fibrinogen",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-9936686",
+            "context_dependent": false,
+            "note": "경로 멤버십."
+          },
+          {
+            "source": "APP",
+            "target": "The NLRP3 inflammasome",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-844456",
+            "context_dependent": false,
+            "note": "경로 멤버십."
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "APP의 BACE1과 γ-secretase 절단으로 Aβ가 생기고 응집 후 플라크와 혈관 침착, tau 병리로 이어지는 경로를 정상 대 병적으로 비교하는 그림. 항체(응집 Aβ 제거), BACE1 억제, APP mRNA 저감(siRNA)이 개입하는 지점과 ARIA 발생 위치를 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "APP 변이와 중복이 우성 조기발병 AD의 원인임이 독립 가계와 가족 연구에서 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S7",
+            "S8"
+          ]
+        },
+        {
+          "text": "A673T 보호 변이는 AD와 노년기 인지 저하에 보호적이고 아밀로이드 생성 펩타이드를 약 40퍼센트 줄여 APP β 절단 감소의 방향성을 지지한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S16"
+          ]
+        },
+        {
+          "text": "Open Targets는 APP-AD 연관 점수 0.81이다(임상 성공확률이 아니다). APP의 loss-of-function 제약은 높다(oe 상한 0.41).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "APP 변이는 가족성 희귀 AD이고 산발성 AD에 직접 적용된 유전 근거는 A673T 한 종이다. Down 증후군에서는 APP 외 21번 염색체 유전자도 침착에 기여한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "제안, 사용자 확정 필요. 인과(가족성 변이, 중복)와 적응증 지지(A673T, 산발성 AD)를 구분했다. 통일 규칙상 가장 낮은 범위(산발성 AD, 중)가 대표이며, 가족성 AD 범위의 상은 by_scope에 있다. 가장 앞선 승인 범위(산발성 조기 AD 항체)의 등급은 중이다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "우성 유전 조기발병 AD(APP 변이와 중복, 인과)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "APP 변이와 중복이 독립 가계에서 AD와 CAA를 일으킨다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S5",
+                "S6",
+                "S7",
+                "S8",
+                "S9"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2",
+            "V3"
+          ],
+          "note": "치료 가설(Aβ 저감)을 직접 지지한다."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "Down 증후군 연관 AD",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "삼염색체 21과 APP 3 복제가 병리와 관련되나 APP 외 21번 염색체 기여가 있다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S10",
+                "S14",
+                "S11"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "산발성 후기발병 AD(A673T 근거, 적응증 지지)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "A673T가 AD와 인지 저하에 보호적이다. 단일 발견 연구(아이슬란드 1,795 서열)이고 GWAS 신호는 확인하지 못했다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S15"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V4"
+          ],
+          "note": "대표 범위."
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "항 Aβ 면역화가 PDAPP 마우스의 AD 유사 병리를 줄였고(Schenk 1999) APP 과발현 형질전환 마우스(PDAPP, Tg2576)가 플라크와 기억 결함을 재현한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S22",
+            "S23"
+          ]
+        },
+        {
+          "text": "APP splicing ASO가 Aβ 생성을 줄인다는 전임상 보고가 있고 ALN-APP는 C16-siRNA 접합체로 개발되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S28"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "APP 결손 마우스는 반응성 신경교증과 행동 결함을 보여 만성 저감 안전성이 미확인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S20"
+          ]
+        },
+        {
+          "text": "형질전환 모델은 변이 APP 과발현이라 산발성 AD와 다르고, BACE1 억제와 다수 항체의 마우스 효과가 사람에서 재현되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38",
+            "S34"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "제안, 사용자 확정 필요. 약리학적 방식은 다수 모델에서 확인되나 APP 유전적 저감의 치료 효과 근거는 이번 조사에서 확인하지 못해 중으로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "항 Aβ 항체는 무작위 3상 2건에서 1차 평가변수를 충족했고 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32"
+          ]
+        },
+        {
+          "text": "APP 발현 억제는 CSF 바이오마커 단일군 자료뿐이고, BACE1 억제제 3상은 무익했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S91",
+            "S38"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "aducanumab은 EMERGE 충족, ENGAGE 미충족으로 엇갈렸다. solanezumab(EXPEDITION3, A4)과 gantenerumab(GRADUATE)과 crenezumab(CREAD)은 1차 평가변수를 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S35",
+            "S36",
+            "S34",
+            "S40"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "제안, 사용자 확정 필요. 대표 범위는 APP 발현 억제(하). 가장 앞선 승인 범위(항 Aβ 항체)의 등급은 상이다. 승인된 항체의 근거가 타깃 APP 저감 가설 전체로 일반화되지 않는다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "항 Aβ 항체",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "lecanemab Clarity AD와 donanemab TRAILBLAZER-ALZ 2가 무작위 3상 1차 평가변수를 충족하고 승인되었다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S31",
+                "S32",
+                "S75",
+                "S76"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "BACE1 억제",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "EPOCH와 APECS 무용성 종료, 고용량 악화 신호.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S37",
+                "S38"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "APP 발현 억제(siRNA)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "1상 CSF 바이오마커(n=20 단일군)만 있다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S91"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "note": "대표 범위."
+        },
+        {
+          "scope_type": "modality",
+          "scope": "BBB 셔틀 항체",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "trontinemab 1b/2a 바이오마커 자료와 3상 진행 중.",
+              "kind": "company",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S90",
+                "S60"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "APP 과발현 형질전환 마우스는 가족성 변이로 병리가 빠르고 산발성 AD의 tau와 신경 변성이 부족하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S23"
+        ]
+      },
+      {
+        "text": "APP 변이 마우스는 ARIA와 같은 혈관 소견을 사람 항체 치료에서 예측하는 데 한계가 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S43"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "항체는 인간 Aβ를 표적으로 하며 동물 효능은 인간 APP 형질전환 마우스에서 평가한다. 약물별 종간 교차반응성은 이번에 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "trontinemab은 비인간 영장류의 뇌 전달과 인간 용량 투영이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "아밀로이드 PET 센틸로이드와 CSF sAPPβ가 표적 결합과 하류 효과 지표이며 Clarity AD에서 센틸로이드 -59.1(위약 대비), mivelsiran 1상에서 sAPPα와 sAPPβ 감소가 관찰되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S91"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "센틸로이드 감소가 임상 이득으로 이어지는 정도가 약물마다 다르다. gantenerumab은 센틸로이드를 크게 낮추고도(GRADUATE I -66.4) 임상 차이가 없었고 lecanemab은 -59.1에서 CDR-SB -0.45였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34",
+          "S31"
+        ],
+        "note": "서로 다른 임상의 수치로 직접 비교하지 않는다."
+      },
+      {
+        "text": "MAPT 파일 교차: 항 Aβ 항체 효과가 tau 병리 정도에 달라진다. TRAILBLAZER-ALZ 2는 저중간 tau군과 병용군의 효과 크기가 다르다(CDR-SB -0.67과 -0.7).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "text": "ARIA는 승인 항체 모두에서 보고되며 Aβ 제거 정도와 위험의 관계는 약물별로 다르다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S75",
+          "S76"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "APP 발현 억제가 항체 대비 ARIA를 줄이고 임상 이득을 주는지는 cAPPricorn-1과 이후 AD 시험으로 판단해야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "전임상 AD에서 조기 제거가 임상 이득을 늘리는지는 AHEAD 3-45와 TRAILBLAZER-ALZ 3 결과 전까지 미확인이다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "Aβ 제거와 tau 표적을 병용하면 효과가 커지는지는 MAPT 파일의 병용 시험(NCT06602258, NCT05269394)에 달려 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S73",
+          "S72"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "항 Aβ 단클론항체(정맥 또는 피하: lecanemab, donanemab, remternetug)",
+        "binding_site": "응집 형태의 베타 아밀로이드. lecanemab은 가용성 프로토피브릴에 결합한다(논문). 약물별 정확한 에피토프는 이번에 확인하지 못했다.",
+        "resistance": "해당 없음(세포외 표적). 내성 기전 미확인.",
+        "assessment": {
+          "text": "두 승인 항체가 3상 1차 평가변수를 충족했고 센틸로이드를 크게 낮췄으나 효과 크기가 작고 ARIA가 계열 독성이다. Leqembi는 피하 자가주사(Iqlik)로 시작 요법과 유지 요법 모두 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S75",
+            "S78"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V5"
+        ]
+      },
+      {
+        "modality": "BBB 셔틀 항체(trontinemab, ALIA-1758, SciNeuro와 Novartis 프로그램)",
+        "binding_site": "Aβ(ALIA-1758은 3pE-Aβ). 셔틀은 TfR 기반으로 알려진 ALIA-1758을 제외하면 약물별 수용체는 미확인.",
+        "resistance": "해당 없음. 내성 기전 미확인.",
+        "assessment": {
+          "text": "trontinemab은 비인간 영장류 뇌 전달이 보고되었고 1b/2a에서 28주에 91퍼센트(3.6 mg/kg)가 24 센틸로이드 미만이었으며 ARIA-E 5퍼센트 미만이다. 3상 3건이 진행 중이나 임상 효능은 미입증.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S90",
+            "S60"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V5"
+        ]
+      },
+      {
+        "modality": "siRNA 척수강(mivelsiran, APP mRNA 저감)",
+        "binding_site": "APP mRNA. 모든 APP 절단 산물(Aβ, sAPPα, sAPPβ)을 함께 낮춘다.",
+        "resistance": "해당 없음(전사체 표적). 내성 기전 미확인.",
+        "assessment": {
+          "text": "1상에서 CSF sAPPα와 sAPPβ가 용량 의존적으로 낮아졌고 30개월 노출까지 sAPPβ와 Aβ42 감소가 지속되었다. 투여는 척수강 주입이며 ARIA 위험 증가는 보이지 않았다는 회사 발표가 있다. 임상 효능은 미입증.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S91",
+            "S92"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "modality": "ASO(APP splicing 조절)",
+        "binding_site": "APP pre-mRNA 접합 부위(전임상).",
+        "resistance": "해당 없음.",
+        "assessment": {
+          "text": "전임상에서 APP splicing을 조절해 독성 Aβ 생성을 줄였다는 보고가 있으나 임상 프로그램은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "소분자 BACE1과 γ-secretase 억제(verubecestat, lanabecestat, umibecestat, atabecestat, elenbecestat, semagacestat)",
+        "binding_site": "BACE1 활성 부위와 γ-secretase.",
+        "resistance": "해당 없음.",
+        "assessment": {
+          "text": "모든 3상이 무익, 악화, 또는 안전성으로 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S38",
+            "S39",
+            "S41",
+            "S56",
+            "S57",
+            "S58"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 APP가 뇌와 뇌척수액에서 단백질 수준으로 발현하고, 성체 뇌에서는 전두엽 피질이 가장 높으며, 태아에서는 모든 조직에서 발현하고 간 발현은 약하다고 기재한다. 신경 조직에서는 APP695가 우세하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "ARIA(부종 ARIA-E, 출혈 ARIA-H)는 항 Aβ 항체 계열의 on_target 독성이다. 미국 라벨 박스 경고가 계열 효과로 기재하며 치명적일 수 있고 1 cm 초과 뇌내출혈이 있었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75",
+            "S76",
+            "S43"
+          ]
+        },
+        {
+          "text": "ApoE ε4 동형접합자(AD 환자의 약 15퍼센트)는 ARIA 위험이 더 높고 라벨은 치료 전 ApoE ε4 검사를 권고한다. EU 승인은 동형접합자를 제외한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75",
+            "S76",
+            "S81",
+            "S82"
+          ]
+        },
+        {
+          "text": "APP 발현 억제의 on_target 독성은 만성 저감에서 확인되지 않았다. FDA가 비임상 만성 독성 소견으로 1상 Part B를 부분 보류했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S91"
+          ],
+          "note": "이후 보류가 해제되었는지는 확인하지 못했다."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "항체 계열 전체에서 ARIA가 있다. ARIA-E는 lecanemab 13퍼센트 대 2퍼센트, ARIA-H 17퍼센트 대 9퍼센트(Leqembi 라벨), donanemab 24.0퍼센트 대 2.1퍼센트(TRAILBLAZER-ALZ 2). 서로 다른 임상이라 직접 비교하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75",
+            "S32"
+          ],
+          "note": "cross_trial_not_comparable"
+        },
+        {
+          "text": "BACE1과 γ-secretase 억제제 계열은 체중 감소, 피부 발진, 낙상, 수면 장애, 자살 사고(verubecestat), 심리 증상과 모발 색 변화(lanabecestat), 피부암과 감염 증가(semagacestat), 간효소 상승(atabecestat)이 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S39",
+            "S41",
+            "S57"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거는 확인하지 못했다. 미확인. donanemab 용량 요법 2는 ARIA-E를 16퍼센트로 낮췄다고 라벨에 기재되나 효능 동등성은 이 파일에서 평가하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      "toxicity_items": [
+        {
+          "event": "ARIA-E(부종과 삼출)",
+          "rate": "13퍼센트(113/898) 대 위약 2퍼센트(15/897)",
+          "drug": "lecanemab IV 10 mg/kg 2주마다(Clarity AD, 라벨)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "Leqembi 라벨 경고 5.1에 ARIA-E 13퍼센트(113/898), 위약 2퍼센트(15/897)가 기재되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S75"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "event": "ARIA-H(미세출혈과 표재성 철침착)",
+          "rate": "17퍼센트(152/898) 대 위약 9퍼센트(80/897)",
+          "drug": "lecanemab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "Leqembi 라벨 경고 5.1. ARIA-H 미세출혈로 인한 중단이 2퍼센트(15/898).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S75"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "event": "ARIA-E",
+          "rate": "24.0퍼센트(205명, 증상성 52명) 대 위약 2.1퍼센트(18명)",
+          "drug": "donanemab(TRAILBLAZER-ALZ 2)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "JAMA 초록. 치료 관련 사망 3건 대 1건.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "event": "ARIA로 인한 사망과 1 cm 초과 뇌내출혈",
+          "rate": "빈도 수치 라벨에 없음(박스 경고)",
+          "drug": "lecanemab, donanemab(계열)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "두 라벨의 박스 경고가 ARIA는 치명적일 수 있고 1 cm 초과 뇌내출혈이 일부 치명적이었다고 기재한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S75",
+              "S76"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "event": "ARIA-E 경증 사례",
+          "rate": "5퍼센트 미만(4/149, 맹검 합산)",
+          "drug": "trontinemab(1b/2a)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "Roche AAIC 2025 보도자료. 모두 방사선학적으로 경증이었다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S90"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "event": "주입 관련 반응",
+          "rate": "lecanemab 26.4퍼센트, donanemab 8.7퍼센트(서로 다른 임상)",
+          "drug": "lecanemab, donanemab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "Clarity AD 초록과 TRAILBLAZER-ALZ 2 초록. 면역 반응 기전은 확인하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S32"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "event": "체중 감소, 발진, 낙상, 수면 장애, 자살 사고 증가",
+          "rate": "수치 미기재(초록은 위약보다 흔하다고만 기재)",
+          "drug": "verubecestat(EPOCH)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "EPOCH 초록. BACE1 억제의 on_target인지 off_target인지 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S37"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "CDR-SB 악화(40 mg군)",
+          "rate": "CDR-SB 변화 2.02 대 위약 1.58(P=0.01)",
+          "drug": "verubecestat 40 mg(APECS)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "APECS 초록.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S38"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "안전성 문제로 종료",
+          "rate": "수치 미기재",
+          "drug": "umibecestat(Generation Study 2)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "CT.gov 종료 사유가 안전성 문제로 기재되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "간효소 상승",
+          "rate": "수치 미기재",
+          "drug": "atabecestat",
+          "attribution": "off_target",
+          "basis": {
+            "text": "CT.gov 종료 사유가 간효소 상승이다. off_target 귀속은 분석 의견이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S57"
+            ],
+            "note": "귀속은 추정."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "비임상 만성 독성 소견으로 1상 Part B 부분 임상 보류(미국)",
+          "rate": "해당 없음",
+          "drug": "mivelsiran(ALN-APP)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "Alnylam과 Regeneron 2023 보도자료.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S91"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "ApoE ε4 동형접합자 비율(AD 환자 중)",
+          "value": "약 15",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "알츠하이머병 환자",
+          "source_ids": [
+            "S75"
+          ],
+          "note": "Leqembi 박스 경고 문구. ARIA 위험이 높은 군.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "APP 병원성 변이 빈도",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "Down 증후군 성인 중 AD 임상 발병 비율",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "Fortea 2020 코호트(n=388)는 단면 연구라 발병률로 쓰지 않았다.",
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "lecanemab, donanemab(미국 라벨)",
+          "criterion": "아밀로이드 병리 확인 후 MCI 또는 경도 치매 단계에서 시작. ApoE ε4 검사로 ARIA 위험 평가",
+          "assay": "아밀로이드 PET 또는 CSF, ApoE 유전형",
+          "source_ids": [
+            "S75",
+            "S76"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "program": "lecanemab, donanemab(EU)",
+          "criterion": "ApoE ε4 비보유자 또는 이형접합자만 해당(동형접합자 제외), 아밀로이드 병리 확인",
+          "assay": "아밀로이드 PET 또는 CSF, ApoE 유전형",
+          "source_ids": [
+            "S81",
+            "S82"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ],
+          "note": "미국 라벨은 동형접합자도 치료 가능하나 위험을 안내한다."
+        },
+        {
+          "program": "donanemab TRAILBLAZER-ALZ 2",
+          "criterion": "아밀로이드와 tau 병리 확인. 주 분석은 저중간 tau군, 보조는 고 tau군 포함 병용군",
+          "assay": "아밀로이드 PET, tau PET",
+          "source_ids": [
+            "S32"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "program": "trontinemab TRAVELLER 사전 선별",
+          "criterion": "혈장 p-tau217 선별 검사",
+          "assay": "Elecsys pTau217",
+          "source_ids": [
+            "S90"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "program": "mivelsiran(CAA 2상, Down 증후군 2상)",
+          "criterion": "각각 CAA, Down 증후군 연관 AD 진단. 세부 기준은 미확인",
+          "assay": "미확인",
+          "source_ids": [
+            "S67",
+            "S68"
+          ],
+          "variant_ids": [
+            "V2",
+            "V3"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "두 승인 라벨은 치료 전 ApoE ε4 검사와 아밀로이드 확인을 요구하나, 어떤 진단 제품이 FDA 동반진단으로 승인되었는지는 이번에 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "근거 없는 수치를 만들지 않기 위해 비워 두었다. 지역별 유병률과 아밀로이드 양성률, ApoE 제한을 반영한 별도 추정이 필요하다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준일 2026-12-24. 조회: ClinicalTrials.gov API v2(약물명 trontinemab, mivelsiran, ALN-APP, remternetug, ALIA-1758, sabirnetug, lecanemab, donanemab), openFDA Drugs@FDA와 라벨, EMA 제품 페이지, 보도자료. 프로그램은 약물 단위로 센다. 승인 2(lecanemab, donanemab), 3상 trontinemab, remternetug(valiltramiprosate는 완료 시험이라 별도). aducanumab은 상업화 중단이라 승인 집계에서 제외. 연구자 주도 시험(DIAN-TU, Tau NexGen)은 집계에서 제외. 목록은 APP 표적 프로그램을 빠짐없이 조사한 것이 아니다(중국 내 프로그램 등 미조회).",
+      "programs": [
+        {
+          "drug": "lecanemab (Leqembi)",
+          "company": "Eisai와 Biogen",
+          "modality": "항 Aβ 단클론항체(프로토피브릴)",
+          "highest_phase": "승인",
+          "indication": "조기 알츠하이머병(MCI, 경도 치매)",
+          "status": "FDA 2023-01-06 최초 승인과 2023-07-06 효능 보충신청 승인(Drugs@FDA 제출 유형 기준, 가속승인에서 정식승인 전환은 승인서 미열람). Leqembi Iqlik 피하 자가주사 신규 제형 2025-08-29, 효능 보충 2026-07-13 승인(현행 라벨에 피하 시작 요법 500 mg 주 1회 기재). EU 2025-04-15(ApoE ε4 동형접합자 제외), 일본 2023-09, 중국 2024-01, 한국 2024-05.",
+          "source_ids": [
+            "S77",
+            "S78",
+            "S75",
+            "S81",
+            "S83",
+            "S84",
+            "S85"
+          ],
+          "line": "조기 단계",
+          "key_trials": [
+            "NCT03887455",
+            "NCT01767311",
+            "NCT04468659"
+          ],
+          "note": "일본 승인일은 보도 기준(2023-09-24에서 25), 중국은 발표일 2024-01-10, 한국은 발표일 2024-05-28. 정확한 승인일은 미확인.",
+          "approved_regions": [
+            "미국",
+            "EU",
+            "일본",
+            "중국",
+            "한국"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "drug": "donanemab (Kisunla)",
+          "company": "Eli Lilly",
+          "modality": "항 Aβ 단클론항체",
+          "highest_phase": "승인",
+          "indication": "조기 증상성 알츠하이머병(MCI, 경도 치매)",
+          "status": "FDA 2024-07-02(SUPPL 4 효능 보충 2025-07-01), 일본 2024-09-24, 중국 2024-12-17, EU 2025-09-24(ApoE ε4 동형접합자 제외). 한국은 2025-11 말 신청, 2026-10 허가 임박 보도 후 허가 여부와 날짜 미확인.",
+          "source_ids": [
+            "S79",
+            "S76",
+            "S82",
+            "S86",
+            "S87",
+            "S88"
+          ],
+          "line": "조기 단계",
+          "key_trials": [
+            "NCT04437511",
+            "NCT05738486",
+            "NCT05108922",
+            "NCT05026866"
+          ],
+          "note": "일본과 중국 날짜는 Lilly 보도자료 날짜(승인일 별도 기재 없음).",
+          "approved_regions": [
+            "미국",
+            "EU",
+            "일본",
+            "중국"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "drug": "aducanumab (Aduhelm)",
+          "company": "Biogen",
+          "modality": "항 Aβ 단클론항체",
+          "highest_phase": "승인",
+          "indication": "조기 알츠하이머병",
+          "status": "FDA 승인 2021-06-07(Drugs@FDA). Biogen이 2024-01-31 개발과 상업화 중단 발표(안전성이나 효능 사유 아님). 경쟁 집계에서 제외.",
+          "source_ids": [
+            "S80",
+            "S89",
+            "S33"
+          ],
+          "key_trials": [
+            "NCT02484547",
+            "NCT02477800"
+          ],
+          "note": "FDA의 승인 취소 여부는 미확인. 이 항목은 승인과 철회가 별개 이력임을 기록하기 위한 것이다.",
+          "approved_regions": [
+            "미국"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "remternetug (LY3372993)",
+          "company": "Eli Lilly",
+          "modality": "항 Aβ 단클론항체(피하 자가주사 개발)",
+          "highest_phase": "3상",
+          "indication": "조기 알츠하이머병",
+          "status": "TRAILRUNNER-ALZ 1은 CT.gov 완료(2026-05-12)이고 결과는 확인하지 못했다. TRAILRUNNER-ALZ 3은 활성(1차 완료 2029-04).",
+          "source_ids": [
+            "S64",
+            "S65",
+            "S98"
+          ],
+          "key_trials": [
+            "NCT05463731",
+            "NCT06653153"
+          ],
+          "note": "허가 신청 여부는 미확인.",
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "drug": "trontinemab",
+          "company": "Roche",
+          "modality": "BBB 셔틀 항 Aβ 항체(Brainshuttle)",
+          "highest_phase": "3상",
+          "indication": "조기 증상성 알츠하이머병과 전임상 알츠하이머병",
+          "status": "TRONTIER 1과 2(각 1,060명과 1,101명 계획)와 예방 3상(1,600명 계획, 모집 중). 1b/2a는 CT.gov 활성.",
+          "source_ids": [
+            "S60",
+            "S61",
+            "S62",
+            "S63",
+            "S90"
+          ],
+          "key_trials": [
+            "NCT07170150",
+            "NCT07169578",
+            "NCT07717411",
+            "NCT04639050"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "drug": "sabirnetug (ACU193)",
+          "company": "Acumen",
+          "modality": "항 Aβ 항체",
+          "highest_phase": "2상",
+          "indication": "조기 알츠하이머병",
+          "status": "ALTITUDE-AD 2상(542명) 1차 완료 2026-10-29(CT.gov), 결과 미확인.",
+          "source_ids": [
+            "S70"
+          ],
+          "key_trials": [
+            "NCT06335173"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "drug": "valiltramiprosate (ALZ-801)",
+          "company": "Alzheon",
+          "modality": "소분자(Open Targets 연결, 작용기전 상세 미확인)",
+          "highest_phase": "3상",
+          "indication": "APOE4 동형접합 조기 알츠하이머병",
+          "status": "APOLLOE4 3상이 CT.gov 완료이며 결과는 확인하지 못했다.",
+          "source_ids": [
+            "S71",
+            "S2"
+          ],
+          "key_trials": [
+            "NCT04770220"
+          ],
+          "note": "Open Targets가 APP 연결 약물로 기재한 항목이며 직접 APP 표적인지는 미확인.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "mivelsiran (ALN-APP)",
+          "company": "Alnylam, Regeneron",
+          "modality": "척수강 siRNA(APP mRNA 저감)",
+          "highest_phase": "2상",
+          "indication": "CAA, Down 증후군 연관 조기 AD, 조기발병 AD",
+          "status": "cAPPricorn-1(CAA 2상) 등록 완료, Down 증후군 2상 모집 중, 조기발병 AD 1상 모집 중. AAIC 2026 1상 데이터에서 30개월 노출까지 sAPPβ와 Aβ42 감소 지속, 약물 관련 중대 이상반응 없음(회사 발표).",
+          "source_ids": [
+            "S66",
+            "S67",
+            "S68",
+            "S92",
+            "S91"
+          ],
+          "key_trials": [
+            "NCT05231785",
+            "NCT06393712",
+            "NCT07636811"
+          ],
+          "note": "2023년 미국 FDA가 1상 Part B를 비임상 만성 독성 소견으로 부분 보류했다.",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "drug": "ALIA-1758",
+          "company": "AbbVie(Aliada 인수)",
+          "modality": "TfR 기반 BBB 셔틀 항 3pE-Aβ 항체",
+          "highest_phase": "1상",
+          "indication": "알츠하이머병",
+          "status": "건강인 1상 완료(CT.gov).",
+          "source_ids": [
+            "S69",
+            "S94"
+          ],
+          "key_trials": [
+            "NCT06406348"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        },
+        {
+          "drug": "SciNeuro BBB 셔틀 Aβ 항체 프로그램",
+          "company": "SciNeuro(Novartis 라이선스)",
+          "modality": "BBB 셔틀 항 Aβ 항체(de novo 발굴)",
+          "highest_phase": "미확인",
+          "indication": "알츠하이머병",
+          "status": "2026-01 Novartis 라이선스 발표. 임상 단계는 미확인.",
+          "source_ids": [
+            "S95"
+          ],
+          "note": "보도자료 전재본 기준.",
+          "variant_ids": [
+            "V1",
+            "V5"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "lecanemab IV 10 mg/kg 2주마다",
+        "trial_id": "NCT03887455",
+        "metrics": [
+          {
+            "name": "CDR-SB 18개월 변화 차이(lecanemab 대 위약)",
+            "value": "-0.45",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "ci": "95% CI -0.67에서 -0.23",
+            "arm": "lecanemab 898명 대 위약 897명",
+            "population": "조기 AD, 아밀로이드 확인",
+            "trial_id": "NCT03887455",
+            "source_ids": [
+              "S31"
+            ],
+            "note": "조정 평균 변화 1.21 대 1.66",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "name": "아밀로이드 PET 차이",
+            "value": "-59.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "센틸로이드",
+            "ci": "95% CI -62.6에서 -55.6",
+            "population": "하위연구 698명",
+            "trial_id": "NCT03887455",
+            "source_ids": [
+              "S31"
+            ],
+            "comparator": "위약",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "name": "ARIA-E 발생률",
+            "value": "12.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "lecanemab",
+            "trial_id": "NCT03887455",
+            "source_ids": [
+              "S31"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "name": "주입 관련 반응",
+            "value": "26.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "lecanemab",
+            "trial_id": "NCT03887455",
+            "source_ids": [
+              "S31"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ARIA-E 12.6퍼센트와 주입 관련 반응 26.4퍼센트. 라벨 박스 경고, MRI 감시와 ApoE ε4 검사 권고.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S75"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "donanemab(TRAILBLAZER-ALZ 2)",
+        "trial_id": "NCT04437511",
+        "metrics": [
+          {
+            "name": "iADRS 76주 변화 차이(저중간 tau군)",
+            "value": "3.25",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "ci": "95% CI 1.88에서 4.62",
+            "arm": "donanemab 대 위약",
+            "population": "저중간 tau 병리 1,182명",
+            "trial_id": "NCT04437511",
+            "source_ids": [
+              "S32"
+            ],
+            "comparator": "위약",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "name": "CDR-SB 76주 변화 차이(저중간 tau군)",
+            "value": "-0.67",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "ci": "95% CI -0.95에서 -0.40",
+            "arm": "donanemab 대 위약",
+            "population": "저중간 tau 병리",
+            "trial_id": "NCT04437511",
+            "source_ids": [
+              "S32"
+            ],
+            "comparator": "위약",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "name": "CDR-SB 76주 변화 차이(병용군)",
+            "value": "-0.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "ci": "95% CI -0.95에서 -0.45",
+            "population": "저중간과 고 tau 병용 1,736명",
+            "trial_id": "NCT04437511",
+            "source_ids": [
+              "S32"
+            ],
+            "comparator": "위약",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          },
+          {
+            "name": "ARIA-E 발생률",
+            "value": "24.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "donanemab",
+            "trial_id": "NCT04437511",
+            "source_ids": [
+              "S32"
+            ],
+            "note": "위약 2.1퍼센트, 증상성 52명",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ARIA-E 24.0퍼센트(증상성 52명), 주입 관련 반응 8.7퍼센트, 치료 관련 사망 3건(위약 1건).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "aducanumab(EMERGE)",
+        "trial_id": "NCT02484547",
+        "metrics": [
+          {
+            "name": "CDR-SB 차이(고용량 대 위약)",
+            "value": "-0.39",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "ci": "95% CI -0.69에서 -0.09",
+            "population": "조기 AD",
+            "trial_id": "NCT02484547",
+            "source_ids": [
+              "S33"
+            ],
+            "note": "22퍼센트 감소. 무용성 분석 후 확대 자료 분석",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "가장 흔한 이상반응은 ARIA-E로 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "aducanumab(ENGAGE)",
+        "trial_id": "NCT02477800",
+        "metrics": [
+          {
+            "name": "CDR-SB 차이(고용량 대 위약)",
+            "value": "0.03",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "ci": "95% CI -0.26에서 0.33",
+            "population": "조기 AD",
+            "trial_id": "NCT02477800",
+            "source_ids": [
+              "S33"
+            ],
+            "note": "1차 평가변수 미충족. EMERGE와 결과가 엇갈림",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ARIA-E가 가장 흔한 이상반응이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "trontinemab(1b/2a)",
+        "trial_id": "NCT04639050",
+        "metrics": [
+          {
+            "name": "24 센틸로이드 미만 도달 비율(3.6 mg/kg, 28주)",
+            "value": "91",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "population": "3.6 mg/kg 코호트",
+            "trial_id": "NCT04639050",
+            "source_ids": [
+              "S90"
+            ],
+            "note": "회사 발표, 단일군, 위약 대조 없음",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ],
+            "numerator": "49",
+            "denominator": "54"
+          },
+          {
+            "name": "ARIA-E(1.8과 3.6 mg/kg 합산)",
+            "value": "<5",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "trial_id": "NCT04639050",
+            "source_ids": [
+              "S90"
+            ],
+            "note": "맹검 자료, 모두 방사선학적 경증",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ],
+            "numerator": "4",
+            "denominator": "149"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ARIA-E 5퍼센트 미만, 모두 경증이며 1건이 경미한 일과성 증상.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S90"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "mivelsiran(1상 Part A, 단회 투여)",
+        "trial_id": "NCT05231785",
+        "metrics": [
+          {
+            "name": "CSF sAPPα 최대 감소",
+            "value": "84",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "population": "조기발병 AD 20명, 3개 단회 용량 코호트",
+            "trial_id": "NCT05231785",
+            "source_ids": [
+              "S91"
+            ],
+            "note": "최고 용량 중앙값 70퍼센트 초과, 3개월 이상 지속",
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "name": "CSF sAPPβ 최대 감소",
+            "value": "90",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "population": "조기발병 AD 20명",
+            "trial_id": "NCT05231785",
+            "source_ids": [
+              "S91"
+            ],
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응은 모두 경증에서 중등도. 미국 FDA는 비임상 만성 독성 소견으로 Part B를 부분 보류했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S91"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "lecanemab 정맥 10 mg/kg 2주마다(또는 피하 500 mg 매주), 18개월 후 유지 요법",
+        "trial_id": "NCT03887455",
+        "metrics": [
+          {
+            "name": "CDR-SB 18개월 변화 차이(lecanemab 대 위약)",
+            "value": "-0.45",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "ci": "95% CI -0.67에서 -0.23",
+            "population": "조기 AD",
+            "trial_id": "NCT03887455",
+            "source_ids": [
+              "S31"
+            ],
+            "comparator": "위약",
+            "variant_ids": [
+              "V1",
+              "V5"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S31",
+          "S75"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "solanezumab(EXPEDITION3, A4)",
+        "stage_stopped": "3상 종료",
+        "reason": {
+          "text": "EXPEDITION3은 ADAS-cog14 차이 -0.80(P=0.10)로 미충족, A4는 240주 PACC 차이 -0.30(P=0.26)으로 미충족.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S36"
+          ]
+        },
+        "source_ids": [
+          "S35",
+          "S36",
+          "S51",
+          "S52"
+        ]
+      },
+      {
+        "program": "gantenerumab(GRADUATE I와 II, SKYLINE)",
+        "stage_stopped": "3상 종료",
+        "reason": {
+          "text": "CDR-SB 차이 -0.31과 -0.19로 미충족, 센틸로이드는 -66.44와 -56.46. ARIA-E 24.9퍼센트. SKYLINE은 GRADUATE 결과 후 개발 종료 결정으로 종료.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S50"
+          ]
+        },
+        "source_ids": [
+          "S34",
+          "S48",
+          "S49",
+          "S50"
+        ]
+      },
+      {
+        "program": "crenezumab(CREAD)",
+        "stage_stopped": "3상 종료",
+        "reason": {
+          "text": "사전 계획된 중간 분석에서 1차 평가변수 달성 가능성이 낮아 CREAD와 CREAD2가 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40"
+          ]
+        },
+        "source_ids": [
+          "S40",
+          "S59"
+        ]
+      },
+      {
+        "program": "aducanumab",
+        "stage_stopped": "승인 후 상업화 중단",
+        "reason": {
+          "text": "EMERGE 충족, ENGAGE 미충족으로 결과가 엇갈렸다. Biogen이 2024-01-31 개발과 상업화 중단을 발표했고 안전성이나 효능 사유가 아니라고 밝혔다(재원 확보 실패, 확증시험 부담).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S89"
+          ]
+        },
+        "source_ids": [
+          "S33",
+          "S89",
+          "S80"
+        ]
+      },
+      {
+        "program": "verubecestat(EPOCH, APECS)",
+        "stage_stopped": "3상 종료",
+        "reason": {
+          "text": "EPOCH는 ADAS-cog 변화가 위약과 비슷해(7.7 대 7.9, 8.0) 무용성으로 종료, APECS는 40 mg에서 CDR-SB가 위약보다 나빠(2.02 대 1.58, P=0.01) 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S38"
+          ]
+        },
+        "source_ids": [
+          "S37",
+          "S38",
+          "S53",
+          "S54"
+        ]
+      },
+      {
+        "program": "lanabecestat(AMARANTH, DAYBREAK-ALZ)",
+        "stage_stopped": "2/3상 종료",
+        "reason": {
+          "text": "무용성 분석 후 종료. 일관된 용량 반응 효능이 없었고 정신과 이상반응, 체중 감소, 모발 색 변화가 많았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ]
+        },
+        "source_ids": [
+          "S39",
+          "S55"
+        ]
+      },
+      {
+        "program": "umibecestat(Generation Study 2)",
+        "stage_stopped": "2/3상 종료",
+        "reason": {
+          "text": "CT.gov가 안전성 문제로 종료되었다고 기재한다. 세부 내용은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56"
+          ]
+        },
+        "source_ids": [
+          "S56"
+        ]
+      },
+      {
+        "program": "atabecestat(EARLY)",
+        "stage_stopped": "2/3상 종료",
+        "reason": {
+          "text": "간효소 상승으로 위험 대비 이익이 바뀌어 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57"
+          ]
+        },
+        "source_ids": [
+          "S57"
+        ]
+      },
+      {
+        "program": "elenbecestat(MISSION AD)",
+        "stage_stopped": "3상 종료",
+        "reason": {
+          "text": "효능 가능성 증거가 없고 이상반응이 위약보다 나빠 위험 대비 이익이 불리해 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58"
+          ]
+        },
+        "source_ids": [
+          "S58"
+        ]
+      },
+      {
+        "program": "semagacestat",
+        "stage_stopped": "3상 종료",
+        "reason": {
+          "text": "DSMB 권고로 조기 종료. 140 mg군에서 ADCS-ADL이 위약보다 나빴고(P<0.001) 피부암과 감염이 많았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41"
+          ]
+        },
+        "source_ids": [
+          "S41"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "항체는 선진입자가 많아 신규 진입 여지가 좁다. 열린 구간은 (1) ARIA를 줄이는 모달리티(발현 억제, 셔틀), (2) CAA, Down 증후군, 우성 유전 AD 같은 항체가 제외하거나 위험한 코호트, (3) tau 표적과 Aβ 제거의 병용이다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "APP 발현 억제는 mivelsiran이 선점했으나 임상 효능이 입증되지 않았고 2상 결과(cAPPricorn-1)는 2027년 이후이다. 이 결과가 후발 진입 시점의 분수령이다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "BBB 셔틀은 Roche가 3상 3건으로 선점했고 AbbVie와 Novartis가 뒤따른다. ARIA 경감이 3상에서 입증되면 항체 모달리티 전반의 판도가 바뀐다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "cAPPricorn-1(mivelsiran, CAA 2상) 결과",
+        "why_it_matters": "APP 발현 억제가 임상 평가변수와 ARIA 관련 소견에서 효과를 보이는지 처음 판단하는 자료다. 이 결과가 APP 발현 억제 모달리티의 가치를 좌우한다.",
+        "expected_date": "1차 완료 2027-08-09(CT.gov 예정), 결과 공개는 이후",
+        "source_ids": [
+          "S67",
+          "S92"
+        ]
+      },
+      {
+        "event": "TRONTIER 1과 2(trontinemab 3상) 결과",
+        "why_it_matters": "BBB 셔틀이 항체 대비 효능 유지와 ARIA 경감을 3상에서 입증하는지 결정한다.",
+        "expected_date": "1차 완료 2028-02-14(CT.gov 예정)",
+        "source_ids": [
+          "S60",
+          "S61"
+        ]
+      },
+      {
+        "event": "전임상 AD 예방 3상(TRAILBLAZER-ALZ 3, AHEAD 3-45, trontinemab 예방)",
+        "why_it_matters": "조기 제거가 임상 이득을 키우는지 확인되면 항 Aβ 모달리티의 적응증이 확대된다.",
+        "expected_date": "2027-11(TB-ALZ3), 2028-12(AHEAD 3-45)",
+        "source_ids": [
+          "S47",
+          "S46",
+          "S62"
+        ]
+      },
+      {
+        "event": "remternetug 허가 신청과 한국 donanemab 허가",
+        "why_it_matters": "피하 자가주사 항체의 상업화와 지역별 접근성이 경쟁 구도를 바꾼다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S98",
+          "S88"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "SciNeuro Pharmaceuticals",
+        "country": "중국(보도 기준)",
+        "stage": "BBB 셔틀 항 Aβ 항체 프로그램을 Novartis에 2026-01 라이선스. 임상 단계 미확인",
+        "funding": {
+          "text": "선급 1.65억 달러와 연구 지원금, 마일스톤 최대 15억 달러를 받을 자격이 있다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S95"
+          ],
+          "note": "원문 호스트 미열람"
+        },
+        "source_ids": [
+          "S95",
+          "S96"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-01-12",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "SciNeuro Pharmaceuticals",
+        "licensee": "Novartis",
+        "asset": "BBB 셔틀 기반 de novo 항 Aβ 항체 프로그램(후보 복수, 알츠하이머병)",
+        "upfront": "US$165M",
+        "milestones": "연구 지원금과 개발, 허가, 상업 마일스톤 최대 US$1.5B, 단계별 로열티(율 미공개)",
+        "value_total": "미공개. 선급과 마일스톤 합산 US$1.665B는 자체 계산(연구 지원금 제외)이며 일부 2차 보도는 US$1.65B 또는 US$1.7B로 표기",
+        "terms_disclosed": true,
+        "certainty": "unverified",
+        "source_ids": [
+          "S95",
+          "S96",
+          "S97"
+        ],
+        "note": "회사 보도자료 전재본(Longbridge)과 법무법인 Goodwin 공지 제목이 같은 금액이다. 원문 호스트(PR Newswire 등)는 프록시 차단으로 열람하지 못해 unverified로 둔다. 거래는 단일 자산이 아닌 프로그램(복수 후보) 대상이고 전 세계 독점 라이선스이다. 종결(HSR) 예상은 2026 상반기이며 종결 여부는 미확인. 후보 파일의 선급 1.65억과 마일스톤 15억 달러는 일치한다."
+      },
+      {
+        "date": "2024-10-28",
+        "date_precision": "day",
+        "deal_type": "acquisition",
+        "licensor": "Aliada Therapeutics(주주)",
+        "licensee": "AbbVie",
+        "asset": "Aliada Therapeutics 회사 전체(ALIA-1758: TfR 기반 BBB 통과 항 3pE-Aβ 항체)",
+        "upfront": "현금 US$1.4B(지분 전체 인수, 통상 조정 대상)",
+        "milestones": "해당 없음",
+        "value_total": "US$1.4B",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S94"
+        ],
+        "note": "회사 전체 인수가이며 APP 타깃 단일 자산 가치가 아니다. 종결 예상 2024년 4분기. AbbVie 보도자료 본문 확인(저장 사본)."
+      },
+      {
+        "date": "2019-04-08",
+        "date_precision": "day",
+        "deal_type": "collaboration",
+        "licensor": "Alnylam",
+        "licensee": "Regeneron",
+        "asset": "눈과 CNS 질환 대상 RNAi 협력(CNS 프로그램에 ALN-APP 포함, 상세 프로그램 목록 미열람)",
+        "upfront": "US$400M 선급과 US$400M 지분 매입(주당 US$90)",
+        "milestones": "눈과 CNS 초기 임상 개발 마일스톤 최대 US$200M, CNS 프로그램은 번갈아 주도하고 후보 선정 시 상대 프로그램 이익 50퍼센트 공유 옵션",
+        "value_total": "미공개(플랫폼 협력)",
+        "terms_disclosed": true,
+        "certainty": "unverified",
+        "source_ids": [
+          "S93",
+          "S91"
+        ],
+        "note": "APP 단일 타깃 거래가 아니라 눈과 CNS 플랫폼 협력이므로 금액이 APP 가치가 아니다. BioSpace 전재본만 열람했고 원문 호스트와 SEC 계약서는 열람하지 못했다. 2023년 보도자료에서 Alnylam과 Regeneron이 ALN-APP를 함께 개발한다고 확인했으나 역할 분담은 확인하지 못했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass 사용량 한도로 조회하지 못했다(2027-01-22 재설정). 특허 조사는 후속 작업이 필요하다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "cAPPricorn-1과 이후 AD 시험에서 sAPP 감소가 임상 평가변수나 ARIA 감소로 이어지지 않으면 APP 발현 억제 가설이 약화된다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "FDA 부분 보류의 원인인 비임상 만성 독성이 사람에서 확인되거나 보류가 해제되지 않으면 만성 APP 저감은 불가능해질 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S91"
+        ]
+      },
+      {
+        "text": "trontinemab 3상이 ARIA 경감 없이 효능만 항체와 비슷하면 셔틀의 차별성이 사라진다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      },
+      {
+        "text": "승인 항체의 임상 효과가 장기 추적에서 줄거나 급여 판단이 부정적이면 항 Aβ 모달리티 전체의 상업 가치가 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "Clarity AD(NCT03887455) 시험 종료 예정",
+        "expected_date": "2026-12-31",
+        "certainty": "estimate",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "event": "E2814와 lecanemab 병용 2상(NCT06602258) 1차 완료 예정(MAPT 교차)",
+        "expected_date": "2026-12-03",
+        "certainty": "estimate",
+        "source_ids": [
+          "S73"
+        ]
+      },
+      {
+        "event": "Brainshuttle AD 1/2상(NCT04639050) 1차 완료 예정",
+        "expected_date": "2027-07-31",
+        "certainty": "estimate",
+        "source_ids": [
+          "S63"
+        ]
+      },
+      {
+        "event": "cAPPricorn-1(NCT06393712) 1차 완료 예정",
+        "expected_date": "2027-08-09",
+        "certainty": "estimate",
+        "source_ids": [
+          "S67"
+        ]
+      },
+      {
+        "event": "TRAILBLAZER-ALZ 3(NCT05026866) 1차 완료 예정",
+        "expected_date": "2027-11",
+        "certainty": "estimate",
+        "source_ids": [
+          "S47"
+        ]
+      },
+      {
+        "event": "Alnylam 2026년 4분기 결과 발표(mivelsiran 시점 언급 여부는 미확인)",
+        "expected_date": "2027-02",
+        "certainty": "unverified",
+        "source_ids": [
+          "S92"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "mivelsiran의 FDA 부분 보류를 일으킨 비임상 만성 독성 소견의 내용과 해제 여부, 사람 장기 노출(30개월)의 안전성 자료는 무엇인가.",
+      "APP mRNA 저감이 ARIA를 실제로 낮추는 기전적 근거(혈관 Aβ 제거 없음)와 임상 효능이 sAPP 감소 정도와 연결되는 근거는 무엇인가.",
+      "BBB 셔틀 항체(trontinemab, ALIA-1758, SciNeuro)의 셔틀 수용체, 말초 부작용(적혈구 영향 등), 용량별 ARIA 자료는 무엇인가.",
+      "승인 항체 대비 신규 모달리티가 필요로 하는 차별 지표(ARIA 비율, 투여 간격, ApoE ε4 동형접합자 치료 가능성)와 임상 설계 기준은 무엇인가.",
+      "Aβ 제거 후 남는 tau 병리 진행(MAPT 파일 교차)을 고려할 때 병용 전략(항 Aβ와 항 tau)의 시험 설계와 효과 기대치는 무엇인가.",
+      "한국과 일본, 중국, EU의 지역별 적응증 제한(ApoE ε4 동형접합자 제외 등)과 급여 현황이 매출 가정에 미치는 영향은 무엇인가.",
+      "특허 상황(조성물, 용도, 셔틀 플랫폼)과 SciNeuro와 Novartis 계약 종결 여부는 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "APP 타깃의 가설은 입증되었는가",
+        "answer_logic": {
+          "text": "입증된 것은 응집 Aβ 제거 가설이다. 두 항체가 무작위 3상에서 1차 평가변수를 충족했고 5개 지역에서 승인되었다. APP 자체를 줄이는 가설(발현 억제)은 1상 바이오마커 단계이며 BACE1 억제제는 3상에서 실패했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S38",
+            "S91"
+          ]
+        },
+        "source_ids": [
+          "S31",
+          "S32",
+          "S38",
+          "S91"
+        ]
+      },
+      {
+        "question": "ARIA 문제는 어떻게 다루는가",
+        "answer_logic": {
+          "text": "ARIA는 on_target 계열 독성이며 라벨은 MRI 감시와 ApoE ε4 검사를 요구하고 EU는 동형접합자를 제외한다. 신규 모달리티는 ARIA 감소를 임상으로 입증해야 차별화가 된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75",
+            "S76",
+            "S81"
+          ]
+        },
+        "source_ids": [
+          "S75",
+          "S76",
+          "S81"
+        ]
+      },
+      {
+        "question": "APP 변이와 A673T 같은 인간 유전학은 얼마나 강한가",
+        "answer_logic": {
+          "text": "가족성 변이와 중복은 인과(독립 재현)로 강하고 A673T는 보호 방향을 보이나 단일 발견 연구다. 산발성 AD에 대한 GWAS 신호는 이 파일에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S15"
+          ]
+        },
+        "source_ids": [
+          "S5",
+          "S7",
+          "S15"
+        ]
+      },
+      {
+        "question": "MAPT(tau) 파일과는 어떻게 연결되는가",
+        "answer_logic": {
+          "text": "Aβ와 tau는 같은 병리 축의 상하류다. 마우스에서 tau 저감이 Aβ 유발 결함을 완화하고(Roberson 2007), TRAILBLAZER-ALZ 2는 tau 병리에 따라 효과가 달라지며, E2814와 lecanemab 병용 2상이 병용 가설을 시험한다. 병용 전략은 두 파일을 함께 봐야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S32",
+            "S73"
+          ]
+        },
+        "source_ids": [
+          "S30",
+          "S32",
+          "S73"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "타깃 연관과 임상 후보 DB",
+        "vendor_or_source": "Open Targets",
+        "note": "APP 연관 질환 1,266건, 임상 후보 18건 조회. 점수는 임상 성공확률이 아니다.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "UniProt P05067",
+        "type": "단백질 기능과 절단 산물",
+        "vendor_or_source": "UniProt",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "SIGNOR와 Reactome",
+        "type": "경로 DB",
+        "vendor_or_source": "SIGNOR, Reactome v99",
+        "note": "WikiPathways는 조회하지 않았다.",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상 등록",
+        "vendor_or_source": "NIH/NLM",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "name": "Drugs@FDA와 openFDA 라벨",
+        "type": "규제 문서",
+        "vendor_or_source": "FDA",
+        "note": "Leqembi, Leqembi Iqlik, Kisunla, Aduhelm 승인 이력과 라벨 조회.",
+        "source_ids": [
+          "S77",
+          "S76"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "36449413",
+        "title": "Lecanemab in Early Alzheimer's Disease (Clarity AD)",
+        "why": "승인 항체의 3상 효능과 ARIA 자료",
+        "source_ids": [
+          "S31"
+        ]
+      },
+      {
+        "pmid": "37459141",
+        "title": "Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial",
+        "why": "두 번째 독립 3상, tau 층화 분석",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "pmid": "22801501",
+        "title": "A mutation in APP protects against Alzheimer's disease and age-related cognitive decline",
+        "why": "APP β 절단 감소의 방향성 근거(A673T)",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "16369530",
+        "title": "APP locus duplication causes autosomal dominant early-onset Alzheimer disease with cerebral amyloid angiopathy",
+        "why": "APP 용량이 질환 원인이라는 인과 근거",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "1671712",
+        "title": "Segregation of a missense mutation in the amyloid precursor protein gene with familial Alzheimer's disease",
+        "why": "APP 변이와 가족성 AD의 첫 분리 근거",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "30970186",
+        "title": "Randomized Trial of Verubecestat for Prodromal Alzheimer's Disease",
+        "why": "BACE1 억제제 3상 실패와 악화 신호",
+        "source_ids": [
+          "S38"
+        ]
+      },
+      {
+        "pmid": "37966285",
+        "title": "Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease",
+        "why": "센틸로이드를 크게 낮추고도 임상 이득이 없던 사례",
+        "source_ids": [
+          "S34"
+        ]
+      },
+      {
+        "pmid": "1566067",
+        "title": "Alzheimer's disease: the amyloid cascade hypothesis",
+        "why": "가설의 기원",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "21784348",
+        "title": "Amyloid-related imaging abnormalities in amyloid-modifying therapeutic trials: recommendations from the Alzheimer's Association Research Roundtable Workgroup",
+        "why": "ARIA 정의와 감시 기준",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "pmid": "17478722",
+        "title": "Reducing endogenous tau ameliorates amyloid beta-induced deficits in an Alzheimer's disease mouse model",
+        "why": "MAPT 파일 교차: Aβ와 tau 상호작용",
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "전체 APP(야생형, 산발성 알츠하이머병)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "변이 구분 없이 야생형 APP 단백질과 그 절단 산물 전체를 가리킨다. 산발성 알츠하이머병에서는 APP 변이 없이도 Aβ 침착이 진행하며, 항체 약물과 BACE1 억제제, APP 발현 억제제가 겨냥하는 기본 범위다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S26"
+        ]
+      },
+      "biomarker": "아밀로이드 PET(센틸로이드), CSF 또는 혈장 Aβ42/40, p-tau217. 약물별 사용은 pipeline 참조",
+      "modalities": [
+        "항 Aβ 항체",
+        "BACE1 억제 소분자",
+        "APP mRNA 저감(siRNA, ASO)",
+        "BBB 셔틀 항체"
+      ],
+      "source_ids": [
+        "S1",
+        "S26"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "APP 병원성 변이(우성 조기발병 알츠하이머병과 유전성 CAA)",
+      "category": "변이",
+      "description": {
+        "text": "APP 변이가 Aβ 생성이나 응집성을 바꾸어 우성 유전 조기발병 알츠하이머병과 대뇌 아밀로이드 혈관병증을 일으킨다. 보고된 예는 Aβ N 말단 인접 변이(Mullan 1992), Goate 1991의 가족 연구 변이, Dutch 변이, Arctic E693G 변이이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S17",
+          "S18"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "APP 변이 보유 비율",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "이번 조사에서 인구 단위 빈도를 확인하지 못했다."
+        }
+      ],
+      "biomarker": "APP 시퀀싱(유전 검사). DIAN-TU 등 우성 유전 코호트에서 사용",
+      "modalities": [
+        "항 Aβ 항체(DIAN-TU 포함)",
+        "APP 발현 억제(mivelsiran 1상은 조기발병 알츠하이머병 대상)"
+      ],
+      "source_ids": [
+        "S5",
+        "S6",
+        "S17",
+        "S18",
+        "S66"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "APP 유전자 중복과 21번 삼염색체(Down 증후군 연관 알츠하이머병)",
+      "category": "증폭 또는 과발현",
+      "description": {
+        "text": "APP 좌위 중복은 우성 조기발병 알츠하이머병과 CAA를 일으키고, Down 증후군은 APP를 포함한 21번 염색체가 3벌이며 알츠하이머병 신경병리 소견이 발달한다(Fortea 2021). 다만 21번 염색체의 APP 외 유전자도 아밀로이드 침착에 기여한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S12",
+          "S14"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "Down 증후군 성인 중 알츠하이머병 병리 비율",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "Fortea 2021 요약은 '신경병리 소견을 발달시킨다'고만 서술해 수치를 확인하지 못했다."
+        }
+      ],
+      "biomarker": "APP 복제 수 분석, Down 증후군 핵형. 혈액 p-tau와 CSF Aβ42/40은 Fortea 2020 코호트에서 사용",
+      "modalities": [
+        "APP 발현 억제(mivelsiran Down 증후군 2상)",
+        "항 Aβ 항체"
+      ],
+      "source_ids": [
+        "S7",
+        "S11",
+        "S12",
+        "S14",
+        "S68"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "A673T 보호 변이",
+      "category": "변이",
+      "description": {
+        "text": "A673T는 아이슬란드 인구에서 알츠하이머병과 노년기 인지 저하에 보호적인 APP 코딩 변이이며, β 절단 부위에 인접해 시험관에서 아밀로이드 생성 펩타이드 형성을 약 40퍼센트 줄인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S16"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "A673T 대립유전자 빈도",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "논문 초록에 빈도 수치가 없다."
+        }
+      ],
+      "biomarker": "해당 없음(치료 대상이 아니라 인간 유전학 근거)",
+      "modalities": [
+        "BACE1 억제와 APP β 절단 감소 가설의 근거"
+      ],
+      "source_ids": [
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "id": "V5",
+      "name": "병적 Aβ 형태(응집체, 프로토피브릴, 플라크)",
+      "category": "기타",
+      "description": {
+        "text": "항체 약물은 APP 자체가 아니라 APP에서 유래한 응집성 Aβ 형태를 겨냥한다. lecanemab은 가용성 Aβ 프로토피브릴에 높은 친화도로 결합하고, FDA 라벨은 승인 항체를 응집 형태의 베타 아밀로이드에 대한 단클론항체로 분류한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S75"
+        ]
+      },
+      "biomarker": "아밀로이드 PET 센틸로이드 감소가 약력학 지표",
+      "modalities": [
+        "항 Aβ 항체",
+        "BBB 셔틀 항체"
+      ],
+      "source_ids": [
+        "S31",
+        "S75"
+      ],
+      "note": "스키마 category에 단백질 형태나 절단 산물을 가리키는 값이 없어 기타를 썼다."
+    }
+  ]
+}

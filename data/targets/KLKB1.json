@@ -1,0 +1,3533 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "KLKB1",
+    "hgnc_id": "HGNC:6371",
+    "approved_name": "kallikrein B1",
+    "aliases": [
+      "Plasma kallikrein",
+      "PKK",
+      "KLK3",
+      "Fletcher factor",
+      "Kininogenin",
+      "Plasma prekallikrein",
+      "PKKD",
+      "PPK"
+    ],
+    "isoform_focus": "해당 없음. 순환 효소 전구체(prekallikrein)와 활성형(plasma kallikrein)의 구분이 있을 뿐 약물 선택을 가르는 아형 구분은 없다. 이 문서는 HAE 중심이며 구분은 변이가 아니라 적응증과 모달리티 단위로 한다",
+    "isoforms": [
+      {
+        "name": "전구체(prekallikrein)와 활성형(plasma kallikrein)",
+        "expression": "간에서 생성되어 혈장에서 순환하는 분비 단백질. FXIIa 등에 의해 활성형으로 전환된다",
+        "basis": {
+          "text": "Open Targets는 KLKB1을 분비 단백질(subcellular location: Secreted)이자 serine protease S1A로 분류하고, Reactome은 전구체(PK zymogen)가 활성 kallikrein으로 전환된다고 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S30"
+          ],
+          "note": "Open Targets에 UniProt 아형 다수(Ensembl 단백질 20건 이상)가 있으나 약물 선택에 영향을 주는 아형 구분은 확인하지 못했다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000164344",
+    "uniprot": [
+      "P03952"
+    ],
+    "locus": "4번 염색체 186,225,424-186,258,476 (+ 가닥, Open Targets 26.12 좌표)",
+    "protein_family": "serine protease S1A 아과(Open Targets 분류: Enzyme, Protease, Serine protease PA clan). 접촉 활성화와 kallikrein-kinin 계통의 효소"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 타당성 세 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. HAE 중심이며 garadacimab(FXIIa 표적)은 경쟁 비교로만 기재했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "TAKHZYRO": "2026-09-18",
+      "ORLADEYO": "2026-10-23",
+      "EKTERLY": "2026-12-15",
+      "DAWNZERA": "2026-08-31",
+      "ANDEMBRY": "2025-06-30",
+      "KALBITOR": "2025-07-01"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99",
+      "signor": "getData.php P03952 조회일 2026-12-24. KLKB1 관여 행 7건",
+      "wikipathways": "findPathwaysByText KLKB1 조회 응답이 KLKB1과 무관한 경로를 먼저 반환해 KLKB1 경로를 확정하지 못함. 연결 생성에 쓰지 않음"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "30480729",
+      "title": "Effect of Lanadelumab Compared With Placebo on Prevention of Hereditary Angioedema Attacks: A Randomized Clinical Trial (HELP, JAMA 2018)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30480729/"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "33098856",
+      "title": "Oral once-daily berotralstat for the prevention of hereditary angioedema attacks: A randomized, double-blind, placebo-controlled phase 3 trial (APeX-2, JACI 2021)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33098856/"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "38819658",
+      "title": "Oral Sebetralstat for On-Demand Treatment of Hereditary Angioedema Attacks (KONFIDENT, NEJM 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38819658/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "38819395",
+      "title": "Efficacy and Safety of Donidalorsen for Hereditary Angioedema (OASIS-HAE, NEJM 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38819395/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "36868261",
+      "title": "Efficacy and safety of garadacimab, a factor XIIa inhibitor for hereditary angioedema prevention (VANGUARD, Lancet 2023). FXIIa 표적, 비교용",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36868261/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "38294975",
+      "title": "CRISPR-Cas9 In Vivo Gene Editing of KLKB1 for Hereditary Angioedema (NTLA-2002 1상, NEJM 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38294975/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "39445704",
+      "title": "CRISPR-Based Therapy for Hereditary Angioedema (NTLA-2002 2상, NEJM 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39445704/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "42294842",
+      "title": "Lonvoguran Ziclumeran - In Vivo CRISPR Gene Editing in Hereditary Angioedema (HAELO 3상, NEJM 2026-10-15)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42294842/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "32202057",
+      "title": "Severe plasma prekallikrein deficiency: Clinical characteristics, novel KLKB1 mutations, and estimated prevalence (J Thromb Haemost 2020)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32202057/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "26565070",
+      "title": "The contact activation and kallikrein/kinin systems: pathophysiologic and physiologic activities (Schmaier, J Thromb Haemost 2016)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26565070/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "42485266",
+      "title": "Prevalence and Incidence of Hereditary Angioedema: A Systematic Literature Review (Int Arch Allergy Immunol 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42485266/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "38142864",
+      "title": "Clinical Progress in Hepatic Targeting for Novel Prophylactic Therapies in Hereditary Angioedema (JACI Pract 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38142864/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "38671481",
+      "title": "Recent advances in the discovery and development of drugs targeting the kallikrein-kinin system (J Transl Med 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38671481/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "40158724",
+      "title": "Safety and pharmacokinetics of long-acting plasma kallikrein inhibitor navenibart (STAR-0215) in healthy adults (Ann Allergy Asthma Immunol 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40158724/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "36812656",
+      "title": "KLKB1 and CLSTN2 are associated with HDL-mediated cholesterol efflux capacity in a genome-wide association study (Atherosclerosis 2023)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36812656/"
+    },
+    {
+      "id": "S16",
+      "type": "fda_label",
+      "value": "TAKHZYRO (lanadelumab) label, 효력일 2026-09-18",
+      "title": "openFDA drug label. 적응증, 경고, 임상 시험 1(NCT02586805) 효능과 이상반응",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TAKHZYRO (lanadelumab)%22"
+    },
+    {
+      "id": "S17",
+      "type": "fda_label",
+      "value": "ORLADEYO (berotralstat) label, 효력일 2026-10-23",
+      "title": "openFDA drug label. 적응증(2세 이상), QTc 경고, APeX-2 효능과 이상반응",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ORLADEYO (berotralstat)%22"
+    },
+    {
+      "id": "S18",
+      "type": "fda_label",
+      "value": "EKTERLY (sebetralstat) label, 효력일 2026-12-15",
+      "title": "openFDA drug label. 적응증(급성 발작, 12세 이상), KONFIDENT 효능과 이상반응",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22EKTERLY (sebetralstat)%22"
+    },
+    {
+      "id": "S19",
+      "type": "fda_label",
+      "value": "DAWNZERA (donidalorsen) label, 효력일 2026-08-31",
+      "title": "openFDA drug label. 적응증, 과민반응 경고, OASIS-HAE 효능과 이상반응",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DAWNZERA (donidalorsen)%22"
+    },
+    {
+      "id": "S20",
+      "type": "fda_label",
+      "value": "ANDEMBRY (garadacimab) label, 효력일 2025-06-30",
+      "title": "openFDA drug label. FXIIa 억제 항체 적응증과 VANGUARD 효능. 비교용",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ANDEMBRY (garadacimab)%22"
+    },
+    {
+      "id": "S21",
+      "type": "fda_label",
+      "value": "KALBITOR (ecallantide) label, 효력일 2025-07-01",
+      "title": "openFDA drug label. 적응증(급성 발작), 아나필락시스 박스 경고",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KALBITOR (ecallantide)%22"
+    },
+    {
+      "id": "S22",
+      "type": "fda_approval",
+      "value": "BLA761090 TAKHZYRO",
+      "title": "Drugs@FDA(openFDA drugsfda) 최초 승인(ORIG) 2018-08-23; 소아 확대 SUPPL-10 2023-02-03",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761090%22"
+    },
+    {
+      "id": "S23",
+      "type": "fda_approval",
+      "value": "NDA214094 ORLADEYO",
+      "title": "Drugs@FDA(openFDA drugsfda) 최초 승인(ORIG) 2020-12-03",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA214094%22"
+    },
+    {
+      "id": "S24",
+      "type": "fda_approval",
+      "value": "NDA219776 ORLADEYO PELLETS",
+      "title": "Drugs@FDA(openFDA drugsfda) 최초 승인(ORIG) 2025-12-11",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219776%22"
+    },
+    {
+      "id": "S25",
+      "type": "fda_approval",
+      "value": "NDA219301 EKTERLY",
+      "title": "Drugs@FDA(openFDA drugsfda) 최초 승인(ORIG) 2025-07-03; 라벨 변경 SUPPL-1 2026-12-02",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219301%22"
+    },
+    {
+      "id": "S26",
+      "type": "fda_approval",
+      "value": "NDA219407 DAWNZERA",
+      "title": "Drugs@FDA(openFDA drugsfda) 최초 승인(ORIG) 2025-08-21",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219407%22"
+    },
+    {
+      "id": "S27",
+      "type": "fda_approval",
+      "value": "BLA761367 ANDEMBRY (garadacimab, FXIIa 표적, 비교용)",
+      "title": "Drugs@FDA(openFDA drugsfda) 최초 승인(ORIG) 2025-06-16",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761367%22"
+    },
+    {
+      "id": "S28",
+      "type": "fda_approval",
+      "value": "BLA125277 KALBITOR",
+      "title": "Drugs@FDA(openFDA drugsfda) 최초 승인(ORIG) 2009-12-01",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA125277%22"
+    },
+    {
+      "id": "S29",
+      "type": "open_targets",
+      "value": "ENSG00000164344",
+      "title": "Open Targets Platform 26.12. KLKB1 조회: tractability, safetyLiabilities(없음), drugAndClinicalCandidates(11건), associatedDiseases(247건), pathways, geneticConstraint, mousePhenotypes(6건), dbXrefs",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000164344"
+    },
+    {
+      "id": "S30",
+      "type": "reactome",
+      "value": "R-HSA-9970672",
+      "title": "FXIIa activates plasma kallikrein-kinin system",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9970672"
+    },
+    {
+      "id": "S31",
+      "type": "reactome",
+      "value": "R-HSA-9855719",
+      "title": "Regulation of FXIIa and plasma kallikrein activity (SERPING1, A2M, HRG)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9855719"
+    },
+    {
+      "id": "S32",
+      "type": "reactome",
+      "value": "R-HSA-9935598",
+      "title": "FXIIa, PKa-dependent activation of coagulation pathway",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9935598"
+    },
+    {
+      "id": "S33",
+      "type": "reactome",
+      "value": "R-HSA-9938539",
+      "title": "kallikrein:kininogen:cell surface receptor -> kallikrein + cleaved kininogen:cell surface receptor + bradykinin",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9938539"
+    },
+    {
+      "id": "S34",
+      "type": "reactome",
+      "value": "R-HSA-9909046",
+      "title": "kallikrein:kininogen:cell surface receptor:factor XII -> ... + factor XIIa (kallikrein catalyst)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9909046"
+    },
+    {
+      "id": "S35",
+      "type": "reactome",
+      "value": "R-HSA-9657689",
+      "title": "Defective SERPING1 causes hereditary angioedema",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9657689"
+    },
+    {
+      "id": "S36",
+      "type": "reactome",
+      "value": "R-HSA-9657688",
+      "title": "Defective factor XII causes hereditary angioedema",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9657688"
+    },
+    {
+      "id": "S37",
+      "type": "signor",
+      "value": "P03952",
+      "title": "SIGNOR getData.php?id=P03952 (KLKB1). 7행: F12, KNG1, HGF, MST1 절단 연결",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT02586805",
+      "title": "Efficacy and Safety Study of DX-2930 to Prevent Acute Angioedema Attacks in Patients With Type I and Type II HAE (HELP). 3상 (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02586805"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT03485911",
+      "title": "Efficacy and Safety Study of BCX7353 as an Oral Treatment for the Prevention of Attacks in HAE (APeX-2). 3상 (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03485911"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT05259917",
+      "title": "KVD900 (sebetralstat) 교차 3상 KONFIDENT. 급성 발작 (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05259917"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT05139810",
+      "title": "OASIS-HAE: donidalorsen 3상 (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05139810"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT04656418",
+      "title": "CSL312 (garadacimab) 3상 VANGUARD. FXIIa 표적, 비교용 (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04656418"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06634420",
+      "title": "HAELO: NTLA-2002 3상, 무작위 이중맹검 위약 대조. 등록 80명(실제) (주 평가 완료 2026-02-10(실제), ACTIVE_NOT_RECRUITING, 결과 미게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06634420"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT05120830",
+      "title": "NTLA-2002 1/2상 (ACTIVE_NOT_RECRUITING, 등록 37명(실제))",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05120830"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT06262399",
+      "title": "NTLA 2002 투여자 장기 추적 연구 (ENROLLING_BY_INVITATION, 예정 100명, 종료 2040-04 예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06262399"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06842823",
+      "title": "Navenibart 3상 (ALPHA-ORBIT 후보 시험), 무작위 이중맹검 위약 대조, 등록 157명 (ACTIVE_NOT_RECRUITING, 주 평가 완료 2026-12 예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06842823"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT07204938",
+      "title": "Navenibart 장기 3상 (ENROLLING_BY_INVITATION)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07204938"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT06960213",
+      "title": "STOP-HAE: ADX-324(prekallikrein 표적 siRNA) 3상, 예정 90명 (ACTIVE_NOT_RECRUITING, 주 평가 완료 2027-11-30 예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06960213"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT05691361",
+      "title": "ADX-324 1/2상 건강인과 HAE (ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05691361"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT07428499",
+      "title": "ADX-324 3상 연장 연구 (RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07428499"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT05392114",
+      "title": "Donidalorsen 장기 3상 (OASISplus 연장) (ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05392114"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT07298447",
+      "title": "Donidalorsen 소아 HAE 3상 (RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07298447"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT06467084",
+      "title": "Sebetralstat 소아 3상 공개 시험 (COMPLETED 2026-01-15)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06467084"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT05453968",
+      "title": "Berotralstat 소아 3상 (ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05453968"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT04070326",
+      "title": "Lanadelumab 소아 3상(SPRING) (COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04070326"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT07654829",
+      "title": "Sebetralstat 수술 전 단기 예방 4상 (RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07654829"
+    },
+    {
+      "id": "S57",
+      "type": "company_release",
+      "value": "Chiesi-KalVista 2026-04-29",
+      "title": "Chiesi Group agrees to acquire KalVista (SEC 8-K 첨부 EX-99.1, 2026-04-29). 주당 27.00달러 현금, 지분가치 약 19억 달러, 공개매수 후 2단계 합병",
+      "accessed": "2026-12-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001348911/000114036126017656/ef20071670_ex99-1.htm"
+    },
+    {
+      "id": "S58",
+      "type": "press",
+      "value": "Chiesi-KalVista 종결 2026-06",
+      "title": "Chiesi Group Completes Acquisition of KalVista Pharmaceuticals (BusinessWire 제목, 주소 날짜 20260610). 본문은 열람하지 못함",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20260610759093/en/Chiesi-Group-Completes-Acquisition-of-KalVista-Pharmaceuticals"
+    },
+    {
+      "id": "S59",
+      "type": "company_release",
+      "value": "BioCryst-Astria 2025-10-14, 종결 2026-01-23",
+      "title": "BioCryst Completes Acquisition of Astria Therapeutics (회사 IR 페이지). 실질 거래가 약 7억 달러(Astria 현금 차감), navenibart",
+      "accessed": "2026-12-24",
+      "url": "https://ir.biocryst.com/node/27711"
+    },
+    {
+      "id": "S60",
+      "type": "company_release",
+      "value": "Ionis-Otsuka 2023-12-18",
+      "title": "Ionis 보도자료. Otsuka에 donidalorsen 유럽 독점권 라이선스. 선급 6,500만 달러, 로열티 20에서 30퍼센트",
+      "accessed": "2026-12-24",
+      "url": "https://ir.ionis.com/node/30396"
+    },
+    {
+      "id": "S61",
+      "type": "company_release",
+      "value": "Intellia 2026-04-27",
+      "title": "Intellia reports positive phase 3 results in HAE (GlobeNewswire, BioSpace 게재). HAELO 1차 평가변수 충족, 롤링 BLA 개시",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospace.com/press-releases/intellia-therapeutics-reports-positive-phase-3-results-in-hereditary-angioedema-marking-a-global-first-for-in-vivo-gene-editing"
+    },
+    {
+      "id": "S62",
+      "type": "company_release",
+      "value": "Intellia 2026-06-13",
+      "title": "Intellia additional positive phase 3 results for lonvo-z (EAACI 2026 발표, NEJM 동시 게재; Finviz 사본)",
+      "accessed": "2026-12-24",
+      "url": "https://finviz.com/news/361524/intellia-therapeutics-reports-additional-positive-phase-3-results-for-lonvoguran-ziclumeran-lonvo-z-in-patients-with-hereditary-angioedema"
+    },
+    {
+      "id": "S63",
+      "type": "company_release",
+      "value": "Intellia 2026-09-08",
+      "title": "Intellia announces FDA acceptance of BLA with priority review for lonvo-z (GlobeNewswire; Finviz 사본). PDUFA 2027-03-10",
+      "accessed": "2026-12-24",
+      "url": "https://finviz.com/news/389506/intellia-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-lonvoguran-ziclumeran-lonvo-z-for-hereditary-angioedema-hae"
+    },
+    {
+      "id": "S64",
+      "type": "press",
+      "value": "Intellia nex-z 임상 보류 2025-10",
+      "title": "Life-Threatening Liver Toxicity Triggers FDA Freeze on Two Intellia Gene Therapy Studies (BioSpace 제목). ATTR 대상 nex-z 3상 2건, KLKB1 아님",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospace.com/fda/life-threatening-liver-toxicity-triggers-fda-freeze-on-two-intellia-gene-therapy-studies"
+    },
+    {
+      "id": "S65",
+      "type": "press",
+      "value": "Intellia nex-z 참가자 사망 보도",
+      "title": "Participant in Intellia phase 3 study of CRISPR gene editor dies (RARE Daily 제목). 제목 수준 확인",
+      "accessed": "2026-12-24",
+      "url": "https://globalgenes.org/raredaily/participant-in-intellia-phase-3-study-of-crispr-gene-editor-dies/"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "KLKB1은 HAE에서 승인 약물 5건(lanadelumab, berotralstat, sebetralstat, donidalorsen, ecallantide)과 무작위 3상 다수로 검증이 끝났고, BLA 심사 중인 유전자 편집(lonvoguran ziclumeran)과 3상 중인 후발(navenibart, ADX-324)이 이미 투여 간격과 일회성 치료를 선점했다. 신규 진입 여지는 HAE-nC1INH와 비 HAE 적응증, 그리고 장기 안전성 차별화에 한정된다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S21",
+        "S43",
+        "S46",
+        "S48"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "유전자 편집 모달리티(lonvoguran ziclumeran)는 일회성이고 불가역이다. HAELO 3상 후속 관찰 중앙값은 7.5개월이며 lonvo-z군에서 중대 이상반응은 없었으나, 같은 회사의 ATTR 대상 nex-z 3상 2건이 간독성으로 FDA 임상 보류를 받은 전례가 있어 장기 안전성이 확정되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S64"
+        ],
+        "note": "nex-z는 TTR 표적이고 KLKB1이 아니다. 같은 LNP 전달 계열이라는 점이 쟁점이며, 사망 보도(RARE Daily)는 제목 수준만 확인했다."
+      },
+      {
+        "text": "승인 약물 간 효능 수치는 서로 다른 임상의 수치이며 직접 비교가 아니다. 예방 임상의 위약 대비 발작률 감소는 lanadelumab 300 mg q2w 87퍼센트, berotralstat 150 mg 44퍼센트, donidalorsen q4w 81퍼센트이고 경구 소분자의 효과 크기가 가장 작다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S19"
+        ],
+        "note": "교차 시험 비교는 대상 집단, 기저 발작률, 분석 방법이 달라 부적합하다."
+      },
+      {
+        "text": "KLKB1 억제 약물에 대한 과민반응 신호가 있다. ecallantide는 아나필락시스 박스 경고(HAE 환자의 4퍼센트 보고), donidalorsen은 아나필락시스를 포함한 과민반응 경고와 금기가 라벨에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21",
+          "S19"
+        ]
+      },
+      {
+        "text": "후발 진입 가능성이 낮다. 승인 5건 외에 3상 3건(lonvo-z BLA 심사, navenibart, ADX-324)이 이미 진행 중이고 Chiesi와 BioCryst가 인수로 자산을 확보했다. 순수 신규 KLKB1 프로그램의 차별 축은 좁다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S57",
+          "S59",
+          "S46",
+          "S48"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "lonvoguran ziclumeran(NTLA-2002) BLA 심사 결과, PDUFA 목표일",
+        "expected_date": "2027-03-10",
+        "basis": "Intellia 보도자료(2026-09-08). 우선심사, 자문위원회 계획 없음. FDA 문서로는 확인하지 못함",
+        "certainty": "estimate",
+        "source_ids": [
+          "S63"
+        ]
+      },
+      {
+        "event": "navenibart 3상(NCT06842823) 1차 평가 완료와 결과 공개",
+        "expected_date": "주 평가 완료 2026-12 예정(등록상). 결과 공개 시점 미확인",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 ACTIVE_NOT_RECRUITING, 등록 157명(실제)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "event": "ADX-324 3상 STOP-HAE(NCT06960213) 1차 평가 완료",
+        "expected_date": "2027-11-30 (등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "certainty": "estimate",
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "event": "lonvoguran ziclumeran 미국 출시(승인 시)",
+        "expected_date": "2027 상반기(회사 전망)",
+        "basis": "Intellia 보도자료(2026-06-13). 회사 주장",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "HAE 1형, 2형에서 KLKB1을 직접 조절한 약물이 무작위 3상 1차 평가변수를 충족하고 FDA 승인을 받았다. lanadelumab 300 mg q2w는 위약 대비 발작률 87퍼센트 감소(HELP, 1.97 대비 0.26), donidalorsen q4w는 81퍼센트 감소(OASIS-HAE), berotralstat 150 mg는 44.2퍼센트 감소(APeX-2).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S19",
+              "S17",
+              "S1",
+              "S4",
+              "S2"
+            ]
+          },
+          {
+            "text": "급성 발작 치료도 sebetralstat KONFIDENT에서 증상 완화 시작 도달률 76퍼센트 대 49퍼센트(위약)로 충족했고 2025-07-03 승인되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S25",
+              "S3"
+            ]
+          },
+          {
+            "text": "KLKB1 유전자를 편집하는 lonvo-z도 HAELO 3상에서 월 발작률 0.26 대 2.10(-87퍼센트)으로 충족해 서로 다른 모달리티에서 가설이 재현되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S43"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "HAE-nC1INH와 비 HAE 적응증에서는 KLKB1 표적 무작위 자료를 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36",
+              "S29"
+            ],
+            "note": "본 조회의 한계이며 자료가 없다는 확정이 아니다."
+          },
+          {
+            "text": "berotralstat의 효과 크기(44퍼센트 감소)는 항체와 안티센스보다 작다. 같은 표적이어도 모달리티별 억제 깊이에 따라 효과가 갈린다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "HAE 1형, 2형 범위의 등급이다. HAE-nC1INH와 비 HAE 범위는 자료 없음이라 대표로 두지 않았다. 인간 유전학 상향 보정은 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "HAE 1형과 2형 (C1 억제인자 결핍)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 다수 충족과 FDA 승인 5건.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S16",
+                  "S17",
+                  "S18",
+                  "S19",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "HAE-nC1INH",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "KLKB1 표적 무작위 자료를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비 HAE 적응증",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "Open Targets 나열 외 임상 결과를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "HAE 1형과 2형 (C1 억제인자 결핍)"
+          },
+          "lowest": {
+            "grade": "상",
+            "scope": "HAE 1형과 2형 (C1 억제인자 결핍)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "FDA 승인 KLKB1 약물이 5건이다: lanadelumab(2018-08-23), berotralstat(2020-12-03), sebetralstat(2025-07-03), donidalorsen(2025-08-21), ecallantide(2009-12-01).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S23",
+              "S25",
+              "S26",
+              "S28"
+            ]
+          },
+          {
+            "text": "미승인 3상 이상 경쟁 프로그램이 3건이다: lonvoguran ziclumeran(BLA 심사, PDUFA 2027-03-10), navenibart(3상, 주 평가 2026-12 예정), ADX-324(3상, 주 평가 2027-11 예정).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43",
+              "S46",
+              "S48",
+              "S63"
+            ]
+          },
+          {
+            "text": "대형 제약사와 인수 자본이 이미 들어와 있다: Takeda(lanadelumab), Chiesi(KalVista 전체 인수), BioCryst(Astria 인수), Ionis와 Otsuka(donidalorsen).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S57",
+              "S59",
+              "S60",
+              "S16"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "HAE-nC1INH와 비 HAE 적응증에서는 KLKB1 표적 3상 프로그램을 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S29"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-24. 같은 약물의 여러 임상은 1개로 셌고 연구자 주도 임상은 제외했다. FXIIa 표적 garadacimab(승인 2025-06-16)은 KLKB1 프로그램이 아니라 경쟁 약물로만 note에 기재하고 집계에서 뺐다. 이를 넣어도 등급은 같다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "HAE 예방 (장기 예방)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 3건(항체, 경구, 안티센스)과 3상 3건.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S16",
+                  "S46",
+                  "S48"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "HAE 급성 발작 치료",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 KLKB1 약물 2건(ecallantide, sebetralstat)이 있으나 3상 경쟁 프로그램은 확인하지 못했다. 기준 문구에 정확히 맞지 않아 낮은 쪽인 중으로 적었다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S18",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "HAE-nC1INH",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "KLKB1 프로그램을 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "가장 앞선 모달리티(항체, 경구 소분자, 안티센스)는 라벨상 대조군 대비 높은 이상반응이 주사 부위 반응과 경미한 증상에 그친다. lanadelumab 이상반응 중단율 1.2퍼센트(위약 4.9퍼센트), berotralstat 110 mg 7퍼센트와 150 mg 3퍼센트(위약 3퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S17"
+            ]
+          },
+          {
+            "text": "KLKB1 결핍 사람은 aPTT 연장 외에 뚜렷한 출혈 질환이 없다. 중증 prekallikrein 결핍 111명 코호트에서 중대 출혈 4건(3건은 유발), 심혈관 사건 15퍼센트가 보고되었으나 관찰 연구다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "심혈관 사건 비율은 인과로 해석하지 않는다."
+          },
+          {
+            "text": "유전자 편집은 불가역이고 LNP 전달 계열 간독성 신호(nex-z 임상 보류)가 있다. HAELO는 lonvo-z군에서 중대 이상반응을 보고하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S64"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "ecallantide는 아나필락시스 박스 경고가 있고 donidalorsen은 과민반응 경고와 금기가 라벨에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S19"
+            ]
+          },
+          {
+            "text": "berotralstat은 권장 용량 초과 시 QTc 연장이 농도 의존적으로 나타난다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 낮은 범위인 유전자 편집(중)을 대표로 두었다. 가장 앞선 승인 범위(항체, 경구 소분자, 안티센스)는 상으로 제안한다. OT safetyLiabilities는 비어 있다(자료 없음).",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항체 (lanadelumab)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "이상반응 중단 1.2퍼센트, 금기 없음, 과민반응 경고.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자 (berotralstat, sebetralstat)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "berotralstat은 GI 이상반응과 고용량 QTc 경고, sebetralstat은 두통 3.2퍼센트(위약 1.2퍼센트)가 가장 흔했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "안티센스 (donidalorsen)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "주사 부위 반응 등 경미한 사건이 주이나 과민반응(아나필락시스 포함) 경고와 금기가 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S19"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "과민반응 경고가 있어 중으로 낮출 여지가 있다. 상위 모델 검토 필요."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "단백질 억제제 (ecallantide)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "아나필락시스 박스 경고, HAE 환자의 4퍼센트에서 보고.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "유전자 편집 (lonvoguran ziclumeran)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "일회성 불가역 편집, 후속 관찰 중앙값 7.5개월, 중대 이상반응 없음. LNP 계열 간독성 신호 전례.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S64"
+                ]
+              }
+            ],
+            "representative": true
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "예방 영역은 항체(투여 2에서 4주 간격), 경구 매일 복용, 안티센스(4에서 8주), 유전자 편집(일회성)까지 이미 승인 또는 BLA 심사 단계다. navenibart는 3개월과 6개월 간격을 표방하며 3상 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S19",
+              "S8",
+              "S59",
+              "S46"
+            ],
+            "note": "navenibart의 투여 간격 표방은 회사 설명이다."
+          },
+          {
+            "text": "급성 발작 영역은 경구 sebetralstat(증상 완화 시작 중앙값 2.0시간)이 승인되어 편의성 공백이 적다. KONFIDENT는 중증 후두 발작을 치료하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S3"
+            ]
+          },
+          {
+            "text": "남은 공백은 장기 안전성, 소아와 영아 확대, 임신, HAE-nC1INH, 비 HAE 적응증이며 대부분 선도 기업이 소아 3상(donidalorsen NCT07298447, sebetralstat NCT06467084 등)으로 이미 진입했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S52",
+              "S53",
+              "S54"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "예방에서 완전한 발작 소실은 일부에 그친다. HAELO는 발작과 치료가 모두 없는 비율이 62퍼센트 대 11퍼센트였다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S62"
+            ],
+            "note": "회사 발표 수치. 장기 내구성은 후속 관찰이 필요하다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표는 가장 낮은 범위인 급성 발작 치료(하)다. 예방 범위는 중으로 제안하며 승인 범위 기준으로는 중이 적절하다. HAE-nC1INH와 비 HAE는 자료 없음. 사용자 판단 필요.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "HAE 예방",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(투여 부담, 완전 소실 비율)은 있으나 주요 경쟁자가 선점해 임상 중.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S16",
+                  "S46",
+                  "S8"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "HAE 급성 발작 치료",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "경구 승인 약물이 편의성을 충족하고 남은 공백이 적다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S18"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "HAE-nC1INH",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "KLKB1 표적 자료를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비 HAE 적응증",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "임상 결과를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "KLKB1은 plasma prekallikrein(전구체)을 암호화한다. 간에서 만들어져 혈장을 도는 분비 serine protease로, 활성형 plasma kallikrein이 되면 고분자량 kininogen을 잘라 bradykinin을 만든다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29",
+          "S30",
+          "S10"
+        ]
+      },
+      {
+        "text": "Open Targets 분류는 Enzyme, Protease, Serine protease S1A 아과이며, 항체, 소분자, 올리고뉴클레오티드 방식의 승인 약물이 있다고 tractability에 표시된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "접촉 활성화(FXIIa)와 kallikrein-kinin 계통의 증폭 효소다. kallikrein은 FXII를 다시 활성화하는 양성 되먹임 고리를 만들고, HK를 잘라 bradykinin을 만들며, FIX도 직접 활성화한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S32",
+          "S10"
+        ]
+      },
+      {
+        "text": "정상 지혈에는 필수가 아니다. Reactome은 FXII 또는 prekallikrein이 결핍된 사람이 출혈 질환을 보이지 않는다고 기술하고, 중증 결핍은 aPTT 연장으로만 발견되는 경우가 많다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S9"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "C1 억제인자(SERPING1)가 결핍되면 FXIIa와 kallikrein 억제가 풀려 kallikrein 활성이 높아지고 bradykinin이 과다 생성되어 혈관 투과성이 늘며 발작성 부종이 생긴다. Reactome은 SERPING1 결핍 HAE 경로를 별도로 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S35",
+          "S31",
+          "S30"
+        ]
+      },
+      {
+        "text": "KLKB1을 줄이거나 억제하면 SERPING1 결핍 상태에서도 bradykinin 생성 속도가 낮아져 발작이 줄어든다는 것이 약물 가설이다. 승인 약물의 3상 결과가 이를 지지한다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S4",
+          "S8"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "HAE 1형과 2형 (SERPING1 결핍 경로의 효과기)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "HAE의 원인 유전자는 SERPING1이고 KLKB1은 이 경로의 효과기 효소다. Open Targets는 KLKB1과 HAE의 연관을 임상 근거(점수 0.98) 중심으로 두며 유전적 연관 근거는 없다. KLKB1 자체의 기능 상실은 prekallikrein 결핍(aPTT 연장)을 일으키되 부종 질환이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S35",
+            "S9"
+          ],
+          "note": "evidence_level은 KLKB1이 질병 원인이라는 근거가 아니라 경로 효과기로서의 근거 수준을 중으로 적은 것이다. 사용자 판단 필요."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "선천성 prekallikrein 결핍",
+        "evidence_level": "상",
+        "basis": {
+          "text": "KLKB1 이중대립 기능 상실로 생기는 상염색체 열성 질환으로 aPTT 연장이 특징이다. 문헌 111명(89개 가계)을 분석한 보고가 있고 중증 결핍 유병률을 전체 1/155,668, 아프리카계 1/4,725로 추정했다. Open Targets 연관 점수 0.72.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S29"
+          ],
+          "note": "이 질환은 치료 대상이 아니며 표적 안전성의 인간 자연 실험으로서 의미가 있다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "HAE 1형, 2형 장기 예방",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "lanadelumab(2세 이상), berotralstat(2세 이상), donidalorsen(12세 이상)이 FDA 라벨에 예방 적응증으로 등재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S19",
+            "S22",
+            "S23",
+            "S26"
+          ],
+          "note": "미국 외 승인은 본 조회에서 확인하지 않았다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "HAE 급성 발작 치료",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "sebetralstat(경구, 12세 이상)과 ecallantide(12세 이상, 의료진 투여)가 급성 발작 치료로 라벨에 등재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S21",
+            "S25",
+            "S28"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "HAE 1형, 2형 예방, 일회성 유전자 편집 (lonvoguran ziclumeran)",
+        "stage": "임상",
+        "basis": {
+          "text": "HAELO 3상이 1차 평가변수를 충족했고 BLA가 우선심사로 접수되었다(PDUFA 2027-03-10, 회사 발표). 승인 전이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S63"
+          ],
+          "note": "BLA 접수와 PDUFA 일자는 회사 보도 기준이며 FDA 문서로 확인하지 못했다. Drugs@FDA에는 미등재(미승인)."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "HAE 예방, 장기 지속 항체 navenibart와 siRNA ADX-324",
+        "stage": "임상",
+        "basis": {
+          "text": "navenibart 3상(NCT06842823)과 ADX-324 3상 STOP-HAE(NCT06960213)가 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46",
+            "S48"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "정상 C1 억제인자 HAE",
+        "stage": "미확인",
+        "basis": {
+          "text": "KLKB1 표적 약물의 이 집단 임상 결과를 본 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "당뇨병성 황반부종",
+        "stage": "미확인",
+        "basis": {
+          "text": "Open Targets가 avoralstat과 feniralstat의 적응증으로 나열한다. 단계와 결과는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S29",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "모달리티별로 원리가 다르다. 항체(lanadelumab, navenibart)와 소분자(berotralstat, sebetralstat)는 활성 kallikrein의 효소 활성을 막는다. 안티센스(donidalorsen)와 siRNA(ADX-324)는 간에서 prekallikrein mRNA를 줄이고, CRISPR(lonvoguran ziclumeran)은 KLKB1 유전자를 편집해 prekallikrein 생성을 영구히 줄인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S6",
+          "S48",
+          "S46"
+        ],
+        "note": "ADX-324의 siRNA 작용은 CT.gov 공식 제목('siRNA Targeting of Prekallikrein')으로 확인했다. navenibart의 'plasma kallikrein 억제 항체'는 PMID 40158724 제목과 BioCryst IR 기술에 근거한다."
+      },
+      {
+        "text": "garadacimab(ANDEMBRY)은 KLKB1이 아니라 활성형 FXII(FXIIa)를 막는 항체다. KLKB1 파일에서는 경쟁 비교로만 다루고 프로그램 집계에서 제외했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S27"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Reactome은 활성 kallikrein이 SERPING1(C1 억제인자)과 alpha-2-macroglobulin에 결합해 억제된다고 기술하고, 전구체는 kininogen과 복합체를 이룬다. SIGNOR(P03952)에서 KLKB1은 F12, KNG1, HGF, MST1을 절단하고 F12가 KLKB1을 절단하는 행 7건이 확인된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S30",
+            "S37"
+          ],
+          "note": "SIGNOR 행은 7건뿐이며 발췌가 아닌 전체다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets가 연결한 Reactome 경로 6건: FXIIa가 plasma kallikrein-kinin 계통을 활성화(R-HSA-9970672), FXIIa와 PKa의 응고 경로 활성화(R-HSA-9935598), FXIIa와 kallikrein 활성 조절(R-HSA-9855719), SERPING1 결손 HAE(R-HSA-9657689), FXII 결손 HAE(R-HSA-9657688), 기질금속단백질분해효소 활성화(R-HSA-1592389).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S30",
+            "S32",
+            "S31",
+            "S35",
+            "S36"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets에 Klkb1 마우스 표현형이 6건 있다: 수정체 형태 이상, 이상 발성, 이상 없음 감지, 청성 뇌간 반응 이상, 혈종, 부분 트롬보플라스틴 시간 증가.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "HAE 유사 부종 표현형은 목록에 없다. 이는 HAE가 C1 억제인자 결핍 상태에서 생기는 질환이어서 KLKB1 단독 결손 마우스에서 부종이 보이지 않을 수 있다는 점과 부합하나 분석 의견이다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음. KLKB1은 간에서 생성되는 혈장 효소이며 DepMap 필수성은 본 조회에서 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "조회하지 않았으므로 미확인에 가깝다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "항체와 소분자(활성 효소 억제): 억제 깊이에 따라 위약 대비 발작률 44에서 87퍼센트 감소(서로 다른 시험, 직접 비교 아님). 효소 억제는 가역적이고 투여 중단 시 효과가 사라진다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17"
+          ]
+        },
+        {
+          "text": "안티센스와 siRNA(합성 억제): prekallikrein 생성 자체를 줄인다. donidalorsen은 q4w에서 81퍼센트, q8w에서 55퍼센트 감소했다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        {
+          "text": "CRISPR(유전자 편집): 단회 투여로 혈장 kallikrein 단백질을 약 67에서 95퍼센트 낮추고(1상, 용량 의존) 발작을 줄인다. 영구적이고 불가역이다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S8"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "KLKB1 - KNG1(HK) 절단 - bradykinin(KNG1 381-389) 방출. Reactome R-HSA-9938539와 SIGNOR(KNG1 Arg381, Arg389 절단, 점수 0.791).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S37"
+          ]
+        },
+        {
+          "text": "KLKB1 - F12 활성화 - FXIIa: kallikrein이 FXII를 활성화하는 양성 되먹임(Reactome R-HSA-9909046, SIGNOR 점수 0.622).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S37"
+          ]
+        },
+        {
+          "text": "KLKB1 - FIX 활성화: kallikrein이 FIX를 직접 활성화해 접촉 활성화와 응고를 잇는다(Reactome R-HSA-9936467 내용은 R-HSA-9935598 경로 설명으로 확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈장 총 kallikrein 단백질 수준 감소가 CRISPR와 안티센스 계열의 PD 지표로 쓰였다. NTLA-2002 1상에서 25, 50, 75 mg 군 평균 -67, -84, -95퍼센트.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        },
+        {
+          "text": "혈장 kallikrein 활성, 절단된 HK, aPTT 연장은 PD 지표 후보다. aPTT 연장이 KLKB1 결핍에서 나타나는 것은 확인되나 약물 PD로 검증된 자료는 본 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "KLKB1 억제 후에도 FXIIa 경로가 일부 bradykinin 생성에 기여할 수 있다(Reactome은 FXIIa도 HK를 처리한다고 기술). FXIIa 항체 garadacimab이 승인된 것은 이 경로 차단이 독립적으로 유효함을 보여 준다(비교용).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S30",
+            "S20",
+            "S5"
+          ]
+        },
+        {
+          "text": "bradykinin 수용체 하류 차단 접근(icatibant 등)은 KLKB1 표적이 아니며 본 조회에서 라벨을 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 접촉 활성화: FXIIa가 prekallikrein을 절단해 활성 kallikrein을 만든다. kallikrein은 FXII를 다시 활성화해 증폭 고리를 이룬다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S34",
+            "S37"
+          ]
+        },
+        {
+          "text": "2단계. kallikrein이 고분자량 kininogen을 절단해 bradykinin을 방출한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S37"
+          ]
+        },
+        {
+          "text": "3단계. bradykinin이 혈관 투과성을 높여 발작성 부종이 생긴다. C1 억제인자가 kallikrein과 FXIIa를 억제해 정상에서는 이를 제한하고, HAE 1형과 2형에서는 이 제한이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S35",
+            "S10"
+          ],
+          "note": "bradykinin 수용체 단계는 이 문서에서 별도 경로 DB 근거를 수집하지 않았고 일반 지식에 속한다."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome(ContentService, 데이터베이스 버전 99)과 SIGNOR(P03952)에서 KLKB1 관련 연결을 추렸다. evidence_level은 임시 규칙으로, Reactome이 표준 반응으로 등재한 연결은 상, SIGNOR 점수 0.7 이상은 상, 0.4에서 0.7은 중, 0.4 미만은 하로 환산했다. WikiPathways는 KLKB1 경로를 확정하지 못해 연결을 생성하지 않았다.",
+        "edges": [
+          {
+            "source": "F12",
+            "target": "KLKB1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-263518",
+            "score": 0.622,
+            "interaction_type": "cleavage Arg390"
+          },
+          {
+            "source": "KLKB1",
+            "target": "F12",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9909046",
+            "note": "kallikrein 촉매에 의한 FXIIa 형성"
+          },
+          {
+            "source": "KLKB1",
+            "target": "F12",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-263520",
+            "score": 0.622,
+            "interaction_type": "cleavage Arg353"
+          },
+          {
+            "source": "KLKB1",
+            "target": "KNG1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9938539",
+            "note": "HK 절단과 bradykinin 방출"
+          },
+          {
+            "source": "KLKB1",
+            "target": "KNG1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-263547",
+            "score": 0.791,
+            "interaction_type": "cleavage Arg381"
+          },
+          {
+            "source": "KLKB1",
+            "target": "KNG1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-263548",
+            "score": 0.791,
+            "interaction_type": "cleavage Arg389"
+          },
+          {
+            "source": "SERPING1",
+            "target": "KLKB1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-158399",
+            "note": "kallikrein이 SERPING1에 결합해 억제됨"
+          },
+          {
+            "source": "A2M",
+            "target": "KLKB1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-158340",
+            "note": "kallikrein:alpha2-macroglobulin 복합체"
+          },
+          {
+            "source": "KLKB1",
+            "target": "F9",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9936467",
+            "note": "FIX 활성화(kallikrein 촉매)"
+          },
+          {
+            "source": "KLKB1",
+            "target": "HGF",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-256512",
+            "score": 0.317,
+            "interaction_type": "cleavage Arg494 (pro-HGF)"
+          },
+          {
+            "source": "KLKB1",
+            "target": "MST1",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-256511",
+            "score": 0.318,
+            "interaction_type": "cleavage Arg483"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 상태에서는 C1 억제인자가 FXIIa와 kallikrein을 억제해 bradykinin 생성을 제한하고, HAE 1형과 2형에서는 억제가 풀려 FXIIa - kallikrein 증폭 고리와 HK 절단이 폭주하는 모습을 나란히 비교한다. 항체와 소분자는 활성 kallikrein, 안티센스와 siRNA는 prekallikrein mRNA, CRISPR는 KLKB1 유전자를 차단하는 지점을 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "KLKB1 이중대립 기능 상실이 선천성 prekallikrein 결핍을 일으키고 문헌 111명 코호트가 분석되었다. Open Targets 유전적 연관 점수는 prekallikrein 결핍 0.83, 정맥 혈전색전증 0.78이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S29"
+          ]
+        },
+        {
+          "text": "KLKB1은 HDL 매개 콜레스테롤 유출 능력의 GWAS 신호(Atherosclerosis 2023)와도 연관되나 치료 가설과의 방향성은 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "인과는 경로 수준이다. KLKB1 자체는 HAE 원인 유전자가 아니며 원인은 SERPING1이다. 유전자 근거는 치료 가설의 인과를 입증하지 않고 표적 억제의 안전성(결핍자가 대체로 무증상)을 지지한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S9"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "인간 유전학 기둥은 질병 인과가 아니라 표적 안전성 지지에 가깝다(노드 note). 경로 유전자(SERPING1, F12)는 상 수준이나 KLKB1 직접 근거가 아니므로 상향하지 않았다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Open Targets에 Klkb1 마우스 표현형 6건(부분 트롬보플라스틴 시간 증가, 혈종 등)이 있어 유전적 결손의 영향이 확인된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ]
+        },
+        {
+          "text": "약리학적 억제는 사람 임상에서 직접 입증되었다(항체, 소분자, 안티센스, 유전자 편집).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S4",
+            "S7"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "HAE 모델 마우스에서 KLKB1 결손 또는 억제가 부종을 줄인다는 문헌은 이 조회에서 확인하지 못했다(PubMed 검색에서 해당 문헌 없음).",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "검색 한계일 수 있다."
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "독립된 2개 이상 동물 모델의 재현을 문헌으로 확인하지 못해 중으로 적었다. 임상 PoC가 매우 강해 전임상 한계의 실질 영향은 작다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "무작위 3상에서 예방(HELP, APeX-2, OASIS-HAE), 급성 발작(KONFIDENT), 유전자 편집(HAELO)이 모두 1차 평가변수를 충족했고 FDA 승인 5건으로 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S4",
+            "S3",
+            "S8",
+            "S22",
+            "S23",
+            "S25",
+            "S26"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "HAE-nC1INH와 비 HAE에서는 임상 자료를 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36",
+            "S29"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "HAE 1형과 2형 기준이다. 대표 범위는 가장 낮은 등급이 되어야 하나 자료 없음 범위는 대표로 두지 않는다는 규칙을 따랐다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "HAE 1형과 2형",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 다수와 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S4"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "HAE-nC1INH",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "임상 자료 없음.",
+              "kind": "analysis",
+              "certainty": "unverified",
+              "source_ids": [
+                "S36"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "비 HAE 적응증",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "임상 결과를 확인하지 못했다.",
+              "kind": "analysis",
+              "certainty": "unverified",
+              "source_ids": [
+                "S29"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 Klkb1 결손은 사람 HAE의 SERPING1 결핍 배경을 재현하지 않아 부종 발작 억제 효과를 직접 예측하지 못한다. 마우스와 사람의 kallikrein-kinin 계통 차이는 본 조회에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "종간 교차반응성은 확인하지 못했다. 유전자 편집(NTLA-2002), 안티센스, 항체는 모두 사람 서열 특이적 설계일 수 있어 동물 독성 자료 해석에 한계가 있다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S6"
+        ],
+        "note": "일반적 우려이며 개별 약물의 교차반응성 자료는 확인하지 못했다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈장 kallikrein 단백질 수준(NTLA-2002 1상에서 -67에서 -95퍼센트)이 PD 지표로 쓰였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "효소 억제 약물 사이에 효과 크기가 다르다. berotralstat 150 mg는 위약 대비 44.2퍼센트, lanadelumab 300 mg q2w는 87퍼센트 감소였다. 서로 다른 시험이어서 직접 비교는 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S16"
+        ]
+      },
+      {
+        "text": "중증 prekallikrein 결핍 코호트에서 심혈관 사건 15퍼센트가 보고되었다. 관찰 연구이며 인과를 확인하지 못했고, 장기 KLKB1 억제 안전성 해석에서 열린 질문이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "KLKB1 극단적 장기 억제(유전자 편집, 일회성)의 10년 이상 안전성은 무엇인가. HAELO 후속 관찰은 7.5개월이며 장기 추적 연구(NCT06262399)는 2040년까지 예정이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S45"
+        ]
+      },
+      {
+        "text": "HAE-nC1INH와 비 HAE 적응증에서 KLKB1 억제가 유효한가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S36",
+          "S29"
+        ]
+      },
+      {
+        "text": "어느 모달리티(항체, 안티센스, siRNA, 편집)가 투여 부담 대비 발작 소실에서 우월한가. 직접 비교 임상은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S46"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "항체 (lanadelumab, navenibart)",
+        "binding_site": "활성 plasma kallikrein 효소 억제(세포외, 혈장). 혈장 표적이라 세포 투과 불필요",
+        "resistance": "내성 기전 확인되지 않음. 면역원성은 라벨 항약물항체 항목에서 별도 확인 필요",
+        "assessment": {
+          "text": "lanadelumab(2018 승인)이 HAE 예방 3상을 충족했고 navenibart가 장기 투여 간격을 목표로 3상 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S22",
+            "S46"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "경구 소분자 (berotralstat, sebetralstat)",
+        "binding_site": "kallikrein 활성 부위(serine protease 억제)",
+        "resistance": "내성 기전 확인되지 않음. P-gp 유도제 병용으로 노출 감소(berotralstat 라벨)",
+        "assessment": {
+          "text": "berotralstat 150 mg 매일 복용 예방(44.2퍼센트 감소), sebetralstat 600 mg 급성 발작 치료가 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "안티센스와 siRNA (donidalorsen, ADX-324)",
+        "binding_site": "KLKB1 mRNA를 줄여 prekallikrein 생성 억제. 간 표적 전달",
+        "resistance": "내성 기전 확인되지 않음",
+        "assessment": {
+          "text": "donidalorsen은 prekallikrein 표적 안티센스로 승인되었고(4주 또는 8주 간격), ADX-324는 같은 표적 siRNA로 3상 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S26",
+            "S48"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "유전자 편집 (lonvoguran ziclumeran)",
+        "binding_site": "간세포에서 KLKB1 유전자를 CRISPR-Cas9로 편집, 지질나노입자 전달",
+        "resistance": "해당 없음(일회성). 되돌릴 수 없다",
+        "assessment": {
+          "text": "HAELO 3상이 월 발작률 -87퍼센트로 충족했고 BLA가 우선심사 접수되었다(회사 발표).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S63"
+          ],
+          "note": "BLA 접수 시점과 PDUFA는 회사 발표이다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "단백질 억제제 (ecallantide)",
+        "binding_site": "kallikrein 억제 단백질",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "2009년 승인된 급성 발작 치료제. 의료진 투여, 아나필락시스 박스 경고.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S28"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "KLKB1은 간에서 만들어져 혈장을 순환하는 분비 단백질이다. 간 표적 전달(안티센스, siRNA, LNP 편집)이 약물 설계의 전제다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S12"
+          ],
+          "note": "조직별 발현량 수치(HPA, GTEx)는 본 조회에서 확인하지 못했다. 간 합성은 Open Targets 분비 분류와 간 표적 치료 개관 논문 제목에서 추론."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "Open Targets safetyLiabilities에 KLKB1 항목이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ]
+        },
+        {
+          "text": "KLKB1 결핍은 aPTT 연장으로 발견되는 경우가 많고 중증 결핍 111명에서 중대 출혈은 4건(3건 유발)이었다. 약물 억제가 aPTT 연장을 일으킬 수 있다는 점은 라벨에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        },
+        {
+          "text": "lanadelumab 이상반응은 주사 부위 반응, 상기도 감염, 두통, 발진, 현기증, 설사, 근육통이 10퍼센트 이상이다. 금기는 없고 과민반응 경고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "text": "sebetralstat의 가장 흔한 이상반응은 두통이다(600 mg 3.2퍼센트, 위약 1.2퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "서로 다른 모달리티에서 과민반응 신호가 반복된다. ecallantide 박스 경고(아나필락시스), donidalorsen 과민반응 경고와 금기, lanadelumab 과민반응 경고.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S19",
+            "S16"
+          ]
+        },
+        {
+          "text": "LNP로 전달하는 CRISPR 간 편집 계열에서 Intellia의 ATTR 대상 nex-z 3상 2건이 간독성으로 FDA 임상 보류를 받았다. KLKB1 표적(lonvo-z)이 아니며 HAELO에서는 lonvo-z군 중대 이상반응이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S64",
+            "S65",
+            "S8"
+          ],
+          "note": "사망 보도(RARE Daily, 제목 수준)가 있으나 원문 세부를 열람하지 못했다. 같은 LNP 계열이 KLKB1 편집 약물에도 간독성을 일으킬지는 미확인."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 동물 NOAEL 대비 임상 노출 비율을 산출할 자료는 확보하지 못했다. 다만 berotralstat은 권장 150 mg 초과 용량에서 QTc 연장이 농도 의존적으로 나타나 용량 상한이 정해져 있다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S17"
+        ],
+        "note": "치료역 수치는 만들지 않았다."
+      },
+      "toxicity_items": [
+        {
+          "event": "QTc 연장(권장 용량 초과 시)",
+          "drug": "berotralstat",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "권장 용량 이상에서 농도 의존적 QTc 증가. 권장 용량 초과 투여는 권고하지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "note": "on-target인지 off-target인지 라벨은 구분하지 않아 unresolved."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "아나필락시스 포함 과민반응",
+          "drug": "donidalorsen",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고와 금기. 빈도는 라벨에서 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "아나필락시스",
+          "rate": "HAE 환자의 4퍼센트",
+          "drug": "ecallantide",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "박스 경고. 의료진 투여 필수.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주사 부위 반응",
+          "drug": "lanadelumab",
+          "attribution": "off_target",
+          "basis": {
+            "text": "라벨상 10퍼센트 이상 이상반응 중 첫 항목이다. 정확한 빈도는 라벨 표에서 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "note": "주사 부위 반응은 약물 투여 부위 반응이라 on-target과 무관하다는 분류는 분석 의견."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주입 관련 반응, 두통, 피로, 요통, 상기도 감염(위약보다 많음)",
+          "drug": "lonvoguran ziclumeran",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "HAELO에서 lonvo-z군 10퍼센트 초과 사건. 중대 또는 3등급 이상 사건은 lonvo-z군에서 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "HAE 진단 기준 연간 유병률(1형, 2형 합산)",
+          "value": "1.70",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "100,000명당",
+          "ci": "95% CI 1.58-1.83",
+          "population": "HAE 1형, 2형 합산(1형 1.31, 2형 0.20)",
+          "note": "체계적 문헌고찰 풀링 추정치이며 지역별 이질성이 크다.",
+          "variant_ids": [
+            "V1"
+          ],
+          "effect_measure": "rate"
+        },
+        {
+          "name": "HAE-nC1INH 진단 기준 연간 유병률",
+          "value": "0.06",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "100,000명당",
+          "ci": "95% CI 0.01-0.40",
+          "population": "풀링 추정",
+          "variant_ids": [
+            "V2"
+          ],
+          "effect_measure": "rate"
+        },
+        {
+          "name": "중증 prekallikrein 결핍 추정 유병률(전체)",
+          "value": "1/155,668",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9"
+          ],
+          "population": "일반 인구(gnomAD 기반 추정), 아프리카계는 1/4,725",
+          "note": "HAE 환자 수가 아니라 표적 결손 인간의 빈도. 안전성 참고용.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "lanadelumab (TAKHZYRO)",
+          "criterion": "HAE 1형 또는 2형 임상 진단. 라벨 적응증은 2세 이상 예방",
+          "assay": "C1 억제인자 결핍 임상 진단(별도 FDA 승인 검사 요건은 라벨에서 확인하지 못함)",
+          "source_ids": [
+            "S16",
+            "S38"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "berotralstat (ORLADEYO)",
+          "criterion": "HAE 1형 또는 2형 임상시험 등록, 라벨 적응증은 2세 이상 예방(급성 발작 치료 아님)",
+          "assay": "임상 진단. 라벨에 별도 검사 요건 확인하지 못함",
+          "source_ids": [
+            "S17",
+            "S39"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "sebetralstat (EKTERLY)",
+          "criterion": "HAE 급성 발작(12세 이상). KONFIDENT는 중증 후두 발작을 치료하지 않았다",
+          "assay": "임상 진단. 라벨에 별도 검사 요건 확인하지 못함",
+          "source_ids": [
+            "S18",
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "donidalorsen (DAWNZERA)",
+          "criterion": "HAE 1형 또는 2형, 12세 이상 예방. OASIS-HAE는 8주 런인 중 확정 발작 2회 이상 요구",
+          "assay": "임상 진단. 라벨에 별도 검사 요건 확인하지 못함",
+          "source_ids": [
+            "S19",
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "lonvoguran ziclumeran (HAELO)",
+          "criterion": "C1 억제인자 결핍 HAE, 16세 이상, 단일 50 mg 정맥 투여",
+          "assay": "임상 진단(NEJM 초록 기준)",
+          "source_ids": [
+            "S8",
+            "S43"
+          ],
+          "note": "프로그램마다 연령과 기저 발작 기준이 달라 시험 간 반응을 같은 집단으로 비교할 수 없다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "조회한 6개 라벨 어디에도 별도 동반진단 요건이 적응증에 명시되어 있지 않다. 진단은 임상 진단(C1 억제인자 결핍)에 의존한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S18",
+            "S19"
+          ],
+          "note": "라벨 적응증 문구 기준. C1 억제인자 검사 기준의 세부(C4, C1-INH 수준과 기능)는 라벨에서 확인하지 못했다."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "HAE 1형, 2형",
+          "note": "국가별 인구와 진단률이 확보되지 않아 산출하지 않았다. 확보되면 산출식(인구 x 유병률 x 진단률)을 함께 적는다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준 2026-12-24. 검색: ClinicalTrials.gov API v2 질의어 NTLA-2002, navenibart, ADX-324, donidalorsen, sebetralstat, lanadelumab, berotralstat; openFDA drugsfda와 label; Open Targets drugAndClinicalCandidates(11건). 프로그램은 약물 단위로 세었고 연구자 주도 임상은 제외했다(예: NCT04597944 Grenoble 대학병원 lanadelumab 연구, NCT07951749 berotralstat 연구자 주도 2상). 구분 주의: 2025년 FDA 승인 3건은 garadacimab(ANDEMBRY, 2025-06-16, FXIIa 표적), sebetralstat(EKTERLY, 2025-07-03, KLKB1 직접), donidalorsen(DAWNZERA, 2025-08-21, KLKB1 mRNA 표적)이며 garadacimab은 KLKB1 프로그램이 아니라 경쟁 비교용이므로 프로그램 목록과 집계에서 뺐다. garadacimab VANGUARD(NCT04656418, Lancet)는 월 발작률 0.22 대 2.07(-89.2퍼센트)이며 다른 임상 수치와 직접 비교가 아니다. Open Targets에 avoralstat(최고 단계 3상 표기)과 feniralstat(2상 표기)가 있으나 현재 개발 상태를 확인하지 못해 집계에서 제외했다. Open Targets에 C1 억제인자(단백질 제제, 4상)도 나열되나 KLKB1 직접 표적이 아니라 집계에서 뺐다.",
+      "programs": [
+        {
+          "drug": "lanadelumab (TAKHZYRO)",
+          "company": "Takeda (Dyax 승인 보유)",
+          "modality": "항체, 활성 kallikrein 억제",
+          "highest_phase": "승인",
+          "indication": "HAE 1형, 2형 예방(2세 이상)",
+          "status": "FDA 최초 승인 2018-08-23, 소아 확대 2023-02-03. 라벨 효력 2026-09-18",
+          "source_ids": [
+            "S16",
+            "S22",
+            "S38",
+            "S55"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "장기 예방",
+          "key_trials": [
+            "NCT02586805",
+            "NCT04070326"
+          ],
+          "note": "라벨 sponsor는 Dyax Corp.로 등재, 연락처는 Takeda.",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "berotralstat (ORLADEYO)",
+          "company": "BioCryst",
+          "modality": "경구 소분자",
+          "highest_phase": "승인",
+          "indication": "HAE 예방(2세 이상). 소아 펠릿 제형 NDA219776 2025-12-11 승인",
+          "status": "FDA 최초 승인 2020-12-03. 라벨 효력 2026-10-23",
+          "source_ids": [
+            "S17",
+            "S23",
+            "S24",
+            "S39",
+            "S54"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "장기 예방",
+          "key_trials": [
+            "NCT03485911",
+            "NCT05453968"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "sebetralstat (EKTERLY)",
+          "company": "KalVista Pharmaceuticals (Chiesi가 2026-06 인수 종결 보도)",
+          "modality": "경구 소분자",
+          "highest_phase": "승인",
+          "indication": "HAE 급성 발작 치료(12세 이상)",
+          "status": "FDA 최초 승인 2025-07-03. 라벨 효력 2026-12-15. 소아 3상 완료, 수술 전 단기 예방 4상 모집 중",
+          "source_ids": [
+            "S18",
+            "S25",
+            "S40",
+            "S53",
+            "S56",
+            "S58"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "급성 발작",
+          "key_trials": [
+            "NCT05259917",
+            "NCT06467084",
+            "NCT07654829"
+          ],
+          "note": "2025년 FDA 승인 3건 중 하나이나 3건은 표적이 같지 않다(아래 note 참고).",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "donidalorsen (DAWNZERA)",
+          "company": "Ionis Pharmaceuticals (유럽은 Otsuka 라이선스)",
+          "modality": "안티센스, prekallikrein 표적",
+          "highest_phase": "승인",
+          "indication": "HAE 예방(12세 이상)",
+          "status": "FDA 최초 승인 2025-08-21. 라벨 효력 2026-08-31. 소아 3상 모집 중",
+          "source_ids": [
+            "S19",
+            "S26",
+            "S41",
+            "S51",
+            "S52",
+            "S60"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "장기 예방",
+          "key_trials": [
+            "NCT05139810",
+            "NCT05392114",
+            "NCT07298447"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "ecallantide (KALBITOR)",
+          "company": "Takeda (Dyax 승인 보유)",
+          "modality": "단백질 kallikrein 억제제",
+          "highest_phase": "승인",
+          "indication": "HAE 급성 발작 치료(12세 이상), 의료진 투여",
+          "status": "FDA 최초 승인 2009-12-01. 라벨 효력 2025-07-01. 아나필락시스 박스 경고",
+          "source_ids": [
+            "S21",
+            "S28"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "급성 발작",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "lonvoguran ziclumeran (NTLA-2002, lonvo-z)",
+          "company": "Intellia Therapeutics",
+          "modality": "CRISPR-Cas9 in vivo 유전자 편집(LNP), KLKB1 편집",
+          "highest_phase": "3상",
+          "indication": "HAE 1형, 2형 예방(16세 이상)",
+          "status": "HAELO 3상 주 평가 완료 2026-02-10(실제), 1차 평가변수 충족(NEJM 2026-10-15). 롤링 BLA 2026-04 개시, BLA 우선심사 접수 2026-09-08, PDUFA 2027-03-10(회사 발표). Drugs@FDA에는 아직 없음(미승인)",
+          "source_ids": [
+            "S43",
+            "S8",
+            "S44",
+            "S45",
+            "S61",
+            "S63"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "일회성 예방",
+          "key_trials": [
+            "NCT06634420",
+            "NCT05120830",
+            "NCT06262399"
+          ],
+          "note": "highest_phase는 BLA 심사 단계를 3상으로 적었다. 승인 전."
+        },
+        {
+          "drug": "navenibart (STAR-0215)",
+          "company": "BioCryst (Astria Therapeutics 인수 종결 2026-01-23)",
+          "modality": "항체, plasma kallikrein 억제, 장기 지속",
+          "highest_phase": "3상",
+          "indication": "HAE 예방",
+          "status": "3상 등록 157명(실제), 주 평가 완료 2026-12 예정(등록상). 결과 미확인",
+          "source_ids": [
+            "S46",
+            "S47",
+            "S59",
+            "S14"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "장기 예방(3개월, 6개월 간격 표방)",
+          "key_trials": [
+            "NCT06842823",
+            "NCT07204938"
+          ],
+          "note": "투여 간격 표방은 회사 설명이다."
+        },
+        {
+          "drug": "ADX-324",
+          "company": "ADARx Pharmaceuticals",
+          "modality": "siRNA, prekallikrein 표적",
+          "highest_phase": "3상",
+          "indication": "HAE 예방",
+          "status": "STOP-HAE 3상 진행 중(2025-08-28 시작), 주 평가 완료 2027-11-30 예정. 연장 3상 모집 중",
+          "source_ids": [
+            "S48",
+            "S50",
+            "S49"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "장기 예방",
+          "key_trials": [
+            "NCT06960213",
+            "NCT07428499",
+            "NCT05691361"
+          ],
+          "note": "ADARx 소재국과 상장 여부는 미확인."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "lanadelumab",
+        "trial_id": "NCT02586805",
+        "metrics": [
+          {
+            "name": "월 HAE 발작률(모형 기반, 4주당)",
+            "value": "0.26",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S1"
+            ],
+            "unit": "발작/4주",
+            "ci": "95% CI 0.14-0.46",
+            "arm": "lanadelumab 300 mg q2w",
+            "population": "HAE 1형, 2형, 12세 이상(HELP, n=27)",
+            "trial_id": "NCT02586805",
+            "effect_measure": "rate",
+            "comparator": "위약 1.97(95% CI 1.64-2.36)"
+          },
+          {
+            "name": "위약 대비 발작률 감소",
+            "value": "87",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S1"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 76-93",
+            "arm": "lanadelumab 300 mg q2w",
+            "population": "HAE 1형, 2형",
+            "trial_id": "NCT02586805",
+            "note": "1차 평가변수. 150 mg q4w 76퍼센트, 300 mg q4w 73퍼센트.",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "이상반응으로 인한 조기 중단",
+            "value": "1.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "퍼센트",
+            "arm": "lanadelumab 전체(n=84)",
+            "population": "12세 이상",
+            "trial_id": "NCT02586805",
+            "effect_measure": "proportion",
+            "comparator": "위약 4.9퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 반응, 상기도 감염, 두통, 발진, 현기증, 설사, 근육통이 10퍼센트 이상. 사망 없음. 금기 없음, 과민반응 경고.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "berotralstat",
+        "trial_id": "NCT03485911",
+        "metrics": [
+          {
+            "name": "월 HAE 발작률(28일당)",
+            "value": "1.31",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S2"
+            ],
+            "unit": "발작/28일",
+            "arm": "berotralstat 150 mg 매일",
+            "population": "HAE 1형, 2형, 12세 이상(APeX-2, 24주)",
+            "trial_id": "NCT03485911",
+            "effect_measure": "rate",
+            "comparator": "위약 2.35"
+          },
+          {
+            "name": "위약 대비 발작률 감소",
+            "value": "44.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S2"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 23.0-59.5",
+            "arm": "berotralstat 150 mg",
+            "population": "HAE 1형, 2형",
+            "trial_id": "NCT03485911",
+            "note": "1차 평가변수, p<0.001. 110 mg은 30.0퍼센트(p=0.024).",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "기저 대비 발작 50퍼센트 이상 감소 비율",
+            "value": "58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "퍼센트",
+            "arm": "berotralstat 150 mg",
+            "population": "탐색적 평가변수",
+            "trial_id": "NCT03485911",
+            "effect_measure": "proportion",
+            "comparator": "위약 25퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "복통, 구토, 설사, 요통, 위식도역류가 10퍼센트 이상. 권장 용량 초과 시 QTc 연장. 이상반응 중단 110 mg 7퍼센트, 150 mg 3퍼센트(위약 3퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "sebetralstat",
+        "trial_id": "NCT05259917",
+        "metrics": [
+          {
+            "name": "증상 완화 시작 도달(12시간 이내)",
+            "value": "76",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S3"
+            ],
+            "unit": "퍼센트",
+            "arm": "sebetralstat 600 mg",
+            "population": "HAE 급성 발작, 12세 이상(KONFIDENT 교차)",
+            "trial_id": "NCT05259917",
+            "note": "600 mg 71/93명 대 위약 41/84명(주 평가변수의 12시간 이내 도달 비율)",
+            "effect_measure": "proportion",
+            "comparator": "위약 49퍼센트(41/84명)"
+          },
+          {
+            "name": "증상 완화 시작까지 시간 중앙값",
+            "value": "2.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "시간",
+            "ci": "95% CI 1.5-2.8",
+            "arm": "sebetralstat 600 mg",
+            "population": "KONFIDENT",
+            "trial_id": "NCT05259917",
+            "note": "위약군은 12시간 내 50퍼센트에 못 미쳐 중앙값을 추정하지 못했다.",
+            "effect_measure": "median"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "가장 흔한 이상반응은 두통(600 mg 3.2퍼센트, 위약 1.2퍼센트). 중증 후두 발작은 치료하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "donidalorsen",
+        "trial_id": "NCT05139810",
+        "metrics": [
+          {
+            "name": "월 HAE 발작률(4주당, 0에서 24주)",
+            "value": "0.44",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S4"
+            ],
+            "unit": "발작/4주",
+            "ci": "95% CI 0.27-0.73",
+            "arm": "donidalorsen 80 mg q4w",
+            "population": "HAE 1형, 2형, 12세 이상(OASIS-HAE, n=45)",
+            "trial_id": "NCT05139810",
+            "effect_measure": "rate",
+            "comparator": "위약 2.26(95% CI 1.66-3.09)"
+          },
+          {
+            "name": "위약 대비 발작률 감소 q4w",
+            "value": "81",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 65-89",
+            "arm": "donidalorsen 80 mg q4w",
+            "population": "OASIS-HAE",
+            "trial_id": "NCT05139810",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "위약 대비 발작률 감소 q8w",
+            "value": "55",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 22-74",
+            "arm": "donidalorsen 80 mg q8w",
+            "population": "OASIS-HAE",
+            "trial_id": "NCT05139810",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 반응, 상기도 감염, 요로 감염, 복부 불편이 5퍼센트 이상. 과민반응(아나필락시스 포함) 경고와 금기.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "lonvoguran ziclumeran (NTLA-2002)",
+        "trial_id": "NCT06634420",
+        "metrics": [
+          {
+            "name": "월 HAE 발작률(5주에서 28주)",
+            "value": "0.26",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "unit": "발작/월",
+            "ci": "95% CI 0.15-0.45",
+            "arm": "lonvo-z 50 mg 단회 정맥",
+            "population": "HAE C1 억제인자 결핍, 16세 이상(HAELO, n=52)",
+            "trial_id": "NCT06634420",
+            "effect_measure": "rate",
+            "comparator": "위약 2.10(95% CI 1.55-2.86, n=28)"
+          },
+          {
+            "name": "위약 대비 상대 차이",
+            "value": "-87",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI -93 ~ -78",
+            "arm": "lonvo-z 50 mg",
+            "population": "HAELO",
+            "trial_id": "NCT06634420",
+            "note": "NEJM 초록에는 P<0.001, 보도는 p<0.0001.",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "발작과 치료가 모두 없는 비율(6개월)",
+            "value": "62",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S61"
+            ],
+            "unit": "퍼센트",
+            "arm": "lonvo-z",
+            "population": "HAELO(회사 발표)",
+            "trial_id": "NCT06634420",
+            "note": "회사 보도 수치이며 NEJM 초록에서는 확인하지 못했다.",
+            "effect_measure": "proportion",
+            "comparator": "위약 11퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주입 관련 반응, 두통, 피로, 요통, 상기도 감염이 lonvo-z군에서 10퍼센트 초과. 중대 또는 3등급 이상 사건은 lonvo-z군에서 없었다(후속 중앙값 7.5개월).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "lanadelumab 300 mg q2w (현재 예방 기준 약물)",
+        "trial_id": "NCT02586805",
+        "metrics": [
+          {
+            "name": "위약 대비 발작률 감소",
+            "value": "87",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 76-93",
+            "arm": "lanadelumab 300 mg q2w",
+            "population": "HAELO와 직접 비교 아님",
+            "trial_id": "NCT02586805",
+            "effect_measure": "rate"
+          }
+        ],
+        "source_ids": [
+          "S16",
+          "S1"
+        ]
+      },
+      {
+        "regimen": "sebetralstat 600 mg 경구 (급성 발작 기준 약물)",
+        "trial_id": "NCT05259917",
+        "metrics": [
+          {
+            "name": "증상 완화 시작 도달(12시간)",
+            "value": "76",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "퍼센트",
+            "arm": "sebetralstat 600 mg",
+            "population": "KONFIDENT",
+            "trial_id": "NCT05259917",
+            "effect_measure": "proportion",
+            "comparator": "위약 49퍼센트"
+          }
+        ],
+        "source_ids": [
+          "S18",
+          "S3"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "avoralstat (Open Targets 최고 단계 3상 표기)",
+        "stage_stopped": "미확인",
+        "reason": {
+          "text": "Open Targets에 3상 최고 단계, 승인 없음으로 나열되며 중단 시점과 사유는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "개발 중단 여부 자체도 미확인."
+        },
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "예방 영역은 승인 3건과 3상 3건으로 포화되어 있다. 신규 KLKB1 프로그램이 들어갈 여지는 투여 간격(navenibart 3에서 6개월, 편집 일회성)보다 더 나은 차별화가 필요해 사실상 닫혀 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S19",
+          "S46",
+          "S48",
+          "S8"
+        ]
+      },
+      {
+        "text": "남은 공백은 HAE-nC1INH와 소아 영아 연령, 임신, 장기 안전성 비교다. HAE-nC1INH는 KLKB1 표적 자료가 없고 유병률도 0.06/100,000으로 작아 상업 규모가 제한적이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S36"
+        ]
+      },
+      {
+        "text": "garadacimab(FXIIa 표적, ANDEMBRY)은 KLKB1이 아닌 경쟁 접근이며 월 1회 투여로 발작률 -89.2퍼센트(VANGUARD)를 보였다. KLKB1 신규 약물은 이를 포함한 비교로 평가될 것이다. 시험 간 직접 비교가 아니다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S5",
+          "S42"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "lonvoguran ziclumeran FDA 결정(PDUFA 2027-03-10, 회사 발표)",
+        "why_it_matters": "승인되면 첫 in vivo CRISPR 치료이자 일회성 HAE 치료로, 만성 예방 약물(항체, 경구, 안티센스) 시장의 투여 부담 기준이 바뀐다. 거절이나 지연은 KLKB1 편집 모달리티의 장기 안전성 우려를 키운다",
+        "expected_date": "2027-03-10(회사 발표, 우선심사)",
+        "source_ids": [
+          "S63",
+          "S8"
+        ]
+      },
+      {
+        "event": "navenibart 3상 결과 공개",
+        "why_it_matters": "3개월과 6개월 간격 투여가 위약 대비 발작을 줄이는지가 항체 모달리티의 투여 간격 경쟁력을 정한다. 인수한 BioCryst의 가치 근거다",
+        "expected_date": "주 평가 완료 2026-12 예정(등록상). 공개 시점 미확인",
+        "source_ids": [
+          "S46",
+          "S59"
+        ]
+      },
+      {
+        "event": "ADX-324 3상 STOP-HAE 결과 공개",
+        "why_it_matters": "siRNA가 안티센스(donidalorsen)보다 긴 간격과 큰 억제를 보이는지에 따라 간 표적 올리고뉴클레오티드 경쟁 구도가 바뀐다",
+        "expected_date": "주 평가 완료 2027-11-30 예정",
+        "source_ids": [
+          "S48"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "ADARx Pharmaceuticals",
+        "country": "미확인",
+        "stage": "ADX-324 prekallikrein siRNA 3상 STOP-HAE 진행 중, 연장 3상 모집 중",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S48"
+          ]
+        },
+        "source_ids": [
+          "S48",
+          "S50"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-04-29",
+        "licensor": "KalVista Pharmaceuticals 주주(인수 대상)",
+        "licensee": "Chiesi Group",
+        "asset": "KalVista 회사 전체(sebetralstat/EKTERLY 포함)",
+        "upfront": "주당 27.00달러 현금(30일 거래량 가중 평균가 대비 36퍼센트 프리미엄)",
+        "milestones": "해당 없음(인수, 공개매수 후 2단계 합병)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S57",
+          "S58"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "약 19억 달러(지분가치)",
+        "date_precision": "day",
+        "note": "회사 전체 인수이며 KLKB1 타깃 단독의 가치가 아니다. 이 금액을 타깃 가치로 쓰지 않는다. 1차 출처(SEC 8-K 첨부 EX-99.1)로 가격과 지분가치, 전사 인수임을 확인했다. 종결은 BusinessWire 보도 제목('Chiesi Group Completes Acquisition of KalVista Pharmaceuticals', 주소 날짜 2026-06-10)으로 확인했으나 본문은 열람하지 못했다. 후보 파일의 '약 19억 달러'는 원문과 일치했다."
+      },
+      {
+        "date": "2025-10-14",
+        "licensor": "Astria Therapeutics 주주(인수 대상)",
+        "licensee": "BioCryst Pharmaceuticals",
+        "asset": "Astria 회사 전체(navenibart 포함)",
+        "upfront": "현금과 BioCryst 주식 약 3,730만 주 신주 발행, 현금 일부는 Blackstone 관리 펀드 차입(약 3.97억 달러, 비용 차감)",
+        "milestones": "해당 없음(인수)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S59"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "약 7억 달러(Astria 현금 차감 후 실질 거래가)",
+        "date_precision": "day",
+        "note": "회사 전체 인수이며 navenibart 단독 가치가 아니다. 종결 2026-01-23(회사 IR 페이지). 주당 가격은 해당 페이지에서 확인하지 못했다. 발표일 2025-10-14는 같은 페이지의 기술이다."
+      },
+      {
+        "date": "2023-12-18",
+        "licensor": "Ionis Pharmaceuticals",
+        "licensee": "Otsuka Pharmaceutical",
+        "asset": "donidalorsen 유럽 독점 상업화권",
+        "upfront": "6,500만 달러",
+        "milestones": "규제와 매출 목표에 연동된 마일스톤(금액 비공개)",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S60"
+        ],
+        "deal_type": "license",
+        "value_total": "미확인",
+        "date_precision": "day",
+        "note": "선급금은 공개, 마일스톤 총액은 비공개. 로열티는 연 순매출 기준 20에서 30퍼센트 구간. 후보 파일의 거래 창(2025-01 이후) 밖이나 KLKB1 직접 라이선스라 수록했다. 미국은 Ionis가 직접 출시."
+      }
+    ],
+    "patents": [
+      {
+        "number_or_family": "미확인",
+        "holder": "Takeda, BioCryst, KalVista(현 Chiesi), Ionis, Intellia, ADARx 등",
+        "subject": "KLKB1 억제 조성물과 용도, 편집 가이드 RNA와 LNP",
+        "expiry": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S29"
+        ],
+        "note": "특허 조사를 수행하지 못했다. Amass PatentCore 사용 한도 소진(2027-01-22 초기화), Orange Book과 Purple Book 접근 미확인. 보강 필요."
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 소진으로 조회 중단(응답: 2027-01-22 초기화). Firecrawl과 Orange Book, Purple Book, Google Patents는 시도하지 않았거나 접근하지 못함."
+    },
+    "thesis_breakers": [
+      {
+        "text": "lonvoguran ziclumeran의 장기 추적에서 간독성이나 지연 이상반응이 나타나면 일회성 편집 모달리티의 가치와 KLKB1 영구 억제 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S64",
+          "S45"
+        ]
+      },
+      {
+        "text": "navenibart 또는 ADX-324 3상이 위약 대비 효능 기준을 충족하지 못하면 차세대 장기 지속 접근의 가치가 떨어지고 승인 약물(lanadelumab, donidalorsen)이 오래 기준으로 남는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S46",
+          "S48"
+        ]
+      },
+      {
+        "text": "FXIIa 표적 garadacimab처럼 KLKB1을 건드리지 않는 접근이 더 우월한 효능과 투여 편의를 입증하면 KLKB1 직접 억제의 입지가 줄어든다(시험 간 비교는 참고).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S20",
+          "S5"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "lonvoguran ziclumeran PDUFA 목표일",
+        "expected_date": "2027-03-10",
+        "certainty": "estimate",
+        "source_ids": [
+          "S63"
+        ]
+      },
+      {
+        "event": "navenibart 3상(NCT06842823) 주 평가 완료",
+        "expected_date": "2026-12 (등록상 예정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "event": "lonvoguran ziclumeran 미국 출시(승인 시)",
+        "expected_date": "2027 상반기(회사 전망)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      {
+        "event": "ADX-324 3상 STOP-HAE 주 평가 완료",
+        "expected_date": "2027-11-30 (등록상 예정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "event": "sebetralstat 수술 전 단기 예방 4상(NCT07654829) 모집",
+        "expected_date": "주 평가 완료 2027-11-29 예정",
+        "certainty": "estimate",
+        "source_ids": [
+          "S56"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "KLKB1 억제가 필요한 환자군(HAE 1형, 2형)과 그 밖의 적응증(HAE-nC1INH, 비 HAE)의 근거 수준을 구분해 가치를 평가했는가. 비 HAE는 자료 없음이다.",
+      "승인 약물 5건과 3상 3건이 선점한 예방과 급성 발작 영역에서 대상 자산이 어느 지표(투여 간격, 발작 소실 비율, 안전성)로 이기는가. 시험 간 직접 비교 수치로 주장하지 않았는가.",
+      "유전자 편집 모달리티를 평가할 때 일회성과 불가역성에 따른 장기 안전성 자료(HAELO 후속 7.5개월, 장기 추적 2040까지)와 같은 LNP 계열 간독성 전례(nex-z 임상 보류)를 어떻게 반영했는가.",
+      "FXIIa 표적 접근(garadacimab)을 KLKB1 프로그램과 섞어 세지 않았는가. 2025년 FDA 승인 3건 중 KLKB1 표적은 sebetralstat와 donidalorsen 2건이다.",
+      "인수 금액(Chiesi 약 19억 달러, BioCryst 약 7억 달러)은 회사 전체 가치이며 KLKB1 타깃 가치가 아님을 구분했는가.",
+      "과민반응(ecallantide 박스 경고, donidalorsen 경고와 금기) 같은 모달리티별 안전성 신호를 라벨 수준에서 확인했는가.",
+      "미국 외 승인과 가격, 상환 환경이 가치에 반영되었는가(본 문서는 미국 FDA만 확인)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "KLKB1은 임상적으로 검증된 표적인가.",
+        "answer_logic": {
+          "text": "그렇다. HAE 1형과 2형에서 예방(lanadelumab 87퍼센트, donidalorsen 81퍼센트, berotralstat 44퍼센트 감소)과 급성 발작(sebetralstat 76퍼센트 대 49퍼센트)이 무작위 3상에서 1차 평가변수를 충족했고 FDA 승인 5건이 있다. 다른 임상의 수치는 직접 비교가 아니다. 유전자 편집(HAELO -87퍼센트)도 같은 가설을 재현했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S19",
+            "S17",
+            "S18",
+            "S8"
+          ]
+        },
+        "source_ids": [
+          "S16",
+          "S19",
+          "S17",
+          "S18",
+          "S8"
+        ]
+      },
+      {
+        "question": "2025년 FDA 승인 3건은 모두 KLKB1 표적인가.",
+        "answer_logic": {
+          "text": "아니다. garadacimab(2025-06-16)은 FXIIa 표적 항체이고, sebetralstat(2025-07-03)은 KLKB1 효소 억제 경구 약물, donidalorsen(2025-08-21)은 prekallikrein mRNA 표적 안티센스다. KLKB1 직접은 2건이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S25",
+            "S26",
+            "S20"
+          ]
+        },
+        "source_ids": [
+          "S27",
+          "S25",
+          "S26"
+        ]
+      },
+      {
+        "question": "Chiesi의 KalVista 인수 약 19억 달러는 KLKB1 가치로 볼 수 있는가.",
+        "answer_logic": {
+          "text": "볼 수 없다. 원문(SEC EX-99.1)은 주당 27.00달러 현금, 지분가치 약 19억 달러의 회사 전체 인수다. KalVista의 가치는 sebetralstat 외 회사 전체에 걸쳐 있고 KLKB1 타깃 단독 가치가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57"
+          ]
+        },
+        "source_ids": [
+          "S57"
+        ]
+      },
+      {
+        "question": "NTLA-2002(lonvoguran ziclumeran) 3상은 어디까지 왔는가.",
+        "answer_logic": {
+          "text": "HAELO(NCT06634420) 3상은 무작위 이중맹검 위약 대조로 80명을 등록해 주 평가를 2026-02-10에 완료했고 월 발작률 0.26 대 2.10(-87퍼센트)으로 충족했다(NEJM). 회사는 2026-09-08 BLA 우선심사 접수와 PDUFA 2027-03-10을 발표했으나 FDA 문서로는 확인하지 못했고, Drugs@FDA에는 아직 등재되지 않았다. CT.gov 상태는 ACTIVE_NOT_RECRUITING이며 결과는 미게시다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S8",
+            "S63"
+          ],
+          "note": "FDA 쪽 확인 한계: BLA 접수와 PDUFA는 회사 발표만 확인."
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome FXIIa activates plasma kallikrein-kinin system (R-HSA-9970672)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "kallikrein의 FXII 활성화, kininogen 절단, bradykinin 방출 반응을 포함한다.",
+        "source_ids": [
+          "S30",
+          "S33",
+          "S34"
+        ]
+      },
+      {
+        "name": "SIGNOR P03952 (KLKB1)",
+        "type": "신호 연결 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "KLKB1 관련 7행(F12, KNG1, HGF, MST1)",
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12 KLKB1",
+        "type": "표적 통합 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "tractability(항체, 소분자, 올리고뉴클레오티드 승인 약물), 마우스 표현형 6건, 안전성 항목 없음",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상 등록",
+        "vendor_or_source": "NIH/NLM",
+        "note": "HAE 관련 NCT 조회. 본 문서 집계의 기준.",
+        "source_ids": [
+          "S43",
+          "S46",
+          "S48"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "30480729",
+        "title": "Effect of Lanadelumab Compared With Placebo on Prevention of HAE Attacks (HELP)",
+        "why": "항체 모달리티의 3상 검증. 위약 대비 발작률 감소 효과 크기 기준",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "pmid": "33098856",
+        "title": "Oral once-daily berotralstat for the prevention of HAE attacks (APeX-2)",
+        "why": "경구 소분자 예방의 3상. 항체 대비 효과 크기가 작은 사례",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "38819658",
+        "title": "Oral Sebetralstat for On-Demand Treatment of HAE Attacks (KONFIDENT)",
+        "why": "경구 급성 발작 치료의 3상. 급성 영역 기준",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "38819395",
+        "title": "Efficacy and Safety of Donidalorsen for HAE (OASIS-HAE)",
+        "why": "prekallikrein 표적 안티센스의 3상 검증",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "38294975",
+        "title": "CRISPR-Cas9 In Vivo Gene Editing of KLKB1 for HAE",
+        "why": "KLKB1 편집의 1상. 혈장 kallikrein 감소와 발작 감소의 용량 반응",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "39445704",
+        "title": "CRISPR-Based Therapy for Hereditary Angioedema",
+        "why": "NTLA-2002 2상 무작위 결과",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "42294842",
+        "title": "Lonvoguran Ziclumeran - In Vivo CRISPR Gene Editing in Hereditary Angioedema",
+        "why": "HAELO 3상 결과(NEJM 2026). KLKB1 편집의 3상 검증",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "36868261",
+        "title": "Efficacy and safety of garadacimab, a factor XIIa inhibitor, for HAE prevention (VANGUARD)",
+        "why": "FXIIa 표적 경쟁 약물 비교용. KLKB1 프로그램 아님",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "32202057",
+        "title": "Severe plasma prekallikrein deficiency: Clinical characteristics, novel KLKB1 mutations, and estimated prevalence",
+        "why": "KLKB1 결핍 인간 자연 실험. 표적 안전성의 인간 근거",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "26565070",
+        "title": "The contact activation and kallikrein/kinin systems: pathophysiologic and physiologic activities",
+        "why": "경로 생물학 개관",
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "HAE 1형과 2형 (C1 억제인자 결핍)",
+      "category": "기타",
+      "description": {
+        "text": "C1 억제인자(SERPING1) 결핍으로 kallikrein-kinin 계통이 과활성되는 유전성 혈관부종. 승인 근거가 모두 이 집단에서 나왔다(HELP, APeX-2, KONFIDENT, OASIS-HAE, HAELO).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S35",
+          "S1",
+          "S8"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "진단 기준 연간 유병률 (1형, 2형, 합산)",
+          "value": "1.70",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "100,000명당",
+          "ci": "95% CI 1.58-1.83",
+          "arm": "합산(1형 1.31, 2형 0.20)",
+          "population": "HAE 1형, 2형 합산 풀링 추정",
+          "note": "체계적 문헌고찰의 풀링 진단 유병률이다. 지역별 편차와 진단 방법 이질성이 크다고 저자가 기술한다.",
+          "variant_ids": [
+            "V1"
+          ],
+          "effect_measure": "rate"
+        }
+      ],
+      "biomarker": "C1 억제인자 결핍(1형 또는 2형) 임상 진단. FDA 라벨 임상시험은 1형 또는 2형 HAE 환자를 등록했다.",
+      "modalities": [
+        "항체",
+        "경구 소분자",
+        "안티센스",
+        "siRNA",
+        "유전자 편집"
+      ],
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4",
+        "S8",
+        "S11"
+      ],
+      "note": "HAE의 원인 유전자는 SERPING1이며 KLKB1은 효과기 효소다. KLKB1 자체의 돌연변이는 HAE 원인으로 기재되어 있지 않다."
+    },
+    {
+      "id": "V2",
+      "name": "정상 C1 억제인자 HAE (HAE-nC1INH)",
+      "category": "기타",
+      "description": {
+        "text": "C1 억제인자가 정상인 HAE. Reactome은 FXII 기능 획득 변이로 인한 HAE 경로를 별도로 기술한다. KLKB1 표적 약물의 이 집단 무작위 자료는 본 조회에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S36",
+          "S11"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "진단 기준 연간 유병률 (HAE-nC1INH)",
+          "value": "0.06",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "100,000명당",
+          "ci": "95% CI 0.01-0.40",
+          "arm": "HAE-nC1INH",
+          "population": "풀링 추정",
+          "variant_ids": [
+            "V2"
+          ],
+          "effect_measure": "rate"
+        }
+      ],
+      "biomarker": "미확인",
+      "modalities": [
+        "미확인"
+      ],
+      "source_ids": [
+        "S36",
+        "S11"
+      ],
+      "note": "자료가 얇아 등급은 자료 없음으로 둔다."
+    },
+    {
+      "id": "V3",
+      "name": "비 HAE 적응증 (당뇨병성 황반부종 등)",
+      "category": "기타",
+      "description": {
+        "text": "Open Targets가 plasma kallikrein 약물(avoralstat, feniralstat)의 적응증으로 당뇨병성 황반부종을 나열한다. 개발 단계와 결과는 본 조회에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S29",
+          "S13"
+        ],
+        "note": "Open Targets 목록 근거이며 임상 결과는 검증하지 않았다."
+      },
+      "biomarker": "미확인",
+      "modalities": [
+        "소분자"
+      ],
+      "source_ids": [
+        "S29",
+        "S13"
+      ],
+      "note": "참고용 범위. 근거 부족으로 등급은 자료 없음."
+    }
+  ]
+}

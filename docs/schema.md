@@ -84,6 +84,39 @@
 
 `axis_grade`와 같되 `grade`에 `"자료 없음"`을 쓸 수 있다.
 
+### 1-6. `by_scope` — 범위별 등급 (v1.1)
+
+`axis_grade`와 `pillar_grade`에 선택 항목 `by_scope[]`를 둔다. 변이, 모달리티, 적응증에 따라 등급이 갈릴 때 쓴다.
+
+```json
+{ "scope_type": "variant|modality|indication", "scope": "설명", "variant_ids": ["V1"],
+  "grade": "상|중|하|자료 없음", "basis": [statement, ...], "representative": true, "note": "" }
+```
+
+- `by_scope`를 쓰면 검증 수준을 제외한 축은 `representative: true`인 항목이 정확히 하나여야 하고, 그 등급이 노드 `grade`와 같아야 한다. 판단이 갈리면 낮은 쪽을 대표로 둔다.
+- 검증 수준 축은 대표 범위 대신 `grade_range {highest:{grade,scope}, lowest:{grade,scope}}`를 쓴다. `by_scope`가 있으면 필수이고, `자료 없음`을 제외한 `by_scope` 등급의 최고와 최저와 일치해야 하며 노드 `grade`는 그 범위 안에 있어야 한다. 다른 축과 기둥에서는 선택 항목이다.
+- `scope_type`이 `variant`이면 `variant_ids`가 필요하다.
+- `basis`는 1~3개이며 서술 객체다.
+
+### 1-7. `variants[]` — 변이 목록 (v1.1, 최상위 필수)
+
+`id`(`V1`, `V2`...), `name`, `category`(변이, 증폭 또는 과발현, 발현 수준 구간, 융합, 결실, 전체(구분 없음), 기타), `description`(statement), 선택 `prevalence`, `biomarker`, `modalities`, 필수 `source_ids`, `note`.
+변이 구분이 없는 타깃은 `전체(구분 없음)` 변이 하나를 둔다. 정의되지 않은 `variant_ids`는 검사 오류, 참조되지 않는 변이는 경고다.
+`variant_ids`는 metric, 질환·적응증 항목, programs, modality_fit, biomarker_criteria, toxicity_items에 붙인다.
+
+### 1-8. v1.1 그 밖의 변경
+
+- `schema_version`은 `"1.1"`.
+- metric: `comparability`에 `single_arm` 추가. 값이 `미확인`이면 `source_ids` 면제. 선택 `numerator`, `denominator`, `effect_measure`, `comparator`, `variant_ids`.
+- 적응증 `stage`: 승인, 승인 철회, 임상, 전임상, 미확인. 선택 `regions`.
+- `fda_label_effective`: 문자열 또는 약물별 날짜 객체.
+- `druggability.safety.toxicity_items[]`: `event, rate, drug, attribution(on_target|payload|linker|off_target|unresolved), basis, variant_ids`.
+- programs: `highest_phase`에 `2/3상` 추가, 선택 `approved_regions`, `variant_ids`.
+- `value_and_return.patents_status {status: 조회함|미조회|접근 불가, note}` 필수.
+- private_developers `listing`(상장, 비상장, 미확인). deals `deal_type`, `value_total`, `date_precision`.
+- edges `evidence_level`에 `수준 없음`, 선택 `interaction_type`, `score`, `direction_conflict`.
+- failures, standard_of_care, exchange_qa, key_papers에 선택 `source_ids`.
+
 ---
 
 ## 2. 최상위 구조

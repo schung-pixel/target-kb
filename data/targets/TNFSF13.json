@@ -1,0 +1,2882 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "TNFSF13",
+    "hgnc_id": "HGNC:11928",
+    "approved_name": "TNF superfamily member 13",
+    "aliases": [
+      "APRIL",
+      "CD256",
+      "TALL-2",
+      "TALL2",
+      "TRDL-1",
+      "ZTNF2",
+      "TNLG7B",
+      "UNQ383/PRO715",
+      "A proliferation-inducing ligand"
+    ],
+    "isoform_focus": "해당 없음. 변이 단위 구분 없이 APRIL 리간드 전체를 다루며 약물은 리간드를 중화한다. 이중 억제제(BAFF 병행)는 TNFSF13B 파일과 교차 참조한다",
+    "isoforms": [
+      {
+        "name": "Open Targets에 등록된 Ensembl 단백질 다수 (정식 서열 UniProt O75888)",
+        "transcript": "O75888",
+        "expression": "미확인. 조직별 발현과 아형별 차이는 이번 조회에서 확인하지 못했다. 사람 APRIL은 골수 유래 세포에서 분비된다고 보고되었다",
+        "basis": {
+          "text": "Open Targets는 TNFSF13에 UniProt Swiss-Prot O75888과 TrEMBL 4건, Ensembl 단백질 다수를 연결한다. 아형별 기능 차이는 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000161955",
+    "uniprot": [
+      "O75888"
+    ],
+    "locus": "17번 염색체 7,558,251-7,561,660 (Ensembl 좌표, 정방향 가닥)",
+    "protein_family": "TNF 리간드 슈퍼패밀리 13번. 분비 단백질(Open Targets 타깃 분류). 수용체 TACI와 BCMA에 결합한다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "VOYXACT": "2026-03-17",
+      "TRUTAKNA": "2026-08-05"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "접근 불가(호스트 차단). 조회하지 못했다",
+      "wikipathways": "접근 불가에 가까움. 검색 API가 TNFSF13 항목을 반환하지 않아 사용하지 않았다"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "APRIL은 변이 단위로 약물과 적응증이 갈리지 않는다. 약물은 리간드를 중화하므로 구분 없이 한 항목으로 서술하고, 약물 구조(APRIL 선택 항체 대 BAFF/APRIL 이중 억제)에 따른 차이는 등급의 by_scope로 적었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      "source_ids": [
+        "S5",
+        "S7"
+      ],
+      "modalities": [
+        "APRIL 선택 단일클론항체",
+        "TACI-Fc 융합단백질(BAFF와 APRIL 이중 억제)",
+        "이중기능 융합단백질(BDCA2 항체 + TACI-CRD2)"
+      ]
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "APRIL 중화는 IgA 신병증에서 단백뇨와 eGFR 기울기까지 무작위 3상으로 검증되어 FDA 승인 약물이 2개 나왔다. 신규 진입 여지는 IgA 신병증 외 항체 매개 질환, 장기 지속형 투여, 병용 또는 이중특이 설계로 좁혀졌다. (제안, 사용자 확정 필요)",
+      "kind": "analysis",
+      "certainty": "unverified"
+    },
+    "key_risks": [
+      {
+        "text": "두 승인 모두 단백뇨 대리지표 기반 가속승인이며 신장 기능 이득의 확증이 조건이다. 확증 3상 결과는 발표되었으나 정식 전환 여부는 미확인이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S23",
+          "S26"
+        ]
+      },
+      {
+        "text": "면역억제로 감염 위험이 있다. sibeprenlimab 라벨은 감염 49% 대 45%, 주사부위 반응 24% 대 23%를 기재하고 생백신을 권하지 않는다. atacicept와 고용량 스테로이드, mycophenolate 병용 루푸스 신염 시험은 IgG 감소와 중증 폐렴으로 6명 등록 후 조기 종료되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S31",
+          "S45"
+        ]
+      },
+      {
+        "text": "승인 2건, 중국 조건부 승인 1건, 3상 약물 2개(zigakibart, povetacicept)로 IgA 신병증 시장이 빠르게 채워지고 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S8",
+          "S49",
+          "S37",
+          "S35"
+        ]
+      },
+      {
+        "text": "미확인. 특허 현황은 Amass PatentCore 한도 소진으로 조회하지 못했다. 물질 특허와 만료일을 확인하지 못해 자유 실시 가능성(FTO)을 판단할 수 없다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "APRIL 선택 억제와 BAFF 병행 억제 중 어느 쪽이 IgA 신병증 이외 적응증에서 필요한지 직접 비교 자료가 없다. 이중 억제 쪽의 BAFF 기여는 TNFSF13B 파일에서 다룬다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "povetacicept(BAFF/APRIL 이중) FDA 결정. IgA 신병증 가속승인 신청, 심사 연장",
+        "expected_date": "2027-02-28 이전",
+        "basis": "원 PDUFA 2026-11-30, 주요 수정 제출로 최대 3개월 연장(2차 보도). 이중 억제제이므로 TNFSF13B 파일과 교차",
+        "certainty": "unverified",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "event": "zigakibart BEYOND 3상 1차 평가 완료",
+        "expected_date": "2027-08-10",
+        "basis": "ClinicalTrials.gov 등록 예정일. 상태 active, not recruiting",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "event": "povetacicept RAINIER 3상 1차 평가 완료",
+        "expected_date": "2028-01-30",
+        "basis": "ClinicalTrials.gov 등록 예정일",
+        "certainty": "estimate",
+        "source_ids": [
+          "S35"
+        ]
+      },
+      {
+        "event": "RC298(RemeGen 차세대 BAFF/APRIL 이중 억제제) 중국 IND 제출",
+        "expected_date": "2027년 상반기",
+        "basis": "Vor Bio 보도자료 기재(회사 전망). 이중 억제제이므로 TNFSF13B 파일과 교차",
+        "certainty": "unverified",
+        "source_ids": [
+          "S47"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "APRIL 선택 항체 sibeprenlimab은 무작위 3상 VISIONARY의 1차 평가변수(9개월 24시간 uPCR 상대 변화)를 충족했다. 중간분석에서 sibeprenlimab 군 -50%, 위약군 +2%, 군간 차이 51%(96.5% CI 43-58), p<0.0001이며 2025-11-25 FDA 가속승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S22",
+              "S32"
+            ]
+          },
+          {
+            "text": "VISIONARY 최종 분석에서 24개월 eGFR 기울기가 sibeprenlimab +0.3, 위약 -4.2 mL/min/1.73m2/년(차이 4.5, 95% CI 3.6-5.4, p<0.001)이었고, 복합 신장 종결점은 1명(0.4%) 대 28명(11.2%)이었다(위험비 0.029).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23",
+              "S32"
+            ]
+          },
+          {
+            "text": "BAFF와 APRIL을 함께 막는 약물도 무작위 3상 중간분석에서 단백뇨를 줄였다(atacicept 45.7% 대 6.8% 감소, povetacicept 52.0% 대 4.3%, telitacicept 58.9% 대 8.8%). atacicept는 2026-07-07 FDA 가속승인을 받았고 telitacicept는 중국 조건부 승인을 받았다. 다만 이 약물들의 효과에서 BAFF 차단과 APRIL 차단의 기여는 분리되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S8",
+              "S27",
+              "S28",
+              "S49"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "FDA 승인 2건은 모두 단백뇨 감소를 대리 평가변수로 한 가속승인이며 신장 기능 장기 이득의 확증이 조건이다. VISIONARY와 ORIGIN 3 최종 eGFR 결과가 발표되었으나 정식 승인 전환 여부는 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S7",
+              "S23",
+              "S26"
+            ]
+          },
+          {
+            "text": "IgA 신병증 밖의 적응증에서 APRIL을 선택적으로 막은 무작위 자료는 확인하지 못했다. 이중 억제제의 다른 적응증 자료(예: telitacicept 중증근무력증과 루푸스)는 BAFF 기여를 분리할 수 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S46"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "IgA 신병증 기준이다. 인간 유전학 기둥을 상향 보정에 쓰지 않았다(기둥 자체를 중으로 제안). 승인은 미국 FDA 2건(가속승인)과 중국 NMPA 조건부 1건이다. 이중 억제제 3상은 BAFF 기여를 분리하지 못하므로 APRIL 선택 항체의 3상(sibeprenlimab)을 대표 근거로 삼았다. 판단이 갈릴 수 있는 지점은 승인이 가속승인이라는 점이며 최종 eGFR 자료가 있어 상으로 제안한다. IgA 신병증 외 적응증을 범위로 넣으면 하가 되므로 해당 범위는 by_scope에 넣지 않고 한 줄 판단과 상위 모델 검토 항목에 남긴다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "APRIL 선택 단일클론항체(sibeprenlimab 등)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "sibeprenlimab VISIONARY 3상에서 uPCR과 eGFR 기울기 모두 위약 대비 개선, FDA 가속승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S22",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "대표 범위. 독립된 두 번째 APRIL 선택 항체의 3상 결과(zigakibart BEYOND)는 아직 없다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BAFF/APRIL 이중 억제 TACI-Fc(atacicept, povetacicept, telitacicept)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "atacicept ORIGIN 3, povetacicept RAINIER, telitacicept TELIGAN 3상 중간분석에서 단백뇨 감소.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S25",
+                  "S27",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "APRIL 단독 귀속이 불가능하다. 등급은 같으나 타깃 가설(APRIL)의 직접 검증은 선택 항체 범위가 맡는다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "APRIL 선택 단일클론항체(sibeprenlimab 등)"
+          },
+          "lowest": {
+            "grade": "상",
+            "scope": "APRIL 선택 단일클론항체(sibeprenlimab 등)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "APRIL 선택 항체 범위는 FDA 승인 1건(sibeprenlimab)과 3상 1개(zigakibart BEYOND, 2027-08 1차 평가 완료 예정)이며, 2상 이하 약물은 MIL116, CLYM116 등이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S37",
+              "S39",
+              "S40"
+            ]
+          },
+          {
+            "text": "BAFF/APRIL 이중 억제 범위는 FDA 승인 atacicept(2026-07-07), 중국 조건부 승인 telitacicept(2026-06-08 발표), 3상 povetacicept(BLA 심사 중, RAINIER)로 가장 치열하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S49",
+              "S35",
+              "S51"
+            ]
+          },
+          {
+            "text": "대형 제약사 보유: Otsuka(sibeprenlimab), Novartis(zigakibart), Vertex(povetacicept). 연구자 주도 임상은 집계에서 제외했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32",
+              "S37",
+              "S35"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "이중 억제 약물을 같은 타깃 경쟁으로 합산하면 승인 약물 1개 이상과 3상 경쟁 2개 이상이라는 상 기준을 충족한다. 모달리티별로 나누어 낮은 쪽(중)을 대표로 제안했으며 합산 기준이 맞는지는 사용자 확인이 필요하다.",
+            "kind": "analysis",
+            "certainty": "estimate"
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-24. 쿼리는 ClinicalTrials.gov의 IgA 신병증 조건과 각 약물명 검색. IgA 신병증 외 개발(루푸스, 중증근무력증, 막성 신병증 등)은 집계하지 않았다. 대표 범위는 판단이 갈릴 때 낮은 쪽 규칙을 적용했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "APRIL 선택 단일클론항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1건(sibeprenlimab), 3상 1개(zigakibart), 1상에서 2상 약물 다수.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S37",
+                  "S39",
+                  "S40"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "승인 1건이나 3상 경쟁은 1개라 상 기준 미달."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BAFF/APRIL 이중 억제 융합단백질",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FDA 승인 atacicept, 중국 조건부 승인 telitacicept, 3상 povetacicept.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S49",
+                  "S35"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "모달리티 합산 시 상 기준 충족."
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "APRIL 중화는 면역글로불린 감소를 통한 면역억제를 수반한다. sibeprenlimab 라벨의 경고는 감염 위험과 생백신 회피이며, VISIONARY에서 감염 49% 대 45%, 중대 감염 1.9% 대 4.0%, 사망 없음이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S23"
+            ]
+          },
+          {
+            "text": "atacicept 라벨은 감염 32% 대 28%, 국소 투여 반응 30% 대 5%를 기재한다(ORIGIN 3). 대부분 경증에서 중등도이고 투여 중단 없이 회복되었다고 기재한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S25"
+            ]
+          },
+          {
+            "text": "정상 APRIL 결손 마우스는 면역계 발달이 정상이다. 사람의 완전 APRIL 결핍 1례는 성인 CVID 양상의 저감마글로불린혈증과 순환 형질세포 감소를 보였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S13"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "atacicept를 고용량 스테로이드와 mycophenolate에 병용한 루푸스 신염 2/3상은 6명 등록 후 IgG 감소와 중증 감염(폐렴 2명)으로 종료되었다. 병용 환경 의존이 있으나 이중 억제 계열의 감염 신호로 해석할 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S45"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "승인 약물 기준으로 예측 가능한 면역억제 독성이 있으나 관리 가능해 중으로 제안했다. 독성에 따른 치료 중단률 10% 미만 여부는 라벨과 논문 초록에서 확인하지 못해 낮은 쪽(중)으로 둔다. 장기(2년 이상) 면역글로불린 저하와 백신 반응은 미확인이다."
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "IgA 신병증에서 선도 약물은 이미 단백뇨 50% 안팎 감소와 eGFR 기울기 안정화를 보였고, sibeprenlimab은 4주마다 피하주사를 자가 투여할 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S23"
+            ]
+          },
+          {
+            "text": "IgA 신병증 단일 질환의 효능, 투여 편의성 공백은 작다. 남는 공백은 병용(zigakibart + atrasentan 3b상), 소아, 장기 지속형 항체(KG013), 이중기능 융합단백질(DNTH212) 등으로 이미 일부가 개발 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S37",
+              "S50",
+              "S48"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "IgA 신병증 외 항체 매개 질환(막성 신병증, 미세변화병, FSGS 등)에서 APRIL 선택 억제의 근거는 아직 없다. 이 범위는 비어 있으나 atacicept PIONEER와 povetacicept RUBY-3이 이중 억제로 먼저 들어갔다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S43",
+              "S42"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 IgA 신병증으로 두었고 판단이 갈리면 낮은 쪽 규칙을 적용했다. 결정적 근거는 선도 약물의 효능과 투여 편의성이지만 장기 안전성과 신장 종결점 자료는 아직 짧다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "IgA 신병증",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선도 약물이 단백뇨, eGFR, 투여 편의성을 대체로 충족.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "대표 범위."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "IgA 신병증 외 항체 매개 질환",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "APRIL 선택 억제 근거가 없어 공백은 명확하나 이중 억제제가 먼저 진입.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S43",
+                  "S42"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "장기 지속형 항체 또는 이중기능(BDCA2 병행) 설계",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "KG013(반감기 연장 항 APRIL 항체)과 DNTH212는 1상 이전 또는 1상 단계로 차별 근거가 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S50",
+                  "S48"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "TNFSF13(APRIL)은 TNF 리간드 슈퍼패밀리의 분비 단백질이다. Open Targets는 타깃 분류를 분비 단백질로, 17번 염색체 7,558,251-7,561,660에 위치하는 단백질 코딩 유전자로 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "text": "APRIL은 수용체 TACI(TNFRSF13B)와 BCMA에 결합해 신호를 낸다. sibeprenlimab 라벨은 APRIL에 KD 0.95 pM로 결합해 BCMA와 TACI를 통한 신호를 막는다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "atacicept는 TACI-Fc 융합단백질로 BAFF와 APRIL에 각각 KD 106 pM, 33 pM로 결합한다. BAFF(TNFSF13B)와 APRIL은 같은 수용체 일부를 공유하며 BAFF 쪽 서술은 TNFSF13B 파일에서 다룬다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7"
+        ],
+        "note": "교차 참조: TNFSF13B"
+      },
+      {
+        "text": "APRIL은 1998년 종양 세포 성장을 자극하는 새 TNF 계열 리간드로 처음 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "text": "종양 세포주에서 APRIL이 TACI와 syndecan-1과 상호작용해 골수종 세포의 생존 순환을 이룬다고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "APRIL은 골수 유래 세포에서 분비되어 기억 B 세포의 형질세포 분화를 유도한다. 사람의 완전 APRIL 결핍 환자는 저감마글로불린혈증과 순환 형질세포 감소를 보여 평생에 걸친 형질세포 유지와 면역글로불린 생산에 APRIL이 필요함을 시사한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "text": "APRIL 결손 마우스는 면역계 발달이 정상이라고 보고되었다. 사람 결핍 환자의 표현형과 차이가 있어 마우스 자료만으로 사람 독성을 예측하기 어렵다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S13"
+        ]
+      },
+      {
+        "text": "BAFF/APRIL 계는 B 세포 생물학을 넘어 여러 면역 기능에 관여한다고 정리되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "IgA 신병증에서는 갈락토오스 결핍 IgA1(Gd-IgA1)이 늘고 이에 대한 자가항체가 면역복합체를 만들어 메산지움에 침착한다(다중 타격 가설). 혈중 BAFF와 APRIL 수치 상승이 중증도와 상관한다고 정리되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "sibeprenlimab 라벨은 APRIL 억제가 혈청 Gd-IgA1을 낮추며 이것이 IgA 신병증 병인과 연관된다고 기재한다. atacicept 라벨도 같은 기전을 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "text": "생체 이식 후 IgA 신병증 재발 환자군에서 이식 전 혈청 TNFSF13 수치가 높을수록 생체 관련 공여 이식에서 재발과 연관되었다(69명 중 11명 재발).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "IgA 신병증 (감수성 유전자 좌위로서의 TNFSF13)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "중국 한족 GWAS에서 17p13(rs3803800, P=9.40e-11, OR 1.21; rs4227, P=4.31e-10, OR 1.23)이 IgA 신병증과 연관되어 TNFSF13이 감수성 유전자로 제안되었다. 인과 변이와 방향은 확정되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S1"
+          ],
+          "note": "Open Targets는 IgA 사구체신염에 대해 유전적 연관 점수 0.71을 반환한다. 점수는 임상 성공확률이 아니다."
+        }
+      },
+      {
+        "name": "APRIL 결핍에 의한 항체 결핍(CVID 양상)",
+        "evidence_level": "하",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "TNFSF13 동형접합 프레임시프트 변이를 보인 성인 CVID 환자 1례가 보고되었다. 단일 환자라 재현은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "치료 대상이 아니라 기능 상실 표현형이므로 therapeutic_indications에는 넣지 않았다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "원발 IgA 신병증, 신기능 악화 위험이 있는 성인",
+        "stage": "승인",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)",
+          "중국(NMPA 조건부)"
+        ],
+        "basis": {
+          "text": "sibeprenlimab(VOYXACT, 2025-11-25)과 atacicept(TRUTAKNA, 2026-07-07)가 FDA 가속승인을 받았다. 두 승인 모두 단백뇨 감소를 근거로 한다. telitacicept는 2026-06-08 중국 NMPA 조건부 승인이 발표되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S49"
+          ],
+          "note": "atacicept와 telitacicept는 이중 억제제이며 TNFSF13B 파일과 교차 참조한다. NMPA 승인일 자체는 확인하지 못했다."
+        }
+      },
+      {
+        "name": "항체 매개 사구체 질환(막성 신병증, 미세변화병, FSGS, 루푸스 신염, ANCA 혈관염)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "atacicept 2상 PIONEER와 povetacicept 1/2상 RUBY-3이 IgA 신병증 외 사구체 질환을 평가 중이다. 모두 이중 억제제다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S42"
+          ]
+        }
+      },
+      {
+        "name": "전신 자가면역 질환(루푸스, 류마티스 관절염, 중증근무력증)",
+        "stage": "승인",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국(telitacicept)"
+        ],
+        "basis": {
+          "text": "Vor Bio 보도자료는 telitacicept가 중국에서 중증근무력증, 전신 홍반 루푸스, 류마티스 관절염에 승인되었다고 기재한다. 미국과 유럽 중증근무력증 글로벌 3상이 진행 중이라고 한다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46"
+          ],
+          "note": "이중 억제제의 승인이며 APRIL 단독 기여는 분리되지 않는다. TNFSF13B 파일 참조. 2025-06-25 시점 회사 기재다."
+        }
+      },
+      {
+        "name": "다발골수종",
+        "stage": "전임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "APRIL과 TACI, syndecan-1이 골수종 세포 생존 순환을 이룬다는 세포 수준 보고가 있다. Open Targets는 zigakibart의 다발골수종 임상 후보 항목을 기재하나 단계와 근거는 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S1"
+          ]
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "리간드 중화로 BCMA와 TACI 신호를 막아 형질세포의 IgA 생산과 Gd-IgA1, 자가항체, 면역복합체 형성을 낮춘다. 방식은 선택 항체(sibeprenlimab, zigakibart)와 TACI-Fc 디코이(atacicept, povetacicept, telitacicept)로 나뉜다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S30"
+        ]
+      },
+      {
+        "text": "이중기능 융합단백질 DNTH212는 BDCA2 항체에 TACI-CRD2 도메인을 융합했고 중국 개발명은 LBL-047이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S48"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Reactome가 제공하는 IntAct 기반 상호작용체에서 O75888의 상호작용 상대는 TNFRSF13B(TACI, 점수 0.609, 근거 2건)와 YIF1B 등이다. BCMA와의 결합은 sibeprenlimab 라벨의 기전 서술로 확인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S5"
+          ],
+          "note": "상호작용체는 몇 건만 확인했다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome는 UniProt O75888을 'TNFs bind their physiological receptors'(R-HSA-5669034)와 'HuR (ELAVL1) binds and stabilizes mRNA'(R-HSA-450520)에 매핑한다. 앞의 것이 리간드 수용체 결합 경로다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "SIGNOR와 WikiPathways는 접근 불가로 조회하지 못했다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "자료 없음. Open Targets 릴리스 26.12는 TNFSF13 마우스 표현형 건수를 0으로 반환한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "논문에서는 APRIL 결손 마우스의 면역계 발달이 정상이라고 보고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "미확인. 분비 리간드이며 DepMap 의존성은 조회하지 않았다. 종양 세포 의존성은 해당 가능성이 낮다고 추정한다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "APRIL 선택 항체는 유리 APRIL, IgA, IgM을 낮추고 Gd-IgA1을 낮춘다. zigakibart 1/2상에서 IgA, IgM, Gd-IgA1이 신속하고 지속적으로 감소했고 IgG는 소폭 감소했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ]
+        },
+        {
+          "text": "TACI-Fc 이중 억제제는 BAFF와 APRIL을 함께 막는다. povetacicept 3상 중간분석에서 Gd-IgA1이 77.4% 감소(위약 +9.1%)했고 혈뇨 소실은 85% 대 23%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "TACI와 BCMA 신호, 형질세포 IgA 분비, Gd-IgA1과 자가항체 생성, 메산지움 면역복합체 침착, 단백뇨와 eGFR 하락의 순서로 정리했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S15"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈청 Gd-IgA1, IgA, IgM, 유리 APRIL, 24시간 uPCR, 혈뇨가 임상에서 쓰였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S27",
+            "S22"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "APRIL을 막아도 BAFF 신호가 남아 B 세포 생존을 유지할 수 있다. BAFF 병행 억제가 더 나은지는 IgA 신병증에서 직접 비교 자료가 없다. 병행 억제의 서술은 TNFSF13B 파일에서 다룬다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S27"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 점막 면역 자극과 골수 유래 세포가 APRIL과 BAFF를 분비한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S13"
+          ]
+        },
+        {
+          "text": "2단계. APRIL이 B 세포와 형질세포의 TACI, BCMA에 결합해 IgA1 생산과 생존을 유지하고 Gd-IgA1과 자가항체 생성이 늘어난다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S15"
+          ]
+        },
+        {
+          "text": "3단계. Gd-IgA1 면역복합체가 메산지움에 침착해 신장 손상과 단백뇨, eGFR 하락으로 이어진다. 중화 항체와 TACI-Fc는 1단계와 2단계 사이를 막는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S23"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome(UniProt O75888 매핑 경로 2건과 상호작용체)만 사용했다. SIGNOR는 호스트 차단으로, WikiPathways는 검색 결과가 비어 있어 사용하지 못했다. 간선 근거 수준은 작성자가 정했으며 BCMA 간선은 Reactome가 아니라 FDA 라벨 서술이다.",
+        "edges": [
+          {
+            "source": "TNFSF13",
+            "target": "TNFRSF13B",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "IntAct 기반 상호작용체 점수 0.609, 근거 2건. 경로는 R-HSA-5669034",
+            "interaction_type": "ligand-receptor",
+            "score": 0.609,
+            "db_id": "R-HSA-5669034"
+          },
+          {
+            "source": "TNFSF13",
+            "target": "TNFRSF17",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome 상호작용체에서 확인하지 못했다. sibeprenlimab 라벨이 BCMA 신호 차단을 기재하므로 결합으로 적었다",
+            "db_id": "R-HSA-5669034"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 상태와 IgA 신병증 상태를 나란히 비교하는 그림. 정상에서는 APRIL이 TACI와 BCMA를 통해 형질세포의 IgA 생산을 유지하고, 병적 상태에서는 Gd-IgA1과 자가항체가 늘어 메산지움에 면역복합체가 쌓인다. 선택 항체와 TACI-Fc의 차단 지점을 함께 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "중국 한족 GWAS(사례 1,434명, 대조 4,270명에 추적 사례 2,703명, 대조 3,464명)에서 17p13의 rs3803800(P=9.40e-11)과 rs4227(P=4.31e-10)이 IgA 신병증과 연관되어 TNFSF13이 후보 유전자로 제안되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        },
+        {
+          "text": "소규모 한족 사례대조 연구(347명 대 310명)에서도 TNFSF13 rs3803800과 IgA 신병증 연관이 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        },
+        {
+          "text": "유럽과 동아시아 대규모 GWAS(사례 10,146명, 대조 28,751명)는 30개 좌위를 정의하고 새 좌위에 TACI(TNFRSF13B)를 포함해 사이토카인 리간드와 수용체 쌍 경로를 약물 표적으로 우선시했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "GWAS 신호의 인과 변이, 발현 방향(공동국재화나 멘델 무작위화)은 확인하지 못했다. Open Targets의 TNFSF13 유전적 연관 점수 0.71은 유전자 수준 요약이며 방향성 근거가 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "사람 완전 APRIL 결핍은 1례로 보고되어 저감마글로불린혈증을 보였다. 기능 상실 방향이 항체 감소와 일치하나 IgA 신병증 위험 방향과의 연결은 직접 보이지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "적응증 지지(GWAS 위치)이며 유전자와 질환의 인과는 확정되지 않았다. 게놈 수준 유의 연관이라 중이다. 상 후보로 볼 근거(방향성)는 확인하지 못해 낮은 쪽을 택했다. Kiryluk 2014 논문 초록은 TNFSF13을 새 좌위로 명시하지 않아 인용하지 않았다."
+    },
+    "preclinical": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "APRIL 결손 마우스는 면역계 발달이 정상으로 보고되었다. 유전적 제거 자료가 있으나 IgA 신병증 표현형이 아니라 발달 표현형이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        },
+        {
+          "text": "사람 APRIL 결핍 환자의 형질세포 분화 결함은 체외에서 재조합 APRIL 보충으로 회복되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "미확인. IgA 신병증 동물모델(ddY, 점막 면역 모델 등)에서 APRIL 억제 약리 자료의 PMID를 확인하지 못했다. 확인되면 중에서 상으로 올라갈 수 있다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "검증된 자료는 마우스 결손과 체외 형질세포 분화뿐이다. 질환 모델에서 유전적 제거와 약리 억제가 모두 확인된 근거가 없어 낮은 쪽(하)을 제안한다. 근거 부재가 아니라 이번 조회의 공백일 가능성이 높다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "sibeprenlimab 2상 ENVISION에서 12개월 uPCR 감소가 2, 4, 8 mg/kg에서 각각 47.2%, 58.8%, 62.0%, 위약 20.0%였다. 3상 VISIONARY가 이를 재현했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S33",
+            "S22"
+          ]
+        },
+        {
+          "text": "독립된 이중 억제제 3상 3건(ORIGIN 3, RAINIER, TELIGAN)이 단백뇨를 줄였고 ORIGIN 3 최종 분석에서 52주 eGFR 변화 차이 5.58, 복합 신장 진행 5.1% 대 17.8%(위험비 0.24)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S27",
+            "S28",
+            "S26"
+          ]
+        },
+        {
+          "text": "이중 억제제 2상에서도 단백뇨가 줄었다. atacicept 2b상 36주 uPCR이 병합군 34% 감소, 위약 2% 증가였고 telitacicept 2상에서 240 mg이 단백뇨를 평균 49% 줄였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S29"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "3상 대부분이 중간분석 기준 9개월 이내 단백뇨 평가변수다. 신부전 진행이나 투석 같은 임상 종결점은 아직 짧은 추적이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S23",
+            "S26"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "IgA 신병증 기준이다. 3상 1차 평가변수 충족과 FDA 승인이 있다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "IgA 신병증",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 FDA 가속승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S22",
+                "S25",
+                "S6",
+                "S8"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "IgA 신병증 외 질환(APRIL 선택 억제)",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "APRIL 선택 억제의 무작위 자료를 확인하지 못했다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S43",
+                "S42"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "이 범위의 등급은 대표가 아니다. 대표는 IgA 신병증으로 두되 상위 모델에서 확인이 필요하다."
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스와 사람의 APRIL 결핍 표현형이 다르다. 마우스 결손은 면역 발달이 정상인 반면 사람 1례는 저감마글로불린혈증을 보였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S13"
+        ]
+      },
+      {
+        "text": "미확인. IgA 신병증 동물모델의 한계는 해당 모델 논문을 확인하지 못해 서술하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "미확인. 항체 종간 교차반응성(원숭이 독성 시험 종)은 라벨의 비임상 독성 절을 읽지 않아 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈청 Gd-IgA1, IgA, IgM, 유리 APRIL이 약력학 마커로 보고되었다. zigakibart는 IgA, IgM, Gd-IgA1을 지속적으로 낮췄다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "text": "povetacicept 3상에서 Gd-IgA1 77.4% 감소와 혈뇨 소실 85%(위약 23%)가 2차 평가변수였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "IgA 신병증 외 질환에서는 단일 APRIL 억제의 임상 근거가 없고 BAFF 병행 억제가 먼저 개발되었다. 같은 TACI-Fc 계열 atacicept는 루푸스 신염 병용 시험에서 안전성 문제로 종료되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S45"
+        ]
+      },
+      {
+        "text": "중국 한족 GWAS 신호가 유럽과 동아시아 대규모 GWAS(2014, 2023) 초록에서 TNFSF13으로 명시되지 않아 인종과 코호트 간 재현은 불확실하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S11",
+          "S12"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "미확인. APRIL 선택 억제와 BAFF 병행 억제 중 IgA 신병증의 신장 종결점 이득이 더 큰 쪽은 직접 비교가 없다. 확인은 BEYOND와 RAINIER 이후다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "TNFSF13 GWAS 좌위의 인과 변이와 발현 방향은 확인하지 못했다. TNFSF13 SNP와 말기 신부전 진행의 연관을 다룬 2026년 후향 사례대조 연구(312명 코호트)가 있으나 결과 수치는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "text": "미확인. 장기(2년 이상) 면역글로불린 저하, 백신 반응, 임신에서의 안전성은 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "APRIL 선택 단일클론항체(sibeprenlimab, zigakibart, MIL116, CLYM116, KG013)",
+        "binding_site": "APRIL 리간드 중화. BCMA와 TACI 결합을 차단(sibeprenlimab KD 0.95 pM)",
+        "resistance": "내성 기전 보고 없음. 미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "검증이 끝난 모달리티다. sibeprenlimab은 4주마다 400 mg 피하주사로 자가 투여가 가능하다. 4주 투여 간격은 라벨 기재다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S23"
+          ]
+        }
+      },
+      {
+        "modality": "TACI-Fc 융합단백질, BAFF와 APRIL 이중 억제(atacicept, povetacicept, telitacicept)",
+        "binding_site": "BAFF와 APRIL 양쪽 리간드 포획(atacicept KD 106 pM와 33 pM). povetacicept는 변이 TACI-Fc",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "승인 약물 2건(FDA, NMPA 조건부)이 있다. atacicept는 주 1회 150 mg, povetacicept는 4주 80 mg, telitacicept는 주 1회 240 mg 피하 투여로 평가되었다. 투여 간격은 약물마다 다르다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S27",
+            "S28"
+          ],
+          "note": "교차 참조: TNFSF13B"
+        }
+      },
+      {
+        "modality": "이중기능 융합단백질(DNTH212, 항 BDCA2 항체 + TACI-CRD2)",
+        "binding_site": "BDCA2와 BAFF/APRIL 동시 차단",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "회사는 1상 준비 단계로 FDA IND 승인이 2025-09에 났다고 밝혔다. 효능 자료는 없다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48"
+          ]
+        }
+      },
+      {
+        "modality": "저분자 또는 올리고뉴클레오티드",
+        "binding_site": "해당 자료 없음",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "Open Targets 가능성 지표는 저분자에서 결합체와 포켓 근거가 없고 항체와 올리고뉴클레오티드 가능성은 진전된 임상 단계로 표시한다. 분비 단백질이라 항체와 융합단백질이 주류다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "미확인. 정상 조직별 APRIL 발현은 이번 조회에서 확인하지 못했다. 사람 APRIL은 골수 유래 세포에서 분비된다는 보고만 확인했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "sibeprenlimab 라벨의 경고는 면역억제와 감염 위험, 면역화 위험(생백신 투여 전 30일과 투여 중 비권장)이다. 가장 흔한 이상반응은 상기도 감염과 주사부위 홍반이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "atacicept 라벨도 감염 지연 투여와 감염 모니터링을 요구하고 가장 흔한 이상반응은 상기도 감염, 주사부위 반응이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "BAFF/APRIL 이중 억제 계열에서 고용량 스테로이드와 mycophenolate 병용 환경의 루푸스 신염 시험이 IgG 감소와 중증 폐렴으로 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S45"
+          ]
+        },
+        {
+          "text": "3상 중간분석에서 povetacicept의 이상반응 75%(위약 78%), 중대 이상반응 3%(위약 4%), telitacicept는 이상반응 89.3% 대 78.6%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S28"
+          ],
+          "note": "서로 다른 시험의 수치이므로 직접 비교하지 않는다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 산출 가능한 치료역 자료를 확인하지 못했다. sibeprenlimab 2상에서 2, 4, 8 mg/kg 모두 단백뇨가 감소했으나 용량 반응은 단조롭지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "용량 반응은 ENVISION 초록 수치에서 도출."
+      },
+      "toxicity_items": [
+        {
+          "event": "감염(전체)",
+          "rate": "49% 대 45%(sibeprenlimab 대 위약)",
+          "drug": "sibeprenlimab",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "VISIONARY 라벨 안전성 집계. 상기도 감염 15% 대 14%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        },
+        {
+          "event": "주사부위 반응",
+          "rate": "24% 대 23%(sibeprenlimab 대 위약)",
+          "drug": "sibeprenlimab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "주사부위 홍반 13% 대 12%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        },
+        {
+          "event": "국소 투여 반응",
+          "rate": "30% 대 5%(atacicept 대 위약)",
+          "drug": "atacicept",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "ORIGIN 3 라벨. 주사부위 반응 19% 대 2%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          }
+        },
+        {
+          "event": "IgG 감소와 중증 폐렴(루푸스 신염 병용 시험)",
+          "rate": "atacicept군 4명 중 IgG 기준 미만 3명, 중증 폐렴 2명",
+          "drug": "atacicept",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "고용량 스테로이드와 mycophenolate 병용 환경.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "IgA 신병증 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "1차 출처를 확인하지 못했다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "sibeprenlimab VISIONARY",
+          "criterion": "생검 확진 IgA 신병증, eGFR 30 이상, uPCR-24h 0.75 g/g 이상 또는 단백뇨 1.0 g/일 이상, 최대 내약 ACEi 또는 ARB 안정 용량",
+          "assay": "24시간 소변 단백질 크레아티닌비와 신장 생검",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "적격 기준이며 APRIL 수치 선별은 없다."
+        },
+        {
+          "program": "atacicept ORIGIN 3",
+          "criterion": "생검 확진 IgA 신병증, eGFR 30 이상, UPCR 1 g/g 이상 또는 단백뇨 1.0 g/일 이상, 최대 내약 RAS 억제제 안정 용량",
+          "assay": "24시간 소변 단백질 크레아티닌비",
+          "source_ids": [
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "프로그램마다 단백뇨 기준이 다르다(0.75 g/g 대 1 g/g)."
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "바이오마커 선별 동반진단은 없다. 신장 생검 확진과 단백뇨 기준이 적격 조건이다. Gd-IgA1 수치 선별 여부는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S7"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "지역별 IgA 신병증 환자 수 1차 출처를 확인하지 못했다. 추정하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "programs": [
+        {
+          "drug": "sibeprenlimab (VOYXACT)",
+          "company": "Otsuka Pharmaceutical",
+          "modality": "APRIL 선택 IgG2 항체",
+          "highest_phase": "승인",
+          "indication": "원발 IgA 신병증",
+          "key_trials": [
+            "NCT05248646",
+            "NCT04287985"
+          ],
+          "status": "FDA 가속승인 2025-11-25. VISIONARY 최종 분석 NEJM 2026-12",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S23",
+            "S32"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "RAS 차단제 등 지지요법 후 위험 환자",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "atacicept (TRUTAKNA)",
+          "company": "Vera Therapeutics",
+          "modality": "TACI-Fc, BAFF/APRIL 이중",
+          "highest_phase": "승인",
+          "indication": "원발 IgA 신병증",
+          "key_trials": [
+            "NCT04716231"
+          ],
+          "status": "FDA 가속승인 2026-07-07. 교차 참조 TNFSF13B",
+          "source_ids": [
+            "S7",
+            "S8",
+            "S26",
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "지지요법 후 위험 환자",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "telitacicept",
+          "company": "RemeGen (중국 외 권리는 Vor Bio)",
+          "modality": "TACI-Fc, BAFF/APRIL 이중",
+          "highest_phase": "승인",
+          "indication": "원발 IgA 신병증 외 중증근무력증, 루푸스, 류마티스 관절염(중국)",
+          "key_trials": [
+            "NCT05799287"
+          ],
+          "status": "중국 조건부 승인 2026-06-08 발표(IgA 신병증). 교차 참조 TNFSF13B",
+          "source_ids": [
+            "S49",
+            "S46",
+            "S28",
+            "S36"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "지속 단백뇨 성인",
+          "note": "NMPA 승인일은 확인하지 못했다.",
+          "approved_regions": [
+            "중국(조건부)"
+          ]
+        },
+        {
+          "drug": "povetacicept",
+          "company": "Vertex Pharmaceuticals (Alpine Immune Sciences 자회사)",
+          "modality": "변이 TACI-Fc, BAFF/APRIL 이중",
+          "highest_phase": "3상",
+          "indication": "원발 IgA 신병증",
+          "key_trials": [
+            "NCT06564142",
+            "NCT05732402"
+          ],
+          "status": "BLA 심사 중(가속승인 신청), PDUFA 최대 2027-02-28. 교차 참조 TNFSF13B",
+          "source_ids": [
+            "S27",
+            "S35",
+            "S51",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "지지요법 병용"
+        },
+        {
+          "drug": "zigakibart (BION-1301)",
+          "company": "Novartis",
+          "modality": "APRIL 선택 항체",
+          "highest_phase": "3상",
+          "indication": "원발 IgA 신병증",
+          "key_trials": [
+            "NCT05852938",
+            "NCT03945318"
+          ],
+          "status": "BEYOND 3상 active, not recruiting. 1차 평가 완료 예정 2027-08. 3b상 atrasentan 병용 모집 중",
+          "source_ids": [
+            "S37",
+            "S38",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "IgA 신병증 성인"
+        },
+        {
+          "drug": "MIL116",
+          "company": "Beijing Mabworks Biotech",
+          "modality": "항 APRIL 항체(표적은 시험 제목 기준)",
+          "highest_phase": "2상",
+          "indication": "IgA 신병증",
+          "key_trials": [
+            "NCT07375758"
+          ],
+          "status": "1/2상 모집 중",
+          "source_ids": [
+            "S39"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "건강인과 IgA 신병증",
+          "note": "1/2상이므로 2상으로 집계. 표적과 모달리티는 시험 제목의 검색어 일치로만 분류했다."
+        },
+        {
+          "drug": "CLYM116",
+          "company": "Climb Bio",
+          "modality": "APRIL 항체 추정",
+          "highest_phase": "1상",
+          "indication": "미확인(건강인 시험)",
+          "key_trials": [
+            "NCT07248865"
+          ],
+          "status": "1상 SAD/MAD 모집 중",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "건강인",
+          "note": "표적과 모달리티는 이 조회에서 확인하지 못했다. 검색어 일치로 포함했고 MIL116과의 관계는 미확인."
+        },
+        {
+          "drug": "IBI3034",
+          "company": "Innovent Biologics",
+          "modality": "미확인",
+          "highest_phase": "1상",
+          "indication": "원발 IgA 신병증",
+          "key_trials": [
+            "NCT07886476"
+          ],
+          "status": "모집 전",
+          "source_ids": [
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "건강인과 IgA 신병증",
+          "note": "표적과 모달리티는 이 조회에서 확인하지 못했다. 시험이 telitacicept를 개입에 함께 등록했다."
+        },
+        {
+          "drug": "KG013",
+          "company": "Kaigene (Celltrion에 라이선스)",
+          "modality": "반감기 연장 완전 인간 항 APRIL 항체",
+          "highest_phase": "전임상",
+          "indication": "IgA 신병증",
+          "key_trials": [],
+          "status": "개발 단계 미확인. 2차 보도에 임상 단계 기재 없음",
+          "source_ids": [
+            "S50"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "IgA 신병증 첫 적응증",
+          "note": "1차 출처 미확인."
+        },
+        {
+          "drug": "DNTH212 (중국 LBL-047)",
+          "company": "Leads Biolabs, Dianthus Therapeutics",
+          "modality": "이중기능 융합단백질(항 BDCA2 항체 + TACI-CRD2)",
+          "highest_phase": "1상",
+          "indication": "자가면역 질환(IgA 신병증 포함 여부 미확인)",
+          "key_trials": [],
+          "status": "FDA IND 2025-09, 회사는 1상 준비 완료라고 밝힘",
+          "source_ids": [
+            "S48"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "해당 없음",
+          "note": "1상 시작 여부는 확인하지 못했다."
+        },
+        {
+          "drug": "RC298",
+          "company": "RemeGen (Vor Bio에 라이선스)",
+          "modality": "차세대 TACI-Fc, BAFF/APRIL 이중",
+          "highest_phase": "전임상",
+          "indication": "자가면역 질환",
+          "key_trials": [],
+          "status": "IND 가능 단계, 중국 IND 2027년 상반기 제출 예정(회사 전망)",
+          "source_ids": [
+            "S47"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "해당 없음"
+        }
+      ],
+      "note": "집계 기준일 2026-12-24. 쿼리: ClinicalTrials.gov(Clinical Trials MCP)에서 IgA nephropathy와 zigakibart OR BION-1301 OR povetacicept OR telitacicept OR sibeprenlimab OR atacicept, 그리고 IgA nephropathy와 APRIL antibody(1상과 2상). 연구자 주도 임상은 집계에서 제외했다(예: 단일 기관 telitacicept 시험). 승인은 openFDA와 Drugs@FDA로, 중국 승인은 회사 보도자료로 확인했다. 이중 억제제는 TNFSF13B 파일과 중복되며 이쪽은 같은 약물을 교차 참조로 적었다. 한국과 일본 승인, 유럽 승인은 확인하지 못했다."
+    },
+    "lead_assets": [
+      {
+        "drug": "sibeprenlimab (VISIONARY 중간분석)",
+        "trial_id": "NCT05248646",
+        "metrics": [
+          {
+            "name": "uPCR-24h 9개월 상대 변화",
+            "value": "-50",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "arm": "sibeprenlimab 400 mg 4주마다",
+            "population": "IgA 신병증 중간분석 152명",
+            "trial_id": "NCT05248646",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "uPCR-24h 9개월 상대 변화",
+            "value": "2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "중간분석 168명",
+            "trial_id": "NCT05248646",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "위약 대비 uPCR 감소",
+            "value": "51",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "ci": "96.5% CI 43-58",
+            "arm": "sibeprenlimab 대 위약",
+            "trial_id": "NCT05248646",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "감염 49% 대 45%, 주사부위 반응 24% 대 23%, 중대 이상반응 8.1% 대 12.7%, 중대 감염 1.9% 대 4.0%(최종 분석), 사망 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S23"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "atacicept (ORIGIN 3 중간분석)",
+        "trial_id": "NCT04716231",
+        "metrics": [
+          {
+            "name": "UPCR 36주 감소",
+            "value": "45.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "퍼센트",
+            "arm": "atacicept 150 mg 주 1회",
+            "population": "중간분석 106명",
+            "trial_id": "NCT04716231",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "UPCR 36주 감소",
+            "value": "6.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "중간분석 97명",
+            "trial_id": "NCT04716231",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "위약 대비 차이",
+            "value": "41.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "퍼센트포인트",
+            "ci": "95% CI 28.9-52.3",
+            "arm": "atacicept 대 위약",
+            "trial_id": "NCT04716231",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "eGFR 52주 변화 차이",
+            "value": "5.58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ],
+            "unit": "mL/min/1.73m2",
+            "ci": "95% CI 3.68-7.48",
+            "arm": "atacicept 대 위약",
+            "trial_id": "NCT04716231",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "감염 32% 대 28%, 국소 투여 반응 30% 대 5%(라벨). 중대 이상반응 7.0% 대 15.4%(최종 분석).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S26"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "povetacicept (RAINIER 중간분석)",
+        "trial_id": "NCT06564142",
+        "metrics": [
+          {
+            "name": "24시간 UPCR 36주 감소",
+            "value": "52.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ],
+            "unit": "퍼센트",
+            "arm": "povetacicept 80 mg 4주마다",
+            "population": "효능 분석 131명",
+            "trial_id": "NCT06564142",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "24시간 UPCR 36주 감소",
+            "value": "4.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ],
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "효능 분석 68명",
+            "trial_id": "NCT06564142",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "Gd-IgA1 변화",
+            "value": "-77.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ],
+            "unit": "퍼센트",
+            "arm": "povetacicept",
+            "trial_id": "NCT06564142",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "혈뇨 소실",
+            "value": "85",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ],
+            "unit": "퍼센트",
+            "arm": "povetacicept(기저 혈뇨 환자)",
+            "comparator": "위약 23%",
+            "trial_id": "NCT06564142",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 75% 대 78%, 중대 이상반응 3% 대 4%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "telitacicept (TELIGAN 중간분석)",
+        "trial_id": "NCT05799287",
+        "metrics": [
+          {
+            "name": "24시간 UPCR 39주 변화",
+            "value": "-58.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ],
+            "unit": "퍼센트",
+            "arm": "telitacicept 240 mg 주 1회",
+            "population": "318명 중 159명",
+            "trial_id": "NCT05799287",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "24시간 UPCR 39주 변화",
+            "value": "-8.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ],
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "159명",
+            "trial_id": "NCT05799287",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "상대 차이",
+            "value": "-55.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI -61.3 to -47.6",
+            "arm": "telitacicept 대 위약",
+            "trial_id": "NCT05799287",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 89.3% 대 78.6%, 중대 이상반응 2.5% 대 8.2%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "지지요법(최대 내약 ACEi 또는 ARB, 일부 SGLT2 억제제). VISIONARY 위약군",
+        "trial_id": "NCT05248646",
+        "source_ids": [
+          "S5",
+          "S23"
+        ],
+        "metrics": [
+          {
+            "name": "24개월 eGFR 기울기",
+            "value": "-4.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "mL/min/1.73m2/년",
+            "ci": "95% CI -4.9 to -3.6",
+            "arm": "위약(지지요법)",
+            "trial_id": "NCT05248646",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "배경 요법 비율",
+            "value": "98",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "arm": "ACEi 또는 ARB 사용, SGLT2 억제제는 40%",
+            "trial_id": "NCT05248646",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "atacicept + 고용량 스테로이드 + mycophenolate, 루푸스 신염 (ATAC)",
+        "stage_stopped": "2/3상, 6명 등록 후 종료(결과 논문 2012 발표)",
+        "reason": {
+          "text": "예상치 못한 안전성 문제로 종료되었다. 등록 6명 중 IgG가 급감했고 atacicept 3명이 IgG 중단 기준 미만이 되어 2명이 중증 폐렴을 겪었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S45"
+          ],
+          "note": "면역억제 병용 환경이며 IgA 신병증과 환자군이 다르다."
+        },
+        "source_ids": [
+          "S31",
+          "S45"
+        ]
+      },
+      {
+        "program": "atacicept 2상 IgA 신병증(EMD Serono)",
+        "stage_stopped": "2상, 16명 등록 후 종료(1차 평가 완료일 2020-02 등록)",
+        "reason": {
+          "text": "미확인. 종료 사유는 ClinicalTrials.gov 요약에서 확인하지 못했다. ",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S44"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "IgA 신병증 성인 1차 적응증은 승인 2건과 3상 2개로 닫혀 가고 있다. 진입 여지는 소아(zigakibart와 sibeprenlimab 소아 시험 등록), 신기능 보존의 장기 종결점, 병용 요법, 반감기 연장 항체에 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37",
+          "S38",
+          "S50"
+        ],
+        "note": "소아 시험 NCT07770815(sibeprenlimab), NCT07978607(zigakibart)는 이번에 본문 출처로 쓰지 않았다."
+      },
+      {
+        "text": "IgA 신병증 외 항체 매개 사구체 질환에서 APRIL 선택 억제의 근거는 비어 있으나 이중 억제제(atacicept PIONEER, povetacicept RUBY-3)가 먼저 평가 중이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S43",
+          "S42"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "povetacicept FDA 결정",
+        "why_it_matters": "BAFF/APRIL 이중 억제제 세 번째 FDA 승인 여부가 APRIL 선택 대 이중 억제 구도를 바꾼다. 가속승인 신청이다",
+        "expected_date": "2027-02-28 이전(연장 후)",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "event": "zigakibart BEYOND 3상 결과",
+        "why_it_matters": "APRIL 선택 항체 두 번째 3상으로 sibeprenlimab 결과의 독립 재현이 된다",
+        "expected_date": "1차 평가 완료 예정 2027-08-10",
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "event": "sibeprenlimab과 atacicept 가속승인의 정식 전환",
+        "why_it_matters": "단백뇨 대리지표 승인에서 신장 종결점 기반 승인으로 전환되는지 가치 평가에 영향을 준다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S23",
+          "S26"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Kaigene",
+        "country": "미국",
+        "stage": "KG013 라이선스 완료(Celltrion), 개발 단계 미확인",
+        "listing": "미확인",
+        "source_ids": [
+          "S50"
+        ],
+        "funding": {
+          "text": "미확인. 조달 내역과 상장 여부는 확인하지 못했다. 소재 국가는 2차 보도 기재(미국 소재 생명공학 기업)이며 후보 파일과 다를 수 있다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      },
+      {
+        "company": "Leads Biolabs",
+        "country": "중국",
+        "stage": "DNTH212(LBL-047) 중국 개발, 해외권리 Dianthus",
+        "listing": "미확인",
+        "source_ids": [
+          "S48"
+        ],
+        "funding": {
+          "text": "미확인. 조달 내역은 확인하지 못했다. 상장 여부 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      },
+      {
+        "company": "Beijing Mabworks Biotech",
+        "country": "중국",
+        "stage": "MIL116 1/2상",
+        "listing": "미확인",
+        "source_ids": [
+          "S39"
+        ],
+        "funding": {
+          "text": "미확인. 조달 내역은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-06-25",
+        "licensor": "RemeGen",
+        "licensee": "Vor Bio",
+        "asset": "telitacicept(BAFF/APRIL 이중). 중국, 홍콩, 마카오, 대만 제외 글로벌 독점",
+        "upfront": "1.25억 달러(현금 4,500만 달러와 워런트 8,000만 달러 가치)",
+        "milestones": "규제와 상업 마일스톤 합계 40억 달러 초과, 단계별 로열티(요율 미공개)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S46"
+        ],
+        "deal_type": "license",
+        "value_total": "약 41억 달러 이상(선급 1.25억 달러와 마일스톤 40억 달러 초과의 합, 작성자 합산)",
+        "date_precision": "day",
+        "note": "이중 억제제 딜이며 TNFSF13B 파일과 중복. 후보 파일의 41.2억 달러는 이 합계와 일치하는 수준이나 정확한 합계는 보도자료에 없다."
+      },
+      {
+        "date": "2025-10-16",
+        "licensor": "Leads Biolabs",
+        "licensee": "Dianthus Therapeutics",
+        "asset": "DNTH212(항 BDCA2 항체 + TACI-CRD2 융합, 중국명 LBL-047). 중국 제외 독점",
+        "upfront": "선급 및 단기 마일스톤 합계 3,000만 달러, 1상 개시 시 800만 달러 추가(최대 3,800만 달러)",
+        "milestones": "개발, 규제, 매출 마일스톤 최대 9.62억 달러, 단계별 로열티(중간 한 자릿수에서 낮은 두 자릿수 퍼센트)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S48"
+        ],
+        "deal_type": "license",
+        "value_total": "최대 약 10억 달러(3,800만 달러와 9.62억 달러의 합 약 10.0억 달러)",
+        "date_precision": "day",
+        "note": "BAFF/APRIL 이중 억제를 포함하며 TNFSF13B 파일과 중복. 후보 파일의 10.0억 달러와 일치(합산은 작성자 계산)."
+      },
+      {
+        "date": "2026-11-12",
+        "licensor": "RemeGen",
+        "licensee": "Vor Bio",
+        "asset": "RC298(차세대 BAFF/APRIL 이중 억제제, IND 가능 단계). 기존 계약에 추가, 중국 외 독점",
+        "upfront": "약 5,600만 달러(현금 1,000만 달러와 사전 자금 워런트 230만 주, 11월 11일 종가 기준 약 4,600만 달러)",
+        "milestones": "추가 개발 마일스톤 최대 3억 달러(초기 임상 개발과 기술 이전 마일스톤으로 2,000만 달러 지급). 기존 틀의 로열티와 매출 마일스톤 적용",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S47"
+        ],
+        "deal_type": "license",
+        "value_total": "최대 약 3.56억 달러(작성자 합산)",
+        "date_precision": "day",
+        "note": "후보 파일의 3.6억 달러와 일치. 자산은 telitacicept가 아니라 RC298이며 이중 억제제. TNFSF13B 파일과 중복."
+      },
+      {
+        "date": "2026-10 (보도 날짜가 10-22와 10-26으로 갈림)",
+        "licensor": "Kaigene",
+        "licensee": "Celltrion",
+        "asset": "KG013(반감기 연장 완전 인간 항 APRIL 항체). 전 세계 독점, 국내 공동 판매 옵션",
+        "upfront": "미공개",
+        "milestones": "총액 최대 5.805억 달러(선급 포함), 로열티 별도",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S50"
+        ],
+        "deal_type": "license",
+        "value_total": "최대 5.805억 달러(2차 보도)",
+        "date_precision": "month",
+        "note": "당사자 1차 보도자료를 찾지 못해 2차 보도로만 확인했다. 선급금과 마일스톤 세부는 확인하지 못했다. 후보 파일의 5.8억 달러와 일치하나 날짜가 상충한다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과로 조회하지 못했다(복구 2027-01-22). Orange Book과 Purple Book도 조회하지 않았다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "확증 3상의 신장 종결점(eGFR, 신부전)이 대리지표 효과를 따라가지 못하면 가속승인 전환이 막힌다. 다만 VISIONARY와 ORIGIN 3 최종 분석은 긍정적이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S23",
+          "S26",
+          "S5"
+        ]
+      },
+      {
+        "text": "zigakibart BEYOND 3상이 sibeprenlimab만큼의 단백뇨 감소나 신기능 이득을 보이지 못하면 APRIL 선택 항체의 독립 재현이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "text": "장기 투여에서 면역글로불린 저하나 중대 감염이 늘면 만성 투여 이득이 줄어든다. 이중 억제 계열의 루푸스 신염 시험 종료가 선례다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S31"
+        ]
+      },
+      {
+        "text": "이중 억제제가 신장 종결점에서 선택 억제제보다 확실히 낫다는 직접 비교가 나오면 APRIL 선택 억제의 차별성이 줄어든다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "povetacicept FDA 결정(IgA 신병증)",
+        "expected_date": "2027-02-28 이전",
+        "certainty": "unverified",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "event": "RC298 중국 IND 제출(회사 전망)",
+        "expected_date": "2027년 상반기",
+        "certainty": "unverified",
+        "source_ids": [
+          "S47"
+        ]
+      },
+      {
+        "event": "zigakibart BEYOND 1차 평가 완료(등록 예정일)",
+        "expected_date": "2027-08-10",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "APRIL 선택 억제와 BAFF 병행 억제 중 어느 쪽이 IgA 신병증의 신장 종결점(eGFR 기울기, 신부전)에서 우월한가. 직접 비교 자료가 있는가.",
+      "후발 항체가 sibeprenlimab 대비 투여 간격(4주), 주사 부피, 면역원성에서 어떤 차별을 근거로 갖는가.",
+      "IgA 신병증 외 어느 적응증에서 APRIL 단독 억제의 인간 근거가 있는가. 막성 신병증, 미세변화병, FSGS의 선택 억제 가설은 무엇에 기반하는가.",
+      "장기 투여 시 IgG, IgA, IgM 저하의 회복과 백신 반응, 중대 감염 발생률은 어떻게 관리되는가.",
+      "대상 자산의 물질 특허, 제형 특허, 만료일은 무엇이며 Otsuka, Novartis, Vera, Vertex의 특허와 어떤 관계인가.",
+      "가속승인에서 정식 승인으로의 전환 조건과 일정은 무엇인가. 지역(미국, 중국, 유럽, 일본)별 승인 전략은 어떠한가.",
+      "한국과 일본, 유럽 규제 상태와 약가 전망은 무엇인가. 소아 확대 계획은 있는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "APRIL 억제의 임상적 타당성이 입증되었는가.",
+        "answer_logic": {
+          "text": "sibeprenlimab VISIONARY 3상에서 9개월 uPCR이 위약 대비 51% 더 감소했고 최종 분석에서 24개월 eGFR 기울기 차이가 4.5였으며 FDA 가속승인을 받았다. 이중 억제제 3상 3건도 단백뇨를 줄였다. 타당성은 IgA 신병증에서 확인되었고 다른 질환은 별도 근거가 필요하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S22",
+            "S23",
+            "S25",
+            "S27",
+            "S28"
+          ]
+        },
+        "source_ids": [
+          "S5",
+          "S23"
+        ]
+      },
+      {
+        "question": "인간 유전학 근거는 충분한가.",
+        "answer_logic": {
+          "text": "17p13의 TNFSF13 근처 변이가 중국 한족 GWAS에서 게놈 수준 유의했고 소규모 사례대조에서 재현되었다. 다만 인과 변이와 방향은 확정되지 않았고 등급은 중으로 제안한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ]
+        },
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "question": "후발 진입 여지가 있는가.",
+        "answer_logic": {
+          "text": "IgA 신병증 성인은 승인 2건과 3상 2개로 닫혀 가며, 여지는 소아, 장기 지속형, 병용, IgA 신병증 외 질환으로 좁다. 대표 범위 차별화 등급은 하로 제안한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6",
+            "S8",
+            "S37",
+            "S35"
+          ]
+        },
+        "source_ids": [
+          "S6",
+          "S8"
+        ]
+      },
+      {
+        "question": "안전성의 가장 큰 우려는 무엇인가.",
+        "answer_logic": {
+          "text": "면역글로불린 저하에 따른 감염이다. 승인 라벨은 감염 모니터링과 생백신 회피를 요구한다. 고용량 스테로이드와 mycophenolate 병용 루푸스 신염 시험은 중증 폐렴으로 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S31"
+          ]
+        },
+        "source_ids": [
+          "S5",
+          "S31"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Gd-IgA1 측정 면역분석(KM55 항체 기반 등)",
+        "type": "약력학과 예후 바이오마커",
+        "vendor_or_source": "미확인",
+        "note": "zigakibart와 povetacicept 시험에서 Gd-IgA1이 약력학 마커로 보고되었다. 키트 제조사는 확인하지 못했다.",
+        "source_ids": [
+          "S30",
+          "S27"
+        ]
+      },
+      {
+        "name": "APRIL 결핍 사람 세포와 iPSC 유래 단핵구 세포 형질세포 분화 체외계",
+        "type": "체외 기능 분석",
+        "vendor_or_source": "논문 기재(Yeh 2020)",
+        "note": "재조합 APRIL 보충으로 결핍 표현형이 교정되는 분석이다.",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "42911185",
+        "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis",
+        "why": "APRIL 선택 항체의 최종 eGFR와 복합 신장 종결점 결과이다.",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "41211929",
+        "title": "Sibeprenlimab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+        "why": "VISIONARY 중간분석, FDA 가속승인의 근거이다.",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "37916620",
+        "title": "A Phase 2 Trial of Sibeprenlimab in Patients with IgA Nephropathy",
+        "why": "ENVISION 2상의 용량 반응과 안전성이다.",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "pmid": "41196369",
+        "title": "A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy",
+        "why": "BAFF/APRIL 이중 억제제의 ORIGIN 3 중간분석이다.",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "pmid": "42911181",
+        "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis",
+        "why": "이중 억제제의 eGFR 기울기와 복합 신장 진행 결과이다.",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "42912669",
+        "title": "Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy",
+        "why": "Gd-IgA1 77.4% 감소와 혈뇨 소실 자료가 있다.",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "42127391",
+        "title": "Telitacicept for IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+        "why": "중국 조건부 승인의 근거 3상이다.",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "40482854",
+        "title": "Zigakibart demonstrates clinical safety and efficacy in a Phase 1/2 trial",
+        "why": "APRIL 선택 항체의 100주 약력학과 단백뇨 자료이다.",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "pmid": "22197929",
+        "title": "A genome-wide association study in Han Chinese identifies multiple susceptibility loci for IgA nephropathy",
+        "why": "TNFSF13 근처 17p13 GWAS 연관의 출처이다.",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "32298700",
+        "title": "APRIL-dependent lifelong plasmacyte maintenance and immunoglobulin production in humans",
+        "why": "사람 완전 APRIL 결핍의 표현형 보고이다.",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000161955",
+      "title": "Open Targets Platform TNFSF13 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000161955"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "Ensembl REST ENSG00000161955",
+      "title": "Ensembl REST. HGNC:11928(TNFSF13) 교차 참조와 좌표 17:7,558,251-7,561,660",
+      "accessed": "2026-12-24",
+      "url": "https://rest.ensembl.org/xrefs/id/ENSG00000161955?external_db=HGNC;content-type=application/json"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-5669034",
+      "title": "Reactome. TNFs bind their physiological receptors (UniProt O75888 매핑 경로, 데이터베이스 버전 99)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-5669034"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "O75888 interactors",
+      "title": "Reactome ContentService 상호작용체(IntAct 기반) O75888. TNFRSF13B 점수 0.609",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/ContentService/interactors/static/molecule/O75888/details"
+    },
+    {
+      "id": "S5",
+      "type": "fda_label",
+      "value": "VOYXACT",
+      "title": "VOYXACT(sibeprenlimab-szsi) 처방정보. openFDA 라벨 효력일 2026-03-17",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOYXACT"
+    },
+    {
+      "id": "S6",
+      "type": "fda_approval",
+      "value": "BLA761434",
+      "title": "Drugs@FDA BLA 761434 sibeprenlimab ORIG-1 승인 2025-11-25, 우선심사",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761434s000lbl.pdf"
+    },
+    {
+      "id": "S7",
+      "type": "fda_label",
+      "value": "TRUTAKNA",
+      "title": "TRUTAKNA(atacicept-vymj) 처방정보. openFDA 라벨 효력일 2026-08-05",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRUTAKNA"
+    },
+    {
+      "id": "S8",
+      "type": "fda_approval",
+      "value": "BLA761486",
+      "title": "Drugs@FDA BLA 761486 atacicept ORIG-1 승인 2026-07-07, 우선심사",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761486Orig1s000ltr.pdf"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "22197929",
+      "title": "A genome-wide association study in Han Chinese identifies multiple susceptibility loci for IgA nephropathy. Nat Genet 2011",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22197929/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "26370181",
+      "title": "Association between CCDC132, FDX1 and TNFSF13 gene polymorphisms and the risk of IgA nephropathy. Nephrology 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26370181/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "37337107",
+      "title": "Genome-wide association analyses define pathogenic signaling pathways and prioritize drug targets for IgA nephropathy. Nat Genet 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37337107/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "25305756",
+      "title": "Discovery of new risk loci for IgA nephropathy implicates genes involved in immunity against intestinal pathogens. Nat Genet 2014",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25305756/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "32298700",
+      "title": "APRIL-dependent lifelong plasmacyte maintenance and immunoglobulin production in humans. J Allergy Clin Immunol 2020",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32298700/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "14729948",
+      "title": "APRIL-deficient mice have normal immune system development. Mol Cell Biol 2004",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14729948/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "38362118",
+      "title": "The role of BAFF and APRIL in IgA nephropathy: pathogenic mechanisms and targeted therapies. Front Nephrol 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38362118/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "30704417",
+      "title": "The association of tumor necrosis factor superfamily 13 with recurrence of immunoglobulin A nephropathy in living related kidney transplantation. BMC Nephrol 2019",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30704417/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "42262683",
+      "title": "Association between TNFSF13 SNPs and progression to end-stage renal disease in IgA nephropathy patients. Int Urol Nephrol 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42262683/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "19456850",
+      "title": "APRIL and TACI interact with syndecan-1 on the surface of multiple myeloma cells to form an essential survival loop. Eur J Haematol 2009",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19456850/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "9743536",
+      "title": "APRIL, a new ligand of the tumor necrosis factor family, stimulates tumor cell growth. J Exp Med 1998",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9743536/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "23684423",
+      "title": "The BAFF/APRIL system: emerging functions beyond B cell biology and autoimmunity. Cytokine Growth Factor Rev 2013",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23684423/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "37916620",
+      "title": "A Phase 2 Trial of Sibeprenlimab in Patients with IgA Nephropathy. N Engl J Med 2024 (ENVISION)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37916620/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "41211929",
+      "title": "Sibeprenlimab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial. N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41211929/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "42911185",
+      "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis. N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42911185/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "38552841",
+      "title": "A phase 2b, randomized, double-blind, placebo-controlled, clinical trial of atacicept for treatment of IgA nephropathy. Kidney Int 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38552841/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "41196369",
+      "title": "A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy. N Engl J Med 2026 (ORIGIN 3 중간분석)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41196369/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "42911181",
+      "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis. N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42911181/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "42912669",
+      "title": "Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy. N Engl J Med 2026 (RAINIER)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42912669/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "42127391",
+      "title": "Telitacicept for IgA Nephropathy - Interim Analysis of a Phase 3 Trial. N Engl J Med 2026 (TELIGAN)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42127391/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "36938094",
+      "title": "Randomized Phase 2 Trial of Telitacicept in Patients With IgA Nephropathy With Persistent Proteinuria. Kidney Int Rep 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36938094/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "40482854",
+      "title": "Zigakibart demonstrates clinical safety and efficacy in a Phase 1/2 trial of healthy volunteers and patients with IgA nephropathy. Kidney Int 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40482854/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "22325903",
+      "title": "Atacicept in combination with MMF and corticosteroids in lupus nephritis: results of a prematurely terminated trial. Arthritis Res Ther 2012",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22325903/"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT05248646",
+      "title": "VISIONARY. Phase 3 sibeprenlimab 대 위약, IgA 신병증 (Otsuka)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05248646"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT04287985",
+      "title": "ENVISION. VIS649(sibeprenlimab) 2상, IgA 신병증",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04287985"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT04716231",
+      "title": "ORIGIN 3. Phase 2b/3 atacicept 대 위약, IgA 신병증 (Vera)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04716231"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT06564142",
+      "title": "RAINIER. Phase 3 povetacicept 대 위약, IgA 신병증 (Vertex)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06564142"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT05799287",
+      "title": "TELIGAN. Phase 3 telitacicept 대 위약, 원발 IgA 신병증 (RemeGen)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05799287"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT05852938",
+      "title": "BEYOND. Phase 3 BION-1301(zigakibart) 대 위약, IgA 신병증 (Novartis)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05852938"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT03945318",
+      "title": "BION-1301(zigakibart) 1/2상, 건강인과 IgA 신병증 (Novartis)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03945318"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT07375758",
+      "title": "MIL116 1/2상, 건강인과 IgA 신병증 (Beijing Mabworks)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07375758"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT07248865",
+      "title": "CLYM116 1상 SAD/MAD, 건강인 (Climb Bio)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07248865"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT07886476",
+      "title": "IBI3034 1상, 건강인과 원발 IgA 신병증 (Innovent). 아직 모집 전",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07886476"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT05732402",
+      "title": "RUBY-3. povetacicept 1/2상, 자가항체 연관 사구체 질환 (루푸스 신염, IgA 신병증, 막성 신병증, ANCA 혈관염)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05732402"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06983028",
+      "title": "PIONEER. atacicept 2상, 다중 자가면역 사구체 질환 (막성 신병증, IgA 신병증, 신증후군, 미세변화병, FSGS)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06983028"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT02808429",
+      "title": "atacicept 2상, IgA 신병증 (EMD Serono). 16명 등록 후 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02808429"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT00573157",
+      "title": "atacicept와 mycophenolate mofetil 병용, 루푸스 신염 2/3상. 예상치 못한 안전성 문제로 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT00573157"
+    },
+    {
+      "id": "S46",
+      "type": "company_release",
+      "value": "Vor Bio 2025-06-25",
+      "title": "Vor Bio, RemeGen과 후기 자가면역 자산 telitacicept 독점 글로벌 라이선스 체결 (GlobeNewswire 보도자료)",
+      "accessed": "2026-12-24",
+      "url": "https://www.globenewswire.com/news-release/2025/06/25/3105465/0/en/Vor-Bio-Enters-into-Exclusive-Global-License-Agreement-with-RemeGen-for-Late-Stage-Autoimmune-Asset.html"
+    },
+    {
+      "id": "S47",
+      "type": "company_release",
+      "value": "Vor Bio 8-K Ex.99.1 2026-11-12",
+      "title": "Vor Bio 8-K 첨부 보도자료. RemeGen 계약 수정, RC298 추가 (SEC EDGAR)",
+      "accessed": "2026-12-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001817229/000119312526456955/vor-ex99_1.htm"
+    },
+    {
+      "id": "S48",
+      "type": "company_release",
+      "value": "Dianthus 8-K Ex.99.1 2025-10-16",
+      "title": "Dianthus 8-K 첨부 보도자료. Leads Biolabs와 DNTH212 독점 라이선스 (SEC EDGAR)",
+      "accessed": "2026-12-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690585/000119312525240858/dnth-ex99_1.htm"
+    },
+    {
+      "id": "S49",
+      "type": "company_release",
+      "value": "Vor Bio 및 RemeGen 2026-06-08",
+      "title": "Telitacicept, 중국 NMPA에서 IgA 신병증 조건부 승인 (Vor Bio와 RemeGen 공동 보도자료, BioSpace 게재)",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospace.com/press-releases/telitacicept-receives-nmpa-conditional-approval-for-the-treatment-of-iga-nephropathy-in-china"
+    },
+    {
+      "id": "S50",
+      "type": "press",
+      "value": "BioSpectrum Asia 2026-10",
+      "title": "Kaigene이 Celltrion과 차세대 항 APRIL 항체 KG013 계약을 5.8억 달러 규모로 체결 (2차 보도)",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospectrumasia.com/news/26/28577/kaigene-signs-agreement-worth-580-m-with-koreas-celltrion-for-next-gen-anti-april-antibody-kg013.html"
+    },
+    {
+      "id": "S51",
+      "type": "press",
+      "value": "HCPLive 2026-11-30",
+      "title": "FDA, IgA 신병증 povetacicept 심사를 2027-02로 연장 (2차 보도)",
+      "accessed": "2026-12-24",
+      "url": "https://www.hcplive.com/view/fda-extends-povetacicept-review-in-iga-nephropathy-to-february-2027"
+    }
+  ]
+}

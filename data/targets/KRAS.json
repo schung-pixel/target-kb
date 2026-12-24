@@ -1,0 +1,4369 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "KRAS",
+    "hgnc_id": "HGNC:6407",
+    "approved_name": "KRAS proto-oncogene, GTPase",
+    "aliases": [
+      "KRAS2",
+      "KRAS1",
+      "K-Ras",
+      "K-Ras4B",
+      "c-K-ras",
+      "c-Ki-ras",
+      "Ki-Ras",
+      "RASK2",
+      "NS3",
+      "CFC2",
+      "OES",
+      "RALD"
+    ],
+    "isoform_focus": "해당 없음. 임상 약물은 단백질 아형이 아니라 변이(G12C, G12D 등)로 구분되므로 변이 단위 서술은 identity, causal_diseases, therapeutic_indications, prevalence, biomarker_criteria에 나누어 적었다",
+    "isoforms": [
+      {
+        "name": "KRAS4A (UniProt isoform 2A, K-Ras4A)",
+        "transcript": "P01116-1",
+        "expression": "조직별 분포는 미확인. UniProt 조직 특이성 항목은 아형을 나누지 않고 표피 전반 발현만 기재",
+        "basis": {
+          "text": "UniProt P01116은 두 아형이 C 말단 영역에서 다르며, 이 영역이 대체 엑손 IVA와 IVB에서 유래한다고 기재한다. 2A가 대표 서열로 표시된다. K-Ras4A는 리신 지방산 아실화를 받으며 SIRT2가 이를 조절해 형질전환 활성에 영향을 준다고 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S42"
+          ]
+        }
+      },
+      {
+        "name": "KRAS4B (UniProt isoform 2B, K-Ras4B)",
+        "transcript": "P01116-2",
+        "expression": "세포막 지질 고정 단백질. 조직별 분포는 미확인",
+        "basis": {
+          "text": "UniProt는 아형 2B가 세포막에 지질 고정되어 있다고 기재한다. HGNC 별칭에 K-Ras4B가 올라 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000133703",
+    "uniprot": [
+      "P01116",
+      "P01116-1",
+      "P01116-2"
+    ],
+    "locus": "12번 염색체 25,205,246-25,326,473 (GRCh38, 음성 가닥)",
+    "protein_family": "Ras 계열 소형 GTPase. GDP와 GTP를 결합하고 고유 GTPase 활성을 가지며 세포막 안쪽에 지질로 고정된다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "LUMAKRAS": "2026-11-03",
+      "KRAZATI": "2026-08-31",
+      "RASONQUE": "2026-11-19"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "getData(P01116, 사람) 조회일 2026-12-24. 관계 46건 반환",
+      "wikipathways": "WP4223(개정 2026-10-05)과 WP382 GPML에서 KRAS 노드 확인, 조회일 2026-12-24"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000133703",
+      "title": "Open Targets Platform KRAS 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000133703"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "UniProt P01116",
+      "title": "UniProtKB KRAS 엔트리. 아형 2A와 2B, 기능, 세포 내 위치, 조직 특이성",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P01116.json"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-5673001",
+      "title": "RAF/MAP kinase cascade",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-5673001"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "R-HSA-5658442",
+      "title": "Regulation of RAS by GAPs",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-5658442"
+    },
+    {
+      "id": "S5",
+      "type": "reactome",
+      "value": "R-HSA-112412",
+      "title": "SOS-mediated signalling",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-112412"
+    },
+    {
+      "id": "S6",
+      "type": "reactome",
+      "value": "R-HSA-6802949",
+      "title": "Signaling by RAS mutants",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-6802949"
+    },
+    {
+      "id": "S7",
+      "type": "reactome",
+      "value": "UniProt P01116 pathway mapping",
+      "title": "Reactome ContentService 매핑. UniProt P01116이 속한 사람 경로 71건",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P01116/pathways?species=9606"
+    },
+    {
+      "id": "S8",
+      "type": "signor",
+      "value": "P01116",
+      "title": "SIGNOR 2.0 KRAS(P01116) 인과 관계 46건",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=P01116&organism=9606"
+    },
+    {
+      "id": "S9",
+      "type": "wikipathways",
+      "value": "WP4223",
+      "title": "Ras signaling (개정 2026-10-05). KRAS 노드 포함 확인",
+      "accessed": "2026-12-24",
+      "url": "https://www.wikipathways.org/instance/WP4223"
+    },
+    {
+      "id": "S10",
+      "type": "wikipathways",
+      "value": "WP382",
+      "title": "MAPK signaling. KRAS 노드 포함 확인",
+      "accessed": "2026-12-24",
+      "url": "https://www.wikipathways.org/instance/WP382"
+    },
+    {
+      "id": "S11",
+      "type": "fda_label",
+      "value": "LUMAKRAS (sotorasib) USPI, SPL set id c80a362c-7ac3-4894-a076-0691e68ef8c1",
+      "title": "LUMAKRAS 미국 처방정보. 발효일 2026-11-03",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LUMAKRAS%22"
+    },
+    {
+      "id": "S12",
+      "type": "fda_approval",
+      "value": "NDA 214665",
+      "title": "Drugs@FDA LUMAKRAS. ORIG-1 승인 2021-05-28, SUPPL-9(효능) 2025-01-16",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22LUMAKRAS%22"
+    },
+    {
+      "id": "S13",
+      "type": "fda_label",
+      "value": "KRAZATI (adagrasib) USPI, SPL set id 0b8bf078-34c2-4f45-9012-38a8ac082b01",
+      "title": "KRAZATI 미국 처방정보. 발효일 2026-08-31",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KRAZATI%22"
+    },
+    {
+      "id": "S14",
+      "type": "fda_approval",
+      "value": "NDA 216340",
+      "title": "Drugs@FDA adagrasib. ORIG-1 승인 2022-12-12, SUPPL-5(효능) 2024-06-21, SUPPL-11(표시) 2026-09-01",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adagrasib%22"
+    },
+    {
+      "id": "S15",
+      "type": "fda_label",
+      "value": "RASONQUE (daraxonrasib) USPI, SPL set id 미확인",
+      "title": "RASONQUE 미국 처방정보. 발효일 2026-11-19",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22daraxonrasib%22"
+    },
+    {
+      "id": "S16",
+      "type": "fda_approval",
+      "value": "NDA 220910",
+      "title": "Drugs@FDA RASONQUE. ORIG-1 승인 2026-08-26",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daraxonrasib%22"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "36764316",
+      "title": "Sotorasib versus docetaxel for previously treated NSCLC with KRAS G12C mutation (CodeBreaK 200): randomised, open-label, phase 3",
+      "accessed": "2026-12-24",
+      "url": "https://doi.org/10.1016/S0140-6736(23)00221-0"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "34096690",
+      "title": "Sotorasib for Lung Cancers with KRAS p.G12C Mutation (CodeBreaK 100 phase 2)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "37870968",
+      "title": "Sotorasib plus Panitumumab in Refractory Colorectal Cancer with Mutated KRAS G12C (CodeBreaK 300)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "40215429",
+      "title": "Overall Survival Analysis of the Phase III CodeBreaK 300 Study",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "40783289",
+      "title": "Adagrasib versus docetaxel in KRAS G12C-mutated NSCLC (KRYSTAL-12): randomised, open-label, phase 3",
+      "accessed": "2026-12-24",
+      "url": "https://doi.org/10.1016/S0140-6736(25)00866-9"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "35658005",
+      "title": "Adagrasib in Non-Small-Cell Lung Cancer Harboring a KRAS G12C Mutation (KRYSTAL-1)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "42223072",
+      "title": "Daraxonrasib or Chemotherapy in Previously Treated Metastatic Pancreatic Cancer (RASolute 302)",
+      "accessed": "2026-12-24",
+      "url": "https://doi.org/10.1056/NEJMoa2605555"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "42090791",
+      "title": "Daraxonrasib in Previously Treated Advanced RAS-Mutated Pancreatic Cancer (RMC-6236-001 phase 1-2)",
+      "accessed": "2026-12-24",
+      "url": "https://doi.org/10.1056/NEJMoa2505783"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "42929675",
+      "title": "Divarasib as Compared with Sotorasib or Adagrasib in KRAS G12C-Mutated NSCLC (Krascendo 1)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "41879829",
+      "title": "Setidegrasib in Advanced NSCLC and Pancreatic Cancer (phase 1)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "41712870",
+      "title": "Prognostic Implications of Codon-Specific KRAS Mutations in Localized and Advanced Stages of Pancreatic Cancer (AACR GENIE)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "38589574",
+      "title": "Concurrent inhibition of oncogenic and wild-type RAS-GTP for cancer therapy",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "42738389",
+      "title": "Real-World Treatment Patterns and Clinical Outcomes After First-Line Therapy in Patients with KRAS G12C-Mutant Advanced NSCLC in the United States",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "42208631",
+      "title": "Targeting KRAS G12C in non-small cell lung cancer: Breakthrough inhibitors and combination approaches",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "32209560",
+      "title": "The Frequency of Ras Mutations in Cancer",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "16474405",
+      "title": "Germline KRAS mutations cause Noonan syndrome",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "16474404",
+      "title": "Germline KRAS and BRAF mutations in cardio-facio-cutaneous syndrome",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "17143285",
+      "title": "Germline gain-of-function mutations in SOS1 cause Noonan syndrome",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "20949621",
+      "title": "Germline KRAS mutations cause aberrant biochemical and physical properties leading to developmental disorders",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "9334313",
+      "title": "K-ras is an essential gene in the mouse with partial functional overlap with N-ras",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "22232209",
+      "title": "Oncogenic Kras is required for both the initiation and maintenance of pancreatic cancer in mice",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "34161704",
+      "title": "Acquired Resistance to KRAS G12C Inhibition in Cancer",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "24256730",
+      "title": "K-Ras(G12C) inhibitors allosterically control GTP affinity and effector interactions",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "31666701",
+      "title": "The clinical KRAS(G12C) inhibitor AMG 510 drives anti-tumour immunity",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "31658955",
+      "title": "The KRAS G12C Inhibitor MRTX849 Provides Insight toward Therapeutic Susceptibility of KRAS-Mutant Cancers in Mouse Models and Patients",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S42",
+      "type": "pmid",
+      "value": "29239724",
+      "title": "SIRT2 and lysine fatty acylation regulate the transforming activity of K-Ras4a",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "42581230",
+      "title": "Acquired resistance to the RAS(ON) multi-selective inhibitor daraxonrasib guides rational combination therapy strategies in pancreatic cancer",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S44",
+      "type": "pmid",
+      "value": "41818359",
+      "title": "Cancer interception with KRAS inhibitors in preclinical models of pancreatic ductal adenocarcinoma",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "42611092",
+      "title": "KRAS G12C-mutated Metastatic Colorectal Cancer: Current Therapeutic Strategies and Future Directions",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S46",
+      "type": "pmid",
+      "value": "42963543",
+      "title": "KRAS in pancreatic cancer: from molecular biology to transformative therapeutics",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S47",
+      "type": "pmid",
+      "value": "40790272",
+      "title": "Lymph node-targeted, mKRAS-specific amphiphile vaccine in pancreatic and colorectal cancer: AMPLIFY-201 final results",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S48",
+      "type": "pmid",
+      "value": "41667470",
+      "title": "Mutant KRAS vaccine with dual checkpoint blockade in resected pancreatic cancer: a phase I trial",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT04303780",
+      "title": "CodeBreaK 200. sotorasib 대 docetaxel 3상 (완료)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT04685135",
+      "title": "KRYSTAL-12. adagrasib 대 docetaxel 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT05198934",
+      "title": "CodeBreaK 300. sotorasib + panitumumab 대환자군 3상 (완료)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT04793958",
+      "title": "KRYSTAL-10. adagrasib + cetuximab 대 화학요법 대장암 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT06625320",
+      "title": "RASolute 302. daraxonrasib 2차 이상 췌장암 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT07491445",
+      "title": "RASolute 303. daraxonrasib 1차 치료 췌장암 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT06881784",
+      "title": "RASolve 301. daraxonrasib NSCLC 대 docetaxel 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT07252232",
+      "title": "daraxonrasib 절제 후 췌장암 보조요법 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT06497556",
+      "title": "Krascendo 1. divarasib 대 sotorasib 또는 adagrasib 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT06793215",
+      "title": "Krascendo 2. divarasib + pembrolizumab 1차 치료 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT06119581",
+      "title": "SUNRAY-01. olomorasib 1차 치료 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT06345729",
+      "title": "calderasib(MK-1084) KRAS G12C 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT06997497",
+      "title": "calderasib 대장암 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT06416410",
+      "title": "JAB-21822(glecirasib) + JAB-3312 1차 치료 NSCLC 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT07777822",
+      "title": "zoldonrasib NSCLC 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT07621718",
+      "title": "zoldonrasib + 화학요법 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT07409272",
+      "title": "setidegrasib 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT05382559",
+      "title": "ASP3082(setidegrasib) 1상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT07566052",
+      "title": "setidegrasib 대 docetaxel NSCLC 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT07963059",
+      "title": "VS-7375 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT07262567",
+      "title": "GFH375 KRAS G12D 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT07232875",
+      "title": "HRS-4642 + 젬시타빈과 nab-paclitaxel 1차 치료 췌장암 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT07522073",
+      "title": "INCB161734 + 화학요법 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT05132075",
+      "title": "KontRASt-02. JDQ443(opnurasib) 대 docetaxel 3상 (조기 종료)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT05737706",
+      "title": "MRTX1133 1상 (조기 종료)",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S74",
+      "type": "nct",
+      "value": "NCT04853017",
+      "title": "AMPLIFY-201. ELI-002 2P 1상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S75",
+      "type": "nct",
+      "value": "NCT05920356",
+      "title": "CodeBreaK 202. sotorasib 1차 치료 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S76",
+      "type": "nct",
+      "value": "NCT06300177",
+      "title": "D-1553(garsorasib) 대 docetaxel 3상",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S77",
+      "type": "press",
+      "value": "OncLive 2026-09. FDA withdraws indication for adagrasib plus cetuximab in previously treated KRAS G12C-mutated mCRC",
+      "title": "OncLive. KRYSTAL-10 결과와 FDA 가속승인 철회 보도. 1차 논문은 확인하지 못함",
+      "accessed": "2026-12-24",
+      "url": "https://www.onclive.com/view/fda-withdraws-indication-for-adagrasib-plus-cetuximab-in-previously-treated-kras-g12c-mutated-mcrc"
+    },
+    {
+      "id": "S78",
+      "type": "company_release",
+      "value": "Jacobio 2025-05-22 glecirasib NMPA 승인 공지",
+      "title": "Jacobio Pharmaceuticals. glecirasib 중국 NMPA 시판 승인 공지",
+      "accessed": "2026-12-24",
+      "url": "https://jacobiopharma.com/en/node/684"
+    },
+    {
+      "id": "S79",
+      "type": "company_release",
+      "value": "GenFleet 2024-08-23 fulzerasib 중국 승인 보도자료",
+      "title": "GenFleet Therapeutics. fulzerasib(Dupert) 중국 첫 KRAS G12C 억제제 승인",
+      "accessed": "2026-12-24",
+      "url": "https://prnewswire.com/news-releases/genfleet-announces-the-first-approval-of-a-kras-g12c-inhibitor-in-china-for-treatment-of-advanced-non-small-cell-lung-cancer-patients-harboring-kras-g12c-mutation-302229438.html"
+    },
+    {
+      "id": "S80",
+      "type": "company_release",
+      "value": "Bristol Myers Squibb 2023-10-08 Mirati 인수 발표(SEC EX-99.1)",
+      "title": "Bristol Myers Squibb. Mirati Therapeutics 인수 조건",
+      "accessed": "2026-12-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576263/000119312523253090/d558787dex991.htm"
+    },
+    {
+      "id": "S81",
+      "type": "company_release",
+      "value": "Royalty Pharma 2025-06-24 Revolution Medicines 자금 조달 계약",
+      "title": "Royalty Pharma. Revolution Medicines에 최대 20억 달러 자금 조달",
+      "accessed": "2026-12-24",
+      "url": "https://www.royaltypharma.com/news/royalty-pharma-and-revolution-medicines-enter-into-funding-agreements-for-up-to-2-billion/"
+    },
+    {
+      "id": "S82",
+      "type": "company_release",
+      "value": "Verastem 2025-10-23 VS-7375 1/2a 상 중간 결과(SEC 8-K)",
+      "title": "Verastem Oncology. GenFleet 협력과 VS-7375 라이선스 옵션 행사 언급",
+      "accessed": "2026-12-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465925101817/tm2529362d1_ex99-1.htm"
+    },
+    {
+      "id": "S83",
+      "type": "press",
+      "value": "Pharma Executive 2026-09-28 Merck licenses preclinical KRAS G12D inhibitor SciBrunch",
+      "title": "Pharma Executive. Merck와 SciBrunch의 SPR2015 라이선스 보도",
+      "accessed": "2026-12-24",
+      "url": "https://www.pharmexec.com/view/merck-licenses-preclinical-kras-g12d-inhibitor-scibrunch"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "KRAS는 G12C에서 무작위 3상 3건 이상과 FDA 승인으로, 다중 RAS(ON) 억제로 췌장암 3상 전체생존 개선과 FDA 승인(2026-08)으로 임상 검증이 끝난 표적이지만, G12C와 췌장암 2차 치료는 이미 선점되었고 G12D를 포함한 나머지 변이도 3상 진입이 시작되어, 신규 진입 여지는 1차 치료 병용, 비G12 변이, 내성 이후 치료, 신생항원 접근으로 좁혀졌다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S17",
+        "S21",
+        "S25",
+        "S23",
+        "S16"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다. 변이별로 성숙도가 크게 달라 한 줄로 합치는 것이 적절한지 상위 모델 검토가 필요하다."
+    },
+    "key_risks": [
+      {
+        "text": "승인 근거가 변이와 암종마다 다르다. G12C NSCLC 단독 요법은 두 약물 모두 가속승인이며 확증 3상은 무진행생존 개선에 근거한다. adagrasib + cetuximab 대장암 적응증은 KRYSTAL-10에서 전체생존과 무진행생존을 모두 충족하지 못해 2026-09-01 FDA가 철회했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S13",
+          "S14",
+          "S17",
+          "S21",
+          "S77"
+        ],
+        "note": "KRYSTAL-10 수치는 전문 매체 보도 기준이며 1차 논문은 확인하지 못했다."
+      },
+      {
+        "text": "G12C 외 변이는 승인 약물이 변이 선택형이 아니다. 비G12C 변이에서 효과가 확인된 약물은 다중 RAS(ON) 억제제 daraxonrasib뿐이며 대상은 췌장암이다. G12D 선택형 약물은 3상이 막 등록되기 시작했고 효능 자료는 1상 수준이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S26",
+          "S69",
+          "S70"
+        ]
+      },
+      {
+        "text": "다중 RAS 억제의 on-target 독성이 크다. daraxonrasib 라벨에서 피부 독성 86퍼센트(3등급 10퍼센트), 구내염 57퍼센트, 설사 63퍼센트가 나타났고 치료 연관 중단은 1.2퍼센트였다. 야생형 RAS까지 억제하는 데서 오는 계열 독성인지 변이 선택형과 구분하는 비교 자료는 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S23"
+        ]
+      },
+      {
+        "text": "획득 내성이 다양하다. G12C 억제제에서는 획득 내성이 보고되었고, daraxonrasib에서도 KRAS 증폭, MYC 증폭, RTK 상향이 확인되어 단독 요법의 지속 기간에 한계가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S38",
+          "S43"
+        ]
+      },
+      {
+        "text": "경쟁이 변이와 모달리티 전반으로 동시에 확산되어 있다. 3상 등록 프로그램이 G12C, G12D, 다중 RAS(ON), 분해제에 걸쳐 다수다. 후발 진입의 기대 가치는 선도 약물의 3상 결과에 크게 좌우된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S57",
+          "S55",
+          "S65",
+          "S70",
+          "S63"
+        ],
+        "note": "ClinicalTrials.gov 조회 결과에서 KRAS 변이 대상 3상 등록 건수를 센 것이며 중복 포함. 정확한 약물 수는 competition.pipeline 참조."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "RASolve 301. daraxonrasib 대 docetaxel, RAS 변이 NSCLC 3상 1차 평가 완료",
+        "expected_date": "2027-12-01",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태는 active, not recruiting",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "event": "RASolute 303. daraxonrasib 단독 또는 gemcitabine + nab-paclitaxel 병용, 1차 치료 췌장암 3상 1차 평가 완료",
+        "expected_date": "2028-04",
+        "basis": "ClinicalTrials.gov 등록 정보. 모집 중. 예정일은 추정치",
+        "certainty": "estimate",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "event": "SUNRAY-01. olomorasib 1차 치료 NSCLC 3상 1차 평가 완료",
+        "expected_date": "2027-11",
+        "basis": "ClinicalTrials.gov 등록 정보. 모집 중. 예정일은 추정치",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59"
+        ]
+      },
+      {
+        "event": "HRS-4642 + gemcitabine + nab-paclitaxel 1차 치료 췌장암 3상 1차 평가 완료. G12D 선택형 약물의 3상 결과 후보",
+        "expected_date": "2029-04",
+        "basis": "ClinicalTrials.gov 등록 정보. 예정일은 추정치",
+        "certainty": "estimate",
+        "source_ids": [
+          "S70"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "임상에서 실제로 조절된 변이 G12C 기준이다. 무작위 3상 CodeBreaK 200은 sotorasib이 docetaxel 대비 무진행생존을 개선했고(중앙값 5.6개월 대 4.5개월, 위험비 0.66), 독립된 KRYSTAL-12는 adagrasib으로 재현했다(5.5개월 대 3.8개월, 위험비 0.58).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S21",
+              "S49",
+              "S50"
+            ]
+          },
+          {
+            "text": "G12C 억제제를 서로 비교한 3상 Krascendo 1에서 divarasib이 sotorasib 또는 adagrasib 대비 무진행생존(9.8개월 대 5.7개월)과 전체생존(17.7개월 대 12.0개월, 위험비 0.56)을 모두 개선해, 표적 가설뿐 아니라 약물 효력 차이까지 무작위로 확인되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S57"
+            ]
+          },
+          {
+            "text": "G12C 외 변이는 별도 근거다. 다중 RAS(ON) 억제제 daraxonrasib이 RAS G12 변이 췌장암 2차 이상 3상에서 전체생존 13.2개월 대 6.6개월(위험비 0.40)로 충족했고 2026-08-26 FDA 승인을 받았다. 선택형 G12D 억제제는 1상 단일군 자료뿐이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23",
+              "S16",
+              "S26"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "G12C 단독 요법의 NSCLC 적응증은 가속승인이 유지되고 있고, 대장암 병용 요법은 편차가 크다. CodeBreaK 300에서 sotorasib + panitumumab의 전체생존 위험비는 0.70(95% CI 0.41-1.18, p=0.20)으로 유의하지 않았고, KRYSTAL-10은 주요 평가변수를 충족하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S20",
+              "S77"
+            ]
+          },
+          {
+            "text": "G12D, G12V, G13D, Q61H 같은 변이의 선택형 약물은 무작위 비교 자료가 없다. 이 변이들의 가설 검증은 아직 daraxonrasib의 다중 RAS 억제에 의존한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26",
+              "S46"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "G12C 기준으로 상이며 유전자 단위로 올리지 않았다. 인간 유전학 기둥은 상향 보정에 쓰지 않았다(기둥 자체를 중으로 제안). 다른 변이 기준이면 G12D는 하, 다중 RAS 췌장암은 상이다. 승인 근거에 가속승인이 포함되어 판단이 갈릴 수 있으나 독립 3상 재현이 있어 상으로 제안한다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "G12C",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "CodeBreaK 200과 KRYSTAL-12 등 무작위 3상과 FDA 승인.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S17",
+                  "S21",
+                  "S49"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "G12D",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선택형 약물이 1상 단계로 대조군 비교 자료가 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S17",
+                  "S21",
+                  "S49"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "다중 RAS(ON) 억제제(췌장암 2차 이상)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "RASolute 302 무작위 3상 충족과 FDA 승인.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S17",
+                  "S21",
+                  "S49"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3",
+              "V4"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "G12C"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "G12D"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 5개 이상이다. FDA 승인은 sotorasib(2021-05-28), adagrasib(2022-12-12), daraxonrasib(2026-08-26)이며, 중국 NMPA 승인은 fulzerasib(2024-08)과 glecirasib(2025-05-22)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S14",
+              "S16",
+              "S79",
+              "S78"
+            ]
+          },
+          {
+            "text": "3상 진행 중인 경쟁 프로그램이 10개 이상이다. divarasib, olomorasib, calderasib, daraxonrasib, zoldonrasib, setidegrasib, glecirasib, GFH375 또는 VS-7375, HRS-4642, INCB161734, garsorasib이 각각 3상 임상을 등록했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S58",
+              "S59",
+              "S60",
+              "S55",
+              "S63",
+              "S65",
+              "S62",
+              "S68",
+              "S70",
+              "S71",
+              "S76"
+            ]
+          },
+          {
+            "text": "Roche, Eli Lilly, Merck, Bristol Myers Squibb, Amgen, Astellas, Revolution Medicines가 모두 3상 단계에 있어 대형 제약사 보유 비율이 높고, 치료 차수는 NSCLC 2차 치료와 췌장암 2차 치료가 선점되었으며 1차 치료 병용 3상이 동시에 진행 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S58",
+              "S59",
+              "S60",
+              "S54"
+            ],
+            "note": "보조 지표. 등급을 바꾸지 않는다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "분해제와 신생항원 접근은 3상 단계 프로그램이 setidegrasib 1개 계열뿐이고, 백신은 1상 결과 수준이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S65",
+              "S47",
+              "S48"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계는 약물 단위이며 연구자 주도 임상은 제외했다. 변이 전체를 하나의 타깃으로 집계했다. G12D만 보면 승인이 없고 3상이 시작 단계라 중에 해당한다. 조회 쿼리와 기준일은 competition.pipeline.note 참조.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "KRAS 변이 전체",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 3건, 중국 승인 2건, 3상 약물 다수.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S12",
+                  "S14",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "variant",
+            "scope": "G12D",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물이 없고 3상이 시작 단계라 중에 해당한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S12",
+                  "S14",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "G12C 선택형 약물의 독성은 관리 가능한 수준이다. sotorasib은 간독성 27퍼센트(3등급 이상 16퍼센트)와 간질성 폐질환 2.2퍼센트가 경고 항목이고, adagrasib은 오심, 설사, 구토 89퍼센트(3등급 9퍼센트)와 QTc 연장이 경고 항목이며 CodeBreaK 200에서 3등급 이상 치료 관련 이상반응은 sotorasib 33퍼센트, docetaxel 40퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S13",
+              "S17"
+            ]
+          },
+          {
+            "text": "다중 RAS(ON) 억제는 야생형 RAS 억제에서 오는 피부, 점막, 위장관 독성이 두드러진다. daraxonrasib 라벨에서 피부 독성 86퍼센트, 구내염 57퍼센트, 설사 63퍼센트, 위장관 천공 0.9퍼센트(치명 1건)였으나 RASolute 302에서 치료 연관 중단은 1.2퍼센트로 화학요법 11.2퍼센트보다 낮았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S23"
+            ]
+          },
+          {
+            "text": "divarasib은 Krascendo 1에서 3등급 또는 4등급 치료 관련 이상반응이 24.6퍼센트로 sotorasib 또는 adagrasib 대조군 34.5퍼센트보다 낮았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "Open Targets에서 필수 유전자로 분류되며 마우스 결손 배아는 12일에서 14일 사이 사망한다. 야생형 KRAS를 억제하면 생명 유지 조직 독성이 우려되는 구조다. daraxonrasib 라벨에는 배아태아 독성 경고가 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S36",
+              "S15"
+            ]
+          },
+          {
+            "text": "치료역은 산출 근거가 없고, 피부와 점막 독성이 장기 병용 설계의 제약이 될 수 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S15"
+            ],
+            "note": "라벨 5.1항 수치."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 진도가 앞선 모달리티인 G12C 공유결합 소분자 기준으로 중이다. 다중 RAS(ON) 억제제는 독성이 더 넓어 하에 가까울 수 있으나 치료 중단율이 낮아 중으로 제안한다. 판단이 갈리는 지점이다. 분해제는 주입 관련 반응 80퍼센트(setidegrasib 1상)로 양상이 다르다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "G12C 선택형 공유결합 소분자",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "독성이 관리 가능하다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S11",
+                  "S13",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "다중 RAS(ON) 억제제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "야생형 RAS 억제로 피부, 점막, 위장관 독성이 더 넓어 하에 가까울 수 있다. 중단율이 낮아 판단이 갈리며 낮은 쪽 규칙을 병기한다. 사용자 확정 필요.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S11",
+                  "S13",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3",
+              "V4"
+            ]
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "미충족은 명확하다. G12C NSCLC 2차 치료의 무진행생존이 5.5개월에서 5.6개월 수준이었고(Krascendo 1에서 divarasib 9.8개월로 개선), G12D 선택형 약물 효능은 췌장암 3상 이전이며, 대장암 G12C 병용은 KRYSTAL-10 실패와 CodeBreaK 300 전체생존 불확실이 남았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S21",
+              "S25",
+              "S77",
+              "S20"
+            ],
+            "note": "서로 다른 임상의 수치로 직접 비교가 아니다."
+          },
+          {
+            "text": "그러나 주요 빈 칸을 선도 기업이 이미 선점했다. 1차 NSCLC는 Lilly, Roche, Merck, Bristol Myers Squibb가, 1차 췌장암은 Revolution Medicines와 Hengrui, Verastem, Astellas, Incyte가 3상을 시작했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S59",
+              "S58",
+              "S54",
+              "S70",
+              "S68",
+              "S65",
+              "S71"
+            ]
+          },
+          {
+            "text": "남은 공백은 비G12 변이(G13D, Q61H 등)의 선택형 치료, 내성 이후 치료, 신생항원 백신과 TCR-T 같은 면역 접근, 조기 병기(보조요법, 전암 병변 차단)다. 이 중 보조요법은 daraxonrasib 3상이 등록되었고 백신은 1상 단계다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S56",
+              "S47",
+              "S44"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "차별화 여지가 아직 비어 있는 모달리티가 있다는 점은 상 쪽 근거다. 항체, 방사성 의약품, CAR-T는 KRAS가 세포 내 단백질이라 직접 표적이 되기 어렵고, 변이 펩타이드 HLA 복합체를 표적으로 하는 TCR-T는 이번 조회에서 확인하지 못했다(미확인).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "Open Targets tractability에서 항체 모달리티의 Advanced Clinical이 false인 것과 일치. TCR-T 현황은 검색하지 못해 미확인이며 없다는 뜻이 아니다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "변이와 암종별로 갈려 하나의 등급이 어색한 축이다. G12C NSCLC만 보면 하에 가깝고, 비G12 변이와 비췌장암 RAS 변이만 보면 상에 가깝다. 판단이 갈려 낮은 쪽에 가까운 중으로 제안한다. 신규 진입 관점에서 상이 좋은 쪽이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "KRAS 변이 전체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "변이와 암종별로 갈려 하나의 등급이 어색하다. 낮은 쪽에 가까운 중으로 적었다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S17",
+                  "S21",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "variant",
+            "scope": "G12C(NSCLC)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선택형 약물이 이미 승인되고 1차 치료와 병용 3상이 진행되어 남은 공백이 적다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S17",
+                  "S21",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "비G12 변이",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "선택형 약물과 승인 근거가 거의 없어 비어 있는 자리가 많다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S17",
+                  "S21",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V4"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "KRAS는 Ras 계열 소형 GTPase로 GDP와 GTP를 결합하고 고유 GTPase 활성이 있으며, Ras-MAPK 경로의 신호 전달자로 증식과 생존을 조절한다. 세포막 안쪽 면에 지질로 고정되고 세포질과 내막계에도 분포한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "12번 염색체 25,205,246-25,326,473 구간(GRCh38, 음성 가닥)에 있다. UniProt P01116, Ensembl ENSG00000133703이다. 구조 자료(PDB)가 Open Targets에 다수 교차 등록되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "text": "단백질 아형은 K-Ras4A(2A)와 K-Ras4B(2B) 두 가지이며 C 말단 대체 엑손(IVA, IVB)이 다르다. 치료제는 아형이 아니라 변이로 구분된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "변이 단위로 보면 발암 변이는 주로 코돈 12, 13, 61에 모이고, G12C는 KRAS 변이 암의 약 15퍼센트를 차지한다. G12C는 시스테인을 이용한 공유결합 억제가 가능한 변이이고, G12D는 췌장암에서 가장 흔한 아미노산 치환이며(췌장 선암의 약 40퍼센트) NSCLC에서는 약 5퍼센트다. G12V, G12R, G13D, Q61H는 모두 현재 승인 약물이 변이 선택형이 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28",
+          "S26",
+          "S27"
+        ],
+        "note": "변이별 빈도의 모집단과 출처가 서로 달라 직접 비교가 아니다. Q61H, G13D의 암종별 빈도는 미확인."
+      },
+      {
+        "text": "전체 암 환자의 약 19퍼센트가 RAS 변이를 가지며(KRAS, NRAS, HRAS 합계) KRAS가 RAS 변이 암의 대부분을 차지한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31"
+        ],
+        "note": "KRAS 단독 비율은 원문 표에서 확인하지 못했다. 미확인."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "정상 세포에서 KRAS는 수용체 신호를 받아 GDP 결합(비활성)과 GTP 결합(활성) 사이를 오가며 RAF-MEK-ERK와 PI3K 같은 하류 경로를 켜고 끄는 분자 스위치다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S8"
+        ]
+      },
+      {
+        "text": "마우스에서 Kras를 제거하면 배아가 임신 12일에서 14일 사이에 사망한다. 이 연구는 N-ras와의 기능 중복이 부분적임을 보고했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "text": "Open Targets는 KRAS를 필수 유전자(isEssential true)로 분류하고, 기능 상실 제약 지표(lof)가 0.9998로 매우 높다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "지표의 정확한 정의(pLI 등)는 Open Targets 문서에서 확인하지 않았다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "발암 변이는 KRAS를 GTP 결합 활성형으로 유지시키는 우성 활성화 변이다. 췌장암 마우스 모델에서 유도형 KrasG12D는 종양 형성과 유지에 모두 필요했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "text": "생식세포 활성화 변이(Noonan 증후군의 V14I, T58I, D153V 등)는 GTP 가수분해 결함을 보이고 생화학적 특성이 변이마다 다르다. 이는 신호를 상시 켜는 방식임을 보여 주지만, 암의 체세포 변이와 같은 변이는 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S35"
+        ]
+      },
+      {
+        "text": "변이마다 약리 접근이 달라진다. G12C는 시스테인 12를 공유결합으로 수식하는 약물이 GDP 결합 상태를 잠그는 방식이 가능하다. 반면 G12D는 시스테인이 없어 다른 방식이 필요하며, 다중 RAS(ON) 억제제는 활성 GTP 결합 상태를 직접 겨냥한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39",
+          "S41",
+          "S28"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "RASopathy. Noonan 증후군 (KRAS 생식세포 활성화 변이)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "KRAS의 생식세포 신생 변이(V14I, T58I, D153V)가 Noonan 증후군 환자에서 보고되었고 재조합 단백질에서 GTP 가수분해 결함이 확인되었다. Open Targets는 Noonan 증후군에 대해 Orphanet, Genomics England, UniProt 변이 근거를 점수 1로 제공한다. 다만 KRAS 변이는 Noonan 증후군의 5퍼센트 미만이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S34",
+            "S1"
+          ],
+          "note": "Open Targets 증거 128건 중 10건을 조회해 데이터소스를 확인했다."
+        }
+      },
+      {
+        "name": "RASopathy. cardiofaciocutaneous 증후군 (KRAS 생식세포 활성화 변이)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "CFC 증후군 환자 43명 중 3명에서 KRAS 변이 2종이 확인되었다(BRAF 변이가 더 흔했다). 여러 생식세포 KRAS 변이의 생화학적 특성이 별도로 분석되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S35",
+            "S1"
+          ],
+          "note": "표본 수가 작아 증거 수준을 중으로 제안한다. Open Targets 연관 점수는 0.822(cardiofaciocutaneous syndrome 2형)이며 임상 성공확률이 아니다."
+        }
+      },
+      {
+        "name": "체세포 KRAS 활성화 변이 보유 암 (발암 원인 분획). 암종별 치료 대상은 therapeutic_indications 참조",
+        "evidence_level": "중",
+        "basis": {
+          "text": "췌장 선암에서 KRAS 변이 보유율은 92퍼센트(GENIE 1,032례 중 949례)이며 G12D 41퍼센트, G12V 32퍼센트, G12R 16퍼센트다. Open Targets 질환 연관에서 NSCLC, 위암, 급성 골수성 백혈병, 대장 선암 등이 체세포 변이 근거로 높게 나타난다. 마우스에서 KrasG12D가 췌장암 형성과 유지에 필요하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S1",
+            "S37"
+          ],
+          "note": "중 판정은 체세포 드라이버 분류 기준에 따른 것이다. Cancer Gene Census 등재 여부는 직접 확인하지 않았다(미확인). Open Targets 점수는 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "KRAS G12C 변이 NSCLC, 2차 이상 치료",
+        "stage": "승인",
+        "basis": {
+          "text": "sotorasib과 adagrasib이 이전 전신 치료를 받은 KRAS G12C 변이 NSCLC에서 FDA 승인(가속승인)을 받았다. 중국에서는 fulzerasib(2024-08)과 glecirasib(2025-05)이 같은 인구에 NMPA 승인을 받았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S13",
+            "S79",
+            "S78"
+          ],
+          "note": "중국 승인의 조건부 여부는 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "KRAS G12C 변이 전이성 대장암, 2차 이상 치료",
+        "stage": "승인",
+        "basis": {
+          "text": "sotorasib + panitumumab이 FDA 승인을 받았다(CodeBreaK 300). adagrasib + cetuximab의 가속승인은 KRYSTAL-10 실패 후 2026-09-01 철회되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S19",
+            "S77",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "RAS 변이(G12 중심) 전이성 췌장 선암, 2차 이상 치료",
+        "stage": "승인",
+        "basis": {
+          "text": "daraxonrasib이 2026-08-26 FDA 승인을 받았다. 라벨 적응증은 전이성 췌장 선암 환자에서 이전 전신 치료를 받았거나 다중 약제 요법 대상이 아닌 경우로, RAS 변이 검사를 요건으로 명시하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S16",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "name": "KRAS G12C 변이 NSCLC, 1차 치료와 조기 병기",
+        "stage": "임상",
+        "basis": {
+          "text": "olomorasib(SUNRAY-01), divarasib(Krascendo 2), calderasib, adagrasib이 1차 치료 병용 3상을 진행 중이며 calderasib은 절제 후 보조요법 3상도 등록했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S58",
+            "S60",
+            "S50"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "RAS 변이 NSCLC (G12C 외 포함)",
+        "stage": "임상",
+        "basis": {
+          "text": "daraxonrasib이 RAS 변이 NSCLC에서 docetaxel과 비교하는 3상 RASolve 301을 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "name": "KRAS G12D 변이 췌장암, NSCLC, 대장암",
+        "stage": "임상",
+        "basis": {
+          "text": "setidegrasib(분해제) 1상에서 NSCLC 부분반응 36퍼센트, 췌장암 반응 24퍼센트가 보고되었고, setidegrasib, zoldonrasib, GFH375, VS-7375, HRS-4642, INCB161734이 3상을 등록했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S65",
+            "S63",
+            "S69",
+            "S68",
+            "S70",
+            "S71"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "KRAS 변이 췌장암과 대장암의 최소 잔존 질환 (신생항원 백신)",
+        "stage": "임상",
+        "basis": {
+          "text": "ELI-002 2P 1상 AMPLIFY-201이 췌장암과 대장암 환자 25명에서 완료되었고, 변이 KRAS 펩타이드 백신 + ipilimumab + nivolumab 1상이 절제 후 췌장암에서 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S74",
+            "S48"
+          ]
+        }
+      },
+      {
+        "name": "KRAS 변이 췌장 전암 병변 (cancer interception)",
+        "stage": "전임상",
+        "basis": {
+          "text": "RAS(ON) 억제제를 이용한 췌장암 cancer interception이 마우스 모델에서 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44"
+          ],
+          "note": "논문 초록의 본문이 비어 있어 서지 정보와 제목 수준으로만 확인했다. 효과 크기는 미확인."
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "G12C 선택형 공유결합 억제다. 변이 시스테인 12를 수식해 GDP 결합 비활성 상태를 고정하고 GTP 재장전을 막는다. sotorasib, adagrasib, divarasib, olomorasib, calderasib, glecirasib, fulzerasib, garsorasib이 여기에 속한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39",
+          "S41",
+          "S17"
+        ],
+        "note": "garsorasib은 CT.gov 3상 등록(D-1553)으로 확인했으나 작용기전 서술은 개별 확인하지 않았다."
+      },
+      {
+        "text": "다중 RAS(ON) 억제다. daraxonrasib은 cyclophilin A와 이원 복합체를 이루어 GTP 결합 활성형 RAS에 결합하고 삼중 복합체로 하류 효과기 상호작용을 막으며 GTP 가수분해를 촉진한다. 야생형과 변이형 KRAS, NRAS, HRAS를 모두 억제한다. 변이 선택형 RAS(ON) 억제제로 zoldonrasib(G12D)과 elironrasib(G12C)이 개발 중이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S28",
+          "S43",
+          "S46"
+        ]
+      },
+      {
+        "text": "G12D 선택적 억제와 분해다. setidegrasib은 KRAS G12D 표적 단백질 분해제이며 정맥 투여한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "text": "면역 접근이다. 변이 KRAS 펩타이드 백신(ELI-002 2P 등)이 변이 특이 T세포 반응을 유도하려는 시도이며 1상 단계다. 변이 펩타이드 HLA 복합체를 겨냥하는 TCR-T는 이번 조회에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S47",
+          "S48"
+        ],
+        "note": "TCR-T 부분은 미확인."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(2026-12-24 조회)는 KRAS와 직접 결합하는 효과기로 RAF1(점수 0.853), BRAF(0.882), PIK3CA(0.914), PIK3CG, PIK3CD, PIK3CB, RASSF1(0.661), MAP3K1을 기재한다. KRAS를 켜는 GEF로 SOS1(0.834), SOS2, RASGEF1A, RASGEF1B, RASGEF1C, RAPGEF5가, 끄는 GAP으로 NF1(0.735)과 DAB2IP가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "괄호의 수치는 SIGNOR 관계 점수이며 근거 수준 지표이지 효능 지표가 아니다."
+        },
+        {
+          "text": "SIGNOR에는 KRAS에 대한 E3 리가아제 LZTR1의 유비퀴틴화(점수 0.249), SRC의 Tyr32와 Tyr64 인산화, PTPN11의 Tyr32 탈인산화, FNTA와 FNTB의 법니실화 관련 항목이 있다. RALGDS 등 RAL 축 효과기는 이번 조회의 KRAS 직접 항목에서 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "RAL 축은 자료 없음이 아니라 이번 조회 범위에서 미확인이다. 다른 Ras 동질 유전자를 통한 항목일 수 있다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt P01116에 매핑하는 사람 경로는 71건이다. 핵심은 RAF/MAP kinase cascade(R-HSA-5673001), SOS-mediated signalling(R-HSA-112412), Regulation of RAS by GAPs(R-HSA-5658442), Signaling by RAS mutants(R-HSA-6802949), RAS processing(R-HSA-9648002), Signaling downstream of RAS mutants(R-HSA-9649948)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S3",
+            "S5",
+            "S4",
+            "S6"
+          ]
+        },
+        {
+          "text": "WikiPathways의 Ras signaling(WP4223)과 MAPK signaling(WP382) 경로도에 KRAS 노드가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ],
+          "note": "경로도 내 개별 상호작용의 방향은 확인하지 않았다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Kras 결손 마우스는 임신 12일에서 14일 사이에 사망한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36"
+          ]
+        },
+        {
+          "text": "Open Targets는 마우스 표현형 92건을 집계하지만 이번 조회에서 반환된 것은 10건뿐이다. 반환 항목은 심장 형태 이상(심비대, 심실벽 얇아짐), 고혈압, 호중구와 백혈구 수 증가, 골수외 조혈, 귀 위치 이상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "나머지 82건은 조회하지 못했다. 반환 항목의 대립유전자는 서로 달라(예: Kras tm4.1Bbd, tm1Mok, tm1(Hras)Rdl) 단순 결손인지 활성화 변이 knock-in인지 구분하지 못했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets가 반환한 DepMap 자료는 10개 조직군의 465개 세포주 스크린이다(중복 포함 가능). geneEffect가 -0.5 이하인 스크린이 244건(52퍼센트), -1 이하가 90건(19퍼센트), 중앙값은 -0.52다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "python으로 반환 결과를 직접 집계했다. 임계값 -0.5와 -1은 작성자가 정한 기준이다. 반환된 조직군은 기타, 섬유모세포, 자궁경부, 말초 신경계, 장, 유방, 고환, 눈, 흉막, 자궁뿐이며 폐와 췌장 조직군은 이 응답에 없었다. 응답 크기 한계로 보이나 원인은 확인하지 않았다."
+        },
+        {
+          "text": "mutation 필드가 hotspot인 세포주 64개의 geneEffect 중앙값은 -1.63이고 51개가 -1 이하이며, 그 외 401개는 중앙값 -0.47에 39개가 -1 이하다. 장 조직군에서도 hotspot 44개는 중앙값 -1.75, 나머지 43개는 -0.73이다. 변이 보유 세포주가 야생형보다 KRAS 의존성이 훨씬 높다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "hotspot이 KRAS 핫스팟 변이를 뜻한다는 해석은 필드 정의를 확인하지 않은 추정이다. 비hotspot 세포주에도 -1 이하가 있어 KRAS 의존성이 변이에만 의존하지 않을 수 있다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "G12C 선택형 공유결합 억제는 변이 단백질만 억제하고 야생형 KRAS, NRAS, HRAS는 보존한다. 그래서 독성이 상대적으로 좁고 효과는 변이 보유 종양에 한정되지만, 야생형 RAS와 다른 동질 유전자를 통한 신호 복구에 취약하다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S38",
+            "S11"
+          ],
+          "note": "독성 수치는 라벨 기준."
+        },
+        {
+          "text": "다중 RAS(ON) 억제는 변이형과 야생형을 모두 억제해 G12D, G12V, G12R, G13, Q61 등 비G12C 변이를 한 약물로 다룰 수 있다. 대신 정상 조직의 야생형 RAS 억제로 피부, 점막, 위장관 독성이 나타난다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S23"
+          ]
+        },
+        {
+          "text": "G12D 선택형 억제와 분해는 변이 선택성을 유지하면서 비G12C 변이를 다루려는 접근이다. 분해제는 주입 관련 반응 80퍼센트와 효능이 1상 수준이며 경구 소분자와 투여 편의성에서 차이가 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        {
+          "text": "면역 접근은 변이 특이 T세포 반응을 유도해 최소 잔존 질환에서 재발을 막는 것이 목적이어서, 진행성 질환의 반응률보다 재발 지연이 평가 지표다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S47",
+            "S48"
+          ],
+          "note": "효과 크기는 1상 결과로 추정."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "RAF1과 BRAF를 통한 MEK와 ERK 인산화 축이 핵심이다. SIGNOR에서 KRAS는 RAF1(0.853), BRAF(0.882)를 활성화한다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S3"
+          ]
+        },
+        {
+          "text": "PIK3CA를 포함한 PI3K 계열을 통한 AKT 축이다. SIGNOR에서 KRAS는 PIK3CA(0.914)를 활성화한다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "text": "RASSF1과 RASSF5로 이어지는 효과기 축은 종양 억제 쪽 효과도 낼 수 있어 효과 방향이 맥락에 따라 달라질 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "SIGNOR는 관계 방향을 활성 증가로 기재하지만 RASSF 계열의 생리 역할 해석은 별도 확인이 필요하다."
+        },
+        {
+          "text": "NFE2L2 전사 조절과 해당 과정 증가(Glycolysis)는 SIGNOR에서 점수가 낮거나 세포 맥락 의존적이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "NFE2L2 0.418, Glycolysis 0.7이며 후자는 특정 세포 맥락에서만 기재."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "RAS 경로 하류 신호의 약력학 지표로 종양 생검의 ERK 인산화와 DUSP6 같은 ERK 표적 유전자 발현 감소를 쓸 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "note": "이번 조회에서 표준화 검증 자료를 확인하지 못했다. 작성자 제안이며 추정이다."
+        },
+        {
+          "text": "순환 종양 DNA의 변이 대립유전자 분율 변화는 탐색적 PD 지표 후보다. 이번 조회에서 검증 자료는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "note": "작성자 제안이며 추정이다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "G12C 억제제 획득 내성이 환자 검체에서 다양한 기전으로 보고되었다(세부 기전은 원문 확인 필요).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ]
+        },
+        {
+          "text": "daraxonrasib 내성은 KRAS 증폭, MYC 증폭, RTK 상향으로 보고되었고, G12D RAS(ON) 억제제 zoldonrasib 병용이 전임상 모델에서 내성 발생을 막았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43"
+          ]
+        },
+        {
+          "text": "대장암은 EGFR 상류 의존성과 MAPK 경로 적응성 재활성화가 강해 KRAS G12C 억제제 단독 효과가 제한되며, EGFR 억제제 병용이 근거가 되었다. 다만 병용도 임상별 성적이 갈렸다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S19",
+            "S77"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 수용체 티로신 키나제 신호가 GRB2와 SOS1 같은 GEF를 불러 KRAS의 GDP를 GTP로 교환시켜 KRAS가 켜진다. GAP(NF1 등)이 GTP 가수분해를 촉진해 다시 끈다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S4",
+            "S8"
+          ]
+        },
+        {
+          "text": "2단계. GTP 결합 KRAS가 RAF1과 BRAF에 결합해 MEK, ERK 순서의 인산화 연쇄를 켜고, 병행해 PIK3CA 같은 PI3K 계열을 켜서 AKT 축을 유지한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S3"
+          ]
+        },
+        {
+          "text": "3단계. 발암 변이(G12, G13, Q61)는 GAP 반응성과 고유 GTP 가수분해를 낮춰 KRAS를 GTP 상태에 머물게 해 하류 신호가 상시 켜진다. G12C 억제제는 GDP 상태를 잠그고, RAS(ON) 억제제는 GTP 상태를 직접 막는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S41",
+            "S15"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR(P01116 관계 46건 중 대표 항목), Reactome(UniProt 매핑 71개 경로 중 핵심 3건), WikiPathways(WP382)에서 생성했다. evidence_level은 SIGNOR 관계 점수가 0.7 이상이면 상, 0.4 이상 0.7 미만이면 중, 0.4 미만이면 하로 작성자가 임의 변환했고(스키마에 변환 기준이 없다), Reactome은 큐레이션 경로로 보고 상으로 두었다. 세포 맥락이 기재된 항목은 context_dependent를 true로 표시했다. 마우스(tax 10090)와 붉은털원숭이(tax 9534) 항목은 제외했다. RAL 축은 SIGNOR KRAS 항목에서 확인되지 않아 연결을 만들지 않았다.",
+        "edges": [
+          {
+            "source": "SOS1",
+            "target": "KRAS",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "GEF로 GDP를 GTP로 교환. SIGNOR 점수 0.834. Reactome SOS-mediated signalling(R-HSA-112412)과 일치",
+            "db_id": "SIGNOR-122075"
+          },
+          {
+            "source": "NF1",
+            "target": "KRAS",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "GAP 결합으로 활성 억제. SIGNOR 점수 0.735. 세포 맥락 BTO:0000007이 기재되어 맥락 의존으로 표시. 발암 변이는 GAP 반응이 저하됨",
+            "db_id": "SIGNOR-273661"
+          },
+          {
+            "source": "KRAS 활성화 상태",
+            "target": "GAP 조절 (Regulation of RAS by GAPs)",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome은 GAP 단백질이 RAS 고유 GTPase 활성을 자극한다고 기술. 경로 소속 확인이며 KRAS 노드 단위 반응의 방향은 개별 확인하지 않았다",
+            "db_id": "R-HSA-5658442"
+          },
+          {
+            "source": "LZTR1",
+            "target": "KRAS",
+            "effect": "억제",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "유비퀴틴화로 KRAS 양을 낮춤. SIGNOR 점수 0.249. 세포 맥락 기재(BTO:0000007). 점수가 낮음",
+            "db_id": "SIGNOR-269069"
+          },
+          {
+            "source": "PTPN11",
+            "target": "KRAS",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "Tyr32 탈인산화로 활성 증가. 점수 0.677. 세포 맥락 기재(BTO:0000007)",
+            "db_id": "SIGNOR-255982"
+          },
+          {
+            "source": "SRC",
+            "target": "KRAS",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr32 인산화로 활성 증가. 점수 0.675. 같은 효과에 대해 인산화 부위별 항목이 여러 개",
+            "db_id": "SIGNOR-278990"
+          },
+          {
+            "source": "KRAS",
+            "target": "RAF1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. 점수 0.853. 효과기 영역에 결합해 RAF를 막으로 이동시켜 활성화",
+            "db_id": "SIGNOR-78911"
+          },
+          {
+            "source": "KRAS",
+            "target": "BRAF",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. 점수 0.882",
+            "db_id": "SIGNOR-156906"
+          },
+          {
+            "source": "KRAS",
+            "target": "PIK3CA",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. 점수 0.914. PIK3CB(0.724), PIK3CG(0.785), PIK3CD(0.641)도 같은 방향",
+            "db_id": "SIGNOR-175204"
+          },
+          {
+            "source": "KRAS",
+            "target": "RASSF1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. 점수 0.661. 종양 억제 효과기로 알려져 하류 효과의 방향 해석이 필요",
+            "db_id": "SIGNOR-249585"
+          },
+          {
+            "source": "KRAS",
+            "target": "NFE2L2",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "전사 조절로 발현 증가. 점수 0.418",
+            "db_id": "SIGNOR-267361"
+          },
+          {
+            "source": "KRAS",
+            "target": "Glycolysis",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "세포 맥락 BTO:0000797에서 점수 0.7. 표현형 노드이며 분자 연결이 아니다",
+            "db_id": "SIGNOR-259372"
+          },
+          {
+            "source": "KRAS",
+            "target": "RAF/MAP kinase cascade (RAF1, BRAF, MEK, ERK)",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 확인. 효과 방향은 SIGNOR 개별 관계와 경로 정의에서 유추했으며 반응 단위로는 확인하지 않았다",
+            "db_id": "R-HSA-5673001"
+          },
+          {
+            "source": "KRAS",
+            "target": "MAPK signaling 경로도",
+            "effect": "미확인",
+            "evidence_level": "하",
+            "db": "wikipathways",
+            "context_dependent": false,
+            "note": "경로도에 KRAS 노드가 있는 것만 확인했고 개별 연결의 방향은 확인하지 않았다",
+            "db_id": "WP382"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "KRAS의 GDP와 GTP 순환을 나란히 비교하는 그림. 정상 상태에서는 GEF와 GAP이 순환을 조절하고, 발암 변이 상태에서는 GAP 반응이 저하되어 GTP 상태가 쌓여 RAF와 PI3K를 상시 켠다. G12C 억제제와 RAS(ON) 억제제의 작용 지점을 함께 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "생식세포 KRAS 활성화 변이가 Noonan 증후군과 CFC 증후군의 원인이며 서로 다른 연구진이 독립적으로 보고했다(Noonan 환자 5명과 CFC 환자 1명의 변이, CFC 환자 43명 중 3명). 변이 단백질은 GTP 가수분해 결함을 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S33",
+            "S35"
+          ]
+        },
+        {
+          "text": "Open Targets에서 Noonan 증후군 3형에 Orphanet, Genomics England, UniProt 변이 근거가 있고, 체세포 변이 근거는 NSCLC, 췌장 선암, 대장 선암, 위암 등에서 높다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "Open Targets 유전자 제약 지표는 기능 상실 불내성(lof 0.9998)을 가리킨다. 사람에서 KRAS 기능 상실이 질환을 일으킨다는 보고는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "상 기준(희귀변이의 기능 획득이 질환과 인과로 연결되고 독립 코호트에서 재현)을 형식상 충족할 수 있으나, 확인된 질환은 발달 질환(RASopathy)이고 치료 대상인 암의 인과 근거는 체세포 변이(중 기준)다. 발달 질환의 유전학이 항암 치료 효과를 직접 예측하지는 않는다. 판단이 갈려 낮은 쪽인 중으로 제안한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S32",
+            "S33",
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "상 가능성이 있는 사례다. 체세포 드라이버와 생식세포 인과를 한 기둥에 합쳐 평가해야 하는 점이 기준의 맹점이다. 상위 모델 검토 필요.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "생식세포 RASopathy(Noonan 증후군 등)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "생식세포 활성화 변이의 인과가 확립되어 단독으로는 상 후보다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S32",
+                "S33",
+                "S35"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "체세포 드라이버와 생식세포 인과를 한 기둥에서 판정하는 것이 기준의 맹점이다. 상위 모델 검토 필요."
+        },
+        {
+          "scope_type": "variant",
+          "scope": "체세포 드라이버",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "암 체세포 드라이버로 분류된다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S32",
+                "S33",
+                "S35"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "유전적 근거. 유도형 KrasG12D는 마우스 췌장암의 형성과 유지에 모두 필요했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37"
+          ]
+        },
+        {
+          "text": "약리적 근거. AMG 510(sotorasib)은 면역 정상 마우스에서 항종양 면역을 유도했고, MRTX849(adagrasib)는 KRAS G12C 변이 암의 마우스 모델과 환자에서의 치료 감수성을 평가한 논문이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S41"
+          ]
+        },
+        {
+          "text": "RAS(ON) 억제제를 이용한 췌장암 cancer interception이 마우스 모델에서 보고되었고, daraxonrasib 내성 기전이 전임상 모델에서 분석되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S43"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "전임상에서의 변이별 반응 폭이 임상과 일치하지 않는다. 대장암 세포주는 G12C 억제제 단독 의존성이 NSCLC보다 낮고 EGFR 신호로 복구되어, 전임상 퇴행이 임상 반응으로 이어지지 않는 사례가 있다(KRYSTAL-10).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S45",
+            "S77"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "독립된 2개 이상 모델과 환자 유래 모델에서 유전적 제거와 약리 억제 모두 확인되어 상으로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "G12C. CodeBreaK 200(sotorasib)과 KRYSTAL-12(adagrasib) 두 무작위 3상이 docetaxel 대비 1차 평가변수인 무진행생존을 충족했고 Krascendo 1에서 divarasib이 두 약물보다 우월했다. FDA 승인 2건이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S21",
+            "S25",
+            "S12",
+            "S14"
+          ]
+        },
+        {
+          "text": "다중 RAS. RASolute 302에서 daraxonrasib이 두 주요 평가변수(RAS G12 집단의 전체생존과 무진행생존)를 충족했다. RAS G12 집단 전체생존 13.2개월 대 6.6개월, 위험비 0.40.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S53"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "대장암 병용은 갈린다. CodeBreaK 300은 무진행생존을 충족했으나 전체생존은 유의하지 않았고, KRYSTAL-10은 모든 주요 평가변수를 충족하지 못했다. G12D는 1상 자료뿐이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S20",
+            "S77",
+            "S26"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "임상에서 실제로 조절된 변이 G12C와 다중 RAS 억제 기준이다. 변이별로 등급이 다르다(G12D 하, G13D와 Q61H 하 또는 자료 없음). 한 기둥에 변이별 등급을 담지 못해 요약 등급으로 제안한다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "G12C",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S17",
+                "S21",
+                "S25"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "G12D",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "선택형 약물은 단일군 초기 임상이다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S17",
+                "S21",
+                "S25"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "다중 RAS(ON) 억제제(췌장암 2차 이상)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S17",
+                "S21",
+                "S25"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 Kras 완전 결손은 배아 치사라 만성 억제의 정상 조직 영향을 평가하기 어렵고, 조건부 결손이나 약리 억제 모델이 필요하다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "text": "췌장암 유전자 변형 마우스 모델은 KrasG12D 중심이다. 사람 종양의 변이 다양성(G12V, G12R 등)과 공변이(TP53, CDKN2A, SMAD4)를 모두 반영하지 못하고, 변이별 예후 차이는 사람 코호트에서만 관찰되었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37",
+          "S27"
+        ]
+      },
+      {
+        "text": "daraxonrasib 라벨에 배아태아 독성 경고가 있다. 종간 노출 비교 수치는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "KRAS 아미노산 서열의 사람과 마우스 간 보존도, 약물의 종간 결합 선택성은 이번 조회에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "FDA 비임상 리뷰 문서와 각 약물 논문의 비임상 항에서 확인할 것. sotorasib과 adagrasib 모두 면역 정상 마우스와 사람 세포주 이종이식에서 평가되었다는 점만 확인했다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "승인 라벨에는 약력학 지표가 환자 선별 기준으로 쓰이지 않는다. 환자 선별은 변이 검사이고(G12C), daraxonrasib은 라벨상 RAS 변이 검사를 요건으로 하지 않는다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S15"
+        ]
+      },
+      {
+        "text": "ERK 인산화와 ERK 표적 유전자, 순환 종양 DNA의 변이 대립유전자 분율이 탐색적 PD 후보다. 규제 승인 PD 마커는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "대장암에서 반응률과 생존 결과가 갈린다. adagrasib + cetuximab은 KRYSTAL-10에서 객관적 반응률이 47퍼센트 대 16퍼센트로 높았으나 무진행생존(7.5개월 대 8.1개월)과 전체생존(21.6개월 대 21.7개월)이 개선되지 않았다. 단일군 반응률이 생존 이득으로 이어지지 않은 사례다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S77"
+        ],
+        "note": "1차 논문 미확인. 전문 매체 보도 기준."
+      },
+      {
+        "text": "sotorasib + panitumumab(960 mg)은 무진행생존이 개선되었으나(5.6개월 대 2.2개월) 전체생존은 위험비 0.70(95% CI 0.41-1.18)으로 유의하지 않았고 교차투여가 허용되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S20"
+        ]
+      },
+      {
+        "text": "KRAS G12C 억제제 3상 중 CodeBreaK 200의 무진행생존 개선폭(1.1개월)은 작고, 같은 G12C 군에서 divarasib이 두 약물보다 무진행생존 4.1개월, 전체생존 5.7개월 우월했다. 선도 약물 간 효력 차이가 크다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S25"
+        ],
+        "note": "서로 다른 임상의 수치로 직접 비교가 아니다. 위 divarasib 수치는 Krascendo 1 내 대조군 대비다."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "변이 선택형 G12D 억제제가 다중 RAS 억제제 대비 효능과 독성에서 우월한가. 현재 직접 비교 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S26",
+          "S23"
+        ]
+      },
+      {
+        "text": "G12C 억제제를 1차 치료에서 면역항암제와 병용하면 단독 또는 순차 대비 이득이 있는가. 3상 SUNRAY-01, Krascendo 2, calderasib 시험이 진행 중이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S59",
+          "S58",
+          "S60"
+        ]
+      },
+      {
+        "text": "STK11, KEAP1 같은 공변이가 G12C 억제제 반응을 바꾸는가. 이번 조회에서 해당 자료는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "다중 RAS 억제의 야생형 RAS 억제로 인한 장기 독성과 병용 가능성은 어떠한가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S15",
+          "S23"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "G12C 선택형 공유결합 소분자 (sotorasib, adagrasib, divarasib, olomorasib, calderasib, glecirasib, fulzerasib, garsorasib)",
+        "binding_site": "변이 시스테인 12. GDP 결합 비활성 상태를 선택적으로 수식하며 알로스테릭하게 GTP 친화도와 효과기 상호작용을 조절한다",
+        "resistance": "획득 내성 기전이 보고됨(Awad 2021). 세부 기전은 원문 확인 필요",
+        "assessment": {
+          "text": "검증이 끝난 모달리티다. 무작위 3상 3건과 FDA 승인 2건이 있고 divarasib이 1세대를 능가했다. 대장암에서는 단독 효과가 낮아 EGFR 억제제 병용이 필요하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S21",
+            "S25",
+            "S38",
+            "S39"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "다중 RAS(ON) 삼중 복합체 억제제 (daraxonrasib), 변이 선택형 RAS(ON) 억제제 (zoldonrasib, elironrasib)",
+        "binding_site": "cyclophilin A와 이원 복합체를 만든 뒤 GTP 결합 활성형 RAS에 결합한다. 변이 선택형은 G12D 또는 G12C에 특이적이다",
+        "resistance": "KRAS 증폭, MYC 증폭, RTK 상향. G12D 선택형 억제제 병용으로 전임상에서 내성 발생이 억제됨",
+        "assessment": {
+          "text": "daraxonrasib은 무작위 3상 1건으로 췌장암 2차에서 전체생존을 개선하고 FDA 승인을 받았다. 야생형 RAS 억제에서 오는 피부와 점막 독성이 특징이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S23",
+            "S43"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "G12D 선택형 소분자와 분해제 (setidegrasib, zoldonrasib, GFH375 또는 VS-7375, HRS-4642, INCB161734)",
+        "binding_site": "G12D는 시스테인이 없어 공유결합이 아닌 방식이 필요하다. 분해제는 변이 KRAS를 단백질 분해 경로로 유도한다. 개별 약물의 결합 부위는 미확인",
+        "resistance": "미확인. 다중 RAS 억제제 내성 모델에서 G12D 선택형 병용이 내성을 지연시켰다",
+        "assessment": {
+          "text": "1상 단계다. setidegrasib 600 mg에서 NSCLC 반응 36퍼센트, 췌장암 반응 24퍼센트이며 주입 관련 반응 80퍼센트였다. 3상이 막 등록되기 시작했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S65",
+            "S69",
+            "S70"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "변이 KRAS 신생항원 면역치료 (펩타이드 백신 ELI-002 2P 등. TCR-T는 미확인)",
+        "binding_site": "변이 펩타이드와 HLA 복합체. HLA 제한이 있어 환자군이 좁아질 수 있다(추정)",
+        "resistance": "항원 소실과 HLA 발현 저하(추정). 이번 조회에서 확인된 임상 자료는 없다",
+        "assessment": {
+          "text": "1상 결과 수준이다. AMPLIFY-201은 최소 잔존 질환 환자 25명 대상 1상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S74",
+            "S48"
+          ]
+        }
+      },
+      {
+        "modality": "항체 모달리티 (직접 항체, ADC, CAR-T)",
+        "binding_site": "KRAS는 세포 내 단백질이며 세포 표면에 노출되지 않는다. Open Targets tractability에서 항체 항목의 Advanced Clinical이 false다",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "직접 표적화는 적합하지 않다. 세포 표면에 제시되는 변이 펩타이드 HLA 복합체를 겨냥하는 방식만 가능하다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt 조직 특이성 항목은 표피 발현만 기재한다. 그 외 조직별 발현은 이번 조회에서 확인하지 않았다(미확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "KRAS는 거의 모든 조직에서 발현하는 것으로 알려져 있으나 이 문서에서는 근거 자료를 확인하지 않았다."
+        },
+        {
+          "text": "Open Targets는 KRAS를 필수 유전자로 분류하고 마우스 결손은 배아 치사다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S36"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "daraxonrasib은 피부 독성 86퍼센트(3등급 10퍼센트, 투여 중단 24퍼센트), 구내염 57퍼센트(3등급 9퍼센트), 설사 63퍼센트(3등급 6퍼센트), 위장관 천공 0.9퍼센트이며 치명 사례 1건이 있다. 예방적 국소 스테로이드와 보습제 등을 권고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        {
+          "text": "RASolute 302에서 daraxonrasib의 3등급 이상 이상반응은 61.8퍼센트, 화학요법은 69.6퍼센트였고 치료 연관 이상반응으로 인한 중단은 1.2퍼센트 대 11.2퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "G12C 선택형 약물은 간독성, 위장관 이상반응, 간질성 폐질환이 공통 경고다. sotorasib은 간독성 27퍼센트(3등급 이상 16퍼센트)와 ILD 2.2퍼센트(치명 1건), adagrasib은 위장관 이상반응 89퍼센트와 QTc 연장과 간독성 37퍼센트가 경고 항목이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S13"
+          ],
+          "note": "두 약물의 라벨 수치는 서로 다른 모집단의 값으로 직접 비교가 아니다."
+        },
+        {
+          "text": "RAS 억제제는 계열적으로 피부와 점막, 위장관 독성이 두드러지며 daraxonrasib은 간질성 폐질환도 경고 항목이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거는 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "라벨의 용량 조절표(daraxonrasib 300 mg에서 200 mg, 150 mg 두 단계 감량)만 확인했다. 비율이나 노출 한계는 산출하지 않았다."
+      }
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "췌장 선암의 KRAS 변이 보유 비율",
+          "value": "92",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ],
+          "unit": "퍼센트",
+          "population": "AACR GENIE Pancreas v1.2, 적격 1,032례 중 949례",
+          "note": "췌장암 전체의 RAS 변이 비율은 RASolute 302에서 무작위 환자의 97퍼센트가 RAS 변이였다(국소 검사)."
+        },
+        {
+          "name": "췌장 선암 KRAS 변이 중 G12D 비율",
+          "value": "41",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ],
+          "unit": "퍼센트",
+          "population": "KRAS 변이 949례 중 390례",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "췌장 선암 KRAS 변이 중 G12V 비율",
+          "value": "32",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ],
+          "unit": "퍼센트",
+          "population": "KRAS 변이 949례 중 305례",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "name": "췌장 선암 KRAS 변이 중 G12R 비율",
+          "value": "16",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ],
+          "unit": "퍼센트",
+          "population": "KRAS 변이 949례 중 149례",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "name": "NSCLC 중 KRAS G12D 비율",
+          "value": "5",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ],
+          "unit": "퍼센트",
+          "note": "원문 초록 인용. 모집단은 확인하지 못했다.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "NSCLC 중 KRAS G12C 비율",
+          "value": "약 13",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S30"
+          ],
+          "unit": "퍼센트",
+          "note": "문헌 인용값이며 모집단과 인종 구성은 확인하지 못했다. 다른 문헌은 진행성 비편평 NSCLC에서 10-13퍼센트로 기재(PMID 42208631).",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "전이성 대장암 중 KRAS G12C 비율",
+          "value": "3-4",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ],
+          "unit": "퍼센트",
+          "note": "CodeBreaK 300 초록 인용.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "KRAS 변이 암 중 G12C 비율",
+          "value": "약 15",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ],
+          "unit": "퍼센트",
+          "note": "Nature 2024 초록의 인용값(암종 가중 평균). 모집단은 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "전체 암 환자 중 RAS(KRAS, NRAS, HRAS) 변이 보유 비율",
+          "value": "약 19",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ],
+          "unit": "퍼센트",
+          "note": "KRAS 단독 비율은 미확인."
+        },
+        {
+          "name": "Q61H와 G13D의 암종별 빈도",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S28"
+          ],
+          "note": "코돈 12, 13, 61이 흔한 발암 변이 부위라는 서술만 확인했다. 수치는 확인하지 못했다.",
+          "variant_ids": [
+            "V4"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "sotorasib (LUMAKRAS)",
+          "criterion": "KRAS G12C 변이. FDA 승인 검사로 확인",
+          "assay": "FDA 승인 검사. 임상에서는 QIAGEN therascreen KRAS RGQ PCR Kit(조직, 중앙검사실)",
+          "source_ids": [
+            "S11"
+          ],
+          "note": "대장암은 fluoropyrimidine, oxaliplatin, irinotecan 치료력이 있는 경우.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "adagrasib (KRAZATI)",
+          "criterion": "KRAS G12C 변이",
+          "assay": "FDA 승인 검사(이름은 확인하지 않음). 라벨은 KRYSTAL-1에서 therascreen KRAS RGQ PCR Kit를 후향적으로 쓴 것으로 기재",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "검사 세부 지침은 라벨 본문 확인 필요.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "daraxonrasib (RASONQUE)",
+          "criterion": "라벨상 RAS 변이 검사를 요건으로 명시하지 않음. RASolute 302는 국소 검사로 RAS 변이 여부를 문서화한 환자를 대상으로 하고 1차 평가변수는 RAS G12 집단",
+          "assay": "국소 검사(검사법 미확인)",
+          "source_ids": [
+            "S15",
+            "S23"
+          ],
+          "note": "무작위 환자의 92퍼센트가 RAS G12, 5퍼센트가 G13 또는 Q61, 3퍼센트가 RAS 변이 미검출이었다.",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "program": "divarasib (Krascendo 1)",
+          "criterion": "KRAS G12C 변이 NSCLC",
+          "assay": "미확인",
+          "source_ids": [
+            "S25",
+            "S57"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "G12D 선택형 약물 (setidegrasib 등)",
+          "criterion": "KRAS G12D 변이",
+          "assay": "미확인",
+          "source_ids": [
+            "S26",
+            "S65"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "sotorasib과 adagrasib은 FDA 승인 동반진단으로 KRAS G12C를 확인하며 라벨이 FDA 동반진단 목록을 가리킨다. therascreen KRAS RGQ PCR Kit는 CodeBreaK 100과 KRYSTAL-1에서 조직 검사에 쓰였다. 승인 동반진단 제품의 개별 명칭은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S13"
+          ],
+          "note": "승인 검사 목록은 FDA 동반진단 페이지에서 별도 확인 필요."
+        },
+        {
+          "text": "daraxonrasib은 라벨에서 동반진단을 요구하지 않는다. 비G12 변이와 야생형까지 포함한 전체 집단에서도 RASolute 302가 유의했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S23"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S31"
+          ],
+          "note": "변이별 환자 수를 산출하려면 암종별 연간 신규 환자 수와 변이 빈도를 곱해야 하나 신규 환자 수 출처를 이번에 확보하지 못했다. 추정하지 않는다. 확보되면 산출식(암종별 연간 신규 환자 수 x 해당 변이 빈도 x 치료 차수 해당 비율)을 함께 적을 것."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov API v2에서 intervention 질의로 sotorasib, adagrasib, divarasib, olomorasib, glecirasib, JAB-21822, fulzerasib, GFH925, IBI351, garsorasib, D-1553, opnurasib, JDQ443, calderasib, MK-1084, daraxonrasib, RMC-6236, zoldonrasib, elironrasib, setidegrasib, ASP3082, HRS-4642, VS-7375, GFH375, INCB161734, MRTX1133을 상태 모집 중, 모집 완료 후 진행, 완료, 종료 포함으로 조회했다(단계 3상 우선 조회 후 1에서 2상 별도 조회). 응답 크기 한계로 일부 3상이 누락되었을 수 있다. 상위 12개 프로그램만 수록했고 HRS-4642(NCT07232875), INCB161734(NCT07522073), garsorasib(NCT06300177), opnurasib, MRTX1133 등은 failures, 축 근거, entry_window에서만 다룬다. 연구자 주도 임상은 제외했다.",
+      "programs": [
+        {
+          "drug": "sotorasib (LUMAKRAS)",
+          "company": "Amgen",
+          "modality": "KRAS G12C 공유결합 소분자",
+          "highest_phase": "승인",
+          "line": "2차 이상(NSCLC), 대장암 병용 3차 이상",
+          "indication": "NSCLC(가속승인, 2021-05-28), 대장암 + panitumumab",
+          "key_trials": [
+            "NCT04303780",
+            "NCT05198934",
+            "NCT05920356",
+            "NCT06252649"
+          ],
+          "status": "FDA 승인. 1차 NSCLC 3상(CodeBreaK 202)과 대장암 FOLFIRI 병용 3상 진행",
+          "source_ids": [
+            "S11",
+            "S12",
+            "S49",
+            "S51",
+            "S75"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "adagrasib (KRAZATI)",
+          "company": "Bristol Myers Squibb (Mirati Therapeutics 인수)",
+          "modality": "KRAS G12C 공유결합 소분자",
+          "highest_phase": "승인",
+          "line": "2차 이상(NSCLC)",
+          "indication": "NSCLC(가속승인, 2022-12-12). 대장암 병용 적응증은 2026-09-01 철회",
+          "key_trials": [
+            "NCT04685135",
+            "NCT04793958",
+            "NCT06875310",
+            "NCT04613596"
+          ],
+          "status": "FDA 승인. 1차 병용 3상 진행. 대장암 확증 3상 실패",
+          "source_ids": [
+            "S13",
+            "S14",
+            "S50",
+            "S52",
+            "S77"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "daraxonrasib (RASONQUE, RMC-6236)",
+          "company": "Revolution Medicines",
+          "modality": "다중 RAS(ON) 삼중 복합체 억제제 (경구)",
+          "highest_phase": "승인",
+          "line": "2차 이상(췌장암)",
+          "indication": "전이성 췌장 선암(승인, 2026-08-26). RAS 변이 NSCLC, 1차 췌장암, 절제 후 췌장암 3상 진행",
+          "key_trials": [
+            "NCT06625320",
+            "NCT07491445",
+            "NCT06881784",
+            "NCT07252232"
+          ],
+          "status": "FDA 승인. 3상 3건 추가 진행",
+          "source_ids": [
+            "S15",
+            "S16",
+            "S53",
+            "S54",
+            "S55",
+            "S56",
+            "S24"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "drug": "divarasib",
+          "company": "Roche",
+          "modality": "KRAS G12C 공유결합 소분자 (2세대)",
+          "highest_phase": "3상",
+          "line": "2차 이상(NSCLC), 1차 병용",
+          "indication": "KRAS G12C NSCLC",
+          "key_trials": [
+            "NCT06497556",
+            "NCT06793215",
+            "NCT07541170"
+          ],
+          "status": "Krascendo 1 결과가 NEJM에 게재(2026-10). 허가 신청 여부는 미확인",
+          "source_ids": [
+            "S25",
+            "S57",
+            "S58"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "olomorasib (LY3537982)",
+          "company": "Eli Lilly",
+          "modality": "KRAS G12C 공유결합 소분자",
+          "highest_phase": "3상",
+          "line": "1차 치료",
+          "indication": "KRAS G12C NSCLC 1차 치료",
+          "key_trials": [
+            "NCT06119581",
+            "NCT06890598"
+          ],
+          "status": "SUNRAY-01 모집 중",
+          "source_ids": [
+            "S59"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "calderasib (MK-1084)",
+          "company": "Merck (Merck Sharp & Dohme LLC)",
+          "modality": "KRAS G12C 소분자",
+          "highest_phase": "3상",
+          "line": "1차 병용과 조기 병기",
+          "indication": "NSCLC, 보조요법, 대장암",
+          "key_trials": [
+            "NCT06345729",
+            "NCT07190248",
+            "NCT06997497",
+            "NCT07431827",
+            "NCT07554339"
+          ],
+          "status": "3상 5건 모집 중",
+          "source_ids": [
+            "S60",
+            "S61"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "glecirasib (JAB-21822)",
+          "company": "Jacobio Pharmaceuticals (중국 3상 스폰서 Allist Pharmaceuticals)",
+          "modality": "KRAS G12C 소분자",
+          "highest_phase": "승인",
+          "line": "2차 이상 (중국 NSCLC)",
+          "indication": "KRAS G12C NSCLC. 중국 NMPA 승인 2025-05-22",
+          "key_trials": [
+            "NCT06416410"
+          ],
+          "status": "중국 승인. JAB-3312 병용 1차 3상 모집 중",
+          "source_ids": [
+            "S78",
+            "S62"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "중국"
+          ]
+        },
+        {
+          "drug": "fulzerasib (GFH925, IBI351)",
+          "company": "GenFleet Therapeutics (중국 권리 Innovent Biologics)",
+          "modality": "KRAS G12C 소분자",
+          "highest_phase": "승인",
+          "line": "2차 이상 (중국 NSCLC)",
+          "indication": "KRAS G12C NSCLC. 중국 NMPA 승인 2024-08",
+          "key_trials": [
+            "NCT06936644",
+            "NCT06959589"
+          ],
+          "status": "중국 승인. 3상 등록은 이번 조회에서 확인하지 못함(2상만 확인)",
+          "source_ids": [
+            "S79"
+          ],
+          "note": "승인의 조건부 여부는 확인하지 못했다. NCT06936644와 NCT06959589는 ClinicalTrials.gov에서 확인한 2상이다.",
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "중국"
+          ]
+        },
+        {
+          "drug": "zoldonrasib",
+          "company": "미확인",
+          "modality": "KRAS G12D 선택형 RAS(ON) 억제제",
+          "highest_phase": "3상",
+          "line": "1차 병용",
+          "indication": "KRAS G12D NSCLC, 대장암, 췌장암(daraxonrasib 병용)",
+          "key_trials": [
+            "NCT07777822",
+            "NCT07621718",
+            "NCT07805954"
+          ],
+          "status": "3상 3건 모집 중",
+          "source_ids": [
+            "S63",
+            "S64"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "setidegrasib (ASP3082)",
+          "company": "Astellas",
+          "modality": "KRAS G12D 표적 단백질 분해제 (정맥)",
+          "highest_phase": "3상",
+          "line": "1차 병용과 2차 이상",
+          "indication": "KRAS G12D 췌장암, NSCLC",
+          "key_trials": [
+            "NCT05382559",
+            "NCT07409272",
+            "NCT07566052"
+          ],
+          "status": "1상 결과 NEJM 게재(2026). 3상 2건 모집 중",
+          "source_ids": [
+            "S26",
+            "S65",
+            "S67",
+            "S66"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "VS-7375 (GFH375)",
+          "company": "Verastem (중국 등 권리는 GenFleet)",
+          "modality": "KRAS G12D 소분자 (경구)",
+          "highest_phase": "3상",
+          "line": "1차 및 2차 이상",
+          "indication": "KRAS G12D 췌장암, NSCLC, 대장암",
+          "key_trials": [
+            "NCT07963059",
+            "NCT07262567",
+            "NCT07668752",
+            "NCT07913360"
+          ],
+          "status": "3상 4건 모집 중 또는 시작 전",
+          "source_ids": [
+            "S68",
+            "S69",
+            "S82"
+          ],
+          "note": "같은 약물이 서구 권리는 VS-7375, 중국 권리는 GFH375로 불린다(Verastem 문서 기준).",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "ELI-002 2P",
+          "company": "미확인",
+          "modality": "변이 KRAS 펩타이드 백신",
+          "highest_phase": "1상",
+          "line": "최소 잔존 질환",
+          "indication": "KRAS 변이 췌장암, 대장암",
+          "key_trials": [
+            "NCT04853017"
+          ],
+          "status": "AMPLIFY-201 1상 완료(n=25)",
+          "source_ids": [
+            "S47",
+            "S74"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "sotorasib (CodeBreaK 200, NSCLC 2차)",
+        "trial_id": "NCT04303780",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "5.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "개월",
+            "arm": "sotorasib",
+            "population": "KRAS G12C NSCLC, 이전 치료 후",
+            "trial_id": "NCT04303780"
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "4.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "개월",
+            "arm": "docetaxel",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT04303780"
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.66",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "ci": "95% CI 0.51-0.86",
+            "arm": "sotorasib 대 docetaxel",
+            "trial_id": "NCT04303780"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응이 sotorasib 33퍼센트, docetaxel 40퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "adagrasib (KRYSTAL-12, NSCLC 2차)",
+        "trial_id": "NCT04685135",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "5.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "unit": "개월",
+            "arm": "adagrasib",
+            "population": "KRAS G12C NSCLC, 이전 치료 후",
+            "trial_id": "NCT04685135"
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "3.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "unit": "개월",
+            "arm": "docetaxel",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT04685135"
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "ci": "95% CI 0.45-0.76",
+            "arm": "adagrasib 대 docetaxel",
+            "trial_id": "NCT04685135"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응이 adagrasib 47퍼센트, docetaxel 46퍼센트였고 치료 관련 사망이 각각 1퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "divarasib (Krascendo 1, NSCLC 2차 이상)",
+        "trial_id": "NCT06497556",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "9.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "개월",
+            "arm": "divarasib 400 mg",
+            "population": "KRAS G12C NSCLC, 이전 치료 후",
+            "trial_id": "NCT06497556"
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "5.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "개월",
+            "arm": "sotorasib 또는 adagrasib",
+            "population": "같은 임상의 대조군(무작위 338명 중 sotorasib 156명, adagrasib 15명 선택)",
+            "trial_id": "NCT06497556"
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "ci": "95% CI 0.44-0.76",
+            "arm": "divarasib 대 대조군",
+            "trial_id": "NCT06497556"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "17.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "개월",
+            "arm": "divarasib",
+            "population": "같은 임상. 중간 분석",
+            "trial_id": "NCT06497556"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "12.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "개월",
+            "arm": "sotorasib 또는 adagrasib",
+            "population": "같은 임상. 중간 분석",
+            "trial_id": "NCT06497556"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.56",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "ci": "95% CI 0.41-0.78",
+            "arm": "divarasib 대 대조군",
+            "trial_id": "NCT06497556"
+          },
+          {
+            "name": "확정 객관적 반응률",
+            "value": "58.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "퍼센트",
+            "arm": "divarasib",
+            "population": "같은 임상",
+            "trial_id": "NCT06497556"
+          },
+          {
+            "name": "확정 객관적 반응률",
+            "value": "32.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "퍼센트",
+            "arm": "sotorasib 또는 adagrasib",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT06497556"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 또는 4등급 치료 관련 이상반응이 divarasib 24.6퍼센트, 대조군 34.5퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "daraxonrasib (RASolute 302, 췌장암 2차 이상)",
+        "trial_id": "NCT06625320",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값 (RAS G12 집단)",
+            "value": "13.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "daraxonrasib",
+            "population": "RAS G12 변이 췌장암, 이전 치료 후",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "전체생존 중앙값 (RAS G12 집단)",
+            "value": "6.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "전체생존 위험비 (RAS G12 집단)",
+            "value": "0.40",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "arm": "daraxonrasib 대 화학요법",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "무진행생존 중앙값 (RAS G12 집단)",
+            "value": "7.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "daraxonrasib",
+            "population": "같은 임상",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "무진행생존 중앙값 (RAS G12 집단)",
+            "value": "3.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "전체생존 중앙값 (전체 집단, n=500)",
+            "value": "13.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "daraxonrasib (n=248)",
+            "population": "RAS G12, G13, Q61 변이 또는 변이 미검출 포함",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "전체생존 중앙값 (전체 집단, n=500)",
+            "value": "6.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "화학요법 (n=252)",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "무진행생존 위험비 (전체 집단)",
+            "value": "0.49",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "arm": "daraxonrasib 대 화학요법",
+            "trial_id": "NCT06625320"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응이 daraxonrasib 61.8퍼센트, 화학요법 69.6퍼센트였다. 치료 연관 이상반응으로 인한 중단은 1.2퍼센트 대 11.2퍼센트였다. 피부 독성 86퍼센트, 구내염 57퍼센트가 대표 독성이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23",
+              "S15"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "sotorasib + panitumumab (CodeBreaK 300, 대장암 3차 이상)",
+        "trial_id": "NCT05198934",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "5.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "개월",
+            "arm": "sotorasib 960 mg + panitumumab",
+            "population": "KRAS G12C 화학요법 불응 대장암",
+            "trial_id": "NCT05198934"
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "2.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "개월",
+            "arm": "표준 치료 대조군",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT05198934"
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.49",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "ci": "95% CI 0.30-0.80",
+            "arm": "960 mg 병용군 대 대조군",
+            "trial_id": "NCT05198934"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.70",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "ci": "95% CI 0.41-1.18, p=0.20",
+            "arm": "960 mg 병용군 대 대조군",
+            "population": "전체생존 분석(JCO 2025)",
+            "trial_id": "NCT05198934"
+          },
+          {
+            "name": "객관적 반응률 (갱신)",
+            "value": "30.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "unit": "퍼센트",
+            "arm": "960 mg 병용군",
+            "population": "같은 임상",
+            "trial_id": "NCT05198934"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응이 960 mg 병용군 35.8퍼센트, 240 mg 병용군 30.2퍼센트, 대조군 43.1퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "adagrasib + cetuximab (KRYSTAL-10, 대장암 2차)",
+        "trial_id": "NCT04793958",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "21.6",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S77"
+            ],
+            "unit": "개월",
+            "arm": "adagrasib + cetuximab",
+            "population": "KRAS G12C 대장암 2차 치료",
+            "trial_id": "NCT04793958",
+            "note": "전문 매체 보도. 1차 논문 미확인."
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "21.7",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S77"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT04793958",
+            "note": "전문 매체 보도. 1차 논문 미확인."
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.83",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S77"
+            ],
+            "ci": "95% CI 0.67-1.03",
+            "arm": "병용군 대 화학요법",
+            "trial_id": "NCT04793958",
+            "note": "전문 매체 보도."
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.89",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S77"
+            ],
+            "ci": "95% CI 0.71-1.13",
+            "arm": "병용군 대 화학요법",
+            "population": "중앙값 7.5개월 대 8.1개월",
+            "trial_id": "NCT04793958",
+            "note": "전문 매체 보도."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험의 독성 자료는 확인하지 못했다. 미확인.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "sotorasib 단일군 (CodeBreaK 100, NSCLC 2상)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "객관적 반응률",
+            "value": "37.1",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "퍼센트",
+            "arm": "sotorasib (평가 가능 124명)",
+            "population": "KRAS G12C NSCLC, 단일군",
+            "note": "단일군. 대조군 비교 아님. 등록 번호는 이 문서에서 확인하지 않아 미확인."
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "6.8",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "개월",
+            "arm": "sotorasib",
+            "population": "같은 임상, 단일군"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "12.5",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "개월",
+            "arm": "sotorasib",
+            "population": "같은 임상, 단일군"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "독성 수치는 이번 조회에서 확인하지 못했다. 미확인.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "adagrasib 단일군 (KRYSTAL-1, NSCLC 2상 코호트)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "객관적 반응률",
+            "value": "42.9",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "unit": "퍼센트",
+            "arm": "adagrasib (평가 가능 112명 중 48명)",
+            "population": "KRAS G12C NSCLC, 단일군",
+            "note": "단일군. 대조군 비교 아님. 등록 번호는 확인하지 않아 미확인."
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "6.5",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "unit": "개월",
+            "arm": "adagrasib",
+            "population": "같은 임상, 단일군"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "12.6",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "unit": "개월",
+            "arm": "adagrasib",
+            "population": "같은 임상, 단일군"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 44.8퍼센트, 약물 중단 6.9퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "docetaxel (CodeBreaK 200 대조군)",
+        "trial_id": "NCT04303780",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "4.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "개월",
+            "arm": "docetaxel",
+            "population": "KRAS G12C NSCLC 2차 이상",
+            "trial_id": "NCT04303780"
+          }
+        ]
+      },
+      {
+        "regimen": "docetaxel (KRYSTAL-12 대조군)",
+        "trial_id": "NCT04685135",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "3.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "unit": "개월",
+            "arm": "docetaxel",
+            "population": "KRAS G12C NSCLC 2차 이상",
+            "trial_id": "NCT04685135"
+          }
+        ]
+      },
+      {
+        "regimen": "화학요법 (RASolute 302 대조군, 약제 구성 미확인)",
+        "trial_id": "NCT06625320",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값 (전체 집단)",
+            "value": "6.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "전이성 췌장 선암 2차 치료",
+            "trial_id": "NCT06625320"
+          },
+          {
+            "name": "무진행생존 중앙값 (전체 집단)",
+            "value": "3.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "같은 임상",
+            "trial_id": "NCT06625320"
+          }
+        ]
+      },
+      {
+        "regimen": "표준 치료 (CodeBreaK 300 대조군, 약제 구성 미확인)",
+        "trial_id": "NCT05198934",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "2.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "개월",
+            "arm": "대조군",
+            "population": "KRAS G12C 대장암 3차 이상",
+            "trial_id": "NCT05198934"
+          }
+        ]
+      },
+      {
+        "regimen": "화학요법 (KRYSTAL-10 대조군, 약제 구성 미확인)",
+        "trial_id": "NCT04793958",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "21.7",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S77"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "KRAS G12C 대장암 2차 치료",
+            "trial_id": "NCT04793958",
+            "note": "전문 매체 보도 기준."
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "adagrasib + cetuximab 대장암 (KRYSTAL-10)",
+        "stage_stopped": "3상 확증 실패, 가속승인 철회(2026-09-01)",
+        "reason": {
+          "text": "전체생존과 무진행생존 이중 1차 평가변수를 모두 충족하지 못했다(전체생존 위험비 0.83, 무진행생존 위험비 0.89). 객관적 반응률은 47퍼센트 대 16퍼센트로 높았으나 생존 이득으로 이어지지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S77",
+            "S14"
+          ],
+          "note": "수치는 전문 매체 보도 기준. 철회 시점은 Drugs@FDA의 SUPPL-11(2026-09-01)과 일치."
+        }
+      },
+      {
+        "program": "opnurasib (JDQ443), Novartis, KontRASt-02 3상",
+        "stage_stopped": "3상 조기 종료 (등록 95명)",
+        "reason": {
+          "text": "ClinicalTrials.gov에 사업상 이유로 종료되었으며 안전성 우려에 근거하지 않았다고 기재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S72"
+          ],
+          "note": "개별 효능 자료는 확인하지 못했다."
+        }
+      },
+      {
+        "program": "MRTX1133 (Mirati Therapeutics)",
+        "stage_stopped": "1상 종료 (등록 63명)",
+        "reason": {
+          "text": "ClinicalTrials.gov에 제형 문제로 종료된 것으로 기재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S73"
+          ],
+          "note": "G12D 선택형 약물의 선구 자산이었고 이후 G12D 프로그램이 다른 약물로 이동했다."
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "G12C NSCLC 2차 치료와 췌장암 2차 치료는 선점되었다. 각각 sotorasib, adagrasib, divarasib(3상 우월)과 daraxonrasib(3상 승인)이 자리를 잡았으며, 후발 G12C 약물은 divarasib 수준의 무진행생존과 전체생존 우월성을 보여야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25",
+          "S23",
+          "S16"
+        ]
+      },
+      {
+        "text": "1차 치료는 열려 있지만 빠르게 채워지는 중이다. NSCLC 1차 병용은 SUNRAY-01, Krascendo 2, calderasib 3상이, 췌장암 1차는 RASolute 303과 G12D 선택형 3상(HRS-4642, VS-7375, setidegrasib, INCB161734, zoldonrasib)이 진행 중이다. 1차 평가 완료 예정은 2027년에서 2029년이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59",
+          "S58",
+          "S60",
+          "S54",
+          "S70",
+          "S68",
+          "S65",
+          "S71",
+          "S63"
+        ]
+      },
+      {
+        "text": "비어 있는 칸. 확인된 3상 자료가 없는 영역은 비췌장 RAS 변이 중 G13D와 Q61H를 포함한 비G12 변이의 선택형 치료, 면역 접근(백신, TCR-T), 대장암 G12D(3상 등록 있으나 결과 없음), 내성 이후 치료다. 해당 영역의 등록 임상 존재 여부는 이번 조회에서 모두 검색하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S64",
+          "S69"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "RASolve 301(daraxonrasib, RAS 변이 NSCLC 2차 이상) 3상 결과",
+        "why_it_matters": "NSCLC로 확장되면 daraxonrasib이 췌장암 외 적응증에서 G12C 억제제와 직접 경쟁하고, 비G12C 변이 NSCLC에서 첫 승인이 된다",
+        "expected_date": "1차 평가 완료 예정일 2027-12-01",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "event": "RASolute 303(daraxonrasib 1차 치료 췌장암) 3상 결과",
+        "why_it_matters": "1차 치료에서 성공하면 췌장암 표준요법이 바뀌고 Royalty Pharma 자금 조달 계약의 1차 치료 단계가 발동한다",
+        "expected_date": "1차 평가 완료 예정일 2028-04",
+        "source_ids": [
+          "S54",
+          "S81"
+        ]
+      },
+      {
+        "event": "G12D 선택형 약물의 첫 3상 결과(HRS-4642, setidegrasib, GFH375 등)",
+        "why_it_matters": "G12D 선택형 억제가 다중 RAS 억제 대비 이득이 있는지 첫 무작위 비교가 되며, Merck의 G12D 전임상 자산 라이선스(2026-09)가 시사하듯 가치 평가가 이 결과에 연동된다",
+        "expected_date": "HRS-4642 1차 평가 완료 예정일 2029-04",
+        "source_ids": [
+          "S69",
+          "S70",
+          "S83"
+        ]
+      },
+      {
+        "event": "SUNRAY-01과 Krascendo 2의 1차 치료 NSCLC 3상 결과",
+        "why_it_matters": "G12C 1차 병용 표준요법이 정해지고 2차 치료 중심이던 G12C 시장 규모가 바뀐다",
+        "expected_date": "SUNRAY-01 2027-11, Krascendo 2 2028-11",
+        "source_ids": [
+          "S59",
+          "S58"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "GenFleet Therapeutics",
+        "country": "중국",
+        "stage": "중국 승인 보유(fulzerasib), G12D 3상(GFH375)",
+        "funding": {
+          "text": "비상장 여부와 조달 내역은 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S79"
+          ]
+        },
+        "source_ids": [
+          "S79",
+          "S82"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "SciBrunch Therapeutics",
+        "country": "미확인",
+        "stage": "전임상 (SPR2015, KRAS G12D(ON) 억제제)",
+        "funding": {
+          "text": "조달 내역은 미확인. Merck와 2026-09 라이선스 계약(착수금 4억 달러)이 보도되었다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S83"
+          ]
+        },
+        "source_ids": [
+          "S83"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "ELI-002 개발사",
+        "country": "미확인",
+        "stage": "1상 (ELI-002 2P)",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S74"
+          ]
+        },
+        "source_ids": [
+          "S74"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2023-10-08 발표 (완료 보도자료는 2024-01-22로 URL 날짜만 확인)",
+        "licensor": "해당 없음 (인수 대상 Mirati Therapeutics 주주)",
+        "licensee": "Bristol Myers Squibb",
+        "asset": "Mirati Therapeutics 전체(adagrasib, MRTX1719 등)",
+        "upfront": "주당 58.00달러 현금, 지분 가치 약 48억 달러",
+        "milestones": "CVR 주당 최대 12.00달러(최대 총액 약 58억 달러에 포함). MRTX1719의 NDA 접수 수락과 연동",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S80"
+        ],
+        "note": "CVR 조건은 adagrasib이 아닌 MRTX1719 달성 여부에 연동된다. 완료 시점은 URL의 날짜로만 확인."
+      },
+      {
+        "date": "2025-06-24",
+        "licensor": "Royalty Pharma (자금 제공자)",
+        "licensee": "Revolution Medicines",
+        "asset": "daraxonrasib 합성 로열티와 담보부 대출",
+        "upfront": "합성 로열티 최대 12.5억 달러(5개 트랜치) + 대출 최대 7.5억 달러",
+        "milestones": "daraxonrasib 로열티율은 연 매출 20억 달러까지 7.80퍼센트, 20억에서 40억 달러 4.55퍼센트, 40억에서 80억 달러 2.40퍼센트. 대출 금리는 SOFR + 5.75퍼센트",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S81"
+        ],
+        "note": "라이선스가 아닌 자금 조달 계약이며 소유권은 이전되지 않는다. 전통적 거래와 같은 열에 넣어 비교하기 어렵다."
+      },
+      {
+        "date": "2026-09 보도 (거래가 종결 중이라고 기재, 서명일 미확인)",
+        "licensor": "SciBrunch Therapeutics",
+        "licensee": "Merck",
+        "asset": "SPR2015 (전임상 경구 KRAS G12D(ON) 억제제)",
+        "upfront": "4억 달러",
+        "milestones": "총 잠재 가치 21.3억 달러(착수금 포함). 마일스톤 세부는 비공개",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S83"
+        ],
+        "note": "총액에서 착수금을 뺀 약 17.3억 달러가 마일스톤이라는 계산은 작성자의 산술이며 원문에는 없다. 전 세계 독점권."
+      },
+      {
+        "date": "2025-01 (옵션 행사)",
+        "licensor": "GenFleet Therapeutics",
+        "licensee": "Verastem",
+        "asset": "VS-7375 (GFH375), KRAS G12D 선택형 경구 억제제, 중국 본토와 홍콩, 마카오, 대만 제외 권리",
+        "upfront": "비공개",
+        "milestones": "비공개",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S82"
+        ],
+        "note": "옵션 행사 시점과 권리 범위만 확인했다. 금액은 확인하지 못했으므로 추정하지 않는다."
+      },
+      {
+        "date": "2021-09 (라이선스 체결)",
+        "licensor": "GenFleet Therapeutics",
+        "licensee": "Innovent Biologics",
+        "asset": "fulzerasib (GFH925, IBI351), 중국 권리와 글로벌 옵션",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S79"
+        ],
+        "note": "금액은 보도자료에서 확인하지 못했다."
+      }
+    ],
+    "patents": [
+      {
+        "number_or_family": "미확인",
+        "holder": "미확인",
+        "subject": "KRAS G12C, G12D, 다중 RAS(ON) 억제제 물질 특허",
+        "expiry": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S11"
+        ],
+        "note": "특허 조사를 수행하지 못했다. Amass PatentCore 조회가 구독 사용 한도 초과로 거부되었다. Orange Book 특허 목록 조회로 보완할 수 있다(미실시)."
+      }
+    ],
+    "thesis_breakers": [
+      {
+        "text": "G12D 선택형 3상이 실패하거나 daraxonrasib 1차 치료 병용에 열위이면 변이 선택형 G12D 자산의 가치가 무너진다. 변이 선택형의 존재 이유는 다중 RAS 억제 대비 독성 이점이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S69",
+          "S54",
+          "S15"
+        ]
+      },
+      {
+        "text": "divarasib이 승인되어 G12C 2차 치료의 기준이 바뀌면 sotorasib, adagrasib 중심의 G12C 후발 자산(대부분 무진행생존 5개월대)은 비교 열위가 된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25",
+          "S17",
+          "S21"
+        ],
+        "note": "서로 다른 임상의 수치 비교는 간접 비교다. Krascendo 1 자체가 대조군을 sotorasib 또는 adagrasib으로 한 직접 비교다."
+      },
+      {
+        "text": "daraxonrasib의 피부와 점막 독성이 장기 병용에서 용량 제한 독성으로 판명되면 1차 치료 병용 설계가 제약된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15",
+          "S54"
+        ]
+      },
+      {
+        "text": "획득 내성이 신속하고 다양해 내성 이후 치료 옵션이 없다면 무진행생존의 한계가 가치 상한이 된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S43"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "CodeBreaK 202(sotorasib 1차 NSCLC 3상) 1차 평가 완료",
+        "expected_date": "2027-06-30",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S75"
+        ]
+      },
+      {
+        "event": "SUNRAY-01(olomorasib 1차 NSCLC) 1차 평가 완료",
+        "expected_date": "2027-11",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59"
+        ]
+      },
+      {
+        "event": "RASolve 301(daraxonrasib NSCLC) 1차 평가 완료",
+        "expected_date": "2027-12-01",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S55"
+        ]
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과로 조회하지 못했다. Orange Book은 조회하지 않았다."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "변이별 근거 수준을 어떻게 분리해 평가했는가. G12C는 3상으로 검증되었으나 G12D, G12V, G13D, Q61H는 선택형 약물의 무작위 자료가 없는데, 대상 자산이 어느 변이에서 어떤 대조군 대비 자료를 갖고 있는가.",
+      "대상 자산이 다중 RAS(ON) 억제제 daraxonrasib 대비 어떤 이점(독성, 병용 가능성, 경구 편의성)을 가지는지 직접 또는 간접 비교 자료가 있는가. 간접 비교라면 대조군 차이를 어떻게 보정했는가.",
+      "획득 내성 기전(2차 KRAS 변이, MYC 증폭, RTK 상향)에 대한 회피 설계가 있는가. 내성 이후 치료 옵션과 병용 근거는 무엇인가.",
+      "1차 치료 병용에서 면역항암제나 화학요법과의 병용 안전성(간독성, 피부, 점막)을 어떻게 관리하는가. 용량 제한 독성은 무엇이었는가.",
+      "환자 선별 검사법과 판정 기준은 무엇이며 혈장과 조직 결과의 불일치를 어떻게 다루는가. 동반진단 개발 상태는 어떠한가.",
+      "STK11, KEAP1, TP53 같은 공변이에 따른 반응 차이 자료가 있는가. 공변이 보유 환자군에서의 설계는 어떠한가.",
+      "특허 상태. 물질 특허, 용도 특허, 제제 특허의 존속 기간과 경쟁사 특허와의 저촉 가능성은 어떠한가(이번 조사에서 확인하지 못함)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "KRAS 표적의 임상적 타당성이 충분히 입증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "G12C에서는 무작위 3상 3건(CodeBreaK 200, KRYSTAL-12, Krascendo 1)이 1차 평가변수를 충족했고 FDA 승인 2건이 있다. 다중 RAS 억제로는 췌장암 2차 치료 3상에서 전체생존 위험비 0.40으로 승인되었다. 따라서 KRAS 경로 억제의 타당성은 의심 단계를 지났으나, 변이와 암종마다 근거 수준이 다르다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S21",
+            "S25",
+            "S23",
+            "S16"
+          ]
+        }
+      },
+      {
+        "question": "대장암에서는 왜 효과가 다른가.",
+        "answer_logic": {
+          "text": "대장암은 EGFR 상류 신호에 의존해 G12C 억제 후 MAPK 경로가 재활성화되므로 EGFR 억제제 병용이 필요하다. 병용에서도 sotorasib + panitumumab은 무진행생존을 개선했으나 전체생존이 유의하지 않았고, adagrasib + cetuximab은 확증 3상에서 주요 평가변수를 충족하지 못해 가속승인이 철회되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S19",
+            "S20",
+            "S77"
+          ]
+        }
+      },
+      {
+        "question": "변이 선택형과 다중 RAS 억제 중 어느 쪽이 유리한가.",
+        "answer_logic": {
+          "text": "현재 직접 비교 자료가 없다. 다중 RAS(ON) 억제는 비G12 변이까지 포괄하고 췌장암에서 3상 이득과 낮은 치료 중단율을 보였으나 피부와 점막 독성이 넓다. 변이 선택형은 독성이 좁을 가능성이 있으나 G12D는 1상 자료뿐이다. 결론은 아직 열려 있고 G12D 3상이 첫 비교 근거가 된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S23",
+            "S15",
+            "S26"
+          ]
+        }
+      },
+      {
+        "question": "환자군이 충분히 큰가.",
+        "answer_logic": {
+          "text": "G12C는 NSCLC의 약 13퍼센트, 대장암의 3-4퍼센트이고, 췌장암은 KRAS 변이가 92퍼센트로 대부분이 G12D, G12V, G12R이다. 연간 대상 환자 수는 신규 환자 수 출처를 확보하지 못해 산출하지 않았다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S19",
+            "S27"
+          ],
+          "note": "환자 수 산출은 미확인으로 남겼다."
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "therascreen KRAS RGQ PCR Kit",
+        "type": "PCR 기반 KRAS 변이 검사",
+        "vendor_or_source": "QIAGEN",
+        "note": "CodeBreaK 100과 KRYSTAL-1에서 조직의 KRAS G12C 확인에 쓰였다. 승인 동반진단 여부는 FDA 목록에서 별도 확인 필요",
+        "source_ids": [
+          "S11",
+          "S13"
+        ]
+      },
+      {
+        "name": "DepMap 유전자 효과 (Open Targets 경유)",
+        "type": "CRISPR 필수성 스크린",
+        "vendor_or_source": "Broad Institute DepMap, Open Targets Platform 26.12",
+        "note": "이번 조회에서 10개 조직군만 반환되어 폐와 췌장은 DepMap 원본에서 직접 확인할 필요가 있다",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "SIGNOR 2.0",
+        "type": "인과 신호 경로 데이터베이스",
+        "vendor_or_source": "Univ. of Rome Tor Vergata",
+        "note": "KRAS 관계 46건. 점수는 근거의 신뢰도 지표",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "name": "AACR Project GENIE Pancreas v1.2",
+        "type": "임상 유전체 코호트",
+        "vendor_or_source": "AACR",
+        "note": "변이별 임상 연관 분석에 쓰였다. 원자료는 접속하지 못했고 논문 요약만 확인했다",
+        "source_ids": [
+          "S27"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "24256730",
+        "title": "K-Ras(G12C) inhibitors allosterically control GTP affinity and effector interactions",
+        "why": "G12C 시스테인을 이용한 알로스테릭 공유결합 억제의 개념 증명이다."
+      },
+      {
+        "pmid": "31666701",
+        "title": "The clinical KRAS(G12C) inhibitor AMG 510 drives anti-tumour immunity",
+        "why": "sotorasib의 전임상 약리와 항종양 면역 유도 근거다."
+      },
+      {
+        "pmid": "31658955",
+        "title": "The KRASG12C Inhibitor MRTX849 Provides Insight toward Therapeutic Susceptibility of KRAS-Mutant Cancers in Mouse Models and Patients",
+        "why": "adagrasib 전임상 퇴행 반응과 변이 의존성 해석의 근거다."
+      },
+      {
+        "pmid": "34096690",
+        "title": "Sotorasib for Lung Cancers with KRAS p.G12C Mutation",
+        "why": "G12C 억제제의 첫 대규모 단일군 PoC이며 가속승인 근거다."
+      },
+      {
+        "pmid": "36764316",
+        "title": "Sotorasib versus docetaxel for previously treated NSCLC with KRAS G12C mutation (CodeBreaK 200)",
+        "why": "G12C 억제제의 첫 무작위 3상 검증이다."
+      },
+      {
+        "pmid": "40783289",
+        "title": "Adagrasib versus docetaxel in KRAS G12C-mutated NSCLC (KRYSTAL-12)",
+        "why": "다른 약물에서의 독립 재현이다."
+      },
+      {
+        "pmid": "42929675",
+        "title": "Divarasib as Compared with Sotorasib or Adagrasib in KRAS G12C-Mutated NSCLC",
+        "why": "2세대 G12C 억제제가 1세대를 직접 비교로 넘어선 3상이다."
+      },
+      {
+        "pmid": "42223072",
+        "title": "Daraxonrasib or Chemotherapy in Previously Treated Metastatic Pancreatic Cancer",
+        "why": "다중 RAS(ON) 억제의 3상 전체생존 이득이며 비G12C 변이로의 확장 근거다."
+      },
+      {
+        "pmid": "38589574",
+        "title": "Concurrent inhibition of oncogenic and wild-type RAS-GTP for cancer therapy",
+        "why": "RAS(ON) 삼중 복합체 억제의 개념과 전임상 근거다."
+      },
+      {
+        "pmid": "34161704",
+        "title": "Acquired Resistance to KRASG12C Inhibition in Cancer",
+        "why": "G12C 억제제 획득 내성의 지형을 정의한 근거다."
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "G12C",
+      "category": "변이",
+      "description": {
+        "text": "시스테인 치환 변이이며 공유결합 선택적 억제제가 승인된 유일한 변이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S13",
+          "S79",
+          "S78",
+          "S19",
+          "S77",
+          "S14",
+          "S59",
+          "S58",
+          "S60",
+          "S50",
+          "S55",
+          "S25",
+          "S57",
+          "S29",
+          "S30",
+          "S28"
+        ]
+      },
+      "source_ids": [
+        "S11",
+        "S13",
+        "S79",
+        "S78",
+        "S19",
+        "S77",
+        "S14",
+        "S59",
+        "S58",
+        "S60",
+        "S50",
+        "S55",
+        "S25",
+        "S57",
+        "S29",
+        "S30",
+        "S28"
+      ],
+      "modalities": [
+        "G12C 선택형 공유결합 소분자",
+        "다중 RAS(ON) 억제제"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "G12D",
+      "category": "변이",
+      "description": {
+        "text": "췌장암에서 가장 흔한 변이이며 선택형 약물은 임상 단계다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S65",
+          "S63",
+          "S69",
+          "S68",
+          "S70",
+          "S71",
+          "S27"
+        ]
+      },
+      "source_ids": [
+        "S26",
+        "S65",
+        "S63",
+        "S69",
+        "S68",
+        "S70",
+        "S71",
+        "S27"
+      ],
+      "modalities": [
+        "G12D 선택형 소분자와 분해제",
+        "다중 RAS(ON) 억제제"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "G12V, G12R 및 기타 G12 변이",
+      "category": "변이",
+      "description": {
+        "text": "선택형 약물이 없고 다중 RAS 억제제 적응증에 포함되는 G12 변이군이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S16",
+          "S23",
+          "S27"
+        ]
+      },
+      "source_ids": [
+        "S15",
+        "S16",
+        "S23",
+        "S27"
+      ],
+      "modalities": [
+        "다중 RAS(ON) 억제제"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "비G12 변이(G13D, Q61H 등)",
+      "category": "변이",
+      "description": {
+        "text": "G12 이외 코돈 변이로 빈도와 근거가 제한적이며 다중 RAS 억제제 임상에서 일부 다뤄진다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S55",
+          "S28"
+        ]
+      },
+      "source_ids": [
+        "S55",
+        "S28"
+      ],
+      "modalities": [
+        "다중 RAS(ON) 억제제"
+      ]
+    }
+  ]
+}

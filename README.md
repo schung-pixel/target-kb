@@ -6,6 +6,7 @@
 ## 구조
 
 ```
+index.html, sw.js, manifest.webmanifest  조회 전용 웹앱(PWA)
 CLAUDE.md                     작업 규칙의 단일 기준
 docs/grading-criteria.md      4개 축과 타당성 3개 기둥의 판정 기준
 docs/schema.md                JSON 구조 설명
@@ -33,11 +34,13 @@ pip install jsonschema
 
 ## 현재 수록 타깃
 
-| 기호 | 아형 초점 | 검토 상태 | 등급 확정 |
-|---|---|---|---|
-| CLDN18 | CLDN18.2 | 초안 | 미확정 |
+54개(스키마 v1.1). 전체 목록과 등급 제안은 앱 홈과 비교표에서 본다. 타깃 파일은 `data/targets/<SYMBOL>.json`, 목록 요약은 `data/index.json`이다.
+CLDN18의 4개 축 등급만 사용자가 확정했고, 나머지 등급과 모든 한 줄 판단은 제안이며 초안 상태다.
 
-시범 타깃: ERBB2, EGFR, KRAS, TACSTD2, CLDN18
+## 앱
+
+저장소 루트의 `index.html`이 조회 전용 웹앱이다. 빌드 없이 정적 파일만 쓰며, GitHub Pages를 저장소 루트에서 배포하도록 설정하면 열린다.
+로컬 확인은 `python3 -m http.server`로 한다. `robots.txt`와 `noindex` 메타를 넣었으나 접근 제한은 아니다.
 
 ## 규칙 요약
 

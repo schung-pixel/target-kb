@@ -1,0 +1,3753 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "TNFSF13B",
+    "hgnc_id": "HGNC:11929",
+    "approved_name": "TNF superfamily member 13b",
+    "aliases": [
+      "BAFF",
+      "BLyS",
+      "TALL-1",
+      "CD257",
+      "TNFSF20",
+      "ZTNF4",
+      "THANK",
+      "TALL1"
+    ],
+    "isoform_focus": "해당 없음 (막형과 가용형 BAFF 전체. delta-BAFF 같은 변이체는 연구 수준)",
+    "isoforms": [
+      {
+        "name": "막 결합형 BAFF (type II 막단백질)",
+        "expression": "세포막(type II 막단백질). 발현 세포 유형은 미확인(세포 유형별 발현은 미조회)",
+        "basis": {
+          "text": "Open Targets는 세포막 단일 통과 type II 막단백질과 분비형을 모두 기재한다. 세포 유형별 발현은 이 조사에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        }
+      },
+      {
+        "name": "가용형 BAFF (분비형, 삼량체)",
+        "expression": "분비형 가용형 삼량체. 위험 대립유전자가 가용형 BAFF 수준을 높인다는 보고가 있음(Steri 2017)",
+        "basis": {
+          "text": "UniProt와 Open Targets가 분비형(소가 절단 후 가용형)을 별도 위치로 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000102524",
+    "uniprot": [
+      "Q9Y275"
+    ],
+    "locus": "13번 염색체 13:108,251,240-108,308,484 (+ 가닥, Open Targets 좌표)",
+    "protein_family": "TNF 리간드 슈퍼패밀리 (TNFSF13B). 수용체는 TNFRSF13C(BAFF-R), TNFRSF13B(TACI), TNFRSF17(BCMA)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 특허는 조회하지 못했다(patents_status 참조)."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "BENLYSTA": "2026-10-30",
+      "TRUTAKNA": "2026-08-05",
+      "VOYXACT(교차 참조)": "2026-03-17",
+      "KHONDAYA(교차 참조)": "2026-12-14"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "Open Targets 26.12 경유 Reactome 항목(R-HSA-5668541 등), 조회일 2026-12-24",
+      "signor": "Open Targets 26.12 경유 SIGNOR 상호작용 2건, 조회일 2026-12-24",
+      "wikipathways": "미조회"
+    }
+  },
+  "summary": {
+    "one_line_judgment": {
+      "text": "TNFSF13B(BAFF)는 belimumab으로 SLE와 루푸스 신염에서, BAFF/APRIL 이중 억제로 IgA 신증에서(atacicept FDA 가속승인, telitacicept 중국 승인) 임상 검증이 끝난 표적이지만 효과 크기가 크지 않고 SLE에서 실패 이력이 많으며 승인 약물과 3상이 이미 몰려 있어, 신규 진입 여지는 중증근무력증, 쇼그렌병, 막성 신증, 장기지속형과 이중특이 설계로 좁혀졌다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S9",
+        "S11",
+        "S20",
+        "S5"
+      ],
+      "note": "제안, 사용자 확정 필요. BAFF 단독 중화와 BAFF/APRIL 이중 억제가 서로 다른 적응증 지형을 가져 한 줄로 합치는 것이 적절한지 상위 모델 검토가 필요하다."
+    },
+    "key_risks": [
+      {
+        "text": "계열 전반의 감염 위험과 면역글로불린 감소가 상시 위험이다. belimumab 라벨에 중대 감염(치명 포함)과 PML이 경고로 있고, telitacicept 중국 3상에서 IgG 감소 15.6퍼센트, 상기도 감염 31.7퍼센트가 보고됐다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S12"
+        ],
+        "note": "on_target 계열 위험으로 판단"
+      },
+      {
+        "text": "SLE 3상의 재현 실패가 반복됐다. tabalumab ILLUMINATE-1, atacicept 150 mg군(APRIL-SLE) 조기 중단과 MS 악화, blisibimod 3상 중단이 있어 BAFF 억제의 SLE 효과는 중등도다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S16",
+          "S18"
+        ]
+      },
+      {
+        "text": "telitacicept의 글로벌 SLE 3상(REMESLE-1)은 사업 판단으로 종료됐고, 중국 외 승인은 아직 없다. 서구 규제 환경에서 SLE 적응증 재현은 미확인이다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44",
+          "S74"
+        ]
+      },
+      {
+        "text": "IgA 신증은 승인 약물(atacicept, APRIL 단독 sibeprenlimab)과 심사 중 약물(povetacicept)이 이미 선점했다. 후발 BAFF 계열의 차별점이 약하다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S83"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "povetacicept FDA 가속승인 결정(IgAN, PDUFA 연장)",
+        "expected_date": "2027-02-28",
+        "basis": "2026-11-30에서 연장됐다는 2차 보도. 직접 공시 재확인 필요",
+        "certainty": "unverified",
+        "source_ids": [
+          "S83",
+          "S84"
+        ]
+      },
+      {
+        "event": "telitacicept UPSTREAM-MG 글로벌 3상 결과(Vor Bio)",
+        "expected_date": "2027년 상반기",
+        "basis": "2025-06 보도자료의 최초 결과 예상 시점과 ClinicalTrials.gov 1차 평가 완료 예정 2027-03",
+        "certainty": "estimate",
+        "source_ids": [
+          "S74",
+          "S46"
+        ]
+      },
+      {
+        "event": "ianalumab(BAFF-R) SLE와 루푸스 신염 3상 1차 평가 완료. 이 경로 전체의 SLE 기대치에 영향",
+        "expected_date": "2027-03 ~ 2027-09",
+        "basis": "ClinicalTrials.gov 1차 평가 완료 예정일(NCT05624749, NCT05126277)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S73",
+          "S72"
+        ]
+      },
+      {
+        "event": "telitacicept 쇼그렌병 글로벌 3상(Vor Bio) 진행",
+        "expected_date": "1차 평가 완료 예정 2028-12",
+        "basis": "ClinicalTrials.gov",
+        "certainty": "estimate",
+        "source_ids": [
+          "S49"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "belimumab(BAFF 단독 중화)은 무작위 3상 BLISS-52에서 SRI 반응률 58퍼센트 대 44퍼센트(10 mg/kg, p=0.0006)로 1차 평가변수를 충족했고 FDA 승인(2011-03-09)을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S34",
+              "S4"
+            ]
+          },
+          {
+            "text": "BLISS-LN 3상에서 루푸스 신염의 1차 신장 반응이 43퍼센트 대 32퍼센트로 충족됐고 이후 FDA 라벨에 루푸스 신염이 포함됐다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S36",
+              "S3"
+            ]
+          },
+          {
+            "text": "BAFF/APRIL 이중 억제도 IgA 신증에서 ORIGIN 3(atacicept)과 TELIGAN(telitacicept) 3상 중간분석 1차 평가변수를 충족했고, atacicept는 FDA 가속승인(2026-07-07)을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S22",
+              "S6"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "BLISS-76에서 1차 평가(52주)는 10 mg/kg만 충족했고(43.2퍼센트 대 33.5퍼센트), 76주 차이는 줄었다. 효과 크기는 중등도다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          },
+          {
+            "text": "같은 BAFF를 겨냥한 tabalumab은 ILLUMINATE-1에서 1차 평가변수를 충족하지 못했고(SRI-5 31.8, 35.2 대 29.3퍼센트) ILLUMINATE-2는 Q2W군만 충족해 재현이 일관되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S15"
+            ]
+          },
+          {
+            "text": "중증근무력증에서는 belimumab 2상이 1차 평가변수를 충족하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ],
+        "note": "BAFF 단독 중화의 SLE와 루푸스 신염 기준으로 상을 제안한다. 인간 유전학 기둥이 중이라 상향 보정은 쓰지 않았다. 적응증별로 갈려 by_scope를 쓴다. 대표 범위를 낮은 쪽(중증근무력증 하)이 아닌 승인 적응증으로 둔 것은 시범 KRAS 선례를 따른 제안이며 상위 모델과 사용자 판단이 필요하다. telitacicept의 승인은 중국 한정이다(note 아래 별도 기재).",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "BAFF 단독 중화(belimumab), SLE와 루푸스 신염",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "BLISS-52, BLISS-LN 3상 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S11",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "BAFF/APRIL 이중 억제, IgA 신증(atacicept, telitacicept)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "ORIGIN 3과 TELIGAN 3상 중간분석 충족. atacicept FDA 가속승인(대리 평가변수 단백뇨 감소 기준), telitacicept는 중국 조건부 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S20",
+                  "S22",
+                  "S5",
+                  "S79"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "가속승인은 단백뇨 감소 기반이라 장기 신기능 확인이 필요하다. ORIGIN 3 최종분석에서 eGFR 차이가 확인됐다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "쇼그렌병",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "telitacicept 2상 무작위 대조(n=42)에서 160 mg군 ESSDAI 개선이 유의했고, 중국 3상 종료와 NMPA 승인은 회사 공시다. 같은 경로의 ianalumab(BAFF-R)은 NEPTUNUS 3상 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S23",
+                  "S78",
+                  "S26",
+                  "S8",
+                  "S51",
+                  "S50",
+                  "S71"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "BAFF 리간드를 직접 겨냥한 약물의 서구 3상은 아직 없다. ianalumab은 BAFF-R 표적이라 직접 근거가 아니다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "중증근무력증(전신형)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "belimumab 2상이 1차 평가변수를 충족하지 못했다. telitacicept는 2상 공개 라벨 소규모 연구와 중국 3상(완료, 결과 논문 미확인)만 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S25",
+                  "S24",
+                  "S47"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "중국 승인은 회사 공시(gMG 포함)다. 동료심사 3상 자료는 이번 조사에서 확인하지 못했다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "BAFF 단독 중화(belimumab), SLE와 루푸스 신염"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "중증근무력증(전신형)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "BAFF를 중화하는 승인 약물이 2개(belimumab 미국, atacicept 미국 2026-07) 있고 telitacicept는 중국에서 5개 적응증이 승인돼 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S6",
+              "S78"
+            ]
+          },
+          {
+            "text": "3상 단계의 경쟁 프로그램이 2개 이상이다. telitacicept(Vor Bio, 중증근무력증 및 쇼그렌병 글로벌 3상)와 povetacicept(Vertex, IgAN BLA 심사 중, 막성 신증 2/3상).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S46",
+              "S49",
+              "S83",
+              "S67"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "SLE만 보면 BAFF 리간드 표적 3상 경쟁은 줄었다. telitacicept 글로벌 SLE 3상은 종료됐고 atacicept 루푸스 신염 3상은 개시 전 철회됐다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S44",
+              "S56"
+            ]
+          }
+        ],
+        "note": "약물 단위 집계. 연구자 주도 임상(중국 병원 주도 telitacicept 다수)은 제외했다. APRIL 단독과 BAFF/APRIL 이중 약물은 TNFSF13 파일과 중복되므로 그 파일을 교차 참조한다. BAFF-R 표적 ianalumab(TNFRSF13C)은 이 집계에서 제외했다. 집계 기준일과 쿼리는 competition.pipeline.note 참조.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "BAFF 리간드 표적 전체",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2개와 3상 2개 이상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S6",
+                  "S46"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "SLE와 루푸스 신염",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 belimumab 1개(BAFF 단독)이고 BAFF 리간드 표적 3상은 활성 프로그램이 거의 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S44"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "ianalumab(BAFF-R) 3상 3건은 별도 표적."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "IgA 신증",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "atacicept 승인, sibeprenlimab(APRIL 단독) 승인, povetacicept 심사, telitacicept 중국 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S7",
+                  "S83",
+                  "S79"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "belimumab 라벨의 경고는 중대 감염(치명 포함), PML, 과민반응과 아나필락시스, SJS와 TEN, 우울과 자살 경향이다. 관리 가능한 계열 독성이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "telitacicept SLE 3상에서 약물 관련 이상반응이 74.9퍼센트 대 50.0퍼센트였고 IgG 감소, 상기도 감염, 주사부위 반응이 더 흔했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "같은 계열 TACI-Fc 약물에서 개발 중단을 부른 중대 독성이 있었다. atacicept 150 mg군은 사망 2건으로 조기 중단됐고, MS 2상(ATAMS)은 재발 증가로 종료됐으며, MMF 병용 루푸스 신염 시험은 예상 못한 안전성 문제로 종료됐다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S18",
+              "S60"
+            ]
+          }
+        ],
+        "note": "가장 진도가 앞선 모달리티(belimumab, BAFF 단독 중화) 기준 중이다. TACI-Fc 이중 억제는 용량 의존 면역억제 위험이 더 커 하에 가까울 수 있다. 치료 중단율 10퍼센트 미만 여부(중 기준)는 이번 조사에서 확인하지 못했다. 판단이 갈리므로 상위 모델 검토 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "BAFF 단독 중화(belimumab)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "라벨상 관리 가능한 계열 독성. BASE 안전성 연구(n=4019)가 있으나 결과 수치는 미확인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "TACI-Fc 이중 억제(atacicept, telitacicept)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "atacicept에서 사망, 재발 증가, 안전성 종료 이력(과거 용량과 적응증). 현재 IgAN 라벨은 감염과 면역억제 경고 중심.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S18",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "IgAN 3상에서는 중대 독성 신호가 두드러지지 않아 중일 수 있다. 낮은 쪽 표기."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "미충족은 분명하다. SLE와 루푸스 신염의 반응률 개선폭이 중등도이고(BLISS-LN 신장 반응 43 대 32퍼센트), 중증근무력증과 쇼그렌병과 막성 신증은 아직 승인된 BAFF 리간드 약물이 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S11",
+              "S25"
+            ]
+          },
+          {
+            "text": "그러나 주요 경쟁자가 이미 이 공백으로 진입했다. telitacicept는 MG와 SjD 3상, povetacicept는 pMN 2/3상과 gMG 2상, ianalumab(BAFF-R)은 SjD 승인과 SLE 3상, 장기지속형 RC298과 이중특이 DNTH212, tibulizumab은 초기 개발 중이다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S46",
+              "S49",
+              "S67",
+              "S68",
+              "S8",
+              "S75",
+              "S80",
+              "S69"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "IgA 신증은 승인 약물이 2개(atacicept, sibeprenlimab)라 후발 BAFF 계열의 공백이 적다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S7"
+            ]
+          }
+        ],
+        "note": "신규 진입 관점에서 상이 좋은 쪽이다. 적응증별로 갈려 낮은 쪽에 가까운 중으로 제안한다(SLE와 IgAN은 하에 가깝고 MG, SjD, SSc-ILD, 막성 신증은 상에 가깝다). 확정 필요."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "TNFSF13B는 BAFF(BLyS)를 암호화하는 TNF 리간드 슈퍼패밀리 구성원이다. 세포막 type II 막단백질이며 절단된 가용형이 삼량체로 작용한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "text": "BAFF는 TNFRSF13B(TACI)와 TNFRSF17(BCMA)에 결합하며 APRIL(TNFSF13)과 이 두 수용체를 공유한다. BAFF 전용 수용체는 TNFRSF13C(BAFF-R, BR3)로 성숙 B 세포 생존을 돕는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "Open Targets 톨러러빌리티: 항체(AB) 모달리티는 승인 약물 있음, 기타 모달리티(OC, 융합 단백질 등)는 후기 임상 있음, 소분자(SM)는 고품질 리간드와 포켓 없이 중간 품질 포켓과 리간드 결합 구조만 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "BAFF는 B 세포 생존, 성숙, 항체 분비를 조절하는 체액 면역 사이토카인이다(UniProt 기능 서술).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "text": "BAFF-R 결함 마우스 계통(A/WySnJ)은 중증 B 세포 결핍을 보여 BAFF-R 경로가 말초 B 세포 생존에 필수임을 시사한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28"
+        ],
+        "note": "이 마우스 자료는 수용체 쪽 결함이다. TNFSF13B 유전자 결손 마우스 표현형은 Open Targets에서 자료 없음."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "BAFF를 과발현하는 형질전환 마우스는 B 세포 이상 증식과 자가면역 소견을 보인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "text": "TNFSF13B의 삽입결실 변이(GCTGT에서 A)는 microRNA 억제를 피해 가용형 BAFF 단백질을 늘리고 B 림프구와 면역글로불린 증가, 다발성경화증과 SLE 위험과 연관된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "text": "가설: 과잉 BAFF가 자가반응 B 세포의 음성 선택을 약화시키고 자가항체 생성을 늘려 SLE 같은 자가항체 매개 질환으로 이어진다. 임상에서는 belimumab 투여 후 자가항체 감소와 보체 정상화가 관찰됐다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S87"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "TNFSF13B 기능 획득 변이와 자가면역 위험(다발성경화증, SLE 연관)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "Sardinia 코호트 GWAS에서 TNFSF13B 변이가 다발성경화증과 SLE에 연관되고 가용형 BAFF 증가가 기전으로 제시됐다. 생식세포 인과 근거는 이 연구가 사실상 단독이라 상으로 올리지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "전신홍반루푸스(SLE)",
+        "stage": "승인",
+        "basis": {
+          "text": "belimumab FDA 승인(2011-03-09, BLA125370). 현재 라벨은 5세 이상 활성 SLE. 중국 telitacicept는 2021-03 조건부 승인 후 2023-11 정식 승인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S78"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국",
+          "중국"
+        ]
+      },
+      {
+        "name": "루푸스 신염",
+        "stage": "승인",
+        "basis": {
+          "text": "belimumab은 5세 이상 활성 루푸스 신염이 라벨에 포함된다(BLISS-LN 근거, 효능 보충신청 2020-12-16).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S11"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "IgA 신증(성인, 단백뇨 감소)",
+        "stage": "승인",
+        "basis": {
+          "text": "atacicept(TRUTAKNA) FDA 가속승인 2026-07-07. telitacicept는 NMPA 조건부 승인 2026-06(회사 공시). BAFF/APRIL 이중 억제 약물이며 TNFSF13 파일과 교차 참조.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S79"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국",
+          "중국"
+        ]
+      },
+      {
+        "name": "류마티스 관절염",
+        "stage": "승인",
+        "basis": {
+          "text": "telitacicept가 중국에서 RA 적응증을 승인받았다는 회사 공시. 승인일 미확인. BAFF 단독 억제(tabalumab, belimumab)는 RA에서 개발 실패 또는 비승인.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S78",
+            "S74"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "쇼그렌병",
+        "stage": "승인",
+        "basis": {
+          "text": "telitacicept 중국 승인(2026-06 무렵, 회사 공시). 글로벌 3상(NCT07404865) 진행 중. 같은 경로의 BAFF-R 항체 ianalumab은 FDA 승인(2026-12-14, TNFRSF13C 파일 교차 참조).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S78",
+            "S49",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "중증근무력증(전신형)",
+        "stage": "승인",
+        "basis": {
+          "text": "telitacicept 중국 승인은 회사 공시(Vor Bio 2025-06 보도자료, gMG 승인). 글로벌 3상 UPSTREAM-MG(NCT06456580) 진행. belimumab 2상은 실패.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S74",
+            "S78",
+            "S46",
+            "S25"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "전신경화증 연관 간질성 폐질환과 결합조직병 연관 간질성 폐질환",
+        "stage": "임상",
+        "basis": {
+          "text": "belimumab GSK 3상/2-3상 진행 중(NCT06572384, NCT05878717).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S41"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "원발막성 신증",
+        "stage": "임상",
+        "basis": {
+          "text": "povetacicept(Vertex) OLYMPUS 2/3상(NCT07204275). BAFF/APRIL 이중 약물.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S67",
+            "S83"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "원발면역혈소판감소증과 자가면역 용혈빈혈",
+        "stage": "임상",
+        "basis": {
+          "text": "BAFF-R 항체 ianalumab의 ITP 3상(NCT05653349)이 진행 중이다. BAFF 리간드 표적은 telitacicept 연구자 주도 2상(NCT07687134) 수준. TNFRSF13C 파일 교차 참조.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S88",
+            "S89"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "다발성경화증",
+        "stage": "미확인",
+        "basis": {
+          "text": "atacicept ATAMS 2상이 재발 증가로 종료됐고 RC18 MS 2상은 전략 조정으로 종료됐다. 현재 활성 프로그램 없음(이번 조사 범위).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S53"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "가용형과 막형 BAFF를 중화해 B 세포 생존 신호를 줄인다. belimumab은 BAFF 단독 항체이고 atacicept와 telitacicept는 TACI 세포외 도메인-Fc 융합 단백질로 BAFF와 APRIL을 함께 중화한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S5",
+          "S74"
+        ],
+        "note": "BAFF 단독 대 이중 억제의 임상 우열은 직접 비교 시험이 없어 미확인"
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Open Targets(Reactome, SIGNOR) 기준 직접 결합 상대는 TNFRSF13C, TNFRSF13B, TNFRSF17이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S86",
+            "S85"
+          ],
+          "note": "Reactome 멤버십에는 TRAF2, TRAF3, BIRC2, BIRC3, MAP3K14도 있으나 이는 수용체 하류 복합체"
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 소속 경로: TNFR2 non-canonical NF-kB pathway, TNFs bind their physiological receptors, TNFSF members mediating non-canonical NF-kB pathway, Affinity selection of immunoglobulins.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S85"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "자료 없음. Open Targets 26.12에 TNFSF13B 마우스 표현형 항목이 없다. 과발현 마우스는 문헌 사례(Mackay 1999)가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S27"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음. 이 조사에서 DepMap 의존성은 조회하지 않았다. 표적은 B 세포 면역 사이토카인이라 종양 세포주 의존성 지표의 의미가 낮다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "조회 안 함"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "BAFF 단독 중화 항체(belimumab): APRIL 신호는 남아 형질세포 생존이 일부 유지되어 SLE 반응이 중등도이고 IgAN 같은 APRIL 의존 질환은 약하다고 가설이 있으나 직접 비교 근거는 미확인.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9"
+          ]
+        },
+        {
+          "text": "TACI-Fc 이중 중화: BAFF와 APRIL을 함께 막아 IgG 감소폭이 크고(telitacicept IgG 감소 15.6퍼센트) IgAN에서 단백뇨 감소폭이 큼.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S12",
+            "S20"
+          ]
+        },
+        {
+          "text": "BAFF-R 표적 B 세포 고갈(ianalumab) 또는 CAR-T와 이중특이 약물은 BAFF 리간드 억제와 다른 기전이며 같은 경로에서 대안 모달리티.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S26"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "BAFF에서 BAFF-R/TACI/BCMA로, TRAF3 방출과 MAP3K14(NIK) 안정화를 거쳐 비정규 NF-kB 활성화로 이어지고 B 세포 생존과 형질세포 분화에 기여한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S85",
+            "S1"
+          ],
+          "note": "Reactome 경로명과 상호작용 멤버십에서 정리한 요약. 세부 단계의 개별 PMID는 미확인"
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "전체 B 세포 수, 혈청 IgG, IgA, IgM, 항 dsDNA 항체, 보체 C3와 C4가 PD 지표다. telitacicept 3상에서 IgG와 IgM 감소가 보고됐고 tabalumab 임상에서 항 dsDNA 감소와 보체 증가가 관찰됐다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S14"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "APRIL이 TACI와 BCMA를 통해 BAFF 중화 후에도 형질세포 생존을 유지할 수 있다(BAFF 단독 억제의 한계 가설).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S20"
+          ],
+          "note": "APRIL 단독 약물 sibeprenlimab 승인과 이중 억제 3상 성공이 APRIL 기여를 시사하나 직접 비교 없음"
+        },
+        {
+          "text": "SLE 3상의 효과 크기가 중등도인 것은 장수명 형질세포와 BAFF 비의존 경로(I형 인터페론 등)가 남기 때문일 수 있다는 가설. DNTH212(BDCA2와 BAFF/APRIL)가 이를 겨냥한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S80"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "BAFF 삼량체에서 BAFF-R, TACI, BCMA로 결합 신호가 전달된다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S86"
+          ]
+        },
+        {
+          "text": "수용체 하류에서 TRAF2, TRAF3, BIRC2, BIRC3, MAP3K14(NIK)를 거쳐 비정규 NF-kB 경로가 활성화된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S85"
+          ],
+          "note": "Reactome 경로 R-HSA-5668541 멤버십 기반"
+        },
+        {
+          "text": "결과로 성숙 B 세포 생존, 항체 선택, 형질세포 생존이 유지된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S85",
+            "S1"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Open Targets 26.12가 제공한 SIGNOR 2건과 Reactome 9건 중 자기 자신을 제외한 8건을 옮겼다. WikiPathways는 조회하지 않았다. SIGNOR 점수가 비어 evidence_level은 수준 없음으로 했다.",
+        "edges": [
+          {
+            "source": "TNFSF13B",
+            "target": "TNFRSF13C",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": false,
+            "interaction_type": "regulator target",
+            "note": "Open Targets가 SIGNOR 상호작용으로 제공. 점수 필드 비어 있음"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "TNFRSF13B",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": false,
+            "interaction_type": "regulator target",
+            "note": "Open Targets가 SIGNOR 상호작용으로 제공. 점수 필드 비어 있음"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "TNFRSF13C",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "TNFRSF17",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "TNFRSF13B",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "TRAF3",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "TRAF2",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "BIRC2",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "BIRC3",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          },
+          {
+            "source": "TNFSF13B",
+            "target": "MAP3K14",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-5668541",
+            "context_dependent": false,
+            "note": "Reactome 경로 소속 멤버십. 효과 방향은 멤버십 자료에 없다"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미작성",
+        "caption": "정상과 병적 상태 비교 그림은 아직 만들지 않았다. 정상: BAFF가 BAFF-R를 통해 B 세포 정상 생존. 병적: BAFF 과잉으로 자가반응 B 세포와 형질세포 생존 증가.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "TNFSF13B 기능 획득 변이가 다발성경화증과 SLE 위험과 연관되고 가용형 BAFF, B 림프구, 면역글로불린 증가라는 기전이 제시됐다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Open Targets 26.12의 genetic_association 점수는 SLE 등 주요 자가면역 질환에서 없다(임상, 문헌 점수 중심). 독립 코호트 재현은 이번 조사에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전자와 질환의 인과 근거이며 적응증 지지는 아니다. 단일 코호트 중심이라 상 후보이나 중으로 낮췄다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "BAFF 과발현 마우스가 B 세포 이상과 자가면역 소견을 보인다(유전적 획득).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        },
+        {
+          "text": "BAFF-R 결함 마우스에서 중증 B 세포 결핍.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "TNFSF13B 결손 마우스와 약리 억제 동물 시험을 이번 조사에서 직접 확인하지 못했고 Open Targets 마우스 표현형도 자료 없음이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "동물 자료는 유전적 획득 위주로 확인했다. 약리 억제 효과는 사람 임상으로 대체 확인(임상 PoC 기둥)."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "belimumab BLISS-52와 BLISS-LN 3상 충족, FDA 승인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S4"
+          ]
+        },
+        {
+          "text": "telitacicept 중국 SLE 3상(NCT04082416) 충족, IgAN 3상 중간분석 충족.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S22",
+            "S13",
+            "S43"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "BAFF 단독이든 이중이든 SLE 3상 재현이 일관되지 않다(tabalumab, atacicept). 중증근무력증과 RA에서 belimumab과 tabalumab 실패.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S16",
+            "S25",
+            "S63"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "적응증별로 갈린다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "SLE와 루푸스 신염",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족, FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S9",
+                "S11"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "IgA 신증(이중 억제)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "ORIGIN 3 최종분석에서 eGFR 보존까지 확인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S21",
+                "S32",
+                "S54",
+                "S52"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "중증근무력증",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "belimumab 2상 1차 평가 미충족. telitacicept 3상 결과 논문 미확인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S25",
+                "S47"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "BAFF 과발현 마우스는 인간 SLE의 이질성을 재현하지 못하고, 마우스 모델의 약물 효과 예측력은 SLE 3상 실패 이력(tabalumab, atacicept 일부)에서 한계가 드러났다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S27",
+          "S14"
+        ],
+        "note": "이 서술은 해석이며 개별 동물 약리 연구를 인용하지 않음"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "belimumab은 인간 BAFF 특이 항체로, 동물 독성 시험에서 종 교차반응성 한계가 있을 수 있다. 이번 조사에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "라벨 비임상 절 미조회"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈청 IgG/IgM, 전체 B 세포 수, 항 dsDNA, 보체, 가용형 BAFF와 APRIL 수치. APRIL-SLE 사후 분석은 혈청 BLyS, APRIL 수치와 atacicept 반응의 연관을 보고했다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33",
+          "S12"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "tabalumab은 ILLUMINATE-2에서는 1차 평가를 Q2W군에서 충족하고(38.4 대 27.7퍼센트) ILLUMINATE-1에서는 충족하지 못해, 같은 약물이 두 3상에서 엇갈렸다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S15"
+        ],
+        "note": "SRI-5 기준. 효과 크기는 belimumab과 직접 비교 불가"
+      },
+      {
+        "text": "atacicept APRIL-SLE에서는 150 mg군이 사망 2건으로 중단돼 ITT에서 75 mg군은 위약과 차이가 없었으나, ADDRESS II 2b상은 24주 SRI-4에서 경향만 보였다(57.8퍼센트 대 44.0퍼센트, 조정 OR 1.78).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S17"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "BAFF 단독 중화 대 BAFF/APRIL 이중 억제의 적응증별 우열(SLE, 쇼그렌병, 중증근무력증)은 직접 비교 근거가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "중국에서 승인된 telitacicept의 SLE, 쇼그렌병, 중증근무력증 효과가 서구 환자군과 글로벌 3상에서 재현되는지 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S46",
+          "S49"
+        ]
+      },
+      {
+        "text": "IgAN 가속승인 약물의 단백뇨 감소가 장기 신기능 보존으로 이어지는지는 ORIGIN 3 최종분석에서 eGFR 이점이 확인됐으나 신부전 진행 자체는 추가 확인이 필요하다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "BAFF 단독 중화 단일클론항체(belimumab)",
+        "binding_site": "가용형 BAFF 삼량체(막형 BAFF는 라벨상 가용형 특이로 확인하지 못함)",
+        "resistance": "자가항체 생성 중화 항체 위험은 라벨 면역원성 절 미조회",
+        "assessment": {
+          "text": "BLISS-52, BLISS-LN으로 SLE와 루푸스 신염 승인. 정맥주사와 피하주사 제형이 있다(BLA761043은 2017-07-20 신제형).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S4",
+            "S31",
+            "S35"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "TACI-Fc 융합 단백질, BAFF/APRIL 이중 중화(atacicept, telitacicept)",
+        "binding_site": "TACI 세포외 도메인이 BAFF와 APRIL에 결합",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "IgAN 3상 충족과 atacicept FDA 가속승인, telitacicept 중국 5개 적응증 승인. 주 1회 피하주사. 감염과 IgG 감소 위험.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S22",
+            "S5",
+            "S78"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "BAFF-R 표적 항체(ianalumab, 교차 참조)",
+        "binding_site": "BAFF 수용체(TNFRSF13C)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "NEPTUNUS 3상에서 ESSDAI 개선과 FDA 승인(2026-12-14). BAFF 리간드 파일이 아닌 TNFRSF13C 파일에서 상세히 다룬다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "이중특이 또는 융합 단백질(BAFF/IL-17 tibulizumab, BDCA2와 BAFF/APRIL DNTH212, BAFF/ICOSL rozibafusp alfa)",
+        "binding_site": "BAFF와 두 번째 표적 동시 결합",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "tibulizumab 2상(SSc, 화농성 한선염), DNTH212 1상 개시, rozibafusp alfa SLE 2상 완료(결과 미확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S69",
+            "S80",
+            "S70"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "장기지속형 차세대 TACI-Fc(RC298)",
+        "binding_site": "BAFF와 APRIL",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "IND 준비 단계이며 2027년 상반기 중국 IND 예정(회사 공시).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "세포치료 CAR-T(BAFF-R, BAFF 리간드 기반 CAR)",
+        "binding_site": "BAFF-R 표적 또는 BAFF를 리간드로 쓰는 CAR",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "연구자 주도 1/2상 수준(NCT07022197 BAFF-R CAR-T, NCT06132711 APRIL-BAFF CAR-T 다발골수종). 자가면역 적응증 근거는 초기.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S90",
+            "S91"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "BAFF는 면역계 분비 사이토카인이라 생명 유지 조직 발현이 문제가 되는 표적은 아니다. 정상 조직 면역조직화학은 이번 조사에서 미조회.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "Open Targets 단백 발현 자료 미조회"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "belimumab 라벨 경고: 중대 감염(치명 포함), PML, 과민반응과 아나필락시스, SJS와 TEN, 우울과 자살 경향, 악성종양, 생백신 비권장.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "atacicept(TRUTAKNA) 라벨 경고: 면역억제와 감염 위험 증가, 생백신 비권장. 흔한 이상반응은 상기도 감염과 주사부위 반응.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "telitacicept SLE 3상에서 IgG 감소 15.6퍼센트(위약 1.2퍼센트), IgM 감소 15.0퍼센트, 상기도 감염 31.7퍼센트, 주사부위 반응 12.6퍼센트.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "tabalumab 3상에서 우울과 자살 생각이 드물지만 더 흔했다(ILLUMINATE-2 초록). belimumab 라벨의 우울 경고와 일치.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S3"
+          ]
+        },
+        {
+          "text": "TACI-Fc 계열에서 MS 환자 재발 증가(ATAMS)와 루푸스 신염 MMF 병용에서의 안전성 종료가 있었다. 적응증과 용량 의존적이라 일반화에는 주의.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S60"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "치료역을 산출할 노출-독성 자료를 확보하지 못함. SLE 3상에서 belimumab 1 mg/kg와 10 mg/kg 모두 효능을 보여 용량 반응이 평탄할 수 있으나 해석 한계가 있다."
+      },
+      "toxicity_items": [
+        {
+          "event": "중대 감염(치명 포함)과 PML",
+          "drug": "belimumab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨 경고 5.1. B 세포 생존 신호 차단에 따른 면역억제로 해석.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "우울과 자살 경향",
+          "drug": "belimumab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 5.4. 기전 귀속은 미확인.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "IgG 감소",
+          "rate": "15.6퍼센트(위약 1.2퍼센트)",
+          "drug": "telitacicept",
+          "attribution": "on_target",
+          "basis": {
+            "text": "약리 효과인 B 세포와 형질세포 억제의 결과.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주사부위 반응",
+          "rate": "12.6퍼센트(위약 0.6퍼센트)",
+          "drug": "telitacicept",
+          "attribution": "off_target",
+          "basis": {
+            "text": "제형(피하 투여) 관련으로 해석. 기전 귀속은 미확인.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "MS 환자 재발 증가",
+          "drug": "atacicept",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "ATAMS 2상이 재발률 증가로 종료됐다. MS에서 BAFF/APRIL 억제가 병태를 악화시킬 수 있다는 해석이 가능하나 기전은 미확인.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "IgA 신증 미국 환자 수(Vertex 공시 기준 약)",
+          "value": "130000",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "명",
+          "population": "IgA 신증, 미국",
+          "source_ids": [
+            "S82"
+          ],
+          "note": "회사 공시 수치. 역학 문헌으로 재확인 필요",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "belimumab BLISS-52",
+          "criterion": "자가항체 양성(seropositive)과 SELENA-SLEDAI 6 이상의 활성 SLE",
+          "assay": "혈청 자가항체와 임상 점수",
+          "source_ids": [
+            "S9",
+            "S10"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "BLISS-76은 ANA 또는 항 dsDNA 양성으로 기재. 자가항체 기준 표기가 임상마다 달라 직접 비교는 주의"
+        },
+        {
+          "program": "belimumab BLISS-LN",
+          "criterion": "조직검사로 확인된 활성 루푸스 신염(MMF 또는 CYC-AZA 표준요법 병용)",
+          "assay": "신장 조직검사",
+          "source_ids": [
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "atacicept ORIGIN 3",
+          "criterion": "조직검사로 확인된 IgA 신증, 단백뇨 지속(1차 평가는 24시간 소변 단백/크레아티닌비)",
+          "assay": "신장 조직검사와 24시간 소변",
+          "source_ids": [
+            "S20",
+            "S21"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "telitacicept TELIGAN",
+          "criterion": "조직검사로 확인된 IgA 신증, 지지요법 후에도 단백뇨 1.0 g/일 이상",
+          "assay": "신장 조직검사와 24시간 소변 단백",
+          "source_ids": [
+            "S22"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "ORIGIN 3과 단백뇨 선택 기준이 다를 수 있어 직접 비교 금지"
+        },
+        {
+          "program": "telitacicept 쇼그렌병 2상",
+          "criterion": "항 SSA 항체 양성과 ESSDAI 5 이상",
+          "assay": "혈청 자가항체와 ESSDAI",
+          "source_ids": [
+            "S23"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "BAFF 표적 약물 중 승인된 동반진단은 확인되지 않았다. 선별은 임상 점수, 자가항체, 신장 조직검사 기준이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "라벨 동반진단 절 미조회"
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 가능 환자 수 추정",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "unit": "명",
+          "population": "SLE, 루푸스 신염, IgAN, 쇼그렌병, 중증근무력증",
+          "note": "적응증별 역학 자료를 확보하지 못함. 집계 규모 추정은 하지 않음",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 방법: ClinicalTrials.gov API v2에서 intervention 검색어 telitacicept, atacicept, povetacicept, tabalumab, blisibimod, ianalumab, VAY736, tibulizumab, LY3090106, rozibafusp, AMG 570, BAFF, belimumab(GSK)로 조회하고 FDA(openFDA)와 회사 공시로 승인 상태 확인. 약물 단위로 집계했고 연구자 주도 임상은 제외했다. sibeprenlimab(APRIL)과 ianalumab(BAFF-R)은 BAFF 리간드 표적이 아니라 교차 참조 행으로만 둔다. EMA와 Amass 규제 조회는 한도 문제로 불가해 EU 승인은 미확인이다.",
+      "programs": [
+        {
+          "drug": "belimumab (BENLYSTA)",
+          "company": "GSK",
+          "modality": "BAFF 단독 중화 단일클론항체",
+          "highest_phase": "승인",
+          "indication": "SLE, 루푸스 신염(5세 이상)",
+          "status": "FDA 승인 2011-03-09 이후 보충신청으로 확장. SSc-ILD, CTD-ILD 3상 진행",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S40",
+            "S35",
+            "S37",
+            "S42",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "SLE 표준요법 병용",
+          "key_trials": [
+            "NCT00424476",
+            "NCT00410384",
+            "NCT01639339",
+            "NCT01484496",
+            "NCT06572384",
+            "NCT05878717"
+          ],
+          "note": "EU, 일본, 중국 승인은 이번 조사에서 확인하지 못해 미확인. 조회 한도 소진으로 EMA 확인 불가",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "atacicept (TRUTAKNA)",
+          "company": "Vera Therapeutics",
+          "modality": "TACI-Fc, BAFF/APRIL 이중 중화",
+          "highest_phase": "승인",
+          "indication": "IgA 신증(성인, 단백뇨 감소)",
+          "status": "FDA 가속승인 2026-07-07. 확증 임상 필요. 다중 사구체 질환 2상 진행, 루푸스 신염 3상 철회",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S54",
+            "S55",
+            "S56"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04716231",
+            "NCT06983028",
+            "NCT05609812"
+          ],
+          "note": "TNFSF13 파일과 중복. 이쪽에는 BAFF 중화 약물로 기재하고 그쪽을 주 항목으로 두는 것을 제안",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "telitacicept (RC18)",
+          "company": "RemeGen(중국), Vor Bio(중국 외 권리)",
+          "modality": "TACI-Fc, BAFF/APRIL 이중 중화",
+          "highest_phase": "승인",
+          "indication": "SLE, RA, 전신형 중증근무력증, 쇼그렌병, IgA 신증(중국)",
+          "status": "중국 5개 적응증 승인. SLE는 2021-03 조건부에서 2023-11 정식. IgAN 조건부 2026-06",
+          "source_ids": [
+            "S78",
+            "S79",
+            "S75"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04082416",
+            "NCT05799287",
+            "NCT05737160",
+            "NCT05673993"
+          ],
+          "note": "RA, gMG, SjD 승인일은 미확인",
+          "approved_regions": [
+            "중국"
+          ]
+        },
+        {
+          "drug": "telitacicept (Vor Bio 글로벌 개발)",
+          "company": "Vor Bio",
+          "modality": "TACI-Fc, BAFF/APRIL 이중 중화",
+          "highest_phase": "3상",
+          "indication": "전신형 중증근무력증, 쇼그렌병(중국 제외 지역)",
+          "status": "UPSTREAM-MG 3상 1차 평가 완료 예정 2027-03, SjD 3상 모집 중",
+          "source_ids": [
+            "S46",
+            "S49",
+            "S77"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06456580",
+            "NCT07404865"
+          ],
+          "note": "글로벌 SLE 3상 NCT05306574는 사업 판단으로 종료"
+        },
+        {
+          "drug": "povetacicept",
+          "company": "Vertex Pharmaceuticals",
+          "modality": "TACI 변이체-Fc, BAFF/APRIL 이중 중화",
+          "highest_phase": "3상",
+          "indication": "IgA 신증(BLA 우선심사), 원발막성 신증 2/3상, 중증근무력증 2상",
+          "status": "IgAN 가속승인 BLA PDUFA가 2027-02-28로 연장(2차 보도)",
+          "source_ids": [
+            "S83",
+            "S84",
+            "S66",
+            "S67",
+            "S68"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06564142",
+            "NCT07204275",
+            "NCT07501702"
+          ],
+          "note": "BLA 심사 중이므로 3상 열에 두었다. 2/3상 NCT07204275는 별도"
+        },
+        {
+          "drug": "tibulizumab (LY3090106)",
+          "company": "Zura Bio",
+          "modality": "BAFF와 IL-17A 이중특이 항체",
+          "highest_phase": "2상",
+          "indication": "전신경화증, 화농성 한선염",
+          "status": "2상 진행(1차 평가 완료 예정 2026-09, 2027-05)",
+          "source_ids": [
+            "S69"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06843239"
+          ]
+        },
+        {
+          "drug": "rozibafusp alfa (AMG 570)",
+          "company": "Amgen",
+          "modality": "BAFF와 ICOSL 이중특이 펩타이드-항체",
+          "highest_phase": "2상",
+          "indication": "SLE",
+          "status": "2상 완료(2023-07). 이후 개발 상태 미확인",
+          "source_ids": [
+            "S70",
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "DNTH212 (LBL-047)",
+          "company": "Dianthus Therapeutics(중국 외), Nanjing Leads Biolabs(중국)",
+          "modality": "BDCA2와 BAFF/APRIL 이중 기능 융합 단백질",
+          "highest_phase": "1상",
+          "indication": "자가면역 질환(적응증 상세 미확인)",
+          "status": "1상 개시 2025-12-23(회사 공시)",
+          "source_ids": [
+            "S80"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "RC298",
+          "company": "RemeGen, Vor Bio(중국 외 권리)",
+          "modality": "장기지속형 TACI-Fc, BAFF/APRIL 이중 중화",
+          "highest_phase": "전임상",
+          "indication": "자가면역 질환",
+          "status": "IND 준비 단계, 중국 IND 2027 상반기 예정(회사 공시)",
+          "source_ids": [
+            "S75"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "briobacept (BR3-Fc)",
+          "company": "Biogen",
+          "modality": "BAFF-R(BR3)-Fc 융합 단백질",
+          "highest_phase": "미확인",
+          "indication": "미확인",
+          "status": "Open Targets가 2상으로 기재하나 ClinicalTrials.gov에서 확인되지 않았다. 현황 미확인",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "sibeprenlimab (VOYXACT)",
+          "company": "Otsuka",
+          "modality": "APRIL 단독 중화 단일클론항체(BAFF 비표적)",
+          "highest_phase": "승인",
+          "indication": "IgA 신증",
+          "status": "FDA 가속승인 2025-11-25. 교차 참조 전용(TNFSF13 파일)",
+          "source_ids": [
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "BAFF 비표적이라 이 파일의 집계에서 제외",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "ianalumab (KHONDAYA)",
+          "company": "Novartis",
+          "modality": "BAFF-R 표적 항체(B 세포 고갈과 신호 차단)",
+          "highest_phase": "승인",
+          "indication": "중증 쇼그렌병(성인)",
+          "status": "FDA 승인 2026-12-14. SLE, 루푸스 신염 3상 진행. 교차 참조 전용(TNFRSF13C 파일)",
+          "source_ids": [
+            "S8",
+            "S73",
+            "S72",
+            "S71"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05350072",
+            "NCT05624749",
+            "NCT05126277"
+          ],
+          "note": "BAFF 리간드가 아닌 수용체 표적이라 이 파일의 집계에서 제외",
+          "approved_regions": [
+            "미국"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "belimumab (BLISS-52, SLE)",
+        "trial_id": "NCT00424476",
+        "metrics": [
+          {
+            "name": "SRI 반응률(52주)",
+            "value": "58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "belimumab 10 mg/kg 정맥",
+            "population": "활성 자가항체 양성 SLE, 중남미 아시아태평양 동유럽(n=290)",
+            "trial_id": "NCT00424476",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "167/290",
+            "effect_measure": "proportion",
+            "comparator": "위약 44퍼센트(125/287)"
+          },
+          {
+            "name": "SRI 반응률(52주)",
+            "value": "44",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약 + 표준요법",
+            "population": "같은 임상 대조군(n=287)",
+            "trial_id": "NCT00424476",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "125/287",
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "SRI 반응 오즈비",
+            "value": "1.83",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "belimumab 10 mg/kg 대 위약",
+            "population": "같은 임상",
+            "trial_id": "NCT00424476",
+            "ci": "95% CI 1.30-2.59",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "p=0.0006",
+            "effect_measure": "odds_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "라벨 기준 흔한 이상반응은 오심, 설사, 발열, 비인두염, 기관지염, 불면, 우울, 편두통, 주사부위 반응이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "belimumab (BLISS-LN, 루푸스 신염)",
+        "trial_id": "NCT01639339",
+        "metrics": [
+          {
+            "name": "주요 신장 반응(104주)",
+            "value": "43",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "belimumab 10 mg/kg 정맥 + 표준요법",
+            "population": "활성 루푸스 신염(n=224)",
+            "trial_id": "NCT01639339",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "proportion",
+            "comparator": "위약 32퍼센트"
+          },
+          {
+            "name": "주요 신장 반응(104주)",
+            "value": "32",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약 + 표준요법",
+            "population": "같은 임상 대조군(n=224)",
+            "trial_id": "NCT01639339",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "주요 신장 반응 오즈비",
+            "value": "1.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "belimumab 대 위약",
+            "population": "같은 임상",
+            "trial_id": "NCT01639339",
+            "ci": "95% CI 1.0-2.3",
+            "source_ids": [
+              "S11"
+            ],
+            "note": "p=0.03",
+            "effect_measure": "odds_ratio"
+          },
+          {
+            "name": "신장 관련 사건 또는 사망 위험비",
+            "value": "0.51",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "belimumab 대 위약",
+            "population": "같은 임상",
+            "trial_id": "NCT01639339",
+            "ci": "95% CI 0.34-0.77",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "BLISS-LN의 이상반응 상세 수치는 초록에 없어 미확인. 라벨 경고는 BLISS-52 항목 참조.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "note": "본문 미확인"
+          }
+        ]
+      },
+      {
+        "drug": "telitacicept (SLE, 중국 3상)",
+        "trial_id": "NCT04082416",
+        "metrics": [
+          {
+            "name": "수정 SRI-4 반응률(52주)",
+            "value": "67.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "telitacicept 160 mg 주 1회 피하",
+            "population": "활성 SLE, 중국(n=167)",
+            "trial_id": "NCT04082416",
+            "source_ids": [
+              "S12"
+            ],
+            "effect_measure": "proportion",
+            "comparator": "위약 32.7퍼센트"
+          },
+          {
+            "name": "수정 SRI-4 반응률(52주)",
+            "value": "32.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약 + 표준요법",
+            "population": "같은 임상 대조군(n=168)",
+            "trial_id": "NCT04082416",
+            "source_ids": [
+              "S12"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "반응률 차이",
+            "value": "34.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트포인트",
+            "arm": "telitacicept 대 위약",
+            "population": "같은 임상",
+            "trial_id": "NCT04082416",
+            "ci": "95% CI 24.3-44.7",
+            "source_ids": [
+              "S12"
+            ],
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "약물 관련 이상반응 74.9퍼센트 대 50.0퍼센트, IgG 감소 15.6퍼센트 대 1.2퍼센트, 상기도 감염 31.7퍼센트 대 19.0퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S43"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "atacicept (ORIGIN 3, IgA 신증)",
+        "trial_id": "NCT04716231",
+        "metrics": [
+          {
+            "name": "24시간 UPCR 변화율(36주)",
+            "value": "-45.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "atacicept 150 mg 주 1회 피하",
+            "population": "IgA 신증 중간분석 집단(n=106)",
+            "trial_id": "NCT04716231",
+            "source_ids": [
+              "S20"
+            ],
+            "effect_measure": "proportion",
+            "comparator": "위약 -6.8퍼센트"
+          },
+          {
+            "name": "24시간 UPCR 변화율(36주)",
+            "value": "-6.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "같은 임상(n=97)",
+            "trial_id": "NCT04716231",
+            "source_ids": [
+              "S20"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "52주 eGFR 변화 차이(최종분석)",
+            "value": "5.58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "mL/min/1.73m2",
+            "arm": "atacicept 대 위약",
+            "population": "IgA 신증(n=428)",
+            "trial_id": "NCT04716231",
+            "ci": "95% CI 3.68-7.48",
+            "source_ids": [
+              "S21"
+            ],
+            "note": "P<0.001",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "최종분석에서 이상반응 74.8퍼센트 대 78.0퍼센트(atacicept 대 위약). 라벨 경고는 감염과 면역억제.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "telitacicept (TELIGAN, IgA 신증)",
+        "trial_id": "NCT05799287",
+        "metrics": [
+          {
+            "name": "24시간 UPCR 변화율(39주)",
+            "value": "-58.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "telitacicept 240 mg 주 1회 피하",
+            "population": "IgA 신증 단백뇨 1.0 g/일 이상(n=159)",
+            "trial_id": "NCT05799287",
+            "source_ids": [
+              "S22"
+            ],
+            "effect_measure": "proportion",
+            "comparator": "위약 -8.8퍼센트"
+          },
+          {
+            "name": "24시간 UPCR 변화율(39주)",
+            "value": "-8.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "같은 임상(n=159)",
+            "trial_id": "NCT05799287",
+            "source_ids": [
+              "S22"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "UPCR 상대 차이",
+            "value": "-55.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "telitacicept 대 위약",
+            "population": "같은 임상",
+            "trial_id": "NCT05799287",
+            "ci": "95% CI -61.3 ~ -47.6",
+            "source_ids": [
+              "S22"
+            ],
+            "note": "P<0.001",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 수치는 초록 일부만 확인. 이상반응이 위약보다 더 흔했다고 기재.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S52"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "SLE 표준요법 + 위약(BLISS-52 대조군)",
+        "trial_id": "NCT00424476",
+        "metrics": [
+          {
+            "name": "SRI 반응률(52주)",
+            "value": "44",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약 + 표준요법",
+            "population": "BLISS-52 대조군(n=287)",
+            "trial_id": "NCT00424476",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "대조군 내 수치. 다른 임상과 직접 비교 금지",
+            "effect_measure": "proportion"
+          }
+        ],
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "regimen": "루푸스 신염 표준요법(MMF 또는 CYC-AZA) + 위약(BLISS-LN 대조군)",
+        "trial_id": "NCT01639339",
+        "metrics": [
+          {
+            "name": "주요 신장 반응(104주)",
+            "value": "32",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약 + 표준요법",
+            "population": "BLISS-LN 대조군(n=224)",
+            "trial_id": "NCT01639339",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "regimen": "IgA 신증 지지요법 + 위약(ORIGIN 3 대조군)",
+        "trial_id": "NCT04716231",
+        "metrics": [
+          {
+            "name": "24시간 UPCR 변화율(36주)",
+            "value": "-6.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "ORIGIN 3 대조군(n=97)",
+            "trial_id": "NCT04716231",
+            "source_ids": [
+              "S20"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "source_ids": [
+          "S20"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "tabalumab (Eli Lilly, 항 BAFF IgG4)",
+        "stage_stopped": "3상(SLE ILLUMINATE-1 미충족, ILLUMINATE-2 일부 충족, RA 3상 효능 부족 종료)",
+        "reason": {
+          "text": "ILLUMINATE-1 SRI-5가 31.8, 35.2퍼센트 대 29.3퍼센트로 1차 평가를 충족하지 못했다. ILLUMINATE-2는 Q2W군만 충족(38.4 대 27.7퍼센트). RA 3상은 효능 부족으로 종료. 개발 중단의 공식 사유 문서는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S61",
+            "S62",
+            "S63"
+          ]
+        },
+        "source_ids": [
+          "S14",
+          "S15",
+          "S63"
+        ]
+      },
+      {
+        "program": "blisibimod (Anthera, BAFF 펩티바디)",
+        "stage_stopped": "3상(CHABLIS-SC1 완료 후 후속 3상 종료와 철회)",
+        "reason": {
+          "text": "CHABLIS-SC1(NCT01395745)은 완료 상태이나 1차 평가 결과 수치는 ClinicalTrials.gov와 PubMed에서 확인하지 못했다. 후속 CHABLIS7.5(NCT02514967)는 3명 등록 후 조기 종료, 여러 3상과 2상은 철회됐다. 2상(PEARL-SC)은 문헌이 있으나 효능 해석은 미확인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S64",
+            "S65",
+            "S29"
+          ],
+          "note": "실패 사유를 임상 결과로 단정하지 못함. 상위 모델과 보강 조사 필요"
+        },
+        "source_ids": [
+          "S64",
+          "S65"
+        ]
+      },
+      {
+        "program": "atacicept SLE와 MS 초기 개발(Merck KGaA, EMD Serono)",
+        "stage_stopped": "2/3상과 2상",
+        "reason": {
+          "text": "APRIL-SLE는 150 mg군이 사망 2건으로 조기 중단되어 75 mg군이 위약과 차이가 없었다. ATAMS는 MS 재발 증가로 종료됐고, MMF 병용 루푸스 신염 시험은 예상 못한 안전성 문제로 종료됐다(6명). ADDRESS II 2b상은 경향만 보였다. 이후 IgAN으로 전환해 승인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S18",
+            "S60",
+            "S17",
+            "S57",
+            "S58",
+            "S59"
+          ]
+        },
+        "source_ids": [
+          "S16",
+          "S18",
+          "S60"
+        ]
+      },
+      {
+        "program": "belimumab 중증근무력증 2상(GSK)",
+        "stage_stopped": "2상",
+        "reason": {
+          "text": "QMG 변화가 위약과 차이 없어(p=0.256) 1차 평가를 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S39"
+          ]
+        },
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "program": "telitacicept 글로벌 SLE 3상 REMESLE-1(Vor Bio로 이관)",
+        "stage_stopped": "3상(91명 등록 후 종료, 후속 REMESLE-2 철회)",
+        "reason": {
+          "text": "ClinicalTrials.gov 종료 사유는 사업 판단이다. 효능이나 안전성 실패로 명시되지 않았다. Vor Bio는 이후 중증근무력증과 쇼그렌병에 집중했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S45",
+            "S77"
+          ]
+        },
+        "source_ids": [
+          "S44",
+          "S45"
+        ]
+      },
+      {
+        "program": "atacicept 루푸스 신염 3상 COMPASS(Vera)",
+        "stage_stopped": "3상(등록 전 철회)",
+        "reason": {
+          "text": "ClinicalTrials.gov 철회 사유는 사업상 이유이며 규제나 안전성 문제는 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56"
+          ]
+        },
+        "source_ids": [
+          "S56"
+        ]
+      },
+      {
+        "program": "telitacicept IgA 신증 2상 NCT04905212(RemeGen)",
+        "stage_stopped": "2상",
+        "reason": {
+          "text": "IgAN 2상 NCT04905212는 '계속해도 유용한 자료가 나오지 않는다'는 판단으로 종료. 이후 다른 IgAN 시험이 3상으로 성공했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S92"
+          ]
+        },
+        "source_ids": [
+          "S92"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "SLE와 루푸스 신염은 belimumab이 선점했고 BAFF 리간드 표적의 새 3상은 활성 프로그램이 거의 없다. 단독 BAFF 접근의 SLE 재도전은 어렵다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S44"
+        ]
+      },
+      {
+        "text": "공백으로 남은 적응증: 쇼그렌병(BAFF 리간드 승인 없음), 전신형 중증근무력증(중국 외 승인 없음), 원발막성 신증, SSc-ILD와 CTD-ILD(belimumab 3상만 진행), ITP, 자가면역 용혈빈혈.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S49",
+          "S46",
+          "S67",
+          "S40"
+        ]
+      },
+      {
+        "text": "모달리티 공백: 장기지속형(RC298), BDCA2와 이중 기능(DNTH212), BAFF/IL-17(tibulizumab), 세포치료 조합. 경쟁자가 이미 진입한 영역이 많다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S75",
+          "S80",
+          "S69"
+        ]
+      },
+      {
+        "text": "IgA 신증은 승인 약물 2개와 심사 중 1개가 있어 후발 진입 여지가 가장 작다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S83"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "povetacicept(Vertex) IgAN FDA 가속승인 결정",
+        "why_it_matters": "승인되면 BAFF/APRIL 이중 억제 IgAN 시장에서 atacicept 이후 두 번째 승인 약물이 된다. 후발 진입 가치 평가의 기준점이다.",
+        "expected_date": "2027-02-28(2차 보도)",
+        "source_ids": [
+          "S83",
+          "S84"
+        ]
+      },
+      {
+        "event": "telitacicept UPSTREAM-MG와 SjD 글로벌 3상 결과(Vor Bio)",
+        "why_it_matters": "중국 외 지역에서 BAFF/APRIL 이중 억제가 중증근무력증과 쇼그렌병에서 재현되는지가 41억 달러대 라이선스 가치의 핵심이다.",
+        "expected_date": "2027 상반기(MG), 2028-12(SjD, 1차 평가 완료 예정)",
+        "source_ids": [
+          "S74",
+          "S46",
+          "S49"
+        ]
+      },
+      {
+        "event": "ianalumab SLE와 루푸스 신염 3상(BAFF-R)",
+        "why_it_matters": "같은 경로의 SLE 확장 성패가 BAFF 리간드 약물의 SLE 재도전 가능성 판단에 영향.",
+        "expected_date": "2027-03 ~ 2027-09(1차 평가 완료 예정)",
+        "source_ids": [
+          "S73",
+          "S72"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Vera Therapeutics",
+        "country": "미국",
+        "stage": "atacicept FDA 가속승인(2026-07-07) 이후 상업화 단계",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "자금 조달 조회 안 함"
+        },
+        "source_ids": [
+          "S6",
+          "S5"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Vor Bio",
+        "country": "미국",
+        "stage": "telitacicept 글로벌 3상(MG, SjD)",
+        "funding": {
+          "text": "2025-06 telitacicept 도입 시 사모 투자 유치, 2025-12 총액 약 1억 5,000만 달러 사모(주당 10.81달러). 2026-11 보도에서 현금 보유 기간을 2029년 초까지로 재확인.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S77",
+            "S75"
+          ]
+        },
+        "source_ids": [
+          "S77",
+          "S75"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "RemeGen",
+        "country": "중국",
+        "stage": "중국 승인 5개 적응증 상업화, 차세대 RC298 개발",
+        "funding": {
+          "text": "HKEX 9995, 상하이 688331 상장사.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S74"
+          ]
+        },
+        "source_ids": [
+          "S74",
+          "S78"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "Dianthus Therapeutics",
+        "country": "미국",
+        "stage": "DNTH212 1상(BDCA2와 BAFF/APRIL)",
+        "funding": {
+          "text": "DNTH212 라이선스에 Leads에 3,000만 달러 지급 완료(2026-09-30 기준).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S80"
+          ]
+        },
+        "source_ids": [
+          "S80"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Zura Bio",
+        "country": "미국",
+        "stage": "tibulizumab 2상(SSc, 화농성 한선염)",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S69"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-06-25",
+        "licensor": "RemeGen",
+        "licensee": "Vor Bio",
+        "asset": "telitacicept(BAFF/APRIL 이중 중화 TACI-Fc), 중국 홍콩 마카오 대만 제외 전 세계",
+        "upfront": "1억 2,500만 달러(현금 4,500만 달러 + 워런트 8,000만 달러)",
+        "milestones": "규제 마일스톤 최대 3억 3,000만 달러, 매출 마일스톤 최대 37억 7,500만 달러, 순매출 로열티 한 자릿수 후반에서 십대 중반 퍼센트",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S74",
+          "S76"
+        ],
+        "note": "후보 파일의 41.2억 달러는 원문 구성요소로 재현되지 않는다. 선지급 1.25억 + 규제 3.3억 + 매출 37.75억 = 42.3억 달러, 마일스톤만 41.05억 달러, 현금 4,500만을 더하면 41.5억 달러다. 41.2억은 후보 파일의 산출 방식 미확인. 워런트는 10-Q에서 인수 시 공정가치 1억 7,740만 달러로 평가, 연구개발비 2억 2,260만 달러로 비용 처리. SEC 사이트는 직접 접근 불가였고 EDGAR 사본을 Bigdata.com 색인으로 확인.",
+        "deal_type": "license",
+        "value_total": "약 42.3억 달러(선지급 1.25억 + 마일스톤 최대 41.05억)",
+        "date_precision": "day"
+      },
+      {
+        "date": "2026-11-11 계약, 2026-11-12 공시",
+        "licensor": "RemeGen",
+        "licensee": "Vor Bio",
+        "asset": "RC298(차세대 장기지속형 BAFF/APRIL 이중 억제 TACI-Fc) 추가, 기존 telitacicept 계약 개정 재작성",
+        "upfront": "약 5,600만 달러(현금 1,000만 달러 + 사전납입 워런트 230만 주, 약 4,600만 달러 상당)",
+        "milestones": "개발 마일스톤 최대 3억 달러(초기 임상 개발과 기술이전 마일스톤 2,000만 달러 포함). 기존 매출 마일스톤과 로열티 틀이 합산 적용",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S75"
+        ],
+        "note": "후보 파일의 3.6억 달러와 일치(5,600만 + 3억 = 3.56억). 자산은 telitacicept가 아니라 전임상 단계 RC298이다. 선지급 중 워런트 가치는 2026-11-11 종가 기준 회사 추정. 후보 파일 SEC 링크(vor-ex99_1.htm)와 같은 8-K Exhibit 99.1을 Bigdata.com 색인으로 확인.",
+        "deal_type": "license",
+        "value_total": "약 3.56억 달러(선지급 0.56억 + 개발 마일스톤 3.0억)",
+        "date_precision": "day"
+      },
+      {
+        "date": "2025-10-16",
+        "licensor": "Nanjing Leads Biolabs",
+        "licensee": "Dianthus Therapeutics",
+        "asset": "DNTH212(LBL-047, BDCA2와 BAFF/APRIL 이중 기능 융합 단백질), 중국 제외",
+        "upfront": "선지급과 근접 마일스톤 3,000만 달러(2026-09-30 기준 지급 완료)",
+        "milestones": "Dianthus 주도 1상 개시 시 800만 달러(현금 또는 주식), 개발과 허가 마일스톤 및 5개 적응증 매출 마일스톤 최대 9억 6,200만 달러, 로열티 한 자릿수 중반에서 두 자릿수 초반 퍼센트",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S80"
+        ],
+        "note": "총액 최대 약 10.0억 달러로 후보 파일과 일치. 후보 파일의 BDCA2 관련 보도자료 대신 Dianthus 10-Q로 확인.",
+        "deal_type": "license",
+        "value_total": "최대 약 10.0억 달러(38.0백만 + 962.0백만 달러)",
+        "date_precision": "day"
+      },
+      {
+        "date": "2024-04 계약, 2024-05-20 완료",
+        "licensor": "해당 없음(Alpine Immune Sciences 주주)",
+        "licensee": "Vertex Pharmaceuticals",
+        "asset": "Alpine Immune Sciences 전체(povetacicept 중심, BAFF/APRIL 이중 억제)",
+        "upfront": "주당 65달러 현금, 지분 가치 약 49억 달러(현금 차감 후 약 46억 달러)",
+        "milestones": "해당 없음(인수)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S82",
+          "S81"
+        ],
+        "note": "인수 완료 시 현금 지급 총 50억 달러(Alpine 인수 48억 + 현금정산 미확정 지분 보상 1.976억). 자산 인수로 회계 처리.",
+        "deal_type": "acquisition",
+        "value_total": "약 49억 달러",
+        "date_precision": "month"
+      }
+    ],
+    "patents": [],
+    "thesis_breakers": [
+      {
+        "text": "povetacicept 또는 telitacicept의 서구 임상에서 중대 감염 또는 사망 신호가 나타나면 이중 억제 모달리티 가치가 훼손된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S5"
+        ]
+      },
+      {
+        "text": "UPSTREAM-MG 글로벌 3상이 1차 평가변수를 충족하지 못하면 중증근무력증 확장 가설(belimumab 2상 실패)이 확정적으로 기각된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S46",
+          "S25"
+        ]
+      },
+      {
+        "text": "FDA가 povetacicept 가속승인을 거절하거나 atacicept 확증 임상이 신기능 보존을 입증하지 못하면 IgAN에서 대리 평가변수 가정이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S83",
+          "S21"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "povetacicept IgAN FDA 결정",
+        "expected_date": "2027-02-28",
+        "certainty": "unverified",
+        "source_ids": [
+          "S83",
+          "S84"
+        ]
+      },
+      {
+        "event": "UPSTREAM-MG(telitacicept) 글로벌 3상 결과",
+        "expected_date": "2027 상반기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S74",
+          "S46"
+        ]
+      },
+      {
+        "event": "ianalumab SLE 3상(NCT05624749) 1차 평가 완료 예정",
+        "expected_date": "2027-04",
+        "certainty": "estimate",
+        "source_ids": [
+          "S73"
+        ]
+      },
+      {
+        "event": "RC298 중국 IND 제출 예정(회사 공시)",
+        "expected_date": "2027 상반기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S75"
+        ]
+      },
+      {
+        "event": "telitacicept 안과형 중증근무력증 중국 3상 1차 평가 완료 예정",
+        "expected_date": "2026-12-31",
+        "certainty": "estimate",
+        "source_ids": [
+          "S48"
+        ]
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 소진으로 조회하지 못했다. patents는 비워 두었다. RemeGen 반기 보고서(회사 공시)는 telitacicept 특허가 중국, 미국, 유럽에서 허가됐다고 기재하나 번호와 만료일은 미확인."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "telitacicept 글로벌 SLE 3상(NCT05306574) 종료가 순수한 사업 판단인지, 효능 또는 안전성 신호를 포함하는지 시험 의뢰자 기록으로 확인할 수 있는가?",
+      "중국 telitacicept 3상(SLE, 쇼그렌병, 중증근무력증)의 서구 환자군 외삽 가능성과 중국 외 규제 기관과의 사전 협의 결과는?",
+      "BAFF 단독 중화와 BAFF/APRIL 이중 억제의 감염, 면역글로불린 감소, 백신 반응 차이를 비교한 장기 안전성 자료가 있는가?",
+      "IgAN 가속승인 약물의 확증 임상 설계와 신기능 보존 근거(ORIGIN 3 최종분석 이후)는 후발 약물에 어떤 의미가 있는가?",
+      "RC298, DNTH212 같은 차세대 약물이 기존 약물 대비 투여 간격과 효능에서 사람 자료로 차별화됐는가?",
+      "belimumab 등 승인 약물 대비 바이오시밀러와 특허 만료 시점(미조회)이 후발 진입 경제성에 미치는 영향은?"
+    ],
+    "exchange_qa": [
+      {
+        "question": "BAFF 표적은 이미 승인 약물이 있는데 왜 아직 가치가 남아 있는가?",
+        "answer_logic": {
+          "text": "효과 크기가 SLE에서 중등도이고(BLISS-52 58 대 44퍼센트) 쇼그렌병, 중증근무력증, 막성 신증 등 공백이 남아 있으며 BAFF/APRIL 이중 억제가 IgAN에서 승인되며 새 적응증 확장의 근거가 생겼다. 다만 이미 경쟁이 몰려 있어 차별화는 적응증과 모달리티 선택에 달려 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9",
+            "S5",
+            "S49"
+          ]
+        },
+        "source_ids": [
+          "S9",
+          "S5"
+        ]
+      },
+      {
+        "question": "과거 SLE 실패(tabalumab, blisibimod, atacicept 초기)는 표적 실패인가 약물 실패인가?",
+        "answer_logic": {
+          "text": "belimumab이 같은 표적에서 3상을 충족한 만큼 표적 자체의 실패는 아니고, 용량, 결합 특성(막형 BAFF 중화), 평가변수(SRI-5 대 SRI-4) 차이가 원인으로 논의된다. 확정할 직접 근거는 이번 조사에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S9"
+          ]
+        },
+        "source_ids": [
+          "S14",
+          "S15"
+        ]
+      },
+      {
+        "question": "RemeGen과 Vor Bio 두 건의 거래 규모는 어떻게 읽어야 하는가?",
+        "answer_logic": {
+          "text": "2025-06은 선지급 1.25억 달러 + 마일스톤 최대 41.05억 달러(규제 3.3억, 매출 37.75억)의 총액 약 42.3억 달러로 대부분이 매출 마일스톤이라 확정 가치와 거리가 있다. 2026-11은 RC298 추가분으로 선지급 약 0.56억 + 개발 마일스톤 3억 달러(총 약 3.56억)이며 전임상 자산이다. 후보 파일의 41.2억은 원문으로 재현되지 않았다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S74",
+            "S75",
+            "S76"
+          ]
+        },
+        "source_ids": [
+          "S74",
+          "S75"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "belimumab (BENLYSTA)",
+        "type": "참조 중화 항체",
+        "vendor_or_source": "GSK",
+        "note": "BAFF 단독 중화 참조 약물. 연구용 시약 공급 정보는 미확인",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "atacicept와 telitacicept (TACI-Fc)",
+        "type": "참조 융합 단백질",
+        "vendor_or_source": "Vera Therapeutics, RemeGen",
+        "note": "BAFF와 APRIL 이중 중화 참조 약물. 연구용 공급은 미확인",
+        "source_ids": [
+          "S5",
+          "S78"
+        ]
+      },
+      {
+        "name": "BAFF 형질전환 마우스",
+        "type": "동물 모델",
+        "vendor_or_source": "문헌(Mackay 1999)",
+        "note": "B 세포 이상과 자가면역 소견 모델. 시판 계통 정보는 미확인",
+        "source_ids": [
+          "S27"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "10587360",
+        "title": "Mice transgenic for BAFF develop lymphocytic disorders along with autoimmune manifestations",
+        "why": "BAFF 과발현 자가면역 모델",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "28445677",
+        "title": "Overexpression of the Cytokine BAFF and Autoimmunity Risk",
+        "why": "인간 유전학 근거, TNFSF13B 변이",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "21296403",
+        "title": "Efficacy and safety of belimumab in patients with active systemic lupus erythematosus: a randomised, placebo-controlled, phase 3 trial",
+        "why": "BLISS-52, SLE 3상 충족",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "32937045",
+        "title": "Two-Year, Randomized, Controlled Trial of Belimumab in Lupus Nephritis",
+        "why": "BLISS-LN, 루푸스 신염 승인 근거",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "26338095",
+        "title": "Efficacy and safety of subcutaneous tabalumab in patients with systemic lupus erythematosus: results from ILLUMINATE-1",
+        "why": "BAFF 표적 3상 미충족 사례",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "24951103",
+        "title": "Efficacy and safety of atacicept for prevention of flares in patients with moderate-to-severe SLE: 52-week data (APRIL-SLE)",
+        "why": "atacicept 초기 SLE 실패와 안전성 신호",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "41092329",
+        "title": "A Phase 3 Trial of Telitacicept for Systemic Lupus Erythematosus",
+        "why": "telitacicept 중국 SLE 3상",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "41196369",
+        "title": "A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy",
+        "why": "IgAN 이중 억제 3상 중간분석",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "42911181",
+        "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis",
+        "why": "eGFR 보존 최종분석",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "pmid": "42127391",
+        "title": "Telitacicept for IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+        "why": "telitacicept IgAN 3상(중국 승인 근거)",
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "BAFF 리간드 전체(가용형과 막형)를 하나로 다룬다. 질환별 차이는 적응증과 모달리티 범위(by_scope)로 표시했다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "source_ids": [
+        "S1"
+      ],
+      "modalities": [
+        "BAFF 단독 중화",
+        "BAFF/APRIL 이중 중화"
+      ],
+      "note": "BAFF 변이(Steri 삽입결실 변이 등)는 연구 수준이라 별도 변이로 나누지 않았다."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000102524 (release 26.12)",
+      "accessed": "2026-12-24",
+      "title": "Open Targets Platform TNFSF13B 조회",
+      "url": "https://platform.opentargets.org/target/ENSG00000102524"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "UniProt Q9Y275 (TNFSF13B)",
+      "accessed": "2026-12-24",
+      "title": "UniProt Q9Y275 TNF ligand superfamily member 13B",
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y275.json"
+    },
+    {
+      "id": "S3",
+      "type": "fda_label",
+      "value": "BENLYSTA (belimumab) openFDA label, effective 2026-10-30",
+      "accessed": "2026-12-24",
+      "title": "BENLYSTA 라벨(openFDA 조회)",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:belimumab"
+    },
+    {
+      "id": "S4",
+      "type": "fda_approval",
+      "value": "BLA125370 / BLA761043 (BENLYSTA IV, SC)",
+      "accessed": "2026-12-24",
+      "title": "Drugs@FDA 제출 이력(openFDA drugsfda 조회)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:belimumab"
+    },
+    {
+      "id": "S5",
+      "type": "fda_label",
+      "value": "TRUTAKNA (atacicept) openFDA label, effective 2026-08-05",
+      "accessed": "2026-12-24",
+      "title": "TRUTAKNA 라벨(openFDA 조회)",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:atacicept"
+    },
+    {
+      "id": "S6",
+      "type": "fda_approval",
+      "value": "BLA761486 (TRUTAKNA) ORIG 2026-07-07",
+      "accessed": "2026-12-24",
+      "title": "Drugs@FDA 제출 이력(openFDA drugsfda 조회)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:atacicept"
+    },
+    {
+      "id": "S7",
+      "type": "fda_label",
+      "value": "VOYXACT (sibeprenlimab) openFDA label, effective 2026-03-17; BLA761434 ORIG 2025-11-25",
+      "accessed": "2026-12-24",
+      "title": "VOYXACT 라벨과 승인 이력(openFDA 조회). TNFSF13 파일 교차 참조용",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:sibeprenlimab"
+    },
+    {
+      "id": "S8",
+      "type": "fda_label",
+      "value": "KHONDAYA (ianalumab) openFDA label, effective 2026-12-14; BLA761479 ORIG 2026-12-14",
+      "accessed": "2026-12-24",
+      "title": "KHONDAYA 라벨과 승인 이력(openFDA 조회). BAFF-R 표적이라 TNFRSF13C 파일 교차 참조용",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:ianalumab"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "21296403",
+      "accessed": "2026-12-24",
+      "title": "Efficacy and safety of belimumab in patients with active SLE: a randomised, placebo-controlled, phase 3 trial (BLISS-52)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21296403/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "22127708",
+      "accessed": "2026-12-24",
+      "title": "A phase III, randomized, placebo-controlled study of belimumab in SLE (BLISS-76)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22127708/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "32937045",
+      "accessed": "2026-12-24",
+      "title": "Two-Year, Randomized, Controlled Trial of Belimumab in Lupus Nephritis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32937045/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "41092329",
+      "accessed": "2026-12-24",
+      "title": "A Phase 3 Trial of Telitacicept for Systemic Lupus Erythematosus (NEJM 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41092329/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "38129117",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept in patients with active SLE: phase 2b randomised trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38129117/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "26338095",
+      "accessed": "2026-12-24",
+      "title": "Efficacy and safety of subcutaneous tabalumab in SLE: ILLUMINATE-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26338095/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "26293163",
+      "accessed": "2026-12-24",
+      "title": "Efficacy and safety of subcutaneous tabalumab in SLE: ILLUMINATE-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26293163/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "24951103",
+      "accessed": "2026-12-24",
+      "title": "Efficacy and safety of atacicept for prevention of flares in SLE: 52-week data (APRIL-SLE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24951103/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "29073347",
+      "accessed": "2026-12-24",
+      "title": "Efficacy and Safety of Atacicept in Patients With SLE: ADDRESS II 24-week results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29073347/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "24613349",
+      "accessed": "2026-12-24",
+      "title": "Atacicept in multiple sclerosis (ATAMS): phase 2 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24613349/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "28445677",
+      "accessed": "2026-12-24",
+      "title": "Overexpression of the Cytokine BAFF and Autoimmunity Risk",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28445677/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "41196369",
+      "accessed": "2026-12-24",
+      "title": "A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy (ORIGIN 3 interim)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41196369/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "42911181",
+      "accessed": "2026-12-24",
+      "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42911181/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "42127391",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept for IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42127391/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "37399108",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept in primary Sjogren's syndrome: phase 2 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37399108/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "38726639",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept in generalized myasthenia gravis: phase 2 open-label study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38726639/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "29661905",
+      "accessed": "2026-12-24",
+      "title": "Randomized study of adjunctive belimumab in participants with generalized myasthenia gravis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29661905/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "42906087",
+      "accessed": "2026-12-24",
+      "title": "Ianalumab for the Treatment of Patients with Sjogren's Disease (NEPTUNUS-1 and -2)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42906087/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "10587360",
+      "accessed": "2026-12-24",
+      "title": "Mice transgenic for BAFF develop lymphocytic disorders along with autoimmune manifestations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10587360/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "11591325",
+      "accessed": "2026-12-24",
+      "title": "Identification of a novel receptor for B lymphocyte stimulator that is mutated in a mouse strain with severe B cell deficiency",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11591325/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "24748629",
+      "accessed": "2026-12-24",
+      "title": "A phase 2, randomised, placebo-controlled trial of blisibimod in moderate-to-severe SLE (PEARL-SC)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24748629/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "32699034",
+      "accessed": "2026-12-24",
+      "title": "Safety and efficacy of intravenous belimumab in children with SLE",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32699034/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "39159997",
+      "accessed": "2026-12-24",
+      "title": "Sequential therapy with subcutaneous belimumab and one cycle of rituximab in SLE",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39159997/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "38552841",
+      "accessed": "2026-12-24",
+      "title": "A phase 2b trial of atacicept for IgA nephropathy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38552841/"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "27390168",
+      "accessed": "2026-12-24",
+      "title": "Post hoc analysis of APRIL-SLE: association between response to atacicept and serum BLyS and APRIL",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27390168/"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT00424476",
+      "accessed": "2026-12-24",
+      "title": "BLISS-52 belimumab SLE",
+      "url": "https://clinicaltrials.gov/study/NCT00424476"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT00410384",
+      "accessed": "2026-12-24",
+      "title": "BLISS-76",
+      "url": "https://clinicaltrials.gov/study/NCT00410384"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT01639339",
+      "accessed": "2026-12-24",
+      "title": "BLISS-LN belimumab lupus nephritis",
+      "url": "https://clinicaltrials.gov/study/NCT01639339"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT01484496",
+      "accessed": "2026-12-24",
+      "title": "BLISS-SC belimumab SC SLE",
+      "url": "https://clinicaltrials.gov/study/NCT01484496"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT01705977",
+      "accessed": "2026-12-24",
+      "title": "BASE belimumab safety SLE phase 4",
+      "url": "https://clinicaltrials.gov/study/NCT01705977"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT01480596",
+      "accessed": "2026-12-24",
+      "title": "Belimumab in myasthenia gravis phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT01480596"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT06572384",
+      "accessed": "2026-12-24",
+      "title": "Belimumab CTD-ILD phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06572384"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT05878717",
+      "accessed": "2026-12-24",
+      "title": "Belimumab SSc-ILD phase 2/3",
+      "url": "https://clinicaltrials.gov/study/NCT05878717"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT04179032",
+      "accessed": "2026-12-24",
+      "title": "SC belimumab pediatric SLE phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT04179032"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT04082416",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept (RC18) SLE China phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT04082416"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT05306574",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept global SLE phase 3 REMESLE-1 (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT05306574"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT06456567",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept global SLE phase 3 REMESLE-2 (withdrawn)",
+      "url": "https://clinicaltrials.gov/study/NCT06456567"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06456580",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept UPSTREAM-MG global phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06456580"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT05737160",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept gMG China phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT05737160"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT07249632",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept ocular MG phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT07249632"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT07404865",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept SjD global phase 3 (Vor Bio)",
+      "url": "https://clinicaltrials.gov/study/NCT07404865"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT05673993",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept pSS China phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT05673993"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT04078386",
+      "accessed": "2026-12-24",
+      "title": "Telitacicept pSS phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT04078386"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT05799287",
+      "accessed": "2026-12-24",
+      "title": "TELIGAN telitacicept IgAN phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT05799287"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT04625153",
+      "accessed": "2026-12-24",
+      "title": "RC18 relapsing MS phase 2 (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT04625153"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT04716231",
+      "accessed": "2026-12-24",
+      "title": "ORIGIN 3 atacicept IgAN phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT04716231"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT06983028",
+      "accessed": "2026-12-24",
+      "title": "Atacicept multiple glomerular diseases phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT06983028"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT05609812",
+      "accessed": "2026-12-24",
+      "title": "Atacicept lupus nephritis COMPASS phase 3 (withdrawn)",
+      "url": "https://clinicaltrials.gov/study/NCT05609812"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT00624338",
+      "accessed": "2026-12-24",
+      "title": "APRIL-SLE atacicept phase 2/3",
+      "url": "https://clinicaltrials.gov/study/NCT00624338"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT01972568",
+      "accessed": "2026-12-24",
+      "title": "ADDRESS II atacicept SLE phase 2b",
+      "url": "https://clinicaltrials.gov/study/NCT01972568"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT00642902",
+      "accessed": "2026-12-24",
+      "title": "ATAMS atacicept MS phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT00642902"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT00573157",
+      "accessed": "2026-12-24",
+      "title": "Atacicept plus MMF lupus nephritis (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT00573157"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT01196091",
+      "accessed": "2026-12-24",
+      "title": "ILLUMINATE-1 tabalumab SLE",
+      "url": "https://clinicaltrials.gov/study/NCT01196091"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT01205438",
+      "accessed": "2026-12-24",
+      "title": "ILLUMINATE-2 tabalumab SLE",
+      "url": "https://clinicaltrials.gov/study/NCT01205438"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT01198002",
+      "accessed": "2026-12-24",
+      "title": "Tabalumab RA phase 3 (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT01198002"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT01395745",
+      "accessed": "2026-12-24",
+      "title": "CHABLIS-SC1 blisibimod SLE phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT01395745"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT02514967",
+      "accessed": "2026-12-24",
+      "title": "CHABLIS7.5 blisibimod (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT02514967"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT06564142",
+      "accessed": "2026-12-24",
+      "title": "RAINIER povetacicept IgAN phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06564142"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT07204275",
+      "accessed": "2026-12-24",
+      "title": "Povetacicept primary membranous nephropathy phase 2/3",
+      "url": "https://clinicaltrials.gov/study/NCT07204275"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT07501702",
+      "accessed": "2026-12-24",
+      "title": "Povetacicept gMG phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT07501702"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT06843239",
+      "accessed": "2026-12-24",
+      "title": "Tibulizumab systemic sclerosis phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT06843239"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT04058028",
+      "accessed": "2026-12-24",
+      "title": "AMG 570 (rozibafusp alfa) SLE phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT04058028"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT05350072",
+      "accessed": "2026-12-24",
+      "title": "Ianalumab Sjogren NEPTUNUS-1",
+      "url": "https://clinicaltrials.gov/study/NCT05350072"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT05126277",
+      "accessed": "2026-12-24",
+      "title": "Ianalumab lupus nephritis phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT05126277"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT05624749",
+      "accessed": "2026-12-24",
+      "title": "Ianalumab SLE phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT05624749"
+    },
+    {
+      "id": "S74",
+      "type": "company_release",
+      "value": "Vor Biopharma 8-K filed 2025-06-26 (Exhibit 99.1 d27026dex991.htm)",
+      "accessed": "2026-12-24",
+      "title": "Vor Bio와 RemeGen telitacicept 라이선스 8-K와 보도자료. EDGAR 사본을 Bigdata.com 색인으로 확인(sec.gov 직접 접근은 프록시 차단)",
+      "url": "https://app.bigdata.com/documents/E58AA2DBE780A82BDAA4D27CBA4CE9E6"
+    },
+    {
+      "id": "S75",
+      "type": "company_release",
+      "value": "Vor Biopharma 8-K filed 2026-11-12 (Exhibit 99.1 vor-ex99_1.htm)",
+      "accessed": "2026-12-24",
+      "title": "Vor Bio와 RemeGen 개정 라이선스(RC298 추가) 8-K와 보도자료. 후보 파일의 SEC 링크와 같은 파일. Bigdata.com 색인으로 확인",
+      "url": "https://app.bigdata.com/documents/67ECC581614DFC9BD3E5B96D561675AF"
+    },
+    {
+      "id": "S76",
+      "type": "other",
+      "value": "Vor Biopharma 10-Q Q3 FY2026 (filed 2026-10-30), Note 10 Significant Agreements",
+      "accessed": "2026-12-24",
+      "title": "Vor Bio 10-Q 라이선스 회계 주석. 워런트 평가액과 마일스톤 총액",
+      "url": "https://app.bigdata.com/documents/1E8B0C993BFBDE988E1E1BE7D02C12F2"
+    },
+    {
+      "id": "S77",
+      "type": "other",
+      "value": "Vor Biopharma DEF 14A filed 2026-04-27",
+      "accessed": "2026-12-24",
+      "title": "Vor Bio 위임장 설명서: 2025-06 telitacicept 도입, 글로벌 3상 2건",
+      "url": "https://app.bigdata.com/documents/25128F9269248DD1C935653BEB0D1CA9"
+    },
+    {
+      "id": "S78",
+      "type": "company_release",
+      "value": "RemeGen H1 2026 interim report (2026-08-25) and 2025 annual report (2026-03/04)",
+      "accessed": "2026-12-24",
+      "title": "RemeGen 반기 및 연간 보고서: telitacicept 중국 승인 5개 적응증, SLE 조건부 2021-03에서 정식 2023-11",
+      "url": "https://app.bigdata.com/documents/B5267C3FBB98C5F1A3783E05BE77338F"
+    },
+    {
+      "id": "S79",
+      "type": "company_release",
+      "value": "RemeGen announcement 2026-06-08 NMPA conditional approval IgAN; Vor Bio press release 2026-06-08",
+      "accessed": "2026-12-24",
+      "title": "telitacicept IgAN NMPA 조건부 승인 공시",
+      "url": "https://app.bigdata.com/documents/6CF80894577A7FF78759BC3DA746E5CF"
+    },
+    {
+      "id": "S80",
+      "type": "other",
+      "value": "Dianthus Therapeutics 10-Q Q3 FY2026 (filed 2026-11-04), Note 14 Leads License Agreement",
+      "accessed": "2026-12-24",
+      "title": "Dianthus와 Nanjing Leads Biolabs DNTH212 라이선스 조건",
+      "url": "https://app.bigdata.com/documents/65FD13928584A621E937BA9757D0D657"
+    },
+    {
+      "id": "S81",
+      "type": "other",
+      "value": "Vertex Pharmaceuticals 10-K FY2025 (filed 2026-02-13), Alpine acquisition",
+      "accessed": "2026-12-24",
+      "title": "Vertex의 Alpine Immune Sciences 인수(povetacicept) 회계 주석",
+      "url": "https://app.bigdata.com/documents/9563DE47C20ED263629E03D7BF19A4D1"
+    },
+    {
+      "id": "S82",
+      "type": "company_release",
+      "value": "Vertex Pharmaceuticals 8-K filed 2024-05-06 and Q1 2024 call",
+      "accessed": "2026-12-24",
+      "title": "Alpine 인수 계약 조건: 주당 65달러, 약 49억 달러",
+      "url": "https://app.bigdata.com/documents/C3D2116A7B6D274D7C5BDBDAB45892C9"
+    },
+    {
+      "id": "S83",
+      "type": "other",
+      "value": "Vertex Pharmaceuticals 10-Q Q3 FY2026 (filed 2026-11-03)",
+      "accessed": "2026-12-24",
+      "title": "povetacicept IgAN BLA 우선심사, pMN OLYMPUS 3상 진행",
+      "url": "https://app.bigdata.com/documents/6DAD73A47162239A6AA55F90DA98E6F6"
+    },
+    {
+      "id": "S84",
+      "type": "press",
+      "value": "Nasdaq/Motley Fool 2026-12-18 article on povetacicept review extension",
+      "accessed": "2026-12-24",
+      "title": "povetacicept PDUFA가 2026-11-30에서 2027-02-28로 연장됐다는 2차 보도(Vertex 공시 인용)",
+      "url": "https://app.bigdata.com/documents/377C4A92A663175B84DAB9E271AD9145"
+    },
+    {
+      "id": "S85",
+      "type": "reactome",
+      "value": "R-HSA-5668541; R-HSA-5669034; R-HSA-5676594; R-HSA-9938027",
+      "accessed": "2026-12-24",
+      "title": "Reactome 경로(Open Targets 경유): TNFR2 non-canonical NF-kB 등",
+      "url": "https://reactome.org/content/detail/R-HSA-5668541"
+    },
+    {
+      "id": "S86",
+      "type": "signor",
+      "value": "TNFSF13B-TNFRSF13C, TNFSF13B-TNFRSF13B (Open Targets interactions, sourceDatabase signor)",
+      "accessed": "2026-12-24",
+      "title": "SIGNOR 상호작용(Open Targets 경유)",
+      "url": "https://signor.uniroma2.it/"
+    },
+    {
+      "id": "S87",
+      "type": "pmid",
+      "value": "22275291",
+      "accessed": "2026-12-24",
+      "title": "Belimumab reduces autoantibodies, normalizes low complement levels, and reduces select B cell populations in patients with SLE",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22275291/"
+    },
+    {
+      "id": "S88",
+      "type": "nct",
+      "value": "NCT05653349",
+      "accessed": "2026-12-24",
+      "title": "Ianalumab plus first-line corticosteroids in primary ITP phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT05653349"
+    },
+    {
+      "id": "S89",
+      "type": "nct",
+      "value": "NCT07687134",
+      "accessed": "2026-12-24",
+      "title": "Eltrombopag plus telitacicept in steroid-refractory ITP phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT07687134"
+    },
+    {
+      "id": "S90",
+      "type": "nct",
+      "value": "NCT07022197",
+      "accessed": "2026-12-24",
+      "title": "BAFF-R CAR-T neuroimmune phase 1/2",
+      "url": "https://clinicaltrials.gov/study/NCT07022197"
+    },
+    {
+      "id": "S91",
+      "type": "nct",
+      "value": "NCT06132711",
+      "accessed": "2026-12-24",
+      "title": "APRIL-BAFF bicephalic CAR-T multiple myeloma phase 1/2",
+      "url": "https://clinicaltrials.gov/study/NCT06132711"
+    },
+    {
+      "id": "S92",
+      "type": "nct",
+      "value": "NCT04905212",
+      "accessed": "2026-12-24",
+      "title": "RC18 IgAN phase 2 (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT04905212"
+    }
+  ]
+}

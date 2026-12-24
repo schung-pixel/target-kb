@@ -1,0 +1,3467 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "CALCR",
+    "hgnc_id": "HGNC:1440",
+    "approved_name": "calcitonin receptor",
+    "aliases": [
+      "CTR",
+      "CT-R",
+      "CRT",
+      "CTR1",
+      "Calcitonin receptor",
+      "아밀린 수용체(AMY1, AMY2, AMY3) 구성 서브유닛"
+    ],
+    "isoform_focus": "해당 없음(유전자 단위 아형 구분 없음). 약물과 적응증을 가르는 것은 CALCR 변이가 아니라 RAMP 결합 여부에 따른 수용체 복합체 구성이다. CALCR 단독(칼시토닌 수용체, CTR), CALCR와 RAMP1(AMY1), RAMP2(AMY2), RAMP3(AMY3)로 나누며 이 구분을 isoforms와 target_understanding에 기록했다. 기준 키를 CALCR로 두는 것은 제안이다",
+    "isoforms": [
+      {
+        "name": "CTR (CALCR 단독, 칼시토닌 수용체)",
+        "transcript": "P30988",
+        "expression": "미확인. UniProt는 CALCR 대체 스플라이싱 아형 6종을 기재하나 조직별 분포는 이 파일에서 확인하지 못했다. 뼈(파골세포)와 뇌간 식욕 조절 영역에 존재한다는 보고는 있으나 정량은 미확인",
+        "basis": {
+          "text": "UniProt는 CALCR이 아밀린(IAPP), 칼시토닌, CGRP1 리간드에 활성화되는 G 단백질 연결 수용체이며 RAMP1, 2, 3과 이종이량체를 이룬다고 기재한다. 아밀린은 RAMP 없이 CALCR에도 결합하나 AMYR에 더 선택적이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S4"
+          ]
+        }
+      },
+      {
+        "name": "AMY1 (CALCR와 RAMP1)",
+        "transcript": "P30988와 O60894",
+        "expression": "RAMP1은 자궁, 방광, 뇌, 췌장, 위장관 등 여러 조직에 발현한다(UniProt 조직 특이성). 뇌 내 AMY1 분포는 미확인",
+        "basis": {
+          "text": "UniProt는 CALCR와 RAMP1 이종이량체가 AMYR1로 아밀린(IAPP)과 CGRP1 리간드에 반응한다고 기재한다. 인간 AMY1의 CGRP 및 Gs 복합체 cryo-EM 구조가 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S10",
+            "S9"
+          ]
+        }
+      },
+      {
+        "name": "AMY2 (CALCR와 RAMP2)",
+        "transcript": "P30988와 O60895",
+        "expression": "RAMP2는 폐, 유방, 면역계, 태아 조직에서 강하게 발현한다(UniProt 조직 특이성)",
+        "basis": {
+          "text": "UniProt는 CALCR와 RAMP2 복합체(AMYR2)가 칼시토닌과 아밀린 수용체로 작용한다고 기재한다. 이 복합체의 RAMP2는 CALCRL과는 아드레노메둘린 수용체를 이룬다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S9"
+          ]
+        }
+      },
+      {
+        "name": "AMY3 (CALCR와 RAMP3)",
+        "transcript": "P30988와 O60896",
+        "expression": "RAMP3는 폐, 유방, 면역계, 태아 조직에서 강하게 발현한다(UniProt 조직 특이성). 뇌 내 분포는 미확인",
+        "basis": {
+          "text": "UniProt는 CALCR와 RAMP3 복합체(AMYR3)가 아밀린 수용체이며 RAMP3가 GPER1의 막 수송에도 관여한다고 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S9"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000004948",
+    "uniprot": [
+      "P30988"
+    ],
+    "locus": "7번 염색체 93,424,486-93,575,738, 역가닥(Open Targets 26.12 기준). 세포유전학적 밴드는 미확인",
+    "protein_family": "Family B(secretin 계열) G 단백질 연결 수용체, 칼시토닌 유사 수용체(Open Targets 분류: Peptide receptor family B GPCR, Calcitonin-like receptor). RAMP1, RAMP2, RAMP3 보조 단백질과 복합체를 이루면 아밀린 수용체가 된다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 기준 키 CALCR은 아밀린 수용체가 CALCR와 RAMP의 복합체라는 점에서 제안한 것이며 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "GLEMWAY": "2026-12-17 승인(라벨 Revised 12/2026)",
+      "SYMLIN(openFDA)": "2019-12-18",
+      "MIACALCIN(openFDA)": "2024-09-15"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24 (R-HSA-419812, R-HSA-9733292, R-HSA-9702818)",
+      "signor": "getData(P30988) 조회일 2026-12-24. 관계 18건 반환",
+      "wikipathways": "미조회(이번 작성에서 접근하지 않음). 미확인"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000004948",
+      "title": "Open Targets Platform CALCR 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000004948"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "UniProt P30988",
+      "title": "UniProtKB CALCR_HUMAN 엔트리(474 아미노산, 주석 갱신 2026-11-04)",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P30988.json"
+    },
+    {
+      "id": "S3",
+      "type": "other",
+      "value": "UniProt O60894, O60895, O60896",
+      "title": "UniProtKB RAMP1_HUMAN, RAMP2_HUMAN, RAMP3_HUMAN 엔트리(주석 갱신 2026-11-04)",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/O60894.json"
+    },
+    {
+      "id": "S4",
+      "type": "other",
+      "value": "UniProt P10997",
+      "title": "UniProtKB IAPP_HUMAN(amylin) 엔트리",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P10997.json"
+    },
+    {
+      "id": "S5",
+      "type": "reactome",
+      "value": "R-HSA-419812",
+      "title": "Reactome Calcitonin-like ligand receptors (ContentService 데이터베이스 버전 99, 조회 2026-12-24)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-419812"
+    },
+    {
+      "id": "S6",
+      "type": "reactome",
+      "value": "R-HSA-9733292",
+      "title": "Reactome AMY1-3 bind pramlintide",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9733292"
+    },
+    {
+      "id": "S7",
+      "type": "reactome",
+      "value": "R-HSA-9702818",
+      "title": "Reactome CALCR binds erenumab",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9702818"
+    },
+    {
+      "id": "S8",
+      "type": "signor",
+      "value": "P30988",
+      "title": "SIGNOR getData(P30988) 조회 2026-12-24. CALCR 관련 관계 18건 반환",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=P30988"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "35324283",
+      "title": "A structural basis for amylin receptor phenotype. Science 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35324283/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "38603770",
+      "title": "Cryo-EM Structure of the Human Amylin 1 Receptor in Complex with CGRP and Gs Protein. Biochemistry 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38603770/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "9620797",
+      "title": "RAMPs regulate the transport and ligand specificity of the calcitonin-receptor-like receptor. Nature 1998",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9620797/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "29059473",
+      "title": "Update on the pharmacology of calcitonin/CGRP family of peptides: IUPHAR Review 25. Br J Pharmacol 2018",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29059473/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "40609154",
+      "title": "Cagrilintide lowers bodyweight through brain amylin receptors 1 and 3. EBioMedicine 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40609154/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "14970190",
+      "title": "Amylin inhibits bone resorption while the calcitonin receptor controls bone formation in vivo. J Cell Biol 2004",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14970190/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "40847076",
+      "title": "Structural and mechanistic insights into dual activation of cagrilintide in amylin and calcitonin receptors. Acta Pharmacol Sin 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40847076/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "41109426",
+      "title": "Eloralintide (LY3841136), a novel amylin receptor agonist for the treatment of obesity: From discovery to clinical proof of concept. Mol Metab 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41109426/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "42810355",
+      "title": "Petrelintide, a human amylin analogue for the treatment of obesity (ZUPREME 1): a randomised, double-blind, placebo-controlled, phase 2 trial. Lancet Diabetes Endocrinol 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42810355/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "41207310",
+      "title": "Eloralintide, a selective amylin receptor agonist for the treatment of obesity: a 48-week phase 2, multicentre, double-blind, randomised, placebo-controlled trial. Lancet 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41207310/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "40550229",
+      "title": "Safety, tolerability, pharmacokinetics, and pharmacodynamics of the first-in-class GLP-1 and amylin receptor agonist, amycretin: a first-in-human, phase 1, double-blind, randomised, placebo-controlled trial. Lancet 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40550229/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "40544433",
+      "title": "Coadministered Cagrilintide and Semaglutide in Adults with Overweight or Obesity. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40544433/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "40544432",
+      "title": "Cagrilintide-Semaglutide in Adults with Overweight or Obesity and Type 2 Diabetes. N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40544432/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "34798060",
+      "title": "Once-weekly cagrilintide for weight management in people with overweight and obesity: a multicentre, randomised, double-blind, placebo-controlled and active-controlled, dose-finding phase 2 trial. Lancet 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34798060/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "42251859",
+      "title": "Cagrilintide-semaglutide (CagriSema) versus semaglutide or cagrilintide in people with type 2 diabetes (REIMAGINE 2): a double-blind, randomised, controlled, phase 3 study. Lancet Diabetes Endocrinol 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42251859/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "41708975",
+      "title": "The story of amylin: from physiology to therapy. Nat Metab 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41708975/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "37742189",
+      "title": "Rules and mechanisms governing G protein coupling selectivity of GPCRs. Cell Rep 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37742189/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "35302493",
+      "title": "Effector membrane translocation biosensors reveal G protein and βarrestin coupling profiles of 100 therapeutically relevant GPCRs. Elife 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35302493/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "25452778",
+      "title": "Association between calcitonin receptor AluI gene polymorphism and bone mineral density: A meta-analysis. Exp Ther Med 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25452778/"
+    },
+    {
+      "id": "S28",
+      "type": "fda_approval",
+      "value": "NDA220573",
+      "title": "Drugs@FDA NDA 220573 Glemway(semaglutide와 cagrilintide) 주사 승인 서한. 2026-12-17 승인, ORIG-1, 표준 심사",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220573Orig1s000ltr.pdf"
+    },
+    {
+      "id": "S29",
+      "type": "fda_label",
+      "value": "NDA220573 라벨 Revised 12/2026",
+      "title": "GLEMWAY 처방 정보(FDA 라벨, 승인 시점 Reference ID 5923872)",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf"
+    },
+    {
+      "id": "S30",
+      "type": "fda_approval",
+      "value": "NDA021332",
+      "title": "Drugs@FDA NDA 021332 SYMLIN(pramlintide) ORIG-1 승인 2005-03-16, 현 등록 업체 AstraZeneca AB (openFDA drugsfda 조회)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA021332%22"
+    },
+    {
+      "id": "S31",
+      "type": "fda_label",
+      "value": "NDA021332 openFDA 라벨 effective 2019-12-18",
+      "title": "SYMLIN(SymlinPen) 라벨. 적응증, 중증 저혈당 boxed warning (openFDA label 조회)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22pramlintide%22"
+    },
+    {
+      "id": "S32",
+      "type": "fda_approval",
+      "value": "NDA017808",
+      "title": "Drugs@FDA NDA 017808 Miacalcin(calcitonin salmon) 주사 ORIG 1986-07-03 (openFDA drugsfda 조회). ANDA calcitonin-salmon 다수(Apotex 2008, Dr. Reddys 2024-04-11, Nanjing King Friend 2026-10-29)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA017808%22"
+    },
+    {
+      "id": "S33",
+      "type": "fda_label",
+      "value": "NDA017808 openFDA 라벨 effective 2024-09-15",
+      "title": "Miacalcin 주사 라벨. Paget병, 고칼슘혈증, 폐경 후 골다공증 적응증과 악성종양 연관 제한 문구",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MIACALCIN%22"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT05669755",
+      "title": "REDEFINE 3 REDEFINE 3: A Research Study to See the Effects of CagriSema in People Living With Diseases in the Heart and Blood Vessels (ClinicalTrials.gov 등록 단계 PHASE3, 상태 ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05669755"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT06323174",
+      "title": "REIMAGINE 1 A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Placebo in People With Type 2 Diabetes Treated With Diet and Exercise (ClinicalTrials.gov 등록 단계 PHASE3, 상태 COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06323174"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT07745504",
+      "title": "RENEW 4 A Research Study to Compare Two Different Versions of Injectable Cagrilintide and Placebo in People With Excess Body Weight (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07745504"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT07220759",
+      "title": "RENEW 2 Weight Loss in People Living With Overweight or Obesity and Type 2 Diabetes Following Treatment With Cagrilintide (ClinicalTrials.gov 등록 단계 PHASE3, 상태 ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07220759"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT07321886",
+      "title": "ENLIGHTEN-1 A Study of Eloralintide (LY3841136) in Participants With Obesity, or Overweight Without Type 2 Diabetes (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07321886"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT07282600",
+      "title": "ENLIGHTEN-2 A Study of Eloralintide (LY3841136) in Participants With Obesity or Overweight, and Type 2 Diabetes (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07282600"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT07369011",
+      "title": "ENLIGHTEN-3 A Study of Eloralintide (LY3841136) in Participants With Obstructive Sleep Apnea and Obesity or Overweight (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07369011"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT07353931",
+      "title": "ENLIGHTEN-4 Efficacy and Safety of Eloralintide (LY3841136) in Participants With Osteoarthritis Knee Pain and Obesity or Overweight (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07353931"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT07392190",
+      "title": "ENLIGHTEN-6 A Study of Eloralintide (LY3841136) in Participants With Persistent Obesity Who Are Treated With a Weekly Incretin (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07392190"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT07881432",
+      "title": "AMPLIFY-1 A Study of EloraTZP in Adult Participants With Obesity Without Type 2 Diabetes (ClinicalTrials.gov 등록 단계 PHASE3, 상태 NOT_YET_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07881432"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT07881458",
+      "title": "AMPLIFY-2 A Study of EloraTZP in Adult Participants With Obesity or Overweight and Type 2 Diabetes (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07881458"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT07339423",
+      "title": "AMAZE 1 AMAZE 1: A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People With Excess Body Weight Lose Weight (ClinicalTrials.gov 등록 단계 PHASE3, 상태 ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07339423"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT07533175",
+      "title": "AMAZE 2 AMAZE 2: A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People With Excess Body Weight and Type 2 Diabetes Lose Weight (ClinicalTrials.gov 등록 단계 PHASE3, 상태 ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07533175"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT07400107",
+      "title": "AMAZE 8 AMAZE 8: A Research Study Investigating How Well the Medicine NNC0487-0111 Compared to Semaglutide Helps People With Excess Body Weight and Type 2 Diabetes Lose Weight (ClinicalTrials.gov 등록 단계 PHASE3, 상태 ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07400107"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT07843472",
+      "title": "ZUPREME-5 A Phase III Study to Evaluate the Efficacy and Safety of Petrelintide in Participants With Overweight or Obesity and Established Cardiovascular Disease (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07843472"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT07843485",
+      "title": "ZUPREME-4 A Phase III Study to Evaluate the Efficacy and Safety of Petrelintide in Participants With Overweight or Obesity and Type 2 Diabetes (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07843485"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT07843498",
+      "title": "ZUPREME-3 A Phase III Study to Evaluate the Efficacy and Safety of Petrelintide in Participants With Overweight or Obesity (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07843498"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT07589686",
+      "title": "ZYNERGY A Dose-Finding Study of Petrelintide With Enicepatide (RO7795068) in Adults With Obesity or Overweight (ClinicalTrials.gov 등록 단계 PHASE2, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07589686"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT07784725",
+      "title": "SELENE 1 A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07784725"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT06595238",
+      "title": "APRICUS A Study in Participants With Obesity or Overweight With at Least One Weight-related Comorbidity (ClinicalTrials.gov 등록 단계 PHASE2, 상태 COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06595238"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT06144684",
+      "title": "A Two-Part First-In-Human Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of GUB014295 (ClinicalTrials.gov 등록 단계 PHASE1, 상태 COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06144684"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT07752979",
+      "title": "Safety and Efficacy of ABBV-295 in Adults With Obesity or Overweight With Weight-Related Comorbidities (ClinicalTrials.gov 등록 단계 PHASE2, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07752979"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT06603571",
+      "title": "A Study to Investigate Weight Management With LY3841136 and Tirzepatide (LY3298176), Alone or in Combination, in Adult Participants With Obesity or Overweight With Type 2 Diabetes (ClinicalTrials.gov 등록 단계 PHASE2, 상태 COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06603571"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT06833749",
+      "title": "Efficacy and Safety of KBP-336 in Obese Individuals with Osteoarthritis (ClinicalTrials.gov 등록 단계 PHASE2, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06833749"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT07918625",
+      "title": "A Study to Evaluate Efficacy and Safety of BGM1812 Injection in Overweight or Obese Participants Without Diabetes (ClinicalTrials.gov 등록 단계 PHASE2, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07918625"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT07575932",
+      "title": "SOLIS-1 A Study of PF-08653945 and PF-08653944 in Adults With Overweight or Obesity (ClinicalTrials.gov 등록 단계 PHASE2, 상태 ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07575932"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT07784270",
+      "title": "SELENE 2 A Study to Evaluate Effect of AZD6234 in Adult Participants With Type 2 Diabetes Mellitus and Obesity or Overweight (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07784270"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT07776509",
+      "title": "SELENE 3 A Study to Evaluate Effect of AZD6234 as an Adjunct to Incretin-based Therapies in Adult Participants With Obesity or Overweight With Weight-related Comorbidity With or Without Type 2 Diabetes Mellitus (ClinicalTrials.gov 등록 단계 PHASE3, 상태 RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07776509"
+    },
+    {
+      "id": "S62",
+      "type": "company_release",
+      "value": "Zealand Pharma 2026-11-12",
+      "title": "Zealand Pharma A/S Q3 2026 중간 재무보고서(주석 2 매출, 6 무형자산). Roche 협력 조건 기재 (Bigdata.com 수록 사본)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/53B75009C6C8E69E0709FD7ECCDB53FD"
+    },
+    {
+      "id": "S63",
+      "type": "company_release",
+      "value": "Zealand Pharma 2026-11-18",
+      "title": "Zealand Pharma ZYNERGY 2상(petrelintide와 enicepatide 병용) 개시 보도자료 (Bigdata.com 수록 사본)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/9F9CB11E8F4822EAAEED937339273227"
+    },
+    {
+      "id": "S64",
+      "type": "company_release",
+      "value": "AbbVie 2025-03-03",
+      "title": "AbbVie and Gubra Announce License Agreement to Develop an Amylin Analog for the Treatment of Obesity (AbbVie 보도자료 원문 열람)",
+      "accessed": "2026-12-24",
+      "url": "https://news.abbvie.com/2025-03-03-AbbVie-and-Gubra-Announce-License-Agreement-to-Develop-an-Amylin-Analog-for-the-Treatment-of-Obesity"
+    },
+    {
+      "id": "S65",
+      "type": "other",
+      "value": "AbbVie FORM 10-K FY2025 (2026-02-20)",
+      "title": "AbbVie 10-K FY2025 사업결합 주석. Gubra GUB014295(ABBV-295) 선급 3.5억 달러, 추가 최대 19억 달러 (EDGAR 사본, Bigdata.com 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/AC327321D902F41C2FD95750568CF9DC?cnum=269"
+    },
+    {
+      "id": "S66",
+      "type": "company_release",
+      "value": "Gubra 2026-09-30",
+      "title": "Gubra's partner AbbVie presents detailed Phase 1 data for ABBV-295 at EASD 2026 (MFN 보도자료)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/5FF80E59178464B3B6374184F5B7D564?cnum=6"
+    },
+    {
+      "id": "S67",
+      "type": "other",
+      "value": "Pfizer FORM 10-Q 2026 2분기 (2026-08-05)",
+      "title": "Pfizer 10-Q 주석 2 Metsera 인수: 주당 현금 65.60달러와 CVR 최대 20.65달러, 공정가치 80억 달러 (EDGAR 사본, Bigdata.com 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/D780F2E28D7A332AD4625C14D2996D0C?cnum=25"
+    },
+    {
+      "id": "S68",
+      "type": "company_release",
+      "value": "Pfizer 2025-11-13",
+      "title": "Pfizer Completes Acquisition of Metsera (Pfizer 보도자료, Benzinga 및 Alliance News 수록 사본: 기업가치 약 70억 달러, MET-233i 월 1회 아밀린 유사체)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/9A26A37541A1F50590C98E21BDF57BA5?cnum=2"
+    },
+    {
+      "id": "S69",
+      "type": "company_release",
+      "value": "Pfizer 2026-06-06 컨퍼런스 콜",
+      "title": "Pfizer 2026-06-06 투자자 행사 녹취. PF'3945는 구 MET-233i이며 berobenatide와의 병용 SOLIS-1 2b상 모집 중 (Bigdata.com 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/8763F52BE3F5EAD00F2AB7142160DA18?cnum=25"
+    },
+    {
+      "id": "S70",
+      "type": "company_release",
+      "value": "Novo Nordisk Company announcement No 74/2026 (2026-12-18)",
+      "title": "Novo Nordisk 6-K. Glemway(CagriSema) FDA 승인, REDEFINE 1 효능 추정 평가 22.7%, 2027년 1월 초 미국 출시 예정 (EDGAR 사본 발췌, Bigdata.com 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/3A31BBBEC797747FA282D468FA1B1F59?cnum=3"
+    },
+    {
+      "id": "S71",
+      "type": "company_release",
+      "value": "Novo Nordisk 2026-11-16",
+      "title": "Novo Nordisk ObesityWeek 자료. zenagamtide(구 amycretin)는 GLP-1, amylin, calcitonin 수용체 단분자 작용제. CagriSema NDA 2025-12 제출 (PubT 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/C917C19F535866567F242D5B1C41FE90?cnum=8"
+    },
+    {
+      "id": "S72",
+      "type": "company_release",
+      "value": "Novo Nordisk Capital Markets Day 2026-09-21",
+      "title": "Novo Nordisk 2026 자본시장의 날 슬라이드. cagrilintide 단독 요법 포지셔닝 (Quartr 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/D1EB6D09E868BB2E0B190F2313013DC0?cnum=59"
+    },
+    {
+      "id": "S73",
+      "type": "company_release",
+      "value": "Novo Nordisk 2026-09-21 (REIMAGINE 5, REDEFINE 9 톱라인)",
+      "title": "Novo Nordisk releases topline results from Phase 3 REIMAGINE 5 and REDEFINE 9 (The Fly 및 Benzinga 수록 사본)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/978F2E14D9C4421D024842478B34D195?cnum=1"
+    },
+    {
+      "id": "S74",
+      "type": "press",
+      "value": "Today's Headlines 2026-12-24 및 CNBC 2026-09-25",
+      "title": "REDEFINE 4(CagriSema 대 tirzepatide 15 mg) 결과를 전한 2차 보도. Novo 원문 공시는 열람하지 못함",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/4A9A72930C9E9317B3F924360A41BC38?cnum=6"
+    },
+    {
+      "id": "S75",
+      "type": "company_release",
+      "value": "Eli Lilly 2026-09-30",
+      "title": "Lilly's EloraTZP delivered greater weight loss and A1C reduction vs. tirzepatide 15 mg (Lilly PR Newswire 보도자료, Benzinga 수록 사본)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/53267092D46DA3D99996711D54C737D2"
+    },
+    {
+      "id": "S76",
+      "type": "company_release",
+      "value": "Eli Lilly 2026-06-06 컨퍼런스 녹취",
+      "title": "Lilly 녹취. eloralintide 3상(ENLIGHTEN) 5건 진행 중 (Quartr 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/2A46897261462182F3370E1C4C04F7AE?cnum=24"
+    },
+    {
+      "id": "S77",
+      "type": "company_release",
+      "value": "AstraZeneca 2026-10-30 3분기 실적 콜",
+      "title": "AstraZeneca Q3 2026 녹취. AZD6234(선택적 아밀린 수용체 작용제) 3상 3건 첫 환자 투여. 전사본별로 새 이름 표기가 다르게 전사됨(Quartr, Benzinga 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/54660CDC66370CE73105B7C9F1516831?cnum=34"
+    },
+    {
+      "id": "S78",
+      "type": "company_release",
+      "value": "Amgen FORM 8-K 2026-08-04",
+      "title": "Amgen 2026 2분기 8-K. AMG 513 향후 개발 중단, 1상 추적 지속 (EDGAR 사본, Bigdata.com 수록)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/E8A26C2E3462D2BA124EE11207839D70?cnum=28"
+    },
+    {
+      "id": "S79",
+      "type": "press",
+      "value": "Fierce Biotech 2026-08-04",
+      "title": "Amgen drops early-stage obesity drug, upping pressure on MariTide (MariTide는 GLP-1 작용, GIPR 억제 항체 펩타이드 결합체)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/33D2C39AEE1CABACD88AA55DD8167EC8?cnum=2"
+    },
+    {
+      "id": "S80",
+      "type": "open_targets",
+      "value": "ENSG00000004948 drugAndClinicalCandidates",
+      "title": "Open Targets 26.12 CALCR 약물 및 임상 후보 9건(pramlintide, calcitonin 계열, cagrilintide, eloralintide, petrelintide, davalintide)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000004948"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "CALCR(아밀린 수용체, CALCR와 RAMP 복합체)는 병용 승인(GLEMWAY, 2026-12-17)과 pramlintide 승인으로 약리가 사람에서 확인된 표적이나, 단독 아밀린 약물의 3상 결과는 아직 없고 대형사 3상 프로그램이 5개로 경쟁이 빠르게 차고 있어 후발 진입은 선택성, 경구와 월 1회 이하 제형, 비만 외 적응증으로 좁혀진다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S28",
+        "S29",
+        "S38",
+        "S62"
+      ],
+      "note": "제안, 사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다. 병용 효능에서 아밀린 몫과 GLP-1 몫을 분리할 수 없으므로 판단이 CALCR에 귀속되는지 상위 모델 검토가 필요하다."
+    },
+    "key_risks": [
+      {
+        "text": "단독 아밀린 3상(RENEW, ENLIGHTEN, ZUPREME, SELENE)이 아직 결과 전이라 승인 근거가 병용에 의존한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S37",
+          "S38",
+          "S50",
+          "S60"
+        ]
+      },
+      {
+        "text": "CagriSema가 tirzepatide 15 mg에 비열등성을 보이지 못했다는 2차 보도(REDEFINE 4). 원문 확인 전이다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S74"
+        ]
+      },
+      {
+        "text": "GLEMWAY 라벨은 갑상선 C세포 종양 boxed warning, 오심 55%, 이상반응 중단 7%를 기재한다. REDEFINE 3 심혈관 안전성 시험은 2027-11 완료 예정이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29",
+          "S28"
+        ]
+      },
+      {
+        "text": "경쟁이 빠르게 차고 있다. Roche와 Zealand는 petrelintide 3상 개시로 5.75억 달러 마일스톤을 인식했고 Lilly는 eloralintide 3상 5건, Novo는 zenagamtide 3상을 진행한다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S62",
+          "S76",
+          "S73"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "GLEMWAY 미국 출시(회사 발표)",
+        "expected_date": "2027-01",
+        "basis": "Novo Nordisk 발표. 승인 후 출시 시점은 회사 계획이다.",
+        "certainty": "estimate",
+        "source_ids": [
+          "S70"
+        ]
+      },
+      {
+        "event": "REDEFINE 3 심혈관 안전성 시험 완료",
+        "expected_date": "2027-11(FDA 서한 기재 시판 후 요구)",
+        "basis": "승인 서한 PMR 5115-7",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28",
+          "S34"
+        ]
+      },
+      {
+        "event": "eloralintide ENLIGHTEN 3상 1차 평가 시작 이후 결과",
+        "expected_date": "2028년(ClinicalTrials.gov 예정일, 확인 필요)",
+        "basis": "등록 정보",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S39"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "아밀린 수용체 작용제를 포함한 병용(CagriSema, GLEMWAY)이 무작위 3상 REDEFINE 1과 2에서 1차 평가변수를 충족하고 2026-12-17 FDA 승인을 받았다. 68주 체중 변화 -20.4%(semaglutide -14.9%, cagrilintide -11.3%, 위약 -2.8%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29",
+              "S28",
+              "S20"
+            ]
+          },
+          {
+            "text": "pramlintide(SYMLIN)가 2005-03-16 인슐린 보조 당뇨 치료로 승인되었다. 아밀린 유사체로 아밀린 수용체 약리가 사람에서 검증되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S31"
+            ]
+          },
+          {
+            "text": "단독 아밀린 약물은 무작위 2상에서 위약 대비 의미 있는 체중 감소를 보였다(eloralintide 48주 최대 약 -20%, petrelintide 28주 최대 -9.8%). 3상 결과는 아직 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S17"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인된 아밀린 수용체 약물은 병용(GLEMWAY, GLP-1 성분 포함)이거나 당뇨 보조(pramlintide)다. 아밀린 단독의 비만 3상은 진행 중이며(RENEW, ENLIGHTEN, ZUPREME) 승인된 단독 요법은 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S37",
+              "S38",
+              "S50"
+            ]
+          },
+          {
+            "text": "CagriSema가 tirzepatide 15 mg에 비열등성을 입증하지 못했다는 2차 보도가 있다. 원문 미확인.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S74"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 단독 아밀린 작용제 계열(2상, 중)이다. 가장 앞선 범위인 CagriSema 병용(승인)과 pramlintide(승인)는 상이지만, 이 표적의 가설(아밀린 수용체 활성이 단독으로 체중을 줄인다)을 직접 시험하는 단독 3상은 결과 전이어서 낮은 쪽인 중을 대표로 둔다. 최고 앞선 범위의 등급은 상이다. 병용 효과에서 아밀린 몫을 분리할 수 없다는 점은 상위 모델 검토 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단독 아밀린 수용체 작용제(cagrilintide, eloralintide, petrelintide, AZD6234)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "무작위 2상 위약 대조 결과가 있으나 3상 결과가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S18",
+                  "S17",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "단독 3상 진행 중. 대표로 삼은 이유는 가장 낮은 범위 규칙이다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "cagrilintide와 semaglutide 병용(GLEMWAY)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "REDEFINE 1과 2 3상 충족, FDA 승인 2026-12-17.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S29",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "가장 앞선(승인) 범위. GLP1R 파일과 중복 수록."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "pramlintide, 인슐린 보조 당뇨 치료",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "SYMLIN 2005-03-16 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S30"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "승인 근거 3상 논문은 열람하지 못했다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "cagrilintide와 semaglutide 병용(GLEMWAY)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "단독 아밀린 수용체 작용제(cagrilintide, eloralintide, petrelintide, AZD6234)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 있다(GLEMWAY, SYMLIN, 칼시토닌 salmon). 3상은 cagrilintide 단독, zenagamtide, eloralintide(EloraTZP 포함), petrelintide, AZD6234가 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28",
+              "S37",
+              "S38",
+              "S50",
+              "S60"
+            ]
+          },
+          {
+            "text": "대형사가 대부분 진입했다. Novo, Lilly, Roche와 Zealand, AstraZeneca가 3상이고 Pfizer(MET-233i)와 AbbVie(ABBV-295)가 2상이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S62",
+              "S67",
+              "S64",
+              "S77"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "아밀린 단독으로 승인된 비만 약물은 아직 없고 후발 진입이 가능한 구획(경구, 월 1회 이하, 선택성, 비만 외 적응증)이 남아 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S71",
+              "S16"
+            ],
+            "note": "연구자 주도 임상은 집계에서 제외했다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "승인 1개 이상과 3상 경쟁 2개 이상 기준을 충족하여 상으로 제안한다. 신규 진입자에게 더 불리한 쪽(주사 단독 아밀린 3상 구획)을 대표로 삼았다. 3상 5개 약물 중 일부 3상은 개시 초기라 결과까지 시간이 걸린다. 상위 모델 검토 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "주사 아밀린 수용체 작용제(단독과 병용)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 1개와 3상 5개 이상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S28",
+                  "S37",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 및 월 1회 이하 아밀린 제형",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "경구 zenagamtide가 3상이고 MET-233i 월 1회가 2상이다. 3상 경쟁은 적으나 승인 약물은 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S71",
+                  "S59"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "상세 3상 현황은 일부만 확인했다."
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "GLEMWAY 라벨의 주요 이상반응은 오심 55%(위약 13%), 피로 29%, 주사 부위 반응 12%다. 이상반응 영구 중단 7% 대 3%로 10% 미만이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          },
+          {
+            "text": "pramlintide는 인슐린과 병용 시 중증 저혈당 boxed warning이 있다. 칼시토닌 수용체 계열의 악성종양 관련 사용 제한 문구가 Miacalcin 라벨에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S33"
+            ]
+          },
+          {
+            "text": "항cagrilintide 항체가 36.1%에서 검출되었고 아밀린 교차 반응 6.5%, 중화항체는 0.1에서 0.2% 미만이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "GLEMWAY boxed warning(갑상선 C세포 종양)은 semaglutide 성분 근거라 아밀린 몫과 분리되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          },
+          {
+            "text": "단독 아밀린 약물의 장기 안전성(심혈관, 악성종양, 골)은 3상 장기 추적 전이다. eloralintide 2상에서 오심 64%(6 mg), 피로 43%(9 mg)로 용량 높은 군의 이상반응이 컸다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "위장관 이상반응과 피로가 주이고 승인 라벨 중단율이 7%여서 중 기준에 맞는다. 하로 내리지 않은 이유는 아밀린 단독 약물에서 계열 중단을 부른 on-target 중독성이 확인되지 않았기 때문이다. 상으로 올리지 않은 이유는 단독 요법 3상 안전성 자료가 없고 AMG 513과 davalintide의 중단 사유가 미확인이기 때문이다. 상위 모델 검토 필요."
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "GLEMWAY가 semaglutide 단독 대비 68주 체중 -20.4% 대 -14.9%로 효능 우위를 보였다. 이는 병용이며 동일 시험 내 비교다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          },
+          {
+            "text": "선택적 아밀린 단독(eloralintide, petrelintide)은 GLP-1과 다른 기전의 비GLP-1 대안과 내약성 개선(petrelintide 오심 20% 대 6%)을 내세우나 효능은 28주와 48주 2상 수치로 3상과 직접 비교할 수 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S18",
+              "S17"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "tirzepatide 15 mg 대비 CagriSema 비열등성 실패 보도(REDEFINE 4, 원문 미확인). 단독 아밀린은 tirzepatide 수준 효능 근거가 없다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S74"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "병용 승인으로 효능 상향 근거가 있으나 단독 아밀린의 차별성은 3상 전이라 중으로 제안한다. 시험 간 비교는 직접 비교가 아니다(cross_trial_not_comparable). 상위 모델 검토 필요."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "CALCR는 474개 아미노산의 Family B G 단백질 연결 수용체이며 세포막 수용체다. 단독으로는 칼시토닌 수용체(CTR)이고, RAMP1, RAMP2, RAMP3과 이종이량체를 이루면 각각 아밀린 수용체 AMY1, AMY2, AMY3(UniProt 표기 AMYR1, 2, 3)가 된다. 그래서 \"아밀린 수용체\"는 단일 유전자가 아니라 CALCR와 RAMP의 복합체이며, 이 파일의 기준 키 CALCR는 복합체 공통 서브유닛이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "text": "복합체별 리간드 선호는 다르다. UniProt와 구조 논문은 AMY1이 아밀린과 CGRP1에, AMY2가 칼시토닌과 아밀린에, AMY3가 아밀린에 반응한다고 기재한다. CALCRL(CGRP 수용체와 아드레노메둘린 수용체의 서브유닛)과 RAMP는 같은 보조 단백질을 공유하지만 CALCR와는 다른 수용체를 이룬다. RAMP는 수송과 리간드 특이성을 정한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S11",
+          "S9",
+          "S12"
+        ]
+      },
+      {
+        "text": "약리 분류. 아밀린 수용체는 CALCR와 RAMP의 복합체이고, 약물은 수용체 선택성에 따라 나뉜다. (1) 이중 아밀린 및 칼시토닌 수용체 작용제(DACRA): cagrilintide는 FDA 라벨에서 아밀린 수용체와 칼시토닌 수용체 작용제로 기재되고, cryo-EM 연구가 비선택적 활성화를 보고했다. (2) 선택적 아밀린 수용체 작용제: eloralintide는 시험관에서 인간 AMY1을 CTR보다 12배, AMY3보다 11배 선호하며 AMY1 선택적이다. (3) 단분자 다중 작용제: zenagamtide(구 amycretin)는 GLP-1, 아밀린, 칼시토닌 수용체 작용제다. (4) 천연 칼시토닌(salmon calcitonin)은 CTR 작용제로 뼈 질환 적응증이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29",
+          "S15",
+          "S16",
+          "S71"
+        ]
+      },
+      {
+        "text": "같은 계열 단백질은 CALCRL이며(Open Targets 분류의 Calcitonin-like receptor 계열), 아밀린 리간드 IAPP는 CALCR와 AMYR 복합체를 통해 신호를 보낸다. 일부 승인 CGRP 수용체 항체(erenumab)가 Reactome에서 CALCR 결합 항목으로 수록되어 있어 AMY1 교차반응 가능성을 시사한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S4",
+          "S7"
+        ],
+        "note": "Reactome 항목은 결합 사실 기재이며 임상적 의미는 이 파일에서 확인하지 못했다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "아밀린(IAPP)은 인슐린과 함께 췌장 베타세포에서 분비되는 항상성 펩타이드로 식욕, 위 배출, 글루카곤 조절에 관여하며 아밀린 및 칼시토닌 수용체는 식욕 조절에 관여하는 뇌 영역에 존재한다. FDA 라벨은 cagrilintide를 아밀린 수용체와 칼시토닌 수용체 작용제로, 아밀린은 식욕의 생리적 조절자로 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29",
+          "S4",
+          "S24"
+        ]
+      },
+      {
+        "text": "칼시토닌 경로에서 CTR은 파골세포 기능과 골 대사에 관여한다. 마우스에서 Calcr 이형접합 결손은 골 형성 증가에 따른 고골량을 보였고, 아밀린 결손은 골 흡수 증가에 따른 저골량을 보여 두 신호가 독립적일 수 있다고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S1"
+        ],
+        "note": "Open Targets 마우스 표현형은 Calcr 결손에서 골밀도 증가, 칼슘과 알칼리 포스파타제 이상, 장기 형성기 배아 치사를 기재한다(결손 유형별 세부는 미확인)."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "CALCR는 병을 일으키는 유전 변이가 아니라 정상 수용체이며 약리 표적이다. 비만과 당뇨에서 아밀린 신호를 보강하면 식욕 억제와 만복감 증가로 체중이 줄어든다는 가설이 임상에서 확인되었다. 병태 기전이 \"수용체 이상\"으로 입증된 것은 아니다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29",
+          "S20",
+          "S18"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "비만과 체중 조절 이상 (유전적 연관 근거)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets에서 CALCR와 비만 연관 점수는 0.486이며 genetic_association 데이터유형 점수가 0.438, clinical 0.685다. 인과 방향이나 변이 단위 근거는 이 파일에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "점수는 근거 수준 지표이며 임상 성공확률이 아니다. clinical 점수는 약물 임상 근거에서 온 값이다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "2형 당뇨병 (유전적 연관 근거)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets에서 CALCR와 2형 당뇨병 연관 점수는 0.535이고 genetic_association 점수가 0.713이다. 변이 단위, 공동국재화, 방향성은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "점수는 근거 수준 지표이며 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "골밀도와 골다공증 (유전자 다형성 연관 보고)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "CALCR AluI 다형성과 골밀도의 연관을 다룬 메타분석이 있다. 효과 크기와 재현 여부는 이 파일에서 열람하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ],
+          "note": "논문 존재만 확인했고 결과 수치는 열람하지 않았다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "비만과 과체중 체중 감량 및 유지 (아밀린 수용체 작용제와 GLP-1 병용)",
+        "stage": "승인",
+        "basis": {
+          "text": "FDA는 Glemway(semaglutide와 cagrilintide)를 식이와 신체활동 병행 체중 감량과 장기 유지, 비만 성인 또는 체중 관련 동반질환이 하나 이상인 과체중 성인에 승인했다(NDA 220573, 2026-12-17). 아밀린 계열 단독 약물의 비만 승인은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "인슐린 사용 1형 및 2형 당뇨병 보조 요법",
+        "stage": "승인",
+        "basis": {
+          "text": "SYMLIN(pramlintide)은 식사 인슐린을 쓰는 1형 또는 2형 당뇨 환자가 최적 인슐린 요법에도 혈당 조절에 실패한 경우의 보조 요법으로 승인되었다(NDA 021332, 2005-03-16). 라벨에 중증 저혈당 boxed warning이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "Paget병, 고칼슘혈증, 폐경 후 골다공증 (칼시토닌 CTR 작용)",
+        "stage": "승인",
+        "basis": {
+          "text": "Miacalcin(calcitonin salmon) 주사는 증상성 Paget병, 고칼슘혈증, 폐경 후 골다공증에 승인되었으며 골절 감소 효능은 입증되지 않았고 악성종양과의 연관 가능성 때문에 사용 제한 문구가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S33"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "2형 당뇨병 동반 비만(체중 감량 및 혈당)",
+        "stage": "승인",
+        "basis": {
+          "text": "Glemway 승인 라벨은 2형 당뇨 동반 비만 환자 시험(REDEFINE 2)을 포함하나 승인 적응증은 체중 감량과 유지다. 혈당 적응증 승인은 없다. CagriSema의 REIMAGINE 3상 시리즈가 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S35",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "비만 동반 폐쇄성 수면무호흡, 무릎 골관절염 통증, 심혈관 질환, 심부전",
+        "stage": "임상",
+        "basis": {
+          "text": "eloralintide는 ENLIGHTEN-3(수면무호흡)과 ENLIGHTEN-4(무릎 골관절염 통증) 3상이, petrelintide는 ZUPREME-5(심혈관 질환 동반) 3상이, KBP-336은 비만 동반 무릎 골관절염 2상이 모집 중이다. CagriSema의 REDEFINE 3은 심혈관 질환 환자 대상 안전성 3상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S41",
+            "S48",
+            "S57",
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)",
+          "다국가"
+        ]
+      },
+      {
+        "name": "골 보호(체중 감량 중 골 손실 완화) 가설",
+        "stage": "전임상",
+        "basis": {
+          "text": "Novo는 ObesityWeek에서 아밀린과 칼시토닌 수용체 활성화가 체중 감량 중 골을 보존할 수 있다는 전임상 및 사람 자료를 발표했다(회사 발표, 독립 검증 전).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S71"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "작용제(활성화)가 원리다. 억제가 아니다. 아밀린 수용체(AMY1, AMY3 중심)와 칼시토닌 수용체를 활성화해 식욕과 만복감을 조절하며, GLP-1 계열과 작용 기전이 달라 병용, 단분자 이중 작용, 또는 GLP-1 비반응자와 내약성 대안이 임상 전략이다. 모달리티는 장시간 작용 펩타이드가 주류이고 경구 아밀린은 전임상과 초기 임상이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29",
+          "S13",
+          "S16"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR는 CALCR가 RAMP와 복합체를 이루는 관계 3건(AMY1 복합체 점수 0.764, AMY3 복합체 0.738, AMY2 복합체 0.639, 출처 PMID 35324283)과 CALCR가 GNAS(점수 0.438), GNAI1, GNAI2, GNAO1, GNAZ, GNAQ, GNA11, GNA12, GNA13, GNA14, GNA15(각 0.2)에 결합하는 관계를 기재한다. G 단백질 관계는 HEK293T 맥락 프로파일링에서 왔다. Reactome은 AMY1-3이 pramlintide와 IAPP(34-70)에 결합하는 사건을 수록한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S25",
+            "S26",
+            "S6"
+          ],
+          "note": "괄호 수치는 SIGNOR 관계 점수이며 근거 수준 지표이지 효능 지표가 아니다. SIGNOR에는 IAPP에서 CALCR로 가는 명시 간선이 없었다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets는 CALCR을 Reactome 경로 R-HSA-418555(G alpha (s) signalling events)와 R-HSA-419812(Calcitonin-like ligand receptors)에 배정한다. Reactome 요약은 칼시토닌 펩타이드 계열이 칼시토닌, 아밀린, CGRP, 아드레노메둘린, 아드레노메둘린 2를 포함한다고 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S5"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 8건: 골밀도 증가, 골량 증가, 골 골화 증가, 순환 알칼리 포스파타제 이상, 순환 칼슘 이상, 순환 알라닌 아미노전이효소 증가, 장기 형성기 배아 치사(완전 침투), 이상 없음. 모델별 대립유전자 세부는 확인하지 못했다. 이형접합 Calcr 결손의 고골량은 별도 논문(PMID 14970190)과 일치한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S14"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성(DepMap)은 이 표적에서 해당 사항이 없다. Open Targets는 CALCR를 필수 유전자로 분류하지 않는다(isEssential false). 암세포 생존 의존 표적이 아니므로 DepMap을 별도 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "이중 아밀린 및 칼시토닌 수용체 작용제(cagrilintide)와 GLP-1 병용은 상가 이상의 체중 감소를 낸다. REDEFINE 1에서 병용 -20.4%, semaglutide -14.9%, cagrilintide -11.3%, 위약 -2.8%(FDA 라벨, 68주). 단독 효과가 합산에 못 미치는 구간이 있어 GLP-1 기여와 아밀린 기여는 분리해 해석해야 한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S29",
+            "S20"
+          ]
+        },
+        {
+          "text": "선택적 아밀린 수용체 작용제(eloralintide, petrelintide)는 단독으로 체중을 줄이며 eloralintide 2상 48주 최대 약 -20%(효능 추정 평가, 9 mg), petrelintide 2상 28주 최대 약 -9.8%다. 서로 다른 임상이라 직접 비교가 아니다. 위장관 이상반응 양상은 GLP-1과 다르다고 회사들이 주장하나 3상 확인 전이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S18",
+            "S17"
+          ]
+        },
+        {
+          "text": "단분자 다중 작용제(zenagamtide, 구 amycretin)는 GLP-1, 아밀린, 칼시토닌 수용체를 한 분자로 겨냥한다. 1상에서 안전성과 내약성이 보고되었고 체중 효과 수치는 이 파일에서 열람하지 못했다. 3상(AMAZE)이 진행 중이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S19",
+            "S45"
+          ]
+        },
+        {
+          "text": "수용체 복합체 선택성이 효과와 내약성을 가를 가능성이 있다. RAMP1과 RAMP3 결손 마우스에서 cagrilintide의 체중 감소 효능이 줄었고 salmon calcitonin은 반대로 체중 감소가 개선되어, AMY1과 AMY3가 cagrilintide 효과에 필요하고 CTR 활성은 독립적 경로일 수 있다. AMY2의 임상적 역할은 미확인이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S13",
+            "S16"
+          ],
+          "note": "마우스 자료이며 사람 일반화는 확인되지 않았다."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "Gs 단백질(GNAS), adenylyl cyclase, cAMP가 핵심 하류다. SIGNOR는 CALCR의 G 단백질 결합 중 GNAS가 가장 높은 점수(0.438)이며 Gi, Gq, G12/13 결합도 낮은 점수로 기재한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8",
+            "S1"
+          ]
+        },
+        {
+          "text": "식욕 효과는 뇌의 아밀린 및 칼시토닌 수용체(RAMP1, RAMP3 포함)를 통한다는 마우스 자료가 있다. 약물별 상대 기여는 이 파일에서 분리하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S13"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "임상 PD는 체중 변화율과 HbA1c다(REDEFINE, ZUPREME-1 평가변수). 구토 및 오심 같은 위장관 이상반응 빈도와 체성분(지방량 대 제지방량)이 보조 지표다. 수용체 점유나 cAMP 같은 직접 PD 마커의 임상 적용은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S29",
+            "S17"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "내성보다 내약성, 체중 정체기, 투여 중단 후 재증가가 쟁점이다. 아밀린과 GLP-1은 작용 경로가 달라 병용으로 우회한다. 항약물 항체는 cagrilintide에서 36.1%에서 발생했고 내인성 아밀린과 교차하는 항체는 6.5%였다(라벨).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "중화 항체는 0.2% 미만으로 라벨에 기재되었으며 임상적 영향은 라벨 기준으로 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "아밀린, calcitonin, 약물(cagrilintide, eloralintide, petrelintide 등) → CALCR와 RAMP1 또는 RAMP3 복합체(AMY1, AMY3) 또는 CTR → Gs → adenylyl cyclase → cAMP → 뇌의 식욕 조절 신경회로 → 만복감 증가와 섭식 감소(그리고 위 배출 지연). 뼈에서는 CTR → 파골세포 활성 조절.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S8",
+            "S13"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR getData(P30988)에서 점수 0.2에서 0.764의 관계를 가져왔다(18건 중 대표 10건 수록, 나머지는 G 단백질 아형 추가분). 점수 변환은 0.7 이상 상, 0.4 이상 중, 미만 하로 임의 적용했다(스키마에 규칙 없음, KRAS와 GLP1R과 동일). Reactome 간선은 사건 요약문에서 직접 정리했으며 수준 없음으로 표기했다. WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "CALCR",
+            "target": "Amylin receptor 1 complex (CALCR와 RAMP1)",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-C666",
+            "context_dependent": false,
+            "score": 0.764,
+            "interaction_type": "binding",
+            "note": "SIGNOR 점수 0.764. PMID 35324283. 0.7 이상 상으로 임의 변환"
+          },
+          {
+            "source": "CALCR",
+            "target": "Amylin receptor 3 complex (CALCR와 RAMP3)",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-C668",
+            "context_dependent": false,
+            "score": 0.738,
+            "interaction_type": "binding",
+            "note": "SIGNOR 점수 0.738"
+          },
+          {
+            "source": "CALCR",
+            "target": "Amylin receptor 2 complex (CALCR와 RAMP2)",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-C667",
+            "context_dependent": false,
+            "score": 0.639,
+            "interaction_type": "binding",
+            "note": "SIGNOR 점수 0.639"
+          },
+          {
+            "source": "CALCR",
+            "target": "GNAS",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-282375",
+            "context_dependent": true,
+            "score": 0.438,
+            "interaction_type": "binding",
+            "note": "HEK293T 맥락 G 단백질 결합. 점수 0.438이라 중으로 변환. PMID 37742189"
+          },
+          {
+            "source": "CALCR",
+            "target": "GNAI1",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-281701",
+            "context_dependent": true,
+            "score": 0.2,
+            "interaction_type": "binding",
+            "note": "HEK293T 맥락. 점수 0.2. PMID 35302493"
+          },
+          {
+            "source": "CALCR",
+            "target": "GNAI2",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-281702",
+            "context_dependent": true,
+            "score": 0.2,
+            "interaction_type": "binding",
+            "note": "HEK293T 맥락. 점수 0.2. PMID 35302493"
+          },
+          {
+            "source": "CALCR",
+            "target": "GNAQ",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-281704",
+            "context_dependent": true,
+            "score": 0.2,
+            "interaction_type": "binding",
+            "note": "HEK293T 맥락. 점수 0.2. PMID 35302493"
+          },
+          {
+            "source": "CALCR",
+            "target": "GNA13",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-282378",
+            "context_dependent": true,
+            "score": 0.2,
+            "interaction_type": "binding",
+            "note": "HEK293T 맥락. 점수 0.2. PMID 37742189"
+          },
+          {
+            "source": "IAPP(amylin)와 pramlintide",
+            "target": "AMY1-3 (CALCR와 RAMP1, 2, 3)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-9733292",
+            "context_dependent": false,
+            "interaction_type": "binding",
+            "note": "Reactome 사건 AMY1-3 bind pramlintide와 AMY1-3 bind IAPP(34-70)(R-HSA-420265)를 요약문에서 직접 정리. 점수 없음"
+          },
+          {
+            "source": "CALCA(calcitonin)",
+            "target": "CALCR",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-419843",
+            "context_dependent": false,
+            "interaction_type": "binding",
+            "note": "Reactome 사건 CALCA(83-119) binds CALCR. 점수 없음"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "CALCR 단독(CTR)과 RAMP1, 2, 3 복합체(AMY1, AMY2, AMY3)의 구성과 리간드 선호(아밀린, 칼시토닌, CGRP)를 나란히 비교하고 cagrilintide, eloralintide, petrelintide, zenagamtide의 수용체 선택성을 겹쳐 보이는 그림. Gs와 cAMP 경로 및 뇌 식욕 회로 연결 포함",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "Open Targets genetic_association 점수는 비만 0.438, 2형 당뇨 0.713, 골격계 이상(HP) 0.689 등이다. 변이 단위, 공동국재화, 방향성은 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "CALCR AluI 다형성과 골밀도의 연관을 다룬 메타분석이 있다(결과 수치는 열람하지 않음).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        },
+        {
+          "text": "Open Targets 제약 지표에서 기능 상실 관찰 대 기대비(oe)는 0.79로 기능 상실에 대한 제약이 약하다(lof upperBin 5).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "희귀변이의 기능 상실 또는 획득이 비만이나 당뇨를 일으킨다는 재현된 인과 근거를 확인하지 못했다. 이에 상이나 중 기준을 충족한다고 단정하지 않는다. Open Targets 점수의 출처 연구(GWAS 등)를 개별 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "인과(유전자와 질환) 근거가 아니라 적응증 지지 근거에 가까운 연관 보고 수준이다. 이 표적의 가치는 유전학이 아니라 약리 PoC에서 나온다. 중으로 올릴 가능성(게놈 수준 유의 신호 확인 시)은 열어 둔다. 상위 모델 검토 필요."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "RAMP1과 RAMP3 결손 마우스에서 cagrilintide의 체중 감소 효능이 줄어, 약리 효과가 해당 수용체 복합체에 의존함을 보였다. 고지방식 비만 마우스 모델이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        },
+        {
+          "text": "eloralintide는 비만 쥐에서 용량 의존적으로 섭식과 체중을 줄이고(주로 지방량 감소), 쥐와 원숭이에서 약동학을 확인했다. cagrilintide는 쥐 조건 미각 회피가 eloralintide보다 컸다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "text": "아밀린 결손 마우스는 골 흡수 증가에 의한 저골량을, Calcr 이형접합 마우스는 고골량을 보여 아밀린과 CTR 신호가 각각 골 대사에 기여한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Calcr 완전 결손은 배아 치사(Open Targets 마우스 표현형)라 전신 결손으로 조절 효과를 보기 어렵다. 약리 활성화의 유전적 확증 모델이 제한적이다. 인간 아밀린 수용체와 설치류의 선택성 차이(eloralintide는 인간 AMY1 선호, 쥐에서는 AMY1과 AMY3 모두 활성)가 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S16"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 결손과 약리 활성화는 있으나 작용제 가설 특성상 기준의 \"유전적 제거와 약리 억제\" 쌍이 그대로 맞지 않는다. 독립 모델은 마우스, 쥐, 원숭이로 여러 종이지만 낮은 쪽인 중으로 둔다."
+    },
+    "clinical_poc": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "CagriSema는 REDEFINE 1에서 68주 체중 -20.4%(위약 -2.8%), REDEFINE 2에서 -13.9%(위약 -3.1%)를 보이고 FDA 승인을 받았다(FDA 라벨).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S28"
+          ]
+        },
+        {
+          "text": "선택적 아밀린 작용제는 무작위 2상에서 eloralintide 48주 최대 약 -20% 대 위약 -0.4%, petrelintide 28주 최대 -9.8% 대 -1.7%를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S17"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "CagriSema는 REDEFINE 4에서 tirzepatide 15 mg에 대한 비열등성을 입증하지 못했다는 2차 보도가 있다(원문 미확인). 아밀린 단독 3상 결과는 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S74"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대표 범위는 단독 아밀린 계열(2상, 중)이다. 가장 앞선 범위(병용 승인, 당뇨 보조 pramlintide 승인)는 상이다. 병용 효과의 아밀린 기여는 REDEFINE 1에서 병용이 semaglutide 단독을 능가한 점으로 뒷받침되나 단독 3상은 진행 중이다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "아밀린 수용체 선택적 또는 이중 작용제 단독(eloralintide, petrelintide, cagrilintide 단독 2상)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "eloralintide 48주 2상(n=263)과 petrelintide 28주 2상(n=493)이 위약 대조 무작위 시험에서 1차 평가변수인 체중 변화에서 위약보다 큰 감소를 보였다. cagrilintide 단독 2상(PMID 34798060)도 위약과 liraglutide 대조에서 우위를 보였다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S18",
+                "S17",
+                "S22"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "단독 요법 3상 결과는 없다(RENEW, ENLIGHTEN, ZUPREME 진행 중). 규칙에 따라 가장 낮은 등급을 대표로 둔다."
+        },
+        {
+          "scope_type": "modality",
+          "scope": "cagrilintide와 semaglutide 병용(CagriSema, 비만과 2형 당뇨 동반 비만)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "REDEFINE 1과 REDEFINE 2 무작위 3상이 공동 1차 평가변수를 충족했고 semaglutide 및 cagrilintide 단독 대비 우위로 2026-12-17 FDA 승인을 받았다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S20",
+                "S21",
+                "S29",
+                "S28"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "병용이므로 아밀린 몫과 GLP-1 몫이 완전히 분리되지는 않으나 REDEFINE 1에서 병용이 semaglutide 단독을 능가했다."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "1형 및 2형 당뇨병 인슐린 보조(pramlintide)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "SYMLIN이 2005-03-16 FDA에 승인되었다. 승인 근거 3상 논문은 이 파일에서 열람하지 못했다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S30",
+                "S31"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "승인으로 확인하고 상으로 둔다. 개별 3상 수치는 미확인이다."
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "Calcr 완전 결손은 배아 치사로 보고되어(Open Targets 마우스 표현형) 성체 전신 결손 모델이 없다. 아밀린 수용체 복합체 구성이 종마다 달라 설치류 결과를 사람에 옮길 때 선택성이 달라진다. eloralintide는 인간 AMY1을 CTR보다 12배 선호하나 쥐에서는 AMY1과 AMY3 모두 CTR보다 강하게 활성화했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S16"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "cagrilintide는 쥐, 마우스에서 약효가 있고(RAMP1, RAMP3 결손 마우스 연구) 인간 AMY와 CTR을 활성화한다. 설치류 대 인간 선택성 차이는 약물별로 다르며 eloralintide에서 확인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S16",
+          "S15"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "체중 변화율, HbA1c, 체성분(지방량 대 제지방량), 위장관 이상반응 빈도가 임상 PD다. 혈장 약물 농도 외에 수용체 점유 마커는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29",
+          "S18"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "CagriSema(REDEFINE 4)가 tirzepatide 15 mg에 비열등성을 입증하지 못했다는 2차 보도와, 2형 당뇨 환자에서 저용량 CagriSema 1.0/1.0 mg이 tirzepatide 5 mg보다 체중 감소가 컸다는 Novo 톱라인(REIMAGINE 5: 12.4% 대 9.1%)이 서로 다른 용량 조건이라 직접 비교가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S74",
+          "S73"
+        ],
+        "note": "REDEFINE 4 수치는 2차 보도이며 원문 공시를 열람하지 못했다."
+      },
+      {
+        "text": "마우스에서 salmon calcitonin은 RAMP1과 RAMP3 결손에서 체중 감소가 오히려 개선되고 야생형에서는 체중이 늘어, 칼시토닌 수용체 활성과 아밀린 수용체 활성의 체중 효과 방향이 약물과 복합체에 따라 갈릴 수 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "아밀린 수용체 복합체(AMY1, AMY2, AMY3)와 CTR 중 어느 쪽 활성이 체중 감소와 내약성을 가르는가. 선택적 AMY1 작용제(eloralintide)와 비선택적 이중 작용제(cagrilintide)의 3상 직접 비교는 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S13"
+        ]
+      },
+      {
+        "text": "CagriSema의 효과에서 아밀린 몫이 얼마인가. 단독 cagrilintide 3상(RENEW)과 단독 선택적 아밀린 3상(ENLIGHTEN, ZUPREME)이 답을 줄 것이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37",
+          "S38",
+          "S50"
+        ]
+      },
+      {
+        "text": "칼시토닌 수용체 활성이 골과 악성종양에 미치는 장기 영향. Miacalcin 라벨에 악성종양 연관 제한 문구가 있으나 아밀린 계열 장기 안전성은 3상 장기 추적 전이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S33",
+          "S28"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "이중 아밀린 및 칼시토닌 수용체 작용제 펩타이드(cagrilintide, KBP-336, BGM1812 등, 주 1회 주사)",
+        "binding_site": "CALCR 세포외 영역과 RAMP(AMY1, 2, 3) 복합 인터페이스의 오르소스테릭 펩타이드 결합부. cryo-EM이 cagrilintide의 AMYR와 CTR 비선택적 활성화를 보였다",
+        "resistance": "내성 기전은 확인하지 못했다. cagrilintide 항약물 항체 36.1%, 내인성 아밀린 교차 항체 6.5%, 중화 항체 0.2% 미만(FDA 라벨)",
+        "assessment": {
+          "text": "검증된 모달리티다. cagrilintide를 포함한 CagriSema가 무작위 3상 2건 충족 후 FDA 승인을 받았다. 단독 cagrilintide는 3상 진행 중이며 승인은 없다. 주 1회 주사와 위장관 이상반응이 한계다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S28",
+            "S15",
+            "S37"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "선택적 아밀린 수용체 작용제 펩타이드(eloralintide, petrelintide, AZD6234, MET-233i, ABBV-295, 주 1회에서 월 1회 주사)",
+        "binding_site": "AMY1과 AMY3 복합체 선호. eloralintide는 시험관에서 인간 AMY1을 CTR보다 12배, AMY3보다 11배 선호했다. 나머지 약물의 선택성은 공개 자료에서 확인하지 못했다",
+        "resistance": "확인하지 못했다. 약물별 항약물 항체 자료는 미확인이다",
+        "assessment": {
+          "text": "무작위 2상에서 체중 감소를 보였으나 3상 결과는 없다. eloralintide, petrelintide, AZD6234가 3상에 들어갔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S17",
+            "S38",
+            "S50",
+            "S77"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "단분자 다중 작용제(zenagamtide 구 amycretin: GLP-1, 아밀린, 칼시토닌 수용체, 주사와 경구)",
+        "binding_site": "GLP1R와 아밀린 및 칼시토닌 수용체를 한 분자로 결합. 결합 부위 세부는 확인하지 못했다",
+        "resistance": "확인하지 못했다",
+        "assessment": {
+          "text": "1상(첫 사람 투여)에서 안전성과 내약성이 보고되었고 3상 AMAZE가 진행 중이다. 병용 대비 우위는 입증되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S45",
+            "S71"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "경구 아밀린 작용제",
+        "binding_site": "미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "경구 zenagamtide가 3상에 들어갔다는 Novo 계열 보도가 있으나 경구 아밀린 단독 소분자나 펩타이드의 임상 근거는 이 파일에서 확인하지 못했다. 모달리티 공백 후보다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S71"
+          ],
+          "note": "공개 임상 근거를 확인하지 못해 estimate로 둔다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "천연 칼시토닌(salmon calcitonin) 주사와 비강 제형",
+        "binding_site": "CTR 오르소스테릭 결합. 아밀린 수용체에도 일부 활성이 있다",
+        "resistance": "확인하지 못했다",
+        "assessment": {
+          "text": "Miacalcin 주사는 1986년부터 FDA 승인 상태이며 Paget병, 고칼슘혈증, 폐경 후 골다공증에 쓰인다. 골절 감소 효능은 입증되지 않았고 악성종양 연관 제한 문구가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S33"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "FDA 라벨은 아밀린 및 칼시토닌 수용체가 식욕 조절에 관여하는 뇌의 여러 영역에 있다고 기재한다. RAMP1은 자궁, 방광, 뇌, 췌장, 위장관에, RAMP2와 RAMP3는 폐, 유방, 면역계, 태아 조직에 강하게 발현한다(UniProt). CALCR는 파골세포(뼈)에도 발현한다. 조직별 정량(단일세포, 면역조직화학)은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S3",
+            "S14"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "위장관 이상반응(오심, 구토, 변비)과 피로, 주사 부위 반응이 주된 이상반응이다. 병용 3상 통합 중단율은 7%다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S18",
+            "S17"
+          ]
+        },
+        {
+          "text": "칼시토닌 수용체 활성이 뼈와 악성종양에 미치는 영향은 칼시토닌 라벨의 사용 제한 문구와 아밀린 계열 장기 추적의 부재로 열려 있다. 체중 감량 중 제지방량 손실은 Novo가 물리 기능 개선을 라벨에 포함했으나 지방 대비 제지방 비율 자료는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S33",
+            "S29"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "pramlintide는 인슐린과 병용 시 중증 저혈당 boxed warning이 있고, GLEMWAY는 semaglutide 성분 때문에 갑상선 C세포 종양 boxed warning과 췌장염, 담낭 질환, 급성 신손상, 당뇨망막병증 악화, NAION, 마취 중 폐 흡인 경고가 있다. 후자는 GLP-1 계열 독성이며 아밀린 계열 독성이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S29"
+          ]
+        },
+        {
+          "text": "아밀린 작용제 계열 전반의 중대 독성으로 약물 개발이 중단된 사례는 이 파일에서 확인하지 못했다. 다만 davalintide(2상)와 AMG 513(1상)의 중단 사유는 미확인이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S80",
+            "S78"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역은 정량 지표가 없어 미확인이다. 용량 증량(16주)과 용량 지연 허용으로 위장관 이상반응을 관리하며 eloralintide 2상에서 증량 방식에 따라 오심률이 달랐다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29",
+          "S18"
+        ]
+      },
+      "toxicity_items": [
+        {
+          "event": "위장관 이상반응(오심 55%, 구토 26%, 변비 31%, 설사 25%, 68주)",
+          "rate": "GLEMWAY 2,106명 대 위약 705명(Trial 1). 오심 55% 대 13%",
+          "drug": "cagrilintide와 semaglutide(GLEMWAY)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "GLP-1과 아밀린 두 성분이 모두 위장관 증상을 낼 수 있어 FDA 라벨 표의 병용 수치로 성분 귀속이 분리되지 않는다. semaglutide 단독 오심은 44%다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "이상반응으로 인한 영구 중단",
+          "rate": "7% 대 위약 3%(Trials 1과 2 통합)",
+          "drug": "cagrilintide와 semaglutide(GLEMWAY)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "위장관 이상반응이 중단의 가장 흔한 원인이었다. 중단율은 10% 미만이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주사 부위 반응와 피로",
+          "rate": "주사 부위 반응 12% 대 위약 3%(semaglutide 3%), 피로 29% 대 위약 9%(semaglutide 19%)",
+          "drug": "cagrilintide와 semaglutide(GLEMWAY)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "주사 부위 반응과 피로가 semaglutide 단독보다 병용에서 더 많아 cagrilintide 기여 가능성이 있다. 귀속은 라벨에서 명시되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ],
+            "note": "on_target으로 분류한 것은 분석자 판단이며 라벨은 귀속을 쓰지 않았다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "오심과 피로(용량별)",
+          "rate": "오심 6 mg 64%, 9 mg 33%, 6-9 mg 54%(위약 14%). 피로 9 mg 43%, 6-9 mg 46%(위약 12%), 48주",
+          "drug": "eloralintide",
+          "attribution": "on_target",
+          "basis": {
+            "text": "eloralintide 2상에서 가장 흔한 이상반응이다. 용량 증량 방식에 따라 오심 빈도가 갈렸다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "오심(주로 경증, 용량 증량기)",
+          "rate": "20% 대 위약 6%(28주)",
+          "drug": "petrelintide",
+          "attribution": "on_target",
+          "basis": {
+            "text": "ZUPREME-1에서 위장관 내약성은 위약과 유사하나 용량 증량 중 경증 오심이 있었다고 보고되었다. 구토는 드물었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "중증 저혈당(인슐린과 병용)",
+          "rate": "미확인(라벨 boxed warning, 투여 후 3시간 이내 발생)",
+          "drug": "pramlintide (SYMLIN)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "SYMLIN 라벨의 boxed warning이다. 아밀린 작용이 인슐린의 혈당 강하를 증폭하는 기전으로 해석되나 라벨은 위험을 서술만 한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "갑상선 C세포 종양(설치류)",
+          "rate": "해당 없음(설치류 자료)",
+          "drug": "semaglutide 성분(GLEMWAY)",
+          "attribution": "off_target",
+          "basis": {
+            "text": "GLEMWAY boxed warning은 semaglutide의 설치류 갑상선 C세포 종양 위험을 기재한다. 아밀린 성분 cagrilintide의 기여는 라벨에서 구분하지 않으며 GLP1R 쪽 독성이라 CALCR 표적 독성이 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ],
+            "note": "CALCR 표적 독성과 구분하기 위해 off_target(CALCR 기준)로 분류했다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "악성종양 연관 가능성(사용 제한 문구)",
+          "rate": "미확인",
+          "drug": "salmon calcitonin (Miacalcin)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "Miacalcin 라벨 사용 제한에 칼시토닌 salmon 사용과 악성종양의 연관 가능성이 언급된다. 기전은 이 파일에서 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "비만 성인 유병률",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처를 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "2형 당뇨 성인 유병률",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처를 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "GLEMWAY(cagrilintide와 semaglutide, 체중 감량)",
+          "criterion": "비만(BMI 30 이상) 성인, 또는 과체중(BMI 27에서 29.9) 성인에 체중 관련 동반질환 1개 이상. REDEFINE 1은 2형 당뇨를 제외했고 REDEFINE 2는 BMI 27 이상에 HbA1c 7에서 10%의 2형 당뇨를 대상으로 했다",
+          "assay": "체질량지수와 동반질환 평가(임상 평가), HbA1c 측정",
+          "source_ids": [
+            "S29"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "eloralintide 2상(NCT06230523)과 petrelintide 2상(NCT06662539)",
+          "criterion": "eloralintide: BMI 30 이상 또는 BMI 27 이상에 체중 관련 동반질환 1개 이상, 2형 당뇨 제외. petrelintide: BMI 30 이상 또는 BMI 27 이상에 고혈압 또는 이상지질혈증, 2형 당뇨 제외",
+          "assay": "체질량지수와 동반질환 평가(임상 평가)",
+          "source_ids": [
+            "S18",
+            "S17"
+          ],
+          "note": "두 시험의 동반질환 정의가 다르다(eloralintide는 체중 관련 동반질환, petrelintide는 고혈압 또는 이상지질혈증).",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "SYMLIN(pramlintide)",
+          "criterion": "식사 인슐린을 쓰며 최적 인슐린 요법에도 혈당 조절에 실패한 1형 또는 2형 당뇨 환자",
+          "assay": "임상 평가",
+          "source_ids": [
+            "S31"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 라벨은 동반진단 대신 BMI, 동반질환, HbA1c 같은 임상 기준을 쓴다. CALCR나 RAMP 발현에 기반한 환자 선택은 쓰이지 않는다. 항약물 항체 검사는 라벨에서 면역원성 정보로만 기재된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S29",
+            "S31"
+          ],
+          "note": "라벨에 동반진단이 명시되지 않았다는 점에 근거한 분석."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처 확인 전이라 추정하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준 2026-12-24. 약물 단위로 센다. 승인 3종(CagriSema, pramlintide, 칼시토닌 salmon). 3상 진행: cagrilintide 단독, zenagamtide, eloralintide(EloraTZP는 같은 계열로 묶어 1개), petrelintide, AZD6234 5개. 2상: MET-233i, ABBV-295, KBP-336, BGM1812. 쿼리: ClinicalTrials.gov query.intr=cagrilintide, eloralintide, LY3841136, amycretin, NNC0487-0111, petrelintide, ZP8396, AZD6234, ABBV-295, GUB014295, KBP-336, BGM1812, MET-233i, AMG 513, 접두사 PF-08653945, PF-08653944. 연구자 주도 임상은 제외했다. Open Targets 26.12 약물 후보 9건(pramlintide, calcitonin 계열, cagrilintide, eloralintide, petrelintide, davalintide)과 대조했다. 약물별 해당 단계는 ClinicalTrials.gov 등록 단계 기준이며 개별 시험 전부를 열람하지는 않았다. 아밀린 미국 외 승인(EMA, NMPA)은 확인하지 못했다. 중국 등 기타 지역 프로그램은 일부만 포함했다. GLP1R 파일(CagriSema, zenagamtide), GIPR 파일(EloraTZP, petrelintide 병용 enicepatide)과 중복 수록된다. MariTide는 아밀린 작용제가 아니라 제외했다.",
+      "programs": [
+        {
+          "drug": "cagrilintide와 semaglutide (GLEMWAY, CagriSema)",
+          "company": "Novo Nordisk",
+          "modality": "이중 아밀린 및 칼시토닌 수용체 작용제와 GLP-1 작용제 고정용량 병용(주 1회 주사)",
+          "highest_phase": "승인",
+          "indication": "비만과 과체중 체중 감량 및 유지(2형 당뇨 동반 포함 시험), 심혈관과 2형 당뇨 임상 진행",
+          "status": "FDA 승인 2026-12-17(NDA 220573). 미국 출시 2027년 1월 초 예정(회사 발표). EMA 상태 미확인",
+          "source_ids": [
+            "S28",
+            "S29",
+            "S70"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05567796",
+            "NCT05394519",
+            "NCT05669755",
+            "NCT06131437",
+            "NCT06534411"
+          ],
+          "note": "GLP1R 파일에도 수록(공동 표적 GLP1R). 이 파일이 아밀린 주 항목, GLP1R 파일이 GLP-1 주 항목. REDEFINE 3(NCT05669755)은 FDA 시판 후 필수 시험(PMR 5115-7)",
+          "approved_regions": [
+            "미국(FDA)"
+          ],
+          "line": "1차(체중 감량)"
+        },
+        {
+          "drug": "pramlintide (SYMLIN)",
+          "company": "AstraZeneca (현 NDA 보유자 표기)",
+          "modality": "아밀린 유사체(AMY1, 2, 3과 CTR 작용, 식사 시 주사)",
+          "highest_phase": "승인",
+          "indication": "인슐린 사용 1형 및 2형 당뇨 보조",
+          "status": "FDA 승인 2005-03-16(NDA 021332). 판매 현황은 미확인",
+          "source_ids": [
+            "S30",
+            "S31"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Reactome가 AMY1-3의 pramlintide 결합을 수록. 최초 개발사 이력은 이 파일에서 확인하지 못했다",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "calcitonin salmon (Miacalcin 등)",
+          "company": "Mylan Ireland(NDA 017808) 외 제네릭 다수",
+          "modality": "천연 펩타이드 CTR 작용제(주사)",
+          "highest_phase": "승인",
+          "indication": "Paget병, 고칼슘혈증, 폐경 후 골다공증",
+          "status": "FDA 승인 1986-07-03. ANDA 다수(2024, 2026 포함). Open Targets는 일부 칼시토닌 제형을 철회로 분류한다",
+          "source_ids": [
+            "S32",
+            "S33",
+            "S80"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "비강 제형 등 다른 제형의 상태는 미확인. 비만 프로그램과 적응증이 다르다",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "cagrilintide 단독",
+          "company": "Novo Nordisk",
+          "modality": "이중 아밀린 및 칼시토닌 수용체 작용제(주 1회 주사)",
+          "highest_phase": "3상",
+          "indication": "비만과 과체중, 2형 당뇨 동반 체중 관리",
+          "status": "3상 RENEW 프로그램 등록(RENEW 2는 진행 중 모집 종료, RENEW 4 모집 중). 승인 없음",
+          "source_ids": [
+            "S37",
+            "S36",
+            "S72",
+            "S80"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07220759",
+            "NCT07745504"
+          ],
+          "note": "RENEW 4는 두 제형 비교 시험. 효능 3상은 RENEW 2 등"
+        },
+        {
+          "drug": "zenagamtide (구 amycretin, NNC0487-0111)",
+          "company": "Novo Nordisk",
+          "modality": "GLP-1, 아밀린, 칼시토닌 수용체 단분자 작용제(주사와 경구)",
+          "highest_phase": "3상",
+          "indication": "비만, 과체중, 2형 당뇨",
+          "status": "3상 AMAZE 시리즈 다수 등록(AMAZE 1, 2, 8 등 확인). 주사 2상 완료",
+          "source_ids": [
+            "S71",
+            "S45",
+            "S46",
+            "S47",
+            "S19"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07339423",
+            "NCT07533175",
+            "NCT07400107"
+          ],
+          "note": "GLP1R 파일에 중복 수록 대상(공동 표적 GLP1R). 이 파일이 아밀린 주 항목"
+        },
+        {
+          "drug": "eloralintide (LY3841136)",
+          "company": "Eli Lilly",
+          "modality": "선택적 아밀린 수용체 작용제(주 1회 주사, AMY1 선호)",
+          "highest_phase": "3상",
+          "indication": "비만과 과체중(2형 당뇨 유무, 수면무호흡, 무릎 골관절염 통증, 인크레틴 추가 요법)",
+          "status": "3상 ENLIGHTEN-1, 2, 3, 4, 6 모집 중. 2상 완료(48주)",
+          "source_ids": [
+            "S18",
+            "S76",
+            "S38",
+            "S39",
+            "S40",
+            "S41",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07321886",
+            "NCT07282600",
+            "NCT07369011",
+            "NCT07353931",
+            "NCT07392190",
+            "NCT06230523"
+          ]
+        },
+        {
+          "drug": "EloraTZP (eloralintide와 tirzepatide 병용 공제형)",
+          "company": "Eli Lilly",
+          "modality": "선택적 아밀린 수용체 작용제와 GIP, GLP-1 이중 작용제 병용",
+          "highest_phase": "3상",
+          "indication": "비만과 과체중, 2형 당뇨 동반",
+          "status": "2b상(NCT06603571) 완료. 3상 AMPLIFY-1과 AMPLIFY-2 등록(AMPLIFY-2 모집 중, AMPLIFY-1 모집 예정)",
+          "source_ids": [
+            "S75",
+            "S44",
+            "S43",
+            "S56"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07881458",
+            "NCT07881432",
+            "NCT06603571"
+          ],
+          "note": "eloralintide 계열로 한 프로그램에 묶어 센다(약물 단위 집계). GLP1R와 GIPR 파일에도 공동 표적으로 수록 대상"
+        },
+        {
+          "drug": "petrelintide (ZP8396)",
+          "company": "Zealand Pharma와 Roche",
+          "modality": "장시간 작용 인간 아밀린 유사체(주 1회 주사)",
+          "highest_phase": "3상",
+          "indication": "비만과 과체중, 2형 당뇨 동반, 심혈관 질환 동반",
+          "status": "2상 ZUPREME-1 완료(2026-03-07), 3상 ZUPREME-3, 4, 5 모집 중. enicepatide(CT-388)와 병용 2상 ZYNERGY 모집 중",
+          "source_ids": [
+            "S17",
+            "S63",
+            "S50",
+            "S49",
+            "S48",
+            "S51"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07843498",
+            "NCT07843485",
+            "NCT07843472",
+            "NCT06662539",
+            "NCT06926842",
+            "NCT07589686"
+          ],
+          "note": "enicepatide는 GLP-1과 GIP 이중 작용제라 GLP1R, GIPR 파일에도 병용으로 해당. Zealand의 Phase 3 시작은 2026-09(Zealand 재무보고서)"
+        },
+        {
+          "drug": "AZD6234 (AstraZeneca 신규 INN 전사본 불일치)",
+          "company": "AstraZeneca",
+          "modality": "선택적 아밀린 수용체 작용제(주 1회 주사)",
+          "highest_phase": "3상",
+          "indication": "비만과 과체중(2형 당뇨 유무, 인크레틴 병용)",
+          "status": "3상 SELENE 시리즈 첫 환자 투여(2026 3분기 실적 콜). 2b상 APRICUS 완료",
+          "source_ids": [
+            "S77",
+            "S52",
+            "S60",
+            "S61",
+            "S53"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07784725",
+            "NCT07784270",
+            "NCT07776509",
+            "NCT06595238",
+            "NCT06851858"
+          ],
+          "note": "AZD9550(GLP-1과 글루카곤 이중 작용제)과의 3중 병용도 2상. 새 INN은 전사본마다 달라 확인하지 못했다"
+        },
+        {
+          "drug": "MET-233i (PF-08653945, PF'3945)",
+          "company": "Pfizer(Metsera 인수)",
+          "modality": "월 1회 초장시간 작용 아밀린 유사체(주사)",
+          "highest_phase": "2상",
+          "indication": "비만과 과체중(berobenatide와 병용 포함)",
+          "status": "SOLIS-1 2b상 진행 중(모집 종료). 아밀린 단독 및 병용 초기 자료는 연내 보고 예정이었으나 미확인",
+          "source_ids": [
+            "S69",
+            "S68",
+            "S59"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07575932"
+          ],
+          "note": "병용 상대 berobenatide(MET-097i, PF-08653944)는 GLP-1 작용제라 GLP1R 파일 대상. CVR 마일스톤이 병용 3상 시작과 허가에 걸려 있다"
+        },
+        {
+          "drug": "ABBV-295 (GUB014295)",
+          "company": "AbbVie(Gubra에서 도입)",
+          "modality": "장시간 작용 아밀린 유사체(주 1회 이상 투여 간격 미확인)",
+          "highest_phase": "2상",
+          "indication": "비만과 과체중",
+          "status": "1상 완료(2026-09 EASD 상세 자료 발표). 2상 NCT07752979 모집 중",
+          "source_ids": [
+            "S64",
+            "S66",
+            "S54",
+            "S55"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06144684",
+            "NCT07752979"
+          ]
+        },
+        {
+          "drug": "KBP-336",
+          "company": "KeyBioscience AG(비상장 추정, 미확인)",
+          "modality": "이중 아밀린 및 칼시토닌 수용체 작용제(DACRA)",
+          "highest_phase": "2상",
+          "indication": "비만 동반 무릎 골관절염",
+          "status": "2상 모집 중",
+          "source_ids": [
+            "S57"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06833749"
+          ],
+          "note": "골 보호와 통증 효과 전임상 자료가 있다. 종료 일정 등 세부는 미확인"
+        },
+        {
+          "drug": "BGM1812",
+          "company": "BrightGene Bio-Medical Technology",
+          "modality": "이중 아밀린 및 칼시토닌 수용체 작용제(DACRA)",
+          "highest_phase": "2상",
+          "indication": "비만과 과체중(비당뇨)",
+          "status": "1상 완료, 2상 모집 중(NCT07918625). 중국 등록 시험으로 지역은 미확인",
+          "source_ids": [
+            "S58"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07918625"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "cagrilintide와 semaglutide (GLEMWAY) 대 구성 성분과 위약",
+        "trial_id": "NCT05567796",
+        "metrics": [
+          {
+            "name": "체중 변화율 68주(최소제곱 평균, 치료정책 추정)",
+            "value": "-20.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "위약 대비 차이 -17.7%p, 95% CI -18.3 ~ -17",
+            "arm": "GLEMWAY 2.4 mg/2.4 mg(n=2,108)",
+            "population": "비만 또는 과체중에 동반질환, 2형 당뇨 제외 (n=3,417)",
+            "trial_id": "NCT05567796",
+            "source_ids": [
+              "S29",
+              "S20"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 -2.8%(FDA 라벨), NEJM 보고는 -20.4% 대 -3.0%",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "체중 변화율 68주",
+            "value": "-14.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "semaglutide 2.4 mg(n=302)",
+            "population": "REDEFINE 1",
+            "trial_id": "NCT05567796",
+            "source_ids": [
+              "S29"
+            ],
+            "note": "병용 대비 차이 -5.5%p, 95% CI -6.7 ~ -4.3",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "체중 변화율 68주",
+            "value": "-11.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "cagrilintide 2.4 mg(n=302)",
+            "population": "REDEFINE 1",
+            "trial_id": "NCT05567796",
+            "source_ids": [
+              "S29"
+            ],
+            "note": "병용 대비 차이 -9.1%p, 95% CI -10.2 ~ -8.1",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "체중 20% 이상 감소 비율 68주",
+            "value": "53.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "GLEMWAY",
+            "population": "REDEFINE 1",
+            "trial_id": "NCT05567796",
+            "source_ids": [
+              "S29"
+            ],
+            "effect_measure": "proportion",
+            "comparator": "semaglutide 26.6%, cagrilintide 14.9%, 위약 1.8%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위장관 이상반응 79.6% 대 위약 39.9%(NEJM). 이상반응 영구 중단 7% 대 3%(Trials 1과 2 통합). 오심 55%, 구토 26%, 피로 29%, 주사 부위 반응 12%(FDA 라벨 Trial 1).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S29"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "cagrilintide와 semaglutide (GLEMWAY) 대 위약, 2형 당뇨 동반",
+        "trial_id": "NCT05394519",
+        "metrics": [
+          {
+            "name": "체중 변화율 68주(최소제곱 평균)",
+            "value": "-13.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "위약 대비 차이 -10.7%p, 95% CI -11.5 ~ -9.9",
+            "arm": "GLEMWAY 2.4 mg/2.4 mg(n=904)",
+            "population": "BMI 27 이상 2형 당뇨, HbA1c 7에서 10% (n=1,206)",
+            "trial_id": "NCT05394519",
+            "source_ids": [
+              "S29",
+              "S21"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 -3.1%(FDA 라벨), NEJM 보고는 -13.7% 대 -3.4%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "Trial 2의 이상반응은 Trial 1과 유사했다. 당뇨망막병증 경고가 라벨에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "CagriSema 대 tirzepatide 15 mg (REDEFINE 4)",
+        "trial_id": "NCT06131437",
+        "metrics": [
+          {
+            "name": "체중 변화율(효능 평가 주요 보도 수치)",
+            "value": "-23.0",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "%",
+            "arm": "CagriSema 2.4 mg/2.4 mg",
+            "population": "비만 (n=809)",
+            "trial_id": "NCT06131437",
+            "source_ids": [
+              "S74"
+            ],
+            "note": "2차 보도 수치이며 Novo 원문 공시를 열람하지 못했다. 평가 시점과 추정 방식 미확인. 비열등성 미입증으로 보도됨.",
+            "effect_measure": "other",
+            "comparator": "tirzepatide 15 mg -25.5%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "미확인",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "eloralintide 2상",
+        "trial_id": "NCT06230523",
+        "metrics": [
+          {
+            "name": "체중 변화율 48주(효능 추정 평가)",
+            "value": "-20",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -22.7 ~ -17.5",
+            "arm": "eloralintide 9 mg(n=54)",
+            "population": "비만 또는 과체중에 동반질환, 2형 당뇨 제외 (n=263)",
+            "trial_id": "NCT06230523",
+            "source_ids": [
+              "S18"
+            ],
+            "note": "논문은 6 mg -18%, 3 mg -12%, 1 mg -9%도 보고했다.",
+            "effect_measure": "other",
+            "comparator": "위약 -0.4%(95% CI -2.2 ~ 1.4)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "오심 6 mg 64%, 9 mg 33%, 6-9 mg 54%(위약 14%), 피로 9 mg 43%(위약 12%). 논문은 대체로 내약성이 양호하다고 결론했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "petrelintide 2상 (ZUPREME-1)",
+        "trial_id": "NCT06662539",
+        "metrics": [
+          {
+            "name": "체중 변화율 28주(효능 추정 평가)",
+            "value": "-9.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI -10.5 ~ -8.3",
+            "arm": "petrelintide 9.0 mg",
+            "population": "비만, 2형 당뇨 제외 (n=485 투여)",
+            "trial_id": "NCT06662539",
+            "source_ids": [
+              "S17"
+            ],
+            "note": "5.0 mg -9.8%가 최대 평균 감소이며 42주에 최대 -10.7%까지 감소했다.",
+            "effect_measure": "other",
+            "comparator": "위약 -1.7%(95% CI -2.8 ~ -0.5), 위약 대비 차이 -7.7%p(95% CI -9.4 ~ -6.1)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "오심 20% 대 위약 6%, 대부분 경증이며 구토는 드물었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "cagrilintide 2상(주 1회 단독, 위약과 liraglutide 대조)",
+        "trial_id": "NCT03856047",
+        "metrics": [
+          {
+            "name": "체중 변화율(시험 제품 추정, 최대 용량)",
+            "value": "-10.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "cagrilintide 4.5 mg",
+            "population": "과체중 또는 비만, 비당뇨",
+            "trial_id": "NCT03856047",
+            "source_ids": [
+              "S22"
+            ],
+            "note": "논문 요약에서 추정치를 확인했으나 평가 주수는 열람하지 않아 기재하지 않았다. 용량 0.3에서 4.5 mg 범위의 감소는 6.0%에서 10.8%였다.",
+            "effect_measure": "other",
+            "comparator": "위약 -3.0%, liraglutide 3.0 mg -9.0%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위장관 이상반응이 41%에서 63%(위약 32%), 오심 20%에서 47%(위약 18%)였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "semaglutide 2.4 mg 주 1회 (GLP-1 단독, 동일 시험 내 비교 팔)",
+        "trial_id": "NCT05567796",
+        "metrics": [
+          {
+            "name": "체중 변화율 68주",
+            "value": "-14.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "arm": "semaglutide 2.4 mg",
+            "population": "REDEFINE 1",
+            "trial_id": "NCT05567796",
+            "source_ids": [
+              "S29"
+            ],
+            "effect_measure": "other",
+            "comparator": "GLEMWAY -20.4%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "regimen": "pramlintide (식사 인슐린 보조, 당뇨 영역 기존 아밀린 치료)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "승인 근거 3상 효능",
+            "value": "미확인",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "population": "1형 및 2형 당뇨",
+            "note": "SYMLIN 승인 3상 논문은 열람하지 못했다.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "AMG 513",
+        "stage_stopped": "1상(추적 지속, 향후 개발 중단 2026-08)",
+        "reason": {
+          "text": "Amgen이 2026년 2분기 실적 발표에서 AMG 513 향후 개발 중단을 밝혔고 1상 추적은 지속한다. 중단 사유는 비만 약물의 높은 기준이라는 설명만 있으며, 공개 자료에서 AMG 513의 작용 기전(아밀린 작용 여부)은 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S78",
+            "S79"
+          ],
+          "note": "MariTide(maridebart cafraglutide)는 GLP-1 작용과 GIPR 억제 항체 결합체로 아밀린 작용제가 아니라 이 파일의 프로그램에서 제외했다."
+        },
+        "source_ids": [
+          "S78",
+          "S79"
+        ]
+      },
+      {
+        "program": "davalintide",
+        "stage_stopped": "2상 최고 단계(Open Targets 기준)",
+        "reason": {
+          "text": "Open Targets 26.12는 davalintide의 비만 최고 임상 단계를 2상으로 기재한다. 중단 사유와 일자는 이 파일에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S80"
+          ],
+          "note": "개발 이력(사업 주체, 중단 사유)은 미확인."
+        },
+        "source_ids": [
+          "S80"
+        ]
+      },
+      {
+        "program": "CagriSema 대 tirzepatide 15 mg 비열등성(REDEFINE 4)",
+        "stage_stopped": "3상 완료, 비열등성 미입증으로 보도",
+        "reason": {
+          "text": "2차 보도는 CagriSema -23.0% 대 tirzepatide -25.5%로 비열등성을 입증하지 못했다고 전한다. Novo 원문 공시를 열람하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S74"
+          ],
+          "note": "프로그램 중단이 아니라 헤드투헤드 목표 미충족이다."
+        },
+        "source_ids": [
+          "S74"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "비만 주사 1차 효능은 GLP-1과 GIP 계열이 선점했고 아밀린은 \"비GLP-1\" 대안이다. 아밀린 단독 승인은 아직 없고 cagrilintide, eloralintide, petrelintide, AZD6234가 3상에서 같은 구획을 겨냥한다. 후발 진입 여지는 선택성(AMY1 대 CTR), 월 1회 이하 투여, 경구, GLP-1 비반응자와 내약성 공백, 골관절염 통증과 수면무호흡 등 동반질환에 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37",
+          "S38",
+          "S50",
+          "S52"
+        ]
+      },
+      {
+        "text": "대형사가 거의 모두 진입했다. Novo(승인 CagriSema, cagrilintide, zenagamtide), Lilly(eloralintide, EloraTZP), Roche와 Zealand(petrelintide), AstraZeneca(AZD6234), Pfizer(MET-233i), AbbVie(ABBV-295). 후발 소규모 개발사의 진입은 거래(인수, 라이선스) 또는 차별 모달리티가 사실상 전제다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62",
+          "S67",
+          "S64",
+          "S77"
+        ]
+      },
+      {
+        "text": "모달리티 공백으로는 경구 아밀린 소분자와 펩타이드, 3개월 이상 장기 지속 제형이 비어 있다. 경구 zenagamtide는 보도상 3상이며 경구 아밀린 단독은 초기 단계다. 구성 선택적 약물(AMY1 선호 또는 AMY3 선호)의 임상 차별성은 아직 직접 비교가 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S71",
+          "S16"
+        ],
+        "note": "경구 아밀린 상태는 보도와 전임상 수준이라 estimate다."
+      },
+      {
+        "text": "비만 외 적응증(2형 당뇨, 무릎 골관절염, 수면무호흡, 골 보호, 1형 당뇨 보조)이 열려 있다. 승인은 pramlintide(당뇨 보조)와 칼시토닌(뼈 질환)뿐이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S31",
+          "S57",
+          "S40"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "GLEMWAY FDA 승인 2026-12-17",
+        "why_it_matters": "아밀린 수용체 작용제를 포함한 첫 비만 승인으로 아밀린 경로가 임상과 규제에서 검증되었다. 단독 아밀린 승인은 아직 없다.",
+        "expected_date": "2026-12-17",
+        "source_ids": [
+          "S28",
+          "S70"
+        ]
+      },
+      {
+        "event": "Zealand의 petrelintide 3상 개시 마일스톤 5.75억 달러 인식(2026-09)",
+        "why_it_matters": "아밀린 단독 3상 진입과 Roche 협력의 첫 대형 마일스톤이 실현되어 선택적 아밀린 가치가 시장에서 확인되었다.",
+        "expected_date": "2026-09",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      {
+        "event": "REDEFINE 3(심혈관 안전성) 완료 예정",
+        "why_it_matters": "GLEMWAY 승인 후 필수 시판 후 시험이다. 완료 2027-11 예정(FDA 서한 기재)이며 심혈관 안전성과 악성종양 평가가 계열 판단에 쓰인다.",
+        "expected_date": "2027-11",
+        "source_ids": [
+          "S28",
+          "S34"
+        ]
+      },
+      {
+        "event": "eloralintide ENLIGHTEN-1과 2 1차 평가 완료 예정",
+        "why_it_matters": "선택적 아밀린 단독의 첫 3상 결과로, 단독 아밀린 가설이 3상에서 입증되는지 결정한다.",
+        "expected_date": "2028-03",
+        "source_ids": [
+          "S38",
+          "S39"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "KeyBioscience AG",
+        "country": "스위스(미확인)",
+        "stage": "KBP-336(DACRA) 2상 모집 중(비만 동반 무릎 골관절염)",
+        "listing": "미확인",
+        "source_ids": [
+          "S57"
+        ]
+      },
+      {
+        "company": "BrightGene Bio-Medical Technology",
+        "country": "중국(미확인)",
+        "stage": "BGM1812(DACRA) 2상 모집 중",
+        "listing": "미확인",
+        "source_ids": [
+          "S58"
+        ]
+      },
+      {
+        "company": "Gubra A/S",
+        "country": "덴마크(미확인)",
+        "stage": "GUB014295(ABBV-295)를 AbbVie에 라이선스 제공(2025). 마일스톤 최대 18.75억 달러 보유",
+        "listing": "상장",
+        "source_ids": [
+          "S64",
+          "S66"
+        ]
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-03-12",
+        "licensor": "Zealand Pharma",
+        "licensee": "Roche",
+        "asset": "petrelintide(장시간 작용 아밀린 유사체)와 enicepatide(CT-388)와의 고정용량 병용 공동 개발권. 공동 개발과 공동 상업화, 협력 지역에서 공동 비용과 순이익 50 대 50",
+        "upfront": "선급 약 14억 달러 (DKK 9,246백만, 2025-06 수령). 이후 첫 기념일 지급 1.25억 달러(2026-06 회계 인식)",
+        "milestones": "개발 마일스톤 최대 12.25억 달러, 순매출 마일스톤 최대 24억 달러. 개발 마일스톤 중 3상 개시 마일스톤 5.75억 달러가 2026-09 3상 개시로 인식됨(2026-Q4 청구 예정). 미국과 유럽 외 지역에서 순매출 두 자릿수에서 십 퍼센트대 후반의 단계별 로열티",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S62",
+          "S63"
+        ],
+        "note": "원문 열람 출처는 Zealand Pharma의 2026-11-12 Q3 중간 재무보고서(회사 공시)이며 Roche 보도자료 원문은 열람하지 못했다. 헤드라인 합계 약 53억 달러는 2차 보도 제목에서 본 값이고 Zealand 공시에서 합계 필드는 확인하지 못했다(합산 14.0+12.25+24.0=50.25억 달러에 기념일 지급 등 별도 항목이 더해진 것으로 추정되나 미확인). 후보 파일에는 이 거래가 없어 직접 조사했다. 패키지에 CT-388 병용 권리가 포함되어 총액은 petrelintide 단독 가치가 아니다. 효력 발생 2025-05-09.",
+        "deal_type": "collaboration",
+        "date_precision": "day"
+      },
+      {
+        "date": "2025-03-03",
+        "licensor": "Gubra",
+        "licensee": "AbbVie",
+        "asset": "GUB014295(ABBV-295), 장시간 작용 아밀린 유사체. 전 세계 독점 개발과 상업화",
+        "upfront": "선급 3.5억 달러",
+        "milestones": "개발, 상업, 매출 마일스톤 최대 18.75억 달러(AbbVie 10-K는 약 19억 달러로 기재). 순매출 단계별 로열티(율 미공개)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S64",
+          "S65",
+          "S66"
+        ],
+        "note": "AbbVie 보도자료(2025-03-03) 원문 열람. 10-K에서는 2025-04 계약 체결로 기재해 계약일과 종결일의 차이로 추정된다. 합계 필드는 보도자료에 없고 선급과 마일스톤 최대치를 더한 22.25억 달러는 계산값이다.",
+        "deal_type": "license",
+        "date_precision": "day"
+      },
+      {
+        "date": "2025-11-13",
+        "licensor": "Metsera 주주(피인수 회사)",
+        "licensee": "Pfizer",
+        "asset": "Metsera 전 포트폴리오 인수. 아밀린 MET-233i(월 1회 아밀린 유사체)와 GLP-1 MET-097i(berobenatide), 경구 GLP-1 등 포함",
+        "upfront": "주당 현금 65.60달러(기업가치 약 70억 달러)",
+        "milestones": "CVR 주당 최대 20.65달러(최대 약 23억 달러): 3상 개시 시(MET-097i와 MET-233i 병용) 4.60달러, MET-097i 월 1회 단독 FDA 승인 시 6.40달러, 병용 FDA 승인 시 9.65달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S67",
+          "S68"
+        ],
+        "note": "패키지 거래(여러 자산)라 총액은 MET-233i(CALCR) 가치가 아니다. 후보 파일의 \"최대 약 100억 달러\"는 2차 출처 수치이며 원문(Pfizer 10-Q, 종결 보도자료)은 기업가치 약 70억 달러와 CVR 최대 약 23억 달러(합 약 93억 달러)이고 취득 대가의 공정가치는 80억 달러(CVR 공정가치 6.32억 달러 포함)다. 2025-09 최초 제안은 기업가치 약 49억 달러였고 Novo의 경쟁 입찰로 상향되었다(2차). Pfizer 10-Q는 CVR 문장에서 \"GLP-1 receptor antagonist\"로 기재하나 문맥상 작용제의 오기로 보인다. Zihipp 전 주주에게는 MET-097i와 MET-233i 순매출 한 자릿수 초반 로열티와 마일스톤이 있다.",
+        "deal_type": "acquisition",
+        "date_precision": "day"
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과(2027-01-22 초기화)로 특허 조회를 수행하지 못했고 patents는 비웠다. Firecrawl 특허 조회와 Orange Book 조회도 하지 않았다. cagrilintide, eloralintide, petrelintide의 물질 특허 만료일은 미확인이다. 후속 조사 필요."
+    },
+    "thesis_breakers": [
+      {
+        "text": "단독 아밀린 3상(RENEW, ENLIGHTEN, ZUPREME)이 위약 대비 의미 있는 체중 감소를 보이지 못하거나 내약성이 2상보다 나빠지면 단독 아밀린 진입 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S50",
+          "S37"
+        ]
+      },
+      {
+        "text": "CagriSema가 tirzepatide 대비 열등한 것으로 확정되고(REDEFINE 4 원문 확인 필요) 시판 후 처방이 제한되면 아밀린 병용의 상업 가치가 낮아진다. 승인 라벨은 이미 GLP-1 성분의 boxed warning을 그대로 가진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S74",
+          "S29"
+        ]
+      },
+      {
+        "text": "REDEFINE 3에서 심혈관 또는 악성종양 안전성 신호가 나오면 칼시토닌 수용체 활성 계열 전반의 평가가 바뀔 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28",
+          "S33"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "GLEMWAY 미국 출시(회사 발표 2027년 1월 초)",
+        "expected_date": "2027-01",
+        "certainty": "estimate",
+        "source_ids": [
+          "S70"
+        ]
+      },
+      {
+        "event": "eloralintide와 tirzepatide 공제형(EloraTZP) 3상 개시(회사 계획 2026년 말)",
+        "expected_date": "2026-12",
+        "certainty": "estimate",
+        "source_ids": [
+          "S75",
+          "S44"
+        ]
+      },
+      {
+        "event": "Pfizer MET-233i와 berobenatide 병용 초기 자료 보고(회사가 2026년 중 예고, 미확인)",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S69"
+        ]
+      },
+      {
+        "event": "REDEFINE 3 심혈관 안전성 시험 완료(FDA 서한 기재)",
+        "expected_date": "2027-11",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28",
+          "S34"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "아밀린 수용체 복합체(AMY1, AMY2, AMY3)와 CTR 중 어느 쪽 활성이 체중 감소, 내약성, 골과 악성종양 안전성에 기여하는지 약물별 선택성 자료(EC50, 복합체별 활성)를 어디까지 공개했는가.",
+      "단독 아밀린 약물(cagrilintide, eloralintide, petrelintide, AZD6234)의 3상 설계에서 체중 감소 목표와 위장관 이상반응 중단율을 어떻게 설정했으며 CagriSema, tirzepatide와의 직접 비교 계획이 있는가.",
+      "REDEFINE 4 결과(CagriSema 대 tirzepatide 15 mg)의 원문 수치와 비열등성 판정 방식, 시판 후 REDEFINE 3 필수 시험의 일정은 무엇인가.",
+      "경구 또는 월 1회 이하 아밀린 제형(MET-233i, zenagamtide 경구)의 임상 자료와 항약물 항체(cagrilintide 36.1%) 영향은 무엇인가.",
+      "제지방량과 골 보존 주장(Novo ObesityWeek 자료)의 독립 검증 자료가 있는가. 칼시토닌 수용체 활성의 장기 골과 악성종양 안전성은 어떻게 평가되는가.",
+      "Zealand와 Roche, AbbVie와 Gubra, Pfizer와 Metsera 거래 이외에 비소유 아밀린 자산(DACRA, 경구 아밀린)의 라이선스 가능 자산은 무엇이며 특허 만료일은 언제인가.",
+      "비만 외 적응증(무릎 골관절염 통증, 수면무호흡, 1형 당뇨 보조)에서 아밀린 계열이 GLP-1 계열과 차별화되는 임상 평가변수는 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "아밀린 수용체는 CALCR 단일 유전자 표적인가, 복합체인가?",
+        "answer_logic": {
+          "text": "복합체다. CALCR는 RAMP1, 2, 3과 이종이량체를 이룰 때 AMY1, AMY2, AMY3가 되고 단독이면 칼시토닌 수용체다. 약물은 이중(cagrilintide), 선택적(eloralintide는 AMY1 선호), 단분자 다중 작용제로 갈리며 이 파일은 CALCR를 공통 서브유닛 기준 키로 쓰되 복합체 구분을 본문에 기록했다. 기준 키 선택은 제안이며 사용자 확정이 필요하다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S16",
+            "S15"
+          ]
+        },
+        "source_ids": [
+          "S2",
+          "S16"
+        ]
+      },
+      {
+        "question": "승인된 GLEMWAY가 아밀린 표적 가치를 입증했는가?",
+        "answer_logic": {
+          "text": "부분적으로 입증했다. REDEFINE 1에서 병용 -20.4%가 semaglutide 단독 -14.9%와 cagrilintide 단독 -11.3%를 능가해 아밀린 기여가 지지되나, 아밀린 단독 승인과 3상은 아직 없고 tirzepatide 대비 우위는 입증되지 않았다(2차 보도).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S29",
+            "S20",
+            "S74"
+          ]
+        },
+        "source_ids": [
+          "S29",
+          "S20"
+        ]
+      },
+      {
+        "question": "소규모 개발사가 아밀린에 진입할 여지는?",
+        "answer_logic": {
+          "text": "대형사 선점이 강하다(Novo, Lilly, Roche, AstraZeneca, Pfizer, AbbVie). 여지는 경구, 장기 지속, 선택성 차별, 비만 외 적응증, 그리고 대형사 대상 라이선스 거래다. 거래 선례로 Zealand와 Roche(선급 약 14억 달러), Gubra와 AbbVie(선급 3.5억 달러)가 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S62",
+            "S64",
+            "S67"
+          ]
+        },
+        "source_ids": [
+          "S62",
+          "S64"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "릴리스 26.12. 연관 점수는 임상 성공확률이 아니다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "UniProt (P30988, O60894, O60895, O60896, P10997)",
+        "type": "단백질 서열과 복합체 주석",
+        "vendor_or_source": "UniProt",
+        "note": "CALCR와 RAMP1-3 복합체 구성 기재.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "name": "Reactome Calcitonin-like ligand receptors (R-HSA-419812)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "AMY1-3와 pramlintide, IAPP, erenumab 결합 사건 수록.",
+        "source_ids": [
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "name": "SIGNOR",
+        "type": "신호 관계 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "CALCR와 RAMP 복합체, G 단백질 결합 18건.",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "name": "Drugs@FDA와 openFDA",
+        "type": "규제 승인 데이터베이스",
+        "vendor_or_source": "FDA",
+        "note": "NDA 220573, 021332, 017808 조회.",
+        "source_ids": [
+          "S28",
+          "S30"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "40544433",
+        "title": "Coadministered Cagrilintide and Semaglutide in Adults with Overweight or Obesity",
+        "why": "REDEFINE 1. 68주 체중 -20.4% 대 위약 -3.0%(NEJM 추정치).",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "40544432",
+        "title": "Cagrilintide-Semaglutide in Adults with Overweight or Obesity and Type 2 Diabetes",
+        "why": "REDEFINE 2. 2형 당뇨 동반 비만 68주 -13.7% 대 -3.4%(NEJM 추정치).",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "pmid": "41207310",
+        "title": "Eloralintide, a selective amylin receptor agonist for the treatment of obesity: a 48-week phase 2, multicentre, double-blind, randomised, placebo-controlled trial",
+        "why": "선택적 아밀린 단독 2상. 48주 최대 약 -20%.",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "42810355",
+        "title": "Petrelintide, a human amylin analogue for the treatment of obesity (ZUPREME 1): a randomised, double-blind, placebo-controlled, phase 2 trial",
+        "why": "petrelintide 2상. 28주 최대 -9.8%.",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "40550229",
+        "title": "Safety, tolerability, pharmacokinetics, and pharmacodynamics of the first-in-class GLP-1 and amylin receptor agonist, amycretin: a first-in-human, phase 1, double-blind, randomised, placebo-controlled trial",
+        "why": "단분자 GLP-1과 아밀린 작용제 첫 사람 투여 1상.",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "35324283",
+        "title": "A structural basis for amylin receptor phenotype",
+        "why": "AMY 수용체 복합체 구조와 리간드 선택성(Science).",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "40609154",
+        "title": "Cagrilintide lowers bodyweight through brain amylin receptors 1 and 3",
+        "why": "RAMP1, RAMP3 결손 마우스에서 cagrilintide 효능 의존성.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "41109426",
+        "title": "Eloralintide (LY3841136), a novel amylin receptor agonist for the treatment of obesity: From discovery to clinical proof of concept",
+        "why": "AMY1 선택성 12배, 종간 선택성 차이.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "40847076",
+        "title": "Structural and mechanistic insights into dual activation of cagrilintide in amylin and calcitonin receptors",
+        "why": "cagrilintide의 비선택적 이중 활성화 구조.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "14970190",
+        "title": "Amylin inhibits bone resorption while the calcitonin receptor controls bone formation in vivo",
+        "why": "Calcr 이형접합 마우스 고골량과 아밀린 결손 저골량.",
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "CALCR은 변이나 증폭 구분이 아니라 RAMP 결합에 따른 수용체 복합체 구성(CTR, AMY1, AMY2, AMY3)으로 약리가 갈리는 표적이라 변이 단위 variants로 나눌 수 없다. 이 파일은 V1 하나만 두고 복합체 구성과 약물별 선택성은 target.isoforms와 target_understanding, 약물의 note에 기록했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "note": "스키마 충돌 항목은 노트 4절에 기록했다."
+      },
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "modalities": [
+        "펩타이드 작용제(아밀린 유사체)",
+        "이중 아밀린 및 칼시토닌 수용체 작용제(DACRA)",
+        "단분자 GLP-1과 아밀린 다중 작용제",
+        "경구 펩타이드"
+      ]
+    }
+  ]
+}
