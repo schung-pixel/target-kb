@@ -1,0 +1,3960 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "CD276",
+    "hgnc_id": "HGNC:19137",
+    "approved_name": "CD276 molecule",
+    "aliases": [
+      "B7-H3",
+      "B7H3",
+      "B7RP-2",
+      "4Ig-B7-H3",
+      "B7 homolog 3"
+    ],
+    "isoform_focus": "해당 없음",
+    "ensembl_gene_id": "ENSG00000103855",
+    "uniprot": [
+      "Q5ZPR3"
+    ],
+    "locus": "15번 염색체(Open Targets 26.12 좌표 73,683,966-73,714,519, 양성 가닥, 참조 어셈블리와 밴드 표기는 미확인)",
+    "protein_family": "B7 계열 면역글로불린 슈퍼패밀리의 단일 통과 제1형 막단백질. 수용체가 확정되지 않았고 T세포 공동자극과 공동억제 기능이 모두 보고되어 있다(Open Targets 26.12, UniProt 기능 서술)."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 대표 범위는 공통 지침 추가 규칙(가장 낮은 등급, 경쟁은 더 치열한 범위)을 따랐다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": "해당 없음(B7-H3 표적 약물의 FDA 승인 라벨 없음, openFDA Drugs@FDA 조회 2026-12-24)",
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "조회일 2026-12-24. UniProt Q5ZPR3 경로 조회는 404(경로 없음)",
+      "signor": "조회일 2026-12-24. Q5ZPR3 조회 결과 없음",
+      "wikipathways": "조회일 2026-12-24. 검색 엔드포인트가 응답하지 않아 CD276 경로를 확인하지 못함(미확인)"
+    },
+    "note": "Amass PatentCore는 사용 한도 소진으로 접근하지 못했고 Bigdata.com과 Firecrawl도 작성 중 한도 소진 또는 차단되었다. 회사 사이트와 일부 매체는 프록시 차단으로 열지 못해 Bigdata.com에 수록된 보도자료와 SEC 공시 사본으로 대체했다."
+  },
+  "summary": {
+    "one_line_judgment": {
+      "text": "CD276(B7-H3)은 ADC 모달리티에서 소세포폐암 2차 무작위 3상 2건(risvutatug rezetecan, tambotatug pelitecan)이 모두 중국 환자에서 topotecan 대비 전체생존 위험비 0.46으로 양성이어서 신규 고형암 표적 중 검증이 가장 빠르지만, 승인 약물은 아직 없고 ifinatamab deruxtecan은 2026-09-25 FDA 가속승인 신청을 자진 철회했으며 B7-H3 ADC 4종 이상이 3상에 있어, 신규 진입 여지는 서구 환자 재현, 전립선암과 골육종 등 비폐암 적응증, 비ADC 모달리티, 표적과 페이로드 기여의 분리로 좁혀져 있다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "note": "제안, 사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다."
+    },
+    "key_risks": [
+      {
+        "text": "FDA는 ifinatamab deruxtecan 2차 소세포폐암 가속승인 신청(2026-04-13 우선심사 지정, PDUFA 2026-10-10)에 대해 2상 IDeate-Lung01을 포함한 자료가 가속승인 요건을 충족하지 못한다고 협의했고 회사는 2026-09-25 자진 철회했다. 단일군 반응률 중심의 B7-H3 ADC 승인 경로가 서구 규제에서 보장되지 않는다는 선례다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S3",
+          "S6"
+        ],
+        "note": "회사 발표는 FDA 협의 결과를 요약한 것이며 FDA 회신 문서 자체는 확인하지 못했다. 철회 사유의 세부는 미확인."
+      },
+      {
+        "text": "B7-H3 ADC의 토포이소머라제 I 페이로드 계열 독성인 간질성 폐질환(ILD)이 흔하다. ARTEMIS-008에서 ILD 12%(3등급 4%, 4-5등급 없음), IDeate-Lung01에서 판정위원회 기준 치료 관련 ILD 12.4%(3등급 이상 4.4%)이며 IDeate-PanTumor01에서 치료 관련 ILD 사망 1건이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "text": "3상 양성 2건(ARTEMIS-008, TAISHAN-302)은 모두 중국 환자를 대상으로 한 개방표지 시험이며 서구 환자 재현은 아직 없다. 서구 3상(IDeate-Lung02, EMBOLD SCLC-301)은 진행 중이다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S8",
+          "S9"
+        ]
+      },
+      {
+        "text": "표적 기여가 분리되지 않았다. 같은 표적을 겨냥한 DNA 알킬화 페이로드 ADC(vobramitamab duocarmazine)는 3.0 mg/kg에서 확정 반응률 7.2%에 그쳤고 Fc 강화 항체 enoblituzumab은 소아에서 객관적 반응이 없었다. 3상 성공이 B7-H3 표적 때문인지 토포이소머라제 I 페이로드와 링커 설계 때문인지는 대조 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S1"
+        ],
+        "note": "추정 근거: 같은 표적에서 모달리티와 페이로드에 따라 반응률이 크게 갈린다는 서로 다른 시험의 비교이며 직접 비교가 아니다."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "중국 NMPA의 risvutatug rezetecan(HS-20093) 재발 소세포폐암과 골육종 BLA 심사 결과",
+        "expected_date": "미확인(2027년 중 가능성은 중국 매체 추정이며 확인하지 못함)",
+        "basis": "Hansoh 보도자료는 두 적응증 BLA가 NMPA 우선심사 절차에 포함되어 접수되었다고 밝혔다. 승인 시점은 공개 자료에서 확인하지 못했다.",
+        "source_ids": [
+          "S12"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "IDeate-Lung02(NCT06203210) 3상 결과와 ifinatamab deruxtecan 재신청 여부",
+        "expected_date": "1차 평가 완료 예정 2028-01-30(ClinicalTrials.gov 등록 정보, 추정)",
+        "basis": "회사는 등록이 거의 끝났고 이 3상 결과로 향후 신청 가능성을 평가한다고 밝혔다. 재신청 시점은 약속하지 않았다.",
+        "source_ids": [
+          "S8",
+          "S3"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "EMBOLD SCLC-301(NCT07099898) 서구 포함 3상 전체생존 결과",
+        "expected_date": "1차 평가 완료 예정 2027-11-05(ClinicalTrials.gov 등록 정보, 추정)",
+        "basis": "중국 외 환자에서 ris-rez의 전체생존 재현 여부를 가르는 시험이다.",
+        "source_ids": [
+          "S9"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "mCRPC 3상 3건(IDeate-Prostate01, BNT324 3상, ris-rez 3상) 진행",
+        "expected_date": "IDeate-Prostate01 1차 평가 완료 예정 2028-06-26, BNT324 3상 2031-02, ris-rez 3상 2029-12-05(등록 정보, 추정)",
+        "basis": "전립선암 적응증의 첫 무작위 근거는 2028년 이후로 예상된다.",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S15"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "소세포폐암 2차에서 B7-H3 ADC 2종이 서로 독립된 무작위 3상에서 1차 평가변수(전체생존)를 충족했다. risvutatug rezetecan은 중앙값 18.5개월 대 10.3개월(위험비 0.46, 95% CI 0.35-0.62), tambotatug pelitecan은 13.3개월 대 9.4개월(위험비 0.46, 95% CI 0.35-0.62)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "text": "골육종에서는 ARTEMIS-011 3상이 무진행생존 중앙값 5.5개월 대 1.4개월(위험비 0.33)로 1차 평가변수를 충족했으나 단일 시험, 중국 환자, 전체생존 미성숙이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "text": "전립선암(mCRPC)은 무작위 근거가 없다. 무작위 2상 TAMARACK은 중단되었고 3상은 진행 중이며, 비ADC 모달리티(CAR-T, T세포 인게이저, 항체)는 단일군 1상 또는 종료 상태다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S10",
+              "S13"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "규제 승인이 없다. FDA는 가속승인 신청이 철회되었고 중국 NMPA 신청은 심사 중이다. 3상 양성 2건이 같은 지역, 같은 대조군(topotecan), 개방표지다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S12",
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "text": "ADC 효과가 표적 때문인지 페이로드 때문인지 분리되지 않았다. 같은 표적의 duocarmycin ADC와 Fc 항체는 활성이 낮았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S10",
+              "S11"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "범위별로 갈린다. 가장 앞선 범위(소세포폐암 ADC)는 상 후보(2개 무작위 3상, 단 승인 없음, 중국 한정)이며 이 등급은 note에만 적고 대표로 쓰지 않았다. 공통 지침 추가 규칙에 따라 범위 중 가장 낮은 등급을 대표로 두었다(전립선암 ADC, CAR-T, T세포 인게이저, 항체가 같은 하). 규칙 7에 따라 ADC는 표적 기여 분리가 안 되어 낮은 쪽을 택했다. 사용자 확정 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "ADC, 소세포폐암 2차(토포이소머라제 I 페이로드)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "독립된 무작위 3상 2건(ARTEMIS-008, TAISHAN-302)이 topotecan 대비 전체생존을 개선했다. 두 시험은 서로 다른 ADC이며 모두 중국 환자다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "승인은 없고 서구 환자 재현은 미확인이다. 효과가 표적 때문인지 페이로드 때문인지 분리되지 않아 대표로 쓰지 않았다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "골육종(ADC, risvutatug rezetecan)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "무작위 3상 ARTEMIS-011이 BICR 기준 무진행생존을 개선했다(5.5개월 대 1.4개월, 위험비 0.33, 95% CI 0.20-0.55). 재현과 승인은 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "전립선암(mCRPC, ADC)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "B7-H3 ADC의 mCRPC 무작위 자료가 없다. vobramitamab duocarmazine 무작위 2상 TAMARACK(NCT05551117)은 안전성과 효능 평가 후 중단되었다. mCRPC 3상 3건이 진행 중이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S10",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "가장 낮은 하 범위 중 사업 관련성이 큰 범위를 대표로 지정했다(CAR-T, T세포 인게이저, 항체도 같은 하)."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T(국소 투여, 중추신경계 종양)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "소아 DIPG 1상(n=21)에서 생존 중앙값은 첫 주입부터 10.7개월이며 대조군이 없다. 성인 재발 교모세포종 1상(n=15)은 전체생존 중앙값 19.1개월이며 대조군이 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "T세포 인게이저와 공동자극 이중특이(MGD009, XmAb808)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "MGD009(B7-H3 x CD3) 1상은 사업 결정으로 종료되었고, XmAb808(B7-H3 x CD28)은 pembrolizumab 병용 시험이 종료되어 CLDN6 x CD3와의 병용 1상으로 전환되었다. 효능 자료는 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S19",
+                  "S20",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Fc 강화 항체(enoblituzumab)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "소아 1상에서 객관적 반응이 없었고(n=25), 국소 전립선암 수술 전 단일군 2상에서 수술 1년 후 PSA 검출 불가 비율 66%(95% CI 47-81)이다. 대조군이 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "ADC, 소세포폐암 2차(토포이소머라제 I 페이로드)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "전립선암(mCRPC, ADC)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인된 B7-H3 표적 약물은 없다(FDA 승인 없음, 중국 BLA 2건은 심사 중). 따라서 상 기준(승인 1개 이상)은 충족하지 못한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23",
+              "S12",
+              "S3"
+            ]
+          },
+          {
+            "text": "3상 진행 또는 완료 B7-H3 ADC 프로그램이 5개 이상이다: ifinatamab deruxtecan(IDeate-Lung02, Prostate01, Esophageal01), risvutatug rezetecan(ARTEMIS-008 완료, EMBOLD SCLC-301, mCRPC 3상 등), tambotatug pelitecan(TAISHAN-302 완료 등), BNT324(mCRPC 3상), MHB088C(소세포폐암 3상).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S13",
+              "S24",
+              "S25",
+              "S9",
+              "S15",
+              "S26",
+              "S27",
+              "S14",
+              "S28"
+            ]
+          },
+          {
+            "text": "대형 제약사 보유: Merck(Daiichi Sankyo 공동), GSK(Hansoh), Roche(MediLink), BioNTech(DualityBio).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29",
+              "S30",
+              "S31",
+              "S32"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "상 기준의 승인 조건이 충족되지 않아 중으로 두었다. NMPA가 risvutatug rezetecan을 승인하면 승인 1개와 3상 2개 이상이 되어 상 기준을 충족한다. 판단이 갈리면 낮은 쪽을 택하는 규칙에 따랐다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 치열한 범위(소세포폐암 ADC)를 대표로 두었다. 전립선암 ADC도 중(3상 3건), 골육종은 중(3상 1건 완료), CAR-T와 T세포 인게이저는 하다. 집계 기준일 2026-12-24, 연구자 주도 임상은 집계에서 제외했다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "소세포폐암(ADC)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "3상 ADC 프로그램 5개 이상이며 승인은 없다. 3상 양성 2건이 이미 나왔다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S2",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "신규 진입자에게 가장 불리한 범위다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "전립선암(mCRPC, ADC)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "3상 3건이 진행 중이다: IDeate-Prostate01(n=1,440), BNT324 대 docetaxel(n=736), risvutatug rezetecan 대 enzalutamide 또는 abiraterone(n=684).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S13",
+                  "S14",
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "골육종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "3상 1건(ARTEMIS-011)이 완료되어 양성이고, 중국 BLA가 접수되었다. 다른 모달리티로 B7-H3 CAR-T 2상(NCT07428993)이 진행 중이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S33",
+                  "S12",
+                  "S34"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "최고 단계는 2상(소아 DIPG BCB-276, 골육종 St. Jude)이며 나머지는 1상이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S35",
+                  "S34",
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "T세포 인게이저와 공동자극 이중특이",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "MGD009는 1상 종료, XmAb808은 1상이다. 2상 이상은 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S19",
+                  "S37"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "토포이소머라제 I 페이로드 ADC(risvutatug rezetecan)의 3상 안전성: 3등급 이상 치료 관련 이상반응 61% 대 topotecan 78%, 치료 중단 9%, ILD 12%(3등급 4%, 4-5등급 없음). 승인 후보 중 가장 앞선 모달리티이며 예측 가능한 독성으로 관리된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "text": "ifinatamab deruxtecan 2상: 3등급 이상 치료 관련 이상반응 36.5%, 치료 중단 9.5%, 치료 관련 사망 4.4%, ILD 12.4%(3등급 이상 4.4%). IDeate-PanTumor01에서 치료 관련 ILD 사망 1건.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ]
+          },
+          {
+            "text": "같은 표적 DNA 알킬화 ADC vobramitamab duocarmazine은 3등급 이상 치료 관련 이상반응 65.3%(3.0 mg/kg), 흉수와 피로로 투여 기간이 제한되었고 개발이 중단되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S16"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "정상조직 B7-H3 발현이 제한적이라는 서술이 있고 확정된 중증 on-target 독성은 보고되지 않았다. ADC 독성의 상당 부분은 페이로드 계열 독성(골수 억제, ILD)으로 해석되나 표적 기여는 분리되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S38",
+              "S39",
+              "S40"
+            ],
+            "note": "정상조직 발현의 정량 자료는 이번 작성에서 확보하지 못했다(Seaman 2017은 종양 혈관 발현을 보고)."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "범위 중 가장 낮은 등급을 대표로 두었다. 가장 앞선 범위(토포이소머라제 I ADC, 소세포폐암)는 중 후보이며 이 등급은 note에만 적었다. duocarmycin ADC 범위가 하다(독성으로 투여 제한, 개발 중단). 독성의 페이로드 기여와 on-target 기여가 분리되지 않아 상위 모델 검토 필요. 안전성은 상이 좋은 쪽이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "ADC, 토포이소머라제 I 페이로드(ifinatamab deruxtecan, risvutatug rezetecan, tambotatug pelitecan)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "3등급 이상 치료 관련 이상반응 36-61%, 치료 중단 9-9.5%(10% 미만), ILD 약 12%이나 4-5등급 ILD는 ARTEMIS-008에서 없었다. 전처치와 용량 조절로 관리된다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "tambotatug pelitecan 3상 초록은 3등급 이상 이상반응 55.4% 대 77.9%만 제시하고 ILD는 제시하지 않는다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ADC, DNA 알킬화 페이로드(vobramitamab duocarmazine)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "3등급 이상 치료 관련 이상반응 65.0%(전체 n=143), 흉수와 피로가 투여 기간을 제한했다. 이후 mCRPC 무작위 2상이 안전성과 효능 평가 뒤 중단되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S10",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "흉수의 원인(페이로드, 표적)은 분리되지 않았다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T(국소 투여, 중추신경계)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "성인 재발 교모세포종 1상에서 용량 제한 독성과 최대내약용량이 없었고 CRS는 저등급 86.7%였다. 3등급 중대 이상반응 3건(두개내압 상승, 간질, 의식 저하)이 있었다. 소아 DIPG 1상은 용량 제한 독성 1건(종양 내 출혈).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S18",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "국소 투여 자료이며 전신 투여 B7-H3 CAR-T의 정상조직 독성은 확인하지 못했다."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "소세포폐암 2차에서는 ris-rez가 전체생존 18.5개월(위험비 0.46)로 효능 공백을 이미 상당히 메웠고 tam-peli, I-DXd, MHB088C, BNT324가 뒤따른다. 남은 공백은 ILD 관리, 서구 환자 재현, 1차 병용과 국소 병기다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S27",
+              "S41"
+            ]
+          },
+          {
+            "text": "1차 치료와 병용 3상이 이미 시작되었다(YL201 + serplulimab, NCT07739758). 국소 병기 3상(ARTEMIS-009)도 등록 정보에 있다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27",
+              "S41"
+            ]
+          },
+          {
+            "text": "남은 여지는 승인이 없는 비폐암 적응증(골육종 외 육종, 신경내분비 전립선암, 소아 고형암, 중추신경계 종양)과 비ADC 모달리티이나, 비ADC 모달리티는 효능 근거가 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S42",
+              "S17",
+              "S18"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "전립선암 ADC는 3상 3건이 이미 진행되어 선점되었다. 식도 편평세포암, 비인두암, 췌장암도 YL201 3상이 진행 중이다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S14",
+              "S15",
+              "S43",
+              "S24"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "범위 중 가장 낮은 등급을 대표로 두었다(소세포폐암 ADC가 하). 규칙 4에 따라 판단이 갈리는 범위는 낮은 쪽을 택했다. 비ADC 모달리티와 골육종 단일 ADC 범위는 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "소세포폐암 2차 이후(ADC)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선도 약물이 효능을 상당히 충족하고 후발 ADC 4종 이상이 3상에 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S2",
+                  "S28",
+                  "S8"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "전립선암(mCRPC, ADC)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(docetaxel 이후 선택지)은 명확하나 3상 3건이 이미 진행 중이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S13",
+                  "S14",
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "골육종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "재발 골육종의 gemcitabine plus docetaxel 대조군 무진행생존이 1.4개월로 미충족이 크고 ADC 선도 1종이 3상을 완료했다. 비ADC(CAR-T 2상)가 후행 중이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S34"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T, T세포 인게이저, 방사성의약품 등 비ADC",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "종료된 시험이 많아(MGD009, omburtamab 등) 근거는 약하나 경쟁 프로그램도 1상 위주로 비어 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S19",
+                  "S44",
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "B7-H3 발현 선별 없이 치료(비선택 환자군)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "소세포폐암 ADC 3상(ARTEMIS-008, IDeate-Lung02 설계)의 공개 초록은 B7-H3 발현 검사 요건을 언급하지 않는다. 환자는 병기와 이전 치료로 선택된다. 초록에 언급이 없을 뿐 시험 프로토콜의 발현 요건 유무는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S38",
+          "S2"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "전립선암 B7-H3 막 염색 양성 비율(면역조직화학)",
+          "value": "47.0",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "전립선암 17,000건 이상(약한 12.3%, 중등도 21.1%, 강함 13.5%)",
+          "source_ids": [
+            "S45"
+          ],
+          "note": "정상 전립선 샘플은 대부분 음성으로 보고되었다. 단일 연구이며 판독 기준은 해당 연구의 것이다.",
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "소세포폐암 B7-H3 중등도 이상 발현 비율(면역조직화학)",
+          "value": "64.49",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "소세포폐암 107명(69명)",
+          "source_ids": [
+            "S46"
+          ],
+          "note": "단일 기관 후향 연구이며 중등도 이상 기준은 해당 연구의 것이다. 시험 간 직접 비교 불가.",
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V1"
+          ],
+          "numerator": "69",
+          "denominator": "107"
+        },
+        {
+          "name": "골육종 B7-H3 발현 비율(면역조직화학)",
+          "value": "91.8",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "원발 골육종 61건(56건)",
+          "source_ids": [
+            "S47"
+          ],
+          "note": "단일 연구, 판독 기준은 해당 연구의 것이다.",
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V1"
+          ],
+          "numerator": "56",
+          "denominator": "61"
+        }
+      ],
+      "biomarker": "B7-H3 발현 검사 요건 없음(승인 목적 3상 대부분). 동반진단 승인은 없다.",
+      "modalities": [
+        "ADC",
+        "T세포 인게이저",
+        "CAR-T",
+        "Fc 강화 항체"
+      ],
+      "source_ids": [
+        "S1",
+        "S38",
+        "S2",
+        "S45",
+        "S46",
+        "S47"
+      ],
+      "note": "발현 선별 없이 쓰는 시험이 대부분이어서 대표 변이로 둔다. 발현 수준과 반응의 관계는 이번 작성에서 확인하지 못했다."
+    },
+    {
+      "id": "V2",
+      "name": "B7-H3 양성 선별 요건이 있는 시험",
+      "category": "발현 수준 구간",
+      "description": {
+        "text": "성인 재발 교모세포종 CAR-T 1상(TX103)은 B7-H3 양성(30% 이상)을 요건으로 했고, 소아 enoblituzumab 1상은 사전 정한 발현 기준 이상 종양을 등록했다(검사 101명 중 평가 가능 종양의 96%가 IHC 양성).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S11"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "소아 고형암 B7-H3 IHC 양성 비율",
+          "value": "96",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "평가 가능 종양(검체 101명 선별)",
+          "source_ids": [
+            "S11"
+          ],
+          "note": "양성 컷오프는 초록에 수치가 없다.",
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker": "CAR-T 1상: 종양 세포 30% 이상 양성. enoblituzumab 소아 1상: 사전 정한 기준 이상(수치 미확인).",
+      "modalities": [
+        "CAR-T",
+        "Fc 강화 항체"
+      ],
+      "source_ids": [
+        "S18",
+        "S11"
+      ],
+      "note": "컷오프가 시험마다 달라 같은 모집단이 아니다. B7-H3 ADC 3상에서 발현 선별은 확인하지 못했다."
+    }
+  ],
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "CD276(B7-H3)은 B7 계열의 단일 통과 제1형 막단백질이다(UniProt Q5ZPR3). Open Targets에는 막과 소포 위치로 주석되어 있다. 기능은 T세포 매개 면역 반응 조절, NK 세포 매개 용해 억제, 신경모세포종 표지로 서술되며 아형 1과 2가 CD4 T세포 반응 조절에서 중복되는 것으로 보고된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "text": "Open Targets 26.12 tractability에서 항체 모달리티는 Advanced Clinical이고 승인 약물과 소분자 결합체는 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S48"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "B7-H3 결손 마우스는 TH1 반응 우세 조건에서 더 심한 기도 염증과 더 일찍 발생한 실험적 자가면역 뇌척수염을 보였다. 이는 마우스에서 음성 조절자 역할을 시사한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S49"
+        ]
+      },
+      {
+        "text": "인간과 마우스의 기능 서술이 다르다. 인간 B7-H3는 강한 활성 신호 조건에서 T세포 반응을 억제하는 것으로 보고되었고, 마우스 B7-H3는 공동자극 분자로 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S50",
+          "S51"
+        ]
+      },
+      {
+        "text": "수용체는 확정되지 않았다. TREML2/TLT-2가 마우스에서 상대 수용체로 제시되었으나 인간 B7-H3와 TREML2의 결합은 확인되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S52",
+          "S50"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "B7-H3는 다양한 종양 세포와 종양 혈관에서 과발현되고 전립선암, 소세포폐암, 골육종에서 진행, 전이, 짧은 생존과 연관되었다(관찰 연구, 인과 아님). 전립선암 17,000건 이상 분석에서 높은 발현은 pT, Gleason, 림프절 전이, 조기 PSA 재발과 연관되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39",
+          "S45",
+          "S46",
+          "S47"
+        ]
+      },
+      {
+        "text": "B7-H3를 유전적으로 제거하거나 억제하는 방식의 치료(차단 항체)는 임상 효능 근거가 약하다. 현재 임상 효능은 B7-H3를 표면 항원으로 이용하는 전달형(ADC) 모달리티에서 나왔다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S1",
+          "S2"
+        ],
+        "note": "근거: 항체 단독은 소아 1상 반응 없음, ADC는 3상 양성. 시험 간 직접 비교 아님."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "질환의 원인으로 확정된 연관 없음",
+        "evidence_level": "자료 없음",
+        "basis": {
+          "text": "Open Targets 26.12 연관 질환 565건의 상위는 종양 임상 점수(삼중음성 유방암, 비소세포폐암, 전립선암, 소세포폐암 등)와 문헌 점수이며, 유전학 점수가 있는 상위 항목은 제2형 당뇨와 스타틴 반응(각각 약 0.55-0.56)이다. 질환 원인이나 기능 상실, 획득 변이 질환은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48"
+          ],
+          "note": "치료 대상 질환(암)과 구분한다. 당뇨와 스타틴 반응 연관은 GWAS 기반이며 B7-H3 표적 치료와 기전상 연결되지 않는다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "소세포폐암(SCLC) 확장기 2차(백금 이후 재발)",
+        "stage": "임상",
+        "basis": {
+          "text": "ADC 2종이 무작위 3상에서 topotecan 대비 전체생존을 개선했다(ARTEMIS-008 위험비 0.46, TAISHAN-302 위험비 0.46, 모두 중국). Hansoh는 중국 BLA가 NMPA 우선심사 절차에 접수되었다고 발표했다. FDA에는 ifinatamab deruxtecan 가속승인 신청이 있었으나 2026-09-25 철회되었다. 승인된 약물은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S12",
+            "S3"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국(심사 중)",
+          "미국(신청 철회)"
+        ]
+      },
+      {
+        "name": "소세포폐암 1차 병용과 국소 병기",
+        "stage": "임상",
+        "basis": {
+          "text": "YL201 + serplulimab 1차 3상(NCT07739758), HS-20093 국소 병기 consolidation 3상(ARTEMIS-009, NCT06526624, 미모집), ifinatamab deruxtecan + atezolizumab 1차 1b/2상(IDeate-Lung03)이 등록되어 있다. 결과는 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S41",
+            "S53"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "전립선암(mCRPC)",
+        "stage": "임상",
+        "basis": {
+          "text": "mCRPC 3상 3건이 진행 중이다(IDeate-Prostate01 대 docetaxel n=1,440, BNT324 대 docetaxel n=736, risvutatug rezetecan 대 enzalutamide 또는 abiraterone n=684). 이전 duocarmycin ADC는 반응률 8.3%(2/24)였고 PSA 50% 감소 43.9%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S14",
+            "S15",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "골육종(재발 또는 불응)",
+        "stage": "임상",
+        "basis": {
+          "text": "ARTEMIS-011 3상에서 risvutatug rezetecan이 gemcitabine plus docetaxel 대비 BICR 무진행생존을 개선했다(5.5개월 대 1.4개월, 위험비 0.33). Hansoh 보도자료는 중국 BLA가 접수되어 우선심사 절차에 포함되었다고 밝혔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S12"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국(심사 중)"
+        ]
+      },
+      {
+        "name": "식도 편평세포암, 비인두암, 췌장암 등 기타 고형암",
+        "stage": "임상",
+        "basis": {
+          "text": "IDeate-Esophageal01(NCT06644781), YL201 TAISHAN-301 비인두암(NCT06629597) 3상이 진행 중이다. IDeate-PanTumor01 용량 증량에서 여러 고형암 확정 반응률은 34%(24/70)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S43",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "소아 중추신경계 종양(DIPG, 교모세포종)과 소아 고형암(CAR-T)",
+        "stage": "임상",
+        "basis": {
+          "text": "국소 투여 B7-H3 CAR-T 1상이 DIPG와 재발 교모세포종에서 내약성을 보였고 대조군은 없다. DIPG 전용 2상(BCB-276, NCT07680439)과 골육종 2상(NCT07428993)이 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S35",
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "표적 억제가 아니라 표면 항원을 이용한 전달형 접근이다. ADC는 내재화 후 토포이소머라제 I 페이로드를 방출하고 CAR-T와 T세포 인게이저는 B7-H3 발현 세포를 T세포가 제거하게 한다. B7-H3 신호 차단은 임상 효능 근거가 약하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S11"
+        ]
+      },
+      {
+        "text": "ADC는 B7-H3가 종양 세포뿐 아니라 종양 혈관에도 발현되어 두 구획을 함께 겨냥할 수 있다는 전임상 근거가 있다(PBD 페이로드 ADC는 종양 세포와 혈관을 모두 제거, MMAE ADC는 혈관에 효과 없음).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR 조회에서 CD276(Q5ZPR3)은 결과가 없었다. 수용체 후보 TREML2/TLT-2는 마우스에서 보고되었으나 인간에서 결합이 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54",
+            "S50",
+            "S52"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome UniProt Q5ZPR3 경로 조회는 404(경로 없음), Open Targets 26.12 경로 항목은 비어 있다. 경로 소속은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54",
+            "S48"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 26.12의 마우스 표현형은 0건이다. 문헌에서는 B7-H3 결손 마우스가 생존 가능하며 TH1 면역 반응이 증가한다고 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S49"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "DepMap 유전자 의존성은 이번 작성에서 조회하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "ADC는 B7-H3 발현 종양 세포를 내재화 후 페이로드로 제거하며 효능은 발현량보다 페이로드와 링커 설계에 좌우되는 것으로 보인다. 같은 표적에서 토포이소머라제 I ADC는 3상 양성, duocarmycin ADC는 반응률 7.2%였다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S10"
+          ]
+        },
+        {
+          "text": "CAR-T는 국소 투여(뇌실, 두개내)에서 내약성이 확인되었고 반응은 사례 수준이다. 전신 투여 CAR-T와 T세포 인게이저의 효능 자료는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S19"
+          ]
+        },
+        {
+          "text": "Fc 강화 항체(enoblituzumab)는 ADCC를 통한 항체 작용을 노리나 소아 1상에서 반응이 없었고 수술 전 전립선암 단일군에서 PSA 검출 불가 66%였다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11",
+            "S22"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "치료 효과를 매개하는 B7-H3 하류 신호는 확인되지 않는다. ADC 약리는 페이로드의 DNA 손상이며 CAR-T와 T세포 인게이저는 T세포 활성화다. B7-H3 자체의 하류 신호(PI3K-AKT, MAPK 등)는 문헌 서술 수준이며 이번 작성에서 근거 확인을 하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S42"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "ADC 표적 점유와 효능을 대변하는 PD 마커는 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        {
+          "text": "89Zr 표지 risvutatug rezetecan 생체분포 시험(NCT07994142)과 68Ga B7-H3 나노바디 면역 PET(골육종, NCT07774533)가 등록되어 있다. 발현 평가 도구이며 PD 마커 근거는 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S56"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "내성 기전(B7-H3 소실, 페이로드 내성, 트랜스포터)은 이번 작성에서 근거를 확인하지 못했다. ADC 투여 후 B7-H3 발현 변화 자료는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        {
+          "text": "B7-H3 높은 발현은 PD-L1 차단 병용 화학요법 소세포폐암에서 더 짧은 무진행생존과 연관되었다(중앙값 4.3개월 대 5.4개월). 면역 저항과 연관된 발현일 수 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 종양 세포막과 종양 혈관에 B7-H3가 과발현되고 정상조직 발현은 낮다는 서술이 있다(정량 자료는 미확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S38"
+          ]
+        },
+        {
+          "text": "2단계. 모달리티별로 표면 B7-H3를 인식한다. ADC는 내재화 후 토포이소머라제 I 페이로드를 방출하고 CAR-T는 B7-H3 발현 세포를 직접 인식한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S18"
+          ]
+        },
+        {
+          "text": "3단계. 종양 세포의 DNA 손상과 사멸이 일어난다. 정상 B7-H3 발현 조직과 폐에서 ILD가 부작용으로 나타난다(원인 분리 미확인).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S6"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "edges": [],
+        "note": "Reactome UniProt Q5ZPR3 조회 404, SIGNOR 결과 없음, WikiPathways 응답 불가로 간선을 생성하지 못했다. 경로망은 비어 있으며 이는 근거가 없다는 뜻이지 상호작용이 없다는 뜻이 아니다."
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 조직(낮은 B7-H3 발현)과 종양(세포와 혈관의 B7-H3 과발현)을 비교하고, 표면 B7-H3에 ADC, CAR-T, T세포 인게이저가 작용하는 모습을 그리는 기전 그림.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "B7-H3는 종양 표면 항원이며 유전적 인과 근거가 아니라 발현 특이성이 표적 선택의 근거다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S48"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Open Targets 26.12 CD276의 유전학 연관은 제2형 당뇨와 스타틴 반응 등 비종양 형질이며 B7-H3 표적 치료와 연결되지 않는다. lof 제약 점수는 약하다(oeUpper 0.91).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전자와 질환의 인과 근거는 확인하지 못했다. 체세포 드라이버 분류(Cancer Gene Census)도 확인하지 못했다. 종양 표면 항원 표적은 유전학 근거가 없는 경우가 일반적이므로 이것만으로 검증 수준을 낮추지 않는다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "PBD 페이로드 CD276 ADC가 여러 종양 모델에서 종양 세포와 종양 혈관을 모두 제거해 큰 확립 종양과 전이를 없애고 생존을 늘렸다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ]
+        },
+        {
+          "text": "CAR-T는 소아 고형암과 뇌종양 이종이식 모델에서 활성을 보였고, 소세포폐암 모델에서 c-JUN 강화 CAR-T가 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58",
+            "S59"
+          ]
+        },
+        {
+          "text": "B7-H3 결손 마우스는 생존 가능하며 TH1 반응이 강해진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S49"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "인간 B7-H3는 T세포를 억제하고 마우스 B7-H3는 공동자극으로 보고되어 종간 기능이 다르다. 수용체가 확정되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50",
+            "S51"
+          ]
+        },
+        {
+          "text": "전임상 ADC 활성은 페이로드 선택에 크게 좌우되었다(MMAE는 혈관에 비효과, PBD는 효과).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 제거(결손 마우스)는 기능 서술이고 치료 표현형 개선 근거가 아니며, 효과는 약리학적(ADC, CAR-T) 방식 중심이다. 표적 조절 자체보다 전달형 모달리티의 효능 근거라 중으로 제안했다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "소세포폐암 2차 ADC는 독립된 무작위 3상 2건이 양성이어서 상 기준을 충족하는 범위다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "text": "골육종은 무작위 3상 1건이 양성(상 기준 미충족, 중).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "전립선암, CAR-T, 항체, T세포 인게이저 범위는 대조군 비교 자료가 없다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S18"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "공통 지침 추가 규칙에 따라 범위 중 가장 낮은 등급(하)을 대표로 두었다. 가장 앞선 범위(소세포폐암 ADC)는 상이다. 대표 범위로 전립선암을 지정한 것은 복수의 하 범위 중 선택이다. 사용자 확정 필요.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "ADC, 소세포폐암 2차",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 2건(ARTEMIS-008, TAISHAN-302)에서 전체생존 개선(위험비 0.46과 0.46). 서로 다른 ADC이며 중국 환자다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S1",
+                "S2"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "승인 없음, 서구 재현 미확인."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "골육종(ADC)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "무작위 3상 ARTEMIS-011 무진행생존 개선(위험비 0.33), 전체생존 미성숙(위험비 0.51, 95% CI 0.21-1.23).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S5"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "전립선암(ADC)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "mCRPC에서 단일군 duocarmycin ADC 반응률 8.3%(2/24)와 PSA 50% 감소 43.9%가 있고 무작위 자료는 없다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S10",
+                "S16"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "CAR-T(국소 투여)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "1상 단일군. DIPG 생존 중앙값 10.7개월(n=21), 교모세포종 전체생존 중앙값 19.1개월(n=15), 대조군 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S17",
+                "S18"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "Fc 강화 항체와 T세포 인게이저",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "enoblituzumab 소아 1상 객관적 반응 없음, 국소 전립선암 단일군 PSA 검출 불가 66%. MGD009는 1상 종료.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S11",
+                "S22",
+                "S19"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "결손 마우스와 인간 B7-H3의 기능이 다르게 보고되어(마우스 공동자극, 인간 억제) 마우스 모델의 면역 기능 결과를 인간에 외삽하기 어렵다. 이종이식 모델은 면역 기능을 평가하지 못한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S50",
+          "S51",
+          "S49"
+        ]
+      },
+      {
+        "text": "ADC 항체의 종간 교차반응성과 독성시험 동물종은 이번 작성에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "종간 교차반응성은 약물마다 다르며 이번 작성에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "B7-H3 ADC의 PD 마커는 공개 자료에서 확인하지 못했다. 면역 PET 시험이 등록되어 있다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S55",
+          "S56"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "인간 B7-H3는 T세포 억제, 마우스 B7-H3는 공동자극으로 보고되며 수용체 TLT-2의 인간 결합은 확인되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S50",
+          "S51",
+          "S52"
+        ]
+      },
+      {
+        "text": "전립선암 RNA 발현 분석에서 높은 B7-H3는 원발 종양과 호르몬 민감 전립선암에서 불량한 생존과 연관(위험비 1.342와 1.30)되나 전이성 종양에서는 유리했다(위험비 0.823).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S60"
+        ]
+      },
+      {
+        "text": "같은 표적에서 토포이소머라제 I ADC는 3상 양성, duocarmycin ADC는 7.2% 반응률, 항체는 반응 없음으로 모달리티와 페이로드 의존이 커서 표적 가설과 약물 가설이 분리되지 않는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S10",
+          "S11"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "서구 환자 소세포폐암에서 B7-H3 ADC가 대조군 대비 전체생존을 개선하는가(IDeate-Lung02, EMBOLD SCLC-301).",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S9"
+        ]
+      },
+      {
+        "text": "B7-H3 발현 수준이 ADC 반응을 예측하는가. 3상은 선별 없이 진행되었고 발현과 반응의 관계 자료는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "IDeate-Lung01(반응률 48.2%)이 규제에서 부족했는데 ris-rez와 tam-peli의 무작위 3상 효과가 중국 외에서도 재현되는가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S3"
+        ]
+      },
+      {
+        "text": "ILD가 B7-H3 발현 폐 조직 on-target 효과인지 페이로드 계열 효과인지 분리되는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1",
+          "S6"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "ADC, 토포이소머라제 I 페이로드(ifinatamab deruxtecan, risvutatug rezetecan, tambotatug pelitecan, BNT324, MHB088C)",
+        "binding_site": "B7-H3 세포외 영역. 에피토프는 약물별로 미확인.",
+        "resistance": "미확인. 페이로드 내성과 B7-H3 소실은 공개 자료에서 확인하지 못했다.",
+        "assessment": {
+          "text": "소세포폐암 2차에서 서로 다른 ADC 2종이 무작위 3상에서 전체생존을 개선했다. 투여는 3주 간격이며 ILD 발생(ARTEMIS-008 12%, IDeate-Lung01 12.4%)에 대한 모니터링이 필요하다. 링커와 약물 항체 비 상세는 이번 작성에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S12",
+            "S61"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "ADC, DNA 알킬화 페이로드(vobramitamab duocarmazine)",
+        "binding_site": "B7-H3. 에피토프 미확인.",
+        "resistance": "미확인.",
+        "assessment": {
+          "text": "3.0 mg/kg 확정 반응률 7.2%, mCRPC 8.3%. 흉수와 피로가 투여 기간을 제한했고 mCRPC 무작위 2상 TAMARACK이 중단되었다. 후발 약물이 따라 하기 어려운 접근이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "Fc 강화 항체(enoblituzumab)",
+        "binding_site": "B7-H3. ADCC를 노린 Fc 강화.",
+        "resistance": "미확인.",
+        "assessment": {
+          "text": "소아 1상(n=25)에서 객관적 반응이 없었고 주요 독성은 주입 반응이었다. pembrolizumab 병용 1/2상(n=133)에서 checkpoint 억제제 미치료 두경부 편평세포암 33.3%(6/18), 비소세포폐암 35.7%(5/14)의 객관적 반응이 보고되었다. 국소 전립선암 수술 전 단일군 2상에서 PSA 검출 불가 66%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S22",
+            "S62"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "CAR-T(국소 투여)",
+        "binding_site": "B7-H3 세포외 영역(CAR 구조는 시험마다 다름)",
+        "resistance": "미확인.",
+        "assessment": {
+          "text": "뇌실 또는 두개내 반복 투여가 DIPG와 재발 교모세포종에서 내약성을 보였다. 전신 투여와 고형암 효능 자료는 확인하지 못했다. 골육종 2상(NCT07428993)과 DIPG 2상(NCT07680439)이 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S34",
+            "S35"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "이중특이 T세포 인게이저와 공동자극 이중특이(MGD009 B7-H3 x CD3, XmAb808 B7-H3 x CD28)",
+        "binding_site": "B7-H3와 CD3 또는 CD28. 에피토프 미확인.",
+        "resistance": "미확인.",
+        "assessment": {
+          "text": "MGD009 1상은 사업 결정으로 종료되었고(안전성 사유 아님), XmAb808은 pembrolizumab 병용 시험을 접고 CLDN6 x CD3 XmAb541과의 1상 병용으로 전환했다. 효능 자료는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S20",
+            "S63",
+            "S21"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "방사성면역치료(131I 또는 177Lu 표지 omburtamab)",
+        "binding_site": "B7-H3(8H9 항체)",
+        "resistance": "미확인.",
+        "assessment": {
+          "text": "omburtamab 시험 다수가 사업 사유로 종료되었고 승인은 확인되지 않는다(Drugs@FDA 조회 결과 없음). 시험 NCT03275402는 신경모세포종 중추신경계 및 연수막 전이 대상 2/3상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "IDeate-Lung02 설계 논문은 B7-H3가 정상 조직에서 최소 발현한다고 서술한다. 정량 조직 지도는 이번 작성에서 확보하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ]
+        },
+        {
+          "text": "정상 전립선 분비샘은 대부분 B7-H3 음성이고 암의 47.0%가 막 염색 양성이다(17,000건 이상).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        {
+          "text": "B7-H3는 다양한 종양의 세포와 종양 혈관에 넓게 발현한다. 종양 혈관 발현이 ADC의 이점과 독성 모두에 관련될 수 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "B7-H3 정상조직 on-target 독성으로 확정된 중증 사례는 공개 자료에서 확인하지 못했다. 다만 ADC 독성을 페이로드와 표적으로 분리할 대조(같은 페이로드의 비표적 ADC)가 없어 on-target 기여는 배제되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S6",
+            "S40"
+          ]
+        },
+        {
+          "text": "CAR-T 국소 투여에서 저등급 CRS 86.7%, 두개내압 상승 46.7%가 나타났으나 이는 종양 부위 반응과 구분되지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "토포이소머라제 I 페이로드 ADC의 골수 억제(호중구 감소, 빈혈)와 ILD가 B7-H3 ADC 3종에서 반복 관찰된다(ris-rez ARTEMIS-001 폐암 236명에서 8.0 mg/kg 대비 10.0 mg/kg의 3등급 이상 호중구 감소 25.5% 대 50.5%).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S1",
+            "S6"
+          ]
+        },
+        {
+          "text": "ILD는 ADC 페이로드 계열 독성으로 보이나 B7-H3의 폐 발현 기여는 분리되지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1",
+            "S6",
+            "S7"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S40"
+        ],
+        "note": "동물 NOAEL 대비 임상 노출 비율을 산출할 공개 자료를 확보하지 못했다. ARTEMIS-001에서 최대내약용량 12.0 mg/kg, 3상 용량 8.0 mg/kg(ris-rez)이며 용량에 따라 3등급 이상 호중구 감소가 25.5%에서 50.5%로 증가했다."
+      },
+      "toxicity_items": [
+        {
+          "event": "호중구 감소와 빈혈(3등급 이상)",
+          "rate": "ris-rez 8.0 mg/kg에서 호중구 감소 25.5%, 빈혈 16.8%. 10.0 mg/kg에서 50.5%, 34.3%(폐암 236명)",
+          "drug": "risvutatug rezetecan (HS-20093)",
+          "attribution": "payload",
+          "basis": {
+            "text": "용량 의존적으로 증가하는 골수 억제로 토포이소머라제 I 페이로드 계열 독성에 부합한다. 표적 기여는 분리되지 않았다(해석).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "간질성 폐질환(ILD)",
+          "rate": "ris-rez ARTEMIS-008 12%(3등급 4%, 4-5등급 없음), I-DXd IDeate-Lung01 12.4%(3등급 이상 4.4%), ARTEMIS-001 3.4%, IDeate-PanTumor01 치료 관련 ILD 사망 1건(97명)",
+          "drug": "risvutatug rezetecan, ifinatamab deruxtecan",
+          "attribution": "payload",
+          "basis": {
+            "text": "ILD는 판정위원회 또는 시험 보고로 확인된 사건이다. 토포이소머라제 I ADC 계열 독성으로 분류했으나 B7-H3의 폐 발현 기여는 분리되지 않았다(귀속은 해석이며 직접 대조 없음).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S6",
+              "S40",
+              "S7"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "치료 관련 중단과 사망",
+          "rate": "I-DXd IDeate-Lung01 치료 중단 9.5%, 치료 관련 사망 4.4%. ris-rez ARTEMIS-008 치료 관련 이상반응 중단 9%",
+          "drug": "ifinatamab deruxtecan, risvutatug rezetecan",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "사망 원인(ILD, 감염, 기타)별 분포는 초록에 없어 귀속하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S1"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "흉수와 피로",
+          "rate": "vobramitamab duocarmazine 3.0 mg/kg에서 3등급 이상 치료 관련 이상반응 65.3%(79/121), 흉수와 피로가 투여 기간 제한",
+          "drug": "vobramitamab duocarmazine",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "흉수는 DNA 알킬화 페이로드 계열일 가능성이 있으나 표적 기여는 분리되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주입 반응",
+          "rate": "enoblituzumab 소아 1상에서 주요 독성",
+          "drug": "enoblituzumab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "주입 반응이 주요 독성이었고 용량 제한 독성은 없었다. Fc 기전과 표적 발현 세포 반응을 구분하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "사이토카인 방출 증후군(저등급)과 두개내압 상승",
+          "rate": "TX103 두개내 투여 CRS 86.7%(저등급), 두개내압 상승 46.7%, 3등급 중대 이상반응 3건(15명)",
+          "drug": "TX103(B7-H3 CAR-T)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "CAR-T 항원 인식에 따른 종양 부위 반응으로 분류했다. 정상 B7-H3 조직 기여는 구분되지 않았다(종양 내 on-target 해석).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "종양 내 출혈(용량 제한 독성)",
+          "rate": "DIPG CAR-T 1상 용량 제한 독성 1건(DR2)",
+          "drug": "B7-H3 CAR-T(BrainChild-03)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "초록에 DR2 단계 용량 제한 독성 1건(종양 내 출혈)이 있다. 원인은 분리되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "전립선암 B7-H3 막 염색 양성",
+          "value": "47.0",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "전립선암 17,000건 이상",
+          "source_ids": [
+            "S45"
+          ],
+          "note": "강함 13.5%, 중등도 21.1%, 약함 12.3%.",
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "소세포폐암 B7-H3 중등도 이상 발현",
+          "value": "64.49",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "소세포폐암 107명",
+          "source_ids": [
+            "S46"
+          ],
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V1"
+          ],
+          "numerator": "69",
+          "denominator": "107"
+        },
+        {
+          "name": "골육종 B7-H3 IHC 양성",
+          "value": "91.8",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "원발 골육종 61건",
+          "source_ids": [
+            "S47"
+          ],
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V1"
+          ],
+          "numerator": "56",
+          "denominator": "61"
+        },
+        {
+          "name": "육종 B7-H3 막 양성(133건, 골육종 중앙 H-score 175)",
+          "value": "97",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "population": "육종 133건(연조직 103, 골 30)",
+          "source_ids": [
+            "S64"
+          ],
+          "note": "골육종 중앙 H-score 175, 연구 집단 표본 수가 작다.",
+          "effect_measure": "proportion",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "ifinatamab deruxtecan(IDeate-Lung02)",
+          "criterion": "B7-H3 발현 요건 없음(설계 초록에 언급 없음). 선별은 1차 백금 이후 재발 소세포폐암(설계 초록 기준)",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S38"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "risvutatug rezetecan(ARTEMIS-008)",
+          "criterion": "B7-H3 발현 요건 언급 없음(초록 기준). 1차 백금 이후 진행 또는 재발 SCLC",
+          "assay": "해당 없음(미확인)",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "TX103(B7-H3 CAR-T, 재발 교모세포종)",
+          "criterion": "B7-H3 양성(종양 세포 30% 이상)",
+          "assay": "면역조직화학(방법 상세 미확인)",
+          "source_ids": [
+            "S18"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "enoblituzumab(소아 1상)",
+          "criterion": "사전 정한 기준 이상의 B7-H3 발현(수치 미확인)",
+          "assay": "IHC",
+          "source_ids": [
+            "S11"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "B7-H3 동반진단은 승인된 것이 없고 소세포폐암 3상은 발현 선별을 하지 않는 것으로 보인다(확인된 범위 내). 면역 PET 도구가 시험 중이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S55",
+            "S56",
+            "S1"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "소세포폐암 2차 이후, mCRPC, 골육종",
+          "note": "국가별 발생률과 치료 라인 비율의 1차 출처를 확보하지 못해 추정하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov(search_trials, 2026-12-24) 질의: intervention=B7-H3 ADC 약물명(ifinatamab deruxtecan, HS-20093, GSK5764227, YL201, MHB088C, 7MW3711, DB-1311, BNT324), \"B7-H3 CAR-T\", \"B7-H3 osteosarcoma\", XmAb808, MGD009, omburtamab. 프로그램은 약물 단위로 센다. 연구자 주도 임상(Stanford, St. Jude, Seattle Children, UNC 등)은 집계에서 제외하고 note에만 둔다. FDA와 NMPA에서 승인된 B7-H3 표적 약물은 확인하지 못했다. 같은 약물의 이름이 여러 개다(HS-20093 = GSK5764227 = risvutatug rezetecan = ris-rez, YL201 = tambotatug pelitecan = tam-peli, BNT324 = DB-1311 = elfetabart drozuntecan).",
+      "programs": [
+        {
+          "drug": "ifinatamab deruxtecan (I-DXd, DS-7300, MK-2400)",
+          "company": "Daiichi Sankyo, Merck",
+          "modality": "ADC(B7-H3, DXd 토포이소머라제 I 페이로드)",
+          "highest_phase": "3상",
+          "indication": "소세포폐암 2차, mCRPC, 식도 편평세포암, 기타 고형암",
+          "status": "FDA BLA(2차 ES-SCLC 가속승인) 우선심사 지정 2026-04-13 후 2026-09-25 자진 철회. 3상 3건 진행(IDeate-Lung02 등록 거의 완료).",
+          "source_ids": [
+            "S4",
+            "S3",
+            "S6",
+            "S8",
+            "S13",
+            "S24"
+          ],
+          "line": "2차 이후(SCLC), 2차(mCRPC, ESCC)",
+          "key_trials": [
+            "NCT06203210",
+            "NCT06925737",
+            "NCT06644781",
+            "NCT05280470",
+            "NCT04145622"
+          ],
+          "note": "FDA 브레이크스루 지정(2025-08, ES-SCLC)을 보유했다. 승인 지역 없음.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "risvutatug rezetecan (ris-rez, HS-20093, GSK5764227)",
+          "company": "Hansoh(중국), GSK(중국 외)",
+          "modality": "ADC(B7-H3, 토포이소머라제 I 페이로드, 절단 가능 링커)",
+          "highest_phase": "3상",
+          "indication": "소세포폐암 2차, 골육종, NSCLC, 식도 편평세포암, mCRPC, 국소 병기 소세포폐암",
+          "status": "중국 BLA 2건(재발 SCLC, 골육종) NMPA 우선심사 접수. ARTEMIS-008과 ARTEMIS-011 3상 완료. GSK는 EMBOLD SCLC-301(NCT07099898)과 mCRPC 3상(NCT07802704) 진행.",
+          "source_ids": [
+            "S1",
+            "S5",
+            "S12",
+            "S9",
+            "S15",
+            "S41"
+          ],
+          "line": "2차(SCLC, 골육종), 국소 병기 consolidation",
+          "key_trials": [
+            "NCT06498479",
+            "NCT06935409",
+            "NCT07099898",
+            "NCT07802704",
+            "NCT06526624"
+          ],
+          "note": "승인은 아직 없다(중국 심사 중).",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "tambotatug pelitecan (tam-peli, YL201)",
+          "company": "MediLink(중국), Roche(중국 외)",
+          "modality": "ADC(B7-H3, 토포이소머라제 I 페이로드, 약물 항체 비 8, TMALIN 링커)",
+          "highest_phase": "3상",
+          "indication": "소세포폐암 2차와 1차, 비인두암, 식도 편평세포암, 췌장암",
+          "status": "TAISHAN-302 3상 양성(NEJM 2026). 다수 3상 진행.",
+          "source_ids": [
+            "S2",
+            "S61",
+            "S27",
+            "S43"
+          ],
+          "line": "2차(SCLC), 1차(SCLC + serplulimab)",
+          "key_trials": [
+            "NCT06612151",
+            "NCT07739758",
+            "NCT06629597",
+            "NCT07487896",
+            "NCT07803783"
+          ],
+          "note": "승인 없음.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "elfetabart drozuntecan (BNT324, DB-1311)",
+          "company": "DualityBio, BioNTech",
+          "modality": "ADC(B7-H3, 토포이소머라제 I 페이로드)",
+          "highest_phase": "3상",
+          "indication": "mCRPC, 기타 고형암(자궁경부암, 난소암)",
+          "status": "mCRPC 3상(NCT07365995) 2026-04 시작. FDA Fast Track(mCRPC), 희귀의약품 지정(ESCC, SCLC).",
+          "source_ids": [
+            "S32",
+            "S14",
+            "S65"
+          ],
+          "line": "mCRPC",
+          "key_trials": [
+            "NCT07365995",
+            "NCT05914116"
+          ],
+          "note": "1상/2상(NCT05914116) 진행 중.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "MHB088C",
+          "company": "Minghui Pharmaceutical, Qilu Pharmaceutical",
+          "modality": "ADC(B7-H3)",
+          "highest_phase": "3상",
+          "indication": "재발 소세포폐암",
+          "status": "3상(NCT06954246, 의사 선택 치료 대비, 전체생존 1차) 진행.",
+          "source_ids": [
+            "S28"
+          ],
+          "line": "2차",
+          "key_trials": [
+            "NCT06954246"
+          ],
+          "note": "페이로드와 구조는 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "7MW3711",
+          "company": "Mabwell",
+          "modality": "ADC(B7-H3)",
+          "highest_phase": "2상",
+          "indication": "진행성 고형암, 편평 NSCLC",
+          "status": "1/2상(NCT06008366) 상태 UNKNOWN, 편평 NSCLC docetaxel 대비 3상(NCT07831863)은 미모집.",
+          "source_ids": [
+            "S66",
+            "S67"
+          ],
+          "line": "2차 이후",
+          "key_trials": [
+            "NCT06008366",
+            "NCT07831863"
+          ],
+          "note": "3상은 아직 시작 전이므로 최고 단계를 2상으로 둔다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "vobramitamab duocarmazine (MGC018)",
+          "company": "MacroGenics",
+          "modality": "ADC(B7-H3, duocarmycin DNA 알킬화 페이로드)",
+          "highest_phase": "2상",
+          "indication": "mCRPC, 기타 고형암",
+          "status": "1/2상(NCT03729596) 종료(사업 결정), mCRPC 무작위 2상 TAMARACK(NCT05551117) 종료.",
+          "source_ids": [
+            "S10",
+            "S68",
+            "S16"
+          ],
+          "line": "mCRPC",
+          "key_trials": [
+            "NCT03729596",
+            "NCT05551117"
+          ],
+          "note": "최종 결과 Cancer 2026. 개발 중단.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "enoblituzumab (MGA271)",
+          "company": "MacroGenics",
+          "modality": "Fc 강화 항체",
+          "highest_phase": "2상",
+          "indication": "국소 전립선암(수술 전), 소아 고형암",
+          "status": "수술 전 2상(NCT02923180)과 소아 1상(NCT02982941)이 논문으로 보고되었다. 병용 1/2상(NCT02475213)도 보고되었다.",
+          "source_ids": [
+            "S22",
+            "S11",
+            "S69",
+            "S70"
+          ],
+          "line": "수술 전",
+          "key_trials": [
+            "NCT02923180",
+            "NCT02982941"
+          ],
+          "note": "MacroGenics의 후속 개발 계획은 확인하지 못했다. 연구자 주도 임상은 집계에서 제외한다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "MGD009 (orlotamab)",
+          "company": "MacroGenics",
+          "modality": "이중특이 T세포 인게이저(B7-H3 x CD3 DART)",
+          "highest_phase": "1상",
+          "indication": "B7-H3 발현 고형암",
+          "status": "1상(NCT02628535) 사업 결정(안전성 사유 아님)으로 종료.",
+          "source_ids": [
+            "S19"
+          ],
+          "key_trials": [
+            "NCT02628535"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "XmAb808",
+          "company": "Xencor",
+          "modality": "공동자극 이중특이(B7-H3 x CD28)",
+          "highest_phase": "1상",
+          "indication": "고형암(CLDN6 x CD3 XmAb541과 병용, 난소암)",
+          "status": "pembrolizumab 병용 1상(NCT05585034) 완료 후 중단, XmAb541 + XmAb808 1상(NCT07593092) 진행.",
+          "source_ids": [
+            "S20",
+            "S37",
+            "S63",
+            "S21"
+          ],
+          "key_trials": [
+            "NCT05585034",
+            "NCT07593092"
+          ],
+          "note": "단독 T세포 인게이저(CD3)가 아니다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "B7-H3 CAR-T 프로그램(BCB-276, St. Jude, Stanford 등)",
+          "company": "BrainChild Bio(BCB-276), 연구자 주도 다수",
+          "modality": "CAR-T(국소 투여 중심)",
+          "highest_phase": "2상",
+          "indication": "DIPG, 골육종, 교모세포종, 소아 고형암",
+          "status": "BCB-276 DIPG 2상(NCT07680439), St. Jude 골육종 2상(NCT07428993)이 등록되어 있고 1상 다수가 진행 중이다.",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S35",
+            "S34",
+            "S36",
+            "S71"
+          ],
+          "key_trials": [
+            "NCT07680439",
+            "NCT07428993",
+            "NCT04897321",
+            "NCT06500819",
+            "NCT04185038"
+          ],
+          "note": "연구자 주도 임상이 많아 집계에서 제외하고 note에만 둔다.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "131I 또는 177Lu omburtamab",
+          "company": "Y-mAbs Therapeutics, MSK",
+          "modality": "방사성면역치료(B7-H3)",
+          "highest_phase": "2/3상",
+          "indication": "소아 신경모세포종 중추신경계 전이 등",
+          "status": "2/3상(NCT03275402) 사업 사유로 종료. 승인은 확인되지 않음(Drugs@FDA 조회 결과 없음).",
+          "source_ids": [
+            "S44",
+            "S23"
+          ],
+          "key_trials": [
+            "NCT03275402"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "risvutatug rezetecan (HS-20093)",
+        "trial_id": "NCT06498479",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "18.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 14.3-NE",
+            "arm": "risvutatug rezetecan 8.0 mg/kg 3주 간격(n=230)",
+            "population": "중국 재발 SCLC 1차 백금 이후(ARTEMIS-008)",
+            "trial_id": "NCT06498479",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "10.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 8.6-12.2",
+            "arm": "topotecan(n=231)",
+            "population": "ARTEMIS-008 대조군",
+            "trial_id": "NCT06498479",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.46",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.35-0.62",
+            "arm": "ris-rez 대 topotecan",
+            "population": "ARTEMIS-008 ITT, 중간 분석(자료 마감 2026-06-06)",
+            "trial_id": "NCT06498479",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "3등급 이상 치료 관련 이상반응",
+            "value": "61",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "ris-rez(140/230)",
+            "population": "ARTEMIS-008",
+            "trial_id": "NCT06498479",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "대조군: topotecan 78%(169/216)."
+          },
+          {
+            "name": "ILD 발생",
+            "value": "12",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "ris-rez(27/230)",
+            "population": "ARTEMIS-008, 3등급 4%, 4-5등급 없음",
+            "trial_id": "NCT06498479",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "대조군: topotecan 2%(4/231)."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 61% 대 78%, 용량 감량 20% 대 38%, 치료 중단 9% 대 4%, ILD 12% 대 2%(3등급 4%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tambotatug pelitecan (YL201)",
+        "trial_id": "NCT06612151",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "13.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 12.1-NE",
+            "arm": "tam-peli(n=225)",
+            "population": "TAISHAN-302 중국 재발 SCLC, 사전 설정 중간 분석",
+            "trial_id": "NCT06612151",
+            "source_ids": [
+              "S2"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "9.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 7.7-10.5",
+            "arm": "topotecan(n=226)",
+            "population": "TAISHAN-302 대조군",
+            "trial_id": "NCT06612151",
+            "source_ids": [
+              "S2"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.46",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.35-0.62",
+            "arm": "tam-peli 대 topotecan",
+            "population": "TAISHAN-302 층화",
+            "trial_id": "NCT06612151",
+            "source_ids": [
+              "S2"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.29",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.23-0.37",
+            "arm": "tam-peli 대 topotecan",
+            "population": "TAISHAN-302, 연구자 평가(중앙값 7.4개월 대 2.8개월)",
+            "trial_id": "NCT06612151",
+            "source_ids": [
+              "S2"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "확정 객관적 반응률",
+            "value": "59.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "tam-peli",
+            "population": "TAISHAN-302, 연구자 평가",
+            "trial_id": "NCT06612151",
+            "source_ids": [
+              "S2"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "대조군: topotecan 9.7%."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 55.4% 대 77.9%(topotecan). 초록에 ILD 수치는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ifinatamab deruxtecan",
+        "trial_id": "NCT05280470",
+        "metrics": [
+          {
+            "name": "확정 객관적 반응률",
+            "value": "48.2",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "ci": "95% CI 39.6-56.9",
+            "arm": "I-DXd 12 mg/kg 3주 간격(n=137)",
+            "population": "IDeate-Lung01 2상 재발 ES-SCLC, 중앙 이전 치료 2회",
+            "trial_id": "NCT05280470",
+            "source_ids": [
+              "S6"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "반응 지속기간 중앙값",
+            "value": "5.3",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 4.0-6.5",
+            "arm": "I-DXd 12 mg/kg",
+            "population": "IDeate-Lung01",
+            "trial_id": "NCT05280470",
+            "source_ids": [
+              "S6"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "4.9",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 4.2-5.5",
+            "arm": "I-DXd 12 mg/kg",
+            "population": "IDeate-Lung01",
+            "trial_id": "NCT05280470",
+            "source_ids": [
+              "S6"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "9개월 전체생존 추정",
+            "value": "59.1",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "I-DXd 12 mg/kg",
+            "population": "IDeate-Lung01",
+            "trial_id": "NCT05280470",
+            "source_ids": [
+              "S6"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "확정 객관적 반응률(여러 고형암)",
+            "value": "34",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "ci": "95% CI 23-47",
+            "arm": "I-DXd 4.8 mg/kg 이상(24/70)",
+            "population": "IDeate-PanTumor01 용량 증량",
+            "trial_id": "NCT04145622",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "24",
+            "denominator": "70"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 36.5%, 치료 중단 9.5%, 치료 관련 사망 4.4%, ILD 12.4%(3등급 이상 4.4%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          {
+            "text": "IDeate-PanTumor01에서 치료 관련 ILD 사망 1건.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "risvutatug rezetecan (HS-20093), 골육종",
+        "trial_id": "NCT06935409",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(BICR)",
+            "value": "5.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "ris-rez 12.0 mg/kg(n=80)",
+            "population": "ARTEMIS-011 중국 재발 또는 불응 골육종, 2차 이상 치료 후",
+            "trial_id": "NCT06935409",
+            "source_ids": [
+              "S5"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값(BICR)",
+            "value": "1.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "gemcitabine + docetaxel(n=42)",
+            "population": "ARTEMIS-011 대조군",
+            "trial_id": "NCT06935409",
+            "source_ids": [
+              "S5"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.33",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.20-0.55",
+            "arm": "ris-rez 대 gemcitabine + docetaxel",
+            "population": "ARTEMIS-011, 자료 마감 2026-06-17",
+            "trial_id": "NCT06935409",
+            "source_ids": [
+              "S5"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "전체생존 위험비(미성숙)",
+            "value": "0.51",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.21-1.23",
+            "arm": "ris-rez 대 gemcitabine + docetaxel",
+            "population": "ARTEMIS-011, 추적 중앙값 7.1개월",
+            "trial_id": "NCT06935409",
+            "source_ids": [
+              "S5"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 93% 대 83%, 중대 이상반응 64% 대 29%, 용량 감량 71% 대 26%, 영구 중단 3.8% 대 2.4%, 치료 관련 사망 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "vobramitamab duocarmazine",
+        "trial_id": "NCT03729596",
+        "metrics": [
+          {
+            "name": "확정 객관적 반응률",
+            "value": "7.2",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "3.0 mg/kg(7/97)",
+            "population": "1/2상 여러 고형암",
+            "trial_id": "NCT03729596",
+            "source_ids": [
+              "S10"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "7",
+            "denominator": "97"
+          },
+          {
+            "name": "확정 객관적 반응률(mCRPC)",
+            "value": "8.3",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "3.0 mg/kg(2/24)",
+            "population": "mCRPC 코호트",
+            "trial_id": "NCT03729596",
+            "source_ids": [
+              "S10"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "2",
+            "denominator": "24"
+          },
+          {
+            "name": "PSA 50% 감소 반응률",
+            "value": "43.9",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "3.0 mg/kg(18/41)",
+            "population": "mCRPC 코호트",
+            "trial_id": "NCT03729596",
+            "source_ids": [
+              "S10"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "18",
+            "denominator": "41"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 65.0%(93/143), 흉수와 피로가 투여 기간을 제한했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "topotecan(재발 SCLC 1차 백금 이후 대조군)",
+        "trial_id": "NCT06498479",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "10.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 8.6-12.2",
+            "arm": "topotecan(n=231)",
+            "population": "ARTEMIS-008 대조군",
+            "trial_id": "NCT06498479",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "3등급 이상 치료 관련 이상반응",
+            "value": "78",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "topotecan(169/216)",
+            "population": "ARTEMIS-008",
+            "trial_id": "NCT06498479",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "regimen": "gemcitabine + docetaxel(재발 골육종 대조군)",
+        "trial_id": "NCT06935409",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(BICR)",
+            "value": "1.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "gemcitabine + docetaxel(n=42)",
+            "population": "ARTEMIS-011 대조군",
+            "trial_id": "NCT06935409",
+            "source_ids": [
+              "S5"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "ifinatamab deruxtecan, 2차 이후 ES-SCLC 가속승인 BLA(IDeate-Lung01 기반)",
+        "stage_stopped": "FDA BLA 심사 중 자진 철회(2026-09-25). 우선심사 지정 2026-04-13, PDUFA 2026-10-10.",
+        "reason": {
+          "text": "회사 보도자료는 FDA와의 협의 결과 IDeate-Lung01을 포함한 현재 자료가 제안된 적응증의 가속승인 요건을 충족하지 못한다고 밝혔다. 3상 IDeate-Lung02(n=540)로 재신청 가능성을 평가한다고 했다. 2상 단일군 확정 반응률은 48.2%, 반응 지속기간 중앙값 5.3개월이었다. FDA 회신 문서는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S6",
+            "S8"
+          ]
+        },
+        "source_ids": [
+          "S4",
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "program": "vobramitamab duocarmazine(MGC018), mCRPC 무작위 2상 TAMARACK",
+        "stage_stopped": "2상 종료",
+        "reason": {
+          "text": "안전성과 효능 평가 후 중단되었다(논문). 3.0 mg/kg 확정 반응률 7.2%, 흉수와 피로가 투여를 제한했다. ClinicalTrials.gov 상태는 TERMINATED.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S16"
+          ]
+        },
+        "source_ids": [
+          "S10",
+          "S16"
+        ]
+      },
+      {
+        "program": "MGD009(B7-H3 x CD3 DART) 1상",
+        "stage_stopped": "1상 종료",
+        "reason": {
+          "text": "ClinicalTrials.gov 종료 사유는 사업 결정이며 안전성 사유가 아니라고 기록되어 있다. 효능 자료는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "program": "enoblituzumab 소아 1상",
+        "stage_stopped": "1상 완료, 후속 소아 개발 근거 약함",
+        "reason": {
+          "text": "25명에서 객관적 반응이 없었고 주입 반응이 주요 독성이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        },
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "program": "omburtamab 2/3상(신경모세포종 중추신경계 전이)",
+        "stage_stopped": "2/3상 종료",
+        "reason": {
+          "text": "ClinicalTrials.gov에 사업 결정으로 종료(안전성이나 효능 사유가 아님)로 기록되었다. 승인은 확인되지 않는다. FDA 완전 회신 서한은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S23"
+          ]
+        },
+        "source_ids": [
+          "S44",
+          "S23"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "소세포폐암 2차에서는 ADC 2종이 이미 무작위 3상을 마쳤고 4종 이상이 3상에 있어 진입 창은 사실상 닫혔다. 남은 창은 서구 환자 재현(3상 IDeate-Lung02, EMBOLD SCLC-301), 1차 병용, 국소 병기다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S8",
+          "S27"
+        ]
+      },
+      {
+        "text": "골육종은 ADC 단일 약물 3상이 완료되고 중국 BLA가 접수되었다. 서구와 소아에서는 B7-H3 CAR-T 2상(NCT07428993)이 진행 중이어서 비ADC 모달리티의 창이 열려 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S12",
+          "S34"
+        ]
+      },
+      {
+        "text": "전립선암은 3상 3건이 진행 중이나 1차 평가는 2028년 이후다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S15"
+        ]
+      },
+      {
+        "text": "비ADC 모달리티(CAR-T, T세포 인게이저)는 효능 근거가 없고 종료 시험이 많다. 진입하려면 ADC 3상이 만든 표적 가설과의 차별화(투여 편의, ILD 회피)가 필요하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18",
+          "S19",
+          "S1"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "IDeate-Lung02(NCT06203210) 3상 결과와 I-DXd 재신청 여부",
+        "why_it_matters": "가속승인용 단일군 자료가 FDA에서 불충분하다고 판단된 뒤 첫 무작위 근거다. 성공하면 서구 환자에서 B7-H3 ADC의 생존 이점이 재현된다. 실패하면 중국 단독 3상 2건의 의미가 제한된다(분석).",
+        "expected_date": "1차 평가 완료 예정 2028-01-30(ClinicalTrials.gov 등록 정보, 추정). 회사는 결과 시점을 밝히지 않았다",
+        "source_ids": [
+          "S3",
+          "S8"
+        ]
+      },
+      {
+        "event": "risvutatug rezetecan 중국 BLA 2건(재발 소세포폐암, 골육종) NMPA 심사 결과",
+        "why_it_matters": "B7-H3 ADC 최초의 허가 사례가 될 수 있다. 중국 승인은 서구 가치와 별개로 해석해야 한다.",
+        "expected_date": "미확인(우선심사 접수 2026-12-01 보도, 승인 시점은 공개되지 않음)",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "event": "EMBOLD SCLC-301(NCT07099898) 1차 평가 완료",
+        "why_it_matters": "GSK 주도 다국가 소세포폐암 3상으로 중국 외 환자의 첫 무작위 근거 후보다.",
+        "expected_date": "1차 평가 완료 예정 2027-11-05(ClinicalTrials.gov)",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "event": "IDeate-Prostate01(NCT06925737) mCRPC 3상",
+        "why_it_matters": "전립선암에서 B7-H3 ADC의 첫 무작위 3상으로 docetaxel 대비 결과가 전립선 적응증의 가치를 정한다.",
+        "expected_date": "1차 평가 완료 예정 2028-06-26(ClinicalTrials.gov)",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "MediLink Therapeutics",
+        "country": "중국(보도자료와 시험 등록 기준, 세부 미확인)",
+        "stage": "tambotatug pelitecan(YL201) 3상 다수, Roche에 중국 외 권리 이전",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S31",
+          "S2"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Minghui Pharmaceutical",
+        "country": "중국(세부 미확인)",
+        "stage": "MHB088C 3상(재발 소세포폐암, Qilu와 공동)",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S28"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "DualityBio",
+        "country": "미확인",
+        "stage": "BNT324(DB-1311) 3상 시작, BioNTech과 협력",
+        "funding": {
+          "text": "협력 조건은 회사 1차 출처에서 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S32",
+          "S14"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2023-10-19",
+        "licensor": "Daiichi Sankyo",
+        "licensee": "Merck",
+        "asset": "ifinatamab deruxtecan(B7-H3 ADC) 외 DXd ADC 2종(패키지 계약)",
+        "upfront": "I-DXd 몫 15억 달러(선급)",
+        "milestones": "I-DXd 매출 마일스톤 최대 55억 달러",
+        "terms_disclosed": true,
+        "source_ids": [
+          "S29"
+        ],
+        "certainty": "confirmed",
+        "deal_type": "collaboration",
+        "value_total": "패키지 전체 최대 220억 달러(선급 40억 달러, 이후 15억 달러 지속 지급, 마일스톤 최대 165억 달러, 3개 ADC 합산)",
+        "date_precision": "day",
+        "note": "패키지 계약이므로 전체 금액은 CD276의 가치가 아니다. I-DXd 몫 금액만 표적 관련 수치로 본다. 후보 파일에는 CD276 행에 거래 금액 상세가 없어 원문 보도자료를 따랐다."
+      },
+      {
+        "date": "2023-12-20",
+        "licensor": "Hansoh",
+        "licensee": "GSK",
+        "asset": "HS-20093(risvutatug rezetecan, B7-H3 ADC)의 중화권 외 권리",
+        "upfront": "1.85억 달러",
+        "milestones": "최대 15.25억 달러(개발, 허가, 매출)와 차등 로열티",
+        "terms_disclosed": true,
+        "source_ids": [
+          "S30",
+          "S72"
+        ],
+        "certainty": "confirmed",
+        "deal_type": "license",
+        "value_total": "선급과 마일스톤 합산 약 17.1억 달러(로열티 제외)",
+        "date_precision": "day",
+        "note": "HKEX 공시와 보도 요약의 수치가 일치한다. 계약서 원문은 확인하지 않았다."
+      },
+      {
+        "date": "2026-01-08",
+        "licensor": "MediLink Therapeutics",
+        "licensee": "Roche",
+        "asset": "YL201(tambotatug pelitecan, B7-H3 ADC)의 중국 본토, 홍콩, 마카오 외 권리",
+        "upfront": "선급과 근시일 마일스톤 합계 5.7억 달러",
+        "milestones": "추가 마일스톤과 로열티(금액 비공개)",
+        "terms_disclosed": true,
+        "source_ids": [
+          "S31",
+          "S61"
+        ],
+        "certainty": "confirmed",
+        "deal_type": "license",
+        "value_total": "미확인(추가 마일스톤 금액 비공개)",
+        "date_precision": "day",
+        "note": "회사명은 보도자료 표기를 따랐다. 선급금과 근시일 마일스톤의 분리 금액은 확인하지 못했다."
+      },
+      {
+        "date": "미확인",
+        "licensor": "DualityBio",
+        "licensee": "BioNTech",
+        "asset": "BNT324(DB-1311, B7-H3 ADC)",
+        "terms_disclosed": false,
+        "source_ids": [
+          "S32"
+        ],
+        "certainty": "unverified",
+        "deal_type": "collaboration",
+        "note": "BioNTech 6-K(2026-11-03)가 BNT324를 서술하나 계약 일자와 금액은 1차 출처에서 확인하지 못했다. 금액은 기재하지 않는다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore는 사용 한도 소진(2026-12-24 확인, 2027-01-22 재설정)으로 조회하지 못했다. Firecrawl도 크레딧 소진이다. Orange Book과 Purple Book 조회는 하지 않았다. B7-H3 항체, 링커와 페이로드, 방사성면역치료 관련 특허와 만료일은 미확인이다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "IDeate-Lung02가 chemotherapy 대비 전체생존에서 실패하면 B7-H3 ADC 계열의 서구 환자 효능 근거가 약해지고 I-DXd의 재신청 경로가 닫힌다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S8"
+        ]
+      },
+      {
+        "text": "중국 단독 3상 2건(ARTEMIS-008, TAISHAN-302)의 생존 이점이 다국가 시험(EMBOLD SCLC-301 등)에서 재현되지 않으면 계열 가치가 중국 환자 집단과 대조군 선택(topotecan)에 의존한 결과로 해석될 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S9"
+        ]
+      },
+      {
+        "text": "ILD 12% 수준(3등급 이상 4%)이 1차 병용이나 조기 라인 확장에서 허용 한도를 넘으면 사용 환자군이 제한된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S6"
+        ]
+      },
+      {
+        "text": "전립선 3상이 docetaxel 또는 호르몬 치료 대비 실패하면 SCLC 외 적응증 확장 가치가 사라지고 표적 가치는 SCLC와 골육종에 한정된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S15",
+          "S14"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "EMBOLD SCLC-301(NCT07099898) 1차 평가 완료",
+        "expected_date": "2027-11-05",
+        "source_ids": [
+          "S9"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "risvutatug rezetecan 중국 BLA 2건 NMPA 결정",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S12"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "I-DXd 재신청 판단(IDeate-Lung02 1차 평가 완료 등록일 2028-01-30은 12개월 밖)",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S3",
+          "S8"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "I-DXd 가속승인 철회에서 FDA가 부족하다고 본 것은 반응 지속기간(5.3개월), 단일군 설계, 대조군 부재 중 무엇이며 IDeate-Lung02 설계가 이를 해결하는가.",
+      "ARTEMIS-008과 TAISHAN-302의 생존 이점(위험비 0.46)은 중국 환자 집단과 topotecan 대조군에 의존하는가. 중국 외 환자에서의 재현 자료는 언제 나오는가.",
+      "ADC 독성(ILD 12%, 호중구 감소)은 페이로드 때문인가 B7-H3 발현 정상 조직 때문인가. 비표적 ADC 대조나 폐 조직 발현 자료가 있는가.",
+      "골육종에서 ARTEMIS-011의 3등급 이상 이상반응 93%와 용량 감량 71%가 소아와 청소년에서 허용되는가. 전체생존 자료는 언제 성숙하는가.",
+      "전립선암에서 vobramitamab duocarmazine이 실패한 원인은 표적 효능인가 duocarmycin 페이로드 독성인가. TOP1 ADC의 mCRPC 반응 자료는 있는가.",
+      "B7-H3 발현 선별이 필요한가. 현재 3상은 선별을 하지 않는 것으로 보이는데 발현 수준과 반응의 관계 자료가 있는가.",
+      "CAR-T와 T세포 인게이저는 ADC 3상 성공 이후에도 차별화 근거가 있는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "I-DXd가 미국에서 가속승인 신청을 철회했는데 B7-H3 표적 자체가 실패한 것인가.",
+        "answer_logic": {
+          "text": "그렇게 해석하기 어렵다. 철회는 단일군 2상 자료가 가속승인 요건을 충족하지 못한다는 FDA 협의 결과이고, 같은 표적의 다른 ADC 2종이 무작위 3상에서 위험비 0.46으로 전체생존을 개선했다. 다만 두 3상은 중국에서만 수행되었고 서구 환자 근거는 아직 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S6",
+            "S1",
+            "S2"
+          ]
+        }
+      },
+      {
+        "question": "B7-H3는 정상 조직에서도 발현하는데 안전한 표적인가.",
+        "answer_logic": {
+          "text": "확정된 on-target 독성 사례는 확인하지 못했다. 그러나 ADC 독성(골수 억제, ILD)이 페이로드 때문인지 표적 때문인지 대조 자료로 분리되지 않았다. 정상 조직 발현은 정량 자료를 확보하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S6",
+            "S38"
+          ]
+        }
+      },
+      {
+        "question": "후발 주자가 들어갈 자리가 있는가.",
+        "answer_logic": {
+          "text": "소세포폐암 2차 ADC 시장은 3상 4건이 진행 중이고 2건이 이미 양성이다. 남은 자리는 비ADC 모달리티, 전립선암, 골육종 등 아직 3상이 진행 중이거나 근거가 약한 적응증이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S13",
+            "S34"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "89Zr-risvutatug rezetecan PET 생체분포 시험(NCT07994142)",
+        "type": "면역 PET 영상 시험",
+        "vendor_or_source": "Amsterdam UMC(시험 등록 기준)",
+        "note": "미모집 상태. 환자 선별용 도구로 확정되지 않았다.",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "name": "68Ga B7-H3 나노바디 면역 PET(NCT07774533)",
+        "type": "면역 PET 영상 시험",
+        "vendor_or_source": "Peking University First Hospital(시험 등록 기준)",
+        "note": "골육종 대상 시험이다. 결과는 확인하지 못했다.",
+        "source_ids": [
+          "S56"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "안전성 liability 없음, 마우스 표현형 없음, tractability 항목 조회에 사용했다.",
+        "source_ids": [
+          "S48"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "41086386",
+        "title": "Ifinatamab Deruxtecan in Patients With Extensive-Stage Small Cell Lung Cancer: Primary Analysis of the Phase II IDeate-Lung01 Study",
+        "why": "I-DXd 가속승인 철회의 근거 자료인 단일군 2상. 확정 반응률 48.2%, 반응 지속기간 5.3개월",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "41926962",
+        "title": "Ifinatamab deruxtecan in patients with advanced solid tumours (IDeate-PanTumor01)",
+        "why": "다종 고형암 1/2상 용량 증량. 반응률 34%, 치료 관련 ILD 사망 1건",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "43112883",
+        "title": "Risvutatug rezetecan versus topotecan in relapsed small-cell lung cancer in China (ARTEMIS-008)",
+        "why": "B7-H3 ADC의 무작위 3상. 전체생존 위험비 0.46, ILD 12%",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "pmid": "42734213",
+        "title": "Tambotatug Pelitecan in Small-Cell Lung Cancer after Platinum-Based Therapy",
+        "why": "TAISHAN-302 3상. 전체생존 13.3개월 대 9.4개월, 위험비 0.46",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "42933637",
+        "title": "Efficacy and safety of risvutatug rezetecan versus gemcitabine-docetaxel in relapsed or refractory osteosarcoma (ARTEMIS-011)",
+        "why": "골육종 3상. 무진행생존 위험비 0.33, 전체생존은 미성숙",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "41791381",
+        "title": "HS-20093, a B7-H3-targeted antibody-drug conjugate in lung cancer: Results from the ARTEMIS-001 phase 1a/b trial",
+        "why": "용량 반응 독성과 3상 용량 8.0 mg/kg 선택 근거",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "pmid": "42487497",
+        "title": "Vobramitamab duocarmazine, an anti-B7-H3 antibody-drug conjugate, in patients with advanced solid tumors: Final results",
+        "why": "duocarmycin 페이로드 ADC의 중단 근거. 흉수와 피로가 투여를 제한",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "39775044",
+        "title": "Intracerebroventricular B7-H3-targeting CAR T cells for diffuse intrinsic pontine glioma: a phase 1 trial",
+        "why": "CAR-T 국소 투여 1상. 중앙 생존 10.7개월, 용량 제한 독성 1건",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "42562965",
+        "title": "Intracranial delivery of B7-H3-targeting CAR-T cells for recurrent glioblastoma: a phase 1 trial",
+        "why": "TX103 두개내 투여 1상. 중앙 생존 19.1개월",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "19544488",
+        "title": "B7-H3 is a potent inhibitor of human T-cell activation: No evidence for B7-H3 and TREML2 interaction",
+        "why": "인간 B7-H3의 억제 기능과 수용체 불확실성",
+        "source_ids": [
+          "S50"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "43112883",
+      "accessed": "2026-12-24",
+      "title": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008) (Lancet 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112883/"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "42734213",
+      "accessed": "2026-12-24",
+      "title": "Tambotatug Pelitecan in Small-Cell Lung Cancer after Platinum-Based Therapy (N Engl J Med 2026, TAISHAN-302)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42734213/"
+    },
+    {
+      "id": "S3",
+      "type": "company_release",
+      "value": "Merck 2026-09-25",
+      "accessed": "2026-12-24",
+      "title": "Ifinatamab deruxtecan biologics license application for certain patients with previously treated extensive-stage small cell lung cancer voluntarily withdrawn (Merck 보도자료 2026-09-25)",
+      "url": "https://merck.com/news/ifinatamab-deruxtecan-biologics-license-application-for-certain-patients-with-previously-treated-extensive-stage-small-cell-lung-cancer-voluntarily-withdrawn/"
+    },
+    {
+      "id": "S4",
+      "type": "company_release",
+      "value": "Merck 2026-04-13",
+      "accessed": "2026-12-24",
+      "title": "Ifinatamab deruxtecan granted priority review in the U.S. for adult patients with previously treated extensive-stage small cell lung cancer (Merck 보도자료 2026-04-13, PDUFA 2026-10-10, BTD 2025-08 언급)",
+      "url": "https://www.merck.com/news/ifinatamab-deruxtecan-granted-priority-review-in-the-u-s-for-adult-patients-with-previously-treated-extensive-stage-small-cell-lung-cancer-who-experienced-disease-progression-on-or-after-platinum-bas/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "42933637",
+      "accessed": "2026-12-24",
+      "title": "Efficacy and safety of risvutatug rezetecan versus gemcitabine-docetaxel in relapsed or refractory osteosarcoma: primary results from ARTEMIS-011 (Ann Oncol 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42933637/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "41086386",
+      "accessed": "2026-12-24",
+      "title": "Ifinatamab Deruxtecan in Patients With Extensive-Stage Small Cell Lung Cancer: Primary Analysis of the Phase II IDeate-Lung01 Trial (J Clin Oncol 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41086386/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "41926962",
+      "accessed": "2026-12-24",
+      "title": "Ifinatamab deruxtecan, a B7-H3-directed antibody-drug conjugate, in patients with advanced solid tumours (IDeate-PanTumor01): dose-escalation (Lancet Oncol 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41926962/"
+    },
+    {
+      "id": "S8",
+      "type": "nct",
+      "value": "NCT06203210",
+      "accessed": "2026-12-24",
+      "title": "IDeate-Lung02: I-DXd vs treatment of physician choice in relapsed SCLC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06203210"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT07099898",
+      "accessed": "2026-12-24",
+      "title": "EMBOLD SCLC-301: GSK5764227 (risvutatug rezetecan) vs topotecan in relapsed SCLC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT07099898"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "42487497",
+      "accessed": "2026-12-24",
+      "title": "Vobramitamab duocarmazine, an anti-B7-H3 antibody-drug conjugate, in patients with advanced solid tumors: Final results of a phase 1 cohort (Cancer 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42487497/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "40794737",
+      "accessed": "2026-12-24",
+      "title": "A Phase I, Open-Label, Dose Escalation Study of Enoblituzumab in Children and Young Adults with B7-H3-Expressing Relapsed or Refractory Solid Tumors (Cancer Res Commun 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40794737/"
+    },
+    {
+      "id": "S12",
+      "type": "company_release",
+      "value": "Hansoh 2026-12-01",
+      "accessed": "2026-12-24",
+      "title": "Hansoh: The Lancet published primary results from the Phase 3 ARTEMIS-008 study of risvutatug rezetecan (HS-20093) (보도자료, 중국 NMPA 우선심사 BLA 접수 서술 포함, Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/C9F293CAF71A8D08F1B6A6AFE2DDFD2E"
+    },
+    {
+      "id": "S13",
+      "type": "nct",
+      "value": "NCT06925737",
+      "accessed": "2026-12-24",
+      "title": "IDeate-Prostate01: I-DXd vs docetaxel in mCRPC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06925737"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT07365995",
+      "accessed": "2026-12-24",
+      "title": "BNT324 vs docetaxel in mCRPC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT07365995"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT07802704",
+      "accessed": "2026-12-24",
+      "title": "Risvutatug rezetecan vs enzalutamide or abiraterone in mCRPC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT07802704"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT05551117",
+      "accessed": "2026-12-24",
+      "title": "TAMARACK: vobramitamab duocarmazine in mCRPC, phase 2 (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT05551117"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "39775044",
+      "accessed": "2026-12-24",
+      "title": "Intracerebroventricular B7-H3-targeting CAR T cells for diffuse intrinsic pontine glioma: a phase 1 trial (Nat Med 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39775044/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "42562965",
+      "accessed": "2026-12-24",
+      "title": "Intracranial delivery of B7-H3-targeting CAR-T cells for recurrent glioblastoma: a phase 1 trial (Nat Med 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42562965/"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT02628535",
+      "accessed": "2026-12-24",
+      "title": "MGD009 (B7-H3 x CD3 DART) in B7-H3-expressing tumors, phase 1 (terminated)",
+      "url": "https://clinicaltrials.gov/study/NCT02628535"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT05585034",
+      "accessed": "2026-12-24",
+      "title": "XmAb808 with pembrolizumab, phase 1 (completed)",
+      "url": "https://clinicaltrials.gov/study/NCT05585034"
+    },
+    {
+      "id": "S21",
+      "type": "company_release",
+      "value": "Xencor 2026-12-01",
+      "accessed": "2026-12-24",
+      "title": "Xencor 투자자 콘퍼런스 2026-12-01 발언록: XmAb808과 pembrolizumab 병용 시험을 접고 CLDN6 x CD3와의 병용으로 전환 (Quartr 전사, Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/492A97602FC028A8DDFDE28CC2455951"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "37012549",
+      "accessed": "2026-12-24",
+      "title": "Neoadjuvant enoblituzumab in localized prostate cancer: a single-arm, phase 2 trial (Nat Med 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37012549/"
+    },
+    {
+      "id": "S23",
+      "type": "fda_approval",
+      "value": "Drugs@FDA openFDA 조회 2026-12-24",
+      "accessed": "2026-12-24",
+      "title": "openFDA Drugs@FDA 조회: ifinatamab, omburtamab 승인 기록 없음(NOT_FOUND)",
+      "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT06644781",
+      "accessed": "2026-12-24",
+      "title": "IDeate-Esophageal01: I-DXd in pretreated ESCC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06644781"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT06498479",
+      "accessed": "2026-12-24",
+      "title": "ARTEMIS-008: HS-20093 vs topotecan in relapsed SCLC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06498479"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT06612151",
+      "accessed": "2026-12-24",
+      "title": "TAISHAN-302: YL201 vs topotecan in relapsed SCLC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06612151"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT07739758",
+      "accessed": "2026-12-24",
+      "title": "YL201 + serplulimab in treatment-naive ES-SCLC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT07739758"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT06954246",
+      "accessed": "2026-12-24",
+      "title": "MHB088C vs physician choice in relapsed SCLC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06954246"
+    },
+    {
+      "id": "S29",
+      "type": "company_release",
+      "value": "Daiichi Sankyo Merck 2023-10-19",
+      "accessed": "2026-12-24",
+      "title": "Daiichi Sankyo and Merck Announce Global Development and Commercialization Collaboration for Three Daiichi Sankyo DXd ADCs (보도자료 전문 사본, Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/20E6E5F8C81738E4E09DEA5E859E2DBC"
+    },
+    {
+      "id": "S30",
+      "type": "company_release",
+      "value": "Hansoh HKEX 2023-12-20",
+      "accessed": "2026-12-24",
+      "title": "Hansoh Pharmaceutical 홍콩거래소 공시 2023-12-20: GSK에 HS-20093 독점 라이선스(선급 1.85억 달러, 마일스톤 최대 15.25억 달러) (Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/E5789798CE929D08D0BA744C43A3855D"
+    },
+    {
+      "id": "S31",
+      "type": "company_release",
+      "value": "MediLink 2026-01-08",
+      "accessed": "2026-12-24",
+      "title": "MediLink Has Signed an Additional Exclusive Licensing Agreement with Roche (YL201, 선급과 근시일 마일스톤 합계 5.7억 달러, PR Newswire 보도자료 사본, Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/38FC3D7568A3A294C625BDC939072560"
+    },
+    {
+      "id": "S32",
+      "type": "company_release",
+      "value": "BioNTech 6-K 2026-11-03",
+      "accessed": "2026-12-24",
+      "title": "BioNTech SE Form 6-K 2026-11-03: elfetabart drozuntecan(BNT324/DB-1311) B7-H3 ADC, FDA Fast Track(mCRPC), 희귀의약품 지정(ESCC, SCLC), 3상 NCT07365995 (EDGAR 사본, Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/8628904F0AEF47E34FA8C76B0241FA82"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT06935409",
+      "accessed": "2026-12-24",
+      "title": "ARTEMIS-011: HS-20093 vs gemcitabine plus docetaxel in osteosarcoma, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06935409"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07428993",
+      "accessed": "2026-12-24",
+      "title": "B7-H3-CAR T cells after upfront MAP chemotherapy in osteosarcoma, phase 2 (St. Jude)",
+      "url": "https://clinicaltrials.gov/study/NCT07428993"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT07680439",
+      "accessed": "2026-12-24",
+      "title": "Illuminate: BCB-276 B7-H3 CAR T in DIPG, phase 2 (BrainChild Bio)",
+      "url": "https://clinicaltrials.gov/study/NCT07680439"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT04897321",
+      "accessed": "2026-12-24",
+      "title": "B7-H3-specific CAR T for pediatric solid tumors, phase 1 (St. Jude)",
+      "url": "https://clinicaltrials.gov/study/NCT04897321"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT07593092",
+      "accessed": "2026-12-24",
+      "title": "XmAb541 and XmAb808 in advanced solid tumors, phase 1",
+      "url": "https://clinicaltrials.gov/study/NCT07593092"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "41055143",
+      "accessed": "2026-12-24",
+      "title": "IDeate-Lung02: a Phase 3 study of second-line ifinatamab deruxtecan in patients with relapsed small cell lung cancer (Future Oncol 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41055143/"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "28399408",
+      "accessed": "2026-12-24",
+      "title": "Eradication of Tumors through Simultaneous Ablation of CD276/B7-H3-Positive Tumor Cells and Tumor Vasculature (Cancer Cell 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28399408/"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "41791381",
+      "accessed": "2026-12-24",
+      "title": "HS-20093, a B7-H3-targeted antibody-drug conjugate in lung cancer: Results from the ARTEMIS-001 phase 1a/b trial (Cancer Cell 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41791381/"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT06526624",
+      "accessed": "2026-12-24",
+      "title": "ARTEMIS-009: HS-20093 consolidation in limited-stage SCLC, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06526624"
+    },
+    {
+      "id": "S42",
+      "type": "pmid",
+      "value": "42801277",
+      "accessed": "2026-12-24",
+      "title": "Clinical and therapeutic relevance of B7-H3 in sarcomas: molecular insights from a systematic review (J Drug Target 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42801277/"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06629597",
+      "accessed": "2026-12-24",
+      "title": "TAISHAN-301: YL201 in recurrent or metastatic nasopharyngeal carcinoma, phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06629597"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT03275402",
+      "accessed": "2026-12-24",
+      "title": "131I-omburtamab in neuroblastoma CNS/leptomeningeal metastases, phase 2/3 (terminated, business decision)",
+      "url": "https://clinicaltrials.gov/study/NCT03275402"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "32776718",
+      "accessed": "2026-12-24",
+      "title": "High B7-H3 expression is linked to increased risk of prostate cancer progression (Pathol Int 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32776718/"
+    },
+    {
+      "id": "S46",
+      "type": "pmid",
+      "value": "33937019",
+      "accessed": "2026-12-24",
+      "title": "The Expression of Three Negative Co-Stimulatory B7 Family Molecules in Small Cell Lung Cancer and Their Effect on Prognosis (Front Oncol 2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33937019/"
+    },
+    {
+      "id": "S47",
+      "type": "pmid",
+      "value": "23940627",
+      "accessed": "2026-12-24",
+      "title": "B7-H3 is overexpressed in patients suffering osteosarcoma and associated with tumor aggressiveness and metastasis (PLoS One 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23940627/"
+    },
+    {
+      "id": "S48",
+      "type": "open_targets",
+      "value": "ENSG00000103855",
+      "accessed": "2026-12-24",
+      "title": "Open Targets Platform 26.12, CD276 표적 페이지(tractability, 안전성 liability, 마우스 표현형, 연관 질환, dbXrefs 조회)",
+      "url": "https://platform.opentargets.org/target/ENSG00000103855"
+    },
+    {
+      "id": "S49",
+      "type": "pmid",
+      "value": "12925852",
+      "accessed": "2026-12-24",
+      "title": "The B7 family member B7-H3 preferentially down-regulates T helper type 1-mediated immune responses (Nat Immunol 2003)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12925852/"
+    },
+    {
+      "id": "S50",
+      "type": "pmid",
+      "value": "19544488",
+      "accessed": "2026-12-24",
+      "title": "B7-H3 is a potent inhibitor of human T-cell activation: No evidence for B7-H3 and TREML2 interaction (Eur J Immunol 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19544488/"
+    },
+    {
+      "id": "S51",
+      "type": "pmid",
+      "value": "24328742",
+      "accessed": "2026-12-24",
+      "title": "Murine b7-h3 is a co-stimulatory molecule for T cell activation (Monoclon Antib Immunodiagn Immunother 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24328742/"
+    },
+    {
+      "id": "S52",
+      "type": "pmid",
+      "value": "20141543",
+      "accessed": "2026-12-24",
+      "title": "Enhancement of effector CD8+ T-cell function by tumour-associated B7-H3 and modulation of its counter-receptor TLT-2 at tumour sites (Immunology 2010)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20141543/"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT06362252",
+      "accessed": "2026-12-24",
+      "title": "IDeate-Lung03: I-DXd + atezolizumab +/- carboplatin 1L ES-SCLC, phase 1b/2",
+      "url": "https://clinicaltrials.gov/study/NCT06362252"
+    },
+    {
+      "id": "S54",
+      "type": "other",
+      "value": "Reactome/SIGNOR/WikiPathways 조회 결과",
+      "accessed": "2026-12-24",
+      "title": "Reactome UniProt Q5ZPR3 경로 조회 404(경로 없음), SIGNOR Q5ZPR3 조회 결과 없음, WikiPathways 검색 엔드포인트 응답 불가(2026-12-24 조회)",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q5ZPR3/pathways?species=9606"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT07994142",
+      "accessed": "2026-12-24",
+      "title": "Biodistribution of 89Zr-risvutatug rezetecan in patients with solid tumors (Amsterdam UMC, not yet recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT07994142"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT07774533",
+      "accessed": "2026-12-24",
+      "title": "68Ga-B7-H3 nanobody immunoPET in osteosarcoma (Peking University First Hospital)",
+      "url": "https://clinicaltrials.gov/study/NCT07774533"
+    },
+    {
+      "id": "S57",
+      "type": "pmid",
+      "value": "40865373",
+      "accessed": "2026-12-24",
+      "title": "Impact of B7-H3 and DLL3 expression on the efficacy of PD-L1 blockade therapy in extensive-stage small cell lung cancer (Lung Cancer 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40865373/"
+    },
+    {
+      "id": "S58",
+      "type": "pmid",
+      "value": "30655315",
+      "accessed": "2026-12-24",
+      "title": "CAR T Cells Targeting B7-H3, a Pan-Cancer Antigen, Demonstrate Potent Preclinical Activity Against Pediatric Solid Tumors and Brain Tumors (Clin Cancer Res 2019)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30655315/"
+    },
+    {
+      "id": "S59",
+      "type": "pmid",
+      "value": "41564857",
+      "accessed": "2026-12-24",
+      "title": "c-JUN enhances CRISPR knockin anti-B7-H3 CAR T cell function in small cell lung cancer and thoracic SMARCA4-deficient undifferentiated tumor (Cell Rep Med 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41564857/"
+    },
+    {
+      "id": "S60",
+      "type": "pmid",
+      "value": "42012455",
+      "accessed": "2026-12-24",
+      "title": "B7-H3 Gene Expression Shapes Prognosis and Therapeutic Opportunities across Patient Groups with Prostate Cancer (Clin Cancer Res 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42012455/"
+    },
+    {
+      "id": "S61",
+      "type": "company_release",
+      "value": "Roche 2026-09-13",
+      "accessed": "2026-12-24",
+      "title": "Roche collaborator MediLink announces phase III data for Tam-Peli (YL201) in relapsed SCLC (보도자료, YL201 구조와 FDA 희귀의약품 지정 서술, Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/7ECE4A47D6481A867F02CD912AB883C8"
+    },
+    {
+      "id": "S62",
+      "type": "pmid",
+      "value": "35414591",
+      "accessed": "2026-12-24",
+      "title": "Dual checkpoint targeting of B7-H3 and PD-1 with enoblituzumab and pembrolizumab in advanced solid tumors: interim results (J Immunother Cancer 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35414591/"
+    },
+    {
+      "id": "S63",
+      "type": "company_release",
+      "value": "Xencor 10-Q 2026-08-05",
+      "accessed": "2026-12-24",
+      "title": "Xencor Form 10-Q FY2026 Q2: XmAb541(CLDN6 x CD3)과 XmAb808(B7-H3 x CD28) 1상 병용 (EDGAR 사본, Bigdata.com 경유)",
+      "url": "https://app.bigdata.com/documents/8A0B81940125548B350CD86B8B583041"
+    },
+    {
+      "id": "S64",
+      "type": "pmid",
+      "value": "42251292",
+      "accessed": "2026-12-24",
+      "title": "B7-H3 membranous expression correlates with histological grading in a two-center cohort of 133 pre-treatment bone and soft tissue sarcoma samples (BMC Cancer 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42251292/"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT05914116",
+      "accessed": "2026-12-24",
+      "title": "DB-1311/BNT324 phase 1/2a in advanced solid tumors",
+      "url": "https://clinicaltrials.gov/study/NCT05914116"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT06008366",
+      "accessed": "2026-12-24",
+      "title": "7MW3711 phase 1/2 in advanced solid tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06008366"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT07831863",
+      "accessed": "2026-12-24",
+      "title": "7MW3711 vs docetaxel in squamous NSCLC, phase 3 (not yet recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT07831863"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT03729596",
+      "accessed": "2026-12-24",
+      "title": "MGC018 (vobramitamab duocarmazine) with or without MGA012 in advanced solid tumors, phase 1/2",
+      "url": "https://clinicaltrials.gov/study/NCT03729596"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT02923180",
+      "accessed": "2026-12-24",
+      "title": "Neoadjuvant enoblituzumab (MGA271) in localized prostate cancer, phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT02923180"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT02982941",
+      "accessed": "2026-12-24",
+      "title": "Enoblituzumab (MGA271) in children with B7-H3-expressing solid tumors, phase 1",
+      "url": "https://clinicaltrials.gov/study/NCT02982941"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT06500819",
+      "accessed": "2026-12-24",
+      "title": "Autologous B7-H3 CAR T cells in relapsed/refractory solid tumors, phase 1 (Stanford)",
+      "url": "https://clinicaltrials.gov/study/NCT06500819"
+    },
+    {
+      "id": "S72",
+      "type": "company_release",
+      "value": "GSK Hansoh 2023-12-20 보도",
+      "accessed": "2026-12-24",
+      "title": "GSK와 Hansoh의 HS-20093 라이선스 발표 요약(The Fly 2023-12-20, 선급 1.85억 달러, 마일스톤 15.25억 달러, 로열티)",
+      "url": "https://app.bigdata.com/documents/22D6F370773268B4DB20444100AFDC46"
+    }
+  ]
+}

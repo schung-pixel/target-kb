@@ -1,0 +1,3146 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "IGHE",
+    "hgnc_id": "HGNC:5522",
+    "approved_name": "immunoglobulin heavy constant epsilon",
+    "aliases": [
+      "IgE 중쇄 불변부(epsilon heavy chain constant region)",
+      "IgE heavy chain constant region"
+    ],
+    "isoform_focus": "해당 없음. 유전자 단위 키이며 변이나 아형으로 나누지 않는다. 약물이 겨냥하는 실체는 이 유전자가 만드는 IgE 단백질(분비형과 막 결합형 B세포 수용체 형태 포함)이다",
+    "isoforms": [
+      {
+        "name": "IgE 중쇄 불변부(분비형과 막 결합형 구분 없음)",
+        "transcript": "UniProt P01854",
+        "expression": "조직별 발현 분포는 미확인. IG 유전자로 B세포와 형질세포에서 재배열 후 발현",
+        "basis": {
+          "text": "UniProt는 이 단백질을 면역글로불린 중쇄 불변부로 기술하며 막 결합형(B세포 수용체)과 분비형 면역글로불린 모두를 포괄한다. 이 문서의 약물은 혈중 유리 IgE를 겨냥한다. 아형별 구분은 본 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000211891",
+    "uniprot": [
+      "P01854"
+    ],
+    "locus": "14번 염색체 면역글로불린 중쇄(IGH) 좌위, GRCh38 14:105,597,691-105,601,728, 마이너스 가닥 (Ensembl, Open Targets 26.12 biotype IG_C_gene)",
+    "protein_family": "면역글로불린 중쇄 불변(constant) 유전자 계열. 항원 특이성을 정하는 가변부와 결합해 완전한 IgE 중쇄를 이룬다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이 이상으로 작성했다. 4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 모두 제안이며 사용자 확정이 필요하다. 기준 키 IGHE는 IgE 중쇄 불변부 유전자이고 약물 표적은 IgE 단백질이다. Novartis와 Excellergy 거래는 Novartis 원문으로 확인했다(상한 20억 달러는 선급과 마일스톤 합산이며 선급이 아니다). GSK와 RAPT 거래는 원문 열람에 실패해 2차 제목 수준으로만 적었다. 특허는 접근 불가다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "XOLAIR": "2026-11-13",
+      "OMLYCLO": "2026-10-06"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99. R-HSA-2454202 하위 이벤트 직접 조회",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "38407394",
+      "title": "Omalizumab for the Treatment of Multiple Food Allergies (NEJM 2024, OUtMATCH Stage 1)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38407394/"
+    },
+    {
+      "id": "S2",
+      "type": "nct",
+      "value": "NCT03881696",
+      "title": "Omalizumab as Monotherapy and as Adjunct Therapy to Multi-Allergen OIT in Food Allergic Participants (CoFAR-11, OUtMATCH)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03881696"
+    },
+    {
+      "id": "S3",
+      "type": "fda_label",
+      "value": "XOLAIR BLA103976 (openFDA label, set_id 7f6a2191-adfb-48b9-9bfa-0d9920479f0d, effective 2026-11-13)",
+      "title": "XOLAIR (omalizumab) prescribing information via openFDA drug label API",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:omalizumab"
+    },
+    {
+      "id": "S4",
+      "type": "fda_approval",
+      "value": "BLA103976 Drugs@FDA submissions (ORIG 2003-06-20; SUPPL 5211 2014-03-21; SUPPL 5235 2020-11-30; SUPPL 5245 2024-02-16)",
+      "title": "Drugs@FDA via openFDA drugsfda API, XOLAIR Genentech BLA103976",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:omalizumab"
+    },
+    {
+      "id": "S5",
+      "type": "fda_approval",
+      "value": "BLA761399 OMLYCLO (omalizumab-igec) Celltrion, ORIG approved 2025-03-07; label set_id 0cfb7a85-6b8a-4530-aa3f-5a6aa7422d73 effective 2026-10-06",
+      "title": "Drugs@FDA and openFDA label for OMLYCLO",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:omalizumab"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "38008109",
+      "title": "Efficacy and safety of ligelizumab in adults and adolescents with chronic spontaneous urticaria: results of two phase 3 randomised controlled trials (PEARL-1, PEARL-2)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38008109/"
+    },
+    {
+      "id": "S7",
+      "type": "nct",
+      "value": "NCT03580369",
+      "title": "Ligelizumab CSU phase III PEARL-1",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03580369"
+    },
+    {
+      "id": "S8",
+      "type": "nct",
+      "value": "NCT03580356",
+      "title": "Ligelizumab CSU phase III PEARL-2",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03580356"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT04984876",
+      "title": "Efficacy and Safety of QGE031 (Ligelizumab) in Patients With Peanut Allergy",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04984876"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "41555809",
+      "title": "Efficacy and Safety of Ligelizumab in Individuals With Confirmed Peanut Allergy (Allergy 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41555809/"
+    },
+    {
+      "id": "S11",
+      "type": "nct",
+      "value": "NCT05678959",
+      "title": "Long-term Extension Study of Ligelizumab in Food Allergy",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05678959"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT04210843",
+      "title": "Study of Efficacy and Safety of Ligelizumab in CSU Patients Who Completed a Previous Study (terminated, strategic decision)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04210843"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "31577874",
+      "title": "Ligelizumab for Chronic Spontaneous Urticaria (NEJM 2019, phase 2b)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31577874/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "39785096",
+      "title": "CT-P39 Compared With Reference Omalizumab in Chronic Spontaneous Urticaria: Results From a Double-Blind, Randomized, Active-Controlled, Phase 3 Study",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39785096/"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT04426890",
+      "title": "To Compare Efficacy and Safety of CT-P39 and EU-approved Xolair in Patients With CSU",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04426890"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT04976192",
+      "title": "Study to Compare Efficacy and Safety of TEV-45779 With XOLAIR in Adults With Chronic Idiopathic Urticaria",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04976192"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT05774639",
+      "title": "Study to Compare Efficacy Safety and Immunogenicity of ADL-018 With XOLAIR in Adults With Chronic Idiopathic Urticaria",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05774639"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT07220811",
+      "title": "Phase 2b Study of RPT904 as Monotherapy in Participants With IgE-Mediated Food Allergy (sponsor RAPT Therapeutics, a member of the GSK plc group)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07220811"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT07402213",
+      "title": "Trial of JYB1904 Injection in Adult Patients With Chronic Spontaneous Urticaria (phase 3)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07402213"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT06509334",
+      "title": "Trial of JYB1904 in Chronic Spontaneous Urticaria (phase 2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06509334"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT06438757",
+      "title": "Trial of JYB1904 in Patients With Allergic Asthma (phase 2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06438757"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT07959328",
+      "title": "Study of Efficacy and Safety of JYB1904 in Moderate-to-severe Seasonal Allergic Rhinitis Patients",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07959328"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT07356713",
+      "title": "A Study to Find a Suitable Dose of Exl-111 for Further Research (phase 1, Excellergy)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07356713"
+    },
+    {
+      "id": "S24",
+      "type": "company_release",
+      "value": "Novartis media release 2026-03-27, Novartis agrees to acquire Excellergy, Inc.",
+      "title": "Novartis agrees to acquire Excellergy, Inc., building allergy leadership with next-generation anti-IgE innovation",
+      "accessed": "2026-12-24",
+      "url": "https://www.novartis.com/news/media-releases/novartis-agrees-acquire-excellergy-inc-building-allergy-leadership-next-generation-anti-ige-innovation"
+    },
+    {
+      "id": "S25",
+      "type": "press",
+      "value": "GSK 인수 RAPT Therapeutics (2차 보도 제목 수준, 원문 미열람)",
+      "title": "pharmexec 'GSK Enters $2.2 Billion Definitive Agreement to Acquire RAPT Therapeutics' 및 GSK 'completes acquisition of RAPT Therapeutics' 검색 결과 제목. 원문 열람 실패(프록시 403)",
+      "accessed": "2026-12-24",
+      "url": "https://www.pharmexec.com/view/gsk-enters-2-billion-definitive-agreement-acquire-rapt-therapeutics"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT05298215",
+      "title": "UB-221 IV Infusion as add-on therapy in CSU (phase 2, status UNKNOWN)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05298215"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT03632291",
+      "title": "UB-221 as add-on therapy in CSU patients (phase 1, completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03632291"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "35912861",
+      "title": "IgE-neutralizing UB-221 mAb, distinct from omalizumab and ligelizumab, exhibits CD23-mediated IgE downregulation and relieves urticaria symptoms",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35912861/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "40545597",
+      "title": "LP-003, a novel high-affinity anti-IgE antibody for inadequately controlled seasonal allergic rhinitis: phase 2",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40545597/"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT07785063",
+      "title": "Efficacy, Safety and Pharmacokinetics of LP-003 in Peanut Allergic Patients (phase 2, not yet recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07785063"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT07816432",
+      "title": "LP-003 Injection in Participants With Wheat Allergy (phase 2, not yet recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07816432"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT03280550",
+      "title": "Omalizumab in CRSwNP, POLYP 1 (phase 3, results posted)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03280550"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT03280537",
+      "title": "Omalizumab in CRSwNP, POLYP 2 (phase 3, results posted)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03280537"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "23432142",
+      "title": "Omalizumab for the treatment of chronic idiopathic or spontaneous urticaria (NEJM 2013)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23432142/"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "11529281",
+      "title": "The anti-IgE antibody omalizumab reduces exacerbations and steroid requirement in allergic asthmatics",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11529281/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "31913280",
+      "title": "The mechanistic and functional profile of the therapeutic anti-IgE antibody ligelizumab differs from omalizumab",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31913280/"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "27194387",
+      "title": "Structural basis of omalizumab therapy and omalizumab-mediated IgE exchange",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27194387/"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "41081658",
+      "title": "High-affinity omalizumab variants with optimized disruptive potency prevent anaphylaxis in vivo",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41081658/"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "23103871",
+      "title": "Accelerated disassembly of IgE-receptor complexes by a disruptive macromolecular inhibitor",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23103871/"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "24679845",
+      "title": "Incidence of malignancy in patients with moderate-to-severe asthma treated with or without omalizumab (EXCELS)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24679845/"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "42507431",
+      "title": "Treatment of Multifood Allergy With Omalizumab or Multiallergen Oral Immunotherapy: A Randomized Clinical Trial (JAMA Pediatr 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42507431/"
+    },
+    {
+      "id": "S42",
+      "type": "open_targets",
+      "value": "IGHE ENSG00000211891, Open Targets Platform 26.12",
+      "title": "Open Targets Platform 26.12 target IGHE (biotype IG_C_gene, clinical candidates 8, tractability, associations)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000211891"
+    },
+    {
+      "id": "S43",
+      "type": "other",
+      "value": "P01854 IGHE_HUMAN",
+      "title": "UniProt P01854 Immunoglobulin heavy constant epsilon",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P01854"
+    },
+    {
+      "id": "S44",
+      "type": "other",
+      "value": "ENSG00000211891 IGHE, HGNC:5522, chr14 105,597,691-105,601,728 (-), biotype IG_C_gene",
+      "title": "Ensembl REST lookup symbol IGHE (description: immunoglobulin heavy constant epsilon [Source:HGNC Symbol;Acc:HGNC:5522])",
+      "accessed": "2026-12-24",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/IGHE"
+    },
+    {
+      "id": "S45",
+      "type": "reactome",
+      "value": "R-HSA-2454202",
+      "title": "Reactome Fc epsilon receptor (FCERI) signaling (database version 99)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-2454202"
+    },
+    {
+      "id": "S46",
+      "type": "reactome",
+      "value": "R-HSA-9724685",
+      "title": "Reactome event: IgE binds omalizumab (R-HSA-9724685), IgE binds FCERI (R-HSA-9725206)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9724685"
+    },
+    {
+      "id": "S47",
+      "type": "other",
+      "value": "ClinicalTrials.gov API v2 검색 2026-12-24 (ozureprubart, JYB1904, RPT904, UB-221, Exl-111, LP-003, ligelizumab, omalizumab biosimilar)",
+      "title": "ClinicalTrials.gov 검색 질의 기록(경쟁 집계용)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/api/v2/studies"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT07408869",
+      "title": "A Phase 1 Study of Cizutamig in IgE Mediated Diseases (WITHDRAWN, sponsor decision, Candid Therapeutics)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07408869"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "IGHE(IgE 중쇄 불변부) 산물인 IgE를 막는 anti-IgE는 천식, CSU, CRSwNP, 식품알레르기 4개 적응증에서 FDA 승인으로 검증된 타깃이며 바이오시밀러까지 나왔다. 남은 진입 여지는 장기지속과 디스럽티브 차세대인데 Novartis(Excellergy)와 GSK(RAPT)가 이미 선점했다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "note": "제안, 사용자 확정 필요"
+    },
+    "key_risks": [
+      {
+        "text": "omalizumab 계열은 라벨에 아나필락시스 박스 경고가 있고 투여는 의료기관에서 시작해야 한다. 차세대 약물이 이 부담을 줄였는지는 임상 자료가 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "text": "고친화 항체 ligelizumab은 CSU 3상에서 위약 대비 우월했으나 omalizumab 대비 우월성을 입증하지 못했고 Novartis가 CSU 개발을 중단했다. 친화도 상승만으로는 임상 우위가 보장되지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S12"
+        ]
+      },
+      {
+        "text": "차세대 후보(ozureprubart, Exl-111)는 대조군 비교 효능 자료가 없다. Exl-111은 1상이고 ozureprubart의 식품알레르기 2b상 1차 평가 완료 예상은 2027-03(등록 정보)이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S23",
+          "S18"
+        ]
+      },
+      {
+        "text": "대형 제약사가 차세대 축을 이미 확보했다(Novartis는 Excellergy 인수 합의, GSK는 RAPT 인수). 후발 진입자는 모달리티나 적응증 차별화 없이는 자리가 좁다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S18"
+        ],
+        "note": "GSK 인수는 2차 제목과 ClinicalTrials.gov 스폰서 표기로만 확인"
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "ozureprubart(RPT904) 식품알레르기 2b상(NCT07220811) 1차 평가 완료",
+        "expected_date": "2027-03-16(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 후보 파일은 회사 IR 기준 자료 공개를 2027년 상반기로 적었으나 IR 원문은 열람하지 못했다",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "JYB1904(ozureprubart) CSU 3상(NCT07402213, 중국) 1차 평가 완료",
+        "expected_date": "2027-06-07(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 모집 중",
+        "source_ids": [
+          "S19"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "Exl-111 1상(NCT07356713) 1차 평가 완료와 Novartis의 Excellergy 인수 종결",
+        "expected_date": "1상 2026-12-07(등록상 예정). 인수 종결은 Novartis가 2026년 하반기로 예상",
+        "basis": "ClinicalTrials.gov 등록 정보와 Novartis 보도자료(종결 여부는 본 조회에서 확인하지 못함)",
+        "source_ids": [
+          "S23",
+          "S24"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "식품알레르기에서 omalizumab 무작위 3상(OUtMATCH Stage 1)이 땅콩 600 mg 이상 내약 1차 평가변수를 충족했다(67% 대 7%). FDA는 2024-02-16 IgE 매개 식품알레르기 적응증을 추가했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ]
+          },
+          {
+            "text": "천식(2003), CSU(2014), CRSwNP(2020)에서도 omalizumab이 FDA 승인을 받았다. CRSwNP 3상 2건(POLYP 1, 2)은 비용종 점수와 코막힘 점수에서 위약 대비 개선을 보였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S32",
+              "S33",
+              "S35",
+              "S34"
+            ]
+          },
+          {
+            "text": "서로 다른 약물의 독립 재현이 있다. ligelizumab은 CSU 3상 2건에서 위약 대비 UAS7를 개선했고, 식품알레르기 3상에서 240 mg군이 1차 평가변수를 충족했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S10"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "ligelizumab은 CSU 3상에서 omalizumab 대비 우월하지 않았고(PEARL-1, 2), 식품알레르기 3상은 목표 효능 미달 판단으로 조기 종료되었다. 친화도가 높은 anti-IgE의 추가 이득은 입증되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S10"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "승인 적응증 4개가 모두 상이어서 범위별 등급은 같다. 승인은 FDA만 확인했다(EU, 일본 등 미확인). 인간 유전학은 자료 없음이라 상향 보정은 하지 않았다. 차세대 모달리티(장기지속, 디스럽티브)는 같은 표적(IgE)이지만 대조군 효능 자료가 없다. 이를 검증 수준 범위로 나누면 대표가 하가 되어 표적 검증 수준을 오도하므로 차별화와 경쟁 축에서 모달리티로 나눴다. 상위 모델 검토 필요.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "IgE 매개 식품알레르기(1세 이상, FDA 2024)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "OUtMATCH Stage 1 무작위 3상 1차 평가변수 충족(79/118 대 4/59)과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "대표 범위. 사실상 모든 승인 범위가 같은 등급이며, 가장 최근 승인 범위를 대표로 두었다"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "중등도-중증 알레르기 천식",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 대조 시험에서 악화 58% 감소(안정 스테로이드기)와 FDA 승인(2003).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S35",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "가장 앞선(최초 승인) 범위"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 자발성 두드러기(CSU)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "omalizumab 3상(NEJM 2013)에서 300 mg군 주당 가려움 점수 -9.8 대 위약 -5.1, FDA 승인(2014). ligelizumab PEARL이 위약 대비 재현.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S34",
+                  "S4",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비용종을 동반한 만성 부비동염(CRSwNP)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "POLYP 1, 2 3상에서 비용종 점수와 코막힘 점수 개선, FDA 승인(2020).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S32",
+                  "S33",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "IgE 매개 식품알레르기(1세 이상, FDA 2024)"
+          },
+          "lowest": {
+            "grade": "상",
+            "scope": "IgE 매개 식품알레르기(1세 이상, FDA 2024)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "omalizumab(Xolair)이 4개 적응증으로 승인되었고 바이오시밀러 omalizumab-igec(Omlyclo)가 2025-03-07 FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S5"
+            ]
+          },
+          {
+            "text": "omalizumab 바이오시밀러 TEV-45779(Teva)와 ADL-018(Kashiv)의 CSU 비교 3상이 완료되었다. 규제 진행 상황은 미확인이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S17"
+            ]
+          },
+          {
+            "text": "신규 anti-IgE 가운데 3상 진행 중인 것은 JYB1904(ozureprubart)의 중국 CSU 3상 1건이다. ligelizumab 3상은 종료되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S12"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "신규 모달리티(비바이오시밀러)만 보면 3상 진행 중 프로그램이 1개뿐이고 승인된 차세대 약물은 없다(중). 식품알레르기 적응증도 2상 이하 3건이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S18",
+              "S30"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표는 더 치열한 범위(omalizumab 계열)를 택했다. 가장 앞선(승인) 범위인 omalizumab 계열의 등급이 상이다. 엄밀히 3상 진행 중 경쟁이 2개 이상은 아니고(바이오시밀러 3상은 완료), 승인과 3상 완료 프로그램을 포함해 상으로 제안한다. 판단이 갈려 상위 검토가 필요하다. 집계 기준일 2026-12-24, ClinicalTrials.gov 연구자 주도 임상은 제외.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "omalizumab 계열(원약 Xolair와 바이오시밀러 Omlyclo, TEV-45779, ADL-018)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2개(Xolair, Omlyclo)와 3상 완료 바이오시밀러 2개. 3상 진행 중 경쟁 2개 이상 요건은 엄밀히는 불충족.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S5",
+                  "S16",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "더 치열한 범위. 가장 앞선(승인) 범위의 등급이기도 하다"
+          },
+          {
+            "scope_type": "modality",
+            "scope": "신규 anti-IgE(고친화, 장기지속, 디스럽티브: ozureprubart, Exl-111, UB-221, LP-003, ligelizumab)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물 없음. 3상은 JYB1904(CSU, 중국) 1건 진행, ligelizumab은 3상 종료, 나머지 2상 이하.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S19",
+                  "S12",
+                  "S23",
+                  "S26",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "식품알레르기",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 omalizumab 1개. 3상 진행 중 경쟁 없음(ligelizumab 3상 종료). 2상은 ozureprubart(2b상 진행), LP-003(땅콩, 밀 2상 모집 예정).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S9",
+                  "S18",
+                  "S30",
+                  "S31"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "승인은 있으나 3상 경쟁이 없어 표의 상 요건에 맞지 않아 중으로 적음"
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "omalizumab 라벨에 아나필락시스 박스 경고가 있다. 천식 임상시험에서 3/3507(0.1%), 시판 후 자발 보고 기준 최소 0.2%로 추정된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "임상시험에서 악성 신생물이 omalizumab군 20/4127(0.5%), 대조군 5/2236(0.2%)에서 관찰되었다. 이후 관찰 연구(EXCELS)는 별도 평가했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S40"
+            ]
+          },
+          {
+            "text": "표적이 분비형 IgE라 조직 발현 제한이 없고, OUtMATCH에서 안전성 평가변수는 주사 부위 반응 외에 위약과 차이가 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S42"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "OUtMATCH에서 이상반응은 주사 부위 반응을 빼면 군 간 차이가 없어 안전성이 상에 가깝다는 해석이 가능하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "치료 중단율 10% 미만을 확인하지 못해 기준 검증이 불가했다(미확인). 박스 경고가 있으나 생명 유지 조직 발현이나 개발 중단을 부른 on-target 독성은 없어 하는 아니라고 판단했다. 판단이 갈리는 구간이라 낮은 쪽인 중으로 제안한다. 차세대 약물(ozureprubart, Exl-111)의 안전성 자료는 1상 이하라 미확인이다."
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "omalizumab은 효능과 안전성 근거가 4개 적응증에 걸쳐 확립되었고 바이오시밀러가 승인되어 기존 항체 복제만으로는 차별화 여지가 없다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S5"
+            ]
+          },
+          {
+            "text": "남은 공백은 투여 간격(ozureprubart 2b상은 8주와 12주 투여군), 디스럽티브 기전(수용체 결합 IgE 해리), CSU 비반응군이지만 Novartis(Exl-111)와 GSK(ozureprubart)가 선점했다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S24"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "차세대 축에는 아직 대조군 비교 자료가 없고(Exl-111 1상, ozureprubart 2b상 진행) 임상 우위가 입증되지 않아, 선점 주자가 약속한 이점이 확인되기 전까지 후발 여지는 열려 있다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23",
+              "S18"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표는 가장 낮은 범위(바이오시밀러, 하)로 두었다. 차세대 모달리티와 식품알레르기 범위는 중이다. 바이오시밀러 범위를 대표에서 제외하면 노드 등급은 중이 된다. 사용자 판단 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "omalizumab 바이오시밀러",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "승인된 omalizumab-igec와 3상 완료 후보가 있고 효능 차이를 내세울 수 없으며 경쟁은 가격과 접근성이다.",
+                "kind": "analysis",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S16",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "가장 낮은 범위"
+          },
+          {
+            "scope_type": "modality",
+            "scope": "차세대 anti-IgE(장기지속, 디스럽티브, 고친화)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(투여 편의성, 비반응군)은 명확하나 Novartis와 GSK가 이미 임상에 들어왔다. ligelizumab은 고친화만으로 우위를 못 보였다.",
+                "kind": "analysis",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S23",
+                  "S18",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "IgE 매개 식품알레르기",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 omalizumab은 알레르기 반응 감소 용도이며 음식 회피와 병용하고 응급 치료로는 쓸 수 없다. 공백은 있으나 ozureprubart 2b상이 이미 진행 중이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "기준 키 IGHE는 면역글로불린 중쇄 ε(epsilon) 불변부를 암호화하는 면역글로불린 불변(IG_C) 유전자이며 IgE 중쇄의 불변부를 뜻한다. 약물이 겨냥하는 실체는 이 유전자가 만드는 분비형 IgE 단백질(리간드)이지 유전자 자체나 특정 IgE 클론이 아니다. IGHE는 약물 개발 맥락에서 'IgE'를 대표하는 유전자 키로 쓴다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44",
+          "S43",
+          "S42"
+        ],
+        "note": "Ensembl 설명 'immunoglobulin heavy constant epsilon', biotype IG_C_gene. UniProt P01854는 면역글로불린 중쇄 불변부로 기술한다."
+      },
+      {
+        "text": "항원 특이성은 가변부가 정하므로 IGHE 산물은 모든 IgE에 공통이다. 그래서 anti-IgE 항체는 항원 종류와 무관하게 IgE 전체를 줄이거나 수용체 결합을 막는다. 유전자 자체를 조절(siRNA, 편집)하는 접근은 Open Targets 약물 목록에 없다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S42",
+          "S43"
+        ],
+        "note": "Open Targets 임상 후보 8건은 모두 항체 또는 단백질이다(omalizumab, ligelizumab, ozureprubart, quilizumab, FB-825, lesigercept, talizumab, MEDI-4212)."
+      },
+      {
+        "text": "IgE는 비만세포와 호염기구의 고친화 수용체 FcεRI에 결합해 있다가 알레르겐에 의해 교차결합되면 세포를 활성화한다. 저친화 수용체 CD23은 UB-221 연구에서 IgE 생성 조절 축으로 언급된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45",
+          "S3",
+          "S28"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "분비형 면역글로불린은 체액성 면역의 효과 단계를 매개한다. IgE의 정상 생리 기능(기생충 방어 등)과 선택적 IgE 결핍 시 표현형은 본 조회에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43"
+        ],
+        "note": "결손 시 변화는 미확인. Open Targets 마우스 표현형은 IGHE에 0건이다."
+      },
+      {
+        "text": "Open Targets 26.12에서 IGHE의 안전성 책임(safety liabilities)은 등록이 없고 유전적 제약 지표 항목은 있으나 수치는 본 조회에서 읽지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S42"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "알레르겐이 FcεRI에 결합한 IgE를 교차결합하면 LYN 인산화, SYK 모집, LAT 인산화가 일어나 비만세포와 호염기구가 활성화된다(Reactome FCERI 신호).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "text": "omalizumab은 IgE가 FcεRI에 결합하는 것을 막고 FcεRI를 하향조절한다. 알레르기 천식에서는 호산구와 IL-4, IL-5, IL-13 감소가 관찰되었다. CSU에서 정확한 기전은 라벨상 확립되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "IgE 매개 알레르기 질환 전반(IgE 단백질의 병태 기여)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "IGHE 유전자 변이가 질환을 일으킨다는 유전학 근거는 본 조회에서 없다(Open Targets 상위 연관 질환은 임상과 문헌 점수만 있음). IgE 차단이 천식, CSU, CRSwNP, 식품알레르기에서 임상 효과를 보였다는 점이 병태 기여를 뒷받침하는 간접 근거다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42",
+            "S1",
+            "S4"
+          ],
+          "note": "점수는 임상 성공확률이 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "중등도-중증 지속성 알레르기 천식(6세 이상, 흡입 스테로이드 부족 조절)",
+        "stage": "승인",
+        "basis": {
+          "text": "Xolair와 Omlyclo 라벨에 6세 이상 상시 항원 피부반응 양성 천식으로 등재되어 있다. FDA 최초 승인 2003-06-20.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5"
+          ],
+          "note": "EU와 일본 승인은 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "만성 자발성 두드러기(CSU, 12세 이상, H1 항히스타민 부족 반응)",
+        "stage": "승인",
+        "basis": {
+          "text": "Xolair 라벨 등재. FDA 승인 2014-03-21(SUPPL 5211, 날짜와 라벨 이력 대조).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "note": "승인서 본문은 열람하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "비용종을 동반한 만성 부비동염(CRSwNP, 18세 이상 add-on)",
+        "stage": "승인",
+        "basis": {
+          "text": "Xolair 라벨 등재. FDA 승인 2020-11-30(SUPPL 5235, 날짜와 라벨 이력 대조).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S32",
+            "S33"
+          ],
+          "note": "승인서 본문은 열람하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "IgE 매개 식품알레르기(1세 이상, 우발 노출 시 알레르기 반응과 아나필락시스 감소)",
+        "stage": "승인",
+        "basis": {
+          "text": "2024-02-16 FDA 승인(SUPPL 5245). 음식 회피와 병용하며 응급 치료로 쓰지 않는다. OUtMATCH 3상 근거.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S1"
+          ],
+          "note": "승인서 본문은 열람하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "계절성과 통년성 알레르기 비염(JYB1904, LP-003)",
+        "stage": "임상",
+        "basis": {
+          "text": "JYB1904 계절성 알레르기 비염 2/3상(NCT07959328)은 모집 전이다. LP-003은 계절성 알레르기 비염 2상에서 TNSS 개선을 보고했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "땅콩과 밀 알레르기(LP-003 2상)",
+        "stage": "임상",
+        "basis": {
+          "text": "LP-003 땅콩(NCT07785063)과 밀(NCT07816432) 2상이 모집 전이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "땅콩 알레르기(ligelizumab 3상, 개발 종료)",
+        "stage": "임상",
+        "basis": {
+          "text": "3상(NCT04984876)에서 240 mg군이 1차 평가변수를 충족했으나 조기 종료되었고 연장 연구도 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10",
+            "S11"
+          ],
+          "note": "개발 종료로 사실상 비활성."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "세 방식이 있다. (1) 중화: 유리 IgE에 결합해 FcεRI 결합을 막고 FcεRI 발현을 낮춘다(omalizumab, ligelizumab). (2) 디스럽티브: 이미 수용체에 결합한 IgE를 해리시켜 탈감작을 빠르게 한다(Exl-111 설계, 학술 DARPin과 변이 항체). (3) CD23 매개 IgE 하향(UB-221).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S24",
+          "S38",
+          "S39",
+          "S28"
+        ],
+        "note": "Exl-111의 해리 기전은 회사 설계 주장이며 임상 확인 전이다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "IgE의 직접 결합 상대는 FcεRI(고친화 수용체)와 anti-IgE 항체다. Reactome에 IgE binds FCERI(R-HSA-9725206)와 IgE binds omalizumab(R-HSA-9724685)이 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46",
+            "S45",
+            "S37"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome Fc epsilon receptor (FCERI) signaling(R-HSA-2454202)에 IgE의 FCERI 결합, 알레르겐 의존 응집, LYN, SYK, LAT 인산화, MAPK, Ca2+, NF-kB 하위 경로가 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 26.12에서 IGHE의 마우스 표현형은 0건이다. 인간 IgE를 knock-in한 마우스와 사이노몰구스 원숭이가 UB-221 약리 평가에 쓰였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42",
+            "S28"
+          ],
+          "note": "IgE 결손 마우스 문헌은 본 조회에서 확인하지 않았다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "분비 면역글로불린으로 암세포 필수 유전자 분석(DepMap)에 해당성이 낮아 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "조회 생략"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "중화 항체(omalizumab): 유리 IgE 감소와 FcεRI 하향. 비용 효율은 총 IgE와 체중 기반 용량표에 의존한다(천식은 기준 IgE 30-700 IU/mL 조건).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "고친화 항체(ligelizumab): 기전과 기능이 omalizumab과 다르다고 보고되었다. CSU에서 omalizumab 대비 우월하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S6"
+          ]
+        },
+        {
+          "text": "디스럽티브와 장기지속(Exl-111, ozureprubart): 설계상 수용체 결합 IgE 해리와 투여 간격 연장을 노린다. ozureprubart 2b상은 8주와 12주 투여군을 포함한다. 임상 효능은 미확인이다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S24",
+            "S18"
+          ],
+          "note": "효과 주장은 회사 설계 설명 수준이다."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "FcεRI 발현(고친화 수용체 하향 여부). 라벨에 FcεRI 하향조절이 기전으로 기재.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "LYN과 SYK 활성(수용체 근위 키나아제). Reactome 이벤트 기준.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        {
+          "text": "LAT 인산화와 하위 Ca2+, MAPK 경로(비만세포 탈과립과 사이토카인 분비). Reactome 이벤트 기준.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈청 유리 IgE. UB-221 CSU 2상의 1차 평가변수가 유리 IgE 변화이고 omalizumab 라벨도 유리 IgE 감소를 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S3"
+          ]
+        },
+        {
+          "text": "호염기구와 비만세포의 FcεRI 발현, 호염기구 활성화 시험. 라벨은 FcεRI 하향조절을 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "CSU에서 anti-IgE 반응은 일부에서 부족하며 라벨은 CSU에서 omalizumab의 정확한 기전이 확립되지 않았다고 적는다. IgE 비의존 활성화 경로의 기여는 본 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "ligelizumab이 omalizumab 대비 우월하지 않았다는 점은 IgE 친화도 외의 병리 요소(IgE 비의존 경로)가 남을 가능성을 시사한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "해석이며 직접 증거는 아니다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 알레르겐이 FcεRI에 결합한 IgE를 교차결합한다. anti-IgE는 이 이전 단계에서 IgE를 격리하거나(omalizumab) 수용체에서 떼어낸다(디스럽티브).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S46"
+          ]
+        },
+        {
+          "text": "2단계. LYN이 FcεRI 베타와 감마 서브유닛을 인산화하고 SYK가 모집되어 인산화된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        {
+          "text": "3단계. SYK가 LAT를 인산화해 Ca2+, MAPK, NF-kB 하위 경로를 열고 비만세포와 호염기구가 탈과립한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome R-HSA-2454202 이벤트에서 수동 선별한 연결이다. SIGNOR와 WikiPathways는 조회하지 않았다. 효과 방향은 이벤트 명칭으로 단순화했다.",
+        "edges": [
+          {
+            "source": "IGHE(IgE)",
+            "target": "FCER1A(FcεRI)",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9725206",
+            "note": "IgE binds FCERI"
+          },
+          {
+            "source": "IGHE(IgE)",
+            "target": "omalizumab",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9724685",
+            "note": "IgE binds omalizumab"
+          },
+          {
+            "source": "FCER1A(FcεRI)",
+            "target": "LYN",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-2454208",
+            "note": "Phosphorylation of beta and gamma subunits by LYN"
+          },
+          {
+            "source": "FCER1A(FcεRI)",
+            "target": "SYK",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-2454240",
+            "note": "Recruitment of SYK to p-FCERI gamma subunit"
+          },
+          {
+            "source": "SYK",
+            "target": "LAT",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-2730843",
+            "note": "Phosphorylation of LAT by p-SYK"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "알레르겐이 FcεRI 결합 IgE를 교차결합해 LYN, SYK, LAT 경로로 탈과립하는 정상 경로 옆에, 중화 항체가 유리 IgE를 격리하는 지점과 디스럽티브 항체가 수용체 결합 IgE를 떼어내는 지점을 나란히 표시하는 그림.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "Open Targets 26.12에서 IGHE의 상위 연관 질환(천식, CRSwNP, 두드러기)은 임상과 문헌 점수만 있고 유전학 데이터형 점수가 없다. IG 좌위는 유전자형 분석에서 취급이 특수하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "총 IgE 수준의 GWAS나 IGH 좌위 희귀변이 근거는 본 조회에서 확인하지 않았다. 없다는 뜻이 아니라 찾지 못했다는 뜻이다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "인과 대상은 '유전자와 질환의 인과'가 아니라 '표적 단백질 IgE의 병태 기여'다. 유전학 기둥은 자료 없음이며 검증 수준 보정에 쓰지 않았다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "약리학적 억제는 구조(Pennington 2016), 인간 IgE knock-in 마우스와 사이노몰구스(UB-221), 변이 omalizumab의 생체 내 아나필락시스 예방에서 복수 모델로 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S28",
+            "S38"
+          ]
+        },
+        {
+          "text": "디스럽티브 억제는 수용체 결합 IgE를 해리시켜 탈감작을 가속한다는 기전 근거가 있다(DARPin).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "유전적 제거(IgE 결손) 표현형은 Open Targets에 0건이고 문헌은 본 조회에서 확인하지 않았다. 유전적과 약리학적 양쪽 입증 요건(상)을 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 방식이 확인되지 않아 중. 종간 차이로 인간 IgE knock-in 모델이 필요하다는 점이 한계다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "식품알레르기 무작위 3상(OUtMATCH)에서 1차 평가변수를 충족하고 FDA 승인을 받았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S4"
+          ]
+        },
+        {
+          "text": "천식, CSU, CRSwNP 3상과 승인이 있고 ligelizumab이 CSU에서 독립 재현했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S34",
+            "S32",
+            "S6"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "ligelizumab의 CSU 우월성 실패와 식품알레르기 3상 종료는 친화도 상승 접근의 PoC가 약함을 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S10"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "승인 적응증 4개 모두 상. 승인은 FDA만 확인했다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "IgE 매개 식품알레르기",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "OUtMATCH 3상 1차 평가변수 충족, FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S1",
+                "S4"
+              ]
+            }
+          ],
+          "representative": true,
+          "note": "대표 범위"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "알레르기 천식",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "안정 스테로이드기 악화 58% 감소, FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S35",
+                "S4"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "가장 앞선 범위"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "CSU",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 용량 의존적 개선과 승인, ligelizumab 재현.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S34",
+                "S6"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "indication",
+          "scope": "CRSwNP",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "POLYP 1과 2 3상에서 비용종 점수와 코막힘 점수 개선, 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S32",
+                "S33"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 IgE와 인간 IgE의 서열 차이로 인간 anti-IgE는 인간 IgE knock-in 모델이나 영장류에서 평가한다(UB-221 연구).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "UB-221은 사이노몰구스와 인간 IgE knock-in 마우스에서 평가되었다. 다른 약물의 종간 교차반응성은 본 조회에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "유리 IgE, FcεRI 발현, 호염기구 활성화가 PD 후보다. UB-221 2상은 유리 IgE를 1차 평가변수로 쓴다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S3"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "ligelizumab은 omalizumab보다 IgE 결합 친화도가 높으나 CSU 3상에서 omalizumab 대비 우월하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S36"
+        ]
+      },
+      {
+        "text": "OUtMATCH는 소아와 청소년 177명 분석이다. FDA 라벨은 168명 중 소아 165명을 기준으로 땅콩 68% 대 5%를 기재하고 논문은 67% 대 7%다. 분석 집단 정의 차이로 보이며 직접 확인하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "note": "차이는 분석 집단 기준 차이로 추정."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "디스럽티브와 장기지속 항체가 임상에서 omalizumab 대비 이점(반응 속도, 투여 간격, 아나필락시스 위험 감소)을 입증하는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "식품알레르기에서 anti-IgE 중단 후 내약성이 유지되는가. 약물 투여 중에만 효과가 있는지는 본 조회에서 확인하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "총 IgE가 높거나 체중이 큰 환자의 용량 한계가 신규 약물로 해소되는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "IgG1 중화 단클론 항체(omalizumab, 바이오시밀러 omalizumab-igec)",
+        "binding_site": "유리 IgE. IgE의 FcεRI 결합 부위를 막는다(구조는 Pennington 2016)",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "승인 4개 적응증과 바이오시밀러까지 입증된 모달리티다. Open Targets 접근성에서 항체 승인 약물이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5",
+            "S42",
+            "S37"
+          ]
+        }
+      },
+      {
+        "modality": "고친화 항체(ligelizumab)",
+        "binding_site": "IgE. omalizumab과 기전과 기능이 다르다고 보고",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "CSU 3상에서 omalizumab 대비 우월하지 않았고 식품알레르기 3상은 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S6",
+            "S10"
+          ]
+        }
+      },
+      {
+        "modality": "장기지속, 디스럽티브 항체(ozureprubart, Exl-111)",
+        "binding_site": "Exl-111은 반감기 연장, 고친화, 수용체 결합 IgE 해리를 노리는 설계(회사 설명)",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "Exl-111은 1상, ozureprubart는 식품알레르기 2b상과 중국 CSU 3상이다. 효능은 미확인이다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S24",
+            "S18",
+            "S19"
+          ]
+        }
+      },
+      {
+        "modality": "CD23 매개 IgE 하향 항체(UB-221)",
+        "binding_site": "IgE. CD23 결합 IgE에 결합",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "UB-221 CSU 2상은 상태 UNKNOWN(등록 갱신 정체)이다. 효능 자료는 본 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S28"
+          ]
+        }
+      },
+      {
+        "modality": "소분자, 올리고뉴클레오티드, 유전자 수준 억제",
+        "binding_site": "해당 없음",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "Open Targets 접근성에서 소분자와 기타 모달리티의 임상 항목은 모두 거짓이고 항체만 승인 약물이 있다. IgE 단백질의 큰 구조상 소분자 접근은 시도 기록이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "IgE는 분비형 혈중 단백질이며 막 결합형은 B세포 수용체 형태다. 조직 단위 발현 분포는 본 조회에서 확인하지 않았다. IG 유전자라 일반 발현 지도의 해석이 제한적이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S42"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "아나필락시스는 라벨 박스 경고이며 제1회 투여 후에도, 1년 후에도 발생한다. 의료기관에서 투여를 시작하고 관찰해야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        },
+        {
+          "text": "임상시험 악성 신생물 20/4127(0.5%) 대 5/2236(0.2%). 이후 관찰 연구 EXCELS에서 별도 평가되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S40"
+          ]
+        },
+        {
+          "text": "OUtMATCH에서 omalizumab군에 주사 부위 반응이 더 많았고 다른 안전성 평가변수는 군 간 차이가 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "Omlyclo 라벨에도 같은 아나필락시스 박스 경고가 있어 계열 전반의 라벨 효과다. ligelizumab PEARL에서 새로운 안전성 신호는 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "치료역 산출 근거를 확보하지 못했다."
+      },
+      "toxicity_items": [
+        {
+          "event": "아나필락시스",
+          "rate": "3/3507 (0.1%, 천식 시판 전 임상시험). 시판 후 자발 보고 추정 최소 0.2%",
+          "drug": "omalizumab (Xolair)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨은 시판 전 시험 3/3507과 시판 후 최소 0.2%(노출 약 57,300명 기준 추정)를 기재한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "기전 귀속은 확정되지 않아 unresolved."
+          }
+        },
+        {
+          "event": "악성 신생물",
+          "rate": "20/4127 (0.5%) 대 5/2236 (0.2%) 대조",
+          "drug": "omalizumab (Xolair)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 5.2. 관찰 기간 대부분 1년 미만이며 인과는 확립되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S40"
+            ]
+          }
+        },
+        {
+          "event": "주사 부위 반응",
+          "rate": "미확인(군 간 차이 있음, 수치 미확인)",
+          "drug": "omalizumab (OUtMATCH)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "OUtMATCH 요약에서 안전성 평가변수는 주사 부위 반응만 omalizumab군에서 더 많았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "알레르기 천식, CSU, CRSwNP, 식품알레르기 유병률",
+          "value": "미확인",
+          "arm": "해당 없음",
+          "population": "전 세계",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "본 조회에서 1차 문헌 수치를 확보하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "omalizumab 천식(FDA)",
+          "criterion": "상시 항원 피부반응 양성 또는 시험관내 반응, 기준 총 IgE 30-700 IU/mL와 체중 150 kg 이하(임상시험 포함 조건)",
+          "assay": "피부반응 검사, 혈청 총 IgE",
+          "source_ids": [
+            "S3"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "omalizumab 식품알레르기(FDA, OUtMATCH)",
+          "criterion": "땅콩 100 mg 이하와 다른 2개 식품 300 mg 이하에서 용량 제한 증상(이중맹검 위약대조 식품 유발 시험), 용량은 총 IgE와 체중으로 결정",
+          "assay": "DBPCFC, 혈청 총 IgE",
+          "source_ids": [
+            "S3",
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "omalizumab CSU(FDA)",
+          "criterion": "12세 이상, H1 항히스타민 치료에도 증상 지속. 바이오마커 요건 없음",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S3"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "ozureprubart(RPT904) 식품알레르기 2b상",
+          "criterion": "12-55세 IgE 매개 식품알레르기. 세부 선별 기준은 미확인",
+          "assay": "DBPCFC(1차 평가), 선별 세부 미확인",
+          "source_ids": [
+            "S18"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 적응증에 승인 동반진단 요건은 확인되지 않았다. 천식과 식품알레르기는 총 IgE와 체중 기반 용량표를 쓴다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "arm": "해당 없음",
+          "population": "IgE 매개 알레르기 4개 적응증",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "지역별 유병률과 중증도 비율을 확보하지 못해 산출하지 않았다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준일 2026-12-24. ClinicalTrials.gov API v2 질의: ozureprubart, RPT904, JYB1904, UB-221, Exl-111, ligelizumab, TEV-45779, ADL-018, CT-P39, LP-003, 'anti-IgE antibody phase 2 food allergy', 'omalizumab food allergy', 'omalizumab chronic rhinosinusitis nasal polyps'. 연구자 주도 임상은 집계에서 제외했다. Open Targets 26.12에는 quilizumab(2상), FB-825(2상), lesigercept(2상), talizumab(2상), MEDI-4212(1상)도 올라 있으나 현재 상태와 중단 사유는 확인하지 못해 프로그램으로 세지 않았다. Candid Therapeutics의 cizutamig 1상(NCT07408869, IgE 매개 질환)은 스폰서 결정으로 철회(WITHDRAWN)되어 세지 않았다.",
+      "programs": [
+        {
+          "drug": "omalizumab (Xolair)",
+          "company": "Genentech(BLA 보유, openFDA), Novartis(공동 개발 참여, 논문 소속 기준)",
+          "modality": "IgG1 항IgE 단클론 항체",
+          "highest_phase": "승인",
+          "indication": "알레르기 천식, CRSwNP, 식품알레르기, CSU",
+          "status": "FDA 최초 승인 2003-06-20. CSU 2014-03-21, CRSwNP 2020-11-30, 식품알레르기 2024-02-16. 라벨 효력 2026-11-13",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S1",
+            "S32"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "전신 생물학 제제(add-on)",
+          "key_trials": [
+            "NCT03881696",
+            "NCT03280550",
+            "NCT03280537"
+          ],
+          "note": "EU와 일본 등 다른 지역 승인은 확인하지 못했다. 식품알레르기는 승인 시점 기준 최초의 anti-IgE 식품알레르기 적응증이다.",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "omalizumab-igec (Omlyclo)",
+          "company": "Celltrion",
+          "modality": "omalizumab 바이오시밀러",
+          "highest_phase": "승인",
+          "indication": "알레르기 천식, CRSwNP, 식품알레르기, CSU(라벨 동일)",
+          "status": "FDA 승인 2025-03-07(BLA761399). 라벨 효력 2026-10-06. CT-P39 CSU 3상에서 동등성 입증",
+          "source_ids": [
+            "S5",
+            "S14",
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04426890"
+          ],
+          "note": "FDA 상호교환성 지정 여부는 openFDA에서 확인하지 못했다(미확인).",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "TEV-45779",
+          "company": "Teva",
+          "modality": "omalizumab 바이오시밀러",
+          "highest_phase": "3상",
+          "indication": "CSU(만성 특발성 두드러기)",
+          "status": "3상(NCT04976192) 완료, 608명. 규제 제출 및 승인 상태 미확인",
+          "source_ids": [
+            "S16"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04976192"
+          ]
+        },
+        {
+          "drug": "ADL-018",
+          "company": "Kashiv BioSciences",
+          "modality": "omalizumab 바이오시밀러",
+          "highest_phase": "3상",
+          "indication": "CSU",
+          "status": "3상(NCT05774639) 완료, 600명. 결과 미게시. 규제 상태 미확인",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05774639"
+          ]
+        },
+        {
+          "drug": "ligelizumab (QGE031)",
+          "company": "Novartis",
+          "modality": "고친화 항IgE 단클론 항체",
+          "highest_phase": "3상",
+          "indication": "CSU, 땅콩 알레르기",
+          "status": "CSU 3상(PEARL-1, 2) 완료 후 Novartis가 전략적 결정으로 CSU 개발 중단(안전성 사유 아님, 등록 기록). 땅콩 3상은 효능 미달 판단으로 조기 종료, 연장 연구도 종료",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8",
+            "S12",
+            "S9",
+            "S10",
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT03580369",
+            "NCT03580356",
+            "NCT04984876",
+            "NCT05678959"
+          ],
+          "note": "개발 중단 공식 보도자료는 확인하지 못했고 ClinicalTrials.gov 종료 사유에 의존했다."
+        },
+        {
+          "drug": "ozureprubart (JYB1904, RPT904)",
+          "company": "GSK(RAPT Therapeutics 인수, 2차 제목 확인), Jemincare(JYB1904 중국 임상 스폰서)",
+          "modality": "장기지속 항IgE 단클론 항체(투여 8주, 12주 군 설계)",
+          "highest_phase": "3상",
+          "indication": "CSU(중국 3상), 식품알레르기(2b상), 천식, 알레르기 비염",
+          "status": "중국 CSU 3상(NCT07402213) 모집 중, 식품알레르기 2b상(NCT07220811) 진행 중(등록 110명), 천식 2상 완료, CSU 2상 상태 UNKNOWN",
+          "source_ids": [
+            "S19",
+            "S18",
+            "S21",
+            "S20",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07402213",
+            "NCT07220811",
+            "NCT06438757",
+            "NCT06509334"
+          ],
+          "note": "JYB1904와 ozureprubart가 같은 약물이라는 연결은 Open Targets 약물 기록(동의어)과 ClinicalTrials.gov의 RPT904 스폰서 표기에 근거한다. JYB1904 권리 이전 계약 원문은 확인하지 못했다."
+        },
+        {
+          "drug": "Exl-111",
+          "company": "Excellergy(Novartis 인수 합의, 종결 미확인)",
+          "modality": "반감기 연장 고친화 항IgE 항체(수용체 결합 IgE 해리 설계, 회사 주장)",
+          "highest_phase": "1상",
+          "indication": "알레르기 질환(건강 시험대상자 SAD/MAD)",
+          "status": "1상(NCT07356713) 모집 중, 70명 예정. 효능 자료 없음",
+          "source_ids": [
+            "S23",
+            "S24"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07356713"
+          ]
+        },
+        {
+          "drug": "cizutamig(참고, 집계 제외)",
+          "company": "Candid Therapeutics",
+          "modality": "IgE 매개 질환 1상(작용 기전 미확인)",
+          "highest_phase": "1상",
+          "indication": "IgE 매개 질환",
+          "status": "1상(NCT07408869)은 스폰서 결정으로 철회(WITHDRAWN). 프로그램 집계에서 제외",
+          "source_ids": [
+            "S48",
+            "S47"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07408869"
+          ],
+          "note": "anti-IgE 항체인지 여부는 등록 제목만으로 확인하지 못했다."
+        },
+        {
+          "drug": "UB-221",
+          "company": "United BioPharma",
+          "modality": "CD23 매개 IgE 하향 항IgE 항체",
+          "highest_phase": "2상",
+          "indication": "CSU",
+          "status": "2상(NCT05298215) 상태 UNKNOWN(등록 갱신 정체). 1상 완료",
+          "source_ids": [
+            "S26",
+            "S27",
+            "S28"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05298215",
+            "NCT03632291"
+          ]
+        },
+        {
+          "drug": "LP-003",
+          "company": "Longbio Pharma (Suzhou)",
+          "modality": "고친화 항IgE 인간화 단클론 항체",
+          "highest_phase": "2상",
+          "indication": "계절성 알레르기 비염(2상 보고), 땅콩 알레르기와 밀 알레르기(2상 모집 전)",
+          "status": "계절성 알레르기 비염 2상에서 TNSS 개선 보고. 땅콩 2상(NCT07785063)과 밀 2상(NCT07816432)은 모집 전",
+          "source_ids": [
+            "S29",
+            "S30",
+            "S31"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07785063",
+            "NCT07816432"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "omalizumab (OUtMATCH Stage 1, 식품알레르기)",
+        "trial_id": "NCT03881696",
+        "metrics": [
+          {
+            "name": "땅콩 600 mg 이상 단회 섭취(용량 제한 증상 없음)",
+            "value": "67",
+            "unit": "퍼센트",
+            "arm": "omalizumab",
+            "population": "1-17세 다식품 알레르기 (분석 177명)",
+            "trial_id": "NCT03881696",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 7% (4/59)",
+            "effect_measure": "proportion",
+            "numerator": "79",
+            "denominator": "118"
+          },
+          {
+            "name": "캐슈 1000 mg 이상 섭취",
+            "value": "41",
+            "unit": "퍼센트",
+            "arm": "omalizumab",
+            "population": "같은 시험",
+            "trial_id": "NCT03881696",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 3%",
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "우유 1000 mg 이상 섭취",
+            "value": "66",
+            "unit": "퍼센트",
+            "arm": "omalizumab",
+            "population": "같은 시험",
+            "trial_id": "NCT03881696",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 10%",
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "달걀 1000 mg 이상 섭취",
+            "value": "67",
+            "unit": "퍼센트",
+            "arm": "omalizumab",
+            "population": "같은 시험",
+            "trial_id": "NCT03881696",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 0%",
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안전성 평가변수는 주사 부위 반응이 omalizumab군에서 더 많은 것 외에 위약과 차이가 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "omalizumab (POLYP 1, CRSwNP)",
+        "trial_id": "NCT03280550",
+        "metrics": [
+          {
+            "name": "24주 비용종 점수 변화(최소제곱 평균 차이)",
+            "value": "-1.14",
+            "unit": "점",
+            "arm": "omalizumab",
+            "population": "CRSwNP (n=138)",
+            "trial_id": "NCT03280550",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -1.59 ~ -0.69, P<0.0001",
+            "comparator": "위약",
+            "effect_measure": "other"
+          },
+          {
+            "name": "24주 코막힘 점수 변화(최소제곱 평균 차이)",
+            "value": "-0.55",
+            "unit": "점",
+            "arm": "omalizumab",
+            "population": "CRSwNP (n=138)",
+            "trial_id": "NCT03280550",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -0.84 ~ -0.25, P=0.0004",
+            "comparator": "위약",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "상세 안전성 수치 미확인(등록 결과 중 효능만 읽음).",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "omalizumab (POLYP 2, CRSwNP)",
+        "trial_id": "NCT03280537",
+        "metrics": [
+          {
+            "name": "24주 비용종 점수 변화(최소제곱 평균 차이)",
+            "value": "-0.59",
+            "unit": "점",
+            "arm": "omalizumab",
+            "population": "CRSwNP (n=127)",
+            "trial_id": "NCT03280537",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -1.05 ~ -0.12, P=0.014",
+            "comparator": "위약",
+            "effect_measure": "other"
+          },
+          {
+            "name": "24주 코막힘 점수 변화(최소제곱 평균 차이)",
+            "value": "-0.50",
+            "unit": "점",
+            "arm": "omalizumab",
+            "population": "CRSwNP (n=127)",
+            "trial_id": "NCT03280537",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -0.80 ~ -0.19, P=0.0017",
+            "comparator": "위약",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "상세 안전성 수치 미확인(등록 결과 중 효능만 읽음).",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "ligelizumab (PEARL-1, CSU)",
+        "trial_id": "NCT03580369",
+        "metrics": [
+          {
+            "name": "12주 UAS7 변화, 72 mg 대 위약(추정 치료 차이)",
+            "value": "-8.0",
+            "unit": "점",
+            "arm": "ligelizumab 72 mg",
+            "population": "H1 항히스타민 불응 CSU 성인",
+            "trial_id": "NCT03580369",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -10.6 ~ -5.4",
+            "comparator": "위약"
+          },
+          {
+            "name": "12주 UAS7 변화, 120 mg 대 위약",
+            "value": "-8.0",
+            "unit": "점",
+            "arm": "ligelizumab 120 mg",
+            "population": "같은 시험",
+            "trial_id": "NCT03580369",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -10.5 ~ -5.4",
+            "comparator": "위약"
+          },
+          {
+            "name": "12주 UAS7 변화, 72 mg 대 omalizumab 300 mg",
+            "value": "0.7",
+            "unit": "점",
+            "arm": "ligelizumab 72 mg",
+            "population": "같은 시험",
+            "trial_id": "NCT03580369",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -1.2 ~ 2.5",
+            "comparator": "omalizumab 300 mg",
+            "note": "우월하지 않음"
+          },
+          {
+            "name": "12주 UAS7 변화, 120 mg 대 omalizumab 300 mg",
+            "value": "0.7",
+            "unit": "점",
+            "arm": "ligelizumab 120 mg",
+            "population": "같은 시험",
+            "trial_id": "NCT03580369",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -1.1 ~ 2.5",
+            "comparator": "omalizumab 300 mg",
+            "note": "우월하지 않음"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "새로운 안전성 신호는 ligelizumab과 omalizumab 모두에서 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ligelizumab (PEARL-2, CSU)",
+        "trial_id": "NCT03580356",
+        "metrics": [
+          {
+            "name": "12주 UAS7 변화, 72 mg 대 위약",
+            "value": "-10.0",
+            "unit": "점",
+            "arm": "ligelizumab 72 mg",
+            "population": "H1 항히스타민 불응 CSU 성인",
+            "trial_id": "NCT03580356",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -12.6 ~ -7.4",
+            "comparator": "위약"
+          },
+          {
+            "name": "12주 UAS7 변화, 120 mg 대 위약",
+            "value": "-11.1",
+            "unit": "점",
+            "arm": "ligelizumab 120 mg",
+            "population": "같은 시험",
+            "trial_id": "NCT03580356",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -13.7 ~ -8.5",
+            "comparator": "위약"
+          },
+          {
+            "name": "12주 UAS7 변화, 72 mg 대 omalizumab 300 mg",
+            "value": "0.4",
+            "unit": "점",
+            "arm": "ligelizumab 72 mg",
+            "population": "같은 시험",
+            "trial_id": "NCT03580356",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -1.4 ~ 2.2",
+            "comparator": "omalizumab 300 mg",
+            "note": "우월하지 않음"
+          },
+          {
+            "name": "12주 UAS7 변화, 120 mg 대 omalizumab 300 mg",
+            "value": "-0.7",
+            "unit": "점",
+            "arm": "ligelizumab 120 mg",
+            "population": "같은 시험",
+            "trial_id": "NCT03580356",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -2.5 ~ 1.1",
+            "comparator": "omalizumab 300 mg",
+            "note": "우월하지 않음"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "새로운 안전성 신호는 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ligelizumab (땅콩 알레르기 3상)",
+        "trial_id": "NCT04984876",
+        "metrics": [
+          {
+            "name": "12주 땅콩 600 mg 이상 내약, 240 mg",
+            "value": "44.7",
+            "unit": "퍼센트",
+            "arm": "ligelizumab 240 mg",
+            "population": "땅콩 알레르기 6-55세",
+            "trial_id": "NCT04984876",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S9"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 4.3% (1/23)",
+            "note": "조기 종료 후 분석. 주요 2차 평가변수는 사전 계획된 검정 전략에서 유의성에 도달하지 못함",
+            "effect_measure": "proportion",
+            "numerator": "21",
+            "denominator": "47"
+          },
+          {
+            "name": "12주 땅콩 600 mg 이상 내약, 120 mg",
+            "value": "15.7",
+            "unit": "퍼센트",
+            "arm": "ligelizumab 120 mg",
+            "population": "같은 시험",
+            "trial_id": "NCT04984876",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S9"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 4.3% (1/23)",
+            "effect_measure": "proportion",
+            "numerator": "8",
+            "denominator": "51"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "새로운 안전성 신호는 없었다. 맹검 자료 검토에서 목표 효능에 미달하리라는 증거로 조기 종료되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "omalizumab-igec (CT-P39, CSU 동등성)",
+        "trial_id": "NCT04426890",
+        "metrics": [
+          {
+            "name": "12주 주당 가려움 점수(ISS7) 변화 차이, CT-P39 300 mg 대 EU 기준 omalizumab 300 mg",
+            "value": "0.77",
+            "unit": "점",
+            "arm": "CT-P39 300 mg",
+            "population": "CSU 성인 (n=619 무작위, TP1)",
+            "trial_id": "NCT04426890",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -0.37 ~ 1.90(글로벌 분석)",
+            "comparator": "EU 승인 omalizumab 300 mg",
+            "note": "사전 정의 동등성 한계 이내"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "치료 관련 이상반응 1건 이상 비율은 군 간 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "위약(OUtMATCH 대조군, 음식 회피)",
+        "trial_id": "NCT03881696",
+        "source_ids": [
+          "S1"
+        ],
+        "metrics": [
+          {
+            "name": "땅콩 600 mg 이상 단회 섭취",
+            "value": "7",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "1-17세 다식품 알레르기",
+            "trial_id": "NCT03881696",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "proportion",
+            "numerator": "4",
+            "denominator": "59"
+          }
+        ]
+      },
+      {
+        "regimen": "위약(CSU, 항히스타민 지속 NEJM 2013 시험)",
+        "trial_id": "미확인",
+        "source_ids": [
+          "S34"
+        ],
+        "metrics": [
+          {
+            "name": "12주 주당 가려움 점수 변화",
+            "value": "-5.1",
+            "unit": "점",
+            "arm": "위약",
+            "population": "CSU 성인 (n=323 시험 전체)",
+            "trial_id": "미확인",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "omalizumab 300 mg -9.8",
+            "note": "75 mg군 -5.9 (P=0.46), 150 mg군 -8.1 (P=0.001)",
+            "effect_measure": "other"
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "ligelizumab CSU",
+        "stage_stopped": "3상 완료 후 개발 중단",
+        "source_ids": [
+          "S6",
+          "S12"
+        ],
+        "reason": {
+          "text": "PEARL-1, 2에서 위약 대비 우월했으나 omalizumab 대비 우월하지 않았다. 연장 연구 NCT04210843은 'Novartis의 전략적 결정으로 CSU 개발 중단, 안전성 사유 아님'으로 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S12"
+          ]
+        }
+      },
+      {
+        "program": "ligelizumab 땅콩 알레르기",
+        "stage_stopped": "3상 조기 종료",
+        "source_ids": [
+          "S9",
+          "S10",
+          "S11"
+        ],
+        "reason": {
+          "text": "맹검 자료 검토에서 목표 효능을 충족하지 못하리라는 증거로 종료. 240 mg군은 1차 평가변수를 충족했으나 주요 2차 평가변수는 사전 계획 검정에서 유의성에 도달하지 못했다. 연장 연구도 스폰서 결정으로 종료.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S9",
+            "S11"
+          ]
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "승인된 omalizumab 계열과 바이오시밀러가 포진해 같은 기전의 복제 접근은 진입 여지가 없다. 진입은 장기지속, 디스럽티브, 투여 편의성 등 임상 차별 근거가 있는 접근에 한정된다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S4"
+        ]
+      },
+      {
+        "text": "식품알레르기는 승인이 omalizumab 1개이고 3상 경쟁이 없다. 2상 이하(ozureprubart, LP-003)만 있어 비어 있는 단계이나 GSK가 선두다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S18",
+          "S30"
+        ]
+      },
+      {
+        "text": "Novartis(Excellergy 인수 합의)와 GSK(RAPT 인수)가 차세대 두 축을 확보했다. 후발 진입자는 이들과 공존하거나 비중첩 모달리티(예: IgE 생산 B세포 억제 등, 본 조회에서 임상 자료 확인하지 못함)를 찾아야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S18"
+        ],
+        "note": "비중첩 모달리티 가능성은 해석이며 근거 자료는 확인하지 못했다."
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "ozureprubart 식품알레르기 2b상(NCT07220811) 1차 평가 결과",
+        "why_it_matters": "장기지속 anti-IgE가 omalizumab 대비 투여 간격을 늘려도 식품 유발 시험 내약성을 입증하는지가 차세대 anti-IgE의 상업 가치를 정한다.",
+        "expected_date": "1차 평가 완료 2027-03-16(등록상 예정). 후보 파일은 자료 공개를 2027년 상반기로 기재",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "event": "Novartis의 Excellergy 인수 종결과 Exl-111 1상 결과",
+        "why_it_matters": "Novartis가 상한 20억 달러(선급과 마일스톤 합산)를 지불할 만큼 차세대 anti-IgE를 평가했으며, 1상에서 수용체 결합 IgE 해리 PD가 확인되는지가 가치의 첫 검증이다.",
+        "expected_date": "종결 2026년 하반기 예상(Novartis). 1상 1차 평가 완료 2026-12-07(등록상)",
+        "source_ids": [
+          "S24",
+          "S23"
+        ]
+      },
+      {
+        "event": "omalizumab 바이오시밀러 상용화와 가격 경쟁",
+        "why_it_matters": "Omlyclo 승인과 Teva, Kashiv 3상 완료로 omalizumab 원약의 가격이 하락할 수 있어 신규 anti-IgE의 비교 기준 가격이 낮아진다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5",
+          "S16",
+          "S17"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Excellergy",
+        "country": "미확인",
+        "stage": "Exl-111 1상(건강인). Novartis가 인수 합의(2026-03-27)",
+        "funding": {
+          "text": "Novartis가 선급과 마일스톤 합산 최대 20억 달러를 지불하기로 했다. 선급액은 공개되지 않았다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        },
+        "source_ids": [
+          "S24",
+          "S23"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "Jemincare",
+        "country": "미확인(임상 수행지 중국)",
+        "stage": "JYB1904 중국 CSU 3상 모집 중, 천식 2상 완료",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S19",
+          "S21"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "United BioPharma",
+        "country": "미확인",
+        "stage": "UB-221 CSU 2상(상태 UNKNOWN)",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S26"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Longbio Pharma (Suzhou)",
+        "country": "중국(소재지 표기 Suzhou)",
+        "stage": "LP-003 알레르기 비염 2상 보고, 식품알레르기 2상 모집 전",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S29",
+          "S30"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-03-27",
+        "licensor": "Excellergy(피인수사)",
+        "licensee": "Novartis",
+        "asset": "Excellergy 전체 인수. 선도 자산 Exl-111(반감기 연장 고친화 항IgE 항체, 1상)",
+        "upfront": "미확인(원문에 선급과 마일스톤 구분 없음)",
+        "milestones": "미확인(원문에 구분 없음)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "최대 20억 달러(선급과 마일스톤 합산 상한, 선급이 아님)",
+        "date_precision": "day",
+        "note": "Novartis 원문 확인: 'Novartis will pay up to USD 2 billion in upfront and milestone payments'. 20억 달러는 선급이 아니라 선급과 마일스톤의 합산 상한이다. 원문은 이를 제안된 인수로 기술하며 종결은 2026년 하반기 예상(종결 여부는 본 조회에서 확인하지 못함). 기업 인수라 Exl-111 단일 자산 가치가 아니며 총액을 IGHE 타깃 가치로 읽으면 안 된다. 딜북 후보 파일의 '선급과 마일스톤 합산 최대 20억'과 일치한다."
+      },
+      {
+        "date": "2026-01-20",
+        "licensor": "RAPT Therapeutics(피인수사)",
+        "licensee": "GSK",
+        "asset": "RAPT Therapeutics 전체 인수. ozureprubart(RPT904) 식품알레르기 등 포함",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S25",
+          "S18"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "미확인",
+        "date_precision": "day",
+        "note": "GSK, RAPT 원문(보도자료, SEC)을 열람하지 못했다(프록시 403, 웹 열람 한도 소진). 검색 결과 제목에 '$2.2 Billion Definitive Agreement'와 'GSK completes acquisition'이 있으나 2차 제목 수준이라 금액을 확정하지 않는다. 2026-01-20 날짜는 검색 목록의 RAPT IR 문서 제목에서 읽었다. ClinicalTrials.gov 스폰서 표기 'a member of the GSK plc group of companies'로 인수 완료 정황은 확인된다. 기업 인수라 ozureprubart 단일 자산 가치가 아니다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass 특허 검색이 사용 한도 소진(2027-01-22 초기화)으로 거부되었고 Firecrawl도 사용하지 않았다. 특허 조회를 하지 못했다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "ozureprubart 식품알레르기 2b상이 1차 평가변수 미달이거나 omalizumab 대비 이점이 없으면 장기지속 anti-IgE의 차별화 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "text": "Exl-111 1상에서 수용체 결합 IgE 해리나 FcεRI 하향 PD가 확인되지 않으면 디스럽티브 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S23",
+          "S24"
+        ]
+      },
+      {
+        "text": "omalizumab 바이오시밀러의 가격 경쟁이 심해지면 신규 약물의 가격 프리미엄이 정당화되지 않는다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "Exl-111 1상(NCT07356713) 1차 평가 완료",
+        "expected_date": "2026-12-07(등록상 예정)",
+        "source_ids": [
+          "S23"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "ozureprubart 식품알레르기 2b상(NCT07220811) 1차 평가 완료",
+        "expected_date": "2027-03-16(등록상 예정)",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "JYB1904 중국 CSU 3상(NCT07402213) 1차 평가 완료",
+        "expected_date": "2027-06-07(등록상 예정)",
+        "source_ids": [
+          "S19"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "JYB1904 계절성 알레르기 비염 2/3상(NCT07959328) 시작",
+        "expected_date": "2027-03-15(등록상 예정)",
+        "source_ids": [
+          "S22"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "기준 키 IGHE의 의미(IgE 중쇄 불변부 유전자, 약물 표적은 IgE 단백질)를 투자 자료에서 명확히 구분해 서술했는가. 유전자 단위 인과 근거가 없다는 점을 밝혔는가.",
+      "승인 anti-IgE의 적응증별 근거(천식, CSU, CRSwNP, 식품알레르기)를 분리해 제시했는가. 식품알레르기 승인은 반응 감소 용도이며 응급 치료나 완치가 아니라는 점을 반영했는가.",
+      "차세대(장기지속, 디스럽티브) 약물의 차별화 가설이 임상 자료로 확인되었는가. ligelizumab이 CSU 우월성에 실패한 이력을 어떻게 설명하는가.",
+      "Novartis의 Excellergy 최대 20억 달러가 선급과 마일스톤 합산 상한임을 원문으로 확인했는가. 선급액 비공개 상태에서 가치 산정에 선급 가정을 넣지 않았는가.",
+      "GSK와 RAPT 거래 조건을 1차 출처로 확인했는가. 기업 인수 총액을 ozureprubart 단일 가치로 오용하지 않았는가.",
+      "omalizumab 바이오시밀러(Omlyclo, Teva, Kashiv) 등장 후 신규 약물의 가격 기준과 보험 급여 전제는 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "IGHE가 약물 타깃으로 적절한가.",
+        "answer_logic": {
+          "text": "IGHE는 IgE 중쇄 불변부 유전자 키이고 약물은 IgE 단백질을 겨냥한다. 유전자 단위 조절 약물은 없으며 항체가 4개 적응증에서 승인되었다. 유전학 근거는 자료 없음이므로 검증은 임상 근거에 의존한다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S42",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S44",
+          "S42",
+          "S4"
+        ]
+      },
+      {
+        "question": "식품알레르기 승인 근거는.",
+        "answer_logic": {
+          "text": "OUtMATCH 3상에서 땅콩 600 mg 이상 내약이 67% 대 7%였고 FDA가 2024-02-16 적응증을 추가했다. 라벨은 소아 기준 68% 대 5%를 적는다. 음식 회피와 병용하는 반응 감소 용도다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "question": "ligelizumab은 왜 실패했나.",
+        "answer_logic": {
+          "text": "PEARL-1, 2에서 위약 대비 우월했으나 omalizumab 대비 우월하지 않아 CSU 개발이 중단되었고 땅콩 3상은 효능 미달로 조기 종료되었다. 고친화가 임상 우위로 이어지지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S12",
+            "S10"
+          ]
+        },
+        "source_ids": [
+          "S6",
+          "S10"
+        ]
+      },
+      {
+        "question": "Novartis와 Excellergy 거래 금액은.",
+        "answer_logic": {
+          "text": "Novartis 원문은 선급과 마일스톤을 합쳐 최대 20억 달러를 지불한다고 적었다. 선급은 공개되지 않았고 20억 달러는 선급이 아니라 합산 상한이다. 기업 인수이며 종결은 2026년 하반기 예상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        },
+        "source_ids": [
+          "S24"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome Fc epsilon receptor (FCERI) signaling (R-HSA-2454202)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "IgE 결합, LYN, SYK, LAT 이벤트와 IgE binds omalizumab 이벤트 포함",
+        "source_ids": [
+          "S45",
+          "S46"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12 IGHE",
+        "type": "타깃 근거 통합",
+        "vendor_or_source": "Open Targets",
+        "note": "임상 후보 8건, 접근성(항체 승인), 연관 질환 1508건. IG 유전자라 유전학 점수는 없음",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "name": "UniProt P01854",
+        "type": "단백질 데이터베이스",
+        "vendor_or_source": "UniProt",
+        "note": "면역글로불린 중쇄 불변부 기능 서술",
+        "source_ids": [
+          "S43"
+        ]
+      },
+      {
+        "name": "openFDA drugsfda와 label API",
+        "type": "규제 데이터",
+        "vendor_or_source": "FDA",
+        "note": "Xolair와 Omlyclo 승인 이력, 라벨 박스 경고",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "38407394",
+        "title": "Omalizumab for the Treatment of Multiple Food Allergies",
+        "why": "식품알레르기 승인의 근거 3상(OUtMATCH Stage 1)",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "pmid": "42507431",
+        "title": "Treatment of Multifood Allergy With Omalizumab or Multiallergen Oral Immunotherapy: A Randomized Clinical Trial",
+        "why": "OUtMATCH Stage 2(omalizumab 대 다중 알레르겐 OIT). 본 조회는 초록 수치를 읽지 않음",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "pmid": "38008109",
+        "title": "Efficacy and safety of ligelizumab in adults and adolescents with chronic spontaneous urticaria: results of two phase 3 randomised controlled trials",
+        "why": "고친화 anti-IgE가 omalizumab 대비 우월하지 않았음을 보인 CSU 3상",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "41555809",
+        "title": "Efficacy and Safety of Ligelizumab in Individuals With Confirmed Peanut Allergy",
+        "why": "ligelizumab 땅콩 알레르기 3상, 240 mg 1차 충족 후 조기 종료",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "31577874",
+        "title": "Ligelizumab for Chronic Spontaneous Urticaria",
+        "why": "ligelizumab 2b상(NEJM 2019). 본 조회는 초록 수치를 읽지 않음",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "31913280",
+        "title": "The mechanistic and functional profile of the therapeutic anti-IgE antibody ligelizumab differs from omalizumab",
+        "why": "고친화 항체의 기전 비교",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "pmid": "27194387",
+        "title": "Structural basis of omalizumab therapy and omalizumab-mediated IgE exchange",
+        "why": "omalizumab과 IgE 결합 구조",
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "pmid": "35912861",
+        "title": "IgE-neutralizing UB-221 mAb, distinct from omalizumab and ligelizumab, exhibits CD23-mediated IgE downregulation and relieves urticaria symptoms",
+        "why": "CD23 매개 IgE 하향 접근과 인간 IgE knock-in 모델",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "39785096",
+        "title": "CT-P39 Compared With Reference Omalizumab in Chronic Spontaneous Urticaria: Results From a Double-Blind, Randomized, Active-Controlled, Phase 3 Study",
+        "why": "omalizumab 바이오시밀러 동등성 3상",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "41081658",
+        "title": "High-affinity omalizumab variants with optimized disruptive potency prevent anaphylaxis in vivo",
+        "why": "디스럽티브 anti-IgE의 전임상 근거",
+        "source_ids": [
+          "S38"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "IGHE는 약물 선택을 가르는 변이나 증폭 구분이 없다. 등급은 적응증(천식, CSU, CRSwNP, 식품알레르기)과 모달리티(omalizumab 계열, 바이오시밀러, 차세대)로 갈라 by_scope에서 구분한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S42",
+          "S44"
+        ],
+        "note": "IG 좌위는 B세포 재배열 때문에 개인과 클론마다 가변부가 달라 유전자 단위 변이 분류는 의미가 작다."
+      },
+      "source_ids": [
+        "S42",
+        "S44",
+        "S43"
+      ],
+      "modalities": [
+        "IgG1 중화 항체",
+        "omalizumab 바이오시밀러",
+        "고친화 항체",
+        "장기지속, 디스럽티브 항체"
+      ]
+    }
+  ]
+}

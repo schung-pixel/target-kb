@@ -1,0 +1,4078 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "CD19",
+    "hgnc_id": "HGNC:1633",
+    "approved_name": "CD19 molecule",
+    "aliases": [
+      "B4",
+      "CVID3",
+      "B-lymphocyte antigen CD19",
+      "B-lymphocyte surface antigen B4",
+      "T-cell surface antigen Leu-12"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증은 아형이 아니라 질환군(혈액암, 자가면역)과 모달리티로 구분되므로 variants[]로 나누었다",
+    "isoforms": [
+      {
+        "name": "CD19 표준 아형(UniProt P15391)",
+        "transcript": "P15391",
+        "expression": "변연부와 배중심 B세포, 혈액 B세포",
+        "basis": {
+          "text": "UniProt는 CD19가 변연부와 배중심 B세포, 혈액 B세포에서 검출된다고 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000177455",
+    "uniprot": [
+      "P15391"
+    ],
+    "locus": "16번 염색체 28,931,965-28,939,342 (GRCh38, 양성 가닥)",
+    "protein_family": "면역글로불린 슈퍼패밀리 제1형 막단백질. B세포 항원 수용체(BCR) 공동수용체"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. HGNC ID는 NCBI Gene과 Ensembl 교차참조로 확인했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "KYMRIAH": "2025-12-16",
+      "YESCARTA": "2026-08-06",
+      "TECARTUS": "2026-06-16",
+      "BREYANZI": "2026-02-20",
+      "AUCATZYL": "2026-06-23",
+      "BLINCYTO": "2026-04-14",
+      "MONJUVI": "2025-06-23",
+      "ZYNLONTA": "2026-11-11",
+      "UPLIZNA": "2026-09-21"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "미조회(접근 차단 403)",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "other",
+      "value": "Ensembl xrefs ENSG00000177455",
+      "title": "Ensembl REST: ENSG00000177455의 HGNC 교차참조(HGNC:1633)",
+      "accessed": "2026-12-24",
+      "url": "https://rest.ensembl.org/xrefs/id/ENSG00000177455?content-type=application/json&external_db=HGNC"
+    },
+    {
+      "id": "S2",
+      "type": "open_targets",
+      "value": "ENSG00000177455",
+      "title": "Open Targets Platform CD19 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000177455"
+    },
+    {
+      "id": "S3",
+      "type": "other",
+      "value": "UniProt P15391",
+      "title": "UniProtKB CD19(B-lymphocyte antigen CD19) 엔트리. 기능과 조직 특이성",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P15391.json"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "R-HSA-983695",
+      "title": "Reactome 경로 매핑(P15391). BCR 활성 2차 전달자 경로 등 6개 경로, ContentService 버전 99",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P15391/pathways?species=9606"
+    },
+    {
+      "id": "S5",
+      "type": "fda_label",
+      "value": "aad3ba54-dfd3-4cb3-9e2b-c5ef89559189",
+      "title": "KYMRIAH(tisagenlecleucel) FDA 라벨, 유효일 2025-12-16",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:aad3ba54-dfd3-4cb3-9e2b-c5ef89559189"
+    },
+    {
+      "id": "S6",
+      "type": "fda_label",
+      "value": "9b70606e-b99c-4272-a0f1-b5523cce0c59",
+      "title": "YESCARTA(axicabtagene ciloleucel) FDA 라벨, 유효일 2026-08-06",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:9b70606e-b99c-4272-a0f1-b5523cce0c59"
+    },
+    {
+      "id": "S7",
+      "type": "fda_label",
+      "value": "a16108c2-7ca7-45af-965e-54bda4713022",
+      "title": "TECARTUS(brexucabtagene autoleucel) FDA 라벨, 유효일 2026-06-16",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:a16108c2-7ca7-45af-965e-54bda4713022"
+    },
+    {
+      "id": "S8",
+      "type": "fda_label",
+      "value": "594bb413-af3b-4b97-afb3-bfe2b174f2ed",
+      "title": "BREYANZI(lisocabtagene maraleucel) FDA 라벨, 유효일 2026-02-20",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:594bb413-af3b-4b97-afb3-bfe2b174f2ed"
+    },
+    {
+      "id": "S9",
+      "type": "fda_label",
+      "value": "4fef6986-b988-45e4-8c20-b14f0ef1f538",
+      "title": "AUCATZYL(obecabtagene autoleucel) FDA 라벨, 유효일 2026-06-23",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:4fef6986-b988-45e4-8c20-b14f0ef1f538"
+    },
+    {
+      "id": "S10",
+      "type": "fda_label",
+      "value": "38b482a8-960b-4591-9857-5031ecb830aa",
+      "title": "BLINCYTO(blinatumomab) FDA 라벨, 유효일 2026-04-14",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:38b482a8-960b-4591-9857-5031ecb830aa"
+    },
+    {
+      "id": "S11",
+      "type": "fda_label",
+      "value": "9e0a220b-517f-4c86-b581-ffbab493fb58",
+      "title": "MONJUVI(tafasitamab) FDA 라벨, 유효일 2025-06-23",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:9e0a220b-517f-4c86-b581-ffbab493fb58"
+    },
+    {
+      "id": "S12",
+      "type": "fda_label",
+      "value": "af54af12-3edf-4301-8bc5-0446bc813c1d",
+      "title": "ZYNLONTA(loncastuximab tesirine) FDA 라벨, 유효일 2026-11-11",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:af54af12-3edf-4301-8bc5-0446bc813c1d"
+    },
+    {
+      "id": "S13",
+      "type": "fda_label",
+      "value": "834db232-afb0-4dcf-93e0-009ce8245c20",
+      "title": "UPLIZNA(inebilizumab) FDA 라벨, 유효일 2026-09-21",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:834db232-afb0-4dcf-93e0-009ce8245c20"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "34891224",
+      "title": "Axicabtagene Ciloleucel as Second-Line Therapy for Large B-Cell Lymphoma (ZUMA-7). NEJM 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34891224/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "37272527",
+      "title": "Survival with Axicabtagene Ciloleucel in Large B-Cell Lymphoma (ZUMA-7 전체생존). NEJM 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37272527/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "35717989",
+      "title": "Lisocabtagene maraleucel versus standard of care ... second-line LBCL (TRANSFORM) 중간분석. Lancet 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35717989/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "34904798",
+      "title": "Second-Line Tisagenlecleucel or Standard Care in Aggressive B-Cell Lymphoma (BELINDA). NEJM 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34904798/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "29385370",
+      "title": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia (ELIANA). NEJM 2018",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29385370/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "32242358",
+      "title": "KTE-X19 CAR T-Cell Therapy in Relapsed or Refractory Mantle-Cell Lymphoma (ZUMA-2). NEJM 2020",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32242358/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "34097852",
+      "title": "KTE-X19 for relapsed or refractory adult B-cell ALL: ZUMA-3 phase 2. Lancet 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34097852/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "39602653",
+      "title": "Obecabtagene Autoleucel in Adults with B-Cell Acute Lymphoblastic Leukemia (FELIX). NEJM 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39602653/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "28249141",
+      "title": "Blinatumomab versus Chemotherapy for Advanced Acute Lymphoblastic Leukemia (TOWER). NEJM 2017",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28249141/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "39047240",
+      "title": "Blinatumomab for MRD-Negative Acute Lymphoblastic Leukemia in Adults (E1910). NEJM 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39047240/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "32511983",
+      "title": "Tafasitamab plus lenalidomide in R/R DLBCL (L-MIND). Lancet Oncol 2020",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32511983/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "41360064",
+      "title": "Tafasitamab, lenalidomide, and rituximab in R/R follicular lymphoma (inMIND). Lancet 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41360064/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "33989558",
+      "title": "Loncastuximab tesirine in R/R DLBCL (LOTIS-2). Lancet Oncol 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33989558/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "31495497",
+      "title": "Inebilizumab for NMOSD (N-MOmentum). Lancet 2019",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31495497/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "40202593",
+      "title": "A Phase 3 Trial of Inebilizumab in Generalized Myasthenia Gravis (MINT). NEJM 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40202593/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "39541094",
+      "title": "Inebilizumab for Treatment of IgG4-Related Disease (MITIGATE). NEJM 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39541094/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "36109639",
+      "title": "Anti-CD19 CAR T cell therapy for refractory systemic lupus erythematosus. Nat Med 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36109639/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "38381673",
+      "title": "CD19 CAR T-Cell Therapy in Autoimmune Disease, a Case Series with Follow-up. NEJM 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38381673/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "41501497",
+      "title": "CD19 CAR-T cells for treatment-refractory autoimmune diseases: the phase 1/2 CASTLE basket trial. Nat Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41501497/"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "39013470",
+      "title": "Allogeneic CD19-targeted CAR-T therapy in patients with severe myositis and systemic sclerosis. Cell 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39013470/"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "38265704",
+      "title": "Secondary Cancers after Chimeric Antigen Receptor T-Cell Therapy. NEJM 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38265704/"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "38266761",
+      "title": "T cell lymphoma and secondary primary malignancy risk after commercial CAR T cell therapy. Nat Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38266761/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "26325596",
+      "title": "CD21 and CD19 deficiency: Two defects in the same complex leading to different disease modalities. Clin Immunol 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26325596/"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "38885382",
+      "title": "Successful use of anti-CD19 CAR T cells in severe treatment-refractory stiff-person syndrome. PNAS 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38885382/"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT03391466",
+      "title": "ZUMA-7: axicabtagene ciloleucel 대 표준요법, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03391466"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT03575351",
+      "title": "TRANSFORM: JCAR017(liso-cel) 대 표준요법, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03575351"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT03570892",
+      "title": "BELINDA: tisagenlecleucel 2차 공격성 B세포 림프종, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03570892"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT02435849",
+      "title": "ELIANA: CTL019 소아 ALL, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02435849"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT02614066",
+      "title": "ZUMA-3: brexucabtagene autoleucel 성인 ALL, 1/2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02614066"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT04404660",
+      "title": "FELIX: obecabtagene autoleucel 성인 R/R B-ALL, 1/2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04404660"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT02013167",
+      "title": "TOWER: blinatumomab 대 표준 화학요법, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02013167"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT02003222",
+      "title": "E1910: 화학요법 +/- blinatumomab, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02003222"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT03914625",
+      "title": "AALL1731: 신규 진단 소아 B-ALL blinatumomab 병용, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03914625"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT02399085",
+      "title": "L-MIND: tafasitamab + lenalidomide, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02399085"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT04680052",
+      "title": "inMIND: tafasitamab + lenalidomide + rituximab, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04680052"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT04824092",
+      "title": "frontMIND: tafasitamab + lenalidomide + R-CHOP 대 R-CHOP, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04824092"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT03589469",
+      "title": "LOTIS-2: loncastuximab tesirine, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03589469"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT04384484",
+      "title": "LOTIS-5: loncastuximab tesirine + rituximab 대 면역화학요법, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04384484"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT02200770",
+      "title": "N-MOmentum: inebilizumab NMOSD, 2/3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02200770"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT04524273",
+      "title": "MINT: inebilizumab 전신 중증근무력증, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04524273"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT04540497",
+      "title": "MITIGATE: inebilizumab IgG4-RD, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04540497"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT05662241",
+      "title": "obexelimab IgG4-RD, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05662241"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT05786573",
+      "title": "SApHiAre: obexelimab 온난항체 자가면역용혈빈혈, 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05786573"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT06564311",
+      "title": "MoonStone: obexelimab 재발형 다발경화증, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06564311"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT06559163",
+      "title": "obexelimab 전신홍반루푸스, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06559163"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT06193889",
+      "title": "KYSA-6: KYV-101 전신 중증근무력증, 2/3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06193889"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT06588491",
+      "title": "KYSA-8: KYV-101 강직인간증후군, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06588491"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT06384976",
+      "title": "KYSA-7: KYV-101 진행형 다발경화증, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06384976"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT06342960",
+      "title": "KYSA-3: KYV-101 루푸스 신염, 1/2상, 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06342960"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT05938725",
+      "title": "KYSA-1: KYV-101 루푸스 신염, 1/2상, 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05938725"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT06400303",
+      "title": "KYSA-5: KYV-101 전신경화증, 1/2상, 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06400303"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT06121297",
+      "title": "RESET-SLE: CABA-201 루푸스, 1/2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06121297"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT06359041",
+      "title": "RESET-MG: CABA-201 중증근무력증, 1/2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06359041"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT06328777",
+      "title": "RESET-SSc: CABA-201 전신경화증, 2/3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06328777"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT07015983",
+      "title": "CC-97540(BMS-986353, zola-cel) 루푸스, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07015983"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT06581198",
+      "title": "rapcabtagene autoleucel 루푸스, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06581198"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT06655896",
+      "title": "rapcabtagene autoleucel 미만성 피부 전신경화증, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06655896"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT06617793",
+      "title": "rapcabtagene autoleucel (YTB323) 재발형 다발경화증, 1/2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06617793"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT06925542",
+      "title": "CTX112 난치 자가면역질환, 1상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06925542"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT07804004",
+      "title": "CTX112 난치 신경 자가면역질환, 1상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07804004"
+    },
+    {
+      "id": "S74",
+      "type": "nct",
+      "value": "NCT07570862",
+      "title": "RECLAIM-LN: FT819 루푸스 신염, 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07570862"
+    },
+    {
+      "id": "S75",
+      "type": "nct",
+      "value": "NCT06752876",
+      "title": "CB-010 동종 항CD19 CAR-T 루푸스, 1상, 철회",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06752876"
+    },
+    {
+      "id": "S76",
+      "type": "nct",
+      "value": "NCT06429800",
+      "title": "ATA3219 루푸스, 1상, 철회",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06429800"
+    },
+    {
+      "id": "S77",
+      "type": "nct",
+      "value": "NCT06917742",
+      "title": "ABBV-619(CPTX2309) 건강인과 자가면역 환자, 1상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06917742"
+    },
+    {
+      "id": "S78",
+      "type": "nct",
+      "value": "NCT07362758",
+      "title": "LNP-mRNA 기반 in vivo CD19 CAR-T 난치 자가면역질환, 초기 1상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07362758"
+    },
+    {
+      "id": "S79",
+      "type": "nct",
+      "value": "NCT07388212",
+      "title": "LNP-mRNA CD19/BCMA in vivo CAR-T 자가면역질환, 초기 1상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07388212"
+    },
+    {
+      "id": "S80",
+      "type": "nct",
+      "value": "NCT07295847",
+      "title": "AZD0120 자가면역 질환, 1/2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07295847"
+    },
+    {
+      "id": "S81",
+      "type": "press",
+      "value": "Lilly-Orna 2026-02-09",
+      "title": "Eli Lilly의 Orna Therapeutics 인수 보도(in vivo CAR-T, 자가면역 우선). 2차 출처",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospace.com/business/eli-lilly-enters-car-t-realm-with-2-4b-orna-buy-starting-with-autoimmune"
+    },
+    {
+      "id": "S82",
+      "type": "press",
+      "value": "Novartis-Abogen 2026-10",
+      "title": "Novartis의 Abogen mRNA CD19xCD3 T세포 인게이저 도입 보도. 2차 출처",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/novartis-pays-abogen-575m-vivo-autoimmune-t-cell-engager"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "CD19는 혈액암에서 승인 약물 9종(CAR-T 5종, 이중특이 1종, 항체 1종, ADC 1종, 자가면역 항체 1종)과 무작위 3상으로 검증이 끝난 표적이다. 신규 진입 여지는 혈액암이 아니라 자가면역의 약물 없는 관해, 림프구고갈이 필요 없는 in vivo CAR-T와 동종 CAR-T에 좁혀져 있다. 제안, 사용자 확정 필요",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S5",
+        "S6",
+        "S10",
+        "S13"
+      ],
+      "note": "에이전트 제안이며 사용자 확정 전이다. 승인 개수는 FDA 라벨 검색 결과 기준이다."
+    },
+    "key_risks": [
+      {
+        "text": "승인된 CD19 CAR-T 5종 모두 FDA 라벨 박스 경고에 사이토카인 방출 증후군(CRS), 신경독성(ICANS 포함), 이차 혈액학적 악성종양(T세포 악성종양)이 올라 있다. blinatumomab은 CRS와 ICANS 박스 경고가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "text": "2차 치료 대세포 림프종에서 CD19 CAR-T 3상 결과가 갈렸다. ZUMA-7과 TRANSFORM은 무사건생존을 개선했으나 BELINDA는 1차 평가변수를 충족하지 못했다(중앙 무사건생존 둘 다 3.0개월).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "text": "자가면역 CAR-T 근거는 소규모 비대조 시리즈와 1/2상 바구니 임상이며(15명, 24명 등) 무작위 대조 자료가 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S32",
+          "S30"
+        ]
+      },
+      {
+        "text": "in vivo CAR-T와 동종 CAR-T는 대부분 1상 단계이며 사람 자료는 이 조사에서 동종 3명 시리즈만 논문으로 확인했다. in vivo의 사람 임상 결과는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "승인 지역은 이 조사에서 FDA만 확인했다. EMA, 중국 NMPA, 일본 승인 여부는 접근 제한과 시간 때문에 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5"
+        ],
+        "note": "지역별 승인 확인이 필요하다."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "KYSA-6(KYV-101, 전신 중증근무력증) 2/3상 1차 평가 완료",
+        "expected_date": "2027-09",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 recruiting",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59"
+        ]
+      },
+      {
+        "event": "ABBV-619(in vivo CAR-T) 1상 1차 평가 완료",
+        "expected_date": "2027-11",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 recruiting",
+        "certainty": "estimate",
+        "source_ids": [
+          "S77"
+        ]
+      },
+      {
+        "event": "rapcabtagene autoleucel 루푸스 2상 1차 평가 완료",
+        "expected_date": "2028-02-14",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 active, not recruiting",
+        "certainty": "estimate",
+        "source_ids": [
+          "S69"
+        ]
+      },
+      {
+        "event": "LOTIS-5(loncastuximab tesirine + rituximab) 3상 결과 공개",
+        "expected_date": "미확인(등록 상 1차 평가 완료일 2026-03-31, 결과 미확인)",
+        "basis": "ClinicalTrials.gov 상태 completed. 결과 발표와 허가 신청 여부는 확인하지 못했다",
+        "certainty": "unverified",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "event": "RESET-SSc(CABA-201, 전신경화증) 2/3상 1차 평가 완료",
+        "expected_date": "2029-07",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 recruiting",
+        "certainty": "estimate",
+        "source_ids": [
+          "S67"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "혈액암(V1)에서 CD19 표적 약물이 무작위 3상 1차 평가변수를 충족했고 FDA 승인이 있다. axicabtagene ciloleucel은 ZUMA-7에서 무사건생존 중앙값 8.3개월 대 2.0개월(위험비 0.40), blinatumomab은 E1910에서 3년 전체생존 85퍼센트 대 68퍼센트(위험비 0.41)를 보였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S23",
+              "S6",
+              "S10"
+            ]
+          },
+          {
+            "text": "TRANSFORM(liso-cel)이 ZUMA-7과 같은 설정에서 무사건생존 10.1개월 대 2.3개월(위험비 0.35)로 독립 재현했고, inMIND(tafasitamab, 여포 림프종)는 무진행생존 22.4개월 대 13.9개월(위험비 0.43)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S25"
+            ]
+          },
+          {
+            "text": "자가면역(V2)에서는 inebilizumab이 NMOSD(N-MOmentum, 발작 위험비 0.272), IgG4-RD(MITIGATE, 재발 위험비 0.13), 전신 중증근무력증(MINT, MG-ADL 차이 -1.9)의 무작위 3상 1차 평가변수를 충족하고 FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27",
+              "S29",
+              "S28",
+              "S13"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "BELINDA(tisagenlecleucel 2차 치료)는 1차 평가변수 무사건생존을 개선하지 못했다(위험비 1.07, P=0.61). 같은 항원을 겨냥해도 제품과 설계에 따라 결과가 갈린다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          {
+            "text": "자가면역 CAR-T는 15명 시리즈(NEJM 2024)와 24명 1/2a상(CASTLE) 등 비대조 자료이다. 인과 효과의 무작위 대조 검증은 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S32"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "혈액암 기준 상이며 같은 가설이 자가면역 B세포 고갈 항체에서도 무작위로 확인되어 V2도 상이다. 자가면역 CAR-T와 동종, in vivo 모달리티의 효능은 비대조 자료뿐이라 임상 PoC 기둥의 범위별 등급에서 하로 분리했다. 대표 범위는 가장 진도가 앞선 혈액암(V1)으로 두었으며 사용자 확인이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "B세포 악성종양(혈액암)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "ZUMA-7, TRANSFORM, E1910, inMIND 등 무작위 3상 충족과 FDA 승인.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S14",
+                  "S16",
+                  "S23",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "자가면역질환(항체 기반 B세포 고갈 기준)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "inebilizumab 무작위 3상 3건 충족과 FDA 승인 3개 적응증.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S27",
+                  "S29",
+                  "S28",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "CAR-T 기반 자가면역 효능은 별도로 하이다. clinical_poc.by_scope 참조."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "B세포 악성종양(혈액암)"
+          },
+          "lowest": {
+            "grade": "상",
+            "scope": "B세포 악성종양(혈액암)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 9종이다. CAR-T 5종(tisagenlecleucel, axicabtagene ciloleucel, brexucabtagene autoleucel, lisocabtagene maraleucel, obecabtagene autoleucel), blinatumomab, tafasitamab, loncastuximab tesirine, inebilizumab이 FDA 라벨에 CD19 지향으로 기재되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S7",
+              "S8",
+              "S9",
+              "S10",
+              "S11",
+              "S12",
+              "S13"
+            ]
+          },
+          {
+            "text": "3상 또는 2/3상 경쟁 프로그램이 2개 이상이다. 혈액암은 LOTIS-5, frontMIND, 자가면역은 obexelimab(IgG4-RD, 온난항체 자가면역용혈빈혈), KYV-101(KYSA-6), CABA-201(RESET-SSc)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S51",
+              "S49",
+              "S55",
+              "S56",
+              "S59",
+              "S67"
+            ]
+          },
+          {
+            "text": "대형 제약사 보유: Novartis, Gilead(Kite), Bristol Myers Squibb, Amgen, AstraZeneca, AbbVie 계열이 승인 또는 임상 자산을 갖는다. 대부분 자가면역으로 확장 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S8",
+              "S10",
+              "S13",
+              "S69",
+              "S68",
+              "S77",
+              "S80"
+            ],
+            "note": "AstraZeneca의 CD19/BCMA 이중 표적(AZD0120)과 BMS, Novartis 자가면역 2상은 ClinicalTrials.gov 등록 정보 기준. AbbVie 연계는 ABBV-619 코드명 기준이다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "동종 CAR-T와 in vivo CAR-T 범위는 승인이 없고 1상 위주이다(CTX112 1상, FT819 2상). 이 모달리티만 보면 경쟁 강도는 하에 가깝다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S72",
+              "S74",
+              "S77"
+            ]
+          },
+          {
+            "text": "동종 프로그램 일부는 시작 전 철회되었다(CB-010, ATA3219 등록 철회).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S75",
+              "S76"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "혈액암과 자가면역(항체 기준) 범위는 상. 동종과 in vivo 범위는 2상 이하이며 프로그램이 3개 이상이어서 하 기준(2개 이하)에 맞지 않고 중 기준(2상 3개 이상 또는 3상)에도 불확실해 낮은 쪽인 하로 제안한다. 연구자 주도 임상(중국 병원 주도 CD19 CAR-T 다수)은 집계에서 제외했다. 집계 기준일 2026-12-24, 검색어 CD19 CAR-T autoimmune, allogeneic, in vivo.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "혈액암(승인 9종 중 8종)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 8종과 3상 경쟁 프로그램 다수.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S51",
+                  "S49"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "자가면역(승인은 inebilizumab 1종)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 1종(3개 적응증)과 3상 또는 2/3상 경쟁 3개 이상.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S13",
+                  "S55",
+                  "S59",
+                  "S67"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "동종 CAR-T와 in vivo CAR-T(자가면역)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "승인 없음, 최고 단계 2상(FT819), 대부분 1상.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S74",
+                  "S72",
+                  "S77"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "프로그램 수가 많아 하 기준 경계. 낮은 쪽 선택."
+          }
+        ]
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "승인 CD19 CAR-T 5종의 FDA 박스 경고에 CRS, 신경독성, T세포 악성종양이 포함된다. 라벨 문구는 제품별로 다르며 치명적(fatal) 반응을 명시한 제품과 생명을 위협하는(life-threatening) 반응으로 표기한 제품이 섞여 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S8",
+              "S5",
+              "S7",
+              "S9"
+            ],
+            "note": "Yescarta와 Breyanzi는 CRS와 신경독성에 fatal or life-threatening, Kymriah는 CRS에 fatal or life-threatening, Tecartus는 life-threatening, Aucatzyl은 ICANS에 fatal을 명시한다(라벨 박스 경고 원문 기준)."
+          },
+          {
+            "text": "blinatumomab 박스 경고는 CRS와 ICANS(치명적일 수 있음)이다. 항체(tafasitamab), ADC(loncastuximab tesirine), inebilizumab 라벨에는 박스 경고가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S11",
+              "S12",
+              "S13"
+            ]
+          },
+          {
+            "text": "UniProt는 CD19가 변연부와 배중심 B세포, 혈액 B세포에서 검출된다고 기재하며, CD19 결핍 환자(CVID3)는 저감마글로불린혈증을 보이는 면역결핍으로 보고되어 생명 유지 조직 발현 근거는 확인되지 않는다. 단 온타깃 B세포 무형성과 저감마글로불린혈증, 감염은 계열 효과이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S36",
+              "S2"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "자가면역 CAR-T 초기 자료는 독성이 가볍다. CASTLE(24명)에서 2등급 초과 CRS와 ICANS가 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ]
+          },
+          {
+            "text": "상업 CAR-T 449명 후향 분석에서 이차 원발 악성종양 16명(3.6퍼센트)이었고 T세포 림프종은 1건이었다. 위험은 낮게 추정되나 박스 경고가 유지된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S35"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "CAR-T는 박스 경고 3종과 치명적 반응 보고가 있어 계열 전반 중대 독성 기준(하)에 해당한다고 보고, 판단이 갈리면 낮은 쪽이라는 규칙에 따라 하를 대표로 제안한다. 혈액암 CAR-T의 CRS와 ICANS는 전처치와 토실리주맙으로 관리되나 독성 중단율을 확인하지 못했다. 이중특이는 중, 비접합 항체, ADC, inebilizumab은 박스 경고가 없어 상 후보이다. 자가면역 CAR-T는 초기 자료상 독성이 낮으나 사례 수가 적다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "자가 CAR-T(혈액암과 자가면역 공통, 승인 5종)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "박스 경고 CRS, 신경독성, 이차 T세포 악성종양.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S5",
+                  "S8",
+                  "S7",
+                  "S9"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CD19xCD3 이중특이(blinatumomab)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "박스 경고 CRS와 ICANS, 단 T세포 악성종양 경고는 없음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S10"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비접합 항체, ADC, B세포 고갈 항체(tafasitamab, loncastuximab tesirine, inebilizumab)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "박스 경고 없음. 감염과 면역글로불린 저하 경고는 있음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S12",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "혈액암에서 승인 CAR-T, 이중특이, 항체, ADC가 B-ALL, 대세포 림프종, 여포 림프종, 외투세포 림프종, CLL, 변연부 림프종 대부분의 치료 차수를 이미 채웠다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S7",
+              "S8",
+              "S9",
+              "S10",
+              "S11",
+              "S12"
+            ]
+          },
+          {
+            "text": "2차 치료 대세포 림프종에서도 CAR-T가 표준요법 대비 우월함이 입증되었다(ZUMA-7, TRANSFORM).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S16"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "자가면역에서는 미충족이 남아 있다. 승인 약물 inebilizumab은 3개 질환에 그치고 루푸스, 다발경화증, 전신경화증 등 대부분은 임상 단계이다. 림프구고갈 없이 투여하는 in vivo CAR-T는 아직 1상이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S77",
+              "S65",
+              "S61"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "혈액암 범위는 선도 약물이 대부분의 공백을 채워 하이다. 자가면역은 약물 없는 관해, 근치적 재설정이 미충족이나 BMS, Novartis, Kyverna, Cabaletta, AstraZeneca 등이 이미 2상 이상으로 선점해 중이다. 동종과 in vivo는 림프구고갈 회피, 대량 생산이라는 미충족이 명확하나 소수 약물이 1상에 진입해 중이다. 대표는 낮은 쪽인 혈액암(하)으로 제안하며, 투자 관점의 진입 여지는 자가면역 범위에 있다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "혈액암",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선도 약물이 효능, 투여 편의 대부분을 충족.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S6",
+                  "S10"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "자가면역",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 CAR-T 2상 이상 프로그램 다수 선점.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S69",
+                  "S68",
+                  "S59",
+                  "S67"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "동종 CAR-T와 in vivo CAR-T(자가면역)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "림프구고갈 회피와 off-the-shelf 공급이 미충족이며 임상은 1상 위주.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S72",
+                  "S74",
+                  "S77"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "CD19(B-lymphocyte antigen CD19)는 1회 막통과 제1형 막단백질로 세포막과 지질 래프트에 위치하며 BCR 복합체의 공동수용체이다. UniProt P15391, 16번 염색체 28,931,965-28,939,342(GRCh38, 양성 가닥). HGNC:1633.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S2",
+          "S1"
+        ]
+      },
+      {
+        "text": "UniProt 조직 특이성: 림프절의 변연부와 배중심 B세포, 혈액 B세포에서 검출된다. 단일세포 수준 발현과 형질세포 발현은 이 조사에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ],
+        "note": "형질세포와 장수명 형질세포의 CD19 발현은 미확인."
+      },
+      {
+        "text": "Open Targets 개발 가능성: 항체와 올리고 모달리티에서 승인 약물 있음, 소분자와 PROTAC 모달리티는 승인 없음.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "BCR 복합체 공동수용체로서 항원 반응의 활성화 문턱을 낮추고 PI3K 활성화와 세포내 칼슘 동원을 일으킨다. 정상 혈청 면역글로불린과 항원 반응 시 고친화도 항체 생산에 필요하다. 초기 골수 B세포 분화에는 필요하지 않다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "마우스 결손 표현형 37건이 Open Targets에 있으며 일부 표기는 비정상 체액성 면역 반응, IgM과 IgA 감소, 비정상 B세포 분화이다(10건만 조회).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "37건 중 10건 조회."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "B세포 악성종양은 CD19를 표면 항원으로 가져 T세포, 항체, ADC의 표적이 된다. 이 경우 CD19는 발병 원인이 아니라 치료용 표지이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10"
+        ],
+        "note": "종양 발현율은 라벨의 CD19 양성 조건과 승인 근거에서만 확인."
+      },
+      {
+        "text": "자가면역에서는 자가반응 B세포와 형질모세포가 병리의 매개이며 CD19 B세포 고갈로 자가항체가 감소하고 재설정을 기대한다. 다만 장수명 형질세포의 CD19 발현은 낮을 수 있어 항체 의존 질환에서 한계 가능성이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S27",
+          "S31"
+        ],
+        "note": "형질세포의 CD19 발현은 이 조사에서 출처를 확인하지 못했다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "CD19 결핍에 의한 공통가변면역결핍증 3형(CVID3)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "CD19 기능 상실 변이가 저감마글로불린혈증을 보이는 면역결핍으로 보고되었고(CVID3), Open Targets 연관 점수는 0.67이다. 기능 상실 표현형이므로 치료적 억제의 안전성 정보이지 적응증 근거가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S2"
+          ],
+          "note": "소수 가계 보고. 독립 코호트 재현은 문헌 요약으로만 확인."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "R/R B세포 전구 급성 림프모구백혈병(소아 25세 이하와 성인, MRD 양성, 공고요법 포함)",
+        "stage": "승인",
+        "basis": {
+          "text": "FDA 라벨 기준: tisagenlecleucel(25세 이하, 2차 이상 재발 또는 불응), brexucabtagene autoleucel(성인 R/R), obecabtagene autoleucel(성인 R/R), blinatumomab(MRD 0.1퍼센트 이상 관해기, R/R, 공고요법 1개월 이상 성인과 소아).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S9",
+            "S10"
+          ],
+          "note": "다른 지역 승인은 미확인."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "R/R 대세포 B세포 림프종(2차와 3차 이상)",
+        "stage": "승인",
+        "basis": {
+          "text": "axicabtagene ciloleucel(1차 불응 또는 12개월 이내 재발, 2차 이상 치료 후), lisocabtagene maraleucel(2차와 3차 이상), tisagenlecleucel(3차 이상, 2차 치료 BELINDA는 1차 평가변수 미충족)이 승인되었다. tafasitamab + lenalidomide(이식 비적격)과 loncastuximab tesirine(2차 이상)은 가속승인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S8",
+            "S5",
+            "S11",
+            "S12",
+            "S17"
+          ],
+          "note": "Kymriah의 2차 치료 적응증은 라벨에 없다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "R/R 여포 림프종",
+        "stage": "승인",
+        "basis": {
+          "text": "axicabtagene ciloleucel과 tisagenlecleucel(2차 이상 치료 후, 가속승인), lisocabtagene maraleucel(2개 이상 이전 치료), tafasitamab + lenalidomide + rituximab이 FDA 승인 적응증이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S5",
+            "S8",
+            "S11",
+            "S25"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "R/R 외투세포 림프종, CLL/SLL, 변연부 림프종",
+        "stage": "승인",
+        "basis": {
+          "text": "brexucabtagene autoleucel과 lisocabtagene maraleucel이 외투세포 림프종, lisocabtagene maraleucel이 CLL/SLL(가속승인)과 변연부 림프종에 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "신규 진단 고위험 대세포 림프종 1차 치료(tafasitamab + lenalidomide + R-CHOP)",
+        "stage": "임상",
+        "basis": {
+          "text": "frontMIND 3상은 ClinicalTrials.gov 상태 active, not recruiting이며 1차 평가 완료 예정일 2026-09-01로 등록되어 있다. 결과는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S49"
+          ],
+          "note": "결과 미확인."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "NMOSD(항AQP4 항체 양성)",
+        "stage": "승인",
+        "basis": {
+          "text": "inebilizumab이 성인 AQP4 양성 NMOSD에 FDA 승인되었다. N-MOmentum에서 발작 위험비 0.272(95% CI 0.150-0.496).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S27"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "IgG4-RD",
+        "stage": "승인",
+        "basis": {
+          "text": "inebilizumab이 성인 IgG4-RD에 FDA 승인되었다. MITIGATE에서 재발 참가자 10퍼센트 대 60퍼센트(위험비 0.13).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "전신 중증근무력증(AChR 또는 MuSK 항체 양성)",
+        "stage": "승인",
+        "basis": {
+          "text": "inebilizumab이 성인에 FDA 승인되었다. MINT에서 26주 MG-ADL 변화 -4.2 대 -2.2(조정 차이 -1.9).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S28"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "전신홍반루푸스와 루푸스 신염",
+        "stage": "임상",
+        "basis": {
+          "text": "CD19 CAR-T 5명 시리즈에서 DORIS 관해가 보고되었고(Nat Med 2022) 15명 시리즈로 확장되었다. 현재 Novartis와 BMS 2상, Cabaletta 1/2상, 동종 CAR-T 등 다수 임상이 진행 중이며 Kyverna KYSA-1과 KYSA-3은 종료 상태이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S69",
+            "S68",
+            "S65",
+            "S62",
+            "S63",
+            "S72",
+            "S74"
+          ],
+          "note": "종료 사유는 확인하지 못했다. 임상 지역은 미국, 유럽, 중국 등 다국가이나 지역별 단계는 개별 확인하지 않았다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "전신경화증과 특발성 염증성 근병증",
+        "stage": "임상",
+        "basis": {
+          "text": "15명 시리즈에서 전신경화증 4명 모두 EUSTAR 활성도 지수가 감소했고 근염 3명 모두 ACR-EULAR 주요 임상 반응을 보였다. CASTLE(24명)에서 전신경화증 9명 모두 진행 없음. RESET-SSc는 2/3상이며 Novartis 전신경화증 2상이 진행 중이다. KYSA-5(전신경화증)는 종료 상태이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S67",
+            "S70",
+            "S64"
+          ],
+          "note": "비대조 소규모 자료."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "중증근무력증에서 CAR-T(KYV-101 등)",
+        "stage": "임상",
+        "basis": {
+          "text": "KYSA-6은 전신 중증근무력증 2/3상이며 1차 평가 완료 예정일 2027-09이다. Cabaletta RESET-MG는 1/2상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S66"
+          ],
+          "note": "inebilizumab 승인 적응증과 같은 질환이나 모달리티가 다르다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "다발경화증(진행형과 재발형)",
+        "stage": "임상",
+        "basis": {
+          "text": "KYSA-7(KYV-101)은 진행형 2상, Novartis rapcabtagene autoleucel은 재발형 1/2상, obexelimab MoonStone는 재발형 2상이며 CTX112 신경 자가면역 1상이 포함한다. 모두 결과 미확인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61",
+            "S71",
+            "S57",
+            "S73"
+          ],
+          "note": "결과 미확인."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "강직인간증후군",
+        "stage": "임상",
+        "basis": {
+          "text": "KYSA-8(KYV-101) 2상이 ClinicalTrials.gov 상태 completed이다. 환자 보고는 PNAS 2024에 있다. 결과 발표와 허가 신청은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S60",
+            "S37"
+          ],
+          "note": "결과 미확인."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "CD19 표적 치료 후 CD19 음성 또는 저발현 재발",
+        "stage": "미확인",
+        "basis": {
+          "text": "CD19 소실 재발 환자에 대한 CD19 표적 재치료나 대체 표적 접근은 이 조사에서 확인한 약물과 근거가 없다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후속 조사 필요."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "온난항체 자가면역용혈빈혈과 기타 B세포 매개 질환",
+        "stage": "임상",
+        "basis": {
+          "text": "obexelimab(CD19 표적 항체)의 온난항체 자가면역용혈빈혈 3상 SApHiAre가 active, not recruiting 상태이다. 결과 미확인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56"
+          ],
+          "note": "결과 미확인."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "CD19 양성 세포를 제거하는 접근이다. CAR-T, 이중특이 T세포 인게이저는 T세포를 이용한 세포독성, tafasitamab은 Fc 강화 항체 의존 세포독성, loncastuximab tesirine은 ADC로 페이로드를 전달, inebilizumab은 B세포 고갈이다. 혈액암은 종양 제거, 자가면역은 자가반응 B세포 제거 후 재설정이 목적이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S10",
+          "S11",
+          "S12",
+          "S13"
+        ]
+      },
+      {
+        "text": "자가면역에서는 CAR-T가 심층 B세포 고갈로 약물 없는 관해를 노린다는 가설이 있으며 15명 시리즈에서 면역억제 약물을 모두 중단했다. 동종과 in vivo는 림프구고갈 부담과 제조 부담을 줄이려는 접근이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S31"
+        ],
+        "note": "비대조 자료."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "자동 수집한 직접 결합 상대는 이 조사에서 조회하지 않았다. 문헌상 CD21과 CD81 복합체가 알려져 있으나 출처를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후속 조사 필요."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 경로 6개에 속한다: BCR 활성 후 2차 전달자 생성(R-HSA-983695), PIP3의 AKT 활성(R-HSA-1257604), 림프구와 비림프구 사이 면역조절 상호작용(R-HSA-198933) 등.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets에 마우스 표현형 37건. 확인한 10건에 IgM과 IgA 감소, 비정상 B세포 분화, 비정상 체액성 면역 반응이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "37건 중 10건만 조회."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "종양 세포주 의존성은 조회하지 않았다. 해당 없음에 가깝다(표면 항원 표적).",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "DepMap 조회 미실시."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "자가 CAR-T와 동종, in vivo CAR-T는 B세포를 심층 고갈하고 재설정을 노린다. 승인 항체 inebilizumab은 B세포를 고갈하며 질환별 재발 위험을 낮춘다(NMOSD, IgG4-RD).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S27",
+            "S29",
+            "S31"
+          ]
+        },
+        {
+          "text": "비접합 항체와 ADC는 종양 세포를 제거하되 CAR-T 대비 독성이 낮다. blinatumomab은 지속 정맥 투여로 T세포를 연결한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S12"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "BCR 신호의 PI3K, AKT 활성과 칼슘 동원이 핵심 하류이다. 약물은 신호 억제가 아니라 세포 제거를 목표로 하므로 하류 분자는 PD 지표 보조 정보에 그친다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "말초혈 CD19 양성 B세포 수와 B세포 무형성 기간, 혈청 면역글로불린, 질환별 자가항체(항dsDNA 등). CAR-T는 CAR 확장과 지속성을 추가 지표로 쓴다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S30",
+            "S31"
+          ],
+          "note": "15명 시리즈의 B세포 무형성 기간 112일이 보고됨."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "CD19 소실과 다른 B세포 항원(CD22, CD20, BCMA)으로의 표적 전환은 일반 개념으로 알려져 있으나 이 조사에서 출처를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후속 조사 필요."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "CD19(BCR 공동수용체) 항원 결합 시 SRC 계열 키나제와 PI3K 활성, PIP3 생성, AKT 활성화로 이어진다. UniProt는 PI3K 활성과 Ca(2+) 동원을 기능으로 기재한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome UniProt 매핑에서 CD19가 속한 경로 6개를 확인했다. SIGNOR는 이 세션에서 접근 차단(403)되어 조회하지 못했고 WikiPathways는 조회하지 않았다. 따라서 상호작용 edge는 경로 소속 수준(멤버십) 2건이며 방향과 효과 점수는 확인하지 못했다.",
+        "edges": [
+          {
+            "source": "CD19",
+            "target": "PI3K/AKT 경로(경로 구성원)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome R-HSA-1257604(PIP3 activates AKT signaling) 소속. 경로 소속 수준이며 상세 반응은 확인하지 않았다",
+            "db_id": "R-HSA-1257604"
+          },
+          {
+            "source": "CD19",
+            "target": "BCR 2차 전달자 생성(경로)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome R-HSA-983695(Antigen activates B Cell Receptor leading to generation of second messengers) 소속. 경로 소속 수준",
+            "db_id": "R-HSA-983695"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 B세포의 BCR 공동수용체 신호와 CD19 표적 치료(CAR-T, 이중특이, 항체, ADC)의 작용 지점을 나란히 보이는 그림. 혈액암은 종양 제거, 자가면역은 B세포 고갈과 재설정을 구분해 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "기능 상실 변이로 인한 CD19 결핍(CVID3)이 보고되었다. Open Targets 점수 0.67. 이는 B세포 면역결핍의 인과 근거이나 CD19 표적 치료의 적응증(혈액암, 자가면역)을 지지하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S2"
+          ]
+        },
+        {
+          "text": "혈액암과 자가면역 모두에서 CD19 변이나 GWAS가 질환 위험과 연결된다는 근거는 이 조사에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Open Targets 연관 질환 상위에 DLBCL, ALL, NMOSD 등이 있으나 이는 약물 임상 근거 기반이며 유전학 근거가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "Open Targets 점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전자와 질환의 인과(CVID3)는 있으나 치료 적응증 지지는 없다. 하로 제안하며 상이나 중으로 올릴 근거가 없다. 종양 표면 항원은 유전학 근거가 없는 경우가 흔해 이것만으로 검증 수준을 내리지 않았다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "UniProt는 CD19가 정상 혈청 면역글로불린과 항원 반응에 필요하다고 기재하고 마우스 결손에서 IgM과 IgA 감소, 비정상 B세포 분화가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S2"
+          ]
+        },
+        {
+          "text": "약리학적 억제는 임상 약물로 입증되었으나 전임상 모델 논문은 이 조사에서 개별 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "종 간 차이: 이중특이와 CAR-T 전임상은 인간 CD19 이식 모델이 필요하다는 일반 논의가 있으나 출처를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후속 조사 필요."
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "전임상 논문을 개별 확인하지 않아 중으로 제안. 유전적 제거와 약리 억제 모두 있으나 독립 모델 재현 출처가 없어 낮은 쪽."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "혈액암 무작위 3상 충족과 승인: ZUMA-7, TRANSFORM, E1910, TOWER(전체생존 7.7개월 대 4.0개월, 위험비 0.71), inMIND.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S16",
+            "S23",
+            "S22",
+            "S25"
+          ]
+        },
+        {
+          "text": "자가면역 무작위 3상 충족과 승인: inebilizumab N-MOmentum, MITIGATE, MINT.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S29",
+            "S28",
+            "S13"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "BELINDA는 무사건생존 3.0개월 대 3.0개월(위험비 1.07)로 실패했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ]
+        },
+        {
+          "text": "자가면역 CAR-T, 동종, in vivo는 단일군 또는 사례 보고 단계로 대조군 자료가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S33"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "혈액암과 항체 기반 자가면역은 상. 자가면역 CAR-T, 동종, in vivo는 하이며 대표는 가장 진도가 앞선 혈액암으로 제안한다(대표 선택은 사용자 확인 필요).",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "혈액암",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 다수와 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S14",
+                "S16",
+                "S23"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "자가면역: 항체 기반 B세포 고갈(inebilizumab)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 3건과 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S27",
+                "S29",
+                "S28"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "modality",
+          "scope": "자가면역: 자가 CAR-T",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군과 사례 시리즈(15명, 24명, 5명). 대조군 비교 없음.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S31",
+                "S32",
+                "S30"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "modality",
+          "scope": "자가면역: 동종 CAR-T와 in vivo CAR-T",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "동종 3명 시리즈 외 사람 임상 결과 미확인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S33"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "CD19 표적 치료의 동물 모델 한계는 이 조사에서 출처를 확인하지 못했다. 인간 CD19 이식 마우스 의존성은 일반 지식이다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "마우스 Cd19 결손 표현형 자료는 있으나 인간 CD19 항체의 마우스 교차 반응 여부와 영장류 독성 자료는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "후속 조사 필요."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "말초혈 B세포 고갈과 회복 시점, 면역글로불린, 자가항체. CAR-T는 CAR T세포 확장과 지속성.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30",
+          "S31"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "대세포 림프종 2차 치료에서 ZUMA-7(위험비 0.40)과 TRANSFORM(0.35)은 성공했고 BELINDA(1.07)는 실패했다. 서로 다른 임상이라 직접 비교가 아니며 제품, 연결 치료, 설계 차이가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S16",
+          "S17"
+        ],
+        "note": "cross_trial_not_comparable"
+      },
+      {
+        "text": "ZUMA-7 추적에서 전체생존이 개선되었다(4년 생존율 54.6퍼센트 대 46.0퍼센트, 위험비 0.73).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "자가면역에서 CAR-T의 지속적 약물 없는 관해가 무작위 대조 비교에서도 입증되는가. 현재 가장 앞선 시험은 KYSA-6(2/3상)와 RESET-SSc(2/3상)이다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "항원 소실(V3)과 형질세포 비의존 질환에서 CD19 표적 접근이 한계를 갖는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "in vivo CAR-T의 사람 안전성과 효능 자료가 확보되는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "자가 CD19 CAR-T(혈액암 승인 5종, 자가면역 임상)",
+        "binding_site": "CD19 세포외 도메인(CAR의 scFv)",
+        "resistance": "항원 소실은 일반적으로 알려진 기전이나 출처 미확인",
+        "assessment": {
+          "text": "무작위 3상(ZUMA-7, TRANSFORM)과 FDA 승인으로 혈액암에서 검증되었다. 박스 경고 3종. 자가면역은 소규모 비대조 자료.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S16",
+            "S6",
+            "S31"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "CD19xCD3 이중특이 T세포 인게이저(blinatumomab)",
+        "binding_site": "CD19와 CD3",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "무작위 3상 TOWER와 E1910으로 전체생존 개선이 확인되었다. CRS와 ICANS 박스 경고.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "Fc 강화 비접합 항체(tafasitamab)와 ADC(loncastuximab tesirine)",
+        "binding_site": "CD19 세포외 도메인",
+        "resistance": "CD19 발현 수준이 loncastuximab 반응에 영향을 준다는 보고가 있으나 출처를 개별 확인하지 못했다",
+        "assessment": {
+          "text": "L-MIND 단일군(전체반응률 55퍼센트)과 LOTIS-2 단일군(48.3퍼센트)으로 가속승인. inMIND 3상으로 여포 림프종 확장.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S12",
+            "S25"
+          ],
+          "note": "서로 다른 임상의 수치로 직접 비교가 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "CD19 B세포 고갈 항체(inebilizumab)",
+        "binding_site": "CD19 세포외 도메인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "NMOSD, IgG4-RD, 전신 중증근무력증에서 무작위 3상 충족과 승인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S29",
+            "S28",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "동종 CD19 CAR-T(CTX112, FT819 등)",
+        "binding_site": "CD19",
+        "resistance": "동종 거부반응이 핵심 한계(유전자 편집으로 대응)",
+        "assessment": {
+          "text": "CRISPR로 편집한 동종 CD19 CAR-T 3명(근염 1명, 전신경화증 2명)에서 CRS와 중대 이상반응 없이 관해가 보고되었다. 1상과 2상이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S72",
+            "S74"
+          ],
+          "note": "3명 시리즈이며 대조군 없음."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "in vivo CD19 CAR-T(지질나노입자 mRNA 등)",
+        "binding_site": "CD19",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "ABBV-619(CPTX2309)는 건강인과 자가면역 환자 1상, 중국 LNP-mRNA CD19 in vivo CAR-T는 초기 1상으로 등록되어 있다. 사람 효능과 안전성 결과는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S77",
+            "S78",
+            "S79"
+          ],
+          "note": "모달리티 세부(LNP 표적 세포 등)는 등록 정보 이외 미확인."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt 기준 정상 발현은 변연부와 배중심 B세포, 혈액 B세포이다. 비필수 면역 조직(B세포 계열)에 국한된다고 판단되나 형질세포와 B세포 전구체 발현은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "B세포 고갈에 따른 저감마글로불린혈증과 감염은 on-target 효과이다. Kymriah 라벨의 주요 이상반응 목록에 hypogammaglobulinemia와 감염이 있다. inebilizumab 라벨은 면역글로불린 모니터링과 B세포 고갈 요법의 중대 감염을 경고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S13"
+          ]
+        },
+        {
+          "text": "CAR-T 박스 경고: CRS(생명을 위협하는 반응 포함), 신경독성(ICANS 포함), 이차 혈액학적 악성종양(T세포 악성종양). 라벨 경고는 BCMA 및 CD19 지향 자가 T세포 면역요법 계열 전체이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S5",
+            "S8",
+            "S7",
+            "S9"
+          ],
+          "note": "독성 일부는 CAR-T 구조와 사이토카인 방출에 기인하여 온타깃(B세포 표적)과 구분되지 않는다."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "BCMA와 CD19 자가 CAR-T 계열에서 T세포 악성종양이 보고되었다. 상업 CAR-T 449명 중 이차 원발 악성종양 16명(3.6퍼센트), T세포 림프종 1명이었고 NEJM 보고는 이차 암 위험을 평가했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S34"
+          ]
+        },
+        {
+          "text": "T세포 인게이저 계열: blinatumomab은 CRS와 ICANS 박스 경고.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거를 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "약물별 용량 반응과 독성 용량 자료는 조사하지 않았다."
+      },
+      "toxicity_items": [
+        {
+          "event": "사이토카인 방출 증후군(CRS)",
+          "rate": "tisagenlecleucel ELIANA 77퍼센트(전체), axicabtagene ciloleucel ZUMA-7 3등급 이상 6퍼센트, obecabtagene autoleucel FELIX 3등급 이상 2.4퍼센트",
+          "drug": "CD19 CAR-T(tisagenlecleucel, axicabtagene ciloleucel, obecabtagene autoleucel)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "CRS는 CAR-T 박스 경고 항목이다. 제품과 임상에 따라 빈도 차이가 크며 서로 다른 임상의 수치라 직접 비교가 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S14",
+              "S21",
+              "S6"
+            ],
+            "note": "CRS는 T세포 활성화 사이토카인 방출로 CD19 표적 결합에 따른 on-target 면역 활성으로 분류했으나 표적 비의존 성분은 분리되지 않았다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "신경독성(ICANS 포함)",
+          "rate": "tisagenlecleucel ELIANA 40퍼센트(전체), axicabtagene ciloleucel ZUMA-7 3등급 이상 21퍼센트, obecabtagene autoleucel FELIX ICANS 3등급 이상 7.1퍼센트",
+          "drug": "CD19 CAR-T와 blinatumomab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "신경독성은 CAR-T 및 blinatumomab 박스 경고 항목이다. 기전(온타깃 CD19 발현 신경 조직 여부, 사이토카인 매개)은 분리되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S14",
+              "S21",
+              "S10"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "이차 혈액학적 악성종양(T세포 악성종양)",
+          "rate": "상업 CAR-T 449명 중 이차 원발 악성종양 3.6퍼센트, T세포 림프종 1건",
+          "drug": "CD19와 BCMA 지향 자가 CAR-T 계열",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "FDA 라벨 박스 경고 항목이다. 벡터 삽입 돌연변이 가능성 등 기전은 이 조사에서 확정하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S35",
+              "S34",
+              "S6"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "저감마글로불린혈증과 감염",
+          "rate": "미확인",
+          "drug": "CD19 표적 B세포 고갈 약물(tisagenlecleucel, inebilizumab 등)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "B세포 고갈의 직접 결과이다. Kymriah 라벨 주요 이상반응에 hypogammaglobulinemia가 있고 inebilizumab 라벨이 감염과 면역글로불린 모니터링을 경고한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "ADC 페이로드 독성(loncastuximab tesirine)",
+          "rate": "미확인",
+          "drug": "loncastuximab tesirine",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨에 박스 경고는 없으나 페이로드 기인 이상반응의 구체 항목을 이 조사에서 추출하지 않았다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "note": "Zynlonta 라벨 이상반응 절 추가 확인 필요."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "CD19 양성 판정 요건(FDA 라벨)",
+          "value": "blinatumomab은 CD19 양성 B-ALL을 적응증으로 명시",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "population": "B-ALL",
+          "source_ids": [
+            "S10"
+          ],
+          "note": "발현율 수치는 이 조사에서 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "자가면역에서 CD19 양성 조건",
+          "value": "없음(질환별 자가항체 기준으로 선별)",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "population": "NMOSD AQP4 양성, 중증근무력증 AChR 또는 MuSK 양성",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "CD19 발현 검사는 자가면역 적응증 조건이 아니다.",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "blinatumomab",
+          "criterion": "CD19 양성 B세포 전구 ALL",
+          "assay": "검사 방법 미확인",
+          "source_ids": [
+            "S10"
+          ],
+          "note": "MRD 0.1퍼센트 이상 적응증은 별도 기준.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "inebilizumab",
+          "criterion": "NMOSD는 항AQP4 양성, 중증근무력증은 항AChR 또는 항MuSK 양성, IgG4-RD는 성인",
+          "assay": "검사 방법 미확인",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "CD19 양성 확인은 요구되지 않음.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "tafasitamab",
+          "criterion": "R/R DLBCL(이식 비적격, lenalidomide 병용)과 R/R 여포 림프종(lenalidomide + rituximab 병용)",
+          "assay": "검사 방법 미확인",
+          "source_ids": [
+            "S11"
+          ],
+          "note": "CD19 양성 확인 여부는 라벨 지시 조건에서 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 CD19 약물의 동반진단 제품은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후속 조사 필요."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "이 조사에서 질환별 환자 수를 산출하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "programs": [
+        {
+          "drug": "tisagenlecleucel (KYMRIAH)",
+          "company": "Novartis",
+          "modality": "자가 CD19 CAR-T",
+          "highest_phase": "승인",
+          "line": "25세 이하 ALL 2차 이상 재발, 성인 LBCL 3차 이상, 여포 림프종 3차 이상",
+          "indication": "B-ALL, LBCL, 여포 림프종(가속승인)",
+          "key_trials": [
+            "NCT02435849",
+            "NCT03570892"
+          ],
+          "status": "FDA 승인. 2차 치료 BELINDA는 1차 평가변수 미충족. 최초 승인일 미확인(라벨 유효일 2025-12-16)",
+          "source_ids": [
+            "S5",
+            "S18",
+            "S17",
+            "S41",
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "axicabtagene ciloleucel (YESCARTA)",
+          "company": "Kite(Gilead)",
+          "modality": "자가 CD19 CAR-T",
+          "highest_phase": "승인",
+          "line": "LBCL 2차(1차 불응, 12개월 이내 재발)와 3차 이상, 여포 림프종 3차 이상",
+          "indication": "LBCL, 여포 림프종(가속승인)",
+          "key_trials": [
+            "NCT03391466"
+          ],
+          "status": "FDA 승인. ZUMA-7 무사건생존과 전체생존 개선. 최초 승인일 미확인(라벨 유효일 2026-08-06)",
+          "source_ids": [
+            "S6",
+            "S14",
+            "S15",
+            "S38"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "brexucabtagene autoleucel (TECARTUS)",
+          "company": "Kite(Gilead)",
+          "modality": "자가 CD19 CAR-T",
+          "highest_phase": "승인",
+          "line": "성인 R/R 외투세포 림프종, 성인 R/R B-ALL",
+          "indication": "MCL, B-ALL",
+          "key_trials": [
+            "NCT02614066"
+          ],
+          "status": "FDA 승인. 최초 승인일 미확인(라벨 유효일 2026-06-16)",
+          "source_ids": [
+            "S7",
+            "S19",
+            "S20",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "lisocabtagene maraleucel (BREYANZI)",
+          "company": "Bristol Myers Squibb",
+          "modality": "자가 CD19 CAR-T",
+          "highest_phase": "승인",
+          "line": "LBCL 2차 이상, CLL/SLL 3차(가속승인), 여포 림프종, 외투세포 림프종, 변연부 림프종",
+          "indication": "LBCL, CLL/SLL, FL, MCL, MZL",
+          "key_trials": [
+            "NCT03575351"
+          ],
+          "status": "FDA 승인. TRANSFORM 무사건생존 개선. 최초 승인일 미확인(라벨 유효일 2026-02-20)",
+          "source_ids": [
+            "S8",
+            "S16",
+            "S39"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "obecabtagene autoleucel (AUCATZYL)",
+          "company": "Autolus",
+          "modality": "자가 CD19 CAR-T(중간 친화도 CAR)",
+          "highest_phase": "승인",
+          "line": "성인 R/R B-ALL",
+          "indication": "B-ALL",
+          "key_trials": [
+            "NCT04404660"
+          ],
+          "status": "FDA 승인. FELIX 단일군 전체관해 77퍼센트. 최초 승인일 미확인(라벨 유효일 2026-06-23)",
+          "source_ids": [
+            "S9",
+            "S21",
+            "S43"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "blinatumomab (BLINCYTO)",
+          "company": "Amgen",
+          "modality": "CD19xCD3 이중특이 T세포 인게이저",
+          "highest_phase": "승인",
+          "line": "MRD 양성 관해기, R/R, 공고요법",
+          "indication": "CD19 양성 B-ALL(성인과 1개월 이상 소아)",
+          "key_trials": [
+            "NCT02013167",
+            "NCT02003222",
+            "NCT03914625"
+          ],
+          "status": "FDA 승인. TOWER와 E1910 3상 충족. 소아 신규 진단 3상 AALL1731 진행. 최초 승인일 미확인(라벨 유효일 2026-04-14)",
+          "source_ids": [
+            "S10",
+            "S22",
+            "S23",
+            "S44",
+            "S45",
+            "S46"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "tafasitamab (MONJUVI)",
+          "company": "Incyte",
+          "modality": "Fc 강화 CD19 항체",
+          "highest_phase": "승인",
+          "line": "R/R DLBCL(이식 비적격, 가속승인), R/R 여포 림프종 병용",
+          "indication": "DLBCL, 여포 림프종",
+          "key_trials": [
+            "NCT02399085",
+            "NCT04680052",
+            "NCT04824092"
+          ],
+          "status": "FDA 승인. inMIND 3상 충족, frontMIND 1차 치료 3상 결과 미확인",
+          "source_ids": [
+            "S11",
+            "S24",
+            "S25",
+            "S47",
+            "S48",
+            "S49"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "loncastuximab tesirine (ZYNLONTA)",
+          "company": "ADC Therapeutics",
+          "modality": "CD19 ADC(라벨은 항체와 알킬화제 접합체로 기재)",
+          "highest_phase": "승인",
+          "line": "LBCL 3차 이상(가속승인)",
+          "indication": "DLBCL, 고등급 B세포 림프종",
+          "key_trials": [
+            "NCT03589469",
+            "NCT04384484"
+          ],
+          "status": "FDA 가속승인. LOTIS-5 3상은 completed이나 결과와 전환 여부 미확인(라벨 유효일 2026-11-11)",
+          "source_ids": [
+            "S12",
+            "S26",
+            "S50",
+            "S51"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "inebilizumab (UPLIZNA)",
+          "company": "Amgen(Horizon Therapeutics, 라벨 제조사)",
+          "modality": "CD19 B세포 고갈 항체",
+          "highest_phase": "승인",
+          "line": "NMOSD, IgG4-RD, 전신 중증근무력증",
+          "indication": "자가면역(V2)",
+          "key_trials": [
+            "NCT02200770",
+            "NCT04540497",
+            "NCT04524273"
+          ],
+          "status": "FDA 승인 3개 적응증(라벨 유효일 2026-09-21). 루푸스 등 추가 적응증은 미확인",
+          "source_ids": [
+            "S13",
+            "S27",
+            "S29",
+            "S28",
+            "S52",
+            "S54",
+            "S53"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "obexelimab",
+          "company": "Zenas BioPharma",
+          "modality": "CD19 표적 항체(작용 세부 미확인)",
+          "highest_phase": "3상",
+          "line": "IgG4-RD 3상, 온난항체 자가면역용혈빈혈 3상",
+          "indication": "IgG4-RD, wAIHA, 루푸스, 재발형 다발경화증(2상)",
+          "key_trials": [
+            "NCT05662241",
+            "NCT05786573",
+            "NCT06559163",
+            "NCT06564311"
+          ],
+          "status": "3상 2건 active, not recruiting. 결과 미확인",
+          "source_ids": [
+            "S55",
+            "S56",
+            "S58",
+            "S57"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "KYV-101",
+          "company": "Kyverna Therapeutics",
+          "modality": "자가 CD19 CAR-T(완전 인간 항체 도메인)",
+          "highest_phase": "2/3상",
+          "line": "전신 중증근무력증(KYSA-6), 강직인간증후군 2상 완료, 진행형 다발경화증 2상",
+          "indication": "중증근무력증, 강직인간증후군, 다발경화증, 루푸스 신염(종료), 전신경화증(종료)",
+          "key_trials": [
+            "NCT06193889",
+            "NCT06588491",
+            "NCT06384976",
+            "NCT06342960",
+            "NCT05938725",
+            "NCT06400303"
+          ],
+          "status": "KYSA-6 2/3상 recruiting(1차 평가 완료 2027-09). 루푸스 신염 KYSA-1, KYSA-3와 전신경화증 KYSA-5는 종료(사유 미확인)",
+          "source_ids": [
+            "S59",
+            "S60",
+            "S61",
+            "S62",
+            "S63",
+            "S64"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "CABA-201",
+          "company": "Cabaletta Bio",
+          "modality": "자가 CD19 CAR-T",
+          "highest_phase": "2/3상",
+          "line": "전신경화증 2/3상, 루푸스와 중증근무력증 1/2상",
+          "indication": "SLE, LN, gMG, SSc",
+          "key_trials": [
+            "NCT06328777",
+            "NCT06121297",
+            "NCT06359041"
+          ],
+          "status": "RESET-SSc 2/3상 recruiting(1차 평가 완료 2029-07)",
+          "source_ids": [
+            "S67",
+            "S65",
+            "S66"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "CC-97540 (BMS-986353, zola-cel)",
+          "company": "Bristol Myers Squibb(Juno)",
+          "modality": "자가 CD19 NEX-T CAR-T",
+          "highest_phase": "2상",
+          "line": "루푸스와 루푸스 신염",
+          "indication": "SLE, LN",
+          "key_trials": [
+            "NCT07015983"
+          ],
+          "status": "2상 active, not recruiting(1차 평가 완료 2028-05-17)",
+          "source_ids": [
+            "S68"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "rapcabtagene autoleucel (YTB323)",
+          "company": "Novartis",
+          "modality": "자가 CD19 CAR-T",
+          "highest_phase": "2상",
+          "line": "루푸스, 전신경화증, 근염, ANCA 혈관염, 다발경화증",
+          "indication": "SLE, SSc, 근염, AAV, MS",
+          "key_trials": [
+            "NCT06581198",
+            "NCT06655896",
+            "NCT06617793"
+          ],
+          "status": "루푸스 2상 active, not recruiting(1차 평가 완료 2028-02-14)",
+          "source_ids": [
+            "S69",
+            "S70",
+            "S71"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "CTX112",
+          "company": "CRISPR Therapeutics",
+          "modality": "동종 CD19 CAR-T(유전자 편집)",
+          "highest_phase": "1상",
+          "line": "자가면역 질환 전반과 신경 자가면역",
+          "indication": "SLE, LN, 근염, 다발경화증 등",
+          "key_trials": [
+            "NCT06925542",
+            "NCT07804004"
+          ],
+          "status": "1상 recruiting",
+          "source_ids": [
+            "S72",
+            "S73"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "FT819",
+          "company": "Fate Therapeutics",
+          "modality": "동종 CD19 CAR-T(유래 세포 유형 미확인)",
+          "highest_phase": "2상",
+          "line": "루푸스 신염",
+          "indication": "LN, SLE",
+          "key_trials": [
+            "NCT07570862"
+          ],
+          "status": "2상 RECLAIM-LN recruiting(1차 평가 완료 2029-07-01)",
+          "source_ids": [
+            "S74"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "ABBV-619 (CPTX2309)",
+          "company": "Capstan Therapeutics(등록 스폰서, 코드명 ABBV-619는 AbbVie 연계 시사)",
+          "modality": "in vivo CD19 CAR-T(등록 정보 기준)",
+          "highest_phase": "1상",
+          "line": "건강인과 자가면역 환자",
+          "indication": "RA, SLE 포함",
+          "key_trials": [
+            "NCT06917742"
+          ],
+          "status": "1상 recruiting(1차 평가 완료 2027-11). 사람 결과 미확인",
+          "source_ids": [
+            "S77"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "LNP-mRNA in vivo CD19 CAR-T(중국 연구자 주도)",
+          "company": "Xinqiao Hospital, West China Hospital",
+          "modality": "in vivo CAR-T(LNP-mRNA)",
+          "highest_phase": "1상",
+          "line": "자가면역 질환",
+          "indication": "자가면역 질환 전반",
+          "key_trials": [
+            "NCT07362758",
+            "NCT07388212"
+          ],
+          "status": "초기 1상 not yet recruiting. 연구자 주도라 경쟁 집계에서 제외하고 참고로만 기재",
+          "source_ids": [
+            "S78",
+            "S79"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "note": "집계 기준일 2026-12-24. 검색: ClinicalTrials.gov(CD19 CAR-T autoimmune, allogeneic CD19 CAR-T lupus, in vivo CAR-T, obexelimab, KYV-101, rapcabtagene) 및 openFDA 라벨. 승인 개수는 FDA 라벨 검색 기준이며 사용자가 말한 4종이 아니라 CAR-T 5종(obecabtagene autoleucel 포함)이다. 중국 NMPA와 EMA 승인, 중국 상업 CAR-T는 접근 제한으로 확인하지 못했다. 연구자 주도 임상과 중국 병원 주도 CD19 및 CD19/BCMA CAR-T 다수는 집계에서 제외했다. 3상 미만 약물 프로그램은 개발사 단위로 약물 1개로 센다."
+    },
+    "lead_assets": [
+      {
+        "drug": "axicabtagene ciloleucel (ZUMA-7)",
+        "trial_id": "NCT03391466",
+        "metrics": [
+          {
+            "name": "무사건생존 중앙값",
+            "value": "8.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "axicabtagene ciloleucel",
+            "population": "LBCL, 1차 불응 또는 12개월 이내 재발",
+            "trial_id": "NCT03391466",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "name": "무사건생존 중앙값",
+            "value": "2.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "표준요법",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT03391466",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "name": "무사건생존 위험비",
+            "value": "0.40",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.31-0.51",
+            "arm": "axi-cel 대 표준요법",
+            "trial_id": "NCT03391466",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "name": "4년 전체생존 추정",
+            "value": "54.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "axicabtagene ciloleucel",
+            "population": "같은 임상",
+            "trial_id": "NCT03391466",
+            "source_ids": [
+              "S15"
+            ],
+            "note": "표준요법 46.0퍼센트, 위험비 0.73(P=0.03)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "axi-cel군 3등급 이상 CRS 6퍼센트, 3등급 이상 신경 사건 21퍼센트, CRS와 신경 사건에 의한 사망 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "lisocabtagene maraleucel (TRANSFORM)",
+        "trial_id": "NCT03575351",
+        "metrics": [
+          {
+            "name": "무사건생존 중앙값",
+            "value": "10.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "liso-cel",
+            "population": "LBCL 2차, 1차 불응 또는 12개월 이내 재발",
+            "trial_id": "NCT03575351",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          {
+            "name": "무사건생존 중앙값",
+            "value": "2.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "표준요법",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT03575351",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          {
+            "name": "무사건생존 위험비",
+            "value": "0.35",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.23-0.53",
+            "arm": "liso-cel 대 표준요법",
+            "trial_id": "NCT03575351",
+            "source_ids": [
+              "S16"
+            ],
+            "note": "중간분석, 중앙 추적 6.2개월"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "liso-cel군 3등급 이상 호중구감소 80퍼센트, 지속 혈구감소 43퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tisagenlecleucel (BELINDA, 2차 치료 실패)",
+        "trial_id": "NCT03570892",
+        "metrics": [
+          {
+            "name": "무사건생존 중앙값",
+            "value": "3.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "tisagenlecleucel",
+            "population": "aggressive B-NHL 2차",
+            "trial_id": "NCT03570892",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          {
+            "name": "무사건생존 중앙값",
+            "value": "3.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "표준요법",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT03570892",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          {
+            "name": "무사건생존 위험비",
+            "value": "1.07",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.82-1.40",
+            "arm": "tisagenlecleucel 대 표준요법",
+            "trial_id": "NCT03570892",
+            "source_ids": [
+              "S17"
+            ],
+            "note": "P=0.61, 1차 평가변수 미충족"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "결과 논문에서 사망(이상반응 기인)은 tisagenlecleucel군 10명, 표준요법군 13명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "blinatumomab (TOWER)",
+        "trial_id": "NCT02013167",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "7.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "blinatumomab",
+            "population": "R/R B-ALL 성인",
+            "trial_id": "NCT02013167",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "4.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "표준 화학요법",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT02013167",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "name": "사망 위험비",
+            "value": "0.71",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.55-0.93",
+            "arm": "blinatumomab 대 화학요법",
+            "trial_id": "NCT02013167",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 blinatumomab군 87퍼센트, 화학요법군 92퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "blinatumomab (E1910)",
+        "trial_id": "NCT02003222",
+        "metrics": [
+          {
+            "name": "3년 전체생존",
+            "value": "85",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "blinatumomab + 공고화학요법",
+            "population": "MRD 음성 관해 BCR::ABL1 음성 B-ALL, 30-70세",
+            "trial_id": "NCT02003222",
+            "source_ids": [
+              "S23"
+            ]
+          },
+          {
+            "name": "3년 전체생존",
+            "value": "68",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "공고화학요법 단독",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT02003222",
+            "source_ids": [
+              "S23"
+            ]
+          },
+          {
+            "name": "사망 위험비",
+            "value": "0.41",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.23-0.73",
+            "arm": "blinatumomab 병용 대 화학요법",
+            "trial_id": "NCT02003222",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "blinatumomab군에서 신경정신 이상반응 발생률이 높았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "obecabtagene autoleucel (FELIX)",
+        "trial_id": "NCT04404660",
+        "metrics": [
+          {
+            "name": "전체관해율(코호트 2A)",
+            "value": "77",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "ci": "95% CI 67-85",
+            "arm": "obecabtagene autoleucel",
+            "population": "성인 R/R B-ALL, 형태학적 질환",
+            "trial_id": "NCT04404660",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          {
+            "name": "무사건생존 중앙값",
+            "value": "11.9",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 8.0-22.1",
+            "arm": "obecabtagene autoleucel",
+            "population": "주입 환자 127명",
+            "trial_id": "NCT04404660",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 CRS 2.4퍼센트, 3등급 이상 ICANS 7.1퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tafasitamab + lenalidomide + rituximab (inMIND)",
+        "trial_id": "NCT04680052",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "22.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 19.2-미도달",
+            "arm": "tafasitamab + lenalidomide + rituximab",
+            "population": "R/R 여포 림프종, 투자자 평가",
+            "trial_id": "NCT04680052",
+            "source_ids": [
+              "S25"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "13.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 11.5-16.4",
+            "arm": "위약 + lenalidomide + rituximab",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT04680052",
+            "source_ids": [
+              "S25"
+            ]
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.43",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.32-0.58",
+            "arm": "tafasitamab군 대 위약군",
+            "trial_id": "NCT04680052",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "전체 이상반응은 양군 모두 99퍼센트. 호중구감소 49퍼센트 대 45퍼센트, 설사 38퍼센트 대 28퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "inebilizumab (N-MOmentum, NMOSD)",
+        "trial_id": "NCT02200770",
+        "metrics": [
+          {
+            "name": "NMOSD 발작 참가자 비율",
+            "value": "12",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "inebilizumab",
+            "population": "NMOSD, 무작위 기간",
+            "trial_id": "NCT02200770",
+            "source_ids": [
+              "S27"
+            ],
+            "note": "21명/174명. 위약 39퍼센트(22명/56명), 위험비 0.272(95% CI 0.150-0.496)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 이상반응 inebilizumab군 5퍼센트, 위약군 9퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "inebilizumab (MITIGATE, IgG4-RD)",
+        "trial_id": "NCT04540497",
+        "metrics": [
+          {
+            "name": "IgG4-RD 재발 참가자 비율",
+            "value": "10",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "inebilizumab",
+            "population": "MITIGATE 52주",
+            "trial_id": "NCT04540497",
+            "source_ids": [
+              "S29"
+            ],
+            "note": "위약 60퍼센트, 위험비 0.13(95% CI 0.06-0.28)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "MITIGATE에서 중대 이상반응 inebilizumab군 18퍼센트, 위약군 9퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "inebilizumab (MINT, 전신 중증근무력증)",
+        "trial_id": "NCT04524273",
+        "metrics": [
+          {
+            "name": "MG-ADL 변화(26주)",
+            "value": "-4.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "inebilizumab",
+            "population": "MINT, 전신 중증근무력증",
+            "trial_id": "NCT04524273",
+            "source_ids": [
+              "S28"
+            ],
+            "note": "위약 -2.2, 조정 차이 -1.9(95% CI -2.9 ~ -1.0)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "가장 흔한 이상반응은 두통, 기침, 비인두염, 주입 반응, 요로감염.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "CD19 CAR-T 자가면역 시리즈(Mackensen, Müller, CASTLE)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "SLE DORIS 관해",
+            "value": "5/5명",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "arm": "anti-CD19 CAR-T",
+            "population": "난치 SLE",
+            "trial_id": "미확인",
+            "source_ids": [
+              "S30"
+            ],
+            "note": "Nat Med 2022, 3개월 시점 5명 모두 DORIS 관해"
+          },
+          {
+            "name": "관해 또는 임상 반응",
+            "value": "SLE 8명, 근염 3명, 전신경화증 4명 모두 반응",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "arm": "anti-CD19 CAR-T",
+            "population": "NEJM 2024 사례 시리즈 15명",
+            "trial_id": "미확인",
+            "source_ids": [
+              "S31"
+            ],
+            "note": "평균 B세포 무형성 112일, 면역억제 중단"
+          },
+          {
+            "name": "CASTLE 관해 또는 진행 없음",
+            "value": "22/24명",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "arm": "zorpocabtagene autoleucel",
+            "population": "SLE 10, 전신경화증 9, 근염 5",
+            "trial_id": "미확인",
+            "source_ids": [
+              "S32"
+            ],
+            "note": "2등급 초과 CRS와 ICANS 없음"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "15명 시리즈에서 1등급 CRS 10명, 2등급 CRS 1명, ICANS 1등급 1명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ],
+            "note": "원문 기술 일부는 초록 길이 한계로 확인하지 못함."
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "표준 구제 화학요법 후 자가조혈모세포이식(LBCL 2차, ZUMA-7 대조군)",
+        "trial_id": "NCT03391466",
+        "metrics": [
+          {
+            "name": "무사건생존 중앙값",
+            "value": "2.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "표준요법",
+            "population": "LBCL 2차",
+            "trial_id": "NCT03391466",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "regimen": "TRANSFORM 대조군(R-DHAP, R-ICE, R-GDP 후 이식)",
+        "trial_id": "NCT03575351",
+        "metrics": [
+          {
+            "name": "무사건생존 중앙값",
+            "value": "2.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "표준요법",
+            "population": "LBCL 2차",
+            "trial_id": "NCT03575351",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "regimen": "lenalidomide + rituximab(inMIND 대조군, 여포 림프종)",
+        "trial_id": "NCT04680052",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "13.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "위약 + lenalidomide + rituximab",
+            "population": "R/R 여포 림프종",
+            "trial_id": "NCT04680052",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "regimen": "공고화학요법 단독(E1910 대조군)",
+        "trial_id": "NCT02003222",
+        "metrics": [
+          {
+            "name": "3년 전체생존",
+            "value": "68",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "공고화학요법",
+            "population": "MRD 음성 B-ALL",
+            "trial_id": "NCT02003222",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "regimen": "글루코코르티코이드 감량 포함 위약군(MINT 대조군)",
+        "trial_id": "NCT04524273",
+        "metrics": [
+          {
+            "name": "MG-ADL 변화(26주)",
+            "value": "-2.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "위약",
+            "population": "전신 중증근무력증",
+            "trial_id": "NCT04524273",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S28"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "tisagenlecleucel 2차 LBCL(BELINDA)",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "무사건생존 중앙값 3.0개월 대 3.0개월(위험비 1.07, P=0.61). 연결 치료 대기 중 진행(6주 25.9퍼센트 대 13.8퍼센트)이 관찰되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ]
+        },
+        "source_ids": [
+          "S17",
+          "S40"
+        ]
+      },
+      {
+        "program": "KYV-101 루푸스 신염(KYSA-1, KYSA-3)과 전신경화증(KYSA-5)",
+        "stage_stopped": "1/2상 종료(terminated)",
+        "reason": {
+          "text": "ClinicalTrials.gov 상태가 terminated이다. KYSA-3 등록 환자 2명. 종료 사유와 효능, 안전성 결과는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S63",
+            "S64"
+          ],
+          "note": "사유 미확인이므로 약물 실패로 해석하지 않는다."
+        },
+        "source_ids": [
+          "S62",
+          "S63",
+          "S64"
+        ]
+      },
+      {
+        "program": "CB-010(Caribou, 동종 CD19 CAR-T 루푸스)와 ATA3219(Atara 루푸스)",
+        "stage_stopped": "1상 시작 전 철회(withdrawn)",
+        "reason": {
+          "text": "ClinicalTrials.gov 상태가 withdrawn이다. 철회 사유는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75",
+            "S76"
+          ],
+          "note": "사유 미확인."
+        },
+        "source_ids": [
+          "S75",
+          "S76"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "혈액암은 승인 9종과 3상으로 포화 상태이다. 신규 진입은 CD19 외 표적(BCMA, CD20, CD22) 또는 CD19 소실 대응으로 이동한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S10"
+        ]
+      },
+      {
+        "text": "자가면역에서 약물 없는 관해를 노리는 CAR-T는 Novartis, BMS, Kyverna, Cabaletta, AstraZeneca가 2상 이상으로 선점했다. 진입 여지는 림프구고갈을 줄이는 in vivo와 동종 CAR-T, 신경 자가면역, 항체 저항 질환에 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S69",
+          "S68",
+          "S59",
+          "S67",
+          "S77",
+          "S72"
+        ]
+      },
+      {
+        "text": "동종 CAR-T는 CB-010과 ATA3219가 시작 전 철회되어 개발 위험 신호이나 사유는 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S75",
+          "S76"
+        ],
+        "note": "철회 사유 미확인."
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "KYSA-6(KYV-101 중증근무력증) 2/3상 결과",
+        "why_it_matters": "자가면역 CAR-T의 첫 대규모 대조 임상 후보이며 inebilizumab 승인 적응증과 같은 질환이라 직접 경쟁 구도가 정해진다",
+        "expected_date": "1차 평가 완료 예정일 2027-09",
+        "source_ids": [
+          "S59"
+        ]
+      },
+      {
+        "event": "RESET-SSc(CABA-201 전신경화증) 2/3상 결과",
+        "why_it_matters": "전신경화증에서 CAR-T 효능이 대조 비교로 확인될 가능성",
+        "expected_date": "1차 평가 완료 예정일 2029-07",
+        "source_ids": [
+          "S67"
+        ]
+      },
+      {
+        "event": "rapcabtagene autoleucel 루푸스 2상 결과(Novartis)",
+        "why_it_matters": "루푸스 CAR-T의 대형사 2상 자료",
+        "expected_date": "1차 평가 완료 예정일 2028-02-14",
+        "source_ids": [
+          "S69"
+        ]
+      },
+      {
+        "event": "ABBV-619 in vivo CAR-T 1상 결과",
+        "why_it_matters": "림프구고갈 없는 in vivo CD19 CAR-T의 사람 안전성과 B세포 고갈이 처음 확인될 수 있다",
+        "expected_date": "1차 평가 완료 예정일 2027-11",
+        "source_ids": [
+          "S77"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Kyverna Therapeutics",
+        "country": "미확인",
+        "stage": "2/3상(KYV-101)",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 이 조사에서 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S59"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Cabaletta Bio",
+        "country": "미확인",
+        "stage": "2/3상(CABA-201)",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S67"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Fate Therapeutics",
+        "country": "미확인",
+        "stage": "2상(FT819)",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S74"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-02-09(2차 출처 기사 기준)",
+        "licensor": "Orna Therapeutics 주주",
+        "licensee": "Eli Lilly",
+        "asset": "Orna(in vivo CAR-T, 자가면역 우선)",
+        "upfront": "미확인(2차 보도에서 약 24억 달러)",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S81"
+        ],
+        "note": "2차 출처. 회사 원문(investor.lilly.com)은 접근이 차단되어 확인하지 못했다. CD19 표적 여부는 미확인.",
+        "deal_type": "acquisition",
+        "value_total": "미확인",
+        "date_precision": "day"
+      },
+      {
+        "date": "2026-10(2차 출처, 일 미확인)",
+        "licensor": "Abogen",
+        "licensee": "Novartis",
+        "asset": "mRNA CD19xCD3 T세포 인게이저(in vivo 생산, 자가면역)",
+        "upfront": "미확인(2차 보도에서 선급 5.75억 달러)",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S82"
+        ],
+        "note": "2차 출처. 원문 미확인. CAR-T가 아니라 T세포 인게이저 모달리티이며 참고용으로만 기재.",
+        "deal_type": "license",
+        "value_total": "미확인",
+        "date_precision": "month"
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 소진(2027-01-22까지)으로 조회하지 못했다. 특허 정보 없음이 아니라 미조회이다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "자가면역 CAR-T 대조 임상(KYSA-6 등)에서 효능이 표준요법 대비 우월하지 않으면 자가면역 확장 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59"
+        ]
+      },
+      {
+        "text": "박스 경고(CRS, 신경독성, 이차 T세포 악성종양)가 자가면역에서 실제 발생하거나 규제기관이 추가 제한을 두면 건강한 환자군 대상 사업성이 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S35"
+        ]
+      },
+      {
+        "text": "in vivo CAR-T가 사람에서 B세포 고갈이나 안전성에 실패하면 림프구고갈 회피 차별화 가설이 무너진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S77"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "LOTIS-5 결과 발표 또는 허가 신청",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S51"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "frontMIND(tafasitamab 1차 DLBCL) 결과",
+        "expected_date": "미확인(등록 1차 평가 완료 2026-09-01 경과)",
+        "source_ids": [
+          "S49"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "KYSA-7(진행형 다발경화증) 2상 결과",
+        "expected_date": "2027-04(1차 평가 완료 예정)",
+        "source_ids": [
+          "S61"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 자산의 효능 근거는 혈액암, 항체 기반 자가면역, CAR-T 자가면역 중 어느 범위의 어떤 대조 자료인가(범위별 근거 수준이 다르다).",
+      "박스 경고(CRS, ICANS, 이차 T세포 악성종양)가 자산에 어떻게 반영되었고 자가면역 환자군에서 실제 발생률은 얼마인가.",
+      "in vivo 또는 동종 자산이라면 림프구고갈 필요 여부, 지속성, B세포 고갈 깊이 자료가 사람에서 확인되었는가.",
+      "대상 자산의 CD19 이외 표적(CD20, BCMA, CD22)과의 이중 표적 설계가 항원 소실에 어떻게 대응하는가.",
+      "중국, EU 등 지역별 승인 상태와 경쟁 자산(Novartis, BMS, Kyverna, Cabaletta, AstraZeneca)과의 차별점은 무엇인가.",
+      "제조 방식(자가, 동종, in vivo)과 제조 원가, 투여 후 입원 필요성의 차이는 어떠한가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "CD19 표적 가설은 검증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "혈액암에서 ZUMA-7, TRANSFORM, TOWER, E1910, inMIND 등 무작위 3상이 충족되었고 FDA 승인 9종이 있다. 자가면역은 inebilizumab 3상 3건이 충족되었다. 다만 자가면역 CAR-T는 비대조 자료이고 BELINDA는 실패했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S16",
+            "S23",
+            "S27",
+            "S17"
+          ]
+        }
+      },
+      {
+        "question": "승인 CD19 CAR-T의 안전성은 어떠한가.",
+        "answer_logic": {
+          "text": "5종 모두 CRS, 신경독성, 이차 혈액학적 악성종양 박스 경고가 있다. 상업 CAR-T 449명 분석에서 이차 원발 악성종양은 3.6퍼센트, T세포 림프종은 1건이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S5",
+            "S8",
+            "S7",
+            "S9",
+            "S35"
+          ]
+        }
+      },
+      {
+        "question": "신규 진입 여지는 어디인가.",
+        "answer_logic": {
+          "text": "혈액암은 포화이다. 자가면역의 약물 없는 관해와 림프구고갈 회피(in vivo, 동종)에 여지가 있으나 2상 이상 선점 프로그램이 다수이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S59",
+            "S69",
+            "S77"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "CD19 타깃 요약, 마우스 표현형, 연관 질환, 개발 가능성. 표시 목록이 잘리는 한계가 있다.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "openFDA 라벨 API",
+        "type": "규제 문서",
+        "vendor_or_source": "FDA",
+        "note": "승인 라벨의 적응증, 박스 경고, 임상 연구 절. 최초 승인일은 제공하지 않는다.",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상 등록",
+        "vendor_or_source": "NIH/NLM",
+        "note": "자가면역 CAR-T, 동종, in vivo 프로그램의 단계와 상태 확인.",
+        "source_ids": [
+          "S59"
+        ]
+      },
+      {
+        "name": "Reactome ContentService",
+        "type": "경로 DB",
+        "vendor_or_source": "Reactome",
+        "note": "CD19 소속 경로 6개 확인.",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "34891224",
+        "title": "Axicabtagene Ciloleucel as Second-Line Therapy for LBCL (ZUMA-7)",
+        "why": "CD19 CAR-T 2차 치료 우월성을 보인 무작위 3상",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "35717989",
+        "title": "Lisocabtagene maraleucel vs standard of care (TRANSFORM)",
+        "why": "ZUMA-7을 독립 재현한 3상",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "34904798",
+        "title": "Second-Line Tisagenlecleucel or Standard Care (BELINDA)",
+        "why": "같은 설정에서 실패한 3상, 반례",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "39047240",
+        "title": "Blinatumomab for MRD-Negative ALL in Adults (E1910)",
+        "why": "이중특이 T세포 인게이저의 생존 이득",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "41360064",
+        "title": "Tafasitamab, lenalidomide, and rituximab in R/R FL (inMIND)",
+        "why": "항체 병용의 무작위 3상",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "pmid": "31495497",
+        "title": "Inebilizumab for NMOSD (N-MOmentum)",
+        "why": "자가면역에서 CD19 B세포 고갈의 첫 무작위 검증",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "40202593",
+        "title": "A Phase 3 Trial of Inebilizumab in Generalized Myasthenia Gravis",
+        "why": "중증근무력증 승인 근거",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "38381673",
+        "title": "CD19 CAR T-Cell Therapy in Autoimmune Disease, a Case Series",
+        "why": "자가면역 CAR-T 비대조 근거",
+        "source_ids": [
+          "S31"
+        ]
+      },
+      {
+        "pmid": "41501497",
+        "title": "CASTLE phase 1/2 basket trial of CD19 CAR-T in autoimmune disease",
+        "why": "자가면역 CAR-T 1/2a상 안전성",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "pmid": "39013470",
+        "title": "Allogeneic CD19-targeted CAR-T in myositis and systemic sclerosis",
+        "why": "동종 CAR-T 사람 자료",
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "CD19 양성 B세포 악성종양(혈액암)",
+      "category": "기타",
+      "description": {
+        "text": "B-ALL, 대세포 B세포 림프종, 여포 림프종, 외투세포 림프종, CLL/SLL, 변연부 림프종 등 B세포 계열 종양이다. CD19 양성은 blinatumomab 라벨이 명시하며 CAR-T, 이중특이, 항체, ADC가 승인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10",
+          "S11",
+          "S12"
+        ]
+      },
+      "biomarker": "CD19 양성(blinatumomab 라벨은 CD19 양성 B-ALL을 명시)",
+      "modalities": [
+        "자가 CAR-T",
+        "CD19xCD3 이중특이 T세포 인게이저",
+        "비접합 항체(Fc 강화)",
+        "항체 약물 접합체(ADC)"
+      ],
+      "source_ids": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "note": "혈액암은 항원 소실(V3)과 구분해 따로 둔다."
+    },
+    {
+      "id": "V2",
+      "name": "B세포 매개 자가면역질환",
+      "category": "기타",
+      "description": {
+        "text": "신경면역(NMOSD, 중증근무력증, 다발경화증, 강직인간증후군)과 류마티스(루푸스, 전신경화증, 근염, IgG4-RD) 질환이다. 항체 B세포 고갈은 NMOSD, IgG4-RD, 중증근무력증에서 승인되었고 CAR-T는 소규모 비대조 자료 단계이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S27",
+          "S29",
+          "S28",
+          "S30",
+          "S31",
+          "S32"
+        ]
+      },
+      "biomarker": "질환별 자가항체 양성(NMOSD는 AQP4, 중증근무력증은 AChR 또는 MuSK)",
+      "modalities": [
+        "CD19 표적 B세포 고갈 항체",
+        "자가 CAR-T",
+        "동종 CAR-T",
+        "in vivo CAR-T"
+      ],
+      "source_ids": [
+        "S13",
+        "S27",
+        "S29",
+        "S28",
+        "S30",
+        "S31",
+        "S32"
+      ],
+      "note": "혈액암과 적응증, 안전성 허용 범위, 평가 방식이 달라 변이 항목으로 분리했다."
+    },
+    {
+      "id": "V3",
+      "name": "CD19 음성 또는 저발현 재발(항원 소실)",
+      "category": "결실",
+      "description": {
+        "text": "CD19 표적 치료 후 CD19 발현을 잃은 재발 상태로 구분한다. 빈도와 기전은 확인한 출처가 없어 서술하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "후속 조사 필요. 근거 논문을 확인하지 못했다."
+      },
+      "source_ids": [
+        "S2"
+      ],
+      "modalities": [
+        "CD19xCD22 또는 CD19xBCMA 이중 표적 CAR-T(경쟁 접근, 개별 약물은 미조사)",
+        "다른 항원 표적 치료"
+      ],
+      "note": "V3은 약물이 없는 구조 변이이다. 표적 소실 근거를 확인하지 못했다."
+    }
+  ]
+}

@@ -1,0 +1,3520 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "PDE4B",
+    "hgnc_id": "HGNC:8781",
+    "approved_name": "phosphodiesterase 4B",
+    "aliases": [
+      "DPDE4",
+      "PDE32",
+      "PDEIVB",
+      "dunce-like phosphodiesterase E4"
+    ],
+    "isoform_focus": "PDE4 유전자 아형(PDE4A, PDE4B, PDE4C, PDE4D) 구분이 핵심이다. PDE4B 파일이며 변이가 아니라 약물의 아형 선택성과 모달리티(PDE4B 선호, PDE3/4 이중, 비선택)로 변이 항목을 나눴다",
+    "isoforms": [
+      {
+        "name": "PDE4B(이 파일의 기준 유전자, 1번 염색체)",
+        "transcript": "Q07343",
+        "expression": "염증세포(마우스 대식세포에서 LPS가 PDE4B를 유도)와 중추신경계. 인체 조직별 발현 수치는 미확인",
+        "basis": {
+          "text": "마우스 복강 대식세포에서 LPS 자극이 PDE4B를 크게 올리고 PDE4A와 PDE4D는 올리지 않았으며, PDE4B 결손 대식세포에서만 TNF-alpha가 50퍼센트 넘게 감소했다. PDE4B는 PKA, ERK2에 의해 활성이 조절되고 PDE4B1, B2, B4 등 장형과 단형 변이체가 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S4"
+          ],
+          "note": "PDE4B 변이체의 전체 목록과 조직 분포는 UniProt 원본으로 확인하지 못했다."
+        }
+      },
+      {
+        "name": "PDE4A(19번 염색체)",
+        "transcript": "P27815",
+        "expression": "미확인",
+        "basis": {
+          "text": "Reactome은 PDE4A, C, D를 cAMP를 가수분해하는 한 반응으로 묶어 등록한다. Open Targets 기준 PDE4A는 19번 염색체 10,416,773-10,469,816(GRCh38)에 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6"
+          ],
+          "note": "PDE4A의 기능 차이와 조직 발현은 본 조회에서 확인하지 못했다."
+        }
+      },
+      {
+        "name": "PDE4C(19번 염색체)",
+        "transcript": "Q08493",
+        "expression": "미확인",
+        "basis": {
+          "text": "PDE4C는 19번 염색체 18,207,965-18,248,200(GRCh38)에 있고 UniProt Q08493이다. 약물 선택성 자료에서는 PDE4C가 PDE4B 선택성 비교 대상으로만 나온다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7"
+          ],
+          "note": "PDE4C의 조직 발현과 독성 기여는 미확인."
+        }
+      },
+      {
+        "name": "PDE4D(5번 염색체, 구토 반응과 관련된 아형)",
+        "transcript": "Q08499",
+        "expression": "뇌간(마우스에서 PDE4D 결손 때만 롤리프람 민감 PDE 활성이 뇌간에서 감소)",
+        "basis": {
+          "text": "PDE4D 결손 마우스는 xylazine/ketamine 마취 지속시간이 짧아졌고(구토의 행동 상관 지표) PDE4B 결손 마우스는 그렇지 않았다. 뇌간의 롤리프람 민감 PDE 활성은 PDE4D 결손에서만 줄었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "마우스 자료이며 사람 구토에서 PDE4D 우위는 임상 인과로 입증되지 않았다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000184588",
+    "uniprot": [
+      "Q07343"
+    ],
+    "locus": "1번 염색체 65,792,514-66,374,582 (GRCh38), 1p31.3",
+    "protein_family": "PDE4 cAMP 특이 포스포디에스테라아제 계열(PDE4A, PDE4B, PDE4C, PDE4D). PDE 11개 상과 중 cAMP를 선택적으로 가수분해하는 하위 계열"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 변이 항목은 모달리티와 아형 선택성으로 나눴고 판단이 갈리면 낮은 쪽을 대표로 두었다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "JASCAYD": "2026-08-14",
+      "OHTUVAYRE": "2026-10-13",
+      "DALIRESP": "2020-03-12",
+      "OTEZLA": "2026-09-02"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "Reactome 릴리스 99(ContentService 조회, 2026-12-24)",
+      "signor": "SIGNOR getData 조회(UniProt Q07343), 2026-12-24",
+      "wikipathways": "미조회(이 타깃에서 파싱하지 않음)"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "16034090",
+      "title": "Specific role of phosphodiesterase 4B in lipopolysaccharide-induced signaling in mouse macrophages",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16034090/"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "12023945",
+      "title": "Long PDE4 cAMP specific phosphodiesterases are activated by protein kinase A-mediated phosphorylation of a single serine residue in Upstream Conserved Region 1",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12023945/"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "11030732",
+      "title": "Sub-family selective actions in the ability of Erk2 MAP kinase to phosphorylate and regulate the activity of PDE4 cyclic AMP-specific phosphodiesterases",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11030732/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "12441002",
+      "title": "Molecular cloning and subcellular distribution of the novel PDE4B4 cAMP-specific phosphodiesterase isoform",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12441002/"
+    },
+    {
+      "id": "S5",
+      "type": "reactome",
+      "value": "R-HSA-111962",
+      "title": "Reactome: PDE4A,C,D hydrolyse cAMP (R-HSA-111962)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-111962"
+    },
+    {
+      "id": "S6",
+      "type": "open_targets",
+      "value": "ENSG00000184588",
+      "title": "Open Targets Platform release 26.12: PDE4B (ENSG00000184588) target page, associations, constraint, tractability",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000184588"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "43018600",
+      "title": "Discovery of YKS-34, a Highly Selective PDE4B Inhibitor for the Treatment of Idiopathic Pulmonary Fibrosis",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43018600/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "12370283",
+      "title": "Deletion of phosphodiesterase 4D in mice shortens alpha(2)-adrenoceptor-mediated anesthesia, a behavioral correlate of emesis",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12370283/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "40387033",
+      "title": "Nerandomilast in Patients with Idiopathic Pulmonary Fibrosis (FIBRONEER-IPF)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40387033/"
+    },
+    {
+      "id": "S10",
+      "type": "fda_approval",
+      "value": "NDA217389",
+      "title": "Drugs@FDA NDA 217389 OHTUVAYRE (ensifentrine): ORIG-1 approved 2024-06-26 (Type 1 NME, standard review; sponsor listed as MSD)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:ensifentrine"
+    },
+    {
+      "id": "S11",
+      "type": "fda_label",
+      "value": "e6433c98-41a0-4f99-8f7f-d0e9db6e3f40",
+      "title": "OHTUVAYRE (ensifentrine) US prescribing information, DailyMed (Merck Sharp & Dohme LLC)",
+      "accessed": "2026-12-24",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6433c98-41a0-4f99-8f7f-d0e9db6e3f40"
+    },
+    {
+      "id": "S12",
+      "type": "fda_label",
+      "value": "fa1b14c6-957f-d326-5099-911bfe33e391",
+      "title": "JASCAYD (nerandomilast) US prescribing information, DailyMed (Boehringer Ingelheim)",
+      "accessed": "2026-12-24",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "41738262",
+      "title": "Nerandomilast in idiopathic pulmonary fibrosis: data from the whole follow-up period of the FIBRONEER-IPF trial",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41738262/"
+    },
+    {
+      "id": "S14",
+      "type": "company_release",
+      "value": "GSK 6-K 2025-07-30",
+      "title": "GSK plc Form 6-K (SEC filing, 2025-07-30): upfront $500 million across the Hengrui agreements including the PDE3/4 programme; royalties; HSR condition (read via Bigdata.com index)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/4AC5D2FE07F8E11ADC5EE2ECBC9CC2D7?cnum=115"
+    },
+    {
+      "id": "S15",
+      "type": "company_release",
+      "value": "Hengrui PR Newswire 2025-07-27",
+      "title": "Hengrui Pharma and GSK enter agreements to develop up to 12 innovative medicines (Hengrui press release, PR Newswire, 2025-07-27; read via Bigdata.com index)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/E90AB19EBF11051CE17B8B9FCD2723E2?cnum=1"
+    },
+    {
+      "id": "S16",
+      "type": "company_release",
+      "value": "Hengrui H1 2025 interim report",
+      "title": "Jiangsu Hengrui interim financial report H1 2025, events after reporting period: US$500.0 million upfront, about US$12,000.0 million option exercise fees and milestones, up to 11 optioned programs (read via Bigdata.com index)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/CEEE233B8E8480EE63122320226072AB?cnum=65"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT07874815",
+      "title": "Ensifentrine (MK-5884) Study for the Prevention of COPD Exacerbations",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07874815"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT07464587",
+      "title": "Evaluation of the Inhaled TQC3721 Suspension in Patients With Moderate-to-Severe COPD",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07464587"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT07583849",
+      "title": "Phase III Study of HSK39004 Inhalation Suspension in COPD",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07583849"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT07658339",
+      "title": "A Phase 3 Clinical Trial to Evaluate the Safety and Efficacy of HSK39004 Inhalation Suspension",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07658339"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT06806592",
+      "title": "A Study to Test Whether Nerandomilast Helps People With Lung Fibrosis Related to Rheumatic Diseases",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06806592"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "40388329",
+      "title": "Nerandomilast in Patients with Progressive Pulmonary Fibrosis (FIBRONEER-ILD)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40388329/"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT05321069",
+      "title": "A Study to Find Out Whether BI 1015550 Improves Lung Function in People With Idiopathic Pulmonary Fibrosis (IPF) (FIBRONEER-IPF)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05321069"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT05321082",
+      "title": "A Study to Find Out Whether BI 1015550 Improves Lung Function in People With Progressive Fibrosing Interstitial Lung Disease (FIBRONEER-ILD)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05321082"
+    },
+    {
+      "id": "S25",
+      "type": "fda_approval",
+      "value": "NDA218764",
+      "title": "Drugs@FDA NDA 218764 JASCAYD (nerandomilast): ORIG-1 approved 2025-10-07 (Type 1 NME, priority, orphan); SUPPL-1 2026-02-26; SUPPL-2 2026-08-14",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:nerandomilast"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "37364283",
+      "title": "Ensifentrine, a Novel Phosphodiesterase 3 and 4 Inhibitor for the Treatment of COPD: the ENHANCE Trials",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37364283/"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT04535986",
+      "title": "A Phase 3 Clinical Trial to Evaluate the Safety and Efficacy of Ensifentrine in Patients With COPD (ENHANCE-1)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04535986"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT04542057",
+      "title": "A Phase 3 Trial to Evaluate the Safety and Efficacy of Ensifentrine in Patients With COPD (ENHANCE-2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04542057"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "35517783",
+      "title": "BI 1015550 is a PDE4B Inhibitor and a Clinical Drug Candidate for the Oral Treatment of Idiopathic Pulmonary Fibrosis",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35517783/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "41887669",
+      "title": "Nerandomilast in progressive pulmonary fibrosis: data from the whole follow-up period of the FIBRONEER-ILD trial",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41887669/"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT07640451",
+      "title": "A Clinical Trial to Evaluate the Efficacy and Safety of HRS-9821 Inhalation Suspension in Patients With Moderate to Severe COPD",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07640451"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "19716960",
+      "title": "Roflumilast in symptomatic chronic obstructive pulmonary disease: two randomised clinical trials",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19716960/"
+    },
+    {
+      "id": "S33",
+      "type": "fda_label",
+      "value": "c9a1d0a8-581f-4f91-a2b8-f419192d0ebf",
+      "title": "DALIRESP (roflumilast) US prescribing information, DailyMed (version dated 2020-03-12)",
+      "accessed": "2026-12-24",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9a1d0a8-581f-4f91-a2b8-f419192d0ebf"
+    },
+    {
+      "id": "S34",
+      "type": "fda_label",
+      "value": "f6b1f516-4972-4d82-bced-113e47b41cc5",
+      "title": "OTEZLA (apremilast) US prescribing information, DailyMed (Amgen)",
+      "accessed": "2026-12-24",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6b1f516-4972-4d82-bced-113e47b41cc5"
+    },
+    {
+      "id": "S35",
+      "type": "company_release",
+      "value": "AstraZeneca H1 and Q2 2026 results",
+      "title": "AstraZeneca results H1 and Q2 2026 (Business Wire): CTTQ exclusive licence for PDE3/4 inhibitor TQC3721, $200m upfront, milestones up to $1.9bn, tiered royalties up to double-digit percentages",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/EE1CF61F07068EF5444BA4A7E726A2BD?cnum=9"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT07650942",
+      "title": "Hemay005 for the Treatment of Chinese Moderately to Severely Active Ulcerative Colitis",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07650942"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "11114405",
+      "title": "PDE4 inhibitors induce emesis in ferrets via a noradrenergic pathway",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11114405/"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT07497087",
+      "title": "A Study to Test Whether Nerandomilast Helps People With Systemic Sclerosis",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07497087"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT07789015",
+      "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07789015"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT07540988",
+      "title": "FIBRONEER-ACT: A Study to Test Whether Nerandomilast Helps People With Fibrosing Interstitial Lung Disease",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07540988"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT07201922",
+      "title": "A Study to Test Whether Nerandomilast Can Help Slow Down Changes in the Lung in People With a Family History of Pulmonary Fibrosis",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07201922"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT07366034",
+      "title": "A Study to Find Out How Nerandomilast is Tolerated, Handled by the Body, and if it Helps Children and Adolescents",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07366034"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "12444918",
+      "title": "PDE4 cAMP phosphodiesterases: modular enzymes that orchestrate signalling cross-talk, desensitization and compartmentalization",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12444918/"
+    },
+    {
+      "id": "S44",
+      "type": "signor",
+      "value": "Q07343",
+      "title": "SIGNOR entries for PDE4B (UniProt Q07343): PRKACA, PKA family, MAPK1 phosphorylation; GSK256066 inhibition",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/"
+    },
+    {
+      "id": "S45",
+      "type": "reactome",
+      "value": "R-HSA-180024",
+      "title": "Reactome: DARPP-32 events (R-HSA-180024), pathway linked to PDE4B by Open Targets",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-180024"
+    },
+    {
+      "id": "S46",
+      "type": "reactome",
+      "value": "R-HSA-177284",
+      "title": "Reactome: PKA phosphorylates PDE4B (R-HSA-177284)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-177284"
+    },
+    {
+      "id": "S47",
+      "type": "reactome",
+      "value": "R-HSA-9644869",
+      "title": "Reactome: p-S54-PDE4B hydrolyses cAMP (R-HSA-9644869)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9644869"
+    },
+    {
+      "id": "S48",
+      "type": "pmid",
+      "value": "39438343",
+      "title": "Nerandomilast Improves Bleomycin-Induced Systemic Sclerosis-Associated Interstitial Lung Disease in Mice by Regulating the TGF-b1 Pathway",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39438343/"
+    },
+    {
+      "id": "S49",
+      "type": "company_release",
+      "value": "Sino Biopharmaceutical H1 2026 interim report",
+      "title": "Sino Biopharmaceutical H1 2026 interim report: TQC3721 nebulised suspension in phase 3 in China, dry powder inhaler in phase 2; AstraZeneca licence July 2026 (read via Bigdata.com index)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/9DFD28F45227E079B458C53DE15B78D7?cnum=40"
+    },
+    {
+      "id": "S50",
+      "type": "pmid",
+      "value": "37924462",
+      "title": "Next Generation PDE4 Inhibitors that Selectively Target PDE4B/D Subtypes: A Narrative Review",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37924462/"
+    },
+    {
+      "id": "S51",
+      "type": "pmid",
+      "value": "36527389",
+      "title": "Pharmacology of orismilast, a potent and selective PDE4 inhibitor",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36527389/"
+    },
+    {
+      "id": "S52",
+      "type": "pmid",
+      "value": "37951245",
+      "title": "Orismilast in moderate-to-severe psoriasis: 16-week, randomized, double-blinded, placebo-controlled, dose-finding phase 2b trial",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37951245/"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT05358886",
+      "title": "A Study of BPN14770 in Male Adults (Aged 18 to 45) With Fragile X Syndrome",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05358886"
+    },
+    {
+      "id": "S54",
+      "type": "pmid",
+      "value": "11786486",
+      "title": "Assessing the emetic potential of PDE4 inhibitors in rats",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11786486/"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT04419506",
+      "title": "A Study to Test How Taking BI 1015550 for 12 Weeks Affects Lung Function in People With Idiopathic Pulmonary Fibrosis (phase 2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04419506"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT05743075",
+      "title": "A Study to Evaluate the Efficacy and Safety of Ensifentrine for 24 Weeks in Patients With Moderate to Severe COPD (Nuance Pharma, China)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05743075"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT05622864",
+      "title": "Study on Single and Multiple Atomization Inhalation of HRS-9821 Suspension for Inhalation in Healthy Subjects and COPD Patients",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05622864"
+    },
+    {
+      "id": "S58",
+      "type": "press",
+      "value": "The Fly 2025-07-28",
+      "title": "GSK, Hengrui Pharma enter agreements to develop up to 12 medicines (GSK release summary: exclusive worldwide licence for PDE3/4 inhibitor HRS-9821 in COPD; $500 million upfront across agreements)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/78350799690A388D9E662859A6F67851?cnum=1"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT07147946",
+      "title": "Evaluation of the Clinical Trial of Inhaled TQC3721 Suspension in Patients With Moderate-to-Severe COPD (second phase 3)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07147946"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT05292196",
+      "title": "A Phase II Clinical Trial of TQC3721 Suspension for Inhalation (terminated)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05292196"
+    },
+    {
+      "id": "S61",
+      "type": "company_release",
+      "value": "AirNexis BusinessWire 2026-01-09",
+      "title": "AirNexis Therapeutics Launches with $200M Series A to Advance Phase 2 Dual PDE3/4 Inhibitor AN01 (HSK39004) for COPD; in-licence from Haisco (Business Wire, 2026-01-09)",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20260109716906/en/AirNexis-Therapeutics-Launches-with-%24200M-Series-A-to-Advance-Phase-2-Dual-PDE34-Inhibitor-AN01-for-Chronic-Obstructive-Pulmonary-Disease-COPD"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT04636801",
+      "title": "A 52-week, Placebo-controlled Study of 2 Doses of CHF6001 DPI (Tanimilast) in COPD (terminated)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04636801"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT04636814",
+      "title": "A 52-week, Placebo- and Active-Controlled (Roflumilast) Study of Tanimilast in COPD (terminated)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04636814"
+    },
+    {
+      "id": "S64",
+      "type": "pmid",
+      "value": "34887752",
+      "title": "Tanimilast, A Novel Inhaled Pde4 Inhibitor for the Treatment of Asthma and Chronic Obstructive Pulmonary Disease",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34887752/"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT05190419",
+      "title": "Study to Assess the Efficacy and Safety of Orismilast in Psoriasis",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05190419"
+    },
+    {
+      "id": "S66",
+      "type": "press",
+      "value": "Morningstar 2026-07-08",
+      "title": "AstraZeneca, Sino Biopharm Ink Up to $1.9 Billion Respiratory Drug Licensing Deal (report of Sino Biopharmaceutical HKEX filing, 2026-07-08)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/8204879D6848EAB65D185E6ADDF39EF3?cnum=2"
+    },
+    {
+      "id": "S67",
+      "type": "pmid",
+      "value": "39197510",
+      "title": "Effect of Dual Phosphodiesterase 3 and 4 Inhibitor Ensifentrine on Exacerbation Rate and Risk in Patients With Moderate to Severe COPD",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39197510/"
+    },
+    {
+      "id": "S68",
+      "type": "pmid",
+      "value": "35569036",
+      "title": "Trial of a Preferential Phosphodiesterase 4B Inhibitor for Idiopathic Pulmonary Fibrosis",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35569036/"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. PDE4B 선호 경구 억제(nerandomilast)와 PDE3/4 이중 흡입 억제가 모두 3상과 승인으로 임상 검증을 마쳤으나 효과의 PDE4B 귀속은 미입증이며, 신규 진입 여지는 PDE4B 고선택성과 흡입 이외 모달리티, 비폐 적응증으로 좁다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S9",
+        "S10",
+        "S7"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "PDE4B 귀속 불확실성: nerandomilast의 PDE4D 대비 선택성은 약 9배이고 이중 억제제의 효과는 PDE3과 분리되지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S11"
+        ]
+      },
+      {
+        "text": "PDE4 계열 위장관 독성: nerandomilast 설사 42퍼센트(18mg)이고 nintedanib 병용 시 62퍼센트로 중단 위험이 커진다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "text": "지표 한계: IPF 전체 추적에서 급성 악화, 입원, 사망 복합 평가변수는 위약과 차이가 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "text": "딜 구조 해석: Hengrui와 GSK의 125억 달러는 PDE3/4 단일 자산이 아니라 최대 12개 프로그램 합계이고 HRS-9821 몫은 비공개다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S16"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "ENHANCE 후속, ensifentrine 노출 COPD 악화 예방 3상 진행(NCT07874815)",
+        "expected_date": "1차 평가 완료 2029-04-29(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "TQC3721 중국 COPD 3상 1차 평가 완료",
+        "expected_date": "2027-02(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "HSK39004 중국 COPD 3상 1차 평가 완료",
+        "expected_date": "2027-06에서 2027-09(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "source_ids": [
+          "S19",
+          "S20"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "nerandomilast 류마티스 연관 ILD 3상(NCT06806592) 1차 평가 완료",
+        "expected_date": "2027-04-15(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 ACTIVE_NOT_RECRUITING",
+        "source_ids": [
+          "S21"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "PDE4B 선호 억제 nerandomilast는 무작위 3상 FIBRONEER-IPF와 FIBRONEER-ILD에서 52주 FVC 변화 1차 평가변수를 충족했고(18mg군 대 위약 차 68.8ml와 67.2ml) FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S22",
+              "S23",
+              "S24",
+              "S25"
+            ]
+          },
+          {
+            "text": "PDE3/4 이중 억제 ensifentrine은 ENHANCE-1과 ENHANCE-2에서 FEV1 AUC 0-12시간 1차 평가변수를 충족했고 2024-06-26 FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26",
+              "S27",
+              "S28",
+              "S10"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "PDE4B 아형 단독 기여는 입증되지 않았다. nerandomilast는 PDE4D 대비 약 9배 선택성만 보고되며, ensifentrine은 PDE3 억제가 기관지 확장에 관여한다. 따라서 PDE4B 가설 자체의 검증은 약물 효과보다 약하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S29",
+              "S11"
+            ]
+          },
+          {
+            "text": "IPF 전체 추적 분석에서 급성 악화, 호흡기 입원, 사망의 복합 평가변수는 위약과 차이가 없었다(위험비 0.92와 0.99). PPF에서는 위험비 0.77에서 0.78이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S30"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "아형별 귀속이 갈리면 낮은 쪽으로 적었다. PDE4B 선호 경구 억제는 상 후보이나 PDE4B 귀속 불확실성 때문에 대표는 중이다. 사용자 확정이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "PDE4B 선호 경구 억제(nerandomilast)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 2건 충족과 FDA 승인이 있으나 PDE4B 귀속은 약 9배 선택성에 의존한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9",
+                  "S22",
+                  "S25",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "3상 충족과 승인은 확인된 사실이다. PDE4B 귀속 판단은 사용자 검토 필요."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3/4 이중 흡입 억제(ensifentrine 등)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "ensifentrine은 3상 2건과 승인이 있으나 PDE4B 귀속이 불가능해 PDE4B 타깃 검증으로는 낮게 본다. 후발 약물 3종은 3상 결과가 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S26",
+                  "S10",
+                  "S18",
+                  "S31"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "대표는 낮은 쪽을 택함."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비선택 PDE4 억제(roflumilast, apremilast)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "roflumilast 3상 2건과 apremilast 승인이 있으나 아형을 구분하지 않아 PDE4B 귀속은 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S32",
+                  "S33",
+                  "S34"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "PDE4B 선호 경구 억제(nerandomilast)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "PDE3/4 이중 흡입 억제(ensifentrine 등)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 약물은 4개다: nerandomilast(2025-10-07), ensifentrine(2024-06-26), roflumilast, apremilast. 본 조회에서 PDE4B 선호 약물 중 3상 경쟁 프로그램은 nerandomilast 자체뿐이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S10",
+              "S33",
+              "S34"
+            ]
+          },
+          {
+            "text": "PDE3/4 이중 억제 흡입제는 TQC3721(AstraZeneca 권리 보유, 중국 3상 모집 중)과 HSK39004(중국 3상 모집 중)가 3상이고 HRS-9821(GSK)은 2상이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S19",
+              "S20",
+              "S31",
+              "S35"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "이중 억제 흡입 분야는 승인 1개와 3상 2개라 상 기준을 충족하나 3상이 중국 내 시험이다. PDE4B 선호 분야는 3상 경쟁이 없어 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S19"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-24, ClinicalTrials.gov 약물명 검색(nerandomilast, ensifentrine, TQC3721, HRS-9821, HSK39004, tanimilast, orismilast)과 FDA 승인 조회. 대형 제약사 보유: Boehringer Ingelheim, GSK, AstraZeneca, Merck Sharp & Dohme, Amgen. 모달리티별로 갈려 낮은 쪽(PDE4B 선호 경구, 중)을 대표로 했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "PDE4B 선호 경구 억제",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1개, 경쟁 3상 프로그램 없음(YKS-34는 전임상).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S25",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3/4 이중 흡입 억제",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 1개와 3상 2개(TQC3721, HSK39004).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S18",
+                  "S19"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비선택 PDE4 경구 억제",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "roflumilast와 apremilast 승인, 추가 PDE4 억제제 3상(Hemay005 등).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S33",
+                  "S34",
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "nerandomilast 18mg의 설사는 42퍼센트(위약 17퍼센트)이고 이상반응에 따른 중단은 18mg 15퍼센트, 9mg 12퍼센트, 위약 11퍼센트였다. 설사로 인한 중단은 6퍼센트와 2퍼센트다. 라벨에 금기와 박스 경고는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S9"
+            ]
+          },
+          {
+            "text": "ensifentrine 흡입제는 이상반응 중단이 7.6퍼센트로 위약 8.2퍼센트와 비슷하고 가장 흔한 이상반응 빈도가 2퍼센트 미만이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "PDE4 계열은 구역, 구토, 설사, 체중 감소, 정신과 사건이 계열 효과다. nintedanib 병용 시 nerandomilast 18mg의 설사 62퍼센트, 설사 중단 13퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S33",
+              "S34"
+            ]
+          },
+          {
+            "text": "PDE4D가 구토 반응의 주된 아형이라는 근거는 동물 자료이며 사람에서 PDE4B 선호가 구토를 줄이는지는 교차시험 비교만 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S37",
+              "S7"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 진도가 앞선 경구 PDE4B 선호 약물 기준으로 중이다. 흡입 이중 억제는 전신 노출이 낮아 상에 가깝고, 비선택 경구 PDE4 억제는 중단율이 높아 중이다. 설사 중단이 10퍼센트 미만이라 중으로 두었으나 전체 이상반응 중단 12에서 15퍼센트라 하에 가까울 수 있다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "PDE4B 선호 경구 억제(nerandomilast)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "설사가 용량 의존적으로 흔하고 병용 시 중단이 늘지만 박스 경고 없이 승인되었다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S12"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3/4 이중 흡입 억제(ensifentrine)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "위약 수준의 이상반응 프로파일. 흡입 경로 효과와 PDE3 기여는 구분되지 않는다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S11"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비선택 PDE4 경구 억제(roflumilast, apremilast)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "roflumilast 이상반응 중단 14.8퍼센트(위약 9.9퍼센트), 설사 9.5퍼센트, 구역 4.7퍼센트.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S33"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "IPF 임상에서 nerandomilast의 위약 대비 FVC 개선은 52주 68.8ml(18mg)이고 위약군도 183.5ml 감소해 진행을 늦출 뿐 멈추지는 못한다. 설사 부담이 병용요법에서 커진다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S12"
+            ]
+          },
+          {
+            "text": "PDE4B 선택성 개선 화합물은 전임상이다(YKS-34, PDE4B IC50 1.71 nM, PDE4A, C, D 대비 1000배 초과 선택성 주장).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "note": "논문 수치이며 독립 재현은 없다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "BI가 SSc, 근염, 류마티스 연관 폐섬유증, 소아, 가족력 등 6개 3상으로 적응증을 선점하고 있다. 흡입 이중 억제는 Merck Sharp & Dohme, GSK, AstraZeneca가 보유한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S38",
+              "S39",
+              "S21",
+              "S40",
+              "S41",
+              "S42",
+              "S14",
+              "S35"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "미충족(구토와 설사 부담, 진행 지연에 그치는 효능)은 명확하나 BI와 대형 제약사가 선점한 축이 많아 중이다. PDE4B 고선택 후발 약물, 흡입 PDE4B 선택제, 비폐 적응증은 비어 있다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "PDE4B 선호 경구(섬유증)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "효능과 위장관 공백은 있으나 BI가 확장 3상을 선점.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3/4 이중 흡입(COPD)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "ensifentrine 승인과 GSK, AstraZeneca 후발 확보로 하에 가깝다. 사용자 확정 필요.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S14",
+                  "S35"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "판단이 갈려 중으로 적되 하 가능성을 검토 항목으로 남긴다."
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "PDE4B는 cAMP를 가수분해하는 PDE4 계열 효소다. 세포질, 세포막, 골지체, 일차 섬모에 위치하며 UniProt는 중추신경계에 작용하는 치료제(항우울제, 항천식제, 항염증제) 효과에 관여할 수 있다고 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "text": "PDE4 계열은 PDE4A, PDE4B, PDE4C, PDE4D 네 유전자로 이뤄지며 각 유전자가 장형, 단형, 초단형 변이체를 만든다. 장형은 PKA 인산화(PDE4B는 상류보존영역 1의 단일 세린)로 활성화된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43",
+          "S2",
+          "S4"
+        ],
+        "note": "변이체 분류는 문헌 기술이며 PDE4B 변이체 전체 목록은 미확인."
+      },
+      {
+        "text": "Open Targets 유전적 제약 자료에서 PDE4B는 기능상실 변이가 기대보다 매우 적다(lof o/e 0.243, 가장 제약된 구간). 구조(PDB)와 소분자 결합 자료가 풍부하고 승인 소분자 약물이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "PDE4B는 염증세포에서 cAMP 신호를 낮춰 TLR 신호와 TNF-alpha 생성을 조절한다. 마우스 대식세포에서 PDE4B 결손만으로 TNF-alpha mRNA와 단백질이 50퍼센트 넘게 감소했고 LPS 쇼크에서 보호되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "PDE4 아형은 기능이 겹치지 않는다. PDE4D 결손 마우스만 구토 상관 지표(마취 단축)를 보였고 PDE4B 결손 마우스는 보이지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "섬유성 폐질환에서 nerandomilast는 TGF-beta로 유도되는 IPF 환자 유래 섬유아세포의 근섬유아세포 전환과 세포외기질 유전자 발현, 증식을 억제했고 마우스 bleomycin과 silica 모델에서 효과를 보였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29"
+        ],
+        "note": "개발사 소속 저자의 전임상 자료이다."
+      },
+      {
+        "text": "COPD에서는 PDE3 억제가 기관지 평활근 이완, PDE4 억제가 염증세포 활성 억제로 작용한다는 이중 억제 가설이 ensifentrine 개발 근거다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26"
+        ],
+        "note": "이중 억제의 PDE4B 단독 기여는 분리되지 않는다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "PDE4B 유전자 변이에 의한 인과 질환",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets에서 PDE4B와 유전적 연관이 높은 질환은 조현병(유전 점수 0.72), 주요우울장애(0.63)이며 섬유증이나 COPD에는 유전 연관이 없다. 유전 연관이며 인과로 확정된 근거는 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "점수는 임상 성공확률이 아니다. 섬유성 폐질환과 COPD는 원인 질환이 아니라 치료 대상 질환에만 둔다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "특발성 폐섬유증(IPF) 성인",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "JASCAYD(nerandomilast)는 성인 IPF에 승인되었다. FIBRONEER-IPF에서 52주 FVC 감소가 18mg군 114.7ml, 위약군 183.5ml였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S25",
+            "S9"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "진행성 폐섬유증(PPF) 성인",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "현행 JASCAYD 라벨에 PPF 적응증이 있고 FIBRONEER-ILD에서 52주 FVC 감소가 18mg군 98.6ml, 위약군 165.8ml였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S22"
+          ],
+          "note": "PPF 적응증 추가 승인일은 SUPPL-1(2026-02-26)과 SUPPL-2(2026-08-14) 중 무엇인지 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "전신경화증, 염증성 근병증, 류마티스 연관 간질성 폐질환, 가족성 폐섬유증, 소아 섬유성 ILD",
+        "stage": "임상",
+        "basis": {
+          "text": "nerandomilast 3상이 SSc(NCT07497087), 근염(NCT07789015), 류마티스 연관 ILD(NCT06806592), FIBRONEER-ACT(NCT07540988), 가족력 폐섬유증(NCT07201922), 소아(NCT07366034)에서 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38",
+            "S39",
+            "S21",
+            "S40",
+            "S41",
+            "S42"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "만성폐쇄성폐질환(COPD) 유지치료",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "OHTUVAYRE(ensifentrine, PDE3/4 이중 억제)가 성인 COPD 유지치료에 승인되었고 roflumilast도 COPD 적응증 약물이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S10",
+            "S33"
+          ]
+        },
+        "variant_ids": [
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "name": "중등도에서 중증 COPD, 중국 3상(TQC3721, HSK39004)",
+        "stage": "임상",
+        "basis": {
+          "text": "TQC3721 흡입 현탁액(NCT07464587)과 HSK39004 흡입 현탁액(NCT07583849, NCT07658339)이 3상 모집 중이다. HRS-9821은 2상(NCT07640451)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S19",
+            "S20",
+            "S31"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "건선, 건선성 관절염, Behcet병(apremilast)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "OTEZLA 라벨에 건선성 관절염, 판상 건선, Behcet병이 주요 이상반응 항목으로 기재되어 있다(적응증 세부와 승인일은 본 조회에서 확인하지 못했다).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "cAMP 가수분해 효소 PDE4를 억제해 세포 내 cAMP를 높이면 염증세포 활성과 섬유아세포 전환이 줄어든다. PDE4B 선호 억제는 PDE4D 억제에서 비롯된다고 보는 구토를 줄이려는 시도다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29",
+          "S8",
+          "S7"
+        ],
+        "note": "PDE4D 구토 가설은 마우스 결손 자료에 기반하며 사람 임상으로 입증되지 않았다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR에서 PDE4B는 PRKACA(PKA 촉매 아단위)와 MAPK1(ERK2)의 인산화 기질이다. 소분자 GSK256066이 억제제로 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S2",
+            "S3"
+          ],
+          "note": "SIGNOR의 GSK256066 항목 출처는 판매사 자료(Selleck)이다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets가 PDE4B에 연결한 Reactome 경로는 DARPP-32 events(R-HSA-180024) 1건이다. Reactome 반응으로 PKA의 PDE4B 인산화(R-HSA-177284)와 p-S54-PDE4B의 cAMP 가수분해(R-HSA-9644869)가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S45",
+            "S46",
+            "S47"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "PDE4B 결손 마우스는 LPS 쇼크에서 보호되고 대식세포 TNF-alpha가 줄어든다. PDE4B 결손 마우스는 PDE4D 결손과 달리 구토 상관 지표가 변하지 않았다. Open Targets 마우스 표현형 전체 목록은 조회하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S8"
+          ],
+          "note": "Open Targets mousePhenotypes 질의가 필드 오류로 실패했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성 자료는 조회하지 않았다. 항염증, 섬유화 타깃이라 암세포 의존성은 핵심이 아니다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "Open Targets DepMap 필드는 질의하지 않았다. 미확인."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "PDE4B 선호 경구 억제: FVC 감소를 위약 대비 약 67에서 69ml 줄이나 설사 등 위장관 이상반응이 남는다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S22",
+            "S12"
+          ]
+        },
+        {
+          "text": "PDE3/4 이중 흡입 억제: 24주 FEV1 AUC 0-12시간이 위약 대비 87ml와 94ml 개선되고 전신 이상반응은 위약 수준이다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S11"
+          ]
+        },
+        {
+          "text": "비선택 경구 PDE4 억제: 효능은 있으나 설사, 구역, 체중 감소로 중단이 늘어난다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S34"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "cAMP 증가 후 PKA 활성화와 CREB 경로, TNF-alpha와 IL-2 등 염증 사이토카인 억제, TGF-beta 유도 근섬유아세포 전환 억제가 핵심 하류다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S29"
+          ],
+          "note": "PKA 의존성은 PDE4B 결손 대식세포 자료(PMID 16034090), 섬유아세포 자료는 PMID 35517783에서 확인."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "LPS 유도 TNF-alpha 억제(전혈 ex vivo)와 FVC가 후보다. nerandomilast 전임상은 LPS 유도 TNF-alpha 억제와 폐포 세척액 호중구 감소를 약력학 지표로 썼다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "임상에서 검증된 PD 마커는 확인하지 못했다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "PDE4A와 PDE4D가 cAMP 가수분해를 보상할 수 있다. PDE4B 결손 대식세포에서만 TNF-alpha 감소가 있었고 PDE4A, PDE4D 결손 세포에서는 롤리프람과 roflumilast가 추가로 억제해 아형 간 기능 중복이 부분적임을 시사한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "내성이나 우회 경로의 임상 자료는 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. cAMP 생성과 PKA 활성화. PKA가 PDE4B 장형의 상류보존영역 1 세린(PDE4B1은 Ser133)을 인산화해 활성을 높인다(되먹임).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S44",
+            "S46"
+          ]
+        },
+        {
+          "text": "2단계. PDE4B가 cAMP를 AMP로 가수분해해 cAMP를 낮춘다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47"
+          ]
+        },
+        {
+          "text": "3단계. PDE4B 억제로 cAMP가 유지되면 PKA 의존적으로 TNF-alpha 생성이 줄고 TGF-beta 유도 근섬유아세포 전환이 억제된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S29"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome ContentService 반응 3건과 SIGNOR getData(UniProt Q07343) 항목 5건에서 PDE4B 직접 연결 8건을 정리했다. WikiPathways는 파싱하지 않았다. evidence_level은 Reactome 표준 반응을 상, SIGNOR 점수 0.5 이상을 중, 0.5 미만이나 판매사 출처를 하로 둔 임시 규칙이다. effect는 PDE4B에 대한 작용을 기준으로 적었다.",
+        "edges": [
+          {
+            "source": "PKA",
+            "target": "PDE4B",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-177284",
+            "note": "PKA가 PDE4B를 인산화"
+          },
+          {
+            "source": "PDE4B",
+            "target": "cAMP",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9644869",
+            "note": "p-S54-PDE4B가 cAMP를 가수분해"
+          },
+          {
+            "source": "PDE4A",
+            "target": "cAMP",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-111962",
+            "note": "PDE4A, C, D가 cAMP 가수분해(동일 반응 묶음)"
+          },
+          {
+            "source": "PRKACA",
+            "target": "PDE4B",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-250024",
+            "score": 0.62,
+            "interaction_type": "phosphorylation",
+            "note": "Ser56, PDE4B4 상류보존영역 1(PMID 12441002)"
+          },
+          {
+            "source": "MAPK1",
+            "target": "PDE4B",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "score": 0.267,
+            "interaction_type": "phosphorylation",
+            "note": "Ser659, 단형 PDE4B2가 ERK2로 활성화(PMID 11030732)"
+          },
+          {
+            "source": "PKA",
+            "target": "PDE4B",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-273940",
+            "score": 0.2,
+            "interaction_type": "phosphorylation",
+            "note": "Ser133, 장형 PDE4(PMID 12023945)"
+          },
+          {
+            "source": "GSK256066",
+            "target": "PDE4B",
+            "effect": "억제",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-192982",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition",
+            "note": "출처가 판매사 자료(Selleck)라 하로 둠"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "cAMP 생성, PKA 활성화, PDE4B에 의한 cAMP 분해, PDE4B 억제 시 TNF-alpha 억제와 섬유아세포 전환 억제를 나란히 비교하는 그림. PDE4A, B, C, D 아형별 약물 선택성과 구토 반응 관련 PDE4D를 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "Open Targets에서 PDE4B와 IPF의 연관은 유전 근거 없이 문헌(0.166)과 RNA 발현(0.020)뿐이고 총점 0.021이다. COPD는 약물 임상 근거(0.976) 중심이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "정신질환(조현병 0.72, 주요우울장애 0.63)과 PDE4B의 유전 연관은 높으나 승인 적응증과 무관하다. 기능상실 변이 제약이 강해(lof o/e 0.243) 완전 억제의 안전성에 의문이 남는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        }
+      ],
+      "note": "적응증(섬유증, COPD) 지지 유전 근거는 자료 없음이다. 정신질환 연관은 하(연관 보고) 수준이며 인과 근거가 아니다. 인간 유전학은 질환 인과가 아니라 정신과 이상반응 가능성을 보는 참고로만 쓴다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "IPF, PPF, COPD(승인 적응증)",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "유전 연관 자료 없음.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S6"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "정신질환(조현병, 우울증)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "Open Targets 유전 연관 점수만 있고 재현은 확인하지 못했다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S6"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "중",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "PDE4B 결손 마우스는 대식세포 TNF-alpha 감소와 LPS 쇼크 보호를 보인다(유전적 근거).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "nerandomilast는 마우스 bleomycin과 silica 폐섬유증 모델과 IPF 섬유아세포에서 효과를 보였고 bleomycin 유도 SSc-ILD 마우스에서도 TGF-beta 경로 조절이 보고되었다(약리학적 근거).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S48"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "PDE4B 결손 자체의 폐섬유증 모델 자료는 본 조회에서 확인하지 못했다. 유전적 근거는 염증 모델이고 섬유증 근거는 개발사 소속 저자의 약리 자료다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S1"
+          ]
+        }
+      ],
+      "note": "유전적 제거(염증)와 약리 억제(섬유증)가 서로 다른 질환 모델에서 나와 상이 아닌 중으로 낮췄다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "FIBRONEER-IPF(n=1177)와 FIBRONEER-ILD(n=1176)에서 nerandomilast 18mg과 9mg 모두 52주 FVC 1차 평가변수를 충족했고 FDA 승인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S22",
+            "S25"
+          ]
+        },
+        {
+          "text": "ENHANCE-1과 ENHANCE-2에서 ensifentrine이 FEV1 AUC 0-12시간 1차 평가변수를 충족했고 FDA 승인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S10"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "IPF 전체 추적의 급성 악화, 입원, 사망 복합 평가변수는 위약과 차이가 없었다. 두 번째 독립 PDE4B 선호 약물의 재현은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        }
+      ],
+      "note": "3상 충족과 승인이 확인된 사실이다. PDE4B 귀속이 아니라 약물 단위의 PoC이다. 이중 억제는 PDE3 기여를 분리할 수 없다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "PDE4B 선호 경구(IPF, PPF)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "3상 2건 충족, FDA 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S9",
+                "S22",
+                "S25"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "PDE3/4 이중 흡입(COPD)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "3상 2건 충족, FDA 승인. PDE4B 귀속 불가.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S26",
+                "S10"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "대표 등급과 같아 대표는 V1로 둠."
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "구토가 없는 설치류는 구토 대신 마취 단축 지표를 쓰므로 사람 구토 위험을 직접 예측하지 못한다. 흰족제비와 Suncus murinus는 구토 모델이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S37",
+          "S29"
+        ],
+        "note": "설치류는 구토하지 않아 행동 상관 지표로 대체한다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "PDE4B 선택성과 구토 치료비는 종마다 다를 수 있다. nerandomilast의 치료비 개선은 Suncus murinus에서 roflumilast 대비 확인되었으나 사람 구토 발생은 교차시험 비교만 있다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29"
+        ],
+        "note": "개발사 소속 저자의 전임상 서술이다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "LPS 유도 TNF-alpha 억제와 FVC가 후보이고 규제 승인 PD 마커는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29",
+          "S9"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "nerandomilast는 PDE4B 선호 억제를 내세우나 PDE4D 대비 선택성이 약 9배에 불과해 효능과 설사 모두 PDE4D 억제와 분리되지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7"
+        ],
+        "note": "경쟁 화합물 논문의 서술."
+      },
+      {
+        "text": "PDE4D가 구토의 주된 아형이라는 가설은 마우스 결손 자료이고 PDE4B 선호 약물의 사람 구토 발생(6퍼센트, 위약 5퍼센트)은 roflumilast(1에서 2퍼센트 구간 기재)와 직접 비교할 수 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S12",
+          "S33"
+        ],
+        "note": "서로 다른 임상, 모집단, 노출 기간이라 직접 비교가 아니다."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "PDE4B 고선택(>100배) 화합물에서 구토와 설사가 실제로 줄어드는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "흡입 PDE4B 선택 억제가 전신 위장관 독성을 피하면서 섬유증에 효과를 낼 수 있는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "IPF 전체 추적에서 복합 평가변수 차이가 없던 이유와 사망 위험비 0.66의 의미.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "경구 소분자 PDE4B 선호 억제",
+        "binding_site": "촉매 도메인 cAMP 결합 부위(PDB 구조 다수). 선택성 배수 약 9배(nerandomilast)",
+        "resistance": "자료 없음(내성 변이 보고 없음)",
+        "assessment": {
+          "text": "nerandomilast가 FDA 승인을 받아 경구 PDE4B 선호 억제가 임상적으로 구현되었다. YKS-34는 PDE4B IC50 1.71 nM과 1000배 초과 선택성을 주장하는 전임상 화합물이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S7"
+          ],
+          "note": "YKS-34 수치는 논문 서술이며 독립 재현은 없다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "흡입 소분자 PDE3/4 이중 억제",
+        "binding_site": "PDE3과 PDE4 촉매 부위(아형 선택성 미확인)",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "ensifentrine이 승인된 흡입 이중 억제제이고 TQC3721, HRS-9821, HSK39004가 후속이다. 흡입 제형은 현탁액 분무와 건조분말을 병행 개발 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S18",
+            "S31",
+            "S19",
+            "S49"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "경구 소분자 비선택 PDE4 억제",
+        "binding_site": "PDE4 촉매 부위(A, B, C, D 구분 없음)",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "roflumilast와 apremilast가 승인되었으나 위장관 이상반응으로 용량이 제한된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "PDE4B/D 이중 선택 억제(orismilast)",
+        "binding_site": "미확인",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "orismilast는 PDE4B와 PDE4D 아형에 선택적인 차세대 억제제로 기술되며 건선 2상(16주, 용량 탐색)이 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50",
+            "S51",
+            "S52"
+          ],
+          "note": "PDE4B 선호 약물군과는 아형 선택성이 다르다. 폐질환 임상은 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "PDE4D 선택적 알로스테릭 조절(zatolmilast)",
+        "binding_site": "미확인(알로스테릭)",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "zatolmilast(BPN14770)는 PDE4D를 겨냥한 약물로 취약 X 증후군 3상(NCT05358886)이 완료 상태이나 결과는 확인하지 못했다. 이 파일의 PDE4B 억제와는 반대로 PDE4D가 신경 인지 쪽 표적이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53"
+          ],
+          "note": "결과 미확인."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "PDE4B는 염증세포(마우스 대식세포에서 LPS로 유도)와 중추신경계에서 기능한다. Open Targets 안전성 항목에는 알코올 중독(ClinPGx) 1건뿐이다. 조직별 단백질 발현 수치는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S1"
+          ],
+          "note": "조직별 발현량(Human Protein Atlas, GTEx)은 본 조회에서 미확인."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "계열 공통 이상반응은 설사, 구역, 구토, 체중 감소, 식욕 감소, 정신과 사건(우울, 자살 사고)이다. nerandomilast 18mg은 설사 42퍼센트이고 우울 12퍼센트(위약 10퍼센트)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S33",
+            "S11"
+          ]
+        },
+        {
+          "text": "nerandomilast 설사는 nintedanib 병용에서 62퍼센트이고 설사 중단이 13퍼센트다. pirfenidone 병용에서는 24퍼센트(위약 8퍼센트)이고 설사 중단은 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "PDE4 계열 위장관 독성은 roflumilast(설사 9.5퍼센트, 구역 4.7퍼센트)와 apremilast(라벨 경고)에서 반복된다. PDE4D 가설은 동물 자료이고 PDE4B 선호 약물에서도 설사는 줄지 않았다. 구토는 위약과 비슷하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S34",
+            "S12",
+            "S8"
+          ],
+          "note": "약물, 질환, 용량이 달라 교차시험 비교이며 선택성 효과를 입증하지 못한다."
+        },
+        {
+          "text": "후발 PDE4B 고선택 화합물(YKS-34)의 논문은 PDE4D 억제가 구역과 구토를 부른다는 가정에서 개발되었으나 사람 자료는 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7"
+          ]
+        }
+      ],
+      "toxicity_items": [
+        {
+          "event": "설사",
+          "rate": "18mg 42퍼센트, 9mg 31퍼센트, 위약 17퍼센트(FIBRONEER-IPF 안전성 집단). nintedanib 병용 시 62, 50, 28퍼센트. 설사로 인한 중단 6퍼센트(18mg)와 2퍼센트(9mg)",
+          "drug": "nerandomilast",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "FDA 라벨 Table 1과 해당 항목 서술. 용량 의존적이고 대부분 경증에서 중등도이며 첫 3개월에 발생한다. PDE4 계열 효과인지 PDE4D 억제 때문인지 라벨로는 구분되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S9"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "구토와 구역",
+          "rate": "구토 18mg 6퍼센트, 9mg 5퍼센트, 위약 5퍼센트. 구역 8퍼센트, 9퍼센트, 위약 7퍼센트(FIBRONEER-IPF)",
+          "drug": "nerandomilast",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "PDE4B 선호 억제제에서 구토가 위약과 큰 차이가 없다. 이를 PDE4B 선택성의 결과로 해석하려면 PDE4D 대비 선택성이 약 9배에 그친다는 점과 용량, 모집단이 다른 교차시험 비교라는 한계를 함께 봐야 한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S7"
+            ],
+            "note": "교차시험 비교는 직접 비교가 아니다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "구토 치료비(전임상)",
+          "rate": "Suncus murinus에서 roflumilast 대비 치료비가 크게 개선되었다고 보고(수치는 본 조회에서 확인하지 못함)",
+          "drug": "nerandomilast",
+          "attribution": "on_target",
+          "basis": {
+            "text": "개발사 소속 저자는 PDE4 억제제의 구토가 사용을 제한하는 위장관 이상반응이며 BI 1015550의 치료비가 roflumilast보다 개선된 것으로 보인다고 기술했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ],
+            "note": "수치는 초록에 없고 본문 미확인."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "구토 반응의 아형 귀속",
+          "rate": "마우스 마취 단축: PDE4D 결손 마우스에서만 나타남, PDE4B 결손 마우스는 정상. PMNPQ 효과는 PDE4D 결손에서 소실",
+          "drug": "PDE4 억제제 일반(PMNPQ, 롤리프람)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "PDE4D 결손 마우스만 xylazine/ketamine 마취가 짧아졌고 뇌간 롤리프람 민감 PDE 활성이 줄었다. 흰족제비와 쥐에서 PDE4 억제제가 알파2 아드레날린 길항과 유사한 노르아드레날린 경로로 구토를 유발한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S37",
+              "S54"
+            ],
+            "note": "동물 행동 상관 지표이며 사람 구토 아형 귀속은 미입증."
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "event": "구역과 설사, 체중 감소",
+          "rate": "설사 9.5퍼센트(위약 2.7), 체중 감소 7.5퍼센트(2.1), 구역 4.7퍼센트(1.4), 이상반응 중단 14.8퍼센트(위약 9.9). 구토는 1에서 2퍼센트 구간에 기재",
+          "drug": "roflumilast",
+          "attribution": "on_target",
+          "basis": {
+            "text": "DALIRESP 라벨의 COPD 임상 8건 합산 자료다. 설사로 인한 중단 2.4퍼센트, 구역으로 인한 중단 1.6퍼센트. 정신과 사건(자살 사고 포함)과 체중 감소는 경고 항목이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "event": "설사, 구역, 구토(경고 항목)",
+          "rate": "건선성 관절염 임상에서 구역, 설사에 의한 중단이 각각 1.8퍼센트. 설사, 구역, 구토가 경고 및 주의 5.2 항목",
+          "drug": "apremilast",
+          "attribution": "on_target",
+          "basis": {
+            "text": "OTEZLA 라벨은 설사, 구역, 구토를 경고 항목으로 두고 이상반응 대부분이 투여 첫 2주에 나타나 시간이 지나며 해소된다고 적는다. 구토가 포함된 중대한 이상반응이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "event": "위장관과 전신 이상반응(흡입)",
+          "rate": "이상반응 중단 7.6퍼센트(위약 8.2). 설사 1.0퍼센트(위약 0.7). 구역은 1퍼센트 이상 빈도 항목에 없음",
+          "drug": "ensifentrine",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "OHTUVAYRE 라벨의 ENHANCE 합산(24주, n=975 대 574). 흡입 투여로 전신 노출이 낮아 PDE4 계열 위장관 독성이 적게 나타난 것일 수 있으나 PDE4 억제 강도가 낮은 영향과 구분되지 않는다. 정신과 사건(자살 사고 포함)과 역설적 기관지 경련은 경고 항목이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "note": "용량 노출 자료가 없어 경로 효과와 약효 강도를 분리하지 못했다."
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "체중 감소와 식욕 감소",
+          "rate": "체중 감소 18mg 11퍼센트, 9mg 10퍼센트, 위약 8퍼센트. 식욕 감소 9퍼센트, 9퍼센트, 5퍼센트",
+          "drug": "nerandomilast",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨 Table 1. nintedanib 병용에서 체중 감소가 가장 흔하다(18mg 16퍼센트, 위약 12퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "치료역 산출 근거(노출 대비 독성 용량)는 확인하지 못했다. nerandomilast 9mg과 18mg 모두 FVC 개선, 18mg에서 설사와 중단이 더 많아 용량 의존성만 확인된다."
+      }
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "IPF 임상 집단의 배경 항섬유화제(nintedanib 또는 pirfenidone) 사용 비율",
+          "value": "77.7",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "source_ids": [
+            "S9"
+          ],
+          "population": "FIBRONEER-IPF 무작위 배정 1177명",
+          "trial_id": "NCT05321069",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "PPF 임상 집단의 배경 nintedanib 사용 비율",
+          "value": "43.5",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "unit": "퍼센트",
+          "source_ids": [
+            "S22"
+          ],
+          "population": "FIBRONEER-ILD 투여군 1176명",
+          "trial_id": "NCT05321082",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "IPF 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "본 조회에서 1차 출처를 확인하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "COPD 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "본 조회에서 1차 출처를 확인하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "nerandomilast (JASCAYD)",
+          "criterion": "IPF 또는 PPF 진단. 유전자 또는 단백질 바이오마커 선별 기준 없음",
+          "assay": "해당 없음(HRCT 기반 진단과 FVC)",
+          "source_ids": [
+            "S12",
+            "S9",
+            "S22"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "ensifentrine (OHTUVAYRE)",
+          "criterion": "성인 COPD 유지치료. 바이오마커 선별 기준 없음(ENHANCE는 FEV1 예측치 약 51에서 52퍼센트 집단)",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S11",
+            "S26"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "두 약물 모두 동반진단이 필요한 바이오마커 기준은 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S11"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "유병률 1차 출처가 없어 산출하지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov 약물명 질의(nerandomilast OR BI 1015550, ensifentrine, TQC3721, HRS-9821, HSK39004, tanimilast OR CHF6001, zatolmilast, orismilast, difamilast 또는 hemay005)와 FDA 승인 이력(openFDA drugsfda)으로 집계했다. 프로그램은 약물 단위로 센다. 중국 승인과 EMA 등 다른 지역 승인은 확인하지 못했다. 연구자 주도 임상은 제외했다.",
+      "programs": [
+        {
+          "drug": "nerandomilast (JASCAYD, BI 1015550)",
+          "company": "Boehringer Ingelheim",
+          "modality": "경구 소분자 PDE4B 선호 억제",
+          "highest_phase": "승인",
+          "line": "IPF 성인과 PPF 성인",
+          "indication": "IPF, PPF(승인), SSc, 근염, 류마티스 연관 ILD, 가족성, 소아(3상)",
+          "key_trials": [
+            "NCT05321069",
+            "NCT05321082",
+            "NCT04419506",
+            "NCT07497087",
+            "NCT07789015",
+            "NCT06806592",
+            "NCT07540988",
+            "NCT07201922",
+            "NCT07366034"
+          ],
+          "status": "FDA 최초 승인 2025-10-07(Type 1 NME, 우선 심사, 희귀의약품). 후속 라벨 변경 2026-02-26, 2026-08-14. 중국 등 다른 지역 승인은 미확인",
+          "source_ids": [
+            "S25",
+            "S12",
+            "S9",
+            "S22",
+            "S23",
+            "S24",
+            "S55",
+            "S38",
+            "S39",
+            "S21",
+            "S40",
+            "S41",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "ensifentrine (OHTUVAYRE, RPL554, MK-5884)",
+          "company": "Merck Sharp & Dohme(Verona Pharma 자산, 라벨 판매사 Merck Sharp & Dohme LLC)",
+          "modality": "흡입 소분자 PDE3/4 이중 억제",
+          "highest_phase": "승인",
+          "line": "COPD 유지치료",
+          "indication": "COPD",
+          "key_trials": [
+            "NCT04535986",
+            "NCT04542057",
+            "NCT05743075",
+            "NCT07874815"
+          ],
+          "status": "FDA 승인 2024-06-26. 중국 3상(Nuance Pharma)은 완료 상태, 승인 여부 미확인. 악화 예방 3상 모집 중",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S26",
+            "S27",
+            "S28",
+            "S56",
+            "S17"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "HRS-9821",
+          "company": "Hengrui(GSK 라이선스, 중국 본토 홍콩 마카오 대만 제외)",
+          "modality": "흡입 소분자 PDE3/4 이중 억제",
+          "highest_phase": "2상",
+          "line": "COPD 추가 유지치료",
+          "indication": "COPD",
+          "key_trials": [
+            "NCT07640451",
+            "NCT05622864"
+          ],
+          "status": "2상 모집 중(등록상 1차 평가 2026-10). GSK 라이선스는 HSR 등 통상 조건이 달려 있었고 종결 여부는 확인하지 못함",
+          "source_ids": [
+            "S31",
+            "S57",
+            "S14",
+            "S58"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "TQC3721",
+          "company": "Chia Tai Tianqing(Sino Biopharmaceutical), 중국 외 권리는 AstraZeneca",
+          "modality": "흡입 소분자 PDE3/4 이중 억제",
+          "highest_phase": "3상",
+          "line": "COPD",
+          "indication": "COPD(중국)",
+          "key_trials": [
+            "NCT07464587",
+            "NCT07147946",
+            "NCT05292196"
+          ],
+          "status": "중국 3상 1건 모집 중, 1건 모집 예정. 분말흡입제는 2상. 2상 1건 종료는 스폰서 요청으로 안전성, 효능 사유 아님",
+          "source_ids": [
+            "S18",
+            "S59",
+            "S60",
+            "S49",
+            "S35"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "HSK39004 (AN01)",
+          "company": "Haisco Pharmaceutical(중국), 중국 외 권리는 AirNexis Therapeutics",
+          "modality": "흡입 소분자 PDE3/4 이중 억제",
+          "highest_phase": "3상",
+          "line": "COPD",
+          "indication": "COPD(중국)",
+          "key_trials": [
+            "NCT07583849",
+            "NCT07658339"
+          ],
+          "status": "중국 3상 2건 모집 중. AirNexis는 2026-01-09 시리즈 A 2억 달러와 함께 라이선스 인수를 발표하며 이를 2상으로 서술",
+          "source_ids": [
+            "S19",
+            "S20",
+            "S61"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "roflumilast (DALIRESP)",
+          "company": "AstraZeneca(라벨 연락처), 현재 판매사 미확인",
+          "modality": "경구 소분자 비선택 PDE4 억제",
+          "highest_phase": "승인",
+          "line": "중증 COPD 악화 감소",
+          "indication": "COPD",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 승인 상태(라벨 DailyMed). 최초 승인일은 본 조회에서 미확인",
+          "source_ids": [
+            "S33",
+            "S32"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "apremilast (OTEZLA)",
+          "company": "Amgen",
+          "modality": "경구 소분자 비선택 PDE4 억제",
+          "highest_phase": "승인",
+          "line": "건선성 관절염, 판상 건선, Behcet병",
+          "indication": "건선성 관절염, 판상 건선, Behcet병",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 라벨 게시 2026-09-02. 최초 승인일은 미확인",
+          "source_ids": [
+            "S34"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "tanimilast (CHF6001)",
+          "company": "Chiesi",
+          "modality": "흡입 소분자 PDE4 억제",
+          "highest_phase": "3상",
+          "line": "COPD",
+          "indication": "COPD",
+          "key_trials": [
+            "NCT04636801",
+            "NCT04636814"
+          ],
+          "status": "3상 2건이 스폰서의 전략적 결정으로 종료(안전성 사유 아님)",
+          "source_ids": [
+            "S62",
+            "S63",
+            "S64"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "orismilast",
+          "company": "UNION Therapeutics(중국은 Innovent Biologics의 IBI353)",
+          "modality": "경구 소분자 PDE4B/D 선택 억제",
+          "highest_phase": "2상",
+          "line": "건선, 아토피 피부염, 화농성 한선염",
+          "indication": "건선, 아토피 피부염",
+          "key_trials": [
+            "NCT05190419"
+          ],
+          "status": "2상 단계. 폐질환 임상은 확인하지 못함",
+          "source_ids": [
+            "S51",
+            "S52",
+            "S65",
+            "S50"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "Hemay005",
+          "company": "Hemay Pharmaceutical(중국)",
+          "modality": "경구 소분자 PDE4 억제(아형 선택성 미확인)",
+          "highest_phase": "3상",
+          "line": "궤양성 대장염 등",
+          "indication": "건선(3상 완료), Behcet병, 궤양성 대장염",
+          "key_trials": [
+            "NCT07650942"
+          ],
+          "status": "UC 3상 모집 중. 아형 선택성과 약물 계열은 미확인",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "zatolmilast (BPN14770)",
+          "company": "Shionogi(Tetra Discovery Partners)",
+          "modality": "경구 소분자 PDE4D 알로스테릭 억제",
+          "highest_phase": "3상",
+          "line": "취약 X 증후군",
+          "indication": "취약 X 증후군(PDE4D 표적, 이 파일의 PDE4B 대비 참고)",
+          "key_trials": [
+            "NCT05358886"
+          ],
+          "status": "성인 남성 3상 완료 상태, 결과 미확인",
+          "source_ids": [
+            "S53"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "YKS-34",
+          "company": "Zhongshan Institute for Drug Discovery(중국과학원 SIMM)",
+          "modality": "경구 소분자 PDE4B 고선택 억제",
+          "highest_phase": "전임상",
+          "line": "IPF",
+          "indication": "IPF",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "2026-11 논문 발표. PDE4B IC50 1.71 nM, 1000배 초과 선택성 주장, 마우스 bleomycin 모델",
+          "source_ids": [
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "nerandomilast",
+        "trial_id": "NCT05321069",
+        "metrics": [
+          {
+            "name": "52주 FVC 절대 변화 조정 평균(18mg)",
+            "value": "-114.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI -141.8 to -87.5",
+            "arm": "nerandomilast 18mg bid",
+            "population": "IPF 1177명",
+            "trial_id": "NCT05321069",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "52주 FVC 절대 변화 조정 평균(9mg)",
+            "value": "-138.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI -165.6 to -111.6",
+            "arm": "nerandomilast 9mg bid",
+            "population": "IPF 1177명",
+            "trial_id": "NCT05321069",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "52주 FVC 절대 변화 조정 평균(위약)",
+            "value": "-183.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI -210.9 to -156.1",
+            "arm": "위약",
+            "population": "IPF 1177명",
+            "trial_id": "NCT05321069",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "18mg 대 위약 FVC 차이",
+            "value": "68.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI 30.3 to 107.4, P<0.001",
+            "arm": "nerandomilast 18mg bid 대 위약",
+            "population": "IPF",
+            "trial_id": "NCT05321069",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "9mg 대 위약 FVC 차이",
+            "value": "44.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI 6.4 to 83.3, P=0.02",
+            "arm": "nerandomilast 9mg bid 대 위약",
+            "population": "IPF",
+            "trial_id": "NCT05321069",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "급성 악화, 호흡기 입원, 사망 복합 위험비(전체 추적, 18mg)",
+            "value": "0.99",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "위험비",
+            "source_ids": [
+              "S13"
+            ],
+            "ci": "95% CI 0.75-1.31",
+            "arm": "nerandomilast 18mg 대 위약",
+            "population": "IPF 1177명",
+            "trial_id": "NCT05321069",
+            "effect_measure": "hazard_ratio",
+            "note": "9mg은 0.92(0.69-1.22). 사망 위험비 18mg 0.66(0.41-1.08)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "설사 18mg 41.3퍼센트, 9mg 31.1퍼센트, 위약 16.0퍼센트(NEJM). 중대 이상반응은 군 간 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "nerandomilast",
+        "trial_id": "NCT05321082",
+        "metrics": [
+          {
+            "name": "52주 FVC 18mg 대 위약 차이",
+            "value": "67.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI 31.9 to 102.5, P<0.001",
+            "arm": "nerandomilast 18mg bid 대 위약",
+            "population": "PPF 1176명",
+            "trial_id": "NCT05321082",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "52주 FVC 9mg 대 위약 차이",
+            "value": "81.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI 46.0 to 116.3, P<0.001",
+            "arm": "nerandomilast 9mg bid 대 위약",
+            "population": "PPF 1176명",
+            "trial_id": "NCT05321082",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "사망 위험비(전체 추적, 두 용량)",
+            "value": "0.51",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "위험비",
+            "source_ids": [
+              "S30"
+            ],
+            "ci": "95% CI 0.34-0.78",
+            "arm": "nerandomilast 9mg와 18mg 각각 대 위약",
+            "population": "PPF",
+            "trial_id": "NCT05321082",
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "설사 18mg 36.6퍼센트, 9mg 29.5퍼센트, 위약 24.7퍼센트(NEJM). 전체 추적 이상반응 중단 12.0에서 12.5퍼센트로 군 간 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S30"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ensifentrine",
+        "trial_id": "NCT04535986",
+        "metrics": [
+          {
+            "name": "FEV1 AUC 0-12시간 위약 대비 차이(ENHANCE-1)",
+            "value": "87",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S26"
+            ],
+            "ci": "95% CI 55-119, P<0.001",
+            "arm": "ensifentrine 3mg bid 대 위약",
+            "population": "COPD 760명(24주)",
+            "trial_id": "NCT04535986",
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "name": "중등도 이상 악화 비율비(ENHANCE-1, 24주)",
+            "value": "0.64",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "비율비",
+            "source_ids": [
+              "S26"
+            ],
+            "ci": "95% CI 0.40-1.00, P=0.050",
+            "arm": "ensifentrine 대 위약",
+            "population": "COPD",
+            "trial_id": "NCT04535986",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "합산 안전성 집단에서 이상반응 중단 7.6퍼센트(위약 8.2퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ensifentrine",
+        "trial_id": "NCT04542057",
+        "metrics": [
+          {
+            "name": "FEV1 AUC 0-12시간 위약 대비 차이(ENHANCE-2)",
+            "value": "94",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S26"
+            ],
+            "ci": "95% CI 65-124, P<0.001",
+            "arm": "ensifentrine 3mg bid 대 위약",
+            "population": "COPD 789명(24주)",
+            "trial_id": "NCT04542057",
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "name": "중등도 이상 악화 비율비(ENHANCE-2, 24주)",
+            "value": "0.57",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "비율비",
+            "source_ids": [
+              "S26"
+            ],
+            "ci": "95% CI 0.38-0.87, P=0.009",
+            "arm": "ensifentrine 대 위약",
+            "population": "COPD",
+            "trial_id": "NCT04542057",
+            "effect_measure": "rate",
+            "note": "합산 분석 비율비 0.59(0.43-0.80)(PMID 39197510). 악화는 사전 지정된 분석이나 24주 짧은 관찰이다.",
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "위약 대비 이상반응 빈도가 비슷했다(ENHANCE 합산).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "IPF 위약군(배경 nintedanib 또는 pirfenidone 77.7퍼센트 허용)",
+        "trial_id": "NCT05321069",
+        "metrics": [
+          {
+            "name": "52주 FVC 변화(위약)",
+            "value": "-183.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S9"
+            ],
+            "arm": "위약",
+            "population": "FIBRONEER-IPF",
+            "trial_id": "NCT05321069",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "regimen": "PPF 위약군(배경 nintedanib 43.5퍼센트 허용)",
+        "trial_id": "NCT05321082",
+        "metrics": [
+          {
+            "name": "52주 FVC 변화(위약)",
+            "value": "-165.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S22"
+            ],
+            "arm": "위약",
+            "population": "FIBRONEER-ILD",
+            "trial_id": "NCT05321082",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "regimen": "COPD 중등도에서 중증, LAMA 또는 LABA 배경 허용 위약군(ENHANCE)",
+        "trial_id": "NCT04535986",
+        "metrics": [
+          {
+            "name": "배경 LAMA 또는 LABA 병용 비율(ENHANCE-1과 ENHANCE-2)",
+            "value": "69와 55",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "source_ids": [
+              "S26"
+            ],
+            "population": "ENHANCE-1과 ENHANCE-2 투여군",
+            "note": "ENHANCE-1 69퍼센트, ENHANCE-2 55퍼센트.",
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S26"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "tanimilast 3상 2건(NCT04636801, NCT04636814)",
+        "stage_stopped": "3상, 스폰서 종료",
+        "reason": {
+          "text": "52주 COPD 3상 2건(각 4710명, 3973명 계획)이 스폰서의 전략적 결정으로 종료되었고 안전성 때문이 아니라고 등록되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S63"
+          ],
+          "note": "결과는 확인하지 못했다. 실패(효능 불충족)인지 사업 사유인지 구분되지 않는다."
+        }
+      },
+      {
+        "program": "TQC3721 2상(NCT05292196)",
+        "stage_stopped": "2상, 스폰서 요청 종료",
+        "reason": {
+          "text": "스폰서 요청으로 종료되었고 안전성 또는 효능 우려는 아니라고 등록되었다(n=59).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S60"
+          ]
+        }
+      },
+      {
+        "program": "nerandomilast IPF 전체 추적의 복합 평가변수",
+        "stage_stopped": "3상 사후 추적 분석(승인 영향 없음)",
+        "reason": {
+          "text": "급성 악화, 호흡기 입원, 사망의 복합 평가변수는 18mg 위험비 0.99, 9mg 0.92로 위약과 차이가 없었다. 사망 위험비는 18mg 0.66으로 수치상 낮았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "개발 중단이 아니라 효능 지표 한계의 기록이다."
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "비어 있는 축: (1) PDE4B 고선택(100배 이상) 화합물의 임상 입증, (2) 흡입 PDE4B 선택 억제, (3) COPD와 섬유증 이외 적응증(아형 선택 억제는 건선 2상 단계). 선도 약물이 이미 3상 6건으로 섬유증 적응증을 넓혀 시간 창이 좁다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7",
+          "S38",
+          "S52"
+        ]
+      },
+      {
+        "text": "PDE4 계열 위장관 독성이 남은 미충족이다. nerandomilast 18mg의 설사 42퍼센트와 nintedanib 병용 시 62퍼센트는 아형 선택성 개선이 사람에서 설사를 줄이는지 입증할 공간이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "text": "흡입 이중 억제는 ensifentrine 승인, GSK(HRS-9821)와 AstraZeneca(TQC3721) 확보로 후발 진입 여지가 좁고 중국 3상이 먼저 결과를 낼 가능성이 크다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S14",
+          "S35"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "TQC3721 중국 COPD 3상 결과",
+        "why_it_matters": "흡입 이중 억제 후발 약물의 첫 3상 자료다. AstraZeneca 권리 가치와 이중 억제 모달리티의 재현성을 가늠한다",
+        "expected_date": "1차 평가 2027-02(등록상 예정)",
+        "source_ids": [
+          "S18",
+          "S35"
+        ]
+      },
+      {
+        "event": "nerandomilast SSc, 근염, 류마티스 연관 ILD 3상 결과",
+        "why_it_matters": "PDE4B 선호 억제의 섬유화 가설이 IPF와 PPF 밖에서도 재현되는지 결정한다",
+        "expected_date": "류마티스 연관 ILD 2027-04-15, SSc 2030-02-26, 근염 2030-03-21(등록상 예정)",
+        "source_ids": [
+          "S21",
+          "S38",
+          "S39"
+        ]
+      },
+      {
+        "event": "HRS-9821 2상 결과와 GSK 옵션 및 개발 결정",
+        "why_it_matters": "125억 달러 계약의 PDE3/4 자산 가치를 가름하는 첫 근거다",
+        "expected_date": "1차 평가 2026-10(등록상, 공개 시점 미확인)",
+        "source_ids": [
+          "S31",
+          "S14"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "AirNexis Therapeutics",
+        "country": "미국",
+        "stage": "HSK39004(AN01) 중국 외 권리, 2상 단계로 서술",
+        "funding": {
+          "text": "시리즈 A 2억 달러를 마감했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ]
+        },
+        "source_ids": [
+          "S61"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "UNION Therapeutics",
+        "country": "덴마크",
+        "stage": "orismilast(PDE4B/D) 건선과 아토피 피부염 2상",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S52",
+          "S65"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Zhongshan Institute for Drug Discovery(SIMM)",
+        "country": "중국",
+        "stage": "YKS-34 전임상, IPF",
+        "funding": {
+          "text": "자금과 사업화 계획은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S7"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-07-28",
+        "licensor": "Jiangsu Hengrui Pharmaceuticals (Hengrui Pharma)",
+        "licensee": "GSK",
+        "asset": "HRS-9821(PDE3/4 이중 억제 흡입제)와 최대 11개 옵션 프로그램(합계 최대 12개)",
+        "upfront": "5억 달러(HRS-9821 라이선스를 포함한 전체 계약 합계)",
+        "milestones": "옵션 행사비와 성공 보상 마일스톤 합계 약 120억 달러(전체 12개 프로그램 합계). 전체 최대 약 125억 달러. 세계 순매출 단계별 로열티(중국 본토, 홍콩, 마카오, 대만 제외)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "최대 약 125억 달러(5억 달러 선급 포함, 12개 프로그램 합계)",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S16",
+          "S58"
+        ],
+        "note": "후보 보고서의 총 125억 달러 서술은 1차 출처로 재확인했다. 발표일은 Hengrui 보도자료 2025-07-27(PR Newswire), GSK 발표 2025-07-28. 125억 달러는 선급 5억 달러와 마일스톤 약 120억 달러의 합이며 PDE3/4 단일 자산 가치가 아니다. HRS-9821 몫은 비공개이고 라이선스는 HSR 등 통상 조건이 있었다. 본문은 GSK 6-K와 Hengrui 중간보고서(Bigdata.com 색인)로 확인했고 GSK 및 SEC 사이트에는 접속하지 못했다."
+      },
+      {
+        "date": "2026-07-08",
+        "licensor": "Chia Tai Tianqing Pharmaceutical Group(Sino Biopharmaceutical 자회사)",
+        "licensee": "AstraZeneca",
+        "asset": "TQC3721(흡입 PDE3/4 이중 억제제)",
+        "upfront": "2억 달러",
+        "milestones": "개발, 허가, 매출 마일스톤 최대 19억 달러, 연간 순매출 단계별 로열티(최대 두 자릿수 퍼센트). 중국 외 독점 라이선스와 향후 일부 개발 프로그램 전 세계 독점권",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "최대 21억 달러(선급 2억과 마일스톤 19억 합)",
+        "source_ids": [
+          "S35",
+          "S49",
+          "S66"
+        ],
+        "note": "AstraZeneca 2026년 상반기 실적 발표(Business Wire)가 선급과 마일스톤 수치를 직접 기재했다. 계약은 통상 종결 조건(규제 승인)이 달려 있다. 종결 여부는 확인하지 못했다. 후보 보고서의 총 21억 달러와 일치."
+      },
+      {
+        "date": "2026-01-09",
+        "licensor": "Haisco Pharmaceutical Group",
+        "licensee": "AirNexis Therapeutics",
+        "asset": "AN01(HSK39004, 이중 PDE3/4 억제제, 중국 외 권리)",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "미확인",
+        "source_ids": [
+          "S61"
+        ],
+        "note": "AirNexis 보도자료(Business Wire)는 시리즈 A 2억 달러 마감과 Haisco로부터의 라이선스 인수를 알렸으나 라이선스 금액은 기재하지 않았다. 후보 보고서의 총 9.9억 달러는 2차 출처이며 1차로 확인하지 못했다. Haisco가 중국 본토, 홍콩, 대만, 마카오 권리를 보유한다."
+      }
+    ],
+    "patents": [],
+    "thesis_breakers": [
+      {
+        "text": "PDE4B 선호 억제가 PDE4D 억제와 분리되지 않아(약 9배) 설사와 구토 이점이 입증되지 않는 경우",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "SSc, 근염 등 확장 3상이 FVC 1차 평가변수를 충족하지 못해 섬유화 가설이 IPF와 PPF에 국한되는 경우",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S39"
+        ]
+      },
+      {
+        "text": "흡입 이중 억제 3상이 ensifentrine 대비 악화 감소를 재현하지 못하는 경우",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S67",
+          "S18"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "TQC3721 중국 3상(NCT07464587) 1차 평가 완료",
+        "expected_date": "2027-02",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "HSK39004 중국 3상(NCT07658339) 1차 평가 완료",
+        "expected_date": "2027-06",
+        "source_ids": [
+          "S20"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "nerandomilast 류마티스 연관 ILD 3상(NCT06806592) 1차 평가 완료",
+        "expected_date": "2027-04",
+        "source_ids": [
+          "S21"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "AstraZeneca와 CTTQ 계약 종결 공지",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S35"
+        ],
+        "certainty": "unverified"
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과(2027-01-22 초기화)와 Firecrawl 크레딧 소진으로 특허를 조회하지 못했다. patents 항목은 비웠다."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "대상을 PDE4B 선호 억제, PDE3/4 이중 억제, 비선택 PDE4 억제 중 무엇으로 정의했고 효과의 PDE4B 귀속 근거(아형 선택성 배수, 결손 마우스 자료)는 무엇인가. 아형을 구분하지 않고 유전자 단위로 가치를 평가하지 않았는가.",
+      "PDE4 계열 위장관 독성(설사, 구역, 구토)이 PDE4B 선택성으로 줄어든다는 사람 자료가 있는가. nerandomilast 18mg 설사 42퍼센트와 nintedanib 병용 62퍼센트를 어떻게 관리하는가.",
+      "nerandomilast 대비 어떤 환자군이나 적응증에서 우월한가. BI가 SSc, 근염, 류마티스 연관 ILD, 소아 등 6개 3상을 선점했는데 남은 공간은 무엇인가.",
+      "흡입 이중 억제에서 ensifentrine, HRS-9821, TQC3721, HSK39004는 PDE4 아형 선택성과 PDE3 대 PDE4 억제 비율이 어떻게 다르며 임상적 차이로 이어지는가.",
+      "Hengrui와 GSK의 125억 달러 계약에서 HRS-9821에 배정된 선급금과 마일스톤은 얼마이며 12개 프로그램 중 옵션 행사 조건은 무엇인가.",
+      "특허 만료와 물질 특허 범위(PDE4B 선호 화합물 계열)는 무엇인가. 본 조회에서는 특허를 확인하지 못했다.",
+      "IPF 전체 추적에서 급성 악화, 입원, 사망 복합 평가변수가 위약과 같았던 점이 장기 가치 평가에 어떤 영향을 주는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "PDE4B 선택 억제의 임상적 타당성이 입증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "nerandomilast가 IPF(FVC 차이 68.8ml)와 PPF(67.2ml) 3상을 충족하고 FDA 승인을 받았다. 다만 약 9배 선택성의 선호 억제이므로 PDE4B 단독 입증은 아니다. 이중 억제 ensifentrine은 PDE3 기여로 PDE4B 입증으로 보지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S22",
+            "S25",
+            "S7",
+            "S10"
+          ]
+        }
+      },
+      {
+        "question": "PDE4 계열의 구토는 PDE4B 선택성으로 해결되는가.",
+        "answer_logic": {
+          "text": "동물에서는 PDE4D 결손만 구토 상관 지표를 보였으나 사람에서 nerandomilast의 구토는 6퍼센트(위약 5퍼센트)로 낮은 반면 설사는 42퍼센트로 높다. 구토 감소가 선택성 때문인지 용량, 질환, 모집단 때문인지는 교차시험 비교라 결론 내리기 어렵다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S12",
+            "S33"
+          ],
+          "note": "교차시험 비교는 직접 비교가 아니다."
+        }
+      },
+      {
+        "question": "Hengrui와 GSK 계약 규모는 얼마인가.",
+        "answer_logic": {
+          "text": "GSK는 선급 5억 달러와 약 120억 달러의 마일스톤 합계로 최대 약 125억 달러, 최대 12개 프로그램 계약이다. HRS-9821 단독 조건은 비공개다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S16"
+          ]
+        }
+      },
+      {
+        "question": "PDE3/4 이중 억제 후발 약물의 위치는.",
+        "answer_logic": {
+          "text": "TQC3721은 AstraZeneca가 선급 2억 달러에 중국 외 권리를 가졌고 중국 3상 중이다. HSK39004는 AirNexis가 중국 외 권리를 가졌고 HRS-9821은 2상이다. ensifentrine은 이미 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S61",
+            "S31",
+            "S10"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12 PDE4B 페이지",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환, 유전적 제약, 구조와 소분자 tractability 확인",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "name": "Reactome PDE4B 반응(R-HSA-177284, R-HSA-9644869)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "PKA 인산화와 cAMP 가수분해",
+        "source_ids": [
+          "S46",
+          "S47"
+        ]
+      },
+      {
+        "name": "SIGNOR PDE4B 항목",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "PRKACA, MAPK1 인산화와 억제제 항목",
+        "source_ids": [
+          "S44"
+        ]
+      },
+      {
+        "name": "PDE4D 결손 마우스와 Suncus murinus 구토 모델",
+        "type": "동물모델",
+        "vendor_or_source": "문헌",
+        "note": "구토 상관 지표(마취 단축)와 구토 모델",
+        "source_ids": [
+          "S8",
+          "S29"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "40387033",
+        "title": "Nerandomilast in Patients with Idiopathic Pulmonary Fibrosis",
+        "why": "FIBRONEER-IPF 3상. PDE4B 선호 억제의 IPF 1차 평가변수 충족",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "40388329",
+        "title": "Nerandomilast in Patients with Progressive Pulmonary Fibrosis",
+        "why": "FIBRONEER-ILD 3상. PPF 적응증 근거",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "35569036",
+        "title": "Trial of a Preferential Phosphodiesterase 4B Inhibitor for Idiopathic Pulmonary Fibrosis",
+        "why": "IPF 2상(12주 FVC). PDE4B 선호 억제 가설의 임상 첫 근거",
+        "source_ids": [
+          "S68"
+        ]
+      },
+      {
+        "pmid": "35517783",
+        "title": "BI 1015550 is a PDE4B Inhibitor and a Clinical Drug Candidate for the Oral Treatment of Idiopathic Pulmonary Fibrosis",
+        "why": "nerandomilast 전임상, 구토 치료비 서술, 섬유아세포 자료",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "pmid": "12370283",
+        "title": "Deletion of phosphodiesterase 4D in mice shortens alpha(2)-adrenoceptor-mediated anesthesia, a behavioral correlate of emesis",
+        "why": "구토의 PDE4D 귀속 가설의 핵심 마우스 자료",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "16034090",
+        "title": "Specific role of phosphodiesterase 4B in lipopolysaccharide-induced signaling in mouse macrophages",
+        "why": "PDE4B 결손 시 TNF-alpha 감소. 아형 선택 억제의 개념 증명",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "pmid": "37364283",
+        "title": "Ensifentrine, a Novel Phosphodiesterase 3 and 4 Inhibitor for the Treatment of COPD: the ENHANCE Trials",
+        "why": "PDE3/4 이중 억제 3상. 이중 억제 모달리티 근거",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "43018600",
+        "title": "Discovery of YKS-34, a Highly Selective PDE4B Inhibitor for the Treatment of Idiopathic Pulmonary Fibrosis",
+        "why": "nerandomilast 선택성 약 9배 서술과 후발 고선택 화합물",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "41738262",
+        "title": "Nerandomilast in idiopathic pulmonary fibrosis: data from the whole follow-up period of the FIBRONEER-IPF trial",
+        "why": "복합 평가변수 비충족과 사망 위험비 자료",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "37924462",
+        "title": "Next Generation PDE4 Inhibitors that Selectively Target PDE4B/D Subtypes: A Narrative Review",
+        "why": "PDE4B/D 아형 선택 억제제 개관(orismilast 포함)",
+        "source_ids": [
+          "S50"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "PDE4B 선호 경구 억제(nerandomilast, 섬유성 폐질환)",
+      "category": "기타",
+      "description": {
+        "text": "PDE4B에 대한 선호 억제를 내세운 경구 소분자다. nerandomilast는 PDE4D 대비 선택성이 약 9배로 보고되어(후발 화합물 논문의 기술) 순수 PDE4B 선택 억제가 아니라 선호 억제다. FDA는 IPF와 PPF 적응증을 승인했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S29",
+          "S7",
+          "S25",
+          "S12"
+        ],
+        "note": "선택성 배수는 경쟁 화합물 논문의 서술이며 원 개발사 자료로 재확인하지 못했다."
+      },
+      "modalities": [
+        "경구 소분자 PDE4B 선호 억제제"
+      ],
+      "source_ids": [
+        "S29",
+        "S7",
+        "S25",
+        "S12",
+        "S9",
+        "S22"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "PDE3/4 이중 억제(흡입, COPD)",
+      "category": "기타",
+      "description": {
+        "text": "PDE3과 PDE4를 함께 억제하는 흡입제로 기관지 확장과 항염증 효과를 겨냥한다. ensifentrine(OHTUVAYRE)이 FDA 승인을 받았고 HRS-9821, TQC3721, HSK39004가 개발 중이다. PDE4 아형 선택성은 공개 자료에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S26",
+          "S58",
+          "S35",
+          "S61"
+        ],
+        "note": "이 변이의 효과는 PDE3 억제와 PDE4 억제가 섞여 있어 PDE4B 단독 기여로 해석할 수 없다."
+      },
+      "modalities": [
+        "흡입 소분자 PDE3/4 이중 억제제"
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S26",
+        "S58",
+        "S35",
+        "S61",
+        "S31",
+        "S18",
+        "S19"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "비선택 PDE4 전반 억제(roflumilast, apremilast 등 기존 계열)",
+      "category": "기타",
+      "description": {
+        "text": "PDE4 아형을 가리지 않고 억제하는 승인 약물군이다. roflumilast(COPD, 경구)와 apremilast(건선, 건선성 관절염, Behcet병, 경구)가 FDA 라벨에서 설사, 구역, 구토 등 위장관 이상반응과 정신과 사건을 경고한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33",
+          "S34",
+          "S32"
+        ]
+      },
+      "modalities": [
+        "경구 소분자 비선택 PDE4 억제제"
+      ],
+      "source_ids": [
+        "S33",
+        "S34",
+        "S32"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3233 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "MC4R",
+    "hgnc_id": "HGNC:6932",
+    "approved_name": "melanocortin 4 receptor",
+    "aliases": [
+      "MC4-R",
+      "Melanocortin receptor 4",
+      "BMIQ20"
+    ],
+    "isoform_focus": "해당 없음. 단일 엑손 유전자로 약물 선택을 가르는 아형 구분은 확인하지 못했다. 이 문서는 MC4R 경로 결함 유전형과 후천성 시상하부 비만을 변이 단위로 나눈다",
+    "isoforms": [
+      {
+        "name": "단일 단백질(332개 아미노산 GPCR)",
+        "expression": "시상하부 실방핵 등 중추신경계 뉴런에서 발현하는 것으로 알려져 있다. 이 문서는 조직별 발현량 자료(HPA, GTEx)를 수집하지 않았다",
+        "basis": {
+          "text": "Open Targets는 UniProt P32245 하나를 대표 단백질로 두며 약물 선택에 영향을 주는 아형은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000166603",
+    "uniprot": [
+      "P32245"
+    ],
+    "locus": "18번 염색체 60,371,062-60,372,775 (- 가닥, Open Targets 26.12 좌표). 18q21.32",
+    "protein_family": "클래스 A(로돕신 계열) GPCR, 멜라노코르틴 수용체 5종 중 하나. Gs 결합 cAMP 경로. Reactome 소속: Peptide ligand-binding receptors, G alpha (s) signalling events"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 3개 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 승인 약물은 setmelanotide 1종이며 경구 후발(bivamelagon)과 주 1회 후보(RM-718)도 모두 Rhythm 소속이다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "IMCIVREE": "2026-11-18",
+      "VYLEESI": "2026-11-05"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99. Open Targets dbXrefs 기준 MC4R 소속 경로 3건 확인(반응 단위 연결은 수집하지 않음)",
+      "signor": "getData.php P32245 조회일 2026-12-24. MC4R 관여 행 33건 중 리간드와 조절자, G 단백질 결합 행을 추림",
+      "wikipathways": "조회하지 못함(이번 작성에서 시도하지 않음)"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "Open Targets Platform 26.12, ENSG00000166603 (MC4R)",
+      "title": "표적 개요, 연관 질환 416건, 마우스 표현형 44건, 약물 및 임상 후보 7건, 접근성 라벨, 제약(LoF oe 0.93), dbXrefs(HGNC 6932)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000166603"
+    },
+    {
+      "id": "S2",
+      "type": "fda_label",
+      "value": "IMCIVREE (setmelanotide) label, 효력일 2026-11-18 (버전 15)",
+      "title": "openFDA drug label. 적응증(후천성 HO, BBS, POMC/PCSK1/LEPR), 경고(5.1에서 5.6), 임상시험 14.1에서 14.4, 이상반응",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22IMCIVREE%22"
+    },
+    {
+      "id": "S3",
+      "type": "nct",
+      "value": "NCT02896192",
+      "title": "Setmelanotide for the Treatment of Early-Onset POMC Deficiency Obesity (3상, 완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02896192"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "33137293",
+      "title": "Efficacy and safety of setmelanotide in severe obesity due to LEPR or POMC deficiency (single-arm open-label phase 3, Lancet Diabetes Endocrinol 2020)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33137293/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "27468060",
+      "title": "Proopiomelanocortin Deficiency Treated with a Melanocortin-4 Receptor Agonist (N Engl J Med 2016)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27468060/"
+    },
+    {
+      "id": "S6",
+      "type": "nct",
+      "value": "NCT03287960",
+      "title": "Setmelanotide for the Treatment of Leptin Receptor Deficiency Obesity (3상, 완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03287960"
+    },
+    {
+      "id": "S7",
+      "type": "nct",
+      "value": "NCT03746522",
+      "title": "Setmelanotide in Bardet-Biedl Syndrome and Alstrom Syndrome (3상, 완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03746522"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "36356613",
+      "title": "Setmelanotide in Bardet-Biedl and Alstrom syndrome: randomised, double-blind, placebo-controlled phase 3 with open-label period (Lancet Diabetes Endocrinol 2022)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36356613/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "12646665",
+      "title": "Clinical spectrum of obesity and mutations in the melanocortin 4 receptor gene (N Engl J Med 2003)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12646665/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "10903343",
+      "title": "Dominant and recessive inheritance of morbid obesity associated with melanocortin 4 receptor deficiency (J Clin Invest 2000)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10903343/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "40858971",
+      "title": "Tirzepatide leads to weight reduction in people with obesity due to MC4R deficiency (Nat Med 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40858971/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "41102563",
+      "title": "Obesity due to MC4R deficiency is associated with reduced cholesterol, triglycerides and cardiovascular disease risk (Nat Med 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41102563/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "31002796",
+      "title": "Human Gain-of-Function MC4R Variants Show Signaling Bias and Protect against Obesity (Cell 2019)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31002796/"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT05093634",
+      "title": "EMANATE: setmelanotide in specific gene variants in the MC4R pathway (3상, 완료, 결과 게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05093634"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT04963231",
+      "title": "DAYBREAK: setmelanotide in specific gene variants in the MC4R pathway (2상, 완료, 결과 게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04963231"
+    },
+    {
+      "id": "S16",
+      "type": "press",
+      "value": "Rhythm Pharmaceuticals announces topline results from Phase 3 EMANATE trial (제목: Four substudies did not meet pre-specified primary endpoints, 2026-03-16)",
+      "title": "Barchart와 FinancialContent 게시 제목 수준만 확인. 본문 미열람(WebFetch 한도 소진)",
+      "accessed": "2026-12-24",
+      "url": "https://www.barchart.com/story/news/778628/rhythm-pharmaceuticals-announces-topline-results-from-phase-3-emanate-trial"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT06772597",
+      "title": "A Study of Setmelanotide in Patients With Prader-Willi Syndrome (2상)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06772597"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT05774756",
+      "title": "A Trial of Setmelanotide in Acquired Hypothalamic Obesity (TRANSCEND, 3상, 결과 게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05774756"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "42418774",
+      "title": "Setmelanotide for the Treatment of Acquired Hypothalamic Obesity (TRANSCEND, N Engl J Med 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42418774/"
+    },
+    {
+      "id": "S20",
+      "type": "fda_approval",
+      "value": "NDA213793 IMCIVREE",
+      "title": "Drugs@FDA(openFDA drugsfda): ORIG 2020-11-25, SUPPL-1 2022-06-16(BBS), SUPPL-7 2024-12-20(2세 이상 소아), SUPPL-9 2026-03-19(후천성 HO), 모두 우선심사",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA213793%22"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT06046443",
+      "title": "A Study to Assess Efficacy and Safety of LB54640 (bivamelagon) in Patients With Hypothalamic Obesity (2상, 완료, 결과 게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06046443"
+    },
+    {
+      "id": "S22",
+      "type": "company_release",
+      "value": "AstraZeneca to acquire Rhythm Pharmaceuticals (Form 8-K 첨부 EX-99.1, 2026-12-15)",
+      "title": "SEC EDGAR. 주당 현금 128.00달러, CVR 주당 최대 14.00달러, 선급 지분가치 약 101억 달러, CVR 최대 약 11억 달러, 종결 2027 상반기 예상. WebFetch 저장본(조회 2026-12-22 UTC)",
+      "accessed": "2026-12-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT07989774",
+      "title": "A Study of Bivamelagon in Participants With Acquired Hypothalamic Obesity (BEACON, 3상, 시작 전)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07989774"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT06239116",
+      "title": "A Study of RM-718 in Healthy Subjects and Patients With MC4R Pathway Impairment (1/2상)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06239116"
+    },
+    {
+      "id": "S25",
+      "type": "fda_label",
+      "value": "VYLEESI (bremelanotide) label, 효력일 2026-11-05",
+      "title": "openFDA drug label. 폐경 전 여성 HSDD 적응증, 일과성 혈압 상승과 심박 감소, 국소 색소침착, 구역. MC1R, MC4R, MC3R 비선택 작용",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VYLEESI%22"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT06565611",
+      "title": "A Phase 2 Study Evaluating the Co-Administration of Bremelanotide With Tirzepatide for the Treatment of Obesity (Palatin, 2상)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06565611"
+    },
+    {
+      "id": "S27",
+      "type": "company_release",
+      "value": "Rhythm Pharmaceuticals announces oral MC4R agonist bivamelagon achieved statistically significant BMI reductions in placebo-controlled Phase 2 (2025-07-09)",
+      "title": "Rhythm IR. 28명, 14주, 200/400/600 mg. WebFetch 요약본. 수치는 CT.gov 결과 게시값과 일부 다름",
+      "accessed": "2026-12-24",
+      "url": "https://ir.rhythmtx.com/news-releases/news-release-details/rhythm-pharmaceuticals-announces-oral-mc4r-agonist-bivamelagon"
+    },
+    {
+      "id": "S28",
+      "type": "signor",
+      "value": "SIGNOR MC4R(P32245) getData.php 조회",
+      "title": "SIGNOR 2026-12-24 조회. MC4R 관여 행 33건(POMC, AGRP, ASIP, MRAP2, GRK2, G 단백질 결합)",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=P32245&organism=9606"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "33858992",
+      "title": "Structure reveals the activation mechanism of the MC4 receptor to initiate satiation signaling (Science 2021)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33858992/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "9019399",
+      "title": "Targeted disruption of the melanocortin-4 receptor results in obesity in mice (Cell 1997)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9019399/"
+    },
+    {
+      "id": "S31",
+      "type": "press",
+      "value": "Rhythm Pharmaceuticals announces IMCIVREE granted marketing authorization by European Commission for acquired hypothalamic obesity",
+      "title": "FinCiv/Finviz 게시 제목 수준. 승인일과 본문 미열람. 같은 건의 CHMP 긍정 의견 문서는 EMA 사이트(접근 불가)",
+      "accessed": "2026-12-24",
+      "url": "https://finviz.com/news/349772/rhythm-pharmaceuticals-announces-imcivree-setmelanotide-granted-marketing-authorization-by-european-commission-for-the-treatment-of-obesity-and-control-of-hunger-in-patients-with-acquired-hypothalamic-obesity"
+    },
+    {
+      "id": "S32",
+      "type": "reactome",
+      "value": "R-HSA-418555 G alpha (s) signalling events",
+      "title": "Reactome ContentService 데이터베이스 버전 99. Open Targets dbXrefs상 MC4R 소속 경로",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-418555"
+    },
+    {
+      "id": "S33",
+      "type": "reactome",
+      "value": "R-HSA-375276 Peptide ligand-binding receptors",
+      "title": "Reactome 데이터베이스 버전 99. MC4R 소속 경로",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-375276"
+    },
+    {
+      "id": "S34",
+      "type": "reactome",
+      "value": "R-HSA-9856649 Transcriptional and post-translational regulation of MITF-M expression and activity",
+      "title": "Reactome 데이터베이스 버전 99. MC4R 소속 경로(멜라닌세포 색소 조절)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9856649"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT04628793",
+      "title": "A Study of Single Ascending Doses of PF-07258669 in Healthy Adult Participants (Pfizer, 1상, 완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04628793"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT07156578",
+      "title": "A Long-Term Study of Bivamelagon in Participants With Hypothalamic Obesity (2상, 초청 등록)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07156578"
+    },
+    {
+      "id": "S37",
+      "type": "press",
+      "value": "Rhythm announces preliminary Phase 2 data for RM-718 in acquired hypothalamic obesity (제목: -11.6% mean BMI reduction at Week 16, n=7)",
+      "title": "Barchart 게시 제목 수준만 확인. 본문 미열람",
+      "accessed": "2026-12-24",
+      "url": "https://www.barchart.com/story/news/3631335/rhythm-pharmaceuticals-announces-preliminary-data-from-phase-2-trial-that-showed-rm-718-demonstrated-positive-efficacy-signal-in-acquired-hypothalamic-obesity"
+    },
+    {
+      "id": "S38",
+      "type": "fda_approval",
+      "value": "NDA210557 VYLEESI",
+      "title": "Drugs@FDA(openFDA drugsfda): ORIG 2019-06-21",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA210557%22"
+    },
+    {
+      "id": "S39",
+      "type": "press",
+      "value": "AstraZeneca confirms $10.1bn Rhythm buy (Bioxconomy) 외 보도 제목",
+      "title": "WebSearch 결과 제목 수준 확인. 선급 101억 달러 보도",
+      "accessed": "2026-12-24",
+      "url": "https://www.bioxconomy.com/partnering/astrazeneca-confirms-10-1bn-rhythm-buy"
+    },
+    {
+      "id": "S40",
+      "type": "press",
+      "value": "LG Chem, Rhythm ink $305 million tech transfer deal for obesity treatment (Daum, 2024-01-05)",
+      "title": "2차 보도 제목 수준. Rhythm 보도자료(LB54640 글로벌 권리 인수)는 제목만 확인, 본문과 선급금 미열람",
+      "accessed": "2026-12-24",
+      "url": "https://v.daum.net/v/20240105152629817"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "39549719",
+      "title": "Setmelanotide in patients aged 2-5 years with rare MC4R pathway-associated obesity (VENTURE, Lancet Diabetes Endocrinol 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39549719/"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "MC4R은 setmelanotide가 후천성 시상하부 비만(무작위 3상 충족, 2026-03 FDA 확대)과 유전성 비만(POMC, PCSK1, LEPR, BBS)에서 승인되어 표적 가설은 검증되었으나, 주사제와 경구 후발(bivamelagon)과 주 1회 후보(RM-718)를 모두 쥔 Rhythm이 AstraZeneca에 인수되는 중(2026-12 발표, 종결 전)이라 후발의 여지는 승인 밖 변이(MC4R 이형접합, 이형접합 POMC와 LEPR)와 안전성 차별화에 좁게 남아 있다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S2",
+        "S18",
+        "S14",
+        "S22",
+        "S23",
+        "S24"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "승인 범위 밖 변이에서 효과가 확인되지 않았다. 3상 EMANATE는 이형접합 POMC/PCSK1, 이형접합 LEPR, NCOA1, SH2B1 네 하위연구 모두 BMI 변화율 1차 평가변수에서 위약과 유의하지 않았다(p 0.147, 0.935, 0.125, 0.433).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S16"
+        ],
+        "note": "CT.gov 결과 게시값. 회사 보도는 제목 수준만 확인."
+      },
+      {
+        "text": "근거 기반이 작다. POMC와 LEPR 승인 근거는 단일군 21명(10명과 11명), BBS는 38명 무작위 3상이다. 후천성 HO만 142명 무작위 3상이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S4",
+          "S8",
+          "S18"
+        ]
+      },
+      {
+        "text": "피부 색소침착, 성기능 이상, 혈압은 MC1R 및 MC4R 계열 효과다. 라벨은 색소침착과 성적 각성 장애를 경고하고 혈압 경고는 없으나, 비선택 MC 작용제 bremelanotide는 일과성 혈압 상승 경고가 있다. 경구 후발의 혈압 자료는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S25",
+          "S21"
+        ]
+      },
+      {
+        "text": "경쟁 구도가 단일 회사에 집중되어 있다. 현재 MC4R 직접 작용제의 개발은 Rhythm이 사실상 독점하며 회사는 AstraZeneca 인수 발표 후 종결 전이다(2027 상반기 종결 예상). 종결 실패나 후속 전략 변화가 개발 일정에 영향을 줄 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22",
+          "S23"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "bivamelagon 3상 BEACON(후천성 HO) 시작",
+        "expected_date": "2027-01-25",
+        "basis": "CT.gov 시작 예정일(추정). 상태 NOT_YET_RECRUITING, 150명 목표, 주 평가 완료 2029-02 예정",
+        "source_ids": [
+          "S23"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "AstraZeneca의 Rhythm 인수 종결",
+        "expected_date": "2027 상반기",
+        "basis": "SEC 8-K EX-99.1: 2027년 상반기 종결 예상(주주 승인과 HSR 등 규제 승인 조건)",
+        "source_ids": [
+          "S22"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "setmelanotide Prader-Willi 2상 결과",
+        "expected_date": "미확인",
+        "basis": "CT.gov 주 평가 완료 2026-11-03(실제), 18명, 결과 공개 시점 미확인",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "RM-718(주 1회) 1/2상 완료",
+        "expected_date": "2027-05-07",
+        "basis": "CT.gov 주 평가 완료 예정일(추정), 111명 등록(실제)",
+        "source_ids": [
+          "S24"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "단일군 공개 3상이 승인 근거인 범위(POMC/PCSK1, LEPR)는 기준상 하다. POMC/PCSK1 1년 시점 10% 이상 체중 감소 8/10명(80%), LEPR 5/11명(46%).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S2",
+              "S4"
+            ]
+          },
+          {
+            "text": "EMANATE는 이형접합 및 기타 경로 변이 4개 무작위 하위연구에서 1차 평가변수를 충족하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "text": "후천성 HO는 무작위 3상에서 1차 평가변수를 충족하고 승인되어 상으로 제안한다. 대표 범위는 가장 낮은 범위를 따른다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S18",
+              "S19",
+              "S20"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "후천성 HO 무작위 3상에서 52주 BMI 변화율 위약 대비 -18.40%(라벨), -19.83%(CT.gov 게시, 95% CI -24.55 ~ -15.10).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S18"
+            ]
+          },
+          {
+            "text": "BBS 무작위 3상에서 12세 이상 52주 10% 이상 체중 감소 32.3%(95% CI 16.7-51.4, p=0.0006), 14주 위약 대비 BMI -4.5%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S2"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 앞선(승인) 범위인 후천성 HO는 상, BBS는 중, 단일군 승인 범위(POMC/PCSK1, LEPR)와 EMANATE 범위는 하로 제안한다. 규칙 8에 따라 가장 낮은 범위를 대표로 두었다. MC4R 이형접합(V4)은 직접 작용제 자료가 없어 대표에서 제외했다. BBS의 52주 10% 평가변수는 공개 기간 단일군 분석이라 중으로 낮춰 적었다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "후천성 HO(V6)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 이중맹검 위약 대조 3상에서 52주 BMI 변화율 1차 평가변수를 충족하고 FDA 승인(2026-03-19).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S18",
+                  "S19",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V6"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "BBS(V3)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "14주 이중맹검 위약 대조에서 BMI 위약 대비 -4.5%. 1차 평가변수(52주 10% 이상 체중 감소 32.3%)는 공개 기간에서 측정.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "POMC/PCSK1 및 LEPR 결핍(V1, V2)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "단일군 공개 3상(10명, 11명). 이중맹검 중단(withdrawal) 구간이 포함되나 무작위 대조 비교는 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "그 밖의 경로 결함(V5)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "EMANATE 네 하위연구 모두 BMI 변화율에서 위약 대비 유의하지 않음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V5"
+            ],
+            "note": "무작위 대조에서 음성이다. 기준표에는 이 경우의 등급이 없어 하로 적었다."
+          },
+          {
+            "scope_type": "variant",
+            "scope": "MC4R 이형접합(V4)",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "직접 작용제의 MC4R 이형접합 환자 대상 대조 임상 자료를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S11"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V4"
+            ],
+            "note": "자료 없음 범위는 대표로 두지 않는다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "후천성 HO(V6)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "POMC/PCSK1 및 LEPR 결핍(V1, V2), 그 밖의 경로 결함(V5)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 MC4R 작용제는 setmelanotide 1종(Rhythm, 2020-11-25 최초 승인)이며 3상 단계 경쟁 프로그램은 bivamelagon(후천성 HO 3상 BEACON, 시작 전) 1개다. Rhythm 외 제3자의 MC4R 작용제는 2상 이하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S23",
+              "S26"
+            ]
+          },
+          {
+            "text": "주 1회 RM-718이 1/2상이고 Palatin의 bremelanotide와 tirzepatide 병용 비만 2상(NCT06565611)이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S26"
+            ]
+          },
+          {
+            "text": "Rhythm이 주사, 경구, 주 1회 세 제형을 모두 보유하고 AstraZeneca가 인수를 발표했다(종결 전).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 약물 1개 이상이면서 경쟁 3상 2개 이상이어야 상이다. 승인 1개와 3상 1개(동일 회사)라 기준표 사이의 공백이며, 낮은 쪽인 중으로 적었다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S20",
+              "S23"
+            ]
+          },
+          {
+            "text": "MC4R 경로 밖의 체중 감량 약물(GLP-1 계열, tirzepatide)이 MC4R 결핍 환자에서도 효과가 유지된다(체중 18.3% 대 19.9%).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-24. CT.gov 검색어: setmelanotide, bivamelagon, LB54640, RM-718, \"melanocortin 4 receptor\", \"MC4R agonist\", bremelanotide. 연구자 주도 임상은 제외. 대표 범위는 신규 진입자에 더 불리한 후천성 HO로 두었다(승인 약물과 3상 후발이 함께 있음). 유전성 비만 범위는 승인 약물만 있고 경쟁 3상이 없어 중으로 적는다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "후천성 HO(V6)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 setmelanotide와 3상 예정 bivamelagon, 1/2상 RM-718(모두 Rhythm).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S18",
+                  "S23",
+                  "S24"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V6"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "유전성 비만(V1에서 V3)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 setmelanotide만 있고 경쟁 3상은 없다. 2세 이상 소아까지 라벨 확대(2024-12-20).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "setmelanotide는 피부 색소침착이 흔하고(HO 52/94명 대 위약 11/48명, BBS 14주 67% 대 0%) 새 모반 또는 모반 어두워짐을 경고한다. 가역적이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S18"
+            ]
+          },
+          {
+            "text": "성적 각성 장애(자발적 음경 발기, 여성 성적 이상 반응), 우울과 자살 사고, 과민반응, HO에서 급성 부신기능부전(5%)과 나트륨 불균형이 경고에 올라 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          {
+            "text": "비선택 MC 작용제 bremelanotide 라벨은 투여마다 일과성 혈압 상승(수축기 최대 약 6 mmHg)과 심박 감소를 경고한다. setmelanotide 라벨에는 혈압 경고가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S2"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "HO 3상에서 약물 중단 비율 10.6%(setmelanotide)와 12.5%(위약)로 위약 대비 높지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          {
+            "text": "경구 bivamelagon 2상(28명)에서 혈압과 심박 결과는 공개 자료에서 확인하지 못했다. 색소침착은 위약 포함 4명으로 경미했다는 회사 보도가 있다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S21",
+              "S27"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 앞선 모달리티(setmelanotide)가 예측 가능한 독성이 있으나 관리되는 중으로 제안한다. 경구 후발의 혈압 자료가 없어 수준을 올리지 못한다. 대표 범위는 주사 펩타이드로 두고 경구 소분자는 자료 없음으로 적었다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "주사 펩타이드 작용제(setmelanotide)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "피부 색소침착, 성기능, 우울, HO의 부신기능 및 나트륨 문제가 라벨에 있으나 중단율은 위약과 비슷하다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자 작용제(bivamelagon)",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "2상 28명 규모이며 혈압, 심박, 성기능 자료를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "자료 없음 범위는 대표로 두지 않는다."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "유전성 범위의 반응이 불균등하다: LEPR 10% 이상 체중 감소 46%, BBS 52주 BMI -7.9%, 승인 밖 변이는 EMANATE에서 음성.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S14"
+            ]
+          },
+          {
+            "text": "주사제는 매일 투여하며 색소침착이 흔하다. 경구제(bivamelagon)와 주 1회(RM-718)가 이 공백을 겨냥하나 모두 Rhythm 소속이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S23",
+              "S24"
+            ]
+          },
+          {
+            "text": "MC4R 이형접합, 이형접합 POMC/LEPR, PWS는 미충족이 크나 setmelanotide가 EMANATE에서 실패해 근거 있는 약물이 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S14",
+              "S17"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "주요 미충족 대부분을 Rhythm이 이미 임상에 올렸고 대형사(AstraZeneca) 인수가 발표되어 후발이 같은 축에서 이기기 어렵다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S22",
+              "S23"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "미충족은 명확하나 주요 공백(경구, 주 1회, 소아)을 선도 회사가 선점해 중으로 제안한다. 공백 적음(하)으로 볼 여지도 있어 상위 모델 검토 필요."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "MC4R은 클래스 A GPCR로 Gs에 결합해 cAMP 신호를 만든다. 내인성 작용제는 alpha-MSH(POMC 유래)이고 AgRP와 agouti(ASIP)는 길항 또는 역작용제다. 활성 구조가 해상되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28",
+          "S29",
+          "S1"
+        ]
+      },
+      {
+        "text": "같은 멜라노코르틴 수용체 계열의 MC1R(멜라닌세포, 색소), MC3R, MC5R과 서열이 가깝다. setmelanotide는 MC4R에 대해 MC3R, MC1R보다 20배 활성이 높다고 라벨에 기재된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "뇌의 MC4R은 식욕, 포만, 에너지 소비를 조절한다. Mc4r 결손 마우스는 과식, 고인슐린혈증, 고혈당을 동반한 비만이 된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S30"
+        ]
+      },
+      {
+        "text": "사람에서도 MC4R 기능상실은 과식과 조기 비만, 선형 성장 증가, 고인슐린혈증을 일으키고 이형접합도 영향을 받는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "렙틴이 POMC 뉴런을 활성화해 alpha-MSH를 분비하고 MC4R를 자극해 섭식을 억제한다. POMC나 PCSK1(전구체 가공), LEPR 결손은 리간드나 상류 신호를 잃고, 시상하부 손상은 이 회로를 물리적으로 끊으며, BBS는 섬모 신호 결함으로 경로가 약해진다. MC4R 자체의 기능상실은 수용체를 잃는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S5",
+          "S10"
+        ]
+      },
+      {
+        "text": "수용체가 온전한 변이(POMC, PCSK1, LEPR, BBS, 후천성 HO)는 작용제로 우회할 수 있으나, 수용체 자체가 손상된 V4는 작용제 효과가 제한될 수 있다는 것이 기전상의 가설이다. 직접 임상 자료는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S9"
+        ],
+        "note": "분석 의견. 검증 필요."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "MC4R 결핍 비만(MC4R 기능상실, 이형접합 및 동형접합)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "중증 소아 비만 500명 중 29명(5.8%)에서 MC4R 변이가 발견되었고 가계에서 비만과 분리되었다. UK Biobank의 61개 변이 기능 분석에서 신호 손실이 BMI와 연관되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S13",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      },
+      {
+        "name": "POMC 및 PCSK1 결핍 비만",
+        "evidence_level": "상",
+        "basis": {
+          "text": "POMC 결핍은 초기발병 중증 비만, 부신 기능저하, 붉은 머리색을 특징으로 하는 멘델성 질환이며 MC4R 작용제로 체중이 감소한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S3"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "LEPR 결핍 비만",
+        "evidence_level": "상",
+        "basis": {
+          "text": "렙틴 수용체 양대립 변이가 초기발병 과식 비만을 일으키며 setmelanotide로 일부 반응한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S6"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "Bardet-Biedl 증후군 비만",
+        "evidence_level": "중",
+        "basis": {
+          "text": "섬모병증 증후군이며 MC4R 경로 약화가 비만의 한 원인으로 가설화되어 있다. MC4R 자체는 원인 유전자가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "후천성 시상하부 비만(병인은 시상하부 손상)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "유전 변이가 아니라 구조적 손상이 MC4R 경로 상류 뉴런을 손상한다. MC4R은 원인이 아니라 효과기 표적이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V6"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "후천성 시상하부 비만(4세 이상)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "FDA 라벨(효력일 2026-11-18)에 4세 이상 후천성 HO가 적응증이며 SUPPL-9 승인일은 2026-03-19다. EU는 유럽연합 집행위원회 허가 보도 제목만 확인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S20",
+            "S31"
+          ],
+          "note": "EU 승인일과 적응증 상세는 보도 제목 수준이라 미확인."
+        },
+        "variant_ids": [
+          "V6"
+        ]
+      },
+      {
+        "name": "BBS 비만(2세 이상)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "FDA 라벨에 BBS가 2세 이상 적응증으로 있다. 최초 BBS 확대는 SUPPL-1(2022-06-16, 효능 보충)로 해석되며 소아 하향은 SUPPL-7(2024-12-20).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S20",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "POMC, PCSK1, LEPR 결핍 비만(2세 이상)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "최초 승인(ORIG, 2020-11-25). 라벨은 유전검사로 병원성, 병원성 가능성, VUS 변이를 확인한 경우에 적응증을 둔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S20"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "name": "MC4R 경로 기타 결함(이형접합 POMC/LEPR, NCOA1, SH2B1, 기타)",
+        "stage": "임상",
+        "basis": {
+          "text": "3상 EMANATE는 4개 하위연구에서 1차 평가변수 미충족. 2상 DAYBREAK(MC4R 경로 유전자 49명 반응자 집계)은 완료.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "Prader-Willi 증후군 비만",
+        "stage": "임상",
+        "basis": {
+          "text": "setmelanotide 2상(NCT06772597, 18명)과 RM-718 1/2상의 대상 질환에 포함되며 결과는 미공개다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S24"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "MC4R 이형접합 기능상실 비만",
+        "stage": "미확인",
+        "basis": {
+          "text": "직접 MC4R 작용제의 임상 시험은 확인하지 못했다. tirzepatide는 이 집단에서 효과가 유지되었다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S11"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "MC4R를 직접 활성화해 리간드 결손이나 상류 신호 결함을 우회한다. setmelanotide는 MC4R 작용제이며 상류에서 alpha-MSH가 모자란 환자에서 포만 신호를 복원하는 접근이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S5"
+        ]
+      },
+      {
+        "text": "경구 소분자(bivamelagon)와 주 1회 펩타이드(RM-718)가 같은 원리를 편의와 색소침착 감소를 목표로 이어간다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21",
+          "S24",
+          "S27"
+        ],
+        "note": "bivamelagon의 색소침착 감소는 회사 서술이며 직접 비교 자료는 아니다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR는 POMC(0.79), AgRP(0.786), ASIP(0.49), MRAP2(0.493), GNAS(Gs, 0.541)와 MC4R의 직접 결합을 기록한다. GRK2 인산화는 0.2다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ],
+          "note": "SIGNOR 점수는 문서 내 환산 규칙에 따라 구간화(0.7 이상 상, 0.4에서 0.7 중, 0.4 미만 하)"
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 소속 경로: Peptide ligand-binding receptors(R-HSA-375276), G alpha (s) signalling events(R-HSA-418555), Transcriptional and post-translational regulation of MITF-M expression and activity(R-HSA-9856649).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S33",
+            "S34",
+            "S1"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 44건(비만, 과식, 체중 증가, 신체 길이 증가, 고혈당, 유리지방산 증가, 수태력 감소 등).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S30"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "종양 세포주 의존성 자료는 해당 표적에 의미 있는 경우로 확인되지 않았다(조회하지 않음)"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "작용제(펩타이드, 경구 소분자)는 포만과 에너지 소비를 늘려 체중이 감소한다. 안정적인 MC4R 발현이 필요해 MC4R 결손에서는 효과가 제한될 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S9"
+          ]
+        },
+        {
+          "text": "MC4R을 우회하는 GLP-1/GIP 작용제는 MC4R 결핍에서도 체중 감소가 유지된다(tirzepatide 18.3% 대 19.9%).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11"
+          ]
+        },
+        {
+          "text": "Pfizer PF-07258669는 Open Targets에 MC4R 조절제로 등재된 1상 약물이다(작용 방향과 적응증은 이번에 확인하지 못했다).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S35"
+          ],
+          "note": "Open Targets 약물 목록의 PF-07258669 최고 단계 1상"
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "Gs, adenylyl cyclase, cAMP, PKA 축이 핵심이다. SIGNOR는 MC4R의 GNAS 결합과 GNAQ 결합(0.247)을 기록한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ]
+        },
+        {
+          "text": "beta-arrestin 신호와 MAPK 활성은 편향 신호로 BMI와 연관된다. beta-arrestin 모집 최대 효능이 변이의 BMI 연관 분산의 88%를 설명했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        },
+        {
+          "text": "MC1R 경유 멜라닌 합성은 색소침착의 원인이며 Reactome MITF-M 조절 경로에 MC4R이 함께 소속된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S34"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "체중 및 BMI 변화율과 hunger 점수(Daily Hunger Questionnaire 11점 척도)가 임상 효능 평가에 쓰인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S18"
+          ]
+        },
+        {
+          "text": "시상하부 MC4R 점유나 하류 cAMP를 직접 보는 사람 PD 마커는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S29"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "MC4R 경로를 우회하는 GLP-1 경로 약물이 보상 수단이다. 후천성 HO와 유전성 비만에서 GLP-1 계열의 근거는 이번 조회에서 수집하지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11"
+          ],
+          "note": "분석 의견."
+        },
+        {
+          "text": "중단 시 체중이 다시 늘어난다(POMC/LEPR 이중맹검 중단 4주간 평균 5.5 kg, 5.0 kg 증가).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 렙틴이 시상하부 POMC 뉴런을 활성화해 POMC가 alpha-MSH로 가공된다(PCSK1이 전구체를 가공한다).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S5",
+            "S28"
+          ]
+        },
+        {
+          "text": "2단계. alpha-MSH가 MC4R에 결합해 Gs, cAMP로 신호를 보낸다. AgRP는 MC4R에서 이를 억제한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S29"
+          ]
+        },
+        {
+          "text": "3단계. MC4R 신호가 섭식 감소와 에너지 소비 증가로 이어진다. 경로 결함이나 시상하부 손상은 이를 약화시켜 과식과 비만을 만든다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S30"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR(P32245)에서 MC4R 직접 연결을 추렸다. evidence_level은 임시 규칙으로 SIGNOR 점수 0.7 이상 상, 0.4에서 0.7 중, 0.4 미만 하로 환산했다. Reactome은 소속 경로만 확인해 반응 단위 연결은 생성하지 않았다. WikiPathways는 조회하지 못했다.",
+        "edges": [
+          {
+            "source": "POMC",
+            "target": "MC4R",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-268710",
+            "score": 0.79,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "AGRP",
+            "target": "MC4R",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-51104",
+            "score": 0.786,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "ASIP",
+            "target": "MC4R",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-268708",
+            "score": 0.49,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "MRAP2",
+            "target": "MC4R",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-252363",
+            "score": 0.493,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "MC4R",
+            "target": "GNAS",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-282161",
+            "score": 0.541,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "MC4R",
+            "target": "GNAQ",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-257336",
+            "score": 0.247,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "GRK2",
+            "target": "MC4R",
+            "effect": "억제",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-251453",
+            "score": 0.2,
+            "interaction_type": "phosphorylation Ser329"
+          },
+          {
+            "source": "Corticotropin",
+            "target": "MC4R",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-268711",
+            "score": 0.2,
+            "interaction_type": "binding"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상에서는 렙틴, POMC 뉴런, alpha-MSH, MC4R, 포만으로 이어지는 축이 작동하고, 결함 유전형에서는 POMC/PCSK1, LEPR, 섬모(BBS), 시상하부 손상 지점에서 신호가 끊긴다. setmelanotide와 경구 작용제가 MC4R를 직접 켜서 이를 우회하는 지점을 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "MC4R 기능상실은 코호트 500명 중 5.8%에서 발견되었고 공우성 유전과 신호 손실 정도에 비례하는 표현형이 확인되었다. 기능이 증가하는 변이는 UK Biobank에서 낮은 BMI와 낮은 비만, 2형 당뇨병, 관상동맥질환 위험과 연관된다(방향 일치).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10",
+            "S13"
+          ]
+        },
+        {
+          "text": "POMC 결핍은 변이가 사람에서 초기발병 비만을 일으키며 MC4R 작용제 투여로 체중이 감소한다(NEJM 2016 사례).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "MC4R 기능상실은 지질과 심혈관 위험을 낮춰(adiposity 보정 후) 비만과 심혈관 위험이 분리되는 신호가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전자와 질환의 인과(비만 원인)를 뜻한다. 약물 적응증 지지는 별도(POMC, LEPR, BBS는 MC4R 변이가 아니라 상류 결함). 희귀변이 인과와 GoF 방향성 일치로 상으로 제안한다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Mc4r 결손 마우스는 성숙기 비만, 과식, 고인슐린혈증, 고혈당을 보이며 agouti 비만은 MC4R 길항으로 설명된다. Open Targets 마우스 표현형 44건.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S1"
+          ]
+        },
+        {
+          "text": "작용제 약리 효과는 사람 임상에서 확인되었다(전임상 약리 논문은 이번에 수집하지 않았다).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S2"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "독립 2개 모델에서 약리적 작용제 효과 재현을 이번 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S30"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 제거 근거는 있으나 약리적 작용제의 전임상 논문을 수집하지 못해 중으로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "후천성 HO 무작위 3상에서 위약 대비 52주 BMI -18.40%(라벨)로 상이다. 단일군 공개 3상인 POMC/PCSK1, LEPR은 하, 이형접합 EMANATE는 음성이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S18",
+            "S14"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "EMANATE 네 하위연구 모두 BMI 변화율에서 위약과 유의한 차이가 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대표 범위는 가장 낮은 범위(V1, V2 단일군 승인 범위)를 두었다. 가장 앞선 승인 범위인 후천성 HO는 상이다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "후천성 HO(V6)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S18",
+                "S20"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V6"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "BBS(V3)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "14주 무작위 위약 대조 충족 후 공개 연장 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S8"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "POMC/PCSK1, LEPR 결핍(V1, V2)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군 공개 3상 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S4",
+                "S2"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "이형접합 및 기타 경로 변이(V5)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 3상 음성(EMANATE).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S14"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "MC4R 이형접합(V4)",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "직접 작용제 임상 자료 없음.",
+              "kind": "analysis",
+              "certainty": "unverified",
+              "source_ids": [
+                "S11"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V4"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "후천성 HO(V6)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "POMC/PCSK1, LEPR 결핍(V1, V2), 이형접합 및 기타 경로 변이(V5)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스는 비만 표현형을 재현하나 사람 MC4R 변이의 부분 기능상실과 가계 표현형 차이를 반영하지 못한다. 후천성 HO의 마우스 모델 문헌은 이번에 수집하지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30",
+          "S9"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "설치류와 사람 MC4R 표현형은 유사하나 종간 교차반응성(약물별 결합 친화도)은 이번 조회에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "체중, BMI, BMI z 점수, hunger 점수가 임상 PD 및 효능 지표로 쓰인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S18"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "이형접합 변이 환자 대상 3상 EMANATE는 음성이나 유전성 양대립 결핍은 양성이다. 경로 결함의 완전 대 부분 손실이 반응을 가르는 것으로 해석되나 직접 증명은 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S4"
+        ]
+      },
+      {
+        "text": "MC4R 기능상실이 비만을 일으키나 지질 및 심혈관 위험은 낮다(adiposity 보정).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "MC4R 이형접합 환자에서 MC4R 직접 작용제가 효과를 내는지, 부분 기능 변이에서 용량 의존 반응이 있는지.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      },
+      {
+        "text": "경구 소분자가 혈압, 성기능, 색소침착에서 주사 펩타이드와 얼마나 다른지(HO 3상에서 확인 예정).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "text": "EMANATE 결과(이형접합 POMC/LEPR) 이후 승인 범위 확대 가능성과 AstraZeneca CVR의 규제 이정표 정의.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S22"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "펩타이드 작용제 주사(setmelanotide 매일, RM-718 주 1회)",
+        "binding_site": "MC4R 오르토스테릭 부위(세포외 리간드 결합 포켓). 활성 구조 해상",
+        "resistance": "내성 기전은 확인하지 못했다. 수용체가 손상된 변이(V4)와 이형접합 경로 변이는 반응이 약하다",
+        "assessment": {
+          "text": "setmelanotide는 2020-11-25 최초 승인 후 BBS, 2세 이상 소아, 후천성 HO(2026-03-19)로 확대되었다. RM-718은 1/2상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S20",
+            "S24",
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V6"
+        ]
+      },
+      {
+        "modality": "경구 소분자 작용제(bivamelagon)",
+        "binding_site": "MC4R 오르토스테릭 부위 또는 인접 포켓(작용 부위 세부는 미확인)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "후천성 HO 2상(28명, 14주)에서 BMI 변화율이 위약 대비 600 mg -12.59%, 400 mg -11.00%, 200 mg -5.24%(CT.gov 게시 분석)였고 3상 BEACON이 시작 전이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V6"
+        ]
+      },
+      {
+        "modality": "GLP-1/GIP 작용제(MC4R 우회, 비교 모달리티)",
+        "binding_site": "MC4R 아님(GLP-1R, GIPR)",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "SURMOUNT-1 참가자 중 병원성 MC4R 변이 보유자(32명)에서 tirzepatide 72주 체중 감소 18.3%로 비보유자 19.9%와 유사했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "MC4R은 중추신경계, 특히 시상하부 등 뇌 영역이 주 발현 부위로 알려져 있으나 이번 조회에서 HPA, GTEx 발현량은 수집하지 않았다. 말초 효과(피부 색소는 MC1R, 혈압은 자율신경 경로)는 약물의 선택성 문제로 다룬다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2",
+            "S1"
+          ],
+          "note": "조직별 발현량은 미확인."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "성적 각성 장애: 자발적 음경 발기와 여성 성적 이상 반응이 경고에 올라 있다(HO 7% 대 위약 4%, 2세에서 6세 미만 8%). 발기 4시간 이상 지속 시 응급 진료 안내.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "우울과 자살 사고: 중추 약물 경고. HO 환자는 급성 부신기능부전(5%)과 나트륨 불균형(저나트륨 6%, 고나트륨 5%)을 모니터링한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "부신 및 나트륨 문제는 HO 병태 영향과 분리되지 않았다."
+        },
+        {
+          "text": "혈압과 심박: setmelanotide 라벨에는 경고가 없고 HO 3상 이상반응에서 고혈압 1/94명이다. 비선택 MC 작용제 bremelanotide는 투여마다 일과성 혈압 상승과 심박 감소가 라벨에 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S25",
+            "S18"
+          ],
+          "note": "setmelanotide의 혈압 영향은 라벨에서 numeric 개선 서술(HO, BBS)에 그쳐 약물 자체의 혈압 영향은 미확인으로 본다."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "MC1R 활성에 따른 색소침착 계열 효과: setmelanotide는 피부 전신 또는 국소 색소 증가, 모반 어두워짐과 새 모반이 흔하며 중단하면 가역적이다. bremelanotide도 국소 색소침착(1%)을 경고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S25",
+            "S18"
+          ]
+        },
+        {
+          "text": "구역: HO 3상 setmelanotide 49/94명 대 위약 17/48명, bivamelagon 2상에서도 구역이 흔하다(600 mg 4/8명, 400 mg 5/7명, 위약 2/7명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S21"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "정량 치료역은 라벨에서 확인하지 못했다. HO 3상 약물 중단 10.6% 대 12.5%(위약)로 관리 가능한 수준으로 보인다."
+      },
+      "toxicity_items": [
+        {
+          "event": "피부 색소침착(전신 또는 국소)",
+          "rate": "HO 52/94명(55%) 대 위약 11/48명(23%). BBS 14주 67% 대 0%. BBS 연구 전체 61%",
+          "drug": "setmelanotide",
+          "attribution": "off_target",
+          "basis": {
+            "text": "라벨은 MC1R 활성으로 멜라닌이 축적되어 자외선과 무관하게 색소가 증가한다고 기술한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S18",
+              "S8"
+            ]
+          },
+          "variant_ids": [
+            "V3",
+            "V6"
+          ]
+        },
+        {
+          "event": "멜라닌세포 모반 신생 또는 기존 모반 어두워짐",
+          "rate": "HO 15/94명 대 위약 3/48명",
+          "drug": "setmelanotide",
+          "attribution": "off_target",
+          "basis": {
+            "text": "라벨 경고(5.4): 투여 전과 정기 전신 피부 검진을 요구한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V6"
+          ]
+        },
+        {
+          "event": "성적 각성 장애(자발적 음경 발기, 여성 성적 이상 반응)",
+          "rate": "HO 7%(위약 4%). 2세에서 6세 미만 8%",
+          "drug": "setmelanotide",
+          "attribution": "on_target",
+          "basis": {
+            "text": "MC4R 경로가 성기능에 관여한다는 점은 bremelanotide의 HSDD 적응증과 일치한다. 라벨은 기전을 명시하지 않는다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S2",
+              "S25"
+            ],
+            "note": "분석 의견. 귀속은 자체 해석."
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V6"
+          ]
+        },
+        {
+          "event": "혈압 상승, 심박 감소(일과성)",
+          "rate": "bremelanotide 최대 수축기 약 6 mmHg, 이완기 약 3 mmHg, 심박 약 5회/분. setmelanotide는 HO 3상 고혈압 1/94명",
+          "drug": "bremelanotide(비교 참고), setmelanotide",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "bremelanotide 라벨은 투여마다 혈압이 상승하고 12시간 안에 회복한다고 기술한다. setmelanotide 라벨은 혈압 경고가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S2",
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V6"
+          ]
+        },
+        {
+          "event": "우울, 자살 사고",
+          "rate": "라벨 경고 5.2. 2세에서 6세 미만 구간 우울감 8%",
+          "drug": "setmelanotide",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "중추 작용 약물 경고. 기전상 귀속은 라벨에서 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V6"
+          ]
+        },
+        {
+          "event": "급성 부신기능부전(이차성 부신기능저하 HO 환자)",
+          "rate": "5%(위약 0%)",
+          "drug": "setmelanotide",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "HO 3상 중대 이상반응. HO 환자의 시상하부 손상 병태와 분리되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V6"
+          ]
+        },
+        {
+          "event": "구역과 설사(경구 소분자)",
+          "rate": "bivamelagon 2상 구역 600 mg 4/8명, 400 mg 5/7명, 200 mg 6/6명(위약 2/7명)",
+          "drug": "bivamelagon",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "CT.gov 결과 게시 이상반응. 28명 규모라 비교 한계.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          "variant_ids": [
+            "V6"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "중증 소아 비만 프로밴드 중 MC4R 변이 보유 비율",
+          "value": "5.8",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ],
+          "unit": "%",
+          "numerator": "29",
+          "denominator": "500",
+          "variant_ids": [
+            "V4"
+          ],
+          "effect_measure": "proportion",
+          "population": "중증 소아 비만 500명"
+        },
+        {
+          "name": "SURMOUNT-1 참가자 중 병원성 MC4R 변이 보유 비율",
+          "value": "1.4",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "%",
+          "numerator": "32",
+          "denominator": "2291",
+          "variant_ids": [
+            "V4"
+          ],
+          "effect_measure": "proportion",
+          "population": "tirzepatide 3상 참가자 중 유전자 자료 보유자"
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "setmelanotide(POMC, PCSK1, LEPR 결핍)",
+          "criterion": "POMC, PCSK1, LEPR 유전자의 병원성, 병원성 가능성, VUS 변이. 양성 이상 변이는 제외",
+          "assay": "유전검사(라벨 요건). 양성 기준 이외 이중이형은 임상시험에서 제외",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S6"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "program": "setmelanotide(BBS)",
+          "criterion": "BBS 임상 진단, 2세 이상",
+          "assay": "임상 진단(라벨에 유전검사 요건 없음)",
+          "source_ids": [
+            "S2",
+            "S7"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "setmelanotide(후천성 HO)",
+          "criterion": "후천성 HO, 4세 이상. 성인 BMI 30 이상, 소아는 95백분위 이상",
+          "assay": "임상 진단(시상하부 손상 병력)",
+          "source_ids": [
+            "S2",
+            "S18"
+          ],
+          "variant_ids": [
+            "V6"
+          ]
+        },
+        {
+          "program": "setmelanotide EMANATE(승인 밖)",
+          "criterion": "POMC/PCSK1 이형접합, LEPR 이형접합, NCOA1 변이, SH2B1 변이 또는 16p11.2 결실. 6에서 65세",
+          "assay": "사전 확인 유전 변이(검사 방법 미확인)",
+          "source_ids": [
+            "S14"
+          ],
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "program": "bivamelagon(후천성 HO)",
+          "criterion": "후천성 HO(2상 12세 이상 28명). 3상은 BMI 변화율",
+          "assay": "임상 진단",
+          "source_ids": [
+            "S21",
+            "S23"
+          ],
+          "variant_ids": [
+            "V6"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "POMC, PCSK1, LEPR 적응증은 유전검사 확인이 라벨 요건이며 승인된 동반진단 기기 여부는 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "동반진단 승인 여부는 미확인."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수(승인 범위)",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "신뢰할 만한 유병률 자료를 수집하지 못해 추정하지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V6"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "programs": [
+        {
+          "drug": "setmelanotide (IMCIVREE)",
+          "company": "Rhythm Pharmaceuticals",
+          "modality": "펩타이드 작용제(주사, 매일)",
+          "highest_phase": "승인",
+          "indication": "POMC/PCSK1/LEPR 결핍, BBS, 후천성 HO",
+          "status": "FDA 최초 승인 2020-11-25, BBS 2022-06-16, 2세 이상 확대 2024-12-20, 후천성 HO 2026-03-19. 라벨 효력 2026-11-18",
+          "source_ids": [
+            "S2",
+            "S20",
+            "S31"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V6"
+          ],
+          "line": "1차(해당 질환 최초 승인)",
+          "key_trials": [
+            "NCT02896192",
+            "NCT03287960",
+            "NCT03746522",
+            "NCT05774756"
+          ],
+          "note": "EU는 후천성 HO에 대한 집행위원회 허가를 보도 제목으로만 확인했다(승인일 미확인).",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "setmelanotide (EMANATE, 승인 밖)",
+          "company": "Rhythm Pharmaceuticals",
+          "modality": "펩타이드 작용제(주사)",
+          "highest_phase": "3상",
+          "indication": "이형접합 POMC/PCSK1, 이형접합 LEPR, NCOA1, SH2B1",
+          "status": "3상 결과 게시: 4개 하위연구 모두 1차 평가변수 미충족. CT.gov 완료",
+          "source_ids": [
+            "S14",
+            "S16"
+          ],
+          "variant_ids": [
+            "V5"
+          ],
+          "key_trials": [
+            "NCT05093634"
+          ],
+          "note": "승인 밖 확대 시도가 실패한 프로그램이며 약물은 위 승인 항목과 같아 집계에서 별도로 세지 않았다."
+        },
+        {
+          "drug": "setmelanotide (Prader-Willi)",
+          "company": "Rhythm Pharmaceuticals",
+          "modality": "펩타이드 작용제(주사)",
+          "highest_phase": "2상",
+          "indication": "Prader-Willi 증후군 비만",
+          "status": "2상 18명, 주 평가 완료 2026-11-03(실제), 결과 미공개",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V5"
+          ],
+          "key_trials": [
+            "NCT06772597"
+          ]
+        },
+        {
+          "drug": "bivamelagon (LB54640)",
+          "company": "Rhythm Pharmaceuticals(LG Chem 도입)",
+          "modality": "경구 소분자 작용제(일 1회)",
+          "highest_phase": "3상",
+          "indication": "후천성 HO",
+          "status": "2상 완료(28명, 14주). 3상 BEACON NOT_YET_RECRUITING(시작 예정 2027-01-25, 150명). 2상 연장 진행",
+          "source_ids": [
+            "S21",
+            "S23",
+            "S36",
+            "S27"
+          ],
+          "variant_ids": [
+            "V6"
+          ],
+          "key_trials": [
+            "NCT06046443",
+            "NCT07989774",
+            "NCT07156578"
+          ],
+          "note": "3상은 시작 전이라 진행 중 3상으로 세지 않았다. LG Chem 유전성 비만 2상(NCT06041841)은 상태 UNKNOWN."
+        },
+        {
+          "drug": "RM-718",
+          "company": "Rhythm Pharmaceuticals",
+          "modality": "펩타이드 작용제(주 1회)",
+          "highest_phase": "2상",
+          "indication": "후천성 HO, Prader-Willi 증후군, MC4R 경로 결함",
+          "status": "1/2상 111명 등록(실제), 주 평가 완료 예정 2027-05-07. 회사 예비 결과(보도 제목): 16주 BMI -11.6%(n=7)",
+          "source_ids": [
+            "S24",
+            "S37"
+          ],
+          "variant_ids": [
+            "V5",
+            "V6"
+          ],
+          "key_trials": [
+            "NCT06239116"
+          ],
+          "note": "highest_phase에 1/2상이 없어 가까운 2상으로 적었다."
+        },
+        {
+          "drug": "bremelanotide (VYLEESI) + tirzepatide",
+          "company": "Palatin Technologies",
+          "modality": "비선택 멜라노코르틴 작용제(주사)",
+          "highest_phase": "2상",
+          "indication": "비만(tirzepatide 병용)",
+          "status": "2상 ACTIVE_NOT_RECRUITING. bremelanotide 단독은 폐경 전 여성 HSDD로 미국 승인(2019-06-21)",
+          "source_ids": [
+            "S26",
+            "S25",
+            "S38"
+          ],
+          "key_trials": [
+            "NCT06565611"
+          ],
+          "note": "MC4R 단독 선택 작용제가 아니다(MC1R, MC4R, MC3R, MC5R). 비만 적응증은 임상 단계라 2상으로 적었다.",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "PF-07258669",
+          "company": "Pfizer",
+          "modality": "MC4R 조절제(작용 방향 미확인)",
+          "highest_phase": "1상",
+          "indication": "미확인",
+          "status": "1상 단회 용량 상승 시험 완료(건강인)",
+          "source_ids": [
+            "S35",
+            "S1"
+          ],
+          "key_trials": [
+            "NCT04628793"
+          ]
+        }
+      ],
+      "note": "집계 기준일 2026-12-24. CT.gov 검색어: setmelanotide, bivamelagon, LB54640, RM-718, \"melanocortin 4 receptor\", \"MC4R agonist\", PL9643. Open Targets 26.12 약물 및 임상 후보 7건(setmelanotide, bremelanotide, PL-8177, PF-00446687, PF-07258669)과 대조. 약물 단위로 세어 MC4R 직접 작용제는 승인 1(setmelanotide), 3상 1(bivamelagon, 시작 전), 2상 2(RM-718, bremelanotide 병용). 연구자 주도 임상(NCT07674290, NCT07496463 등)은 제외. 3상 이후 개발 회사는 Rhythm 하나다."
+    },
+    "lead_assets": [
+      {
+        "drug": "setmelanotide(후천성 HO, TRANSCEND)",
+        "trial_id": "NCT05774756",
+        "metrics": [
+          {
+            "name": "52주 BMI 변화율(위약 대비 차이, 라벨)",
+            "value": "-18.40",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "%",
+            "arm": "setmelanotide",
+            "population": "후천성 HO 4세 이상(n=142)",
+            "trial_id": "NCT05774756",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "note": "1차 평가변수. 라벨 분석(다중 대체 방법)"
+          },
+          {
+            "name": "52주 BMI 변화율(CT.gov 게시, 군별 최소제곱 평균 차이)",
+            "value": "-19.83",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "%",
+            "ci": "95% CI -24.55 ~ -15.10",
+            "arm": "setmelanotide -16.51% 대 위약 +3.32%",
+            "population": "CT.gov 등록 143명(라벨 분석 142명)",
+            "trial_id": "NCT05774756",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "note": "p<0.0001"
+          },
+          {
+            "name": "52주 BMI 10% 이상 감소 비율",
+            "value": "61",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "%",
+            "arm": "setmelanotide",
+            "population": "후천성 HO",
+            "trial_id": "NCT05774756",
+            "effect_measure": "proportion",
+            "comparator": "위약 5%"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "피부 색소침착 52/94명 대 11/48명, 구역 49/94명 대 17/48명, 모반 15/94명 대 3/48명(CT.gov 게시). 급성 부신기능부전 5%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "setmelanotide(BBS)",
+        "trial_id": "NCT03746522",
+        "metrics": [
+          {
+            "name": "14주 BMI 변화율(위약 대비 차이)",
+            "value": "-4.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "%",
+            "ci": "95% CI -6.5 ~ -2.5",
+            "arm": "setmelanotide(n=22) 대 위약(n=22)",
+            "population": "BBS 6세 이상",
+            "trial_id": "NCT03746522",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "52주 10% 이상 체중 감소 비율(12세 이상 BBS, 1차)",
+            "value": "32.3",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "unit": "%",
+            "ci": "95% CI 16.7-51.4",
+            "arm": "setmelanotide",
+            "population": "12세 이상 BBS",
+            "trial_id": "NCT03746522",
+            "effect_measure": "proportion",
+            "note": "p=0.0006(귀무 5%)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "피부 색소침착 61%, 주사 부위 홍반 48%, 중대 이상반응 2명 4건(실명, 아나필락시스, 자살 사고, 약물 관련 아님으로 보고).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "setmelanotide(POMC/PCSK1, LEPR)",
+        "trial_id": "NCT02896192",
+        "metrics": [
+          {
+            "name": "1년 10% 이상 체중 감소 비율(POMC 또는 PCSK1)",
+            "value": "80",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S4"
+            ],
+            "unit": "%",
+            "ci": "95% CI 44.4-97.5",
+            "arm": "setmelanotide",
+            "population": "POMC 또는 PCSK1 결핍(n=10)",
+            "trial_id": "NCT02896192",
+            "effect_measure": "proportion",
+            "numerator": "8",
+            "denominator": "10"
+          },
+          {
+            "name": "1년 10% 이상 체중 감소 비율(LEPR)",
+            "value": "46",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S4"
+            ],
+            "unit": "%",
+            "ci": "95% CI 16.8-76.6",
+            "arm": "setmelanotide",
+            "population": "LEPR 결핍(n=11)",
+            "trial_id": "NCT03287960",
+            "effect_measure": "proportion",
+            "numerator": "5",
+            "denominator": "11",
+            "note": "논문은 45%로 표기(5/11 반올림 차이)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이중맹검 중단에서 4주간 평균 5.5 kg(POMC), 5.0 kg(LEPR) 체중 증가 후 재투여로 감소.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "bivamelagon(2상)",
+        "trial_id": "NCT06046443",
+        "metrics": [
+          {
+            "name": "14주 BMI 변화율(위약 대비, 600 mg)",
+            "value": "-12.59",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "unit": "%",
+            "ci": "95% CI -16.32 ~ -8.87",
+            "arm": "600 mg 일 1회 경구(n=8)",
+            "population": "후천성 HO 12세 이상",
+            "trial_id": "NCT06046443",
+            "effect_measure": "other",
+            "comparator": "위약 +2.52%",
+            "note": "군별 -9.98%. 회사 보도(600 mg -9.3%)와 값이 다르며 CT.gov 게시값을 사용"
+          },
+          {
+            "name": "14주 BMI 변화율(위약 대비, 400 mg)",
+            "value": "-11.00",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "unit": "%",
+            "ci": "95% CI -14.80 ~ -7.21",
+            "arm": "400 mg(n=7)",
+            "population": "후천성 HO",
+            "trial_id": "NCT06046443",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "14주 BMI 변화율(위약 대비, 200 mg)",
+            "value": "-5.24",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "unit": "%",
+            "ci": "95% CI -9.02 ~ -1.46",
+            "arm": "200 mg(n=6)",
+            "population": "후천성 HO",
+            "trial_id": "NCT06046443",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "note": "p=0.0227"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "구역(200 mg 6/6명, 400 mg 5/7명, 600 mg 4/8명, 위약 2/7명)과 설사가 흔했고 색소침착 사례는 경미했다. 혈압과 심박은 게시 이상반응에서 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S27"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "지지 치료와 생활습관, 약물 없음(setmelanotide 승인 전 유전성 비만과 HO)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "표준요법 성적",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "source_ids": [
+              "S2"
+            ],
+            "note": "이번 조회에서 표준요법 임상 자료를 수집하지 못했다"
+          }
+        ],
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "regimen": "GLP-1/GIP 작용제(tirzepatide) - MC4R 결핍 환자 사후 분석",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "72주 체중 감소(MC4R 변이 보유자)",
+            "value": "18.3",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "unit": "%",
+            "arm": "tirzepatide",
+            "population": "SURMOUNT-1 중 병원성 MC4R 변이 32명",
+            "effect_measure": "other",
+            "comparator": "비보유자 19.9%",
+            "note": "사후 분석이며 setmelanotide 시험과 직접 비교 아님"
+          }
+        ],
+        "source_ids": [
+          "S11"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "setmelanotide EMANATE(이형접합 POMC/PCSK1, 이형접합 LEPR, NCOA1, SH2B1)",
+        "stage_stopped": "3상",
+        "reason": {
+          "text": "4개 하위연구 모두 BMI 변화율 1차 평가변수에서 위약과 유의한 차이가 없었다(p 0.147, 0.935, 0.125, 0.433). 차이 -4.29, -3.57, -4.05, -1.73 포인트(군별 평균 차이).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S16"
+          ]
+        },
+        "source_ids": [
+          "S14",
+          "S16"
+        ]
+      },
+      {
+        "program": "PF-00446687(Pfizer, Open Targets 최고 2상)",
+        "stage_stopped": "미확인",
+        "reason": {
+          "text": "Open Targets에 2상 최고 단계로 올라 있으나 중단 사유와 시점은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "승인 영역(유전성 비만, 후천성 HO)은 승인 약물과 경구, 주 1회 후속이 모두 한 회사에 있어 같은 적응증 신규 진입 여지는 작다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S23",
+          "S24",
+          "S22"
+        ]
+      },
+      {
+        "text": "비어 있는 영역은 MC4R 이형접합(V4), 이형접합 POMC/LEPR과 기타 경로 변이(V5, EMANATE 음성), Prader-Willi(2상 결과 대기)다. 이 영역은 근거 약물이 없어 위험이 크다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S11",
+          "S17"
+        ]
+      },
+      {
+        "text": "MC4R 경로 우회 모달리티(GLP-1/GIP)가 MC4R 결핍에서도 효과가 유지되어 MC4R 직접 작용제의 차별화는 안전성(색소침착, 성기능, 혈압)과 투여 편의에 집중된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S2"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "AstraZeneca의 Rhythm 인수 종결",
+        "why_it_matters": "종결되면 MC4R 직접 작용제 프로그램 전체(주사, 경구, 주 1회)가 대형 제약사 소유가 되어 후발의 파트너 및 인수 후보 구도가 바뀐다. CVR은 첫 규제 이정표 달성 시 지급된다(정의 미확인).",
+        "expected_date": "2027 상반기(회사 예상)",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "event": "bivamelagon 3상 BEACON 시작과 결과",
+        "why_it_matters": "경구제가 후천성 HO에서 주사제와 같은 수준의 BMI 감소와 더 나은 색소침착, 성기능, 혈압 프로파일을 보이는지가 후발 경구 프로그램의 기준선이 된다.",
+        "expected_date": "시작 예정 2027-01-25, 주 평가 완료 2029-02(CT.gov 추정)",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "event": "EMANATE 이후 승인 밖 변이 전략과 PWS 2상 결과",
+        "why_it_matters": "이형접합 경로 변이와 PWS에서 효과 근거가 나오면 대상 환자군이 넓어지고, 음성이면 MC4R 작용제의 시장이 양대립 결핍, BBS, HO로 한정된다.",
+        "expected_date": "미확인(PWS 2상 주 평가 완료 2026-11-03)",
+        "source_ids": [
+          "S14",
+          "S17"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Rhythm Pharmaceuticals(AstraZeneca 인수 대상)",
+        "country": "미국",
+        "stage": "setmelanotide 승인, bivamelagon 3상 시작 전, RM-718 1/2상. Nasdaq 상장사로 인수 발표(종결 전)",
+        "funding": {
+          "text": "2026-12-15 AstraZeneca가 주당 128.00달러 현금(지분가치 약 101억 달러)과 CVR 주당 최대 14.00달러(최대 약 11억 달러)로 인수하기로 발표했다. 아래 deals 참조.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S22"
+        ],
+        "listing": "상장"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-15",
+        "licensor": "Rhythm Pharmaceuticals 주주(인수 대상)",
+        "licensee": "AstraZeneca",
+        "asset": "Rhythm 회사 전체(setmelanotide, bivamelagon, RM-718 포함)",
+        "upfront": "주당 128.00달러 현금, 선급 지분가치 약 101억 달러",
+        "milestones": "CVR 주당 최대 14.00달러 현금(첫 규제 이정표 달성 시), CVR 최대 약 11억 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S39"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "약 112억 달러(선급 101억 + CVR 11억의 합산, 자체 계산)",
+        "date_precision": "day",
+        "note": "종결 전이다(회사 예상 2027 상반기, Rhythm 주주 승인과 HSR 등 규제 승인 조건). 회사 전체 인수이며 MC4R 타깃 단독의 가치가 아니다. 딜북의 총액 112억 달러는 선급 101억과 CVR 11억의 합산이며 원문은 이를 각각 제시한다. 원문(SEC 8-K 첨부 EX-99.1)은 WebFetch 저장본으로 열람해 주당 가격, CVR, 지분가치를 확인했다. CVR 지급 규제 이정표의 정의는 확인하지 못했다."
+      },
+      {
+        "date": "2024-01",
+        "licensor": "LG Chem",
+        "licensee": "Rhythm Pharmaceuticals",
+        "asset": "LB54640(bivamelagon) 글로벌 권리",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S40"
+        ],
+        "deal_type": "license",
+        "value_total": "약 3.05억 달러(2차 보도 제목, 원문 미열람)",
+        "date_precision": "month",
+        "note": "Rhythm 보도자료의 제목은 WebSearch 결과로 확인했으나 본문과 선급금은 열람하지 못했다(WebFetch 한도 소진). 금액은 한국 언론 보도 제목 수준이며 일정과 금액은 원문 재확인이 필요하다. 후보 파일의 거래 창(2025-01 이후) 밖이나 MC4R 직접 라이선스라 수록했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore와 Firecrawl 사용 한도 소진으로 조회하지 않았다. Orange Book과 Purple Book, Google Patents는 시도하지 않았다. 특허는 미조회로 비워 둔다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "bivamelagon 3상이 주사제 수준의 BMI 감소를 보이지 못하거나 경구제에서 혈압 상승, 성기능, 위장관 이상반응이 문제가 되면 경구 후속 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S23"
+        ]
+      },
+      {
+        "text": "AstraZeneca 인수가 종결되지 않거나 CVR 규제 이정표가 달성되지 않으면 MC4R 프로그램의 상업적 가치 평가가 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "text": "MC4R을 우회하는 GLP-1/GIP 계열이 유전성 비만과 후천성 HO에서도 유사한 효과를 입증하면 MC4R 작용제의 필요성이 줄어든다(MC4R 결핍에서 tirzepatide가 유지됨).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "bivamelagon BEACON 3상 시작(예정)",
+        "expected_date": "2027-01-25",
+        "certainty": "estimate",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "event": "AstraZeneca-Rhythm 인수 종결(회사 예상)",
+        "expected_date": "2027 상반기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "event": "RM-718 1/2상 주 평가 완료(예정)",
+        "expected_date": "2027-05-07",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "event": "setmelanotide PWS 2상 결과 공개",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "승인 범위(POMC/PCSK1/LEPR, BBS, 후천성 HO)와 승인 밖 변이(이형접합, MC4R 결핍)의 근거 수준을 구분해 가치를 평가했는가. EMANATE 4개 하위연구 음성을 반영했는가.",
+      "단일군 21명(POMC, LEPR)과 38명 무작위(BBS)의 근거 기반이 얼마나 작은지, 후천성 HO(142명 무작위 3상)만 대규모인지 확인했는가.",
+      "경구 bivamelagon의 혈압, 심박, 성기능, 색소침착 자료가 공개된 2상(28명)에서 부족함을 인지하고 3상에서 확인할 계획인지.",
+      "Rhythm 인수가(선급 약 101억 달러 + CVR 약 11억 달러, 합산 약 112억 달러)를 회사 전체 가치로만 보고 MC4R 타깃 단독 가치로 환산하지 않았는가. 종결 전임을 반영했는가.",
+      "GLP-1/GIP 약물이 MC4R 결핍에서도 효과가 유지되는 사실(tirzepatide)을 MC4R 작용제의 대체 위험으로 반영했는가.",
+      "CVR 지급 규제 이정표의 정의와 일정은 원문 확인이 필요하다.",
+      "미국 외 승인(EU 후천성 HO 허가 등)과 가격, 상환 조건이 반영되었는가(본 문서는 미국 FDA 중심)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "MC4R은 임상적으로 검증된 표적인가.",
+        "answer_logic": {
+          "text": "후천성 HO 무작위 3상에서 52주 BMI 변화율 위약 대비 -18.40%(라벨)로 1차 평가변수를 충족해 2026-03-19 FDA 승인을 받았다. 유전성 비만(POMC/PCSK1/LEPR)은 단일군 21명, BBS는 38명 무작위 3상이다. 승인 밖 이형접합 변이 3상(EMANATE)은 음성이다. 시험 간 수치는 직접 비교가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S18",
+            "S20",
+            "S14"
+          ]
+        },
+        "source_ids": [
+          "S2",
+          "S18",
+          "S14"
+        ]
+      },
+      {
+        "question": "AstraZeneca의 Rhythm 인수 112억 달러는 MC4R 가치인가.",
+        "answer_logic": {
+          "text": "아니다. 선급 지분가치 약 101억 달러(주당 128.00달러)와 CVR 최대 약 11억 달러(주당 14.00달러)의 합산이며 회사 전체 인수다. 종결 전이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "question": "피부 색소침착, 성기능, 혈압은 어떻게 다뤄지는가.",
+        "answer_logic": {
+          "text": "색소침착은 MC1R 활성에 의한 가역적 효과로 HO에서 52/94명에 나타난다. 성적 각성 장애(자발적 발기)는 경고에 올라 있다. 혈압은 setmelanotide 라벨에 경고가 없으나 비선택 MC 작용제 bremelanotide는 일과성 혈압 상승 경고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S18",
+            "S25"
+          ]
+        },
+        "source_ids": [
+          "S2",
+          "S25"
+        ]
+      },
+      {
+        "question": "후발이 들어갈 여지는 어디인가.",
+        "answer_logic": {
+          "text": "유전성 비만과 후천성 HO는 승인 약물과 경구, 주 1회 후속이 이미 있다. 근거가 약한 영역은 MC4R 이형접합과 승인 밖 경로 변이이며 EMANATE가 음성이다. 안전성(색소침착, 성기능, 혈압)과 투여 편의가 차별화 축이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S11",
+            "S23"
+          ]
+        },
+        "source_ids": [
+          "S14",
+          "S11",
+          "S23"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome R-HSA-418555 G alpha (s) signalling events",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "MC4R의 Gs 신호 경로 소속.",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "name": "SIGNOR MC4R(P32245) 연결",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "POMC, AgRP, ASIP, MRAP2, Gs 등 33행.",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "name": "MC4R 활성 구조(PDB 7AUE, 7F53 등)",
+        "type": "구조 자료",
+        "vendor_or_source": "PDB(Open Targets 목록)",
+        "note": "리간드 결합 구조가 해상되어 있다.",
+        "source_ids": [
+          "S29",
+          "S1"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "36356613",
+        "title": "setmelanotide BBS와 Alstrom 증후군 무작위 3상",
+        "why": "BBS 승인 근거. 14주 위약 대조",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "42418774",
+        "title": "Setmelanotide for the Treatment of Acquired Hypothalamic Obesity (NEJM 2026)",
+        "why": "후천성 HO 무작위 3상 결과 논문",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "33137293",
+        "title": "setmelanotide POMC/LEPR 결핍 단일군 3상",
+        "why": "유전성 비만 승인 근거",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "12646665",
+        "title": "Clinical spectrum of obesity and mutations in the melanocortin 4 receptor gene (NEJM 2003)",
+        "why": "MC4R 결핍의 임상 스펙트럼과 5.8% 유병률",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "31002796",
+        "title": "Human Gain-of-Function MC4R Variants Show Signaling Bias and Protect against Obesity (Cell 2019)",
+        "why": "GoF 변이의 방향성 일치와 beta-arrestin 편향",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "9019399",
+        "title": "Targeted disruption of the melanocortin-4 receptor results in obesity in mice (Cell 1997)",
+        "why": "전임상 유전적 제거 근거",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "pmid": "40858971",
+        "title": "Tirzepatide leads to weight reduction in people with obesity due to MC4R deficiency (Nat Med 2025)",
+        "why": "MC4R 우회 모달리티의 효과 유지",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "39549719",
+        "title": "Setmelanotide in patients aged 2-5 years (VENTURE)",
+        "why": "소아 확대 근거",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "pmid": "27468060",
+        "title": "Proopiomelanocortin Deficiency Treated with a Melanocortin-4 Receptor Agonist (NEJM 2016)",
+        "why": "POMC 결핍 PoC",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "POMC 또는 PCSK1 양대립 결핍 (유전성 비만)",
+      "category": "변이",
+      "description": {
+        "text": "POMC(또는 PCSK1) 양대립 변이로 MC4R 리간드(alpha-MSH)가 부족한 초기발병 중증 비만. FDA 라벨은 유전검사에서 병원성, 병원성 가능성, 의미불명(VUS) 변이로 판정된 경우에 적응증을 둔다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "POMC 또는 PCSK1 결핍 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "이번 조회에서 공식 유병률 자료를 확인하지 못했다",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker": "POMC 또는 PCSK1 유전자의 병원성, 병원성 가능성, VUS 변이(유전검사 확인). 이중이형 변이는 NCT02896192 등록에서 제외",
+      "modalities": [
+        "펩타이드 작용제(주사)"
+      ],
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "note": "승인 근거는 단일군 공개 3상(NCT02896192) 10명이다."
+    },
+    {
+      "id": "V2",
+      "name": "LEPR 양대립 결핍 (유전성 비만)",
+      "category": "변이",
+      "description": {
+        "text": "렙틴 수용체 양대립 변이로 렙틴 신호가 끊겨 MC4R 경로 상류가 약해진 초기발병 비만. POMC 결핍보다 반응이 작다(1년 시점 10% 이상 체중 감소 46% 대 80%).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S6",
+          "S4"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "LEPR 결핍 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "이번 조회에서 공식 유병률 자료를 확인하지 못했다",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker": "LEPR 유전자의 병원성, 병원성 가능성, VUS 변이(유전검사 확인)",
+      "modalities": [
+        "펩타이드 작용제(주사)"
+      ],
+      "source_ids": [
+        "S2",
+        "S6",
+        "S4"
+      ],
+      "note": "승인 근거는 단일군 공개 3상(NCT03287960) 11명이다."
+    },
+    {
+      "id": "V3",
+      "name": "Bardet-Biedl 증후군(BBS)",
+      "category": "기타",
+      "description": {
+        "text": "섬모병증으로 MC4R 경로 신호가 약해져 과식과 조기 비만이 생기는 증후군. 무작위 위약 대조 3상(14주) 후 공개 연장이 승인 근거다. Alstrom 증후군은 결과가 결론에 이르지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S7",
+          "S8"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "BBS 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "이번 조회에서 공식 유병률 자료를 확인하지 못했다",
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "biomarker": "BBS 임상 진단(FDA 라벨은 임상 진단 기반 적응증, 2세 이상). 유전검사 요건은 라벨에 없다",
+      "modalities": [
+        "펩타이드 작용제(주사)"
+      ],
+      "source_ids": [
+        "S2",
+        "S7",
+        "S8"
+      ],
+      "note": "category는 유전자 단위 변이가 아니라 증후군이라 기타로 두었다."
+    },
+    {
+      "id": "V4",
+      "name": "MC4R 이형접합 기능상실 (MC4R 결핍 비만)",
+      "category": "변이",
+      "description": {
+        "text": "MC4R 자체의 기능상실 변이. 이형접합이 대부분이고 공우성 유전이며 완전 기능상실일수록 표현형이 심하다. 중증 소아 비만 500명 중 29명(5.8%)에서 변이가 확인되었다. setmelanotide의 표적이 손상된 상태라 FDA 적응증에 포함되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S10",
+          "S2"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "중증 소아 비만 프로밴드 중 MC4R 변이 보유 비율",
+          "value": "5.8",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ],
+          "unit": "%",
+          "numerator": "29",
+          "denominator": "500",
+          "population": "중증 소아 비만 500명(이형접합 23, 동형접합 6)",
+          "variant_ids": [
+            "V4"
+          ],
+          "effect_measure": "proportion",
+          "note": "1990년대 후반에서 2000년대 초 영국 코호트이며 선택 편향 가능성이 있다"
+        },
+        {
+          "name": "SURMOUNT-1 참가자 중 병원성 MC4R 변이 보유 비율",
+          "value": "1.4",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "%",
+          "numerator": "32",
+          "denominator": "2291",
+          "population": "tirzepatide 3상 참가자 중 유전자 자료가 있는 사람",
+          "variant_ids": [
+            "V4"
+          ],
+          "effect_measure": "proportion"
+        }
+      ],
+      "biomarker": "MC4R 병원성 변이(기능 검증된 변이는 신호 손실 정도가 표현형과 상관). 승인 약물의 선택 기준 아님",
+      "modalities": [
+        "GLP-1/GIP 작용제(승인 비만 약물, 효과 유지)",
+        "펩타이드 작용제(MC4R 직접 작용은 표적 결손으로 효과 제한 가능성)"
+      ],
+      "source_ids": [
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "note": "MC4R 직접 작용제의 MC4R 이형접합 환자 임상 자료는 이번 조회에서 확인하지 못했다(미확인). tirzepatide는 이 집단에서 체중 18.3% 감소로 비보유자 19.9%와 유사했다."
+    },
+    {
+      "id": "V5",
+      "name": "그 밖의 MC4R 경로 결함 (이형접합 POMC/PCSK1/LEPR, NCOA1, SH2B1, 기타 경로 유전자, PWS)",
+      "category": "기타",
+      "description": {
+        "text": "MC4R 경로 상하류 유전자의 이형접합 변이나 기타 경로 유전자 변이로 승인 범위 밖이다. 3상 EMANATE는 네 하위연구 모두 1차 평가변수(BMI 변화율)에서 위약과 유의한 차이가 없었다. 2상 DAYBREAK은 유전자별 반응자 수를 공개 등록했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S16"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "MC4R 경로 결함 유병률(이 범위)",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S14"
+          ],
+          "note": "유병률 자료를 확인하지 못했다",
+          "variant_ids": [
+            "V5"
+          ]
+        }
+      ],
+      "biomarker": "EMANATE: POMC 또는 PCSK1 이형접합(035a), LEPR 이형접합(035b), NCOA1 변이(035c), SH2B1 변이 또는 16p11.2 결실(035d)",
+      "modalities": [
+        "펩타이드 작용제(주사)",
+        "경구 소분자 작용제"
+      ],
+      "source_ids": [
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "note": "Prader-Willi 증후군은 별도 2상(NCT06772597)이 진행되며 유전자 단위 변이가 아니라 이 범위에 묶었다."
+    },
+    {
+      "id": "V6",
+      "name": "후천성 시상하부 비만(HO)",
+      "category": "기타",
+      "description": {
+        "text": "종양, 수술, 방사선, 외상 등으로 시상하부(MC4R 경로 상류 뉴런 포함)가 손상되어 생기는 비만. 유전 변이가 아니라 후천성 병태이며 FDA는 4세 이상에게 2026-03에 적응증을 확대했다. 무작위 위약 대조 3상(TRANSCEND)이 근거다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S18",
+          "S19",
+          "S20"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "후천성 HO 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "이번 조회에서 신뢰할 만한 유병률 자료를 확인하지 못했다",
+          "variant_ids": [
+            "V6"
+          ]
+        }
+      ],
+      "biomarker": "후천성 HO 임상 진단(시상하부 손상 병력). 유전검사 요건 없음. 성인 BMI 30 이상, 소아는 연령 성별 95백분위 이상",
+      "modalities": [
+        "펩타이드 작용제(주사)",
+        "경구 소분자 작용제",
+        "주 1회 펩타이드"
+      ],
+      "source_ids": [
+        "S2",
+        "S18",
+        "S19",
+        "S21"
+      ],
+      "note": "선천성 HO는 하위연구(NCT06760546)가 모집 중이다."
+    }
+  ]
+}

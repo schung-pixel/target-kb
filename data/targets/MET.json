@@ -1,0 +1,4384 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "MET",
+    "hgnc_id": "HGNC:7029",
+    "approved_name": "MET proto-oncogene, receptor tyrosine kinase",
+    "aliases": [
+      "c-Met",
+      "HGFR",
+      "HGF receptor",
+      "SF receptor",
+      "RCCP2",
+      "AUTS9",
+      "DFNB97",
+      "DA11"
+    ],
+    "isoform_focus": "해당 없음. 단백질 아형이 아니라 변이와 상태(엑손 14 skipping, 증폭, 과발현, 융합, EGFR TKI 내성)로 해석이 갈린다",
+    "isoforms": [
+      {
+        "name": "아형 1 (표준, 1390 아미노산)",
+        "transcript": "P08581-1",
+        "expression": "미확인(UniProt는 조직 특이성을 아형별로 나누지 않음)",
+        "basis": {
+          "text": "UniProt는 MET에 세 아형(P08581-1, -2, -3)을 등재하고 표준 서열 길이를 1390 아미노산으로 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        }
+      },
+      {
+        "name": "아형 2, 3",
+        "transcript": "P08581-2, P08581-3",
+        "expression": "미확인",
+        "basis": {
+          "text": "UniProt 대체 산물 항목에 아형 2와 3이 있으나 아형별 발현 조직은 본 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ],
+          "note": "엑손 14 skipping은 체세포 스플라이스 변이로 UniProt 아형 목록과 별개다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000105976",
+    "uniprot": [
+      "P08581"
+    ],
+    "locus": "7번 염색체 116,672,051-116,798,391 (GRCh38, 정방향 가닥, Open Targets). 세포 밴드는 미확인",
+    "protein_family": "수용체 티로신 키나아제. 리간드는 HGF(scatter factor). 세포외 SEMA, PSI, IPT 도메인, 막관통 1회, 세포질 키나아제 도메인 구조(도메인 구성은 일반 지식이며 UniProt 항목 확인은 기능 서술에 한정)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축, 3개 기둥 등급과 한 줄 판단은 제안이며 사용자 확정이 필요하다. 대표 범위는 검증 수준, 안전성, 차별화, 3개 기둥은 가장 낮은 등급, 경쟁은 가장 치열한 범위로 두었다(추가 규칙). HGNC ID는 HGNC REST 접근이 막혀 직접 확인하지 못했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "TABRECTA": "2026-10-26",
+      "TEPMETKO": "2026-12-15",
+      "EMRELIS": "2025-05-25",
+      "RYBREVANT": "2025-11-11"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99",
+      "signor": "getData.php P08581 조회일 2026-12-24. MET 관여 행 81건",
+      "wikipathways": "미조회. 이번 작성에서는 Reactome과 SIGNOR만 사용"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "25971938",
+      "title": "Activation of MET via diverse exon 14 splicing alterations occurs in multiple tumor types and confers clinical sensitivity to MET inhibitors (Cancer Discov 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25971938/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "21102609",
+      "title": "MET signalling: principles and functions in development, organ regeneration and cancer (Nat Rev Mol Cell Biol 2010)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21102609/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S3",
+      "type": "nct",
+      "value": "NCT02414139",
+      "title": "Study of Oral cMET Inhibitor INC280 in Patients With EGFR Wild-type (wt), Advanced Non-small Cell Lung Cancer (NSCLC) (Geometry Mono-1) [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT02414139",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S4",
+      "type": "nct",
+      "value": "NCT02864992",
+      "title": "Tepotinib Phase II in NSCLC Harboring MET Alterations (VISION) [ACTIVE_NOT_RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT02864992",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S5",
+      "type": "fda_label",
+      "value": "TABRECTA",
+      "title": "FDA 라벨 TABRECTA (capmatinib), openFDA",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TABRECTA",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S6",
+      "type": "fda_label",
+      "value": "TEPMETKO",
+      "title": "FDA 라벨 TEPMETKO (tepotinib), openFDA",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TEPMETKO",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "32877583",
+      "title": "Capmatinib in MET Exon 14-Mutated or MET-Amplified Non-Small-Cell Lung Cancer (N Engl J Med 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32877583/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "41254996",
+      "title": "Prevalence, molecular characterization, and prognosis of c-Met protein overexpression in a real-world cohort of patients with non-squamous non-small cell lung cancer (Acta Oncol 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41254996/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "39058972",
+      "title": "Vebreltinib for Advanced Non-Small Cell Lung Cancer Harboring c-Met Exon 14 Skipping Mutation: A Multicenter, Single-Arm, Phase II KUNPENG Study (J Clin Oncol 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39058972/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S10",
+      "type": "regulatory",
+      "value": "Apollomics 20-F FY2025",
+      "title": "Apollomics Form 20-F (FY2025). vebreltinib 중국 승인 이력과 LaunXP 계약",
+      "url": "https://app.bigdata.com/documents/65C5737A4892570A229D7E725C6D82C8",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S11",
+      "type": "fda_label",
+      "value": "EMRELIS",
+      "title": "FDA 라벨 EMRELIS (telisotuzumab vedotin), openFDA",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:EMRELIS",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "42368479",
+      "title": "Telisotuzumab Vedotin Monotherapy in Patients With Previously Treated c-Met Protein Overexpressing, Nonsquamous, EGFR Wild-type Advanced NSCLC: Updated Analysis of the LUMINOSITY Trial (JTO Clin Res Rep 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42368479/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "27937096",
+      "title": "Results From the Phase III Randomized Trial of Onartuzumab Plus Erlotinib Versus Erlotinib in Previously Treated Stage IIIB or IV Non-Small-Cell Lung Cancer: METLung (J Clin Oncol 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27937096/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT01456325",
+      "title": "A Study of Onartuzumab (MetMAb) in Combination With Tarceva (Erlotinib) in Participants With Met Diagnostic-Positive Non-Small Cell Lung Cancer Who Have Received Chemotherapy For Advanced or Metastat [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT01456325",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S15",
+      "type": "regulatory",
+      "value": "Apollomics 6-K 2026-11-06",
+      "title": "Apollomics Form 6-K (2026-11-06). LaunXP 계약 해지(2026-06-11)와 vebreltinib 승인 이력",
+      "url": "https://app.bigdata.com/documents/54C1D4ED692E3AB429C9023AD401CDC8",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "17463250",
+      "title": "MET amplification leads to gefitinib resistance in lung cancer by activating ERBB3 signaling (Science 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17463250/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "41544643",
+      "title": "Savolitinib plus osimertinib versus chemotherapy for advanced, EGFR mutation-positive, MET-amplified non-small-cell lung cancer in China (SACHI): interim analysis of a multicentre, open-label, phase 3 randomised controlled trial (Lancet 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41544643/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "40461383",
+      "title": "Savolitinib plus osimertinib in epidermal growth factor receptor (EGFR)-mutated advanced non-small cell lung cancer with MET overexpression and/or amplification following disease progression on osimertinib: primary results from the phase II SAVANNAH study (Ann Oncol 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40461383/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "39089305",
+      "title": "Tepotinib plus osimertinib in patients with EGFR-mutated non-small-cell lung cancer with MET amplification following progression on first-line osimertinib (INSIGHT 2): a multicentre, open-label, phase 2 trial (Lancet Oncol 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39089305/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "42929693",
+      "title": "Osimertinib-Savolitinib in Advanced NSCLC after Progression during EGFR-TKI Therapy (N Engl J Med 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42929693/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S21",
+      "type": "other",
+      "value": "UniProt P08581",
+      "title": "UniProtKB P08581 (MET_HUMAN) 기능, 조직 특이성, 아형",
+      "url": "https://rest.uniprot.org/uniprotkb/P08581",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S22",
+      "type": "fda_approval",
+      "value": "NDA213591",
+      "title": "Drugs@FDA NDA213591 Tabrecta 승인 이력",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA213591",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S23",
+      "type": "fda_approval",
+      "value": "NDA214096",
+      "title": "Drugs@FDA NDA214096 Tepmetko 승인 이력",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA214096",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT04928846",
+      "title": "A Study to Assess Disease Activity and Adverse Events of Intravenous (IV) Telisotuzumab Vedotin Compared to IV Docetaxel in Adult Participants With Previously Treated Non-Squamous Non-Small Cell Lung [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT04928846",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S25",
+      "type": "press",
+      "value": "OncLive 2026-10-25",
+      "title": "OncLive. SAFFRON data reveal new global SOC in EGFR NSCLC with MET overexpression and/or amplification after osimertinib (2026-10-25, 2차 출처)",
+      "url": "https://www.onclive.com/view/saffron-data-reveal-new-global-soc-in-egfr-nsclc-with-met-overexpression-and-or-amplification-after-osimertinib",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S26",
+      "type": "press",
+      "value": "OncLive 2026-09-29",
+      "title": "OncLive. Savolitinib plus osimertinib NDA submitted to FDA (2026-09-29, 2차 출처)",
+      "url": "https://www.onclive.com/view/savolitinib-plus-osimertinib-nda-submitted-to-fda-for-met-driven-egfr-mutated-nsclc",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT05261399",
+      "title": "SAFFRON Savolitinib Plus Osimertinib Versus Platinum-based Doublet Chemotherapy in Participants With Non-Small Cell Lung Cancer Who Have Progressed on Osimertinib Treatment [ACTIVE_NOT_RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT05261399",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT07155187",
+      "title": "A Study to Assess Adverse Events and Change in Disease Activity of Intravenous (IV) Telisotuzumab Adizutecan, Monotherapy or in Combination With Osimertinib, Compared to Standard of Care in Adult Par [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT07155187",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT04988295",
+      "title": "MARIPOSA-2 A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epidermal Growth Factor Receptor (EGFR)-Muta [ACTIVE_NOT_RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT04988295",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S30",
+      "type": "company_release",
+      "value": "Bayer 2026-11-25",
+      "title": "Bayer 보도자료. Hansoh Pharma와 HS-20122(EGFR/c-MET 이중특이 ADC) 글로벌 라이선스 체결 (2026-11-25)",
+      "url": "https://www.bayer.com/media/en-us/bayer-strengthens-next-generation-oncology-pipeline-through-global-licensing-agreement-with-hansoh-pharma/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT05009836",
+      "title": "SANOVO Clinical Study on Savolitinib + Osimertinib in Treatment of EGFRm+/MET+ Locally Advanced or Metastatic NSCLC [ACTIVE_NOT_RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT05009836",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT07821684",
+      "title": "A Study to Assess Intravenous (IV) Telisotuzumab Adizutecan Compared to Standard of Care in Adult Participants Previously Treated, EGFR Wildtype, Locally Advanced/Metastatic Non-Squamous Non-Small Ce [NOT_YET_RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT07821684",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT07525206",
+      "title": "AndroMETa-CRC A Study to Access Intravenous (IV) Telisotuzumab Adizutecan in Combination With IV Bevacizumab Compared to Standard of Care IV Bevacizumabin Combination With Oral Trifluridine and Tipira [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT07525206",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "32469185",
+      "title": "Tepotinib in Non-Small-Cell Lung Cancer with MET Exon 14 Skipping Mutations (N Engl J Med 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32469185/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT04427072",
+      "title": "GeoMETry-III Study of Capmatinib Efficacy in Comparison With Docetaxel in Previously Treated Participants With Non-small Cell Lung Cancer Harboring MET Exon 14 Skipping Mutation [TERMINATED]",
+      "url": "https://clinicaltrials.gov/study/NCT04427072",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT05015608",
+      "title": "SACHI Study on Savolitinib Combined With Osimertinib in Treatment of Advanced NSCLC With MET Amplification [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT05015608",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S37",
+      "type": "press",
+      "value": "OncLive 2025-06-30",
+      "title": "OncLive. China NMPA approves savolitinib plus osimertinib for EGFR-mutant, MET-amplified NSCLC (2차 출처)",
+      "url": "https://www.onclive.com/view/china-nmpa-approves-savolitinib-plus-osimertinib-for-egfr-mutant-met-amplified-nsclc",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S38",
+      "type": "fda_approval",
+      "value": "BLA761384",
+      "title": "Drugs@FDA BLA761384 Emrelis 승인 이력",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761384",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S39",
+      "type": "fda_label",
+      "value": "RYBREVANT",
+      "title": "FDA 라벨 RYBREVANT (amivantamab), openFDA",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:RYBREVANT",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S40",
+      "type": "company_release",
+      "value": "HUTCHMED 2021-06-22",
+      "title": "HUTCHMED 보도자료. savolitinib 중국 조건부 승인(MET 엑손 14 skipping NSCLC), 2021-06-22 (Bigdata.com 사본)",
+      "url": "https://app.bigdata.com/documents/9ADB919EDFEC1BB0C3DB97FB79C27ADB",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S41",
+      "type": "company_release",
+      "value": "Novartis 2020-06-29",
+      "title": "Novartis 보도자료. Tabrecta 일본 승인, 2020-06-29",
+      "url": "https://www.novartis.com/news/media-releases/novartis-announces-met-inhibitor-tabrectatm-approved-japan-advanced-non-small-cell-lung-cancer-metex14",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S42",
+      "type": "company_release",
+      "value": "Merck KGaA 2020-03-25",
+      "title": "Merck KGaA 보도자료. TEPMETKO 일본 승인(MHLW), 2020-03-25 (Bigdata.com 사본)",
+      "url": "https://app.bigdata.com/documents/DC2B51A87EC9E8F646E7A502E50F9CB8",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06908993",
+      "title": "COMET Tepotinib vs Standard Treatment in Patients With Advanced MET Exon 14 Mutated Non-Small Cell Lung Cancer Previously Treated [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT06908993",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT07005102",
+      "title": "A Study to Assess Adverse Events, Change in Disease Activity of Intravenous Telisotuzumab Adizutecan in Combination With Osimertinib as First-Line Treatment in Adult Participants With Locally Advance [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT07005102",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT07490301",
+      "title": "A Study to Assess Intravenous (IV) Telisotuzumab Adizutecan in Combination With Fluorouracil, Folinic Acid, and Oxaliplatin (FOLFOX) Compared to Standard of Care in Adult Participants With First-Line [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT07490301",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT04816214",
+      "title": "GEOMETRY-E Study Evaluating Efficacy and Safety of Capmatinib in Combination With Osimertinib in Adult Subjects With Non-small Cell Lung Cancers as Second Line Therapy [TERMINATED]",
+      "url": "https://clinicaltrials.gov/study/NCT04816214",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S47",
+      "type": "pmid",
+      "value": "28958504",
+      "title": "Rilotumumab plus epirubicin, cisplatin, and capecitabine as first-line therapy in advanced MET-positive gastric or gastro-oesophageal junction cancer (RILOMET-1): a randomised, double-blind, placebo-controlled, phase 3 trial (Lancet Oncol 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28958504/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT01697072",
+      "title": "RILOMET-1 First-Line Treatment for Locally Advanced or Metastatic Mesenchymal Epithelial Transition Factor (MET) - Positive Gastric, Lower Esophageal, or Gastroesophageal Junction (GEJ) Adenocarcinoma [TERMINATED]",
+      "url": "https://clinicaltrials.gov/study/NCT01697072",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S49",
+      "type": "pmid",
+      "value": "39270695",
+      "title": "Savolitinib in patients in China with locally advanced or metastatic treatment-naive non-small-cell lung cancer harbouring MET exon 14 skipping mutations: results from a single-arm, multicohort, multicentre, open-label, phase 3b confirmatory study (Lancet Respir Med 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39270695/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT06927570",
+      "title": "A Study of HS-20122 in Patients With Advanced Solid Tumors [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT06927570",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "type": "reactome",
+      "value": "R-HSA-6806942",
+      "title": "Reactome MET Receptor Activation",
+      "url": "https://reactome.org/content/detail/R-HSA-6806942",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S52",
+      "type": "reactome",
+      "value": "R-HSA-8851805",
+      "title": "Reactome MET activates RAS signaling",
+      "url": "https://reactome.org/content/detail/R-HSA-8851805",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S53",
+      "type": "reactome",
+      "value": "R-HSA-8851907",
+      "title": "Reactome MET activates PI3K/AKT signaling",
+      "url": "https://reactome.org/content/detail/R-HSA-8851907",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S54",
+      "type": "reactome",
+      "value": "R-HSA-8875791",
+      "title": "Reactome MET activates STAT3",
+      "url": "https://reactome.org/content/detail/R-HSA-8875791",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S55",
+      "type": "reactome",
+      "value": "R-HSA-8874081",
+      "title": "Reactome MET activates PTK2 signaling",
+      "url": "https://reactome.org/content/detail/R-HSA-8874081",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S56",
+      "type": "reactome",
+      "value": "R-HSA-8865999",
+      "title": "Reactome MET activates PTPN11",
+      "url": "https://reactome.org/content/detail/R-HSA-8865999",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S57",
+      "type": "reactome",
+      "value": "R-HSA-6807004",
+      "title": "Reactome Negative regulation of MET activity",
+      "url": "https://reactome.org/content/detail/R-HSA-6807004",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S58",
+      "type": "open_targets",
+      "value": "ENSG00000105976",
+      "title": "Open Targets Platform 26.12, MET (ENSG00000105976) 연관 질환, 마우스 표현형, 약물, 경로, 접근성",
+      "url": "https://platform.opentargets.org/target/ENSG00000105976",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S59",
+      "type": "pmid",
+      "value": "15371818",
+      "title": "Early onset hereditary papillary renal carcinoma: germline missense mutations in the tyrosine kinase domain of the met proto-oncogene (J Urol 2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15371818/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S60",
+      "type": "pmid",
+      "value": "31932802",
+      "title": "Antitumor activity of crizotinib in lung cancers harboring a MET exon 14 alteration (Nat Med 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31932802/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S61",
+      "type": "regulatory",
+      "value": "HUTCHMED 20-F FY2025",
+      "title": "HUTCHMED Form 20-F (FY2025) 수익 주석, AstraZeneca 라이선스와 마일스톤 수령 현황",
+      "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023822/R27.htm",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S62",
+      "type": "pmid",
+      "value": "42066233",
+      "title": "Phase I Study of Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Antibody-Drug Conjugate, in Patients With Late-Line Colorectal Cancer and Advanced Solid Tumors (J Clin Oncol 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42066233/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S63",
+      "type": "signor",
+      "value": "P08581",
+      "title": "SIGNOR 2.0 MET (P08581) 관여 연결 81행, 조회 2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=P08581&organism=9606",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S64",
+      "type": "pmid",
+      "value": "37879444",
+      "title": "Amivantamab plus chemotherapy with and without lazertinib in EGFR-mutant advanced NSCLC after disease progression on osimertinib: primary results from the phase III MARIPOSA-2 study (Ann Oncol 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37879444/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S65",
+      "type": "pmid",
+      "value": "42709847",
+      "title": "Targeting Both Oncogenic Signaling and Dependence Receptor Function Is Required to Fully Suppress MET Exon 14 Skipping-Driven Tumorigenesis (Cancer Res 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709847/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT03539536",
+      "title": "Study of Telisotuzumab Vedotin (ABBV-399) in Participants With Previously Treated c-Met+ Non-Small Cell Lung Cancer [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT03539536",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S67",
+      "type": "pmid",
+      "value": "42752799",
+      "title": "Evaluation of MET Detection Methods and Cutoffs in EGFR-Mutated Non-small Cell Lung Cancer Following Disease Progression on Osimertinib in the phase II SAVANNAH study (Clin Cancer Res 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42752799/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S68",
+      "type": "pmid",
+      "value": "29625879",
+      "title": "Tivantinib for second-line treatment of MET-high, advanced hepatocellular carcinoma (METIV-HCC): a final analysis of a phase 3, randomised, placebo-controlled study (Lancet Oncol 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29625879/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S69",
+      "type": "pmid",
+      "value": "42616591",
+      "title": "Telisotuzumab adizutecan for metastatic colorectal cancer: a c-MET-targeted antibody-drug conjugate with a topoisomerase inhibitor payload (Expert Opin Investig Drugs 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42616591/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT03940703",
+      "title": "A Study of Tepotinib Plus Osimertinib in Osimertinib Relapsed MET Amplified NSCLC (INSIGHT 2) [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT03940703",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT04923945",
+      "title": "Savolitinib for Treating Locally Advanced or Metastatic Non-small Cell Lung Cancer (NSCLC) Patients [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT04923945",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT03778229",
+      "title": "SAVANNAH Osimertinib Plus Savolitinib in EGFRm+/MET+ NSCLC Following Prior Osimertinib [ACTIVE_NOT_RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT03778229",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT04258033",
+      "title": "KUNPENG A Study of PLB1001 in Non-small Cell Lung Cancer With c-Met Dysregulation(KUNPENG) [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT04258033",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S74",
+      "type": "nct",
+      "value": "NCT04270591",
+      "title": "Assessment of Anti-tumor and Safety in Glumetinib in Patients With c-MET-positive Non-Small Cell Lung Cancer [RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT04270591",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S75",
+      "type": "nct",
+      "value": "NCT06093503",
+      "title": "Study of Intravenous Telisotuzumab Vedotin in Combination Osimertinib or Standard of Care Chemotherapy to Assess Change in Disease Activity in Adult Participants With Non-Small Cell Lung Cancer That [WITHDRAWN]",
+      "url": "https://clinicaltrials.gov/study/NCT06093503",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S76",
+      "type": "fda_approval",
+      "value": "BLA761210",
+      "title": "Drugs@FDA BLA761210 Rybrevant(amivantamab) 승인 이력(ORIG 2021-05-21)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761210",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S77",
+      "type": "nct",
+      "value": "NCT04487080",
+      "title": "MARIPOSA A Study of Amivantamab and Lazertinib Combination Therapy Versus Osimertinib in Locally Advanced or Metastatic Non-Small Cell Lung Cancer [ACTIVE_NOT_RECRUITING]",
+      "url": "https://clinicaltrials.gov/study/NCT04487080",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S78",
+      "type": "nct",
+      "value": "NCT01755767",
+      "title": "METIV-HCC Study of Tivantinib in Subjects With Inoperable Hepatocellular Carcinoma (HCC) Who Have Been Treated With One Prior Therapy [COMPLETED]",
+      "url": "https://clinicaltrials.gov/study/NCT01755767",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S79",
+      "type": "regulatory",
+      "value": "HKEX 2026-11-25",
+      "title": "HKEXnews 공시 2026-11-25(Hansoh Pharmaceutical Group, Bayer 라이선스 관련). 본문은 열람하지 못했고 검색 결과 제목으로만 확인",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501597.pdf",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S80",
+      "type": "press",
+      "value": "Fierce Biotech 2026-11-25",
+      "title": "Fierce Biotech. Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC (2026-11-25, 2차 출처)",
+      "url": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S81",
+      "type": "regulatory",
+      "value": "HUTCHMED 20-F FY2016",
+      "title": "HUTCHMED 구 공시(2017) 수익 주석, AstraZeneca 계약 조건(선급 2천만 달러, 마일스톤 최대 1.2억 달러)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1648257/000155837017001647/R30.htm",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "MET은 엑손 14 skipping에서 TKI로, EGFR TKI 내성 MET 증폭에서 3상 2건(SACHI, SAFFRON)으로 임상 검증이 이뤄졌으나 승인 약물과 3상 경쟁이 이미 촘촘하고 과발현 ADC는 반응률과 독성이 과제여서, 신규 진입 여지는 융합, 비폐암 과발현, 내성 이후 차수에 좁혀져 있다. (제안, 사용자 확정 필요)",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "note": "제안, 사용자 확정 필요"
+    },
+    "key_risks": [
+      {
+        "text": "MET 엑손 14 skipping에는 capmatinib, tepotinib이 이미 승인되어(FDA 정규 승인 2022, 2024) 후발 TKI의 차별화 여지가 작다. 승인 근거는 단일군 반응률이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S22",
+          "S23"
+        ]
+      },
+      {
+        "text": "MET 과발현 표적은 단일클론항체 onartuzumab 3상(METLung)이 음성(전체생존 위험비 1.27)이었고, ADC teliso-V는 가속승인(반응률 35퍼센트)이며 확증 3상(TeliMET NSCLC-01)이 진행 중이다. 확증 실패 위험이 남는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S11",
+          "S24"
+        ]
+      },
+      {
+        "text": "MET 억제는 말초 부종(capmatinib 59퍼센트, tepotinib 81퍼센트)과 이로 인한 중단(tepotinib 라벨 기준 부작용 영구 중단 25퍼센트)이 계열 독성이다. ADC는 말초신경병증 51퍼센트와 ILD 10퍼센트가 있다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S11"
+        ]
+      },
+      {
+        "text": "EGFR TKI 내성 MET 증폭 시장은 savolitinib + osimertinib(SAFFRON 3상 양성, FDA NDA 제출), amivantamab(승인), ADC(teliso-V, teliso-adizutecan) 등이 겹치며 MET 단독 기전의 신규 진입 여지가 좁다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25",
+          "S26",
+          "S27",
+          "S28",
+          "S29"
+        ]
+      },
+      {
+        "text": "이중특이 ADC(HS-20122)는 EGFR와 MET 효과를 분리하기 어려워 MET 타깃의 독자 가치로 환산하기 어렵다. Bayer 거래 총액은 단일 자산 이중표적 값이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "savolitinib + osimertinib FDA NDA(SAFFRON 근거) 심사 결과",
+        "expected_date": "미확인(NDA 제출 보도 2026-09-29, 승인일 미공개)",
+        "basis": "OncLive 2차 보도. 허가 일정은 공개되지 않음",
+        "certainty": "unverified",
+        "source_ids": [
+          "S26",
+          "S27"
+        ]
+      },
+      {
+        "event": "teliso-V 확증 3상 TeliMET NSCLC-01(NCT04928846) 1차 평가 완료",
+        "expected_date": "2028-12(등록 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "event": "savolitinib + osimertinib 1차 EGFR/MET 3상 SANOVO(NCT05009836) 1차 평가 완료",
+        "expected_date": "2028-05(등록 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "certainty": "estimate",
+        "source_ids": [
+          "S31"
+        ]
+      },
+      {
+        "event": "teliso-adizutecan 3상급 시험(NSCLC NCT07821684, NCT07155187, 대장암 NCT07525206) 진행",
+        "expected_date": "NCT07821684 2030-03, NCT07155187 2030-09(1차 평가 완료 등록 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "certainty": "estimate",
+        "source_ids": [
+          "S32",
+          "S28",
+          "S33"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "MET 엑손 14 skipping capmatinib(GEOMETRY mono-1)과 tepotinib(VISION)은 단일군 반응률(미치료 68퍼센트, 57퍼센트)로 FDA 가속승인 후 정규 승인되었으나 무작위 대조 자료가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S34",
+              "S5",
+              "S6"
+            ]
+          },
+          {
+            "text": "c-Met 과발현은 teliso-V 단일군 반응률 35퍼센트(고발현)로 가속승인되었고, 항체 onartuzumab은 무작위 3상 METLung에서 음성이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S13"
+            ]
+          },
+          {
+            "text": "EGFR TKI 내성 MET 증폭 또는 과발현은 SACHI(중국, 무진행생존 위험비 0.34)와 SAFFRON(글로벌, 보도 기준 위험비 0.55, 전체생존 위험비 0.68)에서 무작위 3상 양성이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S20",
+              "S25"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "단일군 근거로 승인된 범위는 기준상 하이며 SAFFRON 수치는 2차 보도 값으로 NEJM 원문 수치는 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 가장 낮은 하(엑손 14 skipping, 과발현, 융합, 1차 증폭). 가장 앞선 범위(V5 EGFR TKI 내성 MET 증폭 병용)는 상이며 FDA 승인은 NDA 제출 단계, 중국 NMPA는 승인(2025-06).",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "MET 엑손 14 skipping",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "TKI 2종이 FDA(가속, 이후 정규), 일본, 중국에서 승인되었으나 대조군 비교는 없다. GEOMETRY-III(capmatinib 대 docetaxel 3상)는 상업적 이유로 조기 종료되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S35",
+                  "S22",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "기준 1의 하는 대조군 비교 부재를 뜻한다. 약물 효과가 큰 구동 변이라 하로 낮추는 것이 과소평가일 수 있어 상위 검토가 필요하다."
+          },
+          {
+            "scope_type": "variant",
+            "scope": "MET 단백질 과발현",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "teliso-V 가속승인은 단일군 반응률 기반이며 확증 3상이 진행 중이다. 같은 MET IHC 양성 군에서 onartuzumab 병용은 3상 음성이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S24",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "MET 융합(PTPRZ1-MET)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "vebreltinib 중국 조건부 승인은 단일 출처 회사 공시이며 대조 자료는 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S10"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "MET 증폭(1차 구동형)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "capmatinib 증폭 코호트는 복제수 10 이상에서만 반응이 의미 있었고 단일군이다. vebreltinib의 중국 MET 증폭 NSCLC 승인(2025-06)은 회사 공시로만 확인했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S7",
+                  "S10"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "EGFR TKI 내성 MET 증폭 또는 과발현",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "SACHI(NCT05015608, 무진행생존 위험비 0.34)와 SAFFRON(NCT05261399, 무진행생존과 전체생존 모두 충족)의 독립된 두 무작위 3상이 있고 중국 NMPA 승인이 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S20",
+                  "S36",
+                  "S27",
+                  "S37"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V5"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "EGFR TKI 내성 MET 증폭 또는 과발현"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "MET 엑손 14 skipping"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "MET 표적 승인 약물이 FDA에 capmatinib, tepotinib, teliso-V, amivantamab(EGFR와 MET 이중항체)이며, 중국에서 savolitinib과 vebreltinib, 일본에서 capmatinib과 tepotinib이 승인되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S23",
+              "S38",
+              "S39",
+              "S40",
+              "S10",
+              "S41",
+              "S42"
+            ]
+          },
+          {
+            "text": "3상급 경쟁이 다수다. TeliMET NSCLC-01, SANOVO, SAFFRON, COMET(tepotinib 대 표준요법), teliso-adizutecan 2/3상 3건과 3상 2건 등이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S31",
+              "S27",
+              "S43",
+              "S44",
+              "S32",
+              "S28",
+              "S45"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "다수 3상이 연구자 주도(COMET)이거나 2/3상 설계이며 종료된 3상(GEOMETRY-III, GEOMETRY-E)도 있어 순수 3상 집계는 보수적으로 해야 한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S35",
+              "S46",
+              "S43"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 가장 치열한 엑손 14 skipping(승인 4개국 계열, 후발 TKI 다수). 집계 기준일 2026-12-24, 검색은 ClinicalTrials.gov(savolitinib, telisotuzumab, capmatinib, tepotinib, HS-20122 약물명)와 Bigdata.com 공시 검색이다. 다중키나아제 억제제(cabozantinib, zanzalintinib 등)는 선택적 MET 프로그램이 아니므로 제외했다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "MET 엑손 14 skipping",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FDA 승인 2종(정규 승인 2022, 2024), 중국과 일본 승인, 후발 3상 COMET 등.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S23",
+                  "S43"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "MET 과발현",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FDA 승인 teliso-V와 3상 TeliMET, teliso-adizutecan 3상급 다수.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S38",
+                  "S24",
+                  "S32"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "EGFR TKI 내성 MET 증폭 또는 과발현",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "amivantamab 승인, savolitinib 조합 3상 2건 양성 및 NDA, teliso-adizutecan 병용 2/3상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S39",
+                  "S27",
+                  "S36",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V5"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "capmatinib 라벨: 말초부종 59퍼센트(3-4등급 13퍼센트), 영구 중단 17퍼센트, ILD 4.8퍼센트. tepotinib 라벨: 부종 81퍼센트(3-4등급 16퍼센트), 부작용 영구 중단 25퍼센트(부종 8퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6"
+            ]
+          },
+          {
+            "text": "teliso-V 라벨: 말초신경병증 51퍼센트(3등급 11퍼센트), ILD 10퍼센트, 치명적 이상반응 5퍼센트, 영구 중단 30퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          {
+            "text": "MET는 정상 간세포, 위장관 상피, 신장, 갑상선 등에 발현하고(UniProt) 조직 재생에 관여한다. HGF 경로 항체 rilotumumab은 3상 RILOMET-1에서 사망이 더 많아 중단되었다(전체생존 위험비 1.34).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S47",
+              "S48"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "TKI의 부종은 3-4등급이 13-16퍼센트에서 관리 가능하다고 볼 수 있고 중단 후 재투여나 용량 조절로 지속하는 환자도 있어, 치료 중단율 기준(10퍼센트 미만)은 넘지만 생명 유지 조직 독성으로 보기는 어렵다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S5",
+              "S6"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 가장 낮은 하(ADC 및 HGF/MET 항체 범위). 가장 앞선 TKI 범위는 기준상 중과 하 사이로, 중단율이 10퍼센트를 넘어 낮은 쪽을 택했다. 상위 모델 검토 대상이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "소분자 MET TKI(capmatinib, tepotinib)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "부종과 간독성이 예측 가능한 on-target 및 계열 독성이며 용량 조절로 관리되나 영구 중단률이 17에서 25퍼센트로 중 기준(10퍼센트 미만)을 넘는다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "기준 3 중의 중단률 기준을 충족하지 못해 하 후보이기도 하다. 사용자 판단 필요."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ADC(teliso-V)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "말초신경병증(MMAE 계열 페이로드 의심, 라벨은 원인 구분을 하지 않음)과 ILD 10퍼센트, 치명적 이상반응 5퍼센트가 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "단일클론항체(onartuzumab, rilotumumab)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "onartuzumab은 METLung에서 전체생존이 짧았고(위험비 1.27), rilotumumab은 RILOMET-1에서 사망 증가로 투여가 조기 중단되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S13",
+                  "S47"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "개발 중단을 부른 사건이지만 attribution(on-target 여부)은 미해결이다."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "엑손 14 skipping에서는 승인 TKI 2종 외에도 vebreltinib(KUNPENG 반응률 75퍼센트), savolitinib(반응률 62퍼센트) 등이 있어 효능 기준이 충족된 상태다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S49",
+              "S5",
+              "S6"
+            ]
+          },
+          {
+            "text": "EGFR TKI 내성 MET 증폭은 savolitinib 병용 3상 양성으로 선점되었으나 중단 후 차수와 비중국 기반 데이터는 비어 있다. 비폐암(대장암, 췌장암)에서는 teliso-adizutecan이 3상급 시험을 이미 시작했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S33",
+              "S45"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "융합(PTPRZ1-MET)과 1차 구동형 MET 증폭, c-Met 과발현 비폐암은 승인이 없거나 단일 지역(중국)에 한정되어 공백이 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 가장 낮은 하(엑손 14 skipping). 차별화 여지가 큰 범위는 융합과 비폐암 과발현이지만 자료가 얇아 근거 수준이 낮다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "MET 엑손 14 skipping",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "승인 TKI 2종과 중국 TKI 3종 이상으로 효능, 투여 편의(경구)가 충족되었다. 남은 공백은 부종 관리와 내성 이후이며 규모가 작다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S7",
+                  "S34",
+                  "S49",
+                  "S9"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "MET 과발현",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "teliso-V 반응률이 35퍼센트에 그치고 신경병증이 많아 미충족은 명확하나 teliso-adizutecan과 HS-20122가 이미 임상에 들어와 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S11",
+                  "S32",
+                  "S50"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "EGFR TKI 내성 MET 증폭 또는 과발현",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "SAFFRON 양성으로 병용 TKI가 선점했으나 ADC(teliso-adizutecan 병용)와 이중항체 대 병용 비교는 열려 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S20",
+                  "S44",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V5"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "MET 융합과 1차 증폭",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FDA 승인이 없고 중국 vebreltinib 공시 승인뿐이며, 빈도 자료가 부족해 3상 설계가 어렵지만 경쟁 진입은 드물다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2",
+              "V4"
+            ],
+            "note": "빈도와 근거가 얇아 상은 잠정이다."
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "MET은 HGF(간세포 성장인자)를 리간드로 하는 수용체 티로신 키나아제이며, 리간드 결합으로 세포질 도메인이 자가인산화되어 PI3K, PLCG1, SRC, GRB2, STAT3, GAB1 같은 신호 분자를 끌어온다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "표준 아형은 1390 아미노산이고 UniProt에 세 아형이 등재되어 있다. 정상 조직에서는 간세포, 위와 소장 대장 상피, 식도와 피부 기저 각질세포에서 발현하며 간, 위장관, 갑상선, 신장에서 높고 뇌에도 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "Reactome은 MET 수용체 활성화와 RAS, PI3K/AKT, STAT3, PTK2, PTPN11 활성화, 음성 조절 경로를 별도 경로로 등재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S51",
+          "S52",
+          "S53",
+          "S54",
+          "S55",
+          "S56",
+          "S57"
+        ]
+      },
+      {
+        "text": "Open Targets 접근성 항목에서 MET은 항체 승인 약물(AB), 소분자 승인 약물(SM) 보유로 표시되고, 소분자 고품질 리간드와 포켓이 있다고 분류된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S58"
+        ],
+        "note": "Open Targets 점수나 분류는 임상 성공 확률이 아니다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "UniProt는 MET 신호가 배아 발달(원시 장 형성, 신경 전구세포 이동, 혈관 형성, 신장 형성)과 골격근 전구세포 이동에 필요하고, 성인에서는 상처 치유와 장기 재생, 조직 리모델링에 관여한다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "Open Targets의 마우스 표현형 62건에는 수신증, 앞다리 형태 이상, 간 발달 이상과 간 축소, 근육 발생 이상, 소뇌 축소 등이 포함된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S58"
+        ],
+        "note": "표현형 62건 중 상위 10건만 조회했다."
+      },
+      {
+        "text": "Trusolino 등의 총설은 MET 신호가 발달, 장기 재생, 암에서 하는 역할을 정리한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "엑손 14 skipping은 폐선암의 3퍼센트에서 발견되는 구동 변이이며 MET 억제제에 감수성을 보인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "MET 증폭은 gefitinib 내성 폐암 모델에서 ERBB3 의존성 PI3K 활성화로 EGFR TKI 내성을 만든다. MET 억제로 gefitinib 감수성이 회복되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "비편평 NSCLC 실제 진료 검체의 25퍼센트에서 c-Met 단백질 과발현이 있었고 과발현은 불량한 예후(사망 비조정 위험비 2.04)와 연관되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8"
+        ],
+        "note": "예후 연관은 관찰 자료이며 인과가 아니다."
+      },
+      {
+        "text": "PTPRZ1-MET 융합은 2차성 교모세포종에서 보고된다(중국 vebreltinib 승인 근거). 생식세포 키나아제 도메인 변이는 조기 발병 유전성 유두상 신세포암과 연결된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S59"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "유전성 유두상 신세포암(생식세포 MET 활성화 변이)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "조기 발병 유전성 유두상 신세포암 가계에서 MET 티로신 키나아제 도메인 생식세포 missense 변이가 보고되었다. Open Targets도 이 질환과 유전 연관 점수가 높다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S58"
+          ],
+          "note": "evidence_level은 질병 원인 근거 수준이다. 생식세포 인과이나 적응증(치료 약물)과는 연결되어 있지 않다. Open Targets 점수는 확률이 아니다."
+        }
+      },
+      {
+        "name": "MET 엑손 14 skipping 구동 폐암",
+        "evidence_level": "중",
+        "basis": {
+          "text": "체세포 스플라이스 변이가 폐선암의 3퍼센트에서 반복되고 MET 억제제 반응으로 구동성이 임상적으로 뒷받침된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S60",
+            "S3"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "EGFR TKI 내성 MET 증폭 폐암",
+        "evidence_level": "중",
+        "basis": {
+          "text": "EGFR TKI 내성 검체의 일부(18례 중 4례)에서 MET 증폭이 있고 억제로 감수성이 회복된다. 체세포 획득 변이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "상염색체 열성 비증후군성 난청 97형(DFNB97)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets에 연관 질환으로 등재되어 있으나 근거 원문은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58"
+          ],
+          "note": "치료 표적 질환과 무관하며 참고용이다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "MET 엑손 14 skipping 전이성 NSCLC(capmatinib, tepotinib)",
+        "stage": "승인",
+        "basis": {
+          "text": "capmatinib(2020-05-06 FDA 가속승인, 2022-08-10 효능 보충신청 승인)과 tepotinib(2021-02-03 가속승인, 2024-02-15 효능 보충신청 승인)이 FDA 승인 검사로 확인된 MET 엑손 14 skipping에 적응증으로 등재되어 있다. 일본은 tepotinib 2020-03-25, capmatinib 2020-06-29 승인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S5",
+            "S6",
+            "S42",
+            "S41"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "FDA",
+          "일본"
+        ]
+      },
+      {
+        "name": "MET 엑손 14 skipping NSCLC(savolitinib, vebreltinib, 중국)",
+        "stage": "승인",
+        "basis": {
+          "text": "savolitinib이 2021-06-22 중국에서 조건부 승인(이전 치료 진행 또는 화학요법 불가), vebreltinib이 2023-11 중국 조건부 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "c-Met 고발현 비편평 EGFR 야생형 NSCLC, 이전 전신 치료 후(teliso-V)",
+        "stage": "승인",
+        "basis": {
+          "text": "EMRELIS(telisotuzumab vedotin)가 2025-05-14 FDA 가속승인되었다. 적응증은 3+ 염색 종양세포 50퍼센트 이상 고발현이며 확증 시험 결과에 따라 승인이 유지된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S38"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ],
+        "regions": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "EGFR 변이 NSCLC에서 EGFR TKI 진행 후 MET 증폭(savolitinib + osimertinib)",
+        "stage": "승인",
+        "basis": {
+          "text": "중국 NMPA가 2025-06 savolitinib + osimertinib을 EGFR TKI 진행 후 MET 증폭 비편평 NSCLC에 승인했다(SACHI 근거). FDA에는 2026-09 NDA가 제출되었다고 보도되었으며 심사 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S26",
+            "S61"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "MET 증폭 NSCLC(vebreltinib, 중국)",
+        "stage": "승인",
+        "basis": {
+          "text": "Apollomics 공시에 따르면 2025-06 NMPA가 vebreltinib을 MET 증폭 NSCLC에 승인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "PTPRZ1-MET 융합 양성 교모세포종(vebreltinib, 중국)",
+        "stage": "승인",
+        "basis": {
+          "text": "2024-04 NMPA 조건부 승인이 Apollomics 공시에 기재되어 있다. NMPA 원문은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S15"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "EGFR 변이 NSCLC, 3세대 TKI 진행 후 teliso-adizutecan 단독 또는 osimertinib 병용",
+        "stage": "임상",
+        "basis": {
+          "text": "AndroMETa-Lung-713(NCT07155187, 2/3상)이 모집 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "c-Met 발현 대장암 3차 치료 전후(teliso-adizutecan)",
+        "stage": "임상",
+        "basis": {
+          "text": "3상 AndroMETa-CRC(NCT07525206)가 모집 중이며 1상 JCO 보고에서 대장암 반응률 15.6퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S62"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "1차 전이성 췌관선암(teliso-adizutecan + FOLFOX)",
+        "stage": "임상",
+        "basis": {
+          "text": "2/3상 AndroMETa-PDAC-288(NCT07490301)이 모집 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "MET의 세포질 키나아제 억제(TKI), HGF 결합 차단 또는 수용체 항체, 표면 발현 과발현 세포에 대한 페이로드 전달(ADC), EGFR와 MET 동시 차단(이중항체와 병용)의 네 접근이 임상에 있다. 구동 변이(V1, V4)에는 키나아제 의존성이 근거이고 과발현(V3)에는 발현량이 근거다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22",
+          "S38",
+          "S39",
+          "S13"
+        ],
+        "note": "항체 단독은 METLung에서 음성이었다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR는 HGF가 MET 활성을 올리는 결합을 기재하고, MET이 GAB1, PTK2, STAT3, GRAP, IQGAP1을 인산화하거나 결합하는 연결, PTPN1, PTPN2, PTPRB, PTPRJ, PTPRG, CBL이 MET을 줄이는 연결을 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S63"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets가 Reactome의 MET 관련 경로 19개를 MET에 연결한다(RAS, PI3K/AKT, PTPN11, PTK2, STAT3, RAP1/RAC1, 수용체 재순환, 약물 매개 억제 등).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58",
+            "S51"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 62건에 간 발달 이상, 근육 발생 이상, 수신증이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58"
+          ],
+          "note": "유전적 제거 개체의 생존율은 이번 조회에서 확인하지 못했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "미확인. Open Targets DepMap 의존성 필드는 이번 조회에 포함하지 못했고 MET 증폭 또는 엑손 14 skipping 세포주의 의존성 근거는 논문(Engelman 2007, Tellier 2026)으로 갈음했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "구동 변이 세포주에서 MET 억제 의존성은 Engelman 2007(MET 증폭 세포주에서 MET 억제로 gefitinib 감수성 회복)에서 확인."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "TKI: 키나아제 의존성이 있는 구동 변이(엑손 14 skipping, 증폭)에서 반응하고 정상 조직 MET 신호도 줄어 부종 등이 생긴다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "ADC: 신호 억제가 아니라 표면 발현 세포에 페이로드를 전달하므로 과발현 구간에서 반응하고 페이로드 독성(신경병증, ILD)이 따른다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11",
+            "S12"
+          ]
+        },
+        {
+          "text": "이중특이: EGFR와 MET을 동시에 막아 EGFR TKI 내성 MET 우회를 겨냥한다(MARIPOSA-2에서 amivantamab 포함 병용이 무진행생존 개선).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S64"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "GAB1: MET이 인산화하는 어댑터로 SIGNOR에 다수 항목이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S63"
+          ]
+        },
+        {
+          "text": "PI3K/AKT: Reactome이 MET 활성화 경로로 등재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53"
+          ]
+        },
+        {
+          "text": "RAS/ERK: Reactome이 MET의 RAS 활성화 경로를 등재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S52"
+          ]
+        },
+        {
+          "text": "STAT3, PTK2(FAK): Reactome과 SIGNOR가 MET 하류로 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54",
+            "S55",
+            "S63"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "인산화 MET(활성화 고리 Tyr1234/1235)와 GAB1 인산화. SIGNOR가 Tyr1234, Tyr1235 인산화를 MET 활성 조절 부위로 기재한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S63"
+          ]
+        },
+        {
+          "text": "ctDNA의 MET 엑손 14 skipping 변이 또는 MET 복제수 변화. 임상 사용 근거는 이번 조사에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "MET 증폭은 EGFR TKI 억제 하에서 ERBB3와 PI3K를 통한 우회 신호를 제공한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "text": "MET 엑손 14 skipping 구동 종양은 MET 억제 시 신호와 의존수용체 기능을 모두 억제해야 종양 형성이 완전히 억제된다는 전임상 보고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S65"
+          ],
+          "note": "초록 전문이 아니라 제목 기준으로 요약했다."
+        },
+        {
+          "text": "EGFR와 MET은 서로 우회 경로로 작동하므로 병용이나 이중표적이 내성 대응 전략이다. amivantamab은 EGFR.json이 주 항목이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S20",
+            "S64"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "HGF 결합으로 MET이 활성화되고 활성화 고리가 인산화된다(Tyr1234, Tyr1235).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S51",
+            "S63"
+          ]
+        },
+        {
+          "text": "GAB1과 GRB2를 통해 RAS/ERK(증식, 형태 형성)와 PI3K/AKT(생존) 신호가 켜진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S52",
+            "S53"
+          ]
+        },
+        {
+          "text": "STAT3, PTK2(FAK), PTPN11(SHP2)이 이동, 침습, 신호 증폭에 기여한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54",
+            "S55",
+            "S56"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "edges": [
+          {
+            "source": "HGF",
+            "target": "MET",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6806942",
+            "note": "MET 수용체 활성화(리간드 결합과 자가인산화)"
+          },
+          {
+            "source": "MET",
+            "target": "RAS 신호",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8851805",
+            "note": "Reactome 경로 항목"
+          },
+          {
+            "source": "MET",
+            "target": "PI3K/AKT 신호",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8851907",
+            "note": "Reactome 경로 항목"
+          },
+          {
+            "source": "MET",
+            "target": "STAT3",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8875791",
+            "note": "Reactome 경로 항목"
+          },
+          {
+            "source": "MET",
+            "target": "PTK2(FAK) 신호",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8874081",
+            "note": "Reactome 경로 항목"
+          },
+          {
+            "source": "MET",
+            "target": "PTPN11(SHP2)",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8865999",
+            "note": "Reactome 경로 항목"
+          },
+          {
+            "source": "PTPN1, PTPN2, PTPRB, PTPRJ, PTPRG, CBL",
+            "target": "MET",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 탈인산화와 유비퀴틴화로 MET 활성 또는 양을 감소(Reactome 음성 조절 경로 R-HSA-6807004와 대응)"
+          },
+          {
+            "source": "MET",
+            "target": "GAB1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 인산화"
+          },
+          {
+            "source": "MET",
+            "target": "PTK2",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 인산화"
+          },
+          {
+            "source": "MET",
+            "target": "STAT3",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 인산화"
+          },
+          {
+            "source": "MET",
+            "target": "PTK2B",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 인산화"
+          },
+          {
+            "source": "MET",
+            "target": "CAV1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 인산화"
+          },
+          {
+            "source": "MET",
+            "target": "PARP1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 인산화"
+          },
+          {
+            "source": "MET",
+            "target": "IQGAP1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 인산화"
+          },
+          {
+            "source": "MET",
+            "target": "GRAP",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 결합"
+          },
+          {
+            "source": "MET",
+            "target": "GLMN",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "P08581",
+            "note": "SIGNOR: 재국재화"
+          },
+          {
+            "source": "MET",
+            "target": "Proliferation",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 표현형 연결, 분자 기전 아님"
+          },
+          {
+            "source": "MET",
+            "target": "Metastasis",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 표현형 연결, 분자 기전 아님"
+          },
+          {
+            "source": "MACC1",
+            "target": "MET",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 전사 조절로 MET 양 증가"
+          },
+          {
+            "source": "SP1",
+            "target": "MET",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 전사 조절로 MET 양 증가"
+          },
+          {
+            "source": "RELA",
+            "target": "MET",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 전사 조절로 MET 양 증가"
+          },
+          {
+            "source": "PAX3-FOXO1",
+            "target": "MET",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 융합 전사인자가 MET 발현 증가"
+          },
+          {
+            "source": "MECP2",
+            "target": "MET",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 전사 후 조절로 MET 양 감소"
+          },
+          {
+            "source": "FOXP2",
+            "target": "MET",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 전사 억제"
+          },
+          {
+            "source": "crizotinib",
+            "target": "MET",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "P08581",
+            "note": "SIGNOR: 화학적 억제(다중키나아제 억제제)"
+          }
+        ],
+        "note": "Reactome(MET 관련 경로 R-HSA-6806942 이하)과 SIGNOR(P08581, MET이 한쪽 끝인 81행)에서 핵심 연결 25개를 발췌했다. WikiPathways는 이번 작성에서 조회하지 않았다. evidence_level은 임시 규칙이다. 상은 Reactome 표준 경로, 중은 SIGNOR가 기전(인산화, 결합, 전사 조절)을 명시한 연결, 하는 증식과 전이 같은 표현형 연결이다. SIGNOR 점수 원값은 보존하지 않았다. 스키마 문제로 노트에 기록했다."
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 상피에서 HGF 의존적으로 단기 켜지는 MET 신호와, 엑손 14 skipping, 증폭, 과발현, 융합에서 리간드 의존이 약해지거나 신호가 지속되는 상태를 나란히 비교한다. TKI는 키나아제 도메인, 항체와 ADC는 세포외 부위, EGFR TKI 내성에서는 MET이 ERBB3와 PI3K로 우회하는 경로를 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "생식세포 MET 키나아제 도메인 변이가 조기 발병 유전성 유두상 신세포암과 연결되며 Open Targets 유전 연관 점수도 높다(유두상 신세포암 0.92, 점수는 확률이 아님).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S58"
+          ]
+        },
+        {
+          "text": "체세포 드라이버로는 MET 엑손 14 skipping이 38,028례 중 0.6퍼센트, 폐선암에서 3퍼센트다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "유전성 신세포암의 생식세포 인과는 상 후보지만 현재 치료 대상 적응증(폐암 체세포 변이, 증폭, 과발현)과 직접 일치하지 않는다. 독립 코호트 재현은 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S59"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "인과(생식세포)와 적응증 지지(체세포 드라이버)를 구분했다. 대표는 낮은 쪽(체세포 드라이버 중).",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "생식세포 MET 활성화 변이(유전성 유두상 신세포암)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "가계 연구와 Open Targets 연관 점수 모두 높으나 독립 재현은 직접 확인하지 못해 상 후보로 둔다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S59",
+                "S58"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "기준 5-1이 인과를 묻는지 적응증 지지를 묻는지 정해야 한다."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "체세포 드라이버(엑손 14 skipping, 증폭)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "Cancer Gene Census 등급은 직접 확인하지 못했으나 체세포 구동 변이로 반복되고 억제제 반응이 확인된다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S1",
+                "S3"
+              ]
+            }
+          ],
+          "representative": true
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "MET 증폭 폐암 세포주에서 MET 억제가 gefitinib 감수성을 회복시켰고, 증폭이 ERBB3와 PI3K 경유로 내성을 만든다는 기전이 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "text": "MET 엑손 14 skipping 구동 종양 형성을 억제하려면 신호와 의존수용체 기능을 모두 겨냥해야 한다는 2026년 Cancer Research 보고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S65"
+          ]
+        },
+        {
+          "text": "엑손 14 변이 세포에서 MET 억제제 감수성이 시험관에서 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "MET 유전적 제거(CRISPR 등)와 약리 억제의 독립 모델 재현은 이번 조사에서 직접 확인하지 못했다. 상 기준(유전적 제거와 약리 억제 모두, 독립 2개 이상 모델)을 충족하는지 불확실해 낮은 쪽을 택했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 제거와 약리 억제를 함께 보여주는 원문을 확인하지 못해 중으로 두었다. 상 후보이며 사용자 판단 필요."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "엑손 14 skipping은 GEOMETRY mono-1과 VISION 단일군 반응률(미치료 68퍼센트, 57퍼센트)이 근거다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "c-Met 과발현은 단일군 LUMINOSITY(반응률 35퍼센트)와 onartuzumab 3상 음성이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S66",
+            "S13"
+          ]
+        },
+        {
+          "text": "EGFR TKI 내성 MET 증폭 또는 과발현은 SACHI와 SAFFRON 무작위 3상이 양성이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S20"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "ADC와 항체 계열은 표적 발현과 페이로드 효과가 분리되지 않는다. METLung(MET IHC 양성 선택)에서 항체 단독 전략은 음성이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S11"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대표는 가장 낮은 하(엑손 14 skipping, 과발현, 융합). 가장 앞선 범위(V5 EGFR TKI 내성 MET 증폭)는 상.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "MET 엑손 14 skipping",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "GEOMETRY mono-1(NCT02414139), VISION(NCT02864992) 단일군 반응률.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S4"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "MET 과발현",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "LUMINOSITY(NCT03539536) 단일군, 확증 3상 진행 중.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S66",
+                "S24"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "MET 증폭(1차 구동형)과 융합",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군 코호트 또는 지역 공시 근거만 있다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S7",
+                "S10"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2",
+            "V4"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "EGFR TKI 내성 MET 증폭 또는 과발현",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "SACHI(NCT05015608)와 SAFFRON(NCT05261399) 무작위 3상 양성, 중국 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S17",
+                "S20",
+                "S37"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V5"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "MET 억제는 인간 종양 이식 모델에서 평가되며 인간 HGF와 마우스 MET의 종간 교차 반응성, 간 재생 중심 정상 조직 독성(부종 등)의 동물 재현성은 이번 조사에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "PDX와 세포주 모델의 이질성도 한계."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "미확인. 항체(onartuzumab, teliso-V)와 ADC의 마우스, 원숭이 교차 반응성은 이번 조사에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "독성 시험 동물 선택의 해석 한계는 원문 확인 후 기재 필요."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "활성화 고리 인산화 MET(Tyr1234/1235), 하류 GAB1 인산화. 임상 PD 사용 근거는 이번 조사에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S63"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "onartuzumab + erlotinib는 MET IHC 양성 NSCLC 3상에서 전체생존이 오히려 짧았다(6.8 대 9.1개월, 위험비 1.27). 반면 teliso-V는 같은 IHC 개념에서 반응률 35퍼센트로 가속승인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S11"
+        ],
+        "note": "항체 모달리티와 ADC 모달리티 차이이며 선택 기준(IHC 컷오프)이 시험마다 다르다."
+      },
+      {
+        "text": "MET 증폭은 복제수 10 이상(capmatinib 반응 29-40퍼센트)과 10 미만(7-12퍼센트)에서 반응이 크게 달라 증폭 정의가 약효를 가른다. SAVANNAH 후속 분석은 검출법과 컷오프를 재평가했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S67"
+        ]
+      },
+      {
+        "text": "tivantinib은 MET 고발현 간세포암 3상 METIV-HCC에서 전체생존을 개선하지 못했다(위험비 0.97).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S68"
+        ],
+        "note": "이 약이 선택적 MET 억제제인지는 확인하지 못했다."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "MET 과발현 ADC의 효과가 표적 발현 때문인지 페이로드 때문인지 구분되는가(낮은 발현에서의 반응).",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "TeliMET 3상과 중간 발현군(25퍼센트 이상 50퍼센트 미만, 반응률 23.8퍼센트) 자료로 판단 필요."
+      },
+      {
+        "text": "EGFR TKI 내성 MET에서 TKI 병용 대 이중항체 대 ADC의 우열은 직접 비교가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "MET 증폭의 최적 정의(FISH, NGS, IHC 조합)와 검사 통일.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "엑손 14 skipping 1차 치료에서 TKI 대 면역항암제 비교 무작위 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "소분자 MET TKI(capmatinib, tepotinib, savolitinib, vebreltinib)",
+        "binding_site": "키나아제 도메인 ATP 부위(세부 결합 유형 미확인)",
+        "resistance": "미확인(이차 키나아제 도메인 변이와 우회 신호가 알려져 있으나 이번 조사에서 직접 확인하지 못함)",
+        "assessment": {
+          "text": "capmatinib과 tepotinib이 FDA 승인되었고 savolitinib과 vebreltinib은 중국에서 승인되었다. Open Targets는 소분자 고품질 포켓과 리간드를 인정한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S40",
+            "S10",
+            "S58"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V4",
+          "V5"
+        ]
+      },
+      {
+        "modality": "단일클론항체(onartuzumab 1가 항체, rilotumumab HGF 중화)",
+        "binding_site": "수용체 세포외부위(onartuzumab), 리간드 HGF(rilotumumab)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "두 항체 모두 무작위 3상에서 이득이 없거나 해로움이 있어 개발이 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S47"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "ADC(telisotuzumab vedotin, MMAE; telisotuzumab adizutecan, topoisomerase 억제 페이로드)",
+        "binding_site": "표면 c-Met 세포외부위",
+        "resistance": "미확인(페이로드 내성과 MET 발현 하향 가능성은 이번 조사에서 확인하지 못함)",
+        "assessment": {
+          "text": "teliso-V는 FDA 가속승인되었고 teliso-adizutecan은 대장암 1상에서 반응률 15.6퍼센트를 보이고 3상급 시험으로 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S62",
+            "S69",
+            "S33"
+          ]
+        },
+        "variant_ids": [
+          "V3",
+          "V5"
+        ]
+      },
+      {
+        "modality": "EGFR x MET 이중특이 항체(amivantamab)",
+        "binding_site": "EGFR와 MET 세포외부위(EGFR.json과 교차 참조)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "RYBREVANT은 EGFR 감작 변이 NSCLC에 lazertinib 병용 또는 화학요법 병용으로 FDA 승인된다. MET 증폭 자체를 선택 기준으로 하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S64"
+          ],
+          "note": "EGFR.json이 주 항목이며 이 파일은 MET 가지 관점의 교차 참조다."
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "modality": "EGFR x MET 이중특이 ADC(HS-20122)와 EGFR TKI 병용",
+        "binding_site": "EGFR와 c-MET 세포외부위",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "HS-20122는 1상 시험(NCT06927570) 중이며 Bayer가 중국 외 권리를 라이선스했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50",
+            "S30"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "MET은 정상 간세포, 위, 소장, 대장 상피, 식도와 피부 기저 각질세포에 발현하고 간, 위장관, 갑상선, 신장에서 높으며 뇌에도 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ],
+          "note": "면역조직화학 단일세포 자료의 정량 분포는 이번에 확인하지 못했다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "capmatinib 말초부종 59퍼센트(3-4등급 13퍼센트), tepotinib 부종 81퍼센트(3-4등급 16퍼센트). 부종은 TKI 계열 반복 이상반응이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "capmatinib과 tepotinib 라벨에 ILD/pneumonitis 경고가 있다(capmatinib 4.8퍼센트, tepotinib 2퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "capmatinib 라벨에 간독성, 췌장 독성, 광과민성 경고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "MET TKI 4종(capmatinib, tepotinib, savolitinib, vebreltinib)의 보고에서 말초부종이 가장 흔하다(savolitinib 62퍼센트, vebreltinib 82.7퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S49",
+            "S9"
+          ],
+          "note": "임상 시험별 비교는 직접 비교가 아니다."
+        },
+        {
+          "text": "항체 계열은 사망 증가(rilotumumab, 사망 14퍼센트 대 10퍼센트)와 생존 단축(onartuzumab)이 보고되어 계열 안전성 신호로 해석된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S13"
+          ],
+          "note": "원인 귀속은 미해결이다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 용량 대비 효과와 독성의 정량 치료역 산출 근거를 이번 조사에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "TKI는 용량 조절로 부종 관리, ADC는 신경병증과 ILD로 용량 조절과 중단(30퍼센트)이 필요하다."
+      },
+      "toxicity_items": [
+        {
+          "event": "말초부종(3-4등급 13퍼센트)",
+          "rate": "59퍼센트(전체 등급)",
+          "drug": "capmatinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨에 부종 59퍼센트, 3-4등급 13퍼센트로 기재(N=373).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "부종(3-4등급 16퍼센트)",
+          "rate": "81퍼센트(전체 등급)",
+          "drug": "tepotinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨에 부종 81퍼센트(3-4등급 16퍼센트)로 기재되고 부종이 영구 중단 원인의 8퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "말초신경병증(3등급 11퍼센트)",
+          "rate": "51퍼센트",
+          "drug": "telisotuzumab vedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨에 말초신경병증 51퍼센트, 3등급 11퍼센트로 기재되며 페이로드 귀속은 라벨에 구분되어 있지 않다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "event": "ILD/pneumonitis(3등급 3퍼센트)",
+          "rate": "10퍼센트",
+          "drug": "telisotuzumab vedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨에 ILD/pneumonitis 10퍼센트(3등급 3퍼센트)로 기재된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "event": "치명적 이상반응 5퍼센트, 부작용 영구 중단 30퍼센트",
+          "rate": "5퍼센트, 30퍼센트",
+          "drug": "telisotuzumab vedotin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨의 안전성 집단 168명 기준.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "MET 엑손 14 skipping 빈도(전체 암종)",
+          "value": "0.6",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "unit": "퍼센트",
+          "population": "종합 유전체 프로파일 38,028례 중 221례",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "검체 선택(임상 검사 의뢰 검체) 편향 가능.",
+          "effect_measure": "proportion"
+        },
+        {
+          "name": "MET 엑손 14 skipping 빈도(폐선암)",
+          "value": "3",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "unit": "퍼센트",
+          "population": "폐선암",
+          "variant_ids": [
+            "V1"
+          ],
+          "effect_measure": "proportion"
+        },
+        {
+          "name": "c-Met 단백질 과발현 빈도(비편평 NSCLC 실제 진료)",
+          "value": "25",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "unit": "퍼센트",
+          "population": "비편평 NSCLC 305례(IHC)",
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "컷오프 정의는 초록에서 확인하지 못했다. 단일 코호트이며 AbbVie 소속 저자 포함.",
+          "effect_measure": "proportion"
+        },
+        {
+          "name": "MET 증폭 빈도(FISH, 비편평 NSCLC 실제 진료)",
+          "value": "9",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "unit": "퍼센트",
+          "population": "FISH 자료가 있는 212례",
+          "variant_ids": [
+            "V2"
+          ],
+          "effect_measure": "proportion"
+        },
+        {
+          "name": "EGFR TKI 내성 검체 중 MET 증폭 빈도",
+          "value": "22",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ],
+          "unit": "퍼센트",
+          "population": "gefitinib 또는 erlotinib 내성 폐암 검체 18례 중 4례",
+          "variant_ids": [
+            "V5"
+          ],
+          "note": "표본이 매우 작아 근거 약함. 현재 osimertinib 진행 후 빈도는 확인하지 못했다.",
+          "effect_measure": "proportion",
+          "numerator": "4",
+          "denominator": "18"
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "capmatinib (TABRECTA)",
+          "criterion": "MET 엑손 14 skipping을 일으키는 변이",
+          "assay": "FDA 승인 검사(FoundationOne CDx로 재검사 일치도 99퍼센트, 72/73)",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "tepotinib (TEPMETKO)",
+          "criterion": "MET 엑손 14 skipping 변경",
+          "assay": "FDA 승인(authorized) 검사. VISION은 PCR 또는 NGS, 조직과 혈장 사용",
+          "source_ids": [
+            "S6"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "telisotuzumab vedotin (EMRELIS)",
+          "criterion": "c-Met 고발현: 3+ 막 염색 종양세포 50퍼센트 이상",
+          "assay": "VENTANA MET (SP44) RxDx(FDA 승인 검사). 임상 시험 중심 검사는 SP44 CTA",
+          "source_ids": [
+            "S11"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "savolitinib + osimertinib(SAVANNAH)",
+          "criterion": "MET IHC 3+ 90퍼센트 이상 및/또는 FISH 10 이상(복제수)",
+          "assay": "IHC와 FISH",
+          "source_ids": [
+            "S18"
+          ],
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "program": "savolitinib + osimertinib(SACHI)",
+          "criterion": "MET 증폭(기준 미확인)",
+          "assay": "미확인",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "program": "savolitinib + osimertinib(SAFFRON)",
+          "criterion": "MET 과발현 및/또는 증폭(SAVANNAH 컷오프 기반, 2차 보도)",
+          "assay": "미확인",
+          "source_ids": [
+            "S26"
+          ],
+          "variant_ids": [
+            "V5"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "FDA 라벨에 capmatinib은 FoundationOne CDx(조직), tepotinib은 FDA 승인 검사, teliso-V는 VENTANA MET (SP44) RxDx로 동반진단이 지정되어 있다. 일본은 tepotinib(액체와 조직 생검 겸용)과 capmatinib(FoundationOne CDx 2020-05-25)이 동반진단과 함께 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S11",
+            "S42",
+            "S41"
+          ],
+          "note": "판정 기준이 약제마다 다르다(엑손 14 skipping은 유전자 검사, 과발현은 IHC 컷오프 50퍼센트)."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 MET 엑손 14 skipping NSCLC 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "전 세계 또는 미국",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "산출식을 만들지 않았다. 빈도 3퍼센트(폐선암)와 연간 신규 환자 수 출처를 이번에 확인하지 못했다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준일 2026-12-24. 검색: ClinicalTrials.gov API 약물명 검색(savolitinib 폐암 3상, telisotuzumab 3상, capmatinib/tepotinib 3상, HS-20122, amivantamab MET, tepotinib 2/3상), Drugs@FDA, openFDA 라벨, Bigdata.com 공시 검색(중국과 일본 승인). 약물 단위로 센다. 연구자 주도 시험(COMET 등)은 집계에서 제외하고 note에만 적는다. 다중키나아제 억제제(cabozantinib, crizotinib, zanzalintinib 등)는 선택적 MET 프로그램이 아니라 제외했다. onartuzumab, rilotumumab, tivantinib은 failures에 둔다. REGN5093-M114, SHR-A1403 등 다른 MET ADC는 이번 조사에서 확인하지 못해 누락 가능성이 있다.",
+      "programs": [
+        {
+          "drug": "capmatinib (TABRECTA)",
+          "company": "Novartis",
+          "modality": "소분자 MET TKI",
+          "highest_phase": "승인",
+          "line": "1차와 이전 치료 후",
+          "indication": "MET 엑손 14 skipping 전이성 NSCLC",
+          "key_trials": [
+            "NCT02414139",
+            "NCT04427072",
+            "NCT04816214"
+          ],
+          "status": "FDA 가속승인 2020-05-06, 효능 보충신청 승인 2022-08-10(정규 승인 전환). 일본 2020-06-29. 라벨 효력 2026-10-26. GEOMETRY-III와 GEOMETRY-E 3상은 종료. 중국 승인은 미확인",
+          "source_ids": [
+            "S5",
+            "S22",
+            "S41",
+            "S3",
+            "S35",
+            "S46"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "FDA",
+            "일본"
+          ]
+        },
+        {
+          "drug": "tepotinib (TEPMETKO)",
+          "company": "Merck KGaA (미국 EMD Serono)",
+          "modality": "소분자 MET TKI",
+          "highest_phase": "승인",
+          "line": "1차와 이전 치료 후",
+          "indication": "MET 엑손 14 skipping 전이성 NSCLC. osimertinib 병용은 2상",
+          "key_trials": [
+            "NCT02864992",
+            "NCT03940703",
+            "NCT06908993"
+          ],
+          "status": "일본 2020-03-25(세계 최초 승인), FDA 가속승인 2021-02-03, 정규 전환 2024-02-15. 라벨 효력 2026-12-15. 중국 승인은 미확인. COMET 3상(연구자 주도) 모집 중",
+          "source_ids": [
+            "S6",
+            "S23",
+            "S42",
+            "S4",
+            "S19",
+            "S70",
+            "S43"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ],
+          "approved_regions": [
+            "FDA",
+            "일본"
+          ]
+        },
+        {
+          "drug": "savolitinib (ORPATHYS)",
+          "company": "HUTCHMED (AstraZeneca와 공동 개발)",
+          "modality": "소분자 MET TKI",
+          "highest_phase": "승인",
+          "line": "단독은 이전 치료 후 또는 화학요법 불가, 병용은 EGFR TKI 진행 후",
+          "indication": "MET 엑손 14 skipping NSCLC(중국), EGFR TKI 진행 후 MET 증폭 NSCLC(osimertinib 병용, 중국)",
+          "key_trials": [
+            "NCT05015608",
+            "NCT05261399",
+            "NCT05009836",
+            "NCT04923945",
+            "NCT03778229"
+          ],
+          "status": "중국 조건부 승인 2021-06-22, osimertinib 병용 승인 2025-06(2차 보도). SAFFRON 3상 양성(NEJM 2026-10-25). FDA NDA 제출은 2026-09-29 보도(2차). SANOVO 1차 3상 진행",
+          "source_ids": [
+            "S40",
+            "S37",
+            "S26",
+            "S20",
+            "S17",
+            "S36",
+            "S27",
+            "S31",
+            "S71",
+            "S72"
+          ],
+          "variant_ids": [
+            "V1",
+            "V5"
+          ],
+          "approved_regions": [
+            "중국"
+          ]
+        },
+        {
+          "drug": "vebreltinib",
+          "company": "Avistone(중국, Beijing Pearl 자회사) / Apollomics(중국 외)",
+          "modality": "소분자 MET TKI",
+          "highest_phase": "승인",
+          "line": "이전 치료 후",
+          "indication": "MET 엑손 14 skipping NSCLC, MET 증폭 NSCLC, PTPRZ1-MET 융합 교모세포종(중국)",
+          "key_trials": [
+            "NCT04258033"
+          ],
+          "status": "NMPA 조건부 승인 2023-11(엑손 14 skipping), 2024-04(융합 교모세포종), 2025-06(MET 증폭 NSCLC). 모두 Apollomics 공시 기준이며 NMPA 원문은 미확인",
+          "source_ids": [
+            "S10",
+            "S15",
+            "S73",
+            "S9"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V4"
+          ],
+          "approved_regions": [
+            "중국"
+          ]
+        },
+        {
+          "drug": "glumetinib (gumarontinib)",
+          "company": "Haihe Biopharma",
+          "modality": "소분자 MET TKI",
+          "highest_phase": "미확인",
+          "line": "미확인",
+          "indication": "c-MET 양성 NSCLC(1/2상 등록)",
+          "key_trials": [
+            "NCT04270591"
+          ],
+          "status": "NMPA 승인 여부는 1차 출처로 확인하지 못함(검색 결과 없음). 승인되었다는 이전 인식은 미확인으로 둔다",
+          "source_ids": [
+            "S74"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "telisotuzumab vedotin (EMRELIS)",
+          "company": "AbbVie",
+          "modality": "MMAE ADC",
+          "highest_phase": "승인",
+          "line": "이전 전신 치료 후(2차 이상)",
+          "indication": "c-Met 고발현 비편평 EGFR 야생형 NSCLC",
+          "key_trials": [
+            "NCT03539536",
+            "NCT04928846",
+            "NCT06093503"
+          ],
+          "status": "FDA 가속승인 2025-05-14(반응률과 반응 지속 기간 기반), 라벨 효력 2025-05-25. TeliMET NSCLC-01 확증 3상 모집 중, osimertinib 병용 3상은 전략적 사유로 철회",
+          "source_ids": [
+            "S11",
+            "S38",
+            "S66",
+            "S24",
+            "S75",
+            "S12"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "approved_regions": [
+            "FDA"
+          ]
+        },
+        {
+          "drug": "telisotuzumab adizutecan (ABBV-400, Temab-A)",
+          "company": "AbbVie",
+          "modality": "topoisomerase 억제 페이로드 ADC",
+          "highest_phase": "3상",
+          "line": "대장암 3차 이후, 1차 췌장암, EGFR 변이 폐암 병용",
+          "indication": "c-Met 발현 대장암, 췌관선암, NSCLC",
+          "key_trials": [
+            "NCT07525206",
+            "NCT07490301",
+            "NCT07821684",
+            "NCT07155187",
+            "NCT07005102"
+          ],
+          "status": "3상 AndroMETa-CRC 모집 중, 2/3상 3건(NSCLC 2건, PDAC 1건)과 3상 NSCLC 1건(모집 전). 2026-10 FDA 혁신치료제 지정 보도는 원문 미확인으로 제외",
+          "source_ids": [
+            "S33",
+            "S45",
+            "S32",
+            "S28",
+            "S44",
+            "S62"
+          ],
+          "variant_ids": [
+            "V3",
+            "V5"
+          ]
+        },
+        {
+          "drug": "amivantamab (RYBREVANT)",
+          "company": "Janssen Biotech (Johnson & Johnson)",
+          "modality": "EGFR x MET 이중특이 항체",
+          "highest_phase": "승인",
+          "line": "EGFR 변이 1차(lazertinib 병용), TKI 진행 후",
+          "indication": "EGFR 변이 NSCLC. MET 증폭 자체는 선택 기준이 아님",
+          "key_trials": [
+            "NCT04988295",
+            "NCT04487080"
+          ],
+          "status": "FDA 최초 승인 2021-05-21(Drugs@FDA), 라벨 효력 2025-11-11. EGFR.json이 주 항목이며 이 파일은 교차 참조",
+          "source_ids": [
+            "S39",
+            "S76",
+            "S29",
+            "S77",
+            "S64"
+          ],
+          "variant_ids": [
+            "V5"
+          ],
+          "approved_regions": [
+            "FDA"
+          ]
+        },
+        {
+          "drug": "HS-20122",
+          "company": "Hansoh Pharma (Bayer가 중국 외 권리 보유, 효력은 반독점 승인 후)",
+          "modality": "EGFR x c-MET 이중특이 ADC",
+          "highest_phase": "1상",
+          "line": "고형암",
+          "indication": "진행성 고형암(NSCLC 포함)",
+          "key_trials": [
+            "NCT06927570"
+          ],
+          "status": "1상 모집 중. Bayer 라이선스 2026-11-25(반독점 승인 조건)",
+          "source_ids": [
+            "S50",
+            "S30"
+          ],
+          "variant_ids": [
+            "V3",
+            "V5"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "capmatinib",
+        "trial_id": "NCT02414139",
+        "metrics": [
+          {
+            "name": "객관 반응률(미치료)",
+            "value": "68",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 55-80",
+            "arm": "capmatinib",
+            "population": "MET 엑손 14 skipping 미치료 60명(라벨, BIRC)",
+            "trial_id": "NCT02414139",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "rate"
+          },
+          {
+            "name": "객관 반응률(이전 치료)",
+            "value": "44",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 34-54",
+            "arm": "capmatinib",
+            "population": "이전 치료 100명(라벨, BIRC)",
+            "trial_id": "NCT02414139",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "NEJM 2020 초기 자료(69명 41퍼센트, 28명 68퍼센트)와 표본과 자료 시점이 다르다.",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "반응 지속 기간 중앙값(미치료)",
+            "value": "16.6",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "개월",
+            "ci": "95% CI 8.4-22.1",
+            "arm": "capmatinib",
+            "population": "미치료",
+            "trial_id": "NCT02414139",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "말초부종 59퍼센트, 영구 중단 17퍼센트, ILD 4.8퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tepotinib",
+        "trial_id": "NCT02864992",
+        "metrics": [
+          {
+            "name": "객관 반응률(미치료)",
+            "value": "57",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 49-65",
+            "arm": "tepotinib",
+            "population": "MET 엑손 14 skipping 미치료 164명(라벨, BIRC)",
+            "trial_id": "NCT02864992",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "rate"
+          },
+          {
+            "name": "객관 반응률(이전 치료)",
+            "value": "45",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 37-53",
+            "arm": "tepotinib",
+            "population": "이전 치료 149명(라벨, BIRC)",
+            "trial_id": "NCT02864992",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "부종 81퍼센트(3-4등급 16퍼센트), 영구 중단 25퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "telisotuzumab vedotin",
+        "trial_id": "NCT03539536",
+        "metrics": [
+          {
+            "name": "객관 반응률(c-Met 고발현, 라벨)",
+            "value": "35",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 24-46",
+            "arm": "telisotuzumab vedotin",
+            "population": "EGFR 야생형 비편평 고발현 84명",
+            "trial_id": "NCT03539536",
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "rate"
+          },
+          {
+            "name": "반응 지속 기간 중앙값",
+            "value": "7.2",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "unit": "개월",
+            "ci": "95% CI 4.2-12",
+            "arm": "telisotuzumab vedotin",
+            "population": "반응자 29명",
+            "trial_id": "NCT03539536",
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "객관 반응률(고발현 34.5퍼센트, 중간 발현 23.8퍼센트)",
+            "value": "29.2",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 22.4-36.7",
+            "arm": "telisotuzumab vedotin",
+            "population": "고발현과 중간 발현 합산 168명(갱신 분석)",
+            "trial_id": "NCT03539536",
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "중간 발현은 승인 적응증이 아니다.",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "말초신경병증 51퍼센트(3등급 11퍼센트), ILD 10퍼센트, 영구 중단 30퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "savolitinib + osimertinib (SACHI)",
+        "trial_id": "NCT05015608",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(ITT)",
+            "value": "8.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.34(95% CI 0.23-0.49), p<0.0001",
+            "arm": "savolitinib + osimertinib",
+            "population": "EGFR 변이, MET 증폭, EGFR TKI 진행 후 211명",
+            "trial_id": "NCT05015608",
+            "variant_ids": [
+              "V5"
+            ],
+            "effect_measure": "median",
+            "comparator": "백금 이중제 화학요법 4.5개월"
+          },
+          {
+            "name": "3세대 EGFR TKI 미노출 무진행생존 중앙값",
+            "value": "9.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.34(95% CI 0.21-0.56)",
+            "arm": "savolitinib + osimertinib",
+            "population": "3세대 TKI 미노출 137명",
+            "trial_id": "NCT05015608",
+            "variant_ids": [
+              "V5"
+            ],
+            "effect_measure": "median",
+            "comparator": "화학요법 5.4개월"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 중 발생 이상반응이 병용군 57퍼센트, 화학요법군 57퍼센트로 같았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "savolitinib + osimertinib (SAFFRON)",
+        "trial_id": "NCT05261399",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(BICR)",
+            "value": "7.6",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S25",
+              "S20"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.55(95% CI 0.42-0.72), P<0.001",
+            "arm": "savolitinib + osimertinib",
+            "population": "EGFR 변이, MET 과발현 또는 증폭, osimertinib 진행 후 338명(보도)",
+            "trial_id": "NCT05261399",
+            "variant_ids": [
+              "V5"
+            ],
+            "note": "수치는 OncLive 보도 기준이며 NEJM 초록에서 확인하지 못했다.",
+            "effect_measure": "median",
+            "comparator": "백금 이중제 5.4개월"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "17.8",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S25",
+              "S20"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.68(95% CI 0.50-0.91), P=0.010",
+            "arm": "savolitinib + osimertinib",
+            "population": "동일",
+            "trial_id": "NCT05261399",
+            "variant_ids": [
+              "V5"
+            ],
+            "note": "성숙도 53퍼센트. OncLive 보도 기준.",
+            "effect_measure": "median",
+            "comparator": "화학요법 12.9개월"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 40퍼센트 대 52퍼센트(보도).",
+            "kind": "fact",
+            "certainty": "estimate",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "vebreltinib",
+        "trial_id": "NCT04258033",
+        "metrics": [
+          {
+            "name": "객관 반응률(코호트 1)",
+            "value": "75",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 61.1-86",
+            "arm": "vebreltinib",
+            "population": "MET 엑손 14 skipping NSCLC 52명(35명 미치료)",
+            "trial_id": "NCT04258033",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "rate"
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "14.1",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "unit": "개월",
+            "arm": "vebreltinib",
+            "population": "동일",
+            "trial_id": "NCT04258033",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "말초부종 82.7퍼센트, QT 연장 30.8퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "savolitinib (단독, 엑손 14 skipping)",
+        "trial_id": "NCT04923945",
+        "metrics": [
+          {
+            "name": "객관 반응률(IRC, 미치료 87명)",
+            "value": "62",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S49"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 51-72",
+            "arm": "savolitinib",
+            "population": "미치료 MET 엑손 14 skipping NSCLC 87명(중국)",
+            "trial_id": "미확인",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "이 논문의 시험 NCT 번호는 확인하지 못했다. NCT04923945는 3b상 확증 시험이다.",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "말초부종 62퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S49"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tepotinib + osimertinib (INSIGHT 2)",
+        "trial_id": "NCT03940703",
+        "metrics": [
+          {
+            "name": "객관 반응률(FISH 확인 MET 증폭, 98명)",
+            "value": "50.0",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 39.7-60.3",
+            "arm": "tepotinib + osimertinib",
+            "population": "osimertinib 1차 진행 후 MET 증폭",
+            "trial_id": "NCT03940703",
+            "variant_ids": [
+              "V5"
+            ],
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "치료 관련 사망 4명(3퍼센트, 폐렴 등), 3등급 이상 말초부종 5퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "amivantamab 병용 (MARIPOSA-2, EGFR 파일 교차 참조)",
+        "trial_id": "NCT04988295",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(amivantamab + 화학요법)",
+            "value": "6.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S64"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.48(P<0.001)",
+            "arm": "amivantamab + 화학요법",
+            "population": "osimertinib 진행 후 EGFR 변이 NSCLC",
+            "trial_id": "NCT04988295",
+            "variant_ids": [
+              "V5"
+            ],
+            "note": "MET 증폭 선택 시험이 아니다.",
+            "effect_measure": "median",
+            "comparator": "화학요법 4.2개월"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "혈액학적, EGFR 관련, MET 관련 독성이 주 이상반응이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S64"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "백금 기반 이중제 화학요법(SACHI 대조군)",
+        "trial_id": "NCT05015608",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(ITT)",
+            "value": "4.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.34(병용 대비)",
+            "arm": "화학요법",
+            "population": "EGFR 변이 MET 증폭 EGFR TKI 진행 후",
+            "trial_id": "NCT05015608",
+            "variant_ids": [
+              "V5"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "regimen": "백금 + pemetrexed 화학요법(SAFFRON 대조군)",
+        "trial_id": "NCT05261399",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "5.4",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "SAFFRON 대조군(보도)",
+            "trial_id": "NCT05261399",
+            "variant_ids": [
+              "V5"
+            ],
+            "effect_measure": "median"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "12.9",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "개월",
+            "arm": "화학요법",
+            "population": "SAFFRON 대조군(보도)",
+            "trial_id": "NCT05261399",
+            "variant_ids": [
+              "V5"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "regimen": "erlotinib(METLung 대조군, 이전 치료 후 MET IHC 양성)",
+        "trial_id": "NCT01456325",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "9.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "unit": "개월",
+            "ci": "onartuzumab 병용 6.8개월, 위험비 1.27",
+            "arm": "erlotinib + placebo",
+            "population": "이전 치료 후 MET IHC 양성 NSCLC",
+            "trial_id": "NCT01456325",
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "median"
+          }
+        ],
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "regimen": "docetaxel(TeliMET NSCLC-01, GEOMETRY-III 대조군)",
+        "trial_id": "NCT04928846",
+        "metrics": [
+          {
+            "name": "대조군 성적",
+            "value": "미확인",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [],
+            "arm": "docetaxel",
+            "population": "c-Met 고발현 이전 치료 후",
+            "trial_id": "NCT04928846",
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "시험이 진행 중이며 이번 조사에서 대조군 성적 자료를 확인하지 못했다."
+          }
+        ],
+        "source_ids": [
+          "S24",
+          "S35"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "onartuzumab + erlotinib (METLung, NCT01456325)",
+        "stage_stopped": "3상 완료, 음성",
+        "reason": {
+          "text": "전체생존 6.8 대 9.1개월(위험비 1.27, 95% CI 0.98-1.65), 무진행생존 위험비 0.99. MET FISH와 유전자 발현 탐색에서도 이득이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S14"
+          ]
+        },
+        "source_ids": [
+          "S13",
+          "S14"
+        ]
+      },
+      {
+        "program": "rilotumumab + ECX (RILOMET-1, NCT01697072)",
+        "stage_stopped": "3상 투여 조기 중단",
+        "reason": {
+          "text": "MET 양성 위식도 접합부암 1차에서 사망이 더 많아(전체생존 8.8 대 10.7개월, 위험비 1.34) 독립 자료감시위원회 권고로 모든 투여가 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S48"
+          ]
+        },
+        "source_ids": [
+          "S47",
+          "S48"
+        ]
+      },
+      {
+        "program": "tivantinib (METIV-HCC, NCT01755767)",
+        "stage_stopped": "3상 완료, 음성",
+        "reason": {
+          "text": "MET 고발현 간세포암 2차에서 전체생존 8.4 대 9.1개월(위험비 0.97, p=0.81).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S68",
+            "S78"
+          ]
+        },
+        "source_ids": [
+          "S68",
+          "S78"
+        ]
+      },
+      {
+        "program": "capmatinib 3상 GEOMETRY-III(NCT04427072), GEOMETRY-E(NCT04816214)",
+        "stage_stopped": "3상 종료",
+        "reason": {
+          "text": "두 시험 모두 Novartis가 사업적 이유로 종료했다. GEOMETRY-III는 안전성과 무관한 회사 결정이며 22명이 등록되었고 GEOMETRY-E는 무작위 단계가 시작되지 않았다(6명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S46"
+          ]
+        },
+        "source_ids": [
+          "S35",
+          "S46"
+        ]
+      },
+      {
+        "program": "teliso-V + osimertinib (NCT06093503)",
+        "stage_stopped": "3상 철회",
+        "reason": {
+          "text": "시작 전 철회, 사유는 전략적 고려로 기재되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S75"
+          ]
+        },
+        "source_ids": [
+          "S75"
+        ]
+      },
+      {
+        "program": "vebreltinib 아시아 라이선스(LaunXP)",
+        "stage_stopped": "계약 해지",
+        "reason": {
+          "text": "Apollomics가 2026-06-11 LaunXP 계약을 해지했다(선급 1000만 달러 중 620만 달러만 수령, 잔액 미납). LaunXP는 이의를 제기했고 분쟁 절차가 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "엑손 14 skipping 1차와 후속 치료는 승인 약물 2종과 중국 약물이 선점했다. 진입 여지는 내성 기전 대응과 중추신경계 전이, 부종이 적은 프로파일이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S9"
+        ]
+      },
+      {
+        "text": "EGFR TKI 내성 MET 증폭은 savolitinib 병용 3상 2건이 양성이나 중국 중심이며 FDA 승인 전이다. 병용 TKI 대비 이중표적 ADC, 이중항체의 우위를 보이는 비교 시험이 비어 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S17",
+          "S20",
+          "S26",
+          "S28"
+        ]
+      },
+      {
+        "text": "MET 융합과 비폐암(대장암, 췌장암) 과발현은 미진입 적응증이나 AbbVie가 teliso-adizutecan 3상급 시험을 시작했다. HS-20122(Bayer)가 이중표적 ADC 진입 사례다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S33",
+          "S45",
+          "S30"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "savolitinib + osimertinib FDA 승인 여부",
+        "why_it_matters": "MET TKI 병용이 미국에서 EGFR TKI 내성 MET 시장을 열어 amivantamab과 ADC 병용의 기준선이 된다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S26",
+          "S27"
+        ]
+      },
+      {
+        "event": "TeliMET NSCLC-01(teliso-V 대 docetaxel) 3상 결과",
+        "why_it_matters": "가속승인 EMRELIS의 확증 여부와 과발현 ADC 가설의 확정",
+        "expected_date": "1차 평가 2028-12(등록 예정)",
+        "source_ids": [
+          "S24",
+          "S11"
+        ]
+      },
+      {
+        "event": "HS-20122 1상 확장과 Bayer 반독점 승인",
+        "why_it_matters": "이중표적 ADC 가치 평가의 첫 거래 후속",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S30",
+          "S50"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Hansoh Pharma (Jiangsu Hansoh Pharmaceutical Group)",
+        "country": "중국",
+        "stage": "HS-20122(EGFR x c-MET 이중특이 ADC) 1상, Bayer에 중국 외 라이선스",
+        "funding": {
+          "text": "상장사로 판단되나 조달 내역은 확인하지 않았다. 거래 선급금은 deals 항목 참조.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S79"
+          ]
+        },
+        "source_ids": [
+          "S30",
+          "S79"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "Avistone (Beijing Pearl Biotechnology)",
+        "country": "중국",
+        "stage": "vebreltinib 중국 3개 적응증 승인, 중국 외 권리는 Apollomics",
+        "funding": {
+          "text": "조달 내역과 상장 여부는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S10"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Apollomics",
+        "country": "미확인",
+        "stage": "vebreltinib 중국 외 개발(EGFR TKI 병용과 MET 증폭 NSCLC 집중), LaunXP 계약 해지",
+        "funding": {
+          "text": "SEC에 Form 20-F와 6-K를 제출하는 상장사이나 조달 상세는 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        "source_ids": [
+          "S15",
+          "S10"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "Haihe Biopharma",
+        "country": "중국",
+        "stage": "glumetinib 1/2상 등록, 승인 여부 미확인",
+        "funding": {
+          "text": "확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S74"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-11-25",
+        "licensor": "Hansoh Pharma",
+        "licensee": "Bayer",
+        "asset": "HS-20122(EGFR x c-MET 이중특이 ADC, 1상)",
+        "upfront": "1억 5천만 달러",
+        "milestones": "최대 31억 달러(개발, 허가, 매출 마일스톤)와 매출에 따른 단계별 로열티. 총 최대 약 32.5억 달러(헤드라인 33억 달러)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S80"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "note": "중국 본토, 홍콩, 마카오, 대만을 제외한 글로벌 독점 권리. 효력은 반독점 승인 후 발생한다. 단일 자산이지만 EGFR와 MET 이중표적이므로 금액이 MET 타깃 가치가 아니다. 후보 파일(2차 자료)에는 제목과 금액이 비어 있었고 Bayer 원문으로 확인했다."
+      },
+      {
+        "date": "2011-12-21",
+        "licensor": "HUTCHMED",
+        "licensee": "AstraZeneca",
+        "asset": "savolitinib(MET TKI)",
+        "upfront": "2,000만 달러",
+        "milestones": "개발과 첫 판매 마일스톤을 포함해 총 최대 1.4억 달러(구 공시는 선급 이후 최대 1.2억 달러), 향후 상업 마일스톤과 두 자릿수 비율 로열티 가능. 2025년 말까지 개발 마일스톤 5,700만 달러와 첫 판매 마일스톤 2,500만 달러 수령",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S61",
+          "S81"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "note": "AstraZeneca가 중국 외 개발을 주도하고 HUTCHMED가 중국 개발을 주도한다. 공시(20-F) 기준이며 kind는 company에 해당한다."
+      },
+      {
+        "date": "2025-03-31",
+        "licensor": "Apollomics",
+        "licensee": "LaunXP International",
+        "asset": "vebreltinib + EGFR TKI 병용(아시아, 중국 본토, 홍콩, 마카오 제외)",
+        "upfront": "1,000만 달러(수령 620만 달러)",
+        "milestones": "최대 5,000만 달러, 매출 로열티 11퍼센트",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S15"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "note": "2026-06-11 Apollomics가 계약을 해지했고 분쟁 절차가 진행 중이다. 해지로 가치가 실현되지 않았다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과(2027-01-22 초기화 안내). Orange Book과 Google Patents는 조회하지 않음."
+    },
+    "thesis_breakers": [
+      {
+        "text": "TeliMET NSCLC-01이 teliso-V의 이점을 확증하지 못하면 가속승인 철회와 과발현 ADC 가설 약화로 이어진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S11"
+        ]
+      },
+      {
+        "text": "EGFR TKI 내성 MET에서 이중항체(amivantamab)나 일반 EGFR 병용이 MET 증폭 선택 없이 동등한 효과를 보이면 MET 선택 가치가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S64",
+          "S20"
+        ]
+      },
+      {
+        "text": "MET 엑손 14 skipping에서 면역항암제 병용이나 새로운 표적이 TKI를 대체하면 시장이 줄어든다(유병률이 폐선암 3퍼센트에 그침).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "savolitinib + osimertinib FDA 심사 결과",
+        "expected_date": "추정 2027-05에서 2027-09(NDA 제출 2026-09-29 보도에 우선 8개월 또는 표준 12개월 가정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "event": "teliso-adizutecan 3상 NCT07821684(NSCLC) 시작",
+        "expected_date": "2027-01-06(등록 예정 시작일)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S32"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 변이와 상태(엑손 14 skipping, 증폭, 과발현, 융합, EGFR TKI 내성)가 무엇이며 변이별 근거 수준과 환자 수를 분리해 제시했는가. 유전자 단위로 묶어 가치를 평가하지 않았는가.",
+      "MET 증폭과 과발현의 정의(FISH 복제수, IHC 컷오프, NGS)가 시험마다 다른데 후보 약물의 선택 기준과 동반진단이 승인 약물과 호환되는가.",
+      "capmatinib, tepotinib 대비 효능, 부종과 ILD 안전성, 중추신경계 반응에서 우월한 환자군은 무엇이며 승인 TKI와 직접 비교 자료가 있는가.",
+      "EGFR TKI 내성 MET에서 savolitinib 병용(SAFFRON 양성)과 amivantamab, ADC 병용 중 어느 차수에서 어떤 이점이 있는가.",
+      "과발현 ADC는 표적 발현 때문인지 페이로드 때문인지 분리되는가. 낮은 발현에서의 반응률과 신경병증, ILD 관리 계획은 무엇인가.",
+      "onartuzumab, rilotumumab, tivantinib 실패를 본 약물이 어떻게 구별하는가(모달리티, 선택 기준, 표적 결합 방식)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "MET 표적의 임상적 타당성이 입증되었는가.",
+        "answer_logic": {
+          "text": "변이별로 다르다. 엑손 14 skipping은 단일군 반응률(미치료 57-68퍼센트)로 승인되었고, EGFR TKI 내성 MET 증폭은 SACHI와 SAFFRON 무작위 3상이 양성이다. 과발현은 항체 3상 음성과 ADC 가속승인이 공존한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S34",
+            "S17",
+            "S20",
+            "S13",
+            "S11"
+          ]
+        }
+      },
+      {
+        "question": "경쟁이 포화되었는가.",
+        "answer_logic": {
+          "text": "승인 약물이 FDA 4종(capmatinib, tepotinib, teliso-V, amivantamab), 중국 2종 이상(savolitinib, vebreltinib)이며 3상급 후속이 다수여서 엑손 14 skipping은 포화, 융합과 비폐암 과발현은 선점이 약하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S38",
+            "S39",
+            "S40",
+            "S10",
+            "S24"
+          ]
+        }
+      },
+      {
+        "question": "가장 큰 안전성 위험은 무엇인가.",
+        "answer_logic": {
+          "text": "TKI는 말초부종(capmatinib 59퍼센트, tepotinib 81퍼센트)과 중단 17-25퍼센트, ADC는 신경병증 51퍼센트와 ILD 10퍼센트, 치명적 이상반응 5퍼센트다. 항체 계열은 사망 증가로 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S11",
+            "S47"
+          ]
+        }
+      },
+      {
+        "question": "최근 거래는 무엇이 있는가.",
+        "answer_logic": {
+          "text": "2026-11-25 Bayer가 Hansoh의 HS-20122(EGFR x c-MET 이중특이 ADC, 1상)를 선급 1.5억 달러, 마일스톤 최대 31억 달러로 라이선스했다. 이중표적 단일 자산 금액이라 MET 단독 가치가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome MET 경로",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "MET 활성화, 하류 RAS/PI3K/STAT3/PTK2, 음성 조절 경로",
+        "source_ids": [
+          "S51",
+          "S57"
+        ]
+      },
+      {
+        "name": "SIGNOR MET 연결",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "MET 관여 81행. 단백질, 화합물, 표현형 연결 포함",
+        "source_ids": [
+          "S63"
+        ]
+      },
+      {
+        "name": "Open Targets MET",
+        "type": "통합 근거 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환 1404건, 약물과 임상 후보 51건, 마우스 표현형 62건",
+        "source_ids": [
+          "S58"
+        ]
+      },
+      {
+        "name": "openFDA 라벨과 Drugs@FDA",
+        "type": "규제 문서",
+        "vendor_or_source": "FDA",
+        "note": "승인 이력과 라벨 임상 성적, 안전성 수치",
+        "source_ids": [
+          "S5",
+          "S22"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "32877583",
+        "title": "Capmatinib in MET Exon 14-Mutated or MET-Amplified Non-Small-Cell Lung Cancer",
+        "why": "capmatinib 엑손 14 skipping 및 증폭 코호트, 복제수에 따른 반응 차이",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "32469185",
+        "title": "Tepotinib in Non-Small-Cell Lung Cancer with MET Exon 14 Skipping Mutations",
+        "why": "tepotinib VISION 단일군 근거",
+        "source_ids": [
+          "S34"
+        ]
+      },
+      {
+        "pmid": "41544643",
+        "title": "Savolitinib plus osimertinib versus chemotherapy for advanced, EGFR mutation-positive, MET-amplified non-small-cell lung cancer in China (SACHI): interim analysis of a multicentre, open-label, phase 3 randomised controlled trial",
+        "why": "EGFR TKI 내성 MET 증폭 3상(중국) 첫 양성",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "42929693",
+        "title": "Osimertinib-Savolitinib in Advanced NSCLC after Progression during EGFR-TKI Therapy",
+        "why": "글로벌 3상 SAFFRON, 무진행생존과 전체생존 충족",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "40461383",
+        "title": "Savolitinib plus osimertinib in epidermal growth factor receptor (EGFR)-mutated advanced non-small cell lung cancer with MET overexpression and/or amplification following disease progression on osimertinib: primary results from the phase II SAVANNAH study",
+        "why": "MET 정의(IHC와 FISH)와 병용의 2상 근거",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "27937096",
+        "title": "Results From the Phase III Randomized Trial of Onartuzumab Plus Erlotinib Versus Erlotinib in Previously Treated Stage IIIB or IV Non-Small-Cell Lung Cancer: METLung",
+        "why": "항체 onartuzumab 3상 음성, 과발현 표적 위험 사례",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "17463250",
+        "title": "MET amplification leads to gefitinib resistance in lung cancer by activating ERBB3 signaling",
+        "why": "MET 증폭 EGFR TKI 내성 기전 최초 보고",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "25971938",
+        "title": "Activation of MET via diverse exon 14 splicing alterations occurs in multiple tumor types and confers clinical sensitivity to MET inhibitors",
+        "why": "엑손 14 스플라이스 변이의 다암종 빈도",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "pmid": "42368479",
+        "title": "Telisotuzumab Vedotin Monotherapy in Patients With Previously Treated c-Met Protein Overexpressing, Nonsquamous, EGFR Wild-type Advanced NSCLC: Updated Analysis of the LUMINOSITY Trial",
+        "why": "teliso-V LUMINOSITY 갱신, 발현 구간별 반응",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "28958504",
+        "title": "Rilotumumab plus epirubicin, cisplatin, and capecitabine as first-line therapy in advanced MET-positive gastric or gastro-oesophageal junction cancer (RILOMET-1): a randomised, double-blind, placebo-controlled, phase 3 trial",
+        "why": "HGF 중화 항체 rilotumumab 3상 중단",
+        "source_ids": [
+          "S47"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "MET 엑손 14 skipping(스플라이스 변이)",
+      "category": "변이",
+      "description": {
+        "text": "엑손 14 주변 스플라이스 부위 변이로 juxtamembrane 도메인(CBL 결합 부위 포함)이 빠져 MET 분해가 줄고 신호가 지속되는 구동 변이다. 38,028례 분석에서 0.6퍼센트, 폐선암에서 3퍼센트로 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "modalities": [
+        "소분자 MET TKI"
+      ],
+      "note": "분해 지연 기전 서술은 MET 신호 총설(Trusolino 2010)의 일반 지식이며 변이 자체의 빈도와 임상 반응은 Frampton 2015와 승인 라벨로 확인했다."
+    },
+    {
+      "id": "V2",
+      "name": "MET 유전자 증폭(1차 구동형, EGFR TKI 비내성)",
+      "category": "증폭 또는 과발현",
+      "description": {
+        "text": "MET 유전자 복제수 증가로 신호가 항진된 군이다. capmatinib GEOMETRY mono-1에서 복제수 10 이상일 때만 반응이 의미 있었고(이전 치료 29퍼센트, 미치료 40퍼센트) 10 미만은 7에서 12퍼센트였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      "source_ids": [
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "modalities": [
+        "소분자 MET TKI"
+      ],
+      "note": "증폭 기준(FISH 복제수, MET/CEP7 비)이 시험마다 달라 반응률을 직접 비교할 수 없다."
+    },
+    {
+      "id": "V3",
+      "name": "MET 단백질 과발현(c-Met 고발현, IHC)",
+      "category": "발현 수준 구간",
+      "description": {
+        "text": "면역조직화학에서 막 3+ 염색 종양세포 비율로 구분한다. teliso-V 승인 기준은 3+ 50퍼센트 이상(고발현)이며 LUMINOSITY는 25퍼센트 이상 50퍼센트 미만을 중간 발현으로 따로 분석했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S12"
+        ]
+      },
+      "source_ids": [
+        "S11",
+        "S12",
+        "S8",
+        "S13",
+        "S14"
+      ],
+      "modalities": [
+        "ADC",
+        "단일클론항체(실패 이력)"
+      ],
+      "note": "비편평 NSCLC 실제 진료 코호트 305례에서 과발현은 25퍼센트였다(Bar 2025). 이 비율의 컷오프 정의는 초록에서 확인하지 못했다."
+    },
+    {
+      "id": "V4",
+      "name": "MET 융합(PTPRZ1-MET 등)",
+      "category": "융합",
+      "description": {
+        "text": "PTPRZ1-MET(ZM) 융합이 2차성 교모세포종에서 보고되며, 중국에서 vebreltinib이 이 융합 양성 교모세포종에 조건부 승인되었다(2024-04).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      "source_ids": [
+        "S10",
+        "S15"
+      ],
+      "modalities": [
+        "소분자 MET TKI"
+      ],
+      "note": "융합 일반의 빈도와 NSCLC 내 MET 융합 근거는 본 조사에서 확인하지 못했다. 단일 출처(회사 공시)이며 NMPA 원문은 미확인이다."
+    },
+    {
+      "id": "V5",
+      "name": "EGFR TKI 내성 MET 증폭 또는 과발현",
+      "category": "증폭 또는 과발현",
+      "description": {
+        "text": "EGFR TKI 진행 후 MET 증폭이 ERBB3를 통해 PI3K를 켜서 내성을 만드는 기전이다(gefitinib 내성 폐암 검체 18례 중 4례, 22퍼센트). osimertinib 진행 후 MET 과발현 또는 증폭 환자가 SAFFRON과 SACHI의 대상이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18"
+        ]
+      },
+      "source_ids": [
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "modalities": [
+        "소분자 MET TKI + EGFR TKI 병용",
+        "EGFR x MET 이중항체",
+        "ADC 병용"
+      ],
+      "note": "V2, V3와 겹친다. 같은 MET 이상이라도 EGFR TKI 선행 노출 여부로 적응증, 약물, 승인 상태가 갈려 별도 변이로 분리했다. amivantamab은 EGFR 파일(EGFR.json)이 주 항목이다."
+    }
+  ]
+}

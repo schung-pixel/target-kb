@@ -1,0 +1,3602 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "PCSK9",
+    "hgnc_id": "HGNC:20001",
+    "approved_name": "proprotein convertase subtilisin/kexin type 9",
+    "aliases": [
+      "NARC-1",
+      "NARC1",
+      "PC9",
+      "FH3",
+      "HCHOLA3",
+      "LDLCQ1"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증을 가르는 아형 구분은 없다.",
+    "ensembl_gene_id": "ENSG00000169174",
+    "uniprot": [
+      "Q8NBP7"
+    ],
+    "locus": "1번 염색체 55,039,445-55,064,852, 정방향(Open Targets 26.12 기준)",
+    "protein_family": "subtilisin 계열 프로단백질 전환효소(PCSK, proprotein convertase subtilisin/kexin). 효소 활성이 아니라 LDL 수용체와의 결합으로 기능한다."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "LIPFENDRA(enlicitide)": "2026-07-15",
+      "REPATHA(evolocumab)": "2026-10-12",
+      "LEQVIO(inclisiran)": "2026-08-19",
+      "LEROCHOL(lerodalcibep)": "2026-07-28",
+      "PRALUENT(alirocumab)": "미확인(openFDA 호출 한도)"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000169174",
+      "title": "Open Targets Platform PCSK9 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000169174"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-6784734",
+      "title": "Reactome 반응 PCSK9 binds LDLR (R-HSA-6784734). 데이터베이스 버전 99",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-6784734"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-9733403",
+      "title": "Reactome 반응 PCSK9 binds PCSK9 inhibitors (R-HSA-9733403). 데이터베이스 버전 99",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9733403"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "R-HSA-6784738",
+      "title": "Reactome 반응 Degradation of PCSK9:LDLR:Clathrin-coated vesicle (R-HSA-6784738). 데이터베이스 버전 99",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-6784738"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "12730697",
+      "title": "Mutations in PCSK9 cause autosomal dominant hypercholesterolemia. Nat Genet 2003 (Abifadel)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12730697/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "15654334",
+      "title": "Low LDL cholesterol in individuals of African descent resulting from frequent nonsense mutations in PCSK9. Nat Genet 2005 (Cohen)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15654334/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "16554528",
+      "title": "Sequence variations in PCSK9, low LDL, and protection against coronary heart disease. N Engl J Med 2006 (Cohen)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16554528/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "16909389",
+      "title": "Molecular characterization of loss-of-function mutations in PCSK9 and identification of a compound heterozygote. Am J Hum Genet 2006 (Zhao)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16909389/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "27959767",
+      "title": "Variation in PCSK9 and HMGCR and Risk of Cardiovascular Disease and Diabetes. N Engl J Med 2016 (Ference)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27959767/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "30645167",
+      "title": "Genetic Assessment of Potential Long-Term On-Target Side Effects of PCSK9 Inhibitors. Circ Genom Precis Med 2019 (Nelson)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30645167/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "15805190",
+      "title": "Decreased plasma cholesterol and hypersensitivity to statins in mice lacking Pcsk9. PNAS 2005 (Rashid)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15805190/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "15118091",
+      "title": "Adenoviral-mediated expression of Pcsk9 in mice results in a low-density lipoprotein receptor knockout phenotype. PNAS 2004 (Maxwell)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15118091/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "17215125",
+      "title": "Molecular biology of PCSK9: its role in LDL metabolism. Trends Biochem Sci 2007 (Horton)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17215125/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "28304224",
+      "title": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease. N Engl J Med 2017 (FOURIER)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28304224/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "30403574",
+      "title": "Alirocumab and Cardiovascular Outcomes after Acute Coronary Syndrome. N Engl J Med 2018 (ODYSSEY OUTCOMES)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30403574/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "41211925",
+      "title": "Evolocumab in Patients without a Previous Myocardial Infarction or Stroke. N Engl J Med 2026 (VESALIUS-CV)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41211925/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "32187462",
+      "title": "Two Phase 3 Trials of Inclisiran in Patients with Elevated LDL Cholesterol. N Engl J Med 2020 (ORION-10, ORION-11)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32187462/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "32197277",
+      "title": "Inclisiran for the Treatment of Heterozygous Familial Hypercholesterolemia. N Engl J Med 2020 (ORION-9)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32197277/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "37850379",
+      "title": "Efficacy, Safety, and Tolerability of Inclisiran in Patients With Homozygous Familial Hypercholesterolemia: ORION-5. Circulation 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37850379/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "25282520",
+      "title": "Inhibition of PCSK9 with evolocumab in homozygous familial hypercholesterolaemia (TESLA Part B). Lancet 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25282520/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "28304242",
+      "title": "Cardiovascular Efficacy and Safety of Bococizumab in High-Risk Patients. N Engl J Med 2017 (SPIRE-1, SPIRE-2)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28304242/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "41879224",
+      "title": "A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide. N Engl J Med 2026 (CORALreef Lipids)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41879224/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "42017875",
+      "title": "Oral PCSK9 Inhibitor Enlicitide Versus Oral Nonstatin Therapies: A Phase 3 Randomized Clinical Trial. J Am Coll Cardiol 2026 (CORALreef AddOn)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42017875/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "40167413",
+      "title": "An Oral PCSK9 Inhibitor for Treatment of Hypercholesterolemia: The PURSUIT Randomized Trial. J Am Coll Cardiol 2025 (AZD0780)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40167413/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "42137960",
+      "title": "Laroprovstat, the First Oral Small-Molecule PCSK9 Inhibitor ... Phase 1 Trial in Treatment-Naive Patients. Circulation 2026 (AZD0780)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42137960/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "42187087",
+      "title": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia. N Engl J Med 2026 (Phase 1)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42187087/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "34012082",
+      "title": "In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates. Nature 2021 (Musunuru)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34012082/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "36314243",
+      "title": "Efficacy and Safety of an Investigational Single-Course CRISPR Base-Editing Therapy Targeting PCSK9 in Nonhuman Primate and Mouse Models. Circulation 2023 (VERVE-101)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36314243/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "33969434",
+      "title": "A phase I study assessing the safety, tolerability, immunogenicity, and LDLc-lowering activity of immunotherapeutics targeting PCSK9 (AT04A, AT06A). Eur J Clin Pharmacol 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33969434/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "38958989",
+      "title": "Efficacy and Safety of Lerodalcibep in Patients With or at High Risk of Cardiovascular Disease: LIBerate-CVD. JAMA Cardiol 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38958989/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "42567431",
+      "title": "HPS-4/TIMI 65/ORION-4: trial design, recruitment, and baseline characteristics. Am Heart J 2027",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42567431/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "39718423",
+      "title": "Long-Term Cognitive Safety of Achieving Very Low LDL Cholesterol with Evolocumab. NEJM Evid 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39718423/"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "28444290",
+      "title": "Low-density lipoproteins cause atherosclerotic cardiovascular disease. 1. Evidence from genetic, epidemiologic, and clinical studies. Eur Heart J 2017 (EAS consensus)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28444290/"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT01764633",
+      "title": "FOURIER 3상. Further Cardiovascular Outcomes Research With PCSK9 Inhibition in Subjects With Elevated Risk",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT01764633"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT01663402",
+      "title": "ODYSSEY Outcomes 3상(alirocumab, 18,924명)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT01663402"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT05284747",
+      "title": "EVOLVE-MI 4상(evolocumab 급성 심근경색 후 조기 투여)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05284747"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT03705234",
+      "title": "ORION-4 3상(inclisiran 임상 결과, University of Oxford)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03705234"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT05030428",
+      "title": "VICTORION-2 PREVENT 3상(inclisiran, Novartis)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05030428"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT05739383",
+      "title": "VICTORION-1 PREVENT 3상(inclisiran 1차 예방, Novartis)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05739383"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT03851705",
+      "title": "ORION-5 3상(HoFH)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03851705"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT06008756",
+      "title": "CORALreef Outcomes 3상(enlicitide, MK-0616-015)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06008756"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT07058077",
+      "title": "enlicitide 소아 2/3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07058077"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT07000357",
+      "title": "AZD0780 3상 주요 심혈관 사건(AstraZeneca, 15,100명 계획)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07000357"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT07000136",
+      "title": "AZD0780 3상 HeFH LDL-C",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07000136"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT07000123",
+      "title": "AZD0780 3상 ASCVD 또는 고위험 LDL-C",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07000123"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06173570",
+      "title": "PURSUIT 2상(AZD0780)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06173570"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT06164730",
+      "title": "VERVE-102 1상(Heart-2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06164730"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT07839936",
+      "title": "VERVE-102(LY4636581) 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07839936"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT05398029",
+      "title": "VERVE-101 1상(Heart-1)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05398029"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT02508896",
+      "title": "AT04A, AT06A 백신 1상(AFFiRiS)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02508896"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT05762276",
+      "title": "VXX-401 백신 1상(Axxium Life)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05762276"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT07102511",
+      "title": "lerodalcibep 소아 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07102511"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT01975376",
+      "title": "SPIRE-1 3상(bococizumab, 조기 종료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT01975376"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT01975389",
+      "title": "SPIRE-2 3상(bococizumab, 조기 종료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT01975389"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT04844125",
+      "title": "SHR-1209(recaticimab) 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04844125"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT05325203",
+      "title": "JS002(ongericimab) HeFH 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05325203"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT07421297",
+      "title": "SYH2053 3상(CSPC, 비가족성 고콜레스테롤혈증 단독요법)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07421297"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT05912296",
+      "title": "RBD7022 1상(Suzhou Ribo)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05912296"
+    },
+    {
+      "id": "S59",
+      "type": "fda_approval",
+      "value": "NDA220848",
+      "title": "Drugs@FDA NDA220848 LIPFENDRA(enlicitide decanoate) 정제 20 mg, ORIG 승인(AP, 우선심사) 2026-07-15",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220848"
+    },
+    {
+      "id": "S60",
+      "type": "fda_label",
+      "value": "NDA220848",
+      "title": "openFDA 라벨 LIPFENDRA, 라벨 시행 2026-07-15",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIPFENDRA"
+    },
+    {
+      "id": "S61",
+      "type": "fda_approval",
+      "value": "BLA125522",
+      "title": "Drugs@FDA BLA125522 REPATHA(evolocumab), ORIG 2015-08-27",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125522"
+    },
+    {
+      "id": "S62",
+      "type": "fda_label",
+      "value": "BLA125522",
+      "title": "openFDA 라벨 REPATHA, 라벨 시행 2026-10-12",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REPATHA"
+    },
+    {
+      "id": "S63",
+      "type": "fda_approval",
+      "value": "BLA125559",
+      "title": "Drugs@FDA BLA125559 PRALUENT(alirocumab), ORIG 2015-07-24",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125559"
+    },
+    {
+      "id": "S64",
+      "type": "fda_approval",
+      "value": "NDA214012",
+      "title": "Drugs@FDA NDA214012 LEQVIO(inclisiran sodium), ORIG 2021-12-22",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214012"
+    },
+    {
+      "id": "S65",
+      "type": "fda_label",
+      "value": "NDA214012",
+      "title": "openFDA 라벨 LEQVIO, 라벨 시행 2026-08-19",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LEQVIO"
+    },
+    {
+      "id": "S66",
+      "type": "fda_approval",
+      "value": "BLA761427",
+      "title": "Drugs@FDA BLA761427 LEROCHOL(lerodalcibep-liga), ORIG 2025-12-12",
+      "accessed": "2026-12-24",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761427"
+    },
+    {
+      "id": "S67",
+      "type": "fda_label",
+      "value": "BLA761427",
+      "title": "openFDA 라벨 LEROCHOL, 라벨 시행 2026-07-28",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LEROCHOL"
+    },
+    {
+      "id": "S68",
+      "type": "company_release",
+      "value": "2026-12-09",
+      "title": "Sobi 보도자료(Cision PDF) 2026-12-09, Ribo Life Science와 siRNA 옵션 계약",
+      "accessed": "2026-12-24",
+      "url": "https://mb.cision.com/Main/14266/4435037/4412956.pdf"
+    },
+    {
+      "id": "S69",
+      "type": "press",
+      "value": "2026-12-10",
+      "title": "Fierce Biotech, Sobi pens $4.4B pact with Ribo (2026-12-10)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/sobi-pens-44b-pact-ribo-could-span-10-programs-across-cardio-nephrology-and-hematology"
+    },
+    {
+      "id": "S70",
+      "type": "press",
+      "value": "hcplive-verve-heart1",
+      "title": "HCPLive, Verve Therapeutics halts enrollment of Heart-1 PCSK9 gene therapy trial (제목만 확인, 원문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://hcplive.com/view/verve-therapeutics-halts-enrollment-of-heart-1-pcsk9-gene-therapy-trial"
+    },
+    {
+      "id": "S71",
+      "type": "press",
+      "value": "lilly-verve",
+      "title": "BioSpace, Lilly completes acquisition of Verve Therapeutics (검색 결과 제목만 확인, 원문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospace.com/press-releases/lilly-completes-acquisition-of-verve-therapeutics-to-advance-one-time-treatments-for-people-with-high-cardiovascular-risk"
+    },
+    {
+      "id": "S72",
+      "type": "press",
+      "value": "fda-first-oral-pcsk9",
+      "title": "FDA 보도자료 FDA approves first oral PCSK9 inhibitor (후보 보고서 인용, 원문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-pcsk9-inhibitor-lower-ldl-cholesterol-adults-high-cholesterol"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "PCSK9는 체세포 변이나 융합으로 약물이 갈리는 표적이 아니다. 약물과 적응증은 모달리티(항체, siRNA, 경구 억제제, 유전자 편집, 백신)와 환자 집단(고위험 ASCVD, 1차 예방, HeFH, HoFH)에서 갈린다. V1은 혈중 LDL-C 상승 전체를 가리킨다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S13"
+        ]
+      },
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "modalities": [
+        "단클론 항체와 결합 단백질",
+        "siRNA",
+        "경구 거대고리 펩타이드와 소분자",
+        "염기 편집",
+        "백신"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "V2 PCSK9 기능획득 변이(상염색체 우성 고콜레스테롤혈증 3형)",
+      "category": "변이",
+      "description": {
+        "text": "PCSK9의 기능획득 변이는 LDL 수용체 분해를 늘려 상염색체 우성 고콜레스테롤혈증(HCHOLA3)을 일으킨다. 2003년 두 변이가 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S13"
+        ]
+      },
+      "source_ids": [
+        "S5",
+        "S13",
+        "S1"
+      ],
+      "note": "약물은 변이와 무관하게 PCSK9 단백질 또는 mRNA를 겨냥하므로 변이별 약물 구분은 없다. 인과 근거를 가르기 위한 변이다."
+    },
+    {
+      "id": "V3",
+      "name": "V3 PCSK9 기능상실 변이(보호 변이)",
+      "category": "변이",
+      "description": {
+        "text": "PCSK9 기능상실 변이(예 Y142X, C679X 무의미 변이)는 LDL-C를 낮추고 관상동맥 질환 위험을 낮춘다. 두 변이가 모두 없는 복합 이형접합자도 건강했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S7",
+          "S8"
+        ]
+      },
+      "source_ids": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "note": "유전자 편집(VERVE 계열)은 이 보호 표현형을 모방하도록 설계되었다."
+    },
+    {
+      "id": "V4",
+      "name": "V4 호모접합 가족성 고콜레스테롤혈증(HoFH, LDL 수용체 기능 극히 낮음)",
+      "category": "기타",
+      "description": {
+        "text": "HoFH에서 evolocumab은 LDL-C를 30.9% 낮췄으나(TESLA Part B) inclisiran은 위약 대비 -1.68%로 유의하지 않았다(ORION-5). 수용체 기능 잔존 정도와 모달리티(단백질 차단 대 합성 억제)에 따라 반응이 갈린다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S19"
+        ]
+      },
+      "source_ids": [
+        "S20",
+        "S19"
+      ],
+      "note": "HoFH 안의 LDLR 유전형별 반응 차이는 이 파일에서 확인하지 못했다."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요: PCSK9는 인간 유전학(기능획득과 기능상실)과 사건 3상 3건으로 가설이 입증되었고 항체, siRNA, 경구가 모두 승인된 성숙 표적이므로, 신규 진입 여지는 사건 결과가 없는 모달리티(경구 후발, 유전자 편집, 백신)와 1회 투여 같은 편의성 차별에 한정된다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S14",
+        "S59"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "경쟁 포화: 승인 약물 5개와 대형 제약사 3상이 다수여서 가격과 편의성 외 차별화가 어렵다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S61",
+          "S63",
+          "S64",
+          "S66",
+          "S59"
+        ]
+      },
+      {
+        "text": "사건 자료 공백: siRNA와 경구 약물은 아직 심혈관 사건 3상 결과가 없다. ORION-4 결과가 2027년 초, 경구 사건 3상은 2029년 예정이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S41",
+          "S43"
+        ]
+      },
+      {
+        "text": "유전자 편집은 비가역 편집이며 VERVE-102 1상에서 주입 반응, 일과성 ALT 상승, 흡인성 폐렴 1건이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "text": "모달리티별 반응 차이: HoFH에서 inclisiran은 LDL-C를 줄이지 못했다(ORION-5). 면역원성으로 bococizumab이 개발 중단되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S21"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "ORION-4(inclisiran 16,124명) 심혈관 사건 결과",
+        "expected_date": "2027년 초(설계 논문 문구). 등록 정보 1차 평가 완료 2026-10",
+        "basis": "Am Heart J 설계 논문은 추적이 2026년에 끝나고 결과가 2027년 초 나온다고 기술. CT.gov 상태 active, not recruiting",
+        "source_ids": [
+          "S31",
+          "S37"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "AZD0780 3상 LDL-C 시험(NCT07000136, NCT07000123) 1차 평가 완료",
+        "expected_date": "2027-01",
+        "basis": "CT.gov 예정일 2027-01-04, 2027-01-11",
+        "source_ids": [
+          "S44",
+          "S45"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "VICTORION-2 PREVENT(inclisiran 17,004명) 1차 평가 완료",
+        "expected_date": "2027-05-10",
+        "basis": "CT.gov 예정일",
+        "source_ids": [
+          "S38"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "CORALreef Outcomes(enlicitide 14,550명)와 AZD0780 사건 3상 1차 평가 완료",
+        "expected_date": "2029-11-29(enlicitide), 2029-10-26(AZD0780)",
+        "basis": "CT.gov 예정일",
+        "source_ids": [
+          "S41",
+          "S43"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "evolocumab FOURIER(27,564명)에서 1차 평가변수 위험비 0.85(95% CI 0.79-0.92), alirocumab ODYSSEY OUTCOMES(18,924명)에서 0.85(0.78-0.93)로 독립된 두 3상이 충족했고 FDA 승인되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S15",
+              "S61",
+              "S63"
+            ]
+          },
+          {
+            "text": "VESALIUS-CV(evolocumab, 1차 예방 고위험, 12,257명)에서 3-point MACE 위험비 0.75(0.65-0.86)로 세 번째 3상이 충족했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          {
+            "text": "경구(enlicitide)와 siRNA(inclisiran)는 LDL-C 감소로 승인되었으나 심혈관 사건 3상 결과가 아직 없다. ORION-4 결과는 2027년 초 예정이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S59",
+              "S64",
+              "S31"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "bococizumab SPIRE-1과 SPIRE-2는 LDL-C를 59.0 퍼센트포인트 낮췄으나 항약물항체 문제로 조기 종료되었고 합친 1차 위험비는 0.88(0.76-1.02)로 유의하지 않았다. 저위험 시험은 0.99(0.80-1.22)였다. 이는 약물 특이 면역원성 실패이며 표적 가설의 반증으로 보기 어렵다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 가장 낮은 범위(유전자 편집, 백신: 단일군 또는 위약 대비 1상만)로 규칙에 따라 하로 제안한다. 가장 앞선 범위(단클론 항체)는 상이다: 승인 약물 2개(evolocumab, alirocumab)가 독립된 3상 3건(FOURIER, ODYSSEY OUTCOMES, VESALIUS-CV)에서 1차 평가변수를 충족했다. 표적 가설 자체는 상 수준으로 입증되었으므로 표적 전체의 하는 모달리티 미성숙을 뜻하며 상위 모델 검토가 필요하다. 인간 유전학 기둥이 상이어서 보정 상향 여지가 있으나 이미 상 범위에서 충족해 사용하지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단클론 항체와 결합 단백질(evolocumab, alirocumab, lerodalcibep)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FOURIER HR 0.85, ODYSSEY OUTCOMES HR 0.85, VESALIUS-CV 3-point MACE HR 0.75. 3상 3건이 사전 설정 1차 평가변수를 충족했고 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S15",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "가장 앞선(승인) 범위의 등급."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA(inclisiran)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "ORION-10과 ORION-11(각 1,561명, 1,617명)에서 LDL-C를 day 510에 52.3%, 49.9% 낮춤(대리 평가변수). 심혈관 사건 3상(ORION-4, VICTORION-2 PREVENT)은 미완료.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S37",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "LDL-C는 대리 평가변수이나 FOURIER 등으로 LDL-C 감소와 사건 감소 연결이 확립되어 중으로 제안."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구(enlicitide, AZD0780)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "CORALreef Lipids(2,909명)에서 24주 LDL-C 위약 대비 -55.8 퍼센트포인트. AZD0780 PURSUIT 2상 30 mg -50.7%. 사건 3상은 2029년 예정.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S24",
+                  "S41"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "유전자 편집(VERVE-102, VERVE-101)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "VERVE-102 1상 단일군 35명에서 PCSK9 -51%에서 -88%, LDL-C -9%에서 -62%. 대조군 비교 없음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S26"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "단일군 개방 시험이므로 하."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "백신(AT04A, VXX-401)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "AT04A 1상(72명, 건강인)에서 전체 기간 평균 LDL-C -7.2%(95% CI -10.4~-3.9)로 약했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "1상 위약 대조이나 효과가 임상적으로 약함."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "단클론 항체와 결합 단백질(evolocumab, alirocumab, lerodalcibep)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "유전자 편집(VERVE-102, VERVE-101)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 FDA에 5개 있다: evolocumab(2015-08-27), alirocumab(2015-07-24), inclisiran(2021-12-22), lerodalcibep(2025-12-12), enlicitide(2026-07-15).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S61",
+              "S63",
+              "S64",
+              "S66",
+              "S59"
+            ]
+          },
+          {
+            "text": "진행 중 3상 경쟁 프로그램이 2개 이상이다: AZD0780(3상 3건), inclisiran(ORION-4, VICTORION 2건), enlicitide(CORALreef Outcomes), lerodalcibep 소아, SYH2053(CSPC 3상 3건).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43",
+              "S37",
+              "S41",
+              "S52",
+              "S57"
+            ]
+          },
+          {
+            "text": "대형 제약사가 다수 참여한다(Amgen, Regeneron와 Sanofi, Novartis, Merck, AstraZeneca, Lilly).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34",
+              "S35",
+              "S38",
+              "S41",
+              "S43",
+              "S48"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "유전자 편집과 백신은 최고 단계가 2상 이하이고 프로그램이 적어 해당 모달리티 안에서는 경쟁이 약하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S48",
+              "S50"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "경쟁 강도는 더 치열한 범위를 대표로 두는 규칙에 따라 항체 범위(상)를 대표로 한다. 집계 기준일 2026-12-24, 약물 단위, 연구자 주도 임상은 제외. 중국 항체(recaticimab, ongericimab, tafolecimab, ebronucimab)의 중국 승인 여부는 접근 제한으로 확인하지 못했다. 진행 중 3상 경쟁 2개 기준은 모달리티를 합산해야 충족되며 항체 범위 단독으로는 소아 lerodalcibep 3상 정도라 판단이 갈릴 수 있다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단클론 항체와 결합 단백질",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FDA 승인 3개(evolocumab, alirocumab, lerodalcibep)와 중국 3상 완료 프로그램(recaticimab NCT04844125, ongericimab NCT05325203)이 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S61",
+                  "S63",
+                  "S66",
+                  "S55",
+                  "S56"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "inclisiran 승인(2021-12-22). 경쟁 3상은 SYH2053(CSPC, 표적 PCSK9 추정, 미확인) 정도.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S64",
+                  "S57"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "enlicitide 승인(2026-07-15), AZD0780 3상 3건 진행.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S59",
+                  "S43",
+                  "S44",
+                  "S45"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "유전자 편집",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "VERVE-102 2상 1건(NCT07839936)과 1상 1건. 승인 없음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S47",
+                  "S48"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "백신",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "AT04A와 VXX-401 모두 1상 이후 후속 시험 미확인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S50",
+                  "S51"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "단클론 항체와 결합 단백질"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "유전자 편집"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "FOURIER에서 신경인지, 신규 당뇨 포함 이상반응은 위약과 차이가 없었고 주사 부위 반응만 2.1% 대 1.6%로 많았다. 장기 추적에서도 인지 저하 신호가 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S32"
+            ]
+          },
+          {
+            "text": "inclisiran 3상에서 주사 부위 이상반응이 2.6% 대 0.9%(ORION-10), 4.7% 대 0.5%(ORION-11)로 많았으나 경미했다. enlicitide 라벨은 이상반응 빈도가 위약과 유사하다고 기재한다(HeFH에서 설사 7% 대 2%, 어지럼 9% 대 4%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S60"
+            ]
+          },
+          {
+            "text": "VERVE-102 1상(35명)에서 용량 제한 독성은 없었으나 주입 반응, 일과성 ALT 상승, 흡인성 폐렴 1건이 있었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "PCSK9 LDL 저하 변이는 제2형 당뇨 위험 증가와 연관된다(10 mg/dL 낮을 때 OR 1.11, 95% CI 1.04-1.19). 이득(심혈관 사건 OR 0.81)보다 작다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S10"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 가장 낮은 유전자 편집(중)이다. 가장 앞선 범위(항체, siRNA, 경구)는 상이며 승인 약물에서 중대한 on-target 독성이 용량 제한으로 작용하지 않았다. 유전자 편집은 영구 편집이라는 비가역성과 LNP 관련 간효소 상승이 있어 중으로 제안. VERVE-101 Heart-1은 안전성 이슈로 등록 중단 보도가 있으나(HCPLive 제목만 확인) 원문 미확인이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항체",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FOURIER와 ODYSSEY OUTCOMES에서 주사 부위 반응 외 이상반응 차이 없음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "ORION-10과 ORION-11에서 이상반응은 주사 부위 외 위약과 유사.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "CORALreef Lipids에서 이상반응 빈도가 위약과 차이 없어 보였다. 심혈관 사건 3상 안전성 자료는 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S60"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "장기 노출 자료는 제한적."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "유전자 편집",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "VERVE-102 1상에서 주입 반응, 일과성 ALT 상승, 흡인성 폐렴 1건. 비가역 편집.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S26"
+                ]
+              }
+            ],
+            "representative": true
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "항체"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "유전자 편집"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "가장 앞선 범위인 항체는 LDL-C를 약 59% 낮추고 사건을 15%에서 25% 줄여 효능이 충족되었다. 남은 공백은 투여 편의성(2주 또는 4주 주사)과 접근성이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S15",
+              "S16"
+            ]
+          },
+          {
+            "text": "siRNA(연 2회)와 경구(매일, 공복 복용 규칙)가 편의성 공백을 이미 승인으로 메웠다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S64",
+              "S59",
+              "S60"
+            ]
+          },
+          {
+            "text": "미진입 영역은 유전자 편집(1회 투여, 1상에서 LDL-C -62%)과 사건 입증 경구, 백신 정도다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S26"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "호모접합 FH에서는 inclisiran이 실패(ORION-5)하는 등 모달리티별 공백이 남아 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S20"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 가장 낮은 항체(하)이다. 가장 앞선 범위의 등급이 아닌 최저 규칙 적용이며 사용자 검토가 필요하다. 유전자 편집은 상, siRNA와 경구는 중으로 제안한다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단클론 항체",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "효능, 안전성이 충족되고 승인 3개가 선점.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S66"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "inclisiran 연 2회 투여로 편의성은 충족하나 사건 자료 미확보(2027년 초 ORION-4).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S31",
+                  "S64"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "enlicitide 승인, AZD0780 3상 진행으로 선점 경쟁 중. 사건 자료 2029년.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S59",
+                  "S43"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "유전자 편집",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "1회 투여로 장기 LDL-C 감소 가능성이 있으며 미승인, 1상과 2상만 진행.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S26",
+                  "S48"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "Lilly 단독에 가까워 모달리티 경쟁은 적으나 안전성 입증 전."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "백신",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "AT04A 약한 효과로 후속 불확실하나 모달리티 공백은 열려 있음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "유전자 편집"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "단클론 항체"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "PCSK9는 간에서 주로 만들어져 분비되는 전환효소 계열 단백질로 LDL 수용체(LDLR)에 결합해 리소좀 분해로 보낸다. 분비된 PCSK9가 LDLR의 세포 밖 부위에 결합하면 수용체가 재순환되지 않고 분해된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "text": "Open Targets 26.12는 PCSK9에 UniProt Q8NBP7과 Ensembl ENSG00000169174를 부여하고 Reactome 경로로 LDL clearance와 VLDLR internalisation and degradation을 연결한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "PCSK9는 간세포 표면 LDLR 수를 낮춰 혈중 LDL-C를 올리는 음성 조절자이다. Pcsk9 결손 마우스는 간 LDLR 단백질이 늘고 혈장 콜레스테롤이 46 대 96 mg/dL로 낮으며 스타틴에 과민반응한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "text": "사람에서도 기능상실 복합 이형접합자가 LDL-C 14 mg/dL이고 건강하며 생식 능력이 있었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "PCSK9 기능획득 변이는 LDLR 분해를 늘려 LDL-C를 높이고 조기 동맥경화를 일으킨다(상염색체 우성 고콜레스테롤혈증 3형). 마우스에서 아데노바이러스 PCSK9 과발현은 LDLR 단백질을 거의 없애 LDLR 결손과 같은 표현형을 만들었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S12"
+        ]
+      },
+      {
+        "text": "LDL-C는 죽상동맥경화성 심혈관 질환의 인과 요인이다(EAS 합의 성명).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "상염색체 우성 고콜레스테롤혈증 3형(기능획득 변이)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "두 PCSK9 변이가 상염색체 우성 고콜레스테롤혈증을 일으키며 1p32 HCHOLA3 좌위로 연결되었다. Open Targets는 familial hypercholesterolemia 연관 점수 0.853, autosomal dominant 3형 0.815를 준다(임상 성공확률이 아님).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "관상동맥 질환 위험(LDL-C 경유, 기능상실 변이의 보호 방향)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "무의미 변이 보유자는 LDL-C가 28% 낮고 관상동맥 질환 위험이 88% 낮았다(HR 0.11, 95% CI 0.02-0.81, n=3,363 흑인). 백인에서 변이는 LDL-C 15%, 위험 47% 낮았다(HR 0.50). 멘델 무작위화는 PCSK9와 HMGCR 변이가 LDL-C 10 mg/dL당 거의 같은 이득(OR 0.81)을 보였다고 보고했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "고콜레스테롤혈증(HeFH 포함)에서 LDL-C 감소",
+        "stage": "승인",
+        "basis": {
+          "text": "Repatha, Leqvio, Lerochol, Lipfendra의 FDA 라벨이 성인 고콜레스테롤혈증과 HeFH에서 LDL-C 감소를 적응증으로 기재한다. Leqvio는 12세 이상 HeFH와 HoFH 소아도 포함한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S65",
+            "S67",
+            "S60"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "심혈관 사건 위험 감소(위험이 높은 성인)",
+        "stage": "승인",
+        "basis": {
+          "text": "Repatha 라벨은 위험이 높은 성인에서 CV 사망, 심근경색, 뇌졸중, 불안정 협심증 입원, 관상동맥 재관류 위험 감소를 적응증으로 기재한다. 이 승인은 항체에만 해당한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "호모접합 가족성 고콜레스테롤혈증(HoFH)",
+        "stage": "승인",
+        "basis": {
+          "text": "Repatha는 10세 이상 HoFH에서 LDL-C 감소 적응증이다. inclisiran은 12세 이상 소아 HoFH가 라벨에 있으나 ORION-5 성인 시험에서 위약 대비 LDL-C 차이가 유의하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S65",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "1차 예방(심근경색, 뇌졸중 병력 없는 고위험군)",
+        "stage": "임상",
+        "basis": {
+          "text": "VESALIUS-CV에서 evolocumab이 3-point MACE를 위험비 0.75로 줄였다. 라벨 반영 여부는 이 파일에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "대동맥판 협착, 급성 허혈성 뇌졸중 등 심혈관 외 확장",
+        "stage": "임상",
+        "basis": {
+          "text": "PCSK9 저해제의 말초동맥질환, 뇌졸중, 석회성 대동맥판 협착 연구가 진행 중이며 대부분 연구자 주도 3상 또는 4상이다(등록 정보 확인, 결과 미확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "PCSK9 억제로 LDLR 분해를 막아 간세포 표면 수용체를 늘리고 LDL-C를 낮춘다. 방법은 혈중 단백질 차단(항체, 결합 단백질, 거대고리 펩타이드), 합성 차단(siRNA, 유전자 편집, 백신 유도 항체), 소분자 C-말단 도메인 결합(AZD0780)이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S60",
+          "S25",
+          "S26",
+          "S29"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "PCSK9는 LDLR(Reactome R-HSA-6784734)과 VLDLR(R-HSA-8855111)에 결합하며 PCSK9 저해제와 결합하는 반응이 Reactome에 있다(R-HSA-9733403). SIGNOR는 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets는 PCSK9를 Reactome 경로 LDL clearance(R-HSA-8964038), VLDLR internalisation and degradation(R-HSA-8866427), IGFBP 관련 및 번역 후 인산화 경로에 배정한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형은 조회 질의가 필드 오류로 실패해 확인하지 못했다(미확인). 문헌에서 Pcsk9 결손 마우스는 간 LDLR 증가와 혈장 콜레스테롤 46 대 96 mg/dL를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성은 해당 사항이 없다. 암 의존 표적이 아니어서 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": []
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "항체 LDL-C 약 59%(FOURIER 48주), siRNA 약 50%(ORION-10 -52.3%, ORION-11 -49.9%), 경구 enlicitide 약 56%(라벨) 대 AZD0780 30 mg -50.7%(2상), 염기 편집 VERVE-102 최고 용량 -62%. 서로 다른 임상 간 직접 비교는 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S17",
+            "S60",
+            "S24",
+            "S26"
+          ],
+          "note": "교차 임상 비교 불가. 모집단, 평가 시점, 평가 방식이 다르다."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "LDLR 단백질과 간 LDL 흡수, 혈중 LDL-C와 apoB, 비HDL-C, 죽상경화 병변 진행이 하류 후보이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S13",
+            "S22"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈중 LDL-C, apoB, 비HDL-C, 유리 PCSK9 농도가 PD로 쓰인다. enlicitide 단회 10 mg 이상에서 유리 PCSK9가 최대 90% 초과 감소했다(라벨).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S60",
+            "S22"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "스타틴은 SREBP-2를 통해 PCSK9도 올려 효과를 일부 상쇄하므로 PCSK9 억제와 스타틴은 상승 효과를 보인다. Pcsk9 결손 마우스는 스타틴에 과민하다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11"
+          ],
+          "note": "마우스 자료. 사람 보상 기전은 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "분비된 PCSK9 → 간세포 LDLR 세포 밖 부위에 결합 → LDLR 클라스린 소포로 내재화 후 리소좀 분해(재순환 차단) → LDLR 감소 → LDL-C 상승. 억제 시 LDLR 재순환이 늘어 LDL-C 감소.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S4",
+            "S13"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome 반응 4건을 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다(미조회). 간선에 점수는 없다.",
+        "edges": [
+          {
+            "source": "PCSK9",
+            "target": "LDLR",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-6784734",
+            "context_dependent": false,
+            "note": "Reactome 반응 PCSK9 binds LDLR",
+            "interaction_type": "complex formation"
+          },
+          {
+            "source": "PCSK9:LDLR",
+            "target": "LDLR 리소좀 분해",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-6784738",
+            "context_dependent": false,
+            "note": "Reactome 반응 Degradation of PCSK9:LDLR:Clathrin-coated vesicle",
+            "interaction_type": "degradation"
+          },
+          {
+            "source": "PCSK9 저해제",
+            "target": "PCSK9",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-9733403",
+            "context_dependent": false,
+            "note": "Reactome 반응 PCSK9 binds PCSK9 inhibitors",
+            "interaction_type": "complex formation"
+          },
+          {
+            "source": "PCSK9",
+            "target": "VLDLR",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-8855111",
+            "context_dependent": false,
+            "note": "Reactome 반응 VLDLR binds PCSK9(경로 VLDLR internalisation and degradation, Open Targets 경로 목록)",
+            "interaction_type": "complex formation"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상(PCSK9가 LDLR 분해를 유도해 LDL-C 상승)과 억제 상태(항체와 경구 억제제는 혈중 PCSK9 차단, siRNA와 편집은 간 합성 차단, 수용체 재순환 증가)를 모달리티별 작용 지점과 함께 비교하는 그림",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "기능획득: PCSK9의 두 변이가 상염색체 우성 고콜레스테롤혈증을 일으킨다(2003).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "기능상실: 무의미 변이 보유 흑인에서 LDL-C 28% 낮고 관상동맥 질환 HR 0.11(0.02-0.81). 백인 변이 보유자에서 HR 0.50(0.32-0.79). 건강한 완전 결핍 복합 이형접합자가 보고되었다(LDL-C 14 mg/dL).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S8",
+            "S6"
+          ]
+        },
+        {
+          "text": "멘델 무작위화(112,772명, 14개 연구)에서 PCSK9 변이는 HMGCR(스타틴 표적) 변이와 거의 같은 이득(LDL-C 10 mg/dL당 OR 0.81, 95% CI 0.74-0.89)을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "PCSK9 LDL 저하 변이는 당뇨 위험 증가와 연관된다(OR 1.11/10 mg/dL). UK Biobank에서 BMI, 허리둘레, 확장기 혈압 증가 연관도 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전자와 질환의 인과(생식세포 기능획득과 기능상실의 양방향)이며 치료 가설 지지로도 임상 3상에서 확인되었다. 인과(질환 원인)와 적응증 지지가 일치한 드문 경우다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "기능획득 변이(상염색체 우성 고콜레스테롤혈증 3형)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "PCSK9 변이가 고콜레스테롤혈증을 일으킨다(2003 연관과 연좌 분석).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S5"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "기능상실 변이(보호)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무의미 변이가 LDL-C와 관상동맥 질환 위험을 함께 낮추고 두 집단과 멘델 무작위화에서 재현.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S6",
+                "S7",
+                "S9"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "기능획득 변이(상염색체 우성 고콜레스테롤혈증 3형)"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "기능획득 변이(상염색체 우성 고콜레스테롤혈증 3형)"
+        }
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "유전적 제거와 약리학적 억제 모두 표현형 개선: Pcsk9 결손 마우스는 혈장 콜레스테롤 46 대 96 mg/dL, 아데노바이러스 과발현은 LDLR 단백질을 없앴다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S12"
+          ]
+        },
+        {
+          "text": "비인간 영장류에서 염기 편집으로 간 PCSK9 거의 완전 녹다운, 혈중 PCSK9 약 90%와 LDL-C 약 60% 감소가 8개월 지속되었다(cynomolgus).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        },
+        {
+          "text": "VERVE-101 영장류 연구에서 유전자 편집은 PCSK9 83%, LDL-C 69% 감소를 476일까지 지속했고 정자와 자손 436마리에서 편집 전달은 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "설치류의 지질 대사는 사람과 달라 마우스의 LDL 수치는 사람 LDL-C 감소 폭을 직접 예측하지 못한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "독립된 마우스 유전 모델, 마우스 과발현, 영장류 약리 및 편집 연구가 일치해 상으로 제안한다. 이후 사람 3상이 확인했다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "단클론 항체는 3상 3건에서 사건 감소가 입증되었다(FOURIER HR 0.85, ODYSSEY OUTCOMES 0.85, VESALIUS-CV 0.75).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S16"
+          ]
+        },
+        {
+          "text": "inclisiran과 enlicitide는 무작위 3상에서 LDL-C 1차 평가변수를 충족했다(ORION-10 -52.3%, CORALreef Lipids -55.8 퍼센트포인트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S22"
+          ]
+        },
+        {
+          "text": "VERVE-102는 1상 단일군에서 PCSK9 88%와 LDL-C 62% 감소(최고 용량)를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "백신 AT04A는 1상에서 평균 -7.2%로 약했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대표 범위는 가장 낮은 유전자 편집과 백신(하)이다. 가장 앞선 범위(항체)의 등급은 상이다. 사용자 검토에서 대표 범위 규칙 적용이 의도에 맞는지 확인이 필요하다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "단클론 항체",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 3건이 1차 평가변수 충족, FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S14",
+                "S15",
+                "S16"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "가장 앞선(승인) 범위."
+        },
+        {
+          "scope_type": "modality",
+          "scope": "siRNA와 경구(LDL-C 대리 평가변수)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "ORION-10과 ORION-11, CORALreef Lipids 등 무작위 3상이 LDL-C 1차 평가변수 충족. 사건 자료 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S17",
+                "S22"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "modality",
+          "scope": "유전자 편집",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "1상 단일군 개방 시험.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S26"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "modality",
+          "scope": "백신",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "1상 위약 대조, LDL-C 효과 약함.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S29"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "단클론 항체"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "유전자 편집"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스는 LDL이 아닌 HDL이 주 콜레스테롤 운반체여서 LDL-C 감소 폭을 사람에 그대로 외삽할 수 없다. 영장류 자료(cynomolgus)가 편집 약물의 효과 크기 예측에 쓰였다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S27",
+          "S11"
+        ],
+        "note": "설치류 지질 프로파일 특성은 작성자 일반 지식이며 이 파일의 출처로는 직접 확인하지 못했다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "VERVE-101은 영장류(cynomolgus)에서 효능과 내약성이 확인되었다. 항체와 siRNA의 종간 교차반응성 자료는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "LDL-C, apoB, 비HDL-C, 유리 PCSK9가 PD다. enlicitide 단회 10 mg 이상에서 유리 PCSK9 90% 초과 감소(라벨).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S60",
+          "S22"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "bococizumab은 LDL-C를 약 59 퍼센트포인트 낮췄으나 합친 시험에서 유의한 사건 감소를 보이지 못했고 항약물항체로 중단되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "inclisiran은 PCSK9 농도를 60.6% 낮췄으나 HoFH에서 LDL-C가 줄지 않았다(ORION-5). LDLR 기능이 거의 없으면 PCSK9 합성 억제 이득이 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "text": "PCSK9 저하와 제2형 당뇨, BMI 증가 연관이 유전 자료에 있으나 항체 3상에서 신규 당뇨 증가는 관찰되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S14"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "경구와 siRNA가 항체와 같은 사건 감소를 낼 것인가(ORION-4 2027, 경구 2029). LDL-C 감소 크기당 이득이 모달리티에 따라 같은지가 핵심이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S31",
+          "S41"
+        ]
+      },
+      {
+        "text": "유전자 편집의 장기 안전성과 비가역성, 정자와 생식세포 편집이 없다는 영장류 자료의 사람 외삽.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28",
+          "S26"
+        ]
+      },
+      {
+        "text": "극저 LDL-C(예 FOURIER 중앙 30 mg/dL 미만)의 장기 안전성은 인지 추적에서 신호가 없었으나 일부 모집단은 제한적이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S32"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "단클론 항체와 결합 단백질(evolocumab, alirocumab, lerodalcibep)",
+        "binding_site": "혈중 PCSK9에 결합해 LDLR 결합을 막는다. 피하 투여(evolocumab 2주 또는 월 1회, lerodalcibep 월 1회)",
+        "resistance": "항약물항체: bococizumab 개발 중단. lerodalcibep은 산발적 항체가 있었으나 효능에 영향 없음",
+        "assessment": {
+          "text": "승인 약물 3개와 사건 3상 3건이 있다. LDL-C 약 59% 감소(FOURIER). lerodalcibep은 52주 LDL-C를 위약 대비 56.2% 낮췄다(mITT).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S30",
+            "S66"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V4"
+        ]
+      },
+      {
+        "modality": "siRNA(inclisiran)",
+        "binding_site": "간세포에서 PCSK9 mRNA를 분해해 합성을 막는다. 피하 300 mg, day 1, day 90, 이후 6개월마다",
+        "resistance": "LDLR 기능이 거의 없는 HoFH에서는 효과 없음(ORION-5)",
+        "assessment": {
+          "text": "ORION-9에서 HeFH LDL-C를 위약 대비 47.9 퍼센트포인트 낮췄다. 심혈관 사건 3상은 2027년 이후 결과.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S31"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "경구 거대고리 펩타이드(enlicitide)",
+        "binding_site": "PCSK9에 결합해 LDLR 결합을 막는다. 20 mg 매일, 공복 복용 후 30분 금식",
+        "resistance": "내성 근거 없음. 흡수 제한으로 식사 규칙이 있다",
+        "assessment": {
+          "text": "CORALreef Lipids 24주 LDL-C 위약 대비 -55.8 퍼센트포인트, AddOn에서 ezetimibe -27.8%, bempedoic acid -6.3% 대비 enlicitide -64.6%(56일). 라벨 승인 2026-07-15.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S60"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "경구 소분자(AZD0780, laroprovstat)",
+        "binding_site": "PCSK9 C-말단 도메인을 안정화해 LDLR 리소좀 분해를 막는다(PCSK9-LDLR 결합 자체는 막지 않음). 매일 1회, 식사와 무관",
+        "resistance": "확인되지 않음",
+        "assessment": {
+          "text": "PURSUIT 2상 30 mg 12주 LDL-C 위약 대비 -50.7%. 1상에서 반감기 약 40시간, 식사 영향 없음. 3상 3건 진행.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S43"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "염기 편집(VERVE-102, LNP와 GalNAc)",
+        "binding_site": "간 PCSK9 유전자를 영구 불활성화하는 아데닌 염기 편집. 1회 정맥 투여",
+        "resistance": "편집 효율에 용량 의존성",
+        "assessment": {
+          "text": "1상에서 PCSK9 -51%(0.3 mg/kg)에서 -88%(1.0 mg/kg), LDL-C -9%에서 -62%. 최소 1년 추적 15명.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "modality": "백신(AT04A, VXX-401)",
+        "binding_site": "PCSK9 펩타이드 면역으로 내인성 항체를 유도",
+        "resistance": "면역 반응 개인차",
+        "assessment": {
+          "text": "AT04A 1상 전체 기간 평균 LDL-C -7.2%(95% CI -10.4~-3.9).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "PCSK9는 간에서 높게 발현된다(2003 보고). 다른 조직 발현 분포 자료는 이 파일에서 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "FOURIER에서 신규 당뇨와 신경인지 사건을 포함한 이상반응은 위약과 차이가 없었고 주사 부위 반응만 2.1% 대 1.6%로 많았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        },
+        {
+          "text": "EBBINGHAUS 장기 추적(473명, 중앙 5.1년, LDL-C 중앙 35 mg/dL)에서 evolocumab은 집행 기능을 바꾸지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        {
+          "text": "유전 자료는 PCSK9 저하와 제2형 당뇨 위험 증가(OR 1.11/10 mg/dL)를 시사한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "모달리티별로 항체는 주사 부위 반응과 항약물항체, siRNA는 주사 부위 반응(2.6%에서 4.7%), 경구는 위장관과 어지럼(HeFH에서 설사 7%, 어지럼 9%), 편집은 LNP 관련 주입 반응과 ALT 상승이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S17",
+            "S60",
+            "S26"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "치료역 산출 자료를 확보하지 못했다. enlicitide는 20 mg이 용량 반응에서 near-maximal로 선정되었다(라벨)."
+      },
+      "toxicity_items": [
+        {
+          "event": "주사 부위 반응",
+          "rate": "evolocumab 2.1% 대 1.6%(FOURIER), alirocumab 3.8% 대 2.1%(ODYSSEY OUTCOMES), inclisiran 2.6% 대 0.9%(ORION-10)와 4.7% 대 0.5%(ORION-11)",
+          "drug": "evolocumab, alirocumab, inclisiran",
+          "attribution": "off_target",
+          "basis": {
+            "text": "약물 투여 경로와 관련된 반응이며 표적 억제와 무관한 투여 관련 반응으로 분류한다(작성자 해석).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S14",
+              "S15",
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "설사와 어지럼",
+          "rate": "설사 7% 대 2%, 어지럼 9% 대 4%(enlicitide 대 위약, CORALreef HeFH)",
+          "drug": "enlicitide",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨은 HeFH 시험에서 위약보다 많았던 이상반응으로 기재하며 귀속은 구분하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S60"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "일과성 ALT 상승, 주입 반응, 흡인성 폐렴 1건",
+          "rate": "35명 중 사건 수는 초록에 구체 수치 없음",
+          "drug": "VERVE-102",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "초록은 용량 제한 독성이 없었다고 기재한다. LNP 구성 성분 대 편집 효과 귀속은 구분되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "event": "항약물항체와 효능 소실",
+          "rate": "SPIRE 시험에서 높은 비율(수치 미확인), 주사 부위 반응 10.4% 대 1.3%",
+          "drug": "bococizumab",
+          "attribution": "off_target",
+          "basis": {
+            "text": "개발사가 항약물항체 높은 발생률 등으로 개발을 중단했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "PCSK9 무의미 변이 보유율(흑인, ARIC)",
+          "value": "2.6",
+          "unit": "%",
+          "arm": "해당 없음",
+          "population": "미국 ARIC 흑인 3,363명",
+          "trial_id": "미확인",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "이 변이는 LDL-C 28% 감소, 관상동맥 질환 HR 0.11과 연관."
+        },
+        {
+          "name": "PCSK9 LDL 저하 변이 보유율(백인, ARIC)",
+          "value": "3.2",
+          "unit": "%",
+          "arm": "해당 없음",
+          "population": "미국 ARIC 백인 9,524명",
+          "trial_id": "미확인",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "LDL-C 15% 감소, HR 0.50과 연관."
+        },
+        {
+          "name": "HeFH와 고콜레스테롤혈증 유병률(한국 포함)",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "이 파일에서 출처를 확인하지 못했다. 추정하지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "evolocumab(FOURIER)",
+          "criterion": "ASCVD 병력 + 스타틴 치료 중 LDL-C 70 mg/dL 이상",
+          "assay": "혈중 LDL-C",
+          "source_ids": [
+            "S14"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "evolocumab(VESALIUS-CV)",
+          "criterion": "심근경색, 뇌졸중 병력 없는 죽상경화증 또는 당뇨 + LDL-C 90 mg/dL 이상",
+          "assay": "혈중 LDL-C",
+          "source_ids": [
+            "S16"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "alirocumab(ODYSSEY OUTCOMES)",
+          "criterion": "급성 관상동맥 증후군 1-12개월 + LDL-C 70 mg/dL 이상 또는 비HDL-C 100 이상 또는 apoB 80 이상",
+          "assay": "혈중 LDL-C, 비HDL-C, apoB",
+          "source_ids": [
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "enlicitide(CORALreef Lipids)",
+          "criterion": "주요 ASCVD 사건 병력 + LDL-C 55 mg/dL 이상, 또는 1차 예방 위험군 + LDL-C 70 mg/dL 이상",
+          "assay": "혈중 LDL-C",
+          "source_ids": [
+            "S22"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "program": "inclisiran(ORION-10, ORION-11)",
+          "criterion": "최대 내약 스타틴 중 LDL-C 상승이 지속되는 ASCVD 또는 ASCVD 동등 위험(수치 기준은 초록에 미기재)",
+          "assay": "혈중 LDL-C",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단은 필요 없다. 선정은 LDL-C 컷오프이며 시험마다 달라(55, 70, 90, 100 mg/dL) 시험 간 직접 비교가 어렵다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S16",
+            "S22"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처 확인 전이라 추정하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준 2026-12-24. 약물 단위, 연구자 주도 임상 제외. ClinicalTrials.gov intervention 검색(AZD0780, enlicitide, lerodalcibep, inclisiran, tafolecimab 등)과 Drugs@FDA, openFDA 라벨로 확인. 중국 승인 상태와 ebronucimab, tafolecimab NCT는 확인하지 못했다.",
+      "programs": [
+        {
+          "drug": "evolocumab (Repatha)",
+          "company": "Amgen",
+          "modality": "단클론 항체",
+          "highest_phase": "승인",
+          "line": "2차 이상(스타틴 병용), 1차 예방 확대",
+          "indication": "ASCVD 위험 감소, 고콜레스테롤혈증, HeFH, HoFH",
+          "key_trials": [
+            "NCT01764633",
+            "NCT03872401",
+            "NCT01588496",
+            "NCT05284747"
+          ],
+          "status": "FDA 승인 2015-08-27(Drugs@FDA ORIG). 라벨 시행 2026-10-12. EVOLVE-MI 4상 진행(1차 평가 완료 예정 2027-05-29)",
+          "source_ids": [
+            "S61",
+            "S62",
+            "S14",
+            "S16",
+            "S36"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V4"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "alirocumab (Praluent)",
+          "company": "Regeneron와 Sanofi",
+          "modality": "단클론 항체",
+          "highest_phase": "승인",
+          "line": "2차 이상",
+          "indication": "ACS 후 심혈관 사건, 고콜레스테롤혈증, HeFH",
+          "key_trials": [
+            "NCT01663402"
+          ],
+          "status": "FDA 승인 2015-07-24(Drugs@FDA ORIG). 최근 라벨 정보는 openFDA 호출 한도로 미확인",
+          "source_ids": [
+            "S63",
+            "S15"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "inclisiran (Leqvio)",
+          "company": "Novartis",
+          "modality": "siRNA",
+          "highest_phase": "승인",
+          "line": "스타틴 병용 또는 단독(라벨은 LDL-C 감소)",
+          "indication": "고콜레스테롤혈증, HeFH(12세 이상), 소아 HoFH",
+          "key_trials": [
+            "NCT03399370",
+            "NCT03400800",
+            "NCT03397121",
+            "NCT03851705",
+            "NCT03705234",
+            "NCT05030428",
+            "NCT05739383"
+          ],
+          "status": "FDA 승인 2021-12-22. 라벨 시행 2026-08-19. 사건 3상 3건 진행(ORION-4 Oxford 주관, VICTORION-2 PREVENT와 VICTORION-1 PREVENT Novartis 주관)",
+          "source_ids": [
+            "S64",
+            "S65",
+            "S17",
+            "S18",
+            "S37",
+            "S38",
+            "S39"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V4"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "lerodalcibep-liga (Lerochol)",
+          "company": "LIB Therapeutics",
+          "modality": "결합 단백질(소형 항-PCSK9)",
+          "highest_phase": "승인",
+          "line": "2차 이상(스타틴 병용)",
+          "indication": "고콜레스테롤혈증과 HeFH에서 LDL-C 감소",
+          "key_trials": [
+            "NCT04806893",
+            "NCT04797104"
+          ],
+          "status": "FDA 승인 2025-12-12(Drugs@FDA ORIG). 라벨 시행 2026-07-28. 소아 3상 진행",
+          "source_ids": [
+            "S66",
+            "S67",
+            "S30",
+            "S52"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "enlicitide decanoate (Lipfendra, MK-0616)",
+          "company": "Merck(MSD)",
+          "modality": "경구 거대고리 펩타이드",
+          "highest_phase": "승인",
+          "line": "2차 이상(스타틴 병용), 스타틴 불내성 포함",
+          "indication": "고콜레스테롤혈증과 HeFH에서 LDL-C 감소",
+          "key_trials": [
+            "NCT05952856",
+            "NCT05952869",
+            "NCT06450366",
+            "NCT06008756"
+          ],
+          "status": "FDA 승인 2026-07-15(Drugs@FDA ORIG, 우선심사). 후보 보고서와 FDA 보도자료 제목은 2026-07-17로 기재하나 보도자료 원문은 미열람. CORALreef Outcomes 3상 진행(1차 평가 완료 예정 2029-11-29), 소아 2/3상 모집 중",
+          "source_ids": [
+            "S59",
+            "S60",
+            "S22",
+            "S23",
+            "S72",
+            "S41",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ],
+          "note": "승인 날짜는 Drugs@FDA 제출 상태일(2026-07-15)과 라벨 시행일이 같아 이를 따랐다."
+        },
+        {
+          "drug": "AZD0780 (laroprovstat)",
+          "company": "AstraZeneca",
+          "modality": "경구 소분자",
+          "highest_phase": "3상",
+          "line": "2차 이상(스타틴 병용)",
+          "indication": "LDL-C 감소(ASCVD, HeFH), 주요 심혈관 사건",
+          "key_trials": [
+            "NCT07000357",
+            "NCT07000136",
+            "NCT07000123",
+            "NCT06173570"
+          ],
+          "status": "3상 3건 진행(LDL-C 시험 1차 평가 완료 예정 2027-01, 사건 시험 2029-10-26). PURSUIT 2상 완료",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S43",
+            "S44",
+            "S45",
+            "S46"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "recaticimab (SHR-1209)",
+          "company": "Jiangsu Hengrui",
+          "modality": "단클론 항체",
+          "highest_phase": "3상",
+          "line": "2차 이상",
+          "indication": "고콜레스테롤혈증",
+          "key_trials": [
+            "NCT04844125"
+          ],
+          "status": "3상 완료 등록 확인. 중국 승인 여부는 접근 제한으로 확인하지 못했다(미확인)",
+          "source_ids": [
+            "S55"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "ongericimab (JS002)",
+          "company": "Shanghai Junshi Bioscience",
+          "modality": "단클론 항체",
+          "highest_phase": "3상",
+          "line": "2차 이상",
+          "indication": "HeFH",
+          "key_trials": [
+            "NCT05325203"
+          ],
+          "status": "3상 완료 등록 확인. 중국 승인 여부는 미확인",
+          "source_ids": [
+            "S56"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "tafolecimab와 ebronucimab",
+          "company": "Innovent Biologics(tafolecimab), Akeso(ebronucimab)",
+          "modality": "단클론 항체",
+          "highest_phase": "미확인",
+          "line": "미확인",
+          "indication": "고콜레스테롤혈증(중국)",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "tafolecimab 3상 CREDIT 시험이 문헌에 있으나(이 파일에서 PMID 제목만 확인) 중국 승인 상태와 ebronucimab 단계는 미확인",
+          "source_ids": [
+            "S55"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "두 약물의 NCT 번호와 승인은 확인하지 못했다. 단계는 미확인으로 두었다."
+        },
+        {
+          "drug": "SYH2053",
+          "company": "CSPC Zhongnuo",
+          "modality": "siRNA로 추정(표적 PCSK9 추정, 등록 정보에 표적 미기재, 비교군 inclisiran)",
+          "highest_phase": "3상",
+          "line": "2차 이상",
+          "indication": "비가족성 고콜레스테롤혈증, HeFH(중국)",
+          "key_trials": [
+            "NCT07421297",
+            "NCT07465263",
+            "NCT07421284"
+          ],
+          "status": "3상 3건(1차 평가 완료 예정 2027-12에서 2028-02). 표적과 모달리티는 미확인 추정",
+          "source_ids": [
+            "S57"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "note": "등록 정보에 표적 유전자가 적혀 있지 않아 PCSK9 siRNA라는 판단은 추정이다."
+        },
+        {
+          "drug": "SR122와 RBD7022",
+          "company": "Suzhou Ribo Life Science (Sobi 옵션)",
+          "modality": "siRNA(SR122는 APOC3와 PCSK9 병용 표적)",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "이상지질혈증",
+          "key_trials": [
+            "NCT05912296"
+          ],
+          "status": "SR122는 Sobi 보도자료에 APOC3와 PCSK9 siRNA로 기재, 1상은 Fierce가 Ribo 웹사이트를 인용. RBD7022와 SR122의 동일성은 미확인",
+          "source_ids": [
+            "S68",
+            "S69",
+            "S58"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "VERVE-102 (LY4636581)",
+          "company": "Eli Lilly(Verve Therapeutics 자회사)",
+          "modality": "염기 편집(LNP와 GalNAc)",
+          "highest_phase": "2상",
+          "line": "HeFH 또는 조기 관상동맥 질환, 이후 고위험군",
+          "indication": "LDL-C 1회 감소",
+          "key_trials": [
+            "NCT06164730",
+            "NCT07839936"
+          ],
+          "status": "1상 모집 중(1차 평가 완료 예정 2028-09), 2상 모집 중(2028-08). NEJM 2026 1상 결과",
+          "source_ids": [
+            "S26",
+            "S47",
+            "S48"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "drug": "AT04A와 VXX-401",
+          "company": "AFFiRiS(AT04A), Axxium Life(VXX-401)",
+          "modality": "백신",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "고콜레스테롤혈증",
+          "key_trials": [
+            "NCT02508896",
+            "NCT05762276"
+          ],
+          "status": "모두 1상 완료. 후속 시험 미확인",
+          "source_ids": [
+            "S29",
+            "S50",
+            "S51"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "evolocumab",
+        "trial_id": "NCT01764633",
+        "metrics": [
+          {
+            "name": "1차 복합 평가변수(CV 사망, 심근경색, 뇌졸중, 불안정 협심증 입원, 관상동맥 재관류)",
+            "value": "9.8",
+            "unit": "%",
+            "arm": "evolocumab 140 mg 2주마다 또는 420 mg 월 1회",
+            "population": "ASCVD + LDL-C 70 mg/dL 이상 스타틴 치료(n=27,564)",
+            "trial_id": "NCT01764633",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "ci": "위험비 0.85, 95% CI 0.79-0.92, P<0.001",
+            "numerator": "1344",
+            "effect_measure": "hazard_ratio",
+            "comparator": "위약 11.3%(1,563명)",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "48주 LDL-C 감소(위약 대비)",
+            "value": "59",
+            "unit": "%",
+            "arm": "evolocumab",
+            "population": "FOURIER 전체",
+            "trial_id": "NCT01764633",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 반응 2.1% 대 1.6%. 신규 당뇨와 신경인지 사건은 차이 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "alirocumab",
+        "trial_id": "NCT01663402",
+        "metrics": [
+          {
+            "name": "1차 복합 평가변수(관동맥 사망, 비치명 심근경색, 허혈성 뇌졸중, 불안정 협심증)",
+            "value": "9.5",
+            "unit": "%",
+            "arm": "alirocumab 75 mg 2주마다(n=9,462)",
+            "population": "ACS 1-12개월 후 고강도 스타틴(n=18,924)",
+            "trial_id": "NCT01663402",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "ci": "위험비 0.85, 95% CI 0.78-0.93, P<0.001",
+            "numerator": "903",
+            "denominator": "9462",
+            "effect_measure": "hazard_ratio",
+            "comparator": "위약 11.1%(1,052명)",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "전체 사망",
+            "value": "3.5",
+            "unit": "%",
+            "arm": "alirocumab",
+            "population": "ODYSSEY OUTCOMES 전체",
+            "trial_id": "NCT01663402",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "ci": "위험비 0.85, 95% CI 0.73-0.98",
+            "numerator": "334",
+            "effect_measure": "hazard_ratio",
+            "comparator": "위약 4.1%(392명)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 반응 3.8% 대 2.1%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "evolocumab",
+        "trial_id": "NCT03872401",
+        "metrics": [
+          {
+            "name": "3-point MACE(관동맥 사망, 심근경색, 허혈성 뇌졸중) 5년 Kaplan-Meier",
+            "value": "6.2",
+            "unit": "%",
+            "arm": "evolocumab 140 mg 2주마다(n=6,129)",
+            "population": "심근경색과 뇌졸중 병력 없는 죽상경화증 또는 당뇨, LDL-C 90 mg/dL 이상(n=12,257)",
+            "trial_id": "NCT03872401",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "ci": "위험비 0.75, 95% CI 0.65-0.86, P<0.001",
+            "numerator": "336",
+            "denominator": "6129",
+            "effect_measure": "hazard_ratio",
+            "comparator": "위약 8.0%(443명)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안전성 사건에서 군 간 차이 증거 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "inclisiran (ORION-10)",
+        "trial_id": "NCT03399370",
+        "metrics": [
+          {
+            "name": "day 510 LDL-C 변화(위약 보정)",
+            "value": "-52.3",
+            "unit": "%",
+            "arm": "inclisiran 284 mg",
+            "population": "ASCVD(n=1,561)",
+            "trial_id": "NCT03399370",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "ci": "95% CI -55.7~-48.8",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 이상반응 2.6% 대 0.9%. 중대하거나 지속된 반응 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "inclisiran (ORION-11)",
+        "trial_id": "NCT03400800",
+        "metrics": [
+          {
+            "name": "day 510 LDL-C 변화(위약 보정)",
+            "value": "-49.9",
+            "unit": "%",
+            "arm": "inclisiran 284 mg",
+            "population": "ASCVD 또는 동등 위험(n=1,617)",
+            "trial_id": "NCT03400800",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "ci": "95% CI -53.1~-46.6",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 이상반응 4.7% 대 0.5%. 중대하거나 지속된 반응 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "enlicitide",
+        "trial_id": "NCT05952856",
+        "metrics": [
+          {
+            "name": "24주 LDL-C 변화(위약 대비 조정 차)",
+            "value": "-55.8",
+            "unit": "퍼센트포인트",
+            "arm": "enlicitide 20 mg 매일(n=1,935)",
+            "population": "ASCVD 병력(LDL-C 55 이상) 또는 1차 예방 위험군(70 이상), ITT 2,909명",
+            "trial_id": "NCT05952856",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI -60.9~-50.7, P<0.001",
+            "effect_measure": "other",
+            "comparator": "위약(+3.0%)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 발생률은 위약과 달라 보이지 않았다. HeFH 시험에서 설사 7% 대 2%, 어지럼 9% 대 4%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S60"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "AZD0780",
+        "trial_id": "NCT06173570",
+        "metrics": [
+          {
+            "name": "12주 LDL-C 변화(위약 대비), 30 mg",
+            "value": "-50.7",
+            "unit": "%",
+            "arm": "AZD0780 30 mg 매일",
+            "population": "스타틴 치료 중 LDL-C 70-190 mg/dL, 428명 무작위",
+            "trial_id": "NCT06173570",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24"
+            ],
+            "ci": "95% CI -59.0~-42.4",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 38.2%(AZD0780 전체) 대 32.6%(위약).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "VERVE-102",
+        "trial_id": "NCT06164730",
+        "metrics": [
+          {
+            "name": "LDL-C 감소(최고 용량 1.0 mg/kg 평균)",
+            "value": "62",
+            "unit": "%",
+            "arm": "VERVE-102 1.0 mg/kg 단회",
+            "population": "HeFH 또는 조기 관상동맥 질환, 35명(6개 용량)",
+            "trial_id": "NCT06164730",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ],
+            "effect_measure": "other",
+            "comparator": "없음(개방 용량 상승)",
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "용량 제한 독성 없음. 주입 반응, 일과성 ALT 상승, 흡인성 폐렴 1건.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "스타틴(고강도 또는 최대 내약 용량) 배경, 에제티미브 병용 가능",
+        "trial_id": "NCT01764633",
+        "metrics": [
+          {
+            "name": "위약군 1차 복합 평가변수 사건(FOURIER, 스타틴 배경)",
+            "value": "11.3",
+            "unit": "%",
+            "arm": "위약",
+            "population": "ASCVD + 스타틴, 중앙 추적 2.2년",
+            "trial_id": "NCT01764633",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "numerator": "1563",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "regimen": "경구 비스타틴 비교(ezetimibe 10 mg, bempedoic acid 180 mg, 병용), 56일 LDL-C",
+        "trial_id": "NCT06450366",
+        "metrics": [
+          {
+            "name": "56일 LDL-C 변화, ezetimibe",
+            "value": "-27.8",
+            "unit": "%",
+            "arm": "ezetimibe 10 mg(n=50)",
+            "population": "스타틴 치료 중 301명 무작위",
+            "trial_id": "NCT06450366",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "effect_measure": "other",
+            "comparator": "enlicitide -64.6%",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S23"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "bococizumab(Pfizer) SPIRE-1과 SPIRE-2 3상",
+        "stage_stopped": "3상, 개발사 중단",
+        "reason": {
+          "text": "개발사가 높은 항약물항체 발생률을 포함한 사유로 개발을 중단했다. 14주 LDL-C -56.0%였으나 합친 1차 평가변수 HR 0.88(0.76-1.02)로 유의하지 않았고 중앙 추적 10개월.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        },
+        "source_ids": [
+          "S21",
+          "S53",
+          "S54"
+        ]
+      },
+      {
+        "program": "inclisiran HoFH(ORION-5)",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "LDL-C 위약 보정 -1.68%(95% CI -29.19~25.83, P=0.90)로 유의하지 않았으나 PCSK9는 -60.6%였다. 56명, LDLR 기능 극히 낮은 환자.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        "source_ids": [
+          "S19",
+          "S40"
+        ]
+      },
+      {
+        "program": "VERVE-101 Heart-1 1상",
+        "stage_stopped": "1상 등록 중단(보도), CT.gov 13명 완료",
+        "reason": {
+          "text": "HCPLive 제목이 등록 중단을 알리고 Investing.com 제목이 시험 부작용 후 VERVE-102로 초점을 옮겼다고 기술하나 원문은 열람하지 못했다. 사유는 미확인.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S70",
+            "S49"
+          ]
+        },
+        "source_ids": [
+          "S70",
+          "S49"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "항체, siRNA, 경구 모두 승인되어 진입 여지는 (1) 사건 3상 결과가 없는 경구와 siRNA 후발 약물의 가격과 편의성 차별, (2) 1회 투여 편집, (3) HoFH 등 LDLR 기능 저하군에서의 추가 모달리티다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59",
+          "S26",
+          "S19"
+        ]
+      },
+      {
+        "text": "3상 사건 결과가 2027년 초(ORION-4)와 2029년(경구)에 나오면 모달리티 간 LDL-C 감소 대비 이득이 가려진다. 그 전에는 LDL-C 대리 평가변수 기반 승인이 가능하다는 것이 승인 약물들(inclisiran, enlicitide)로 이미 확인되었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S31",
+          "S41",
+          "S64"
+        ]
+      },
+      {
+        "text": "모달리티별 우위: 편집은 비가역성과 안전성이 입증 과제다(VERVE-102 2상 2028년까지).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S48"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "enlicitide(Lipfendra) FDA 승인(2026-07-15), 최초 경구 PCSK9 억제제",
+        "why_it_matters": "주사에서 경구로 모달리티가 확장되었고 LDL-C 대리 평가변수 기반 승인이 경구 후발(AZD0780)의 경로가 된다.",
+        "expected_date": "2026-07-15",
+        "source_ids": [
+          "S59",
+          "S60"
+        ]
+      },
+      {
+        "event": "VESALIUS-CV 결과(NEJM 2026-01-08)",
+        "why_it_matters": "1차 예방 고위험군에서 3-point MACE 25% 감소가 확인되어 적응증이 넓어졌다.",
+        "expected_date": "2026-01-08",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "event": "VERVE-102 1상 NEJM 게재와 2상 개시",
+        "why_it_matters": "1회 투여 유전자 편집이 사람에서 LDL-C 62% 감소를 보여 모달리티 가능성이 확인되었다.",
+        "expected_date": "2026-08-13",
+        "source_ids": [
+          "S26",
+          "S48"
+        ]
+      },
+      {
+        "event": "Sobi와 Ribo siRNA 옵션 계약(SR122: APOC3와 PCSK9)",
+        "why_it_matters": "PCSK9를 포함한 병용 표적 siRNA가 대형 파트너 옵션으로 평가받았다는 신호(패키지 거래).",
+        "expected_date": "2026-12-09",
+        "source_ids": [
+          "S68"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Suzhou Ribo Life Science",
+        "country": "중국",
+        "stage": "SR122(APOC3와 PCSK9) 1상, RBD7022 1상 완료",
+        "funding": {
+          "text": "Sobi가 옵션 대가로 선급 100 million USD를 지급한다(6개 프로그램 패키지, SR122 단독 가치 아님).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S68"
+          ]
+        },
+        "source_ids": [
+          "S68",
+          "S58"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "LIB Therapeutics",
+        "country": "미국",
+        "stage": "lerodalcibep FDA 승인(2025-12-12)",
+        "funding": {
+          "text": "자금 조달과 상장 여부는 이 파일에서 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": []
+        },
+        "source_ids": [
+          "S66"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "AFFiRiS",
+        "country": "오스트리아",
+        "stage": "AT04A 1상 완료, 후속 미확인",
+        "funding": {
+          "text": "자금 조달과 상장 여부는 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": []
+        },
+        "source_ids": [
+          "S50"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-09",
+        "licensor": "Suzhou Ribo Life Science",
+        "licensee": "Sobi",
+        "asset": "siRNA 6개 프로그램 옵션(심혈관대사 2개 포함 SR122=APOC3와 PCSK9, 신장 2개, 혈액 2개). 패키지 거래이며 총액은 PCSK9 가치가 아님",
+        "upfront": "100 million USD",
+        "milestones": "프로그램당 옵션 유지 지급 최대 15 million USD, 옵션 행사 시 최대 20 million USD, 그 외 개발, 허가, 상업 마일스톤과 저단위에서 중단위 한 자릿수 로열티(수치는 미공개)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S68",
+          "S69"
+        ],
+        "deal_type": "option",
+        "date_precision": "day",
+        "value_total": "약 2.7 billion USD(6개 확정 옵션 프로그램 합계, 로열티 제외). Sobi가 4개를 추가 선택하면 약 4.4 billion USD",
+        "note": "1차 출처는 Sobi 보도자료(Cision PDF)를 열람했다. 딜북이 적은 총 44억은 선택하지 않은 4개 프로그램까지 포함한 값이라 확정 옵션 기준 27억을 총액으로 적었다. 심혈관대사 2개 프로그램의 Sobi 권리는 중화권 제외 전 지역이다. SR122의 단계(1상)는 Fierce의 Ribo 웹사이트 인용이라 2차 출처이다."
+      },
+      {
+        "date": "2025",
+        "licensor": "Verve Therapeutics",
+        "licensee": "Eli Lilly",
+        "asset": "VERVE-101, VERVE-102 등 Verve 전체(회사 인수)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S71",
+          "S47"
+        ],
+        "deal_type": "acquisition",
+        "date_precision": "year",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "note": "인수 완료 보도 제목과 CT.gov 후원자 표기(Verve는 Lilly 자회사)만 확인했다. 금액과 정확한 날짜는 원문을 열람하지 못해 적지 않았다(WebFetch 한도). 회사 전체 인수이므로 PCSK9 타깃 가치로 볼 수 없다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore와 Firecrawl 한도 소진 및 접근 차단으로 조회하지 못했고 patents는 비웠다. 후속 조사 필요."
+    },
+    "thesis_breakers": [
+      {
+        "text": "ORION-4 또는 경구 사건 3상이 사건 감소에 실패하면 LDL-C 대리 평가변수 기반 승인 경로의 가치가 낮아지고 항체만 사건 입증 모달리티로 남는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S31",
+          "S41"
+        ]
+      },
+      {
+        "text": "유전자 편집 2상에서 간독성이나 예기치 않은 오프타깃 문제가 나오면 1회 투여 모달리티 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S48",
+          "S26"
+        ]
+      },
+      {
+        "text": "경구와 siRNA의 가격이 항체와 스타틴 일반의약품 가격 사이에서 압박되면 후발 진입의 경제성이 없다(가격 자료는 이 파일에서 조회하지 않음).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "ORION-4(inclisiran) 사건 결과 공개",
+        "expected_date": "2027년 초",
+        "source_ids": [
+          "S31"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "AZD0780 3상 LDL-C 시험 1차 평가 완료(NCT07000136, NCT07000123)",
+        "expected_date": "2027-01",
+        "source_ids": [
+          "S44",
+          "S45"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "VICTORION-2 PREVENT와 EVOLVE-MI 1차 평가 완료",
+        "expected_date": "2027-05",
+        "source_ids": [
+          "S38",
+          "S36"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "SYH2053(CSPC) 3상 1차 평가 완료 예정",
+        "expected_date": "2027-12",
+        "source_ids": [
+          "S57"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "ORION-4와 경구 사건 3상이 항체의 사건 감소 크기(HR 0.85)와 LDL-C 감소당 이득이 같은가.",
+      "경구 후발(AZD0780 등)이 enlicitide와 무엇으로 차별화되는가(식사 규칙, 효능, 용량, 가격).",
+      "유전자 편집의 비가역성과 LNP 안전성(ALT, 주입 반응)이 장기 추적에서 어떻게 나타나는가.",
+      "HoFH와 LDLR 기능 저하군에서 모달리티별 반응이 갈리는 이유(ORION-5 실패)는 무엇인가.",
+      "중국 항체(tafolecimab, recaticimab, ongericimab, ebronucimab)의 승인 현황과 가격은 어떻게 되는가.",
+      "특허 만료와 모달리티별 자유실시(FTO)는 어떤가(이번에 조회 못 함).",
+      "PCSK9 저하의 당뇨 위험 신호가 장기 사용에서 임상적으로 의미 있는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "인간 유전학과 사건 3상이 모두 입증된 표적에서 신규 진입 근거는 무엇인가?",
+        "answer_logic": {
+          "text": "유전학과 항체 3상이 가설을 입증해 표적 위험은 낮으나 진입 근거는 항체와 다른 모달리티(경구, 편집)에 있다. 경구는 사건 결과와 편의성, 편집은 1회 투여가 근거이며 각각 2029년과 장기 안전성이 검증 대상이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S16",
+            "S26",
+            "S59"
+          ]
+        },
+        "source_ids": [
+          "S14",
+          "S26"
+        ]
+      },
+      {
+        "question": "bococizumab 실패가 표적 가설에 영향을 주는가?",
+        "answer_logic": {
+          "text": "bococizumab은 LDL-C를 크게 낮췄으나 항약물항체와 조기 종료로 결과가 약해졌다. 같은 표적의 evolocumab과 alirocumab이 사건 감소를 보였으므로 약물 특이 문제로 해석한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S21",
+            "S14",
+            "S15"
+          ]
+        },
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "릴리스 26.12. 연관 점수는 임상 성공확률이 아니다. 마우스 표현형은 조회하지 못했다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "PCSK9 관련 반응 R-HSA-6784734, R-HSA-9733403 등. 버전 99.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "12730697",
+        "title": "Mutations in PCSK9 cause autosomal dominant hypercholesterolemia",
+        "why": "기능획득 변이로 인한 고콜레스테롤혈증 발견.",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "16554528",
+        "title": "Sequence variations in PCSK9, low LDL, and protection against coronary heart disease",
+        "why": "기능상실 변이 보호 효과. 흑인 HR 0.11, 백인 HR 0.50.",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "27959767",
+        "title": "Variation in PCSK9 and HMGCR and Risk of Cardiovascular Disease and Diabetes",
+        "why": "멘델 무작위화, LDL-C 10 mg/dL당 OR 0.81과 당뇨 OR 1.11.",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "28304224",
+        "title": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease",
+        "why": "FOURIER 3상. HR 0.85.",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "30403574",
+        "title": "Alirocumab and Cardiovascular Outcomes after Acute Coronary Syndrome",
+        "why": "ODYSSEY OUTCOMES. HR 0.85, 전체 사망 HR 0.85.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "41211925",
+        "title": "Evolocumab in Patients without a Previous Myocardial Infarction or Stroke",
+        "why": "VESALIUS-CV 1차 예방. 3-point MACE HR 0.75.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "32187462",
+        "title": "Two Phase 3 Trials of Inclisiran in Patients with Elevated LDL Cholesterol",
+        "why": "ORION-10과 ORION-11. siRNA LDL-C 약 50% 감소.",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "41879224",
+        "title": "A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide",
+        "why": "CORALreef Lipids. 첫 경구 PCSK9 3상.",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "42187087",
+        "title": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia",
+        "why": "염기 편집 1상. LDL-C 최대 -62%.",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "28304242",
+        "title": "Cardiovascular Efficacy and Safety of Bococizumab in High-Risk Patients",
+        "why": "항약물항체와 조기 종료 사례.",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ]
+  }
+}

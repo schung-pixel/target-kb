@@ -1,0 +1,3658 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "IL4R",
+    "hgnc_id": "HGNC:6015",
+    "approved_name": "interleukin 4 receptor",
+    "aliases": [
+      "IL4RA",
+      "IL-4Rα"
+    ],
+    "isoform_focus": "해당 없음. 막 결합형 IL-4Rα 사슬을 다룬다. UniProt에 분비형 isoform 2(sIL4R)가 있으나 약물 개발은 막 결합 수용체 사슬을 겨냥한다",
+    "ensembl_gene_id": "ENSG00000077238",
+    "uniprot": [
+      "P24394"
+    ],
+    "locus": "16번 염색체 27,313,462-27,365,558 (GRCh38, Open Targets 26.12)",
+    "protein_family": "사이토카인 수용체(type I 막 단일 통과 단백질). IL-4와 IL-13 수용체 복합체가 공유하는 알파 사슬이며 IL2RG(type I 수용체) 또는 IL13RA1(type II 수용체)과 짝을 이룬다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이 이상으로 작성했다. 4개 축 등급, 타당성 세 기둥 등급, 한 줄 판단은 제안이며 사용자 확정이 필요하다. Sanofi와 Regeneron 딜은 원문 미열람이라 unverified. 특허는 접근 불가로 비웠다. IL13 파일과 교차 참조한다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "DUPIXENT": "2026-04-22"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99. R-HSA-6785807 하위 이벤트 조회",
+      "signor": "접근 불가(허용 호스트 외). 연결 수집 생략",
+      "wikipathways": "접근 불가(허용 호스트 외). 연결 수집 생략"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "fda_label",
+      "value": "DUPIXENT BLA761055 (openFDA label, set_id 595f437d-2729-40bb-9c62-c8ece1f82780, effective 2026-04-22)",
+      "title": "DUPIXENT (dupilumab) prescribing information via openFDA drug label API",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S2",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL ORIG approval letter, submission status date 2017-03-28",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement ORIG: original BLA, adults with moderate-to-severe atopic dermatitis (label text read from 761055lbl.pdf)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S3",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 12 approval letter, submission status date 2019-03-11",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 12: AD patients 12 to less than 18 years",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S4",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 42 approval letter, submission status date 2022-06-07",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 42: AD age range extended to 6 months and older",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S5",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 7 approval letter, submission status date 2018-10-19",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 7: asthma, add-on maintenance, 12 years and older, eosinophilic phenotype or OCS-dependent",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S6",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 31 approval letter, submission status date 2021-10-20",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 31: asthma extended to 6 years and older",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S7",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 14 approval letter, submission status date 2019-06-26",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 14: CRSwNP adults",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S8",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 66 approval letter, submission status date 2024-09-12",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 66: CRSwNP 12 years and older",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S9",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 40 approval letter, submission status date 2022-05-20",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 40: EoE 12 years and older, 40 kg or more",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S10",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 57 approval letter, submission status date 2024-01-25",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 57: EoE 1 year and older, 15 kg or more",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S11",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 44 approval letter, submission status date 2022-09-28",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 44: prurigo nodularis adults",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S12",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 64 approval letter, submission status date 2024-09-27",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 64: COPD with eosinophilic phenotype, adults",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S13",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 51 approval letter, submission status date 2025-04-17",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 51: CSU 12 years and older",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S14",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 74 approval letter, submission status date 2026-04-22",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 74: CSU extended to 2 to under 12 years",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S15",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 70 approval letter, submission status date 2025-06-18",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 70: bullous pemphigoid adults",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S16",
+      "type": "fda_approval",
+      "value": "BLA761055 SUPPL 75 approval letter, submission status date 2026-02-23",
+      "title": "Drugs@FDA BLA761055 DUPIXENT supplement 75: allergic fungal rhinosinusitis, 6 years and older with history of sino-nasal surgery (letter signed 02/23/2026)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:dupilumab"
+    },
+    {
+      "id": "S17",
+      "type": "company_release",
+      "value": "Regeneron investor release: Dupixent approved in the US as first and only medicine for allergic fungal rhinosinusitis (AFRS), 2026-02-24 per search-result listing",
+      "title": "Dupixent (dupilumab) approved in the US as the first and only medicine for allergic fungal rhinosinusitis (AFRS) - 원문 미열람(WebFetch 한도 소진), WebSearch 결과 제목과 주변 보도(AJMC 2026-02-24, PharmExec 2026-02-25)만 확인",
+      "accessed": "2026-12-24",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/dupixentr-dupilumab-approved-us-first-and-only-medicine-allergic"
+    },
+    {
+      "id": "S18",
+      "type": "company_release",
+      "value": "Sanofi media release 2026-10-01 (Sanofi and Regeneron expand immunology collaboration), 원문 미열람",
+      "title": "Sanofi 2026-10-01 보도자료. 원문 열람 실패(프록시 403, WebFetch 한도 소진). 후보 2차 보고서의 딜 금액 주의 표(선급 10억 달러, 추가 최대 70억 달러)와 WebSearch 결과 제목(Fierce: $1B upfront for 4 early-stage assets, Goodwin: up to $8 billion)만 대조",
+      "accessed": "2026-12-24",
+      "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-10-01-05-00-00-3372517"
+    },
+    {
+      "id": "S19",
+      "type": "company_release",
+      "value": "Regeneron investor release: Regeneron and Sanofi expand global alliance (multiple next-generation ...), 원문 미열람",
+      "title": "Regeneron 투자자 사이트 동일 건 보도자료. 원문 미열람(프록시 403). URL은 WebSearch 결과에서 확인",
+      "accessed": "2026-12-24",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-and-sanofi-expand-global-alliance-multiple-next"
+    },
+    {
+      "id": "S20",
+      "type": "open_targets",
+      "value": "IL4R ENSG00000077238, Open Targets Platform 26.12",
+      "title": "Open Targets Platform 26.12 target IL4R (associations 663, drug and clinical candidates 8, tractability)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000077238"
+    },
+    {
+      "id": "S21",
+      "type": "other",
+      "value": "P24394 IL4RA_HUMAN",
+      "title": "UniProt P24394 Interleukin-4 receptor subunit alpha (825 aa)",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P24394"
+    },
+    {
+      "id": "S22",
+      "type": "reactome",
+      "value": "R-HSA-6785807 Interleukin-4 and Interleukin-13 signaling (database version 99)",
+      "title": "Reactome Interleukin-4 and Interleukin-13 signaling",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-6785807"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "27690741",
+      "title": "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis (NEJM 2016, SOLO 1 and SOLO 2)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27690741/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "29782217",
+      "title": "Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma (NEJM 2018, QUEST)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29782217/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "31543428",
+      "title": "Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and SINUS-52) (Lancet 2019)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31543428/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "36546624",
+      "title": "Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis (NEJM 2022)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36546624/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "37142763",
+      "title": "Dupilumab in patients with prurigo nodularis: two randomized, double-blind, placebo-controlled phase 3 trials (Nat Med 2023)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37142763/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "37272521",
+      "title": "Dupilumab for COPD with Type 2 Inflammation Indicated by Eosinophil Counts (NEJM 2023, BOREAS)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37272521/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "38767614",
+      "title": "Dupilumab for COPD with Blood Eosinophil Evidence of Type 2 Inflammation (NEJM 2024, NOTUS)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38767614/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "41706458",
+      "title": "Dupilumab in Patients With Chronic Spontaneous Urticaria: Phase 3 LIBERTY-CSU CUPID Randomized Clinical Trials (JAMA Dermatol 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41706458/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "42498125",
+      "title": "Dupilumab for patients with allergic fungal rhinosinusitis (J Allergy Clin Immunol 2026, LIBERTY AFRS AIMS)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42498125/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "38443648",
+      "title": "Study Design of a Phase 2/3 Randomized Controlled Trial of Dupilumab in Adults with Bullous Pemphigoid: LIBERTY-BP ADEPT (Adv Ther 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38443648/"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "41852856",
+      "title": "Dupilumab in patients with cold urticaria: Results from a phase 3 trial (J Allergy Clin Immunol Glob 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41852856/"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "42341804",
+      "title": "Dupilumab versus placebo in adults and adolescents with eosinophilic gastritis (DEGAS): a double-blind, placebo-controlled, phase 2 trial (Lancet Gastroenterol Hepatol 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42341804/"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "40095376",
+      "title": "Stapokibart: First Approval (Drugs 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40095376/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "40824573",
+      "title": "Stapokibart for Severe Uncontrolled Chronic Rhinosinusitis With Nasal Polyps: The CROWNS-2 Randomized Clinical Trial (JAMA 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40824573/"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "40186079",
+      "title": "Stapokibart for moderate-to-severe seasonal allergic rhinitis: a randomized phase 3 trial (Nat Med 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40186079/"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "41697953",
+      "title": "Efficacy and safety of stapokibart in adolescents with moderate-to-severe atopic dermatitis: a multicentre randomized double-blind placebo-controlled phase III trial (Br J Dermatol 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41697953/"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "43057472",
+      "title": "Efficacy and safety of stapokibart for adults with moderate-to-severe prurigo nodularis: Results from a phase 3 randomized trial (J Am Acad Dermatol 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057472/"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "37668898",
+      "title": "Safety, Pharmacokinetics and Preliminary Efficacy of IL4-Rα Monoclonal Antibody AK120 in Both Healthy and Atopic Dermatitis Subjects: A Phase I trial (Dermatol Ther 2023)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37668898/"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "42210243",
+      "title": "Anti-IL-4Rα antibody SHR-1819 for moderate-to-severe atopic dermatitis: a randomized phase 2 study (BMC Med 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42210243/"
+    },
+    {
+      "id": "S42",
+      "type": "pmid",
+      "value": "38157942",
+      "title": "Efficacy and safety of rademikibart (CBP-201), a next-generation mAb targeting IL-4Rα, in adults with moderate to severe atopic dermatitis: A phase 2 randomized trial (J Allergy Clin Immunol 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38157942/"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "40892481",
+      "title": "Rademikibart monotherapy for moderate-to-severe atopic dermatitis in a 1-year, randomized phase II trial (SEASIDE CHINA): initial 2-week dosing, followed by 2-week or 4-week maintenance (Br J Dermatol 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892481/"
+    },
+    {
+      "id": "S44",
+      "type": "pmid",
+      "value": "42212541",
+      "title": "Phase Ib/II Study of Preliminary Efficacy, Safety and Pharmacodynamics of MG-K10, a Humanised Monoclonal Antibody Targeting IL-4Rα, in Adult Chinese Patients With Asthma (Clin Exp Allergy 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42212541/"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "41981420",
+      "title": "Elarekibep, an inhaled anti-IL-4 receptor alpha Anticalin, in moderate-to-severe asthma: a randomized, placebo-controlled phase 2a study (APATURA) (Respir Res 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41981420/"
+    },
+    {
+      "id": "S46",
+      "type": "pmid",
+      "value": "12133990",
+      "title": "V75R576 IL-4 receptor alpha is associated with allergic asthma and enhanced IL-4 receptor function (J Immunol 2002)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12133990/"
+    },
+    {
+      "id": "S47",
+      "type": "press",
+      "value": "Innovent announces first participant dosed in a phase I study of IBI3002, an anti-IL-4R/TSLP bispecific antibody, in Australia (PR Newswire)",
+      "title": "Innovent IBI3002 anti-IL-4R/TSLP bispecific 첫 투여 보도자료. 원문 미열람, WebSearch 결과 제목만 확인",
+      "accessed": "2026-12-24",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-first-participant-dosed-in-a-phase-i-study-of-ibi3002-an-anti-il-4rtslp-bispecific-antibody-in-australia-302075762.html"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT02277743",
+      "title": "Dupilumab monotherapy in adults with moderate-to-severe AD (SOLO 1)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02277743"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT02277769",
+      "title": "Dupilumab monotherapy in adults with moderate-to-severe AD (SOLO 2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02277769"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT03345914",
+      "title": "Dupilumab with TCS in children 6 to under 12 years with severe AD",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03345914"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT02414854",
+      "title": "Evaluation of Dupilumab in Patients With Persistent Asthma (Liberty Asthma Quest)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02414854"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT02912468",
+      "title": "Controlled clinical study of dupilumab in patients with bilateral nasal polyps (SINUS-24)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02912468"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT02898454",
+      "title": "Controlled clinical study of dupilumab in patients with nasal polyps (SINUS-52)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02898454"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT03633617",
+      "title": "Dupilumab in adult and adolescent patients with eosinophilic esophagitis (EoE KIDS/TREET parts A and B)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03633617"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT04183335",
+      "title": "Dupilumab for prurigo nodularis (PRIME)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04183335"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT04202679",
+      "title": "Dupilumab for prurigo nodularis (PRIME2)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04202679"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT03930732",
+      "title": "Dupilumab in moderate-to-severe COPD with type 2 inflammation (BOREAS)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03930732"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT04456673",
+      "title": "Dupilumab in moderate-to-severe COPD with type 2 inflammation (NOTUS)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04456673"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT04180488",
+      "title": "Dupilumab for chronic spontaneous urticaria (CUPID)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04180488"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT04206553",
+      "title": "Dupilumab in adult patients with bullous pemphigoid (LIBERTY-BP ADEPT, phase 2/3)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04206553"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT04684524",
+      "title": "Dupilumab in Allergic Fungal Rhinosinusitis (AFRS) (LIBERTY AFRS AIMS)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04684524"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT05265923",
+      "title": "CM310 (stapokibart) in moderate-to-severe AD, phase 3 (Keymed, completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05265923"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT06277765",
+      "title": "CM310 in adolescent AD, phase 3 (Keymed, completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06277765"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT05436275",
+      "title": "CM310 in CRSwNP (CROWNS-2), phase 3 (Keymed, completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05436275"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT05908032",
+      "title": "CM310 in allergic rhinitis, phase 3 (Keymed, completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05908032"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT06424470",
+      "title": "Stapokibart in prurigo nodularis, phase 3 (Keymed, completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06424470"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT05761028",
+      "title": "CM310 in moderate to severe asthma, phase 2/3 (CSPC ZhongQi, recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05761028"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT06547333",
+      "title": "CM310 in moderate to severe COPD, phase 2/3 (CSPC ZhongQi, not yet recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06547333"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT07210554",
+      "title": "Stapokibart in moderate to severe bullous pemphigoid, phase 3 (Chengdu Kangnuoxing, not yet recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07210554"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT06383468",
+      "title": "AK120 phase 3 in moderate-to-severe AD (Akeso, status UNKNOWN)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06383468"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT06767540",
+      "title": "AK120 in adolescents with moderate-to-severe AD, phase 3 (not yet recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06767540"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT05048056",
+      "title": "AK120 phase 2 in moderate-to-severe AD (Akesobio Australia, TERMINATED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05048056"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT05155020",
+      "title": "AK120 phase 2 in moderate-to-severe asthma (Akeso, TERMINATED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05155020"
+    },
+    {
+      "id": "S74",
+      "type": "nct",
+      "value": "NCT06173284",
+      "title": "611 (anti-IL-4Rα IgG4 mAb, Sunshine Guojian) in Chinese adults with AD, phase 3 (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06173284"
+    },
+    {
+      "id": "S75",
+      "type": "nct",
+      "value": "NCT06554847",
+      "title": "611 with topical corticosteroid in AD, phase 3 (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06554847"
+    },
+    {
+      "id": "S76",
+      "type": "nct",
+      "value": "NCT06639295",
+      "title": "611 in CRSwNP, phase 3 (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06639295"
+    },
+    {
+      "id": "S77",
+      "type": "nct",
+      "value": "NCT07039669",
+      "title": "611 in Chinese adults with COPD, phase 3 (recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07039669"
+    },
+    {
+      "id": "S78",
+      "type": "nct",
+      "value": "NCT07042126",
+      "title": "611 in Chinese adolescents with AD, phase 3 (active, not recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07042126"
+    },
+    {
+      "id": "S79",
+      "type": "nct",
+      "value": "NCT06216392",
+      "title": "GR1802 phase 3 in AD (Genrix, status UNKNOWN)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06216392"
+    },
+    {
+      "id": "S80",
+      "type": "nct",
+      "value": "NCT06516302",
+      "title": "GR1802 in CRSwNP, phase 3 (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06516302"
+    },
+    {
+      "id": "S81",
+      "type": "nct",
+      "value": "NCT07154342",
+      "title": "IL-4Rα mAb (GR1802) in seasonal allergic rhinitis, phase 3 (recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07154342"
+    },
+    {
+      "id": "S82",
+      "type": "nct",
+      "value": "NCT06468956",
+      "title": "SHR-1819 in adults with severe AD, phase 3 (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06468956"
+    },
+    {
+      "id": "S83",
+      "type": "nct",
+      "value": "NCT07309055",
+      "title": "SHR-1819 in adolescents with severe AD, phase 3 (recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07309055"
+    },
+    {
+      "id": "S84",
+      "type": "nct",
+      "value": "NCT07688772",
+      "title": "SHR-1819 in seasonal allergic rhinitis, phase 3 (active, not recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07688772"
+    },
+    {
+      "id": "S85",
+      "type": "nct",
+      "value": "NCT06554509",
+      "title": "SHR-1819 in adult prurigo nodularis, phase 2/3 (recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06554509"
+    },
+    {
+      "id": "S86",
+      "type": "nct",
+      "value": "NCT06940141",
+      "title": "Rademikibart add-on in acute asthma exacerbation, phase 2 (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06940141"
+    },
+    {
+      "id": "S87",
+      "type": "nct",
+      "value": "NCT04444752",
+      "title": "CBP-201 (rademikibart) phase 2 in adults with moderate to severe AD (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04444752"
+    },
+    {
+      "id": "S88",
+      "type": "nct",
+      "value": "NCT05614817",
+      "title": "CBP-201 in adolescents and adults with AD, phase 3 (WITHDRAWN)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05614817"
+    },
+    {
+      "id": "S89",
+      "type": "nct",
+      "value": "NCT04783389",
+      "title": "CBP-201 in CRSwNP, phase 2 (TERMINATED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04783389"
+    },
+    {
+      "id": "S90",
+      "type": "nct",
+      "value": "NCT07399067",
+      "title": "IBI3002 proof-of-concept in moderate to severe AD, phase 2 (recruiting)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07399067"
+    },
+    {
+      "id": "S91",
+      "type": "nct",
+      "value": "NCT06213844",
+      "title": "IBI3002 single ascending dose in healthy and mild-to-moderate asthma, phase 1 (completed)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06213844"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "IL-4Rα는 dupilumab으로 9개 적응증이 FDA 승인된 가장 검증된 면역 타깃이며, 남은 진입 여지는 단순 후발 항체가 아니라 장기지속, IL-4Rα/TSLP 이중특이, 흡입형, 미승인 적응증으로 좁혀졌다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "note": "사용자 확정 전 제안"
+    },
+    "key_risks": [
+      {
+        "text": "서구 후발 진입은 dupilumab 특허와 독점권 만료에 달려 있으나 특허 조회가 접근 불가라 시점이 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "중국에서는 승인 stapokibart와 3상 후발 5종이 동시 경쟁해 동일 기전 후발의 가격과 점유 여지가 작다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S35",
+          "S74",
+          "S82"
+        ]
+      },
+      {
+        "text": "AD에서 결막염과 각막염 계열 이상반응이 라벨에 있고 후발의 우위 주장이 어렵다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "Sanofi와 Regeneron 묶음 거래(2026-10-01)는 원문을 열람하지 못해 딜 가치 해석이 미검증이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "SHR-1819 SAR 3상(NCT07688772) 1차 평가 완료",
+        "expected_date": "2026-12(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 ACTIVE_NOT_RECRUITING",
+        "source_ids": [
+          "S84"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "IBI3002 AD 2상(NCT07399067) 1차 평가 완료",
+        "expected_date": "2027-03-23(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 RECRUITING",
+        "source_ids": [
+          "S90"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "stapokibart BP 3상(NCT07210554) 1차 평가 완료",
+        "expected_date": "2028-03-27(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 NOT_YET_RECRUITING",
+        "source_ids": [
+          "S69"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "AD, 천식, CRSwNP, EoE, PN, COPD, CSU는 무작위 3상에서 1차 평가변수를 충족하고 FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S23",
+              "S24",
+              "S25",
+              "S26",
+              "S27",
+              "S28",
+              "S29",
+              "S30"
+            ]
+          },
+          {
+            "text": "중국 stapokibart가 AD, CRSwNP, SAR에서 독립 3상 근거로 승인되어 AD와 CRSwNP는 타깃 수준 재현이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S35",
+              "S36",
+              "S37"
+            ]
+          },
+          {
+            "text": "BP와 AFRS는 단일 시험 근거 승인이고 BP는 라벨 표 신뢰구간이 0을 포함한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S60",
+              "S31"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "가장 낮은 범위(BP, AFRS)를 대표로 둬 중이 됐다. 가장 앞선 범위 AD, 천식, CRSwNP, EoE, PN, COPD는 상이다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 브리프 규칙(가장 낮은 범위를 대표)에 따라 중. 승인된 앞선 범위의 등급은 상이다. 인간 유전학 기둥이 중이라 상향 보정은 쓰지 않았다. 승인 지역: 미국(FDA)에서 9개 적응증, 중국(NMPA)에서 stapokibart 3개 적응증. EU, 일본은 미확인.",
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "아토피 피부염"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "수포성 유천포창"
+          }
+        },
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "AD, 천식, CRSwNP, EoE, PN, COPD(미국 승인)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 다수 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S23",
+                  "S24",
+                  "S25",
+                  "S26",
+                  "S27",
+                  "S28",
+                  "S29",
+                  "S1"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "가장 앞선 범위"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "CSU",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "CUPID-A와 C 재현, FDA 승인(2025-04-17).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S30",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "해당 없음"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "BP",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "2/3상 ADEPT 1건 근거 승인(2025-06-18), 지속 관해 차이 CI가 0 포함.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S15",
+                  "S60"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "대표 범위(낮은 쪽), BP와 AFRS 동급"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "AFRS",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "AIMS 단일 3상, FDA 승인 2026-02-23.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S31",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "단일 시험"
+          }
+        ]
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 IL-4Rα 약물이 dupilumab(미국, 9개 적응증)과 stapokibart(중국)로 2종이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S35"
+            ]
+          },
+          {
+            "text": "3상 후발이 AK120, 611, GR1802, SHR-1819, comekibart로 5종이다(대부분 중국, comekibart는 Open Targets 표기).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S70",
+              "S74",
+              "S79",
+              "S82",
+              "S20"
+            ]
+          },
+          {
+            "text": "Sanofi와 Regeneron의 대형 제약사 구조이며 2026-10-01 협력 확대(묶음 거래)가 발표되었다.",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S18"
+            ],
+            "note": "원문 미열람."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "서구에서는 승인 약물이 dupilumab 1종이고 3상 후발이 확인되지 않아 미국과 EU만 보면 경쟁은 낮아 보인다. 중국 3상 후발이 몰린 시장이라 지역별로 갈린다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S74"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 브리프 규칙(경쟁은 더 치열한 범위를 대표)에 따라 상. 중국과 AD, 호흡기 범위가 상, 서구 3상 후발 부재 범위가 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "AD(미국, 중국 모두), 중국 호흡기와 비용종",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2종과 3상 후발 5종.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S35",
+                  "S70",
+                  "S74",
+                  "S79",
+                  "S82"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "대표 범위(더 치열한 쪽)"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "서구(미국, EU) 비AD 희귀 적응증(EoE, PN, BP, AFRS, CSU)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 dupilumab 1종이고 같은 표적 3상 후발은 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "3상 후발 부재라 상 기준(3상 2개 이상)에 못 미침"
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "AD에서 결막염 10% 대 2%, 각막염이 계열 이상반응이며 천식과 COPD에서는 위약과 비슷하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "text": "과민반응, 호산구성 질환, 건선, 관절통이 라벨 경고에 있으나 상자 경고는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "text": "COPD와 CSU 등 3상에서 이상반응으로 인한 중단과 중대 이상반응은 대조군과 균형을 이뤘다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28",
+              "S29",
+              "S30"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "AD 안전성 중단율 수치를 본 조회에서 확인하지 못해 중단율 10% 미만 기준을 검증하지 못했다.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 가장 진도가 앞선 모달리티(IgG4 항체)와 가장 낮은 범위(AD 결막염) 기준 중. 중대 on-target 독성이 용량 제한으로 작용하지 않아 하는 아니다. 흡입형, 이중특이의 안전성 차이는 자료가 없다."
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "승인 항체 dupilumab이 9개 적응증을 미국에서 선점하고 있고 효능, 안전성, 투여 편의는 대체로 충족한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "text": "단순 동일 기전 IL-4Rα 항체 후발은 중국에서 이미 5종 이상 3상이며 서구 후발 진입 시 차별점이 약하다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S74",
+              "S79",
+              "S82",
+              "S70",
+              "S35"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "공백으로는 투여 간격 연장, IL-4Rα/TSLP 이중특이, 흡입형, 결막염 감소, 미승인 적응증(EoG, 한랭 두드러기)이 있으나 모두 초기 단계다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S43",
+              "S47",
+              "S45",
+              "S34",
+              "S33"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 브리프 규칙(낮은 쪽을 대표)에 따라 단순 후발 항체 범위인 하. 장기지속과 이중특이 범위는 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단순 동일 기전 IL-4Rα 단클론 항체 후발",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "dupilumab이 효능과 편의를 충족하고 후발이 다수다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S74"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "대표 범위(낮은 쪽)"
+          },
+          {
+            "scope_type": "modality",
+            "scope": "장기지속 또는 저빈도 투여 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "rademikibart 4주 유지 용법 2상 자료가 있으나 8주 이상 사람 자료는 미확인이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S43"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "공백은 있으나 초기 임상"
+          },
+          {
+            "scope_type": "modality",
+            "scope": "IL-4Rα x TSLP 이중특이, 흡입형",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "IBI3002 2상 1건, elarekibep 2a상 1건이다. 선점 소수.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S47",
+                  "S90",
+                  "S45"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "초기 단계"
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "IL-4Rα는 IL-4와 IL-13 신호를 모두 매개하는 공유 수용체 사슬이다. UniProt P24394는 IL-4와 IL-13의 수용체이며 JAK1/2/3-STAT6 경로에 연결되고, 길이 825 아미노산, 세포막 단일 통과 단백질이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "type I 수용체는 IL-4Rα와 IL2RG(공통 감마 사슬)로 이루어져 IL-4에만 반응하고, type II 수용체는 IL-4Rα와 IL13RA1로 이루어져 IL-4와 IL-13 모두에 반응한다. Reactome이 두 복합체 형성 이벤트를 등재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S1"
+        ]
+      },
+      {
+        "text": "UniProt는 분비형 isoform 2(sIL4R)가 IL-4 매개 T세포 증식을 억제한다고 기재한다. 약물이 겨냥하는 대상은 막 결합 사슬이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "UniProt 기능 기술에 따르면 IL-4 반응은 Th2 분화를 촉진하고, IL-4와 IL-13 반응은 IgE 생성, 케모카인과 점액 생성을 조절한다. 활성화 T세포에서 발현이 높다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "정상 조직 분포와 결손 표현형의 1차 문헌 수치는 본 조회에서 확보하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "Open Targets 마우스 표현형 질의는 필드명 오류로 실패했다(modelPhenotypeLabel 필드 없음). 재조회 필요"
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "승인 약물 라벨은 AD, 천식, CRSwNP, EoE, PN, COPD, CSU, BP, AFRS의 병인에 IL-4와 IL-13 구동 염증이 중요한 요소라고 기술한다. 비만세포, 호염기구, 호산구, 대식세포, 림프구, 상피세포, 술잔세포 등 IL-4Rα 발현 세포가 관여한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "IL4R 다형성(Q576R, V75R576 대립유전자)이 알레르기 천식과 IL-4 수용체 기능 증강에 연관되어 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S46"
+        ],
+        "note": "단일 연구 기반이며 재현과 효과 크기는 본 조회에서 확인하지 않았다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "아토피 소인(IL4R 대립유전자 연관)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "Open Targets에서 IL4R과 atopic eczema 연관 점수는 0.70이고 유전 연관 데이터유형 점수는 0.60이다. UniProt는 IL4RA 대립유전자가 아토피 감수성과 연관된다고 기재한다. 임상 데이터유형 점수(0.98)가 높아 총점은 약물 근거가 섞인 값이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S21"
+          ],
+          "note": "점수는 임상 성공확률이 아니다. 생식세포 연관이며 인과 확정이 아니다."
+        }
+      },
+      {
+        "name": "천식 감수성(IL4R 유전 연관)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "Open Targets에서 asthma 연관 점수 0.74, 유전 연관 데이터유형 점수 0.91이다. 개별 변이 수준의 인과(공동국재화, 멘델 무작위화)는 본 조회에서 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S46"
+          ],
+          "note": "점수는 임상 성공확률이 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "아토피 피부염",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 FDA 라벨에서 생후 6개월 이상 중등도-중증 AD(국소 처방 치료로 조절 불충분 또는 부적합)로 승인되어 있다. 최초 승인(성인)은 2017-03-28, 12-17세 2019-03-11, 6개월 이상 2022-06-07이다. 중국에서는 stapokibart가 2024-09 성인 AD로 최초 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S35"
+          ],
+          "note": "EU, 일본 승인은 EMA 접근 불가로 미확인. stapokibart 중국 승인은 Drugs 논문(2차 정리) 기준이며 NMPA 문서는 미열람."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)",
+          "중국(NMPA)"
+        ]
+      },
+      {
+        "name": "중등도-중증 천식(호산구 표현형 또는 경구 스테로이드 의존)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 6세 이상 add-on 유지 치료로 승인되어 있다(최초 12세 이상 2018-10-19, 6세 이상 2021-10-20). 급성 기관지경련 완화에는 쓰지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S5",
+            "S6"
+          ],
+          "note": "stapokibart 천식은 CSPC 2/3상(NCT05761028)이다. EU, 일본 미확인."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "만성 비부비동염 비용종(CRSwNP)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 12세 이상 add-on 유지 치료로 승인되었다(성인 2019-06-26, 12세 이상 2024-09-12). 중국에서 stapokibart가 2024-12 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S7",
+            "S8",
+            "S35"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)",
+          "중국(NMPA)"
+        ]
+      },
+      {
+        "name": "호산구성 식도염(EoE)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 1세 이상, 체중 15 kg 이상으로 승인되었다(12세 이상 40 kg 이상 2022-05-20, 1세 이상 15 kg 이상 2024-01-25).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S9",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "결절성 양진(PN)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 성인 PN으로 2022-09-28 승인되었다. stapokibart PN 3상(NCT06424470)은 완료되어 논문이 게재되었으나 승인 여부는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S11",
+            "S66",
+            "S39"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "COPD(호산구 표현형, 성인)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 성인 add-on 유지 치료로 2024-09-27 승인되었다. BOREAS와 NOTUS 두 3상이 모두 악화율 감소를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S12",
+            "S28",
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "만성 자발 두드러기(CSU)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 H1 항히스타민제에도 증상이 있는 12세 이상(2025-04-17)에서 승인되었고 2세 이상으로 확대되었다(2026-04-22). 비특이 두드러기는 적응증이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S13",
+            "S14",
+            "S30"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "수포성 유천포창(BP)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 성인 BP로 2025-06-18 승인되었다. 근거는 2/3상 ADEPT 1건이며 라벨 표의 지속 관해 차이 신뢰구간이 0을 포함한다(18.3% 대 6.1%, 차이 12.2%, 95% CI -0.8 to 26.1).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S15",
+            "S60",
+            "S32"
+          ],
+          "note": "이 표 값을 그대로 옮겼다. 1차 평가변수의 사전 설정 분석과 p값은 본 조회에서 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "알레르기성 진균 비부비동염(AFRS)",
+        "stage": "승인",
+        "basis": {
+          "text": "dupilumab은 부비동 수술력이 있는 6세 이상 AFRS로 승인되었다. Drugs@FDA 승인서 서명일은 2026-02-23이고 Regeneron 발표는 2026-02-24로 검색 결과에 표시되어 날짜가 하루 다르다(발표문 원문 미열람).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S16",
+            "S17",
+            "S31",
+            "S61"
+          ],
+          "note": "Regeneron 발표일 2026-02-24는 검색 결과 제목 수준이며 FDA 승인서 서명일이 1차 근거다."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "알레르기 비염(계절성), 중국",
+        "stage": "승인",
+        "basis": {
+          "text": "stapokibart가 중국에서 2025-02 계절성 알레르기 비염으로 승인되었고 3상이 Nature Medicine에 게재되었다. 미국, EU에서는 이 적응증이 승인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S37",
+            "S65"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국(NMPA)"
+        ]
+      },
+      {
+        "name": "호산구성 위염(EoG)",
+        "stage": "임상",
+        "basis": {
+          "text": "dupilumab 2상 DEGAS가 Lancet Gastroenterol Hepatol에 게재되었다. FDA 라벨 적응증이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "한랭 두드러기",
+        "stage": "임상",
+        "basis": {
+          "text": "dupilumab 3상 결과가 J Allergy Clin Immunol Glob에 게재되었다. FDA 라벨에 한랭 두드러기는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "IL-4Rα 차단은 한 개 표적으로 IL-4(type I, II)와 IL-13(type II) 신호를 동시에 억제한다. 승인 모달리티는 완전 인간 IgG4 단클론 항체(dupilumab)이며, 후발 약물은 인간화 항체, 이중특이, 흡입형 Anticalin 단백질로 갈린다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S22",
+          "S45"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "IL4(IL-4), IL13(IL-13), IL2RG, IL13RA1이 직접 결합 상대이며 JAK1, JAK2이 수용체 사슬에 연관된다. Reactome 이벤트 R-HSA-6786101, 6786092, 6786070, 6786114로 등재.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome Interleukin-4 and Interleukin-13 signaling(R-HSA-6785807, 버전 99)에 type I과 type II 수용체 이벤트, STAT3와 STAT6 인산화, 핵 이동, 유전자 발현 이벤트가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "마우스 표현형은 조회하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "Open Targets 마우스 표현형 질의 필드명 오류로 실패. 재조회 필요"
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "막 수용체이며 면역 세포 신호 분자라 세포주 의존성(DepMap)의 해당성이 낮다. 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "조회 생략"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "dupilumab(IL-4Rα 항체)은 IL-4와 IL-13 신호를 함께 막아 AD, 천식, CRSwNP, EoE, PN, COPD, CSU, BP, AFRS에서 3상 또는 2/3상 효능이 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S23",
+            "S24",
+            "S28",
+            "S31"
+          ]
+        },
+        {
+          "text": "IL-4Rα/TSLP 이중특이(IBI3002)는 하류 IL-4/IL-13과 상류 상피 알라민 신호를 동시에 겨냥하는 설계이며, 사람에서의 효능은 2상 AD(NCT07399067) 결과 전이라 미확인이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S47",
+            "S90"
+          ]
+        },
+        {
+          "text": "흡입형 Anticalin elarekibep은 국소 IL-4Rα 차단을 노리며 천식 2a상이 보고되었으나 효능 수치는 본 조회에서 읽지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "STAT6(JAK1이 인산화, 이량체 핵 이동). Reactome 기준.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        },
+        {
+          "text": "GATA3 발현 이벤트(Th2 분화 마스터 조절). Reactome 기준.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        },
+        {
+          "text": "SOCS1(음성 되먹임)과 IL4, IL13 상향 세포외 단백질 유전자군. Reactome 기준.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "dupilumab 라벨에 혈중 호산구 증가(AD 등)와 이상반응 호산구증가가 기재되어 안전성 PD 지표가 된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "COPD 적응증은 호산구 표현형으로 선별되며 BOREAS와 NOTUS는 혈중 호산구 증가를 등록 기준으로 썼다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S28",
+            "S29"
+          ],
+          "note": "컷오프 수치는 본 조회에서 읽지 못했다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "IL-4Rα 차단은 IL-4와 IL-13을 모두 막지만 TSLP, IL-33, IL-25 같은 상류 알라민과 IL-5 경로의 호산구 증식은 남는다. 호산구 증가 이상반응이 라벨에 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S22"
+          ],
+          "note": "보상 기전의 임상 근거는 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. IL-4 또는 IL-13이 IL-4Rα 포함 수용체(type I은 IL2RG, type II는 IL13RA1 동반)에 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        },
+        {
+          "text": "2단계. 수용체 연관 JAK(JAK1, JAK2, JAK3, TYK2)가 활성화되어 STAT6(와 STAT3)를 인산화하고 이량체가 핵으로 이동한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        },
+        {
+          "text": "3단계. GATA3, SOCS1, IL-4와 IL-13 상향 세포외 단백질 유전자가 발현되어 Th2 분화, IgE 전환, 점액과 케모카인 생성이 일어난다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S21"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome ContentService(데이터베이스 버전 99)에서 R-HSA-6785807 하위 이벤트를 조회해 대표 10개를 선별. SIGNOR와 WikiPathways는 접근 불가(허용 호스트 외)라 생략했다.",
+        "edges": [
+          {
+            "source": "IL4",
+            "target": "IL4R",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6786101",
+            "note": "IL4 binds IL4R:JAK2"
+          },
+          {
+            "source": "IL4R",
+            "target": "IL2RG",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6786092",
+            "note": "IL4:IL4R:JAK2 binds IL2RG:JAK3 (type I 수용체)"
+          },
+          {
+            "source": "IL4R",
+            "target": "IL13RA1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6786070",
+            "note": "IL4:IL4R:JAK2 binds IL13RA1:TYK2 (type II 수용체)"
+          },
+          {
+            "source": "IL13",
+            "target": "IL4R",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6786114",
+            "note": "IL13:IL13RA:TYK2 binds IL4R:JAK2"
+          },
+          {
+            "source": "IL4R",
+            "target": "JAK1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6786058",
+            "note": "JAK1 binds IL4R in IL4-bound IL4R1"
+          },
+          {
+            "source": "JAK1",
+            "target": "STAT6",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6786095",
+            "note": "JAK1 phosphorylates STAT3,STAT6"
+          },
+          {
+            "source": "STAT6",
+            "target": "GATA3",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6793975",
+            "note": "Expression of GATA3"
+          },
+          {
+            "source": "STAT6",
+            "target": "SOCS1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6785860",
+            "note": "Expression of SOCS1"
+          },
+          {
+            "source": "SOCS1",
+            "target": "IL4R",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6785821",
+            "note": "SOCS5,(SOCS1) bind IL4RA"
+          },
+          {
+            "source": "IL4R",
+            "target": "JAK2",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-6785898",
+            "note": "IL4R binds JAK2"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "IL-4와 IL-13이 type I(IL4R-IL2RG)과 type II(IL4R-IL13RA1) 수용체에 결합해 JAK-STAT6로 이어지는 경로를 보이고, dupilumab 등 IL-4Rα 항체가 막는 지점과 IL-13 단독 항체(IL13 파일)의 차단 범위 차이를 나란히 표시하는 그림.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Open Targets에서 IL4R과 asthma의 유전 연관 데이터유형 점수가 0.91, atopic eczema는 0.60이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20"
+          ]
+        },
+        {
+          "text": "IL4R 다형성(V75R576)이 알레르기 천식과 수용체 기능 증강에 연관되어 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "연관 신호의 방향성(기능 증가 또는 감소)과 공동국재화 결과를 확인하지 못했다. 기능 상실 희귀변이가 질환을 막는지 보여주는 자료는 찾지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S20"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "게놈 수준 연관은 있으나 방향성 있는 인과(멘델 무작위화, 기능 상실 보호)를 확인하지 못해 상향하지 않았다. 유전자-질환 인과보다 적응증 지지에 가깝다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "IL-4Rα를 차단하는 항체가 사람에서 IL-4와 IL-13 신호를 모두 억제한다는 기전이 FDA 라벨에 기술되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "라벨의 생식독성 항목에서 상동 항체(마우스 IL-4Rα 항체)를 쓴 동물 시험이 수행되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "유전적 제거(Il4ra 결손)와 약리학적 억제의 독립 재현을 보여주는 1차 논문은 본 조회에서 읽지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "전임상 1차 문헌을 읽지 못해 중으로 낮췄다. 임상 근거가 압도적이라 전임상 기둥은 정보 가치가 낮다."
+    },
+    "clinical_poc": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "AD, 천식, CRSwNP, EoE, PN, COPD는 무작위 3상 1차 평가변수를 충족하고 FDA 승인을 받았다(SOLO, QUEST, SINUS, EoE, PRIME, BOREAS, NOTUS).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S24",
+            "S25",
+            "S26",
+            "S27",
+            "S28",
+            "S29",
+            "S1"
+          ]
+        },
+        {
+          "text": "BP와 AFRS는 단일 시험 근거로 승인되었고 재현은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S60",
+            "S31"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "BP의 라벨 표 지속 관해 차이 신뢰구간이 0을 포함한다(-0.8 to 26.1).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "승인 적응증이 모두 같은 항체 1종(dupilumab) 근거이며 독립된 다른 IL-4Rα 약물의 서구 3상 재현은 아직 없다. 중국 stapokibart 3상이 독립 재현에 가깝다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S35",
+            "S36",
+            "S37"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대표는 가장 낮은 범위(BP, AFRS 중)로 뒀다. 가장 앞선 범위 AD, 천식, CRSwNP, EoE, PN, COPD는 상이다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "AD, 천식, CRSwNP, EoE, PN, COPD(미국 승인, 무작위 3상 다수)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "각 적응증에서 무작위 3상 1차 충족과 FDA 승인, AD와 CRSwNP는 중국 stapokibart 3상으로 독립 재현.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S23",
+                "S24",
+                "S25",
+                "S26",
+                "S27",
+                "S28",
+                "S29",
+                "S36"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "가장 앞선 범위"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "CSU(CUPID A와 C 재현)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "CUPID-A와 C가 각각 1차 충족하고 CUPID-C가 A를 재현했다(UAS7 차이 -4.65, P=.02).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S30",
+                "S59"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "해당 없음"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "BP(2/3상 1건)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "ADEPT 1건. 라벨 표 지속 관해 18.3% 대 6.1%, 차이의 95% CI -0.8 to 26.1.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S1",
+                "S60"
+              ]
+            }
+          ],
+          "representative": true,
+          "note": "대표 범위(낮은 쪽)"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "AFRS(3상 1건, n=62)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "AIMS 단일 3상. 52주 Lund-Mackay CT 점수 차이 -7.36(95% CI -9.38 to -5.35).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S31",
+                "S61",
+                "S1"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "단일 시험, 재현 없음"
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 IL-4Rα와 사람 IL-4Rα 종 특이성 때문에 dupilumab은 마우스에서 직접 쓸 수 없다. 라벨은 상동 항체 시험을 인용한다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "종 특이성 문장은 라벨 생식독성 항목의 상동 항체 언급에서 추정. 1차 근거 미확인"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "dupilumab 비임상 생식독성은 상동 마우스 IL-4Rα 항체로 평가되었다(최대 200 mg/kg/주). 사람 IL-4Rα 항체의 비인간 영장류 교차반응성 수치는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈중 호산구 증가(이상반응)와 호산구 표현형(COPD, 천식 적응증 기준)이 임상에서 쓰인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S28"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "IL-13 단독 항체는 AD에서 승인되었으나 천식 3상은 비일관이었다. IL-4 신호를 같이 막는 IL-4Rα 항체가 호흡기에서 우위일 수 있다는 가설은 직접 비교 시험이 없어 미검증이다. IL13 파일 참조.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S24"
+        ]
+      },
+      {
+        "text": "stapokibart의 중국 승인 지역 한정 자료와 dupilumab 서구 자료는 서로 다른 시험이라 직접 비교할 수 없다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S35",
+          "S36"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "IL-4Rα 차단이 AD에서 결막염을 늘리는 기전(IL-13 차단 대 IL-4 차단 기여)이 구분되는지 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "EU, 일본 승인 범위와 라벨 차이를 확인하지 못했다(EMA 접근 불가).",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "IL-4Rα/TSLP 이중특이(IBI3002)가 dupilumab 대비 임상 우위를 보이는지는 2상 이후 확인 대상이다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "완전 인간 IgG4 단클론 항체(dupilumab)",
+        "binding_site": "IL-4Rα 세포외 영역(IL-4와 IL-13 결합을 막음). 에피토프 세부는 미확인",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "승인 약물이 있어 약물 접근성이 입증되었다. Open Targets 항체 접근성 지표에 승인 약물이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S20"
+          ]
+        }
+      },
+      {
+        "modality": "인간화 IgG4 후발 항체(stapokibart, AK120, 611, GR1802, SHR-1819, comekibart, rademikibart)",
+        "binding_site": "IL-4Rα. 에피토프 비교는 미확인",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "중국 승인 1종(stapokibart)과 3상 4종 이상이 있다. 서구 3상 후발은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S70",
+            "S74",
+            "S79",
+            "S82"
+          ]
+        }
+      },
+      {
+        "modality": "이중특이 항체(IL-4Rα x TSLP, IBI3002)",
+        "binding_site": "IL-4Rα와 TSLP. 구조 정보 미확인",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "1상 완료와 AD 2상 진행 중이다. TSLP 파일과 교차 참조 대상이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S90",
+            "S91"
+          ]
+        }
+      },
+      {
+        "modality": "흡입형 Anticalin 단백질(elarekibep)",
+        "binding_site": "IL-4Rα. 세부 미확인",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "천식 2a상이 보고되었다. 효능 수치는 미확인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      },
+      {
+        "modality": "장기지속 또는 저빈도 투여 항체",
+        "binding_site": "IL-4Rα",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "rademikibart는 유지 용법을 2주 또는 4주 간격으로 시험했고 comekibart(MG-K10)는 52주 AD 보고가 있다. 8주 이상 간격의 사람 자료는 본 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S44"
+          ],
+          "note": "comekibart와 MG-K10이 같은 약물이라는 점은 Open Targets 약물명과 논문 제목의 대응으로 보나 미확인이다."
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "정상 조직 발현 분포(면역세포, 상피 등)는 본 조회에서 수치로 확보하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "UniProt는 활성화 T세포에서 높다고만 기재"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "AD에서 결막염과 각막염 증가가 승인 라벨의 계열 이상반응이다. 천식과 COPD에서는 위약과 비슷했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "호산구 증가와 호산구성 질환 경고가 라벨에 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "IL-4Rα 후발 항체의 결막염 빈도는 stapokibart, AK120 등에서 논문 본문을 읽지 못해 비교하지 않았다. stapokibart CROWNS-2에서 관절통과 고요산혈증이 위약보다 많았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역은 산출 근거가 없어 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "용량-독성 곡선 자료 미확인"
+      },
+      "toxicity_items": [
+        {
+          "event": "결막염(AD, 단독 시험 16주)",
+          "rate": "10% 대 2%(dupilumab 300 mg Q2W 대 위약, SOLO 1, SOLO 2, AD-1021 병합 라벨 값)",
+          "drug": "dupilumab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "FDA 라벨은 AD에서 결막염과 각막염이 dupilumab군에서 더 흔하다고 기술한다. 천식에서는 위약과 비슷했다(CRSwNP 2% 대 1%, PN 4% 대 1%, COPD 1.4% 대 1%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "on_target 여부는 확인하지 못해 unresolved."
+          }
+        },
+        {
+          "event": "주사 부위 반응(AD)",
+          "rate": "10% 대 5%(SOLO 병합 라벨 표 값)",
+          "drug": "dupilumab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "AD 단독 시험 라벨 표의 가장 흔한 이상반응 중 하나다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        },
+        {
+          "event": "혈중 호산구 증가와 호산구 관련 질환",
+          "rate": "미확인(수치는 라벨 표 미추출)",
+          "drug": "dupilumab",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 경고에 호산구성 질환(혈관염 발진, 폐 증상 악화 등)이 있고 경구 스테로이드 감량 시 주의하라고 기술한다. IL-4Rα 차단으로 호산구 이동 감소 후 혈중 호산구가 오르는 기전은 추정이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "on_target 귀속은 작성자 추정이다. 근거 문헌 미확인."
+          }
+        },
+        {
+          "event": "과민반응(아나필락시스 포함)",
+          "rate": "미확인",
+          "drug": "dupilumab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 경고 5.1: 아나필락시스, 혈청병, 혈관부종 등이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        },
+        {
+          "event": "관절통과 건선성 관절염, 건선 신규 발생",
+          "rate": "미확인",
+          "drug": "dupilumab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 경고 5.7과 5.8에 건선과 관절통이 기재되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        },
+        {
+          "event": "관절통(CRSwNP stapokibart)과 고요산혈증",
+          "rate": "7.8% 대 0%(관절통), 5.6% 대 1.1%(고요산혈증), stapokibart 대 위약",
+          "drug": "stapokibart",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "CROWNS-2에서 stapokibart군의 관절통과 고요산혈증이 위약보다 많았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "AD 유병률",
+          "value": "미확인",
+          "arm": "해당 없음",
+          "population": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S20"
+          ],
+          "note": "1차 역학 수치를 확보하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "천식, CRSwNP, COPD 호산구 표현형 비율",
+          "value": "미확인",
+          "arm": "해당 없음",
+          "population": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S20"
+          ],
+          "note": "1차 역학 수치를 확보하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "dupilumab 천식(FDA 라벨)",
+          "criterion": "호산구 표현형 또는 경구 코르티코스테로이드 의존 천식, 6세 이상",
+          "assay": "혈중 호산구 계수(라벨 기재, 컷오프는 미추출)",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "dupilumab COPD(FDA 라벨)",
+          "criterion": "호산구 표현형인 성인 COPD(BOREAS, NOTUS는 혈중 호산구 증가 기준)",
+          "assay": "혈중 호산구 계수",
+          "source_ids": [
+            "S1",
+            "S28",
+            "S29"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "dupilumab AD, CRSwNP, EoE, PN, CSU, BP, AFRS(FDA 라벨)",
+          "criterion": "바이오마커 검사 요건 없음. CSU는 H1 항히스타민 불충분, AFRS는 부비동 수술력, BP는 성인",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "stapokibart CRSwNP(CROWNS-2)",
+          "criterion": "중증 비조절 CRSwNP, 매일 비강 스테로이드 사용. 전체군과 호산구증가군을 따로 분석",
+          "assay": "혈중 호산구(컷오프 미추출)",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "FDA 라벨에 동반진단 요건이 없다(호산구 계수는 표준 검사).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "arm": "해당 없음",
+          "population": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S20"
+          ],
+          "note": "유병률과 중등도 비율을 확보하지 못해 산출하지 않았다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "programs": [
+        {
+          "drug": "dupilumab (DUPIXENT)",
+          "company": "Regeneron, Sanofi",
+          "modality": "IL-4Rα 완전 인간 IgG4 항체",
+          "highest_phase": "승인",
+          "line": "AD 등 전신 치료",
+          "indication": "AD, 천식, CRSwNP, EoE, PN, COPD, CSU, BP, AFRS(FDA 라벨 9개 적응증)",
+          "key_trials": [
+            "NCT02277743",
+            "NCT02277769",
+            "NCT02414854",
+            "NCT02912468",
+            "NCT02898454",
+            "NCT03633617",
+            "NCT04183335",
+            "NCT04202679",
+            "NCT03930732",
+            "NCT04456673",
+            "NCT04180488",
+            "NCT04206553",
+            "NCT04684524"
+          ],
+          "status": "FDA 최초 승인 2017-03-28(AD 성인). 라벨 효력 2026-04-22. 9개 적응증 모두 FDA 라벨 기재. 연령 확대 승인 다수(CSU 2세 이상 2026-04-22). EU, 일본은 미확인",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S16",
+            "S14",
+            "S15",
+            "S12",
+            "S48",
+            "S49",
+            "S50",
+            "S51",
+            "S52",
+            "S53",
+            "S54",
+            "S55",
+            "S56",
+            "S57",
+            "S58",
+            "S59",
+            "S60",
+            "S61"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "EoG 2상(DEGAS)과 한랭 두드러기 3상 결과는 게재되었으나 라벨에 없다.",
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "stapokibart (CM310)",
+          "company": "Keymed Biosciences(원개발), CSPC ZhongQi(천식, COPD 2/3상 스폰서), Chengdu Kangnuoxing(일부 시험 스폰서)",
+          "modality": "IL-4Rα 인간화 IgG4 항체",
+          "highest_phase": "승인",
+          "line": "AD 등 전신 치료",
+          "indication": "AD(성인 2024-09), CRSwNP(2024-12), SAR(2025-02) 중국 승인. PN 3상 완료, AD 청소년 3상 완료, 천식과 COPD 2/3상, BP 3상 예정",
+          "key_trials": [
+            "NCT05265923",
+            "NCT06277765",
+            "NCT05436275",
+            "NCT05908032",
+            "NCT06424470",
+            "NCT05761028",
+            "NCT06547333",
+            "NCT07210554"
+          ],
+          "status": "중국 승인 3개 적응증(Drugs 논문, 2차). NMPA 문서는 미열람. 미국, EU 개발 단계 미확인",
+          "source_ids": [
+            "S35",
+            "S62",
+            "S63",
+            "S64",
+            "S65",
+            "S66",
+            "S67",
+            "S68",
+            "S69",
+            "S36",
+            "S37",
+            "S38",
+            "S39"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Kangnuoxing, CSPC는 CT.gov 스폰서 표기다. 라이선스 계약 조건은 미확인.",
+          "approved_regions": [
+            "중국(NMPA)"
+          ]
+        },
+        {
+          "drug": "AK120",
+          "company": "Akeso",
+          "modality": "IL-4Rα 인간화 항체",
+          "highest_phase": "3상",
+          "line": "AD",
+          "indication": "AD 성인, 청소년",
+          "key_trials": [
+            "NCT06383468",
+            "NCT06767540"
+          ],
+          "status": "성인 AD 3상(NCT06383468) 상태 UNKNOWN. 청소년 3상 모집 전. 2상 AD와 천식 시험 일부는 종료(TERMINATED)",
+          "source_ids": [
+            "S70",
+            "S71",
+            "S40",
+            "S72",
+            "S73"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "611 (SSGJ-611 표기는 미확인)",
+          "company": "Sunshine Guojian Pharmaceutical",
+          "modality": "IL-4Rα 인간화 IgG4 항체",
+          "highest_phase": "3상",
+          "line": "AD, CRSwNP, COPD",
+          "indication": "AD 성인(3상 완료), AD 병용 TCS(3상 완료), CRSwNP(3상 완료), AD 청소년(3상), COPD(3상 모집 중)",
+          "key_trials": [
+            "NCT06173284",
+            "NCT06554847",
+            "NCT06639295",
+            "NCT07042126",
+            "NCT07039669"
+          ],
+          "status": "중국 3상 5건. 승인 여부 미확인",
+          "source_ids": [
+            "S74",
+            "S75",
+            "S76",
+            "S78",
+            "S77"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "GR1802",
+          "company": "Genrix (Shanghai) Biopharmaceutical",
+          "modality": "IL-4Rα 단클론 항체",
+          "highest_phase": "3상",
+          "line": "AD, CRSwNP, SAR",
+          "indication": "AD(3상 상태 UNKNOWN), CRSwNP(3상 완료), SAR(3상 모집 중)",
+          "key_trials": [
+            "NCT06216392",
+            "NCT06516302",
+            "NCT07154342"
+          ],
+          "status": "중국 3상 3건 이상. 승인 여부 미확인",
+          "source_ids": [
+            "S79",
+            "S80",
+            "S81"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "SHR-1819",
+          "company": "Hengrui(Guangdong Hengrui Pharmaceutical)",
+          "modality": "IL-4Rα 인간화 항체",
+          "highest_phase": "3상",
+          "line": "AD, SAR, PN",
+          "indication": "AD 성인(3상 완료), AD 청소년(3상), SAR(3상), PN(2/3상)",
+          "key_trials": [
+            "NCT06468956",
+            "NCT07309055",
+            "NCT07688772",
+            "NCT06554509"
+          ],
+          "status": "중국 3상 3건 이상. 승인 여부 미확인",
+          "source_ids": [
+            "S82",
+            "S83",
+            "S84",
+            "S85",
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "comekibart (MG-K10)",
+          "company": "미확인(MG-K10 개발사는 확인하지 못함)",
+          "modality": "IL-4Rα 인간화 항체",
+          "highest_phase": "3상",
+          "line": "AD, 천식",
+          "indication": "AD(52주 지속 보고, 2차 기사 제목), 천식 1b/2상 논문",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "Open Targets 26.12가 comekibart를 IL4R 3상으로 등재한다. CT.gov 등록 번호는 찾지 못했다. comekibart와 MG-K10이 같은 약물이라는 대응은 미확인",
+          "source_ids": [
+            "S20",
+            "S44"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "rademikibart (CBP-201)",
+          "company": "Connect Biopharma",
+          "modality": "IL-4Rα 인간화 항체(장기지속 후발)",
+          "highest_phase": "2상",
+          "line": "AD, 천식, COPD 급성 악화",
+          "indication": "AD 2상(NCT04444752, SEASIDE CHINA 논문), 천식 악화 2상 완료(NCT06940141)",
+          "key_trials": [
+            "NCT04444752",
+            "NCT06940141",
+            "NCT05614817",
+            "NCT04783389"
+          ],
+          "status": "AD 3상(NCT05614817)은 WITHDRAWN, CRSwNP 2상(NCT04783389)은 TERMINATED",
+          "source_ids": [
+            "S42",
+            "S43",
+            "S87",
+            "S86",
+            "S88",
+            "S89"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "elarekibep (AZD1402, PRS-060)",
+          "company": "AstraZeneca(AZD 접두 표기), 원개발사 미확인",
+          "modality": "흡입형 Anticalin 단백질(IL-4Rα)",
+          "highest_phase": "2상",
+          "line": "천식",
+          "indication": "중등도-중증 천식 2a상(APATURA)",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "2a상 논문이 2026-04 게재. 후속 단계 미확인",
+          "source_ids": [
+            "S45",
+            "S20"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "IBI3002",
+          "company": "Innovent Biologics",
+          "modality": "IL-4Rα x TSLP 이중특이 항체",
+          "highest_phase": "2상",
+          "line": "AD, 천식",
+          "indication": "AD 2상 개념증명(모집 중), 천식 1상 다수",
+          "key_trials": [
+            "NCT07399067",
+            "NCT06213844"
+          ],
+          "status": "IL-4Rα/TSLP 이중특이로 보도자료 제목에 명시. TSLP 파일과 교차 참조",
+          "source_ids": [
+            "S47",
+            "S90",
+            "S91"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "note": "집계 기준일 2026-12-24. 쿼리: ClinicalTrials.gov API v2에서 stapokibart, CM310, AK120, rademikibart, CBP-201, comekibart, SSGJ-611, GR1802, SHR-1819, IBI3002와 'anti-IL-4Rα monoclonal antibody phase 3'를 검색하고 Open Targets 26.12 IL4R 약물 8건을 대조했다. 연구자 주도 임상(Beijing Tongren Hospital 등)은 집계에서 제외하고 note에만 적는다. 약물 단위로 계수: 승인 2종(dupilumab 미국, stapokibart 중국), 3상 후발 AK120, 611, GR1802, SHR-1819, comekibart 5종. 후발 중 미국 또는 EU 3상은 확인하지 못했다. 비면역학 후보(cintredekin besudotox 3상, bizaxofusp 2상, 모두 Open Targets 표기)는 독소 융합 단백질로 면역 적응증 경쟁에서 제외했다. 이중특이 중 IL-4Rα x TSLP는 IBI3002이며 IL13 파일의 lunsekimig(TSLP x IL-13)와 tilrekimig(TSLP, IL-4, IL-13)는 IL-4Rα 직접 표적이 아니라 이 파일 집계에서 제외하고 IL13 파일을 참조한다."
+    },
+    "lead_assets": [
+      {
+        "drug": "dupilumab (SOLO 1)",
+        "trial_id": "NCT02277743",
+        "metrics": [
+          {
+            "name": "IGA 0/1 비율(16주)",
+            "value": "38",
+            "unit": "퍼센트",
+            "arm": "dupilumab 300 mg Q2W",
+            "population": "중등도-중증 AD 성인 단독 (SOLO 1, n=224)",
+            "trial_id": "NCT02277743",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "comparator": "위약 10%",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "EASI-75 비율(16주)",
+            "value": "51",
+            "unit": "퍼센트",
+            "arm": "dupilumab 300 mg Q2W",
+            "population": "SOLO 1",
+            "trial_id": "NCT02277743",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "comparator": "위약 15%",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "AD 단독 시험 결막염 10% 대 2%(SOLO 1, SOLO 2, AD-1021 병합).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (QUEST)",
+        "trial_id": "NCT02414854",
+        "metrics": [
+          {
+            "name": "연간 중증 천식 악화율",
+            "value": "0.46",
+            "unit": "건/년",
+            "arm": "dupilumab 200 mg Q2W",
+            "population": "비조절 천식 12세 이상 (QUEST, n=1902)",
+            "trial_id": "NCT02414854",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24"
+            ],
+            "ci": "95% CI 0.39-0.53",
+            "comparator": "위약 0.87, 47.7% 감소",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (BOREAS)",
+        "trial_id": "NCT03930732",
+        "metrics": [
+          {
+            "name": "연간 중등도-중증 악화율",
+            "value": "0.78",
+            "unit": "건/년",
+            "arm": "dupilumab",
+            "population": "COPD 호산구 증가 (BOREAS, n=939)",
+            "trial_id": "NCT03930732",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ],
+            "ci": "95% CI 0.64-0.93, 비율비 0.70 (0.58-0.86)",
+            "comparator": "위약 1.10",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (NOTUS)",
+        "trial_id": "NCT04456673",
+        "metrics": [
+          {
+            "name": "연간 중등도-중증 악화율",
+            "value": "0.86",
+            "unit": "건/년",
+            "arm": "dupilumab",
+            "population": "COPD 호산구 증가 (NOTUS, n=935)",
+            "trial_id": "NCT04456673",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ],
+            "ci": "95% CI 0.70-1.06, 비율비 0.66 (0.54-0.82)",
+            "comparator": "위약 1.30",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (EoE-1 Part A)",
+        "trial_id": "NCT03633617",
+        "metrics": [
+          {
+            "name": "조직학적 관해(최고 호산구 6/hpf 이하, 24주)",
+            "value": "59.5",
+            "unit": "퍼센트",
+            "arm": "dupilumab 300 mg QW",
+            "population": "EoE 12세 이상 (EoE-1 Part A, N=42)",
+            "trial_id": "NCT03633617",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "ci": "차이 57.0 (40.9-73.1)",
+            "comparator": "위약 5.1%",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (PRIME)",
+        "trial_id": "NCT04183335",
+        "metrics": [
+          {
+            "name": "가려움 NRS 4점 이상 개선(24주)",
+            "value": "60.0",
+            "unit": "퍼센트",
+            "arm": "dupilumab 300 mg Q2W",
+            "population": "PN 성인 (PRIME, N=75)",
+            "trial_id": "NCT04183335",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "ci": "차이 42.7 (27.8-57.7)",
+            "comparator": "위약 18.4%",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (ADEPT, BP)",
+        "trial_id": "NCT04206553",
+        "metrics": [
+          {
+            "name": "지속 관해 비율(36주)",
+            "value": "18.3",
+            "unit": "퍼센트",
+            "arm": "dupilumab 300 mg Q2W + OCS",
+            "population": "BP 성인 (ADEPT, N=53)",
+            "trial_id": "NCT04206553",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "ci": "차이 12.2 (-0.8 to 26.1)",
+            "comparator": "위약 + OCS 6.1%",
+            "note": "신뢰구간이 0을 포함한다. 라벨 표 값이며 사전 설정 분석 결과는 미확인.",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (AIMS, AFRS)",
+        "trial_id": "NCT04684524",
+        "metrics": [
+          {
+            "name": "Lund-Mackay CT 점수 변화(52주)",
+            "value": "-9.17",
+            "unit": "점",
+            "arm": "dupilumab",
+            "population": "AFRS 6세 이상 (AIMS, N=33)",
+            "trial_id": "NCT04684524",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S31"
+            ],
+            "ci": "위약 대비 차이 -7.36 (-9.38 to -5.35)",
+            "comparator": "위약 -1.81",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "dupilumab (CUPID-C, CSU)",
+        "trial_id": "NCT04180488",
+        "metrics": [
+          {
+            "name": "UAS7 변화(24주)",
+            "value": "-15.86",
+            "unit": "점",
+            "arm": "dupilumab",
+            "population": "CSU 항IgE 미경험 (CUPID-C, n=151)",
+            "trial_id": "NCT04180488",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30"
+            ],
+            "ci": "위약 대비 차이 -4.65 (-8.65 to -0.65), P=.02",
+            "comparator": "위약 -11.21",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이 시험 단독의 이상반응 수치는 미확인이다. 승인 라벨 전체 안전성은 druggability.safety 참조.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ]
+      },
+      {
+        "drug": "stapokibart (CROWNS-2)",
+        "trial_id": "NCT05436275",
+        "metrics": [
+          {
+            "name": "비용종 점수 변화(24주)",
+            "value": "-2.6",
+            "unit": "점",
+            "arm": "stapokibart + 비강 스테로이드",
+            "population": "중증 비조절 CRSwNP (CROWNS-2, n=90)",
+            "trial_id": "NCT05436275",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36"
+            ],
+            "ci": "위약 대비 차이 -2.3 (-2.6 to -1.9), P<.001",
+            "comparator": "위약 -0.3",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "관절통 7.8% 대 0%, 고요산혈증 5.6% 대 1.1%, 중대 이상반응 2.2% 대 1.1%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "위약 단독(SOLO 1 대조군, AD)",
+        "trial_id": "NCT02277743",
+        "metrics": [
+          {
+            "name": "IGA 0/1 비율(16주)",
+            "value": "10",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "AD 성인 (SOLO 1)",
+            "trial_id": "NCT02277743",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "EASI-75 비율(16주)",
+            "value": "15",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "AD 성인 (SOLO 1)",
+            "trial_id": "NCT02277743",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "regimen": "위약 + 표준 흡입 치료(BOREAS 대조군, COPD)",
+        "trial_id": "NCT03930732",
+        "metrics": [
+          {
+            "name": "연간 중등도-중증 악화율",
+            "value": "1.10",
+            "unit": "건/년",
+            "arm": "위약",
+            "population": "COPD 호산구 증가 (BOREAS)",
+            "trial_id": "NCT03930732",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ],
+            "ci": "95% CI 0.93-1.30",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S28"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "rademikibart(CBP-201) AD 3상",
+        "stage_stopped": "3상 시작 전 WITHDRAWN",
+        "reason": {
+          "text": "CT.gov 상태는 WITHDRAWN이다. 사유는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "사유 미확인"
+        },
+        "source_ids": [
+          "S88"
+        ]
+      },
+      {
+        "program": "rademikibart(CBP-201) CRSwNP 2상",
+        "stage_stopped": "2상 TERMINATED",
+        "reason": {
+          "text": "CT.gov 상태는 TERMINATED이다. 사유는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "사유 미확인"
+        },
+        "source_ids": [
+          "S89"
+        ]
+      },
+      {
+        "program": "AK120 AD 2상, 천식 2상",
+        "stage_stopped": "2상 TERMINATED(각각 NCT05048056, NCT05155020)",
+        "reason": {
+          "text": "두 시험 모두 CT.gov 상태 TERMINATED이다. 사유는 확인하지 못했다. AD 3상은 이후 별도 등록되었다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "사유 미확인"
+        },
+        "source_ids": [
+          "S72",
+          "S73"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "미국과 EU에서는 IL-4Rα 승인 약물이 dupilumab 1종이며 3상 후발은 확인되지 않아 후발 항체의 서구 진입 시점은 dupilumab 물질특허, 규제 독점권 만료에 달려 있다. 특허 조회가 접근 불가라 만료 시점은 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1",
+          "S20"
+        ]
+      },
+      {
+        "text": "중국에서는 stapokibart 승인 3종 적응증과 3상 후발 4종 이상이 몰려 동일 기전 후발 진입 여지가 작다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S35",
+          "S74",
+          "S79",
+          "S82",
+          "S70"
+        ]
+      },
+      {
+        "text": "비어 있는 범위: 투여 간격이 긴 항체, 이중특이(IL-4Rα x TSLP는 IBI3002 2상 1건), 흡입형, 미승인 적응증(EoG, 한랭 두드러기).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S47",
+          "S45",
+          "S34",
+          "S33"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "IL-4Rα/TSLP 이중특이 IBI3002 AD 2상 결과",
+        "why_it_matters": "dupilumab 대비 차별화 가능한 모달리티인지 사람 자료로 처음 확인된다",
+        "expected_date": "1차 평가 완료 2027-03-23(등록상 예정)",
+        "source_ids": [
+          "S90",
+          "S47"
+        ]
+      },
+      {
+        "event": "중국 후발 항체(611, GR1802, SHR-1819, AK120)의 NMPA 승인 여부",
+        "why_it_matters": "동일 기전 후발 포화도와 중국 가격 압력을 결정한다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S74",
+          "S79",
+          "S82",
+          "S70"
+        ]
+      },
+      {
+        "event": "미승인 적응증(EoG 2상, 한랭 두드러기 3상) 규제 제출",
+        "why_it_matters": "dupilumab 적응증 확장 범위를 정한다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S34",
+          "S33"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Keymed Biosciences",
+        "country": "중국(CT.gov 스폰서 표기 기준 추정)",
+        "stage": "stapokibart 중국 승인 3종, 추가 적응증 3상",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S35",
+          "S62"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Akeso",
+        "country": "중국(추정)",
+        "stage": "AK120 3상",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S70"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Sunshine Guojian Pharmaceutical",
+        "country": "중국(상하이, CT.gov 표기)",
+        "stage": "611 3상 5건",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S74"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Genrix (Shanghai) Biopharmaceutical",
+        "country": "중국(상하이, CT.gov 표기)",
+        "stage": "GR1802 3상",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S79"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Hengrui",
+        "country": "중국(CT.gov 표기)",
+        "stage": "SHR-1819 3상",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S82"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Connect Biopharma",
+        "country": "미확인",
+        "stage": "rademikibart 2상",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S86"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Innovent Biologics",
+        "country": "중국(CT.gov 표기)",
+        "stage": "IBI3002 2상(IL-4Rα x TSLP)",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S90"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-10-01",
+        "licensor": "Regeneron",
+        "licensee": "Sanofi",
+        "asset": "묶음 거래: IL-4Rα 포함 여부를 포함한 개별 자산 구성은 원문을 열람하지 못해 미확인. 후보 보고서는 IL-13 항체 등을 포함한다고 기재, 검색 결과 제목은 초기 단계 자산 4종을 언급",
+        "upfront": "1,000,000,000 USD(선급 10억 달러, 후보 2차 보고서 딜 금액 표 기준, 원문 미열람)",
+        "milestones": "추가 최대 7,000,000,000 USD(추가 최대 70억 달러, 같은 표 기준, 원문 미열람)",
+        "terms_disclosed": true,
+        "certainty": "unverified",
+        "source_ids": [
+          "S18",
+          "S19"
+        ],
+        "deal_type": "collaboration",
+        "value_total": "합산 최대 약 8,000,000,000 USD는 자체 계산(선급 10억 + 추가 최대 70억). 원문에 합산액이 명시되었는지는 미확인. 딜북의 총 80억 달러와 같은 수치이나 합산 구조를 본 파일이 확인한 것은 아님",
+        "date_precision": "day",
+        "note": "묶음 거래라 이 금액은 IL-4Rα 가치가 아니다. 금액 구조는 후보 2차 보고서의 딜 금액 사용 시 주의 표를 따랐다(딜북 값 80억 총액을 그대로 쓰지 않고 선급 10억과 추가 최대 70억으로 분리). Sanofi 보도자료와 Regeneron 투자자 사이트 원문은 프록시 403과 WebFetch 한도 소진으로 열람하지 못했다. WebSearch 결과 제목(Fierce: $1B upfront for 4 early-stage assets, Goodwin: up to $8 billion)이 표와 일치하나 이는 2차다. IL13 파일의 같은 거래 항목과 교차 참조한다."
+      }
+    ],
+    "patents": [],
+    "thesis_breakers": [
+      {
+        "text": "중국 후발 항체가 연이어 승인되고 서구에서 dupilumab 대비 투여 편의나 결막염 개선을 보이면 단순 후발의 가치가 없어진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S74",
+          "S79",
+          "S82"
+        ]
+      },
+      {
+        "text": "IL-4Rα/TSLP 이중특이가 AD와 호흡기에서 dupilumab 대비 우월성을 보이지 못하면 모달리티 차별화 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S90"
+        ]
+      },
+      {
+        "text": "BP와 AFRS처럼 단일 시험 근거 적응증에서 후속 시험이 실패하면 적응증 확장 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S60",
+          "S31"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "SHR-1819 SAR 3상(NCT07688772) 1차 평가 완료",
+        "expected_date": "2026-12",
+        "source_ids": [
+          "S84"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "IBI3002 AD 2상(NCT07399067) 1차 평가 완료",
+        "expected_date": "2027-03-23",
+        "source_ids": [
+          "S90"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "stapokibart 청소년 AD 3상(NCT06495229) 후속 결과 공개 대기",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S38"
+        ],
+        "certainty": "unverified"
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "브리프 지침에 따라 Amass PatentCore와 Firecrawl은 한도 소진 상태로 보고되어 호출하지 않았다. Orange Book, Purple Book 등 직접 조회는 실시하지 않았다. dupilumab 물질특허 만료와 규제 독점권은 미확인."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "승인 적응증별 등급(AD, 호흡기, EoE, PN 상 대 BP, AFRS 중)을 분리해 제시했는가.",
+      "dupilumab 대비 어떤 축(투여 간격, 결막염, 모달리티, 적응증)으로 차별화를 주장하며 직접 비교 근거가 있는가.",
+      "중국 승인 stapokibart와 3상 후발 5종 대비 중국 시장 전략은 무엇인가.",
+      "Sanofi와 Regeneron 묶음 거래(2026-10-01)의 자산 구성과 IL-4Rα 관련 조건을 1차 출처로 확인했는가.",
+      "dupilumab 특허, 독점권 만료 시점과 후발 진입 가능 시점을 확인했는가.",
+      "EU, 일본 승인 범위와 라벨 차이를 확인했는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "IL-4Rα는 타깃으로 충분히 검증되었는가.",
+        "answer_logic": {
+          "text": "dupilumab이 무작위 3상 다수에서 1차 충족하고 FDA 라벨 9개 적응증을 얻었다. 다만 BP, AFRS는 단일 시험 근거이고 승인 약물이 사실상 1종이라 독립 약물 재현은 중국 stapokibart 자료에 의존한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S23",
+            "S28",
+            "S35"
+          ]
+        }
+      },
+      {
+        "question": "IL-13 단독 항체와 어떻게 다른가.",
+        "answer_logic": {
+          "text": "IL-4Rα는 IL-4(type I, II)와 IL-13(type II)을 모두 막고 IL-13 단독은 IL-4 type I 경로를 남긴다. 직접 비교 임상은 확인하지 못했다. IL13 파일(tralokinumab, lebrikizumab 승인 AD) 참조.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S1"
+          ]
+        }
+      },
+      {
+        "question": "경쟁 구도는.",
+        "answer_logic": {
+          "text": "서구는 dupilumab 단독이며 중국은 stapokibart 승인과 3상 후발 5종이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S35",
+            "S74",
+            "S79",
+            "S82",
+            "S70"
+          ]
+        }
+      },
+      {
+        "question": "딜 근거는 어디까지 신뢰할 수 있는가.",
+        "answer_logic": {
+          "text": "Sanofi와 Regeneron 거래의 원문을 열람하지 못했고 금액은 후보 보고서 표와 검색 제목에 의존한다. 묶음 거래라 IL-4Rα 가치로 해석할 수 없다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "원문 미열람"
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome Interleukin-4 and Interleukin-13 signaling (R-HSA-6785807)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "type I과 type II 수용체와 STAT6 하류 이벤트",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12 IL4R",
+        "type": "타깃 근거 통합",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환 663건, 약물과 임상 후보 8건",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "name": "UniProt P24394",
+        "type": "단백질 데이터베이스",
+        "vendor_or_source": "UniProt",
+        "note": "기능, 다형성, isoform",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "27690741",
+        "title": "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis",
+        "why": "AD 단독 3상(SOLO 1, SOLO 2)",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "29782217",
+        "title": "Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma",
+        "why": "천식 3상(QUEST)",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "pmid": "31543428",
+        "title": "Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and SINUS-52)",
+        "why": "CRSwNP 3상 2건",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "pmid": "36546624",
+        "title": "Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis",
+        "why": "EoE 3상",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "37142763",
+        "title": "Dupilumab in patients with prurigo nodularis: two randomized, double-blind, placebo-controlled phase 3 trials",
+        "why": "PN 3상 2건",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "37272521",
+        "title": "Dupilumab for COPD with Type 2 Inflammation Indicated by Eosinophil Counts",
+        "why": "COPD 3상(BOREAS)",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "38767614",
+        "title": "Dupilumab for COPD with Blood Eosinophil Evidence of Type 2 Inflammation",
+        "why": "COPD 3상(NOTUS)",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "pmid": "41706458",
+        "title": "Dupilumab in Patients With Chronic Spontaneous Urticaria: Phase 3 LIBERTY-CSU CUPID Randomized Clinical Trials",
+        "why": "CSU 3상 재현",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "pmid": "42498125",
+        "title": "Dupilumab for patients with allergic fungal rhinosinusitis",
+        "why": "AFRS 3상(2026-02 승인 근거)",
+        "source_ids": [
+          "S31"
+        ]
+      },
+      {
+        "pmid": "40824573",
+        "title": "Stapokibart for Severe Uncontrolled Chronic Rhinosinusitis With Nasal Polyps: The CROWNS-2 Randomized Clinical Trial",
+        "why": "후발 IL-4Rα 항체 독립 3상",
+        "source_ids": [
+          "S36"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "IL4R은 막 수용체이며 약물 선택을 가르는 체세포 변이나 증폭 구분이 없다. 적응증, 지역(미국 대 중국), 모달리티(단순 항체, 장기지속, 이중특이, 흡입형)로 등급과 경쟁이 갈려 by_scope에서 구분한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S1"
+        ],
+        "note": "IL4R Q576R 등 다형성이 보고되었으나 승인 약물의 환자 선별 기준으로 쓰이지는 않는다."
+      },
+      "source_ids": [
+        "S21",
+        "S1",
+        "S46"
+      ],
+      "modalities": [
+        "IL-4Rα 단클론 항체",
+        "IL-4Rα x TSLP 이중특이",
+        "흡입형 Anticalin"
+      ]
+    }
+  ]
+}

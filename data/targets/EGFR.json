@@ -1,0 +1,3932 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "EGFR",
+    "hgnc_id": "HGNC:3236",
+    "approved_name": "epidermal growth factor receptor",
+    "aliases": [
+      "ERBB1",
+      "HER1",
+      "ERBB",
+      "mENA",
+      "PIG61",
+      "NISBD2",
+      "NNCIS",
+      "ERRP"
+    ],
+    "isoform_focus": "해당 없음. 변이 단위(감작 변이, 내성 변이, 엑손 20 삽입, 비정형 변이, 야생형 과발현, EGFRvIII)로 해석이 갈리며 단백질 아형 단위로는 나누지 않는다",
+    "isoforms": [
+      {
+        "name": "아형 1 (p170, 전장 수용체)",
+        "transcript": "P00533-1",
+        "expression": "유비쿼터스 발현. 세포막 수용체",
+        "basis": {
+          "text": "UniProt는 아형 1(p170)을 표준 서열로 두고, 조직 특이성을 유비쿼터스 발현으로 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ]
+        }
+      },
+      {
+        "name": "아형 2 (p60, 절단형 TEGFR)",
+        "transcript": "P00533-2",
+        "expression": "분비형. 난소암에서도 발현이 보고됨",
+        "basis": {
+          "text": "UniProt는 아형 2를 분비형으로 기재하고 EGF 작용의 길항자일 수 있다고 적는다. 난소암에서 발현된다고도 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ],
+          "note": "EGFRvIII는 엑손 2에서 7의 결손으로 생기는 종양 특이 변이체이며 UniProt 아형 목록에 없다. Reactome에는 변이 단백질 경로로 등록되어 있어 identity와 therapeutic_indications에서 변이로 다룬다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000146648",
+    "uniprot": [
+      "P00533"
+    ],
+    "locus": "7번 염색체 55,018,820-55,211,628 (GRCh38), 7p11.2",
+    "protein_family": "ERBB(HER) 수용체 티로신 키나아제 계열. 세포외 리간드 결합부, 막관통 1회, 세포질 키나아제 도메인으로 구성"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 타당성 세 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 변이별로 해석이 갈리는 항목은 낮은 쪽으로 적고 note에 이유를 남겼다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "TAGRISSO": "2026-09-14",
+      "RYBREVANT": "2025-11-11",
+      "LAZCLUZE": "2026-11-18",
+      "ZEGFROVY": "2026-09-16",
+      "ERBITUX": "2026-04-16",
+      "VECTIBIX": "2026-06-23",
+      "GILOTRIF": "2025-11-13"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99",
+      "signor": "getData.php P00533 조회일 2026-12-24. EGFR 관여 행 308건",
+      "wikipathways": "listPathways.json 조회일 2026-12-24. 사람 경로 1131건 중 EGFR 관련 5건 확인. 경로 구조(GPML) 파싱은 수행하지 않아 연결 생성에는 쓰지 못함"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "29151359",
+      "title": "Osimertinib in Untreated EGFR-Mutated Advanced Non-Small-Cell Lung Cancer (FLAURA)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29151359/"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "31751012",
+      "title": "Overall Survival with Osimertinib in Untreated, EGFR-Mutated Advanced NSCLC (FLAURA)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31751012/"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "37937763",
+      "title": "Osimertinib with or without Chemotherapy in EGFR-Mutated Advanced NSCLC (FLAURA2)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37937763/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "38924756",
+      "title": "Amivantamab plus Lazertinib in Previously Untreated EGFR-Mutated Advanced NSCLC (MARIPOSA)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38924756/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "37870976",
+      "title": "Amivantamab plus Chemotherapy in NSCLC with EGFR Exon 20 Insertions (PAPILLON)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37870976/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "32955177",
+      "title": "Osimertinib in Resected EGFR-Mutated Non-Small-Cell Lung Cancer (ADAURA)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32955177/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "37272535",
+      "title": "Overall Survival with Osimertinib in Resected EGFR-Mutated NSCLC (ADAURA)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37272535/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "38828946",
+      "title": "Osimertinib after Chemoradiotherapy in Stage III EGFR-Mutated NSCLC (LAURA)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828946/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "19339720",
+      "title": "Cetuximab and chemotherapy as initial treatment for metastatic colorectal cancer (CRYSTAL)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19339720/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "26045340",
+      "title": "Necitumumab plus gemcitabine and cisplatin versus gemcitabine and cisplatin alone as first-line therapy in stage IV squamous NSCLC (SQUIRE)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26045340/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "24024839",
+      "title": "Panitumumab-FOLFOX4 treatment and RAS mutations in colorectal cancer (PRIME)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24024839/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "39879577",
+      "title": "First-Line Mobocertinib Versus Platinum-Based Chemotherapy in EGFR Exon 20 Insertion-Positive Metastatic NSCLC (EXCLAIM-2)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39879577/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "27959700",
+      "title": "Osimertinib or Platinum-Pemetrexed in EGFR T790M-Positive Lung Cancer (AURA3)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27959700/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "37879444",
+      "title": "Amivantamab plus chemotherapy with and without lazertinib in EGFR-mutant advanced NSCLC after disease progression on osimertinib (MARIPOSA-2)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37879444/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "16467544",
+      "title": "Radiotherapy plus cetuximab for squamous-cell carcinoma of the head and neck",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16467544/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "15118073",
+      "title": "Activating mutations in the epidermal growth factor receptor underlying responsiveness of non-small-cell lung cancer to gefitinib",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15118073/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "15118125",
+      "title": "EGFR mutations in lung cancer: correlation with clinical response to gefitinib therapy",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15118125/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "19692680",
+      "title": "Gefitinib or carboplatin-paclitaxel in pulmonary adenocarcinoma (IPASS)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19692680/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "25939061",
+      "title": "Acquired EGFR C797S mutation mediates resistance to AZD9291 in non-small cell lung cancer harboring EGFR T790M",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25939061/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "17463250",
+      "title": "MET amplification leads to gefitinib resistance in lung cancer by activating ERBB3 signaling",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17463250/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "24846037",
+      "title": "Using multiplexed assays of oncogenic drivers in lung cancers to select targeted drugs (Lung Cancer Mutation Consortium)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24846037/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "24419411",
+      "title": "A prospective, molecular epidemiology study of EGFR mutations in Asian patients with advanced NSCLC of adenocarcinoma histology (PIONEER)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24419411/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "24691054",
+      "title": "Epithelial inflammation resulting from an inherited loss-of-function mutation in EGFR",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24691054/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "29899996",
+      "title": "Biallelic mutations of EGFR in a compound heterozygous state cause ectodermal dysplasia with severe skin defects and gastrointestinal dysfunction",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29899996/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "32250467",
+      "title": "Fatal neonatal nephrocutaneous syndrome in 18 Roma children with EGFR deficiency",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32250467/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "7618084",
+      "title": "Targeted disruption of mouse EGF receptor: effect of genetic background on mutant phenotype",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7618084/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "18316791",
+      "title": "Wild-type KRAS is required for panitumumab efficacy in patients with metastatic colorectal cancer",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18316791/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "15737014",
+      "title": "Acquired resistance of lung adenocarcinomas to gefitinib or erlotinib is associated with a second mutation in the EGFR kinase domain",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15737014/"
+    },
+    {
+      "id": "S29",
+      "type": "open_targets",
+      "value": "ENSG00000146648",
+      "title": "Open Targets Platform 26.12. EGFR (ENSG00000146648) 조회: tractability, mousePhenotypes, drugAndClinicalCandidates, associatedDiseases, depMapEssentiality, pathways, interactions(SIGNOR), safetyLiabilities, evidences(MONDO_0014481)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000146648"
+    },
+    {
+      "id": "S30",
+      "type": "other",
+      "value": "UniProt P00533",
+      "title": "UniProtKB EGFR 엔트리(entry version 302, 마지막 주석 갱신 2026-11-04). 아형, 조직 특이성, 도메인, 질환",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P00533.json"
+    },
+    {
+      "id": "S31",
+      "type": "fda_label",
+      "value": "TAGRISSO (osimertinib) label, 효력일 2026-09-14",
+      "title": "openFDA drug label. 적응증, 경고 및 주의(ILD 4퍼센트 등)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TAGRISSO%22"
+    },
+    {
+      "id": "S32",
+      "type": "fda_label",
+      "value": "RYBREVANT (amivantamab) label, 효력일 2025-11-11",
+      "title": "openFDA drug label. 적응증, IRR, ILD, 피부, VTE",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RYBREVANT%22"
+    },
+    {
+      "id": "S33",
+      "type": "fda_label",
+      "value": "ERBITUX (cetuximab) label, 효력일 2026-04-16",
+      "title": "openFDA drug label. 적응증, 박스 경고, RAS 변이 제한",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ERBITUX%22"
+    },
+    {
+      "id": "S34",
+      "type": "fda_label",
+      "value": "VECTIBIX (panitumumab) label, 효력일 2026-06-23",
+      "title": "openFDA drug label. 박스 경고(피부 독성 90퍼센트, 중증 15퍼센트)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VECTIBIX%22"
+    },
+    {
+      "id": "S35",
+      "type": "fda_label",
+      "value": "ZEGFROVY (sunvozertinib) label, 효력일 2026-09-16",
+      "title": "openFDA drug label. 엑손 20 삽입 NSCLC 플래티넘 이후, 신속승인",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZEGFROVY%22"
+    },
+    {
+      "id": "S36",
+      "type": "fda_label",
+      "value": "LAZCLUZE (lazertinib) label, 효력일 2026-11-18",
+      "title": "openFDA drug label. amivantamab 병용 1차 치료",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LAZCLUZE%22"
+    },
+    {
+      "id": "S37",
+      "type": "fda_label",
+      "value": "GILOTRIF (afatinib) label, 효력일 2025-11-13",
+      "title": "openFDA drug label. 비내성 EGFR 변이 1차 치료",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22GILOTRIF%22"
+    },
+    {
+      "id": "S38",
+      "type": "fda_approval",
+      "value": "Drugs@FDA 최초 승인(ORIG) 제출일 조회",
+      "title": "openFDA drugsfda 조회. osimertinib 2015-11-13, amivantamab 2021-05-21, lazertinib 2024-08-19, sunvozertinib 2025-07-02, cetuximab 2004-02-12, panitumumab 2006-09-27, afatinib 2013-07-12, dacomitinib 2018-09-27, gefitinib 2015-07-13(Iressa 기록)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json"
+    },
+    {
+      "id": "S39",
+      "type": "reactome",
+      "value": "R-HSA-177929",
+      "title": "Signaling by EGFR (Reactome, 데이터베이스 버전 99)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-177929"
+    },
+    {
+      "id": "S40",
+      "type": "reactome",
+      "value": "R-HSA-5637810",
+      "title": "Constitutive Signaling by EGFRvIII (Reactome)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-5637810"
+    },
+    {
+      "id": "S41",
+      "type": "reactome",
+      "value": "R-HSA-1236382",
+      "title": "Constitutive Signaling by Ligand-Responsive EGFR Cancer Variants (Reactome)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-1236382"
+    },
+    {
+      "id": "S42",
+      "type": "reactome",
+      "value": "R-HSA-5638303",
+      "title": "Inhibition of Signaling by Overexpressed EGFR (Reactome)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-5638303"
+    },
+    {
+      "id": "S43",
+      "type": "reactome",
+      "value": "R-HSA-5673001",
+      "title": "RAF/MAP kinase cascade (Reactome)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-5673001"
+    },
+    {
+      "id": "S44",
+      "type": "reactome",
+      "value": "R-HSA-1257604",
+      "title": "PIP3 activates AKT signaling (Reactome)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-1257604"
+    },
+    {
+      "id": "S45",
+      "type": "signor",
+      "value": "P00533",
+      "title": "SIGNOR EGFR(P00533) getData 조회. EGFR 관여 행 308건, EGFR를 조절자로 둔 단백질 대상 항목을 발췌",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=P00533&organism=9606"
+    },
+    {
+      "id": "S46",
+      "type": "wikipathways",
+      "value": "WP4806",
+      "title": "WikiPathways 사람 경로 1131건 중 EGFR 관련 WP437, WP673, WP4806, WP3873, WP5673 확인",
+      "accessed": "2026-12-24",
+      "url": "https://www.wikipathways.org/instance/WP4806"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT02296125",
+      "title": "FLAURA. osimertinib 대 gefitinib 또는 erlotinib, 1차",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02296125"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT04035486",
+      "title": "FLAURA2. osimertinib 병용 화학요법 대 osimertinib",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04035486"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT04487080",
+      "title": "MARIPOSA. amivantamab + lazertinib 대 osimertinib",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04487080"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT04538664",
+      "title": "PAPILLON. amivantamab + 화학요법 대 화학요법, 엑손 20 삽입",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04538664"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT02511106",
+      "title": "ADAURA. 수술 후 보조 osimertinib",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02511106"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT03521154",
+      "title": "LAURA. 3기 절제불가, 동시항암방사선 후 osimertinib",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03521154"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT00154102",
+      "title": "CRYSTAL. cetuximab + FOLFIRI, 대장암 1차",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT00154102"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT00981058",
+      "title": "SQUIRE. necitumumab + gemcitabine/cisplatin, 편평 NSCLC",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT00981058"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT04129502",
+      "title": "EXCLAIM-2. mobocertinib 대 화학요법, 엑손 20 삽입",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04129502"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT05607550",
+      "title": "FURVENT. firmonertinib 대 화학요법, 엑손 20 삽입 1차",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05607550"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT05973773",
+      "title": "REZILIENT3. zipalertinib + 화학요법 대 화학요법",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05973773"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT05668988",
+      "title": "WU-KONG28. sunvozertinib 대 화학요법, 엑손 20 삽입 1차",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05668988"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT06382116",
+      "title": "BL-B01D1 대 플래티넘 화학요법, EGFR TKI 실패 NSCLC 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06382116"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT06838273",
+      "title": "BL-B01D1 + osimertinib 대 osimertinib, EGFR 변이 1차 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06838273"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT07680790",
+      "title": "izalontamab brengitecan(BMS-986507) + osimertinib 대 osimertinib 또는 osimertinib + 화학요법, 1차 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07680790"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT06382129",
+      "title": "BL-B01D1 대 docetaxel, EGFR 야생형 NSCLC 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06382129"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT06496178",
+      "title": "petosemtamab 대 연구자 선택 단독요법, 두경부 편평세포암 전치료 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06496178"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT06525220",
+      "title": "petosemtamab + pembrolizumab 대 pembrolizumab, 두경부 1차 PD-L1 양성 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06525220"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT05256290",
+      "title": "silevertinib(BDTX-1535) 1/2상, 교모세포종 및 NSCLC",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05256290"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT04862780",
+      "title": "BLU-945 SYMPHONY 1/2상, 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04862780"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT04853342",
+      "title": "furmonertinib 대 위약, 수술 후 보조 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04853342"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT06956001",
+      "title": "firmonertinib 대 화학요법, EGFR PACC 1차 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06956001"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT06788990",
+      "title": "FORTIFI-HN01. ficerafusp alfa + pembrolizumab 2/3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06788990"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT04988295",
+      "title": "MARIPOSA-2",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04988295"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT00364013",
+      "title": "PRIME. panitumumab + FOLFOX4, 대장암 1차",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT00364013"
+    },
+    {
+      "id": "S72",
+      "type": "company_release",
+      "value": "BMS-SystImmune 2023-12-10",
+      "title": "SystImmune and Bristol Myers Squibb announce global strategic collaboration for BL-B01D1 (BusinessWire, 2023-12-10)",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20231210000508/en"
+    },
+    {
+      "id": "S73",
+      "type": "company_release",
+      "value": "Genmab-Merus 2025-09-29",
+      "title": "Genmab to acquire Merus (BusinessWire 배포문, 2025-09-29); 공개매수 완료 공지 2025-12-11",
+      "accessed": "2026-12-24",
+      "url": "https://www.dutchnews.nl/businesswire/genmab-to-acquire-merus-expanding-late-stage-pipeline-and-accelerating-into-a-wholly-owned-model/"
+    },
+    {
+      "id": "S74",
+      "type": "press",
+      "value": "Taiho-Cullinan 2022-05-12",
+      "title": "BioPharma Dive 보도. Taiho가 Cullinan으로부터 CLN-081(TAS6417, 현 zipalertinib) 권리 재취득",
+      "accessed": "2026-12-24",
+      "url": "https://www.biopharmadive.com/news/cullinan-taiho-egfr-exon-20-lung-cancer-deal/623649/"
+    },
+    {
+      "id": "S75",
+      "type": "company_release",
+      "value": "ArriVent-Allist 2021-06-30",
+      "title": "ArriVent Biopharma launch, Series A 및 furmonertinib 중국 외 지역 라이선스 (GlobeNewswire, 2021-06-30)",
+      "accessed": "2026-12-24",
+      "url": "https://www.globenewswire.com/fr/news-release/2021/06/30/2255493/0/en/ArriVent-Biopharma-Launches-with-Up-To-150M-in-Series-A-Financing-and-Strategic-Licensing-Agreement-for-Clinical-Stage-Oncology-Asset.html"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "EGFR는 변이 단위로 무작위 3상 다수와 승인으로 검증이 끝난 표적이며 감작 변이 1차 치료부터 보조요법까지 선점되어 있다. 신규 진입 여지는 osimertinib 이후 내성(C797S 등), 비정형 변이, 중추신경계 병변, 교모세포종, 야생형 과발현 암종에서 항체 대비 독성을 낮추는 모달리티에 한정된다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다."
+    },
+    "key_risks": [
+      {
+        "text": "변이별로 근거 수준이 크게 다르다. 감작 변이(엑손 19 결손, L858R)는 무작위 3상이 여럿이지만, 엑손 20 삽입은 PAPILLON 1건과 신속승인 1건이고, 엑손 20 삽입 1차 치료 3상 EXCLAIM-2(mobocertinib)는 1차 평가변수에서 화학요법 대비 우월성을 보이지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12",
+          "S5",
+          "S35"
+        ]
+      },
+      {
+        "text": "야생형 EGFR를 겨냥하는 항체는 효과 크기가 작고 독성이 크다. CRYSTAL에서 cetuximab 병용의 무진행생존 위험비는 0.85였고 전체생존 차이는 없었으며, 3등급 피부 반응이 19.7퍼센트였다. RAS 변이 대장암에는 이익이 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      },
+      {
+        "text": "내성이 필연적으로 나타난다. 1세대와 2세대 TKI 이후 T790M, osimertinib 이후 C797S와 MET 증폭 등 우회 경로가 보고되어 있어 단일 약물로 반응이 영구적이지 않다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28",
+          "S19",
+          "S20"
+        ]
+      },
+      {
+        "text": "on-target 독성이 모달리티와 무관하게 남는다. osimertinib 단독 ILD가 4퍼센트(0.4퍼센트 치명), amivantamab + lazertinib에서 발진 86퍼센트와 주입 관련 반응 63퍼센트, panitumumab 피부 독성 90퍼센트다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S32",
+          "S34"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "firmonertinib 엑손 20 삽입 1차 치료 3상 FURVENT(NCT05607550) 결과 공개",
+        "expected_date": "1차 평가 완료 2026-10-06(실제). 결과 공개 시점 미확인",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 ACTIVE_NOT_RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S56"
+        ]
+      },
+      {
+        "event": "sunvozertinib 엑손 20 삽입 1차 치료 3상 WU-KONG28(NCT05668988) 결과 공개",
+        "expected_date": "1차 평가 완료 2026-01-16(실제). 결과 공개 시점 미확인",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "certainty": "estimate",
+        "source_ids": [
+          "S58"
+        ]
+      },
+      {
+        "event": "zipalertinib 1차 치료 3상 REZILIENT3(NCT05973773) 1차 평가 완료",
+        "expected_date": "2027-05-27 (등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "certainty": "estimate",
+        "source_ids": [
+          "S57"
+        ]
+      },
+      {
+        "event": "BL-B01D1(EGFR x HER3 ADC) EGFR TKI 실패 NSCLC 3상(NCT06382116) 결과 공개",
+        "expected_date": "1차 평가 완료 예정 2026-08(등록상). 결과 공개 시점 미확인",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 ACTIVE_NOT_RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "감작 변이(엑손 19 결손, L858R)를 임상에서 조절한 무작위 3상이 다수다. FLAURA는 osimertinib이 표준 EGFR TKI 대비 무진행생존 중앙값 18.9개월 대 10.2개월(위험비 0.46)로 1차 평가변수를 충족했고, FLAURA2와 MARIPOSA도 같은 계열 위에서 추가 이익을 보였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S3",
+              "S4"
+            ]
+          },
+          {
+            "text": "엑손 20 삽입도 PAPILLON에서 amivantamab + 화학요법이 화학요법 대비 무진행생존 위험비 0.40으로 충족했고 FDA 라벨에 1차 치료로 등재되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S32"
+            ]
+          },
+          {
+            "text": "T790M(AURA3), 보조요법(ADAURA 전체생존 위험비 0.49), 3기 절제불가(LAURA)에서 같은 가설이 반복 재현되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S7",
+              "S8"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "야생형 과발현 암종의 검증은 약하다. CRYSTAL의 전체생존 위험비는 0.93(P=0.31)으로 차이가 없었고, 이익은 KRAS 야생형으로 한정되었다. 엑손 20 삽입 1차 치료의 mobocertinib 3상은 실패했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S12"
+            ]
+          },
+          {
+            "text": "EGFRvIII와 교모세포종에서는 무작위 3상 충족 근거를 확인하지 못했다. 변이별로 보면 이 영역은 하에 해당한다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S40"
+            ]
+          }
+        ],
+        "note": "임상에서 실제로 조절된 변이 기준으로 판정했다. 감작 변이와 엑손 20 삽입은 상, 야생형 과발현(대장암 RAS 야생형, 두경부)은 효과 크기가 작아 중에 가깝고, EGFRvIII는 하다. 변이별로 갈려 가장 근거가 두터운 감작 변이 기준으로 상으로 적었으므로 사용자 판단이 필요하다. 인간 유전학 상향 보정은 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "감작 변이",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FLAURA, FLAURA2, MARIPOSA, ADAURA 등 무작위 3상과 다수 승인.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S3",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "엑손 20 삽입",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "PAPILLON 무작위 3상 충족. 다만 mobocertinib 3상 실패와 신속승인이 혼재해 판단이 갈린다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S3",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "상위 모델 검토 필요"
+          },
+          {
+            "scope_type": "variant",
+            "scope": "야생형 EGFR 발현 또는 과발현",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "항체 적응증이 있으나 CRYSTAL 전체생존 위험비 0.93으로 효과 크기가 작아 중에 가깝다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S3",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V5"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "EGFRvIII",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "대조군 비교 근거가 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S3",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V6"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "감작 변이"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "EGFRvIII"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "승인 약물이 다수다. FDA 최초 승인 기준 osimertinib(2015), amivantamab(2021), lazertinib(2024), sunvozertinib(2025), cetuximab(2004), panitumumab(2006)이 있고 afatinib, dacomitinib, gefitinib, erlotinib도 승인되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S38"
+            ]
+          },
+          {
+            "text": "3상 경쟁 프로그램이 약물 단위로 2개를 크게 넘는다. firmonertinib(FURVENT), zipalertinib(REZILIENT3), BL-B01D1(EGFR x HER3 ADC, 다수 3상), petosemtamab(두경부 3상 2건), sunvozertinib(WU-KONG28)이 확인된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56",
+              "S57",
+              "S59",
+              "S63",
+              "S58"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "4세대 TKI(C797S 대응)와 내성 후 단계에서는 3상 프로그램이 거의 없다. BLU-945는 후원사 결정으로 종료되었고 silevertinib은 1/2상이다. 계열 전체가 포화되었다고 단정할 수 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S66",
+              "S65"
+            ]
+          }
+        ],
+        "note": "집계는 약물 단위이며 연구자 주도 임상은 제외했다. 기준일 2026-12-24. 대형 제약사 보유(AstraZeneca, Johnson & Johnson 계열 Janssen, Bristol Myers Squibb, Genmab, Amgen, Eli Lilly)가 확인되어 사업 관점에서 가장 불리한 경쟁 구도다."
+      },
+      "safety": {
+        "grade": "중",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "피부와 위장관 상피 발현에서 예측되는 on-target 독성(발진, 설사)이 모든 계열에서 실제로 나타나나 전처치와 용량조절로 관리된다. osimertinib 단독 ILD/폐렴은 4퍼센트이며 0.4퍼센트가 치명적이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S29"
+            ]
+          },
+          {
+            "text": "FLAURA에서 3등급 이상 이상반응은 osimertinib 42퍼센트, 대조 TKI 47퍼센트로 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "모달리티별로 격차가 크다. amivantamab + lazertinib은 발진 86퍼센트(3등급 26퍼센트), 주입 관련 반응 63퍼센트이고 치료 관련 이상반응에 따른 전 약물 중단이 10퍼센트(osimertinib은 3퍼센트)였다. cetuximab 라벨은 주입 반응과 심폐 정지에 대한 박스 경고를 둔다. panitumumab은 피부 독성이 90퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S32",
+              "S33",
+              "S34"
+            ]
+          }
+        ],
+        "note": "가장 진도가 앞선 모달리티인 3세대 TKI(osimertinib) 기준으로 중으로 적었다. 이중항체 병용과 항체 단독은 중단율 10퍼센트 안팎 또는 박스 경고가 있어 하에 가깝다. 판단이 갈리므로 낮은 쪽을 고려할 수 있다. 안전성 축은 상이 좋은 쪽이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "3세대 TKI(osimertinib)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "간질성 폐질환은 드물고 발진과 설사는 전처치와 용량조절로 관리된다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S31",
+                  "S29",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "항체 단독과 이중항체 병용(cetuximab, panitumumab, amivantamab + lazertinib)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "박스 경고, 피부 독성, 병용 시 높은 중단율로 하에 가깝다. 사용자 확정이 필요하다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S31",
+                  "S29",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "rationale": [
+          {
+            "text": "미충족은 명확하다. 1차 치료 osimertinib의 전체생존 중앙값은 38.6개월이고. osimertinib 이후에는 amivantamab + 화학요법이 무진행생존 중앙값 6.3개월(대조 4.2개월)에 그친다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S14"
+            ]
+          },
+          {
+            "text": "내성 기전이 다양하다. C797S, MET 증폭, 우회 신호 등이 보고되어 단일 후속 약물로 해결되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S20"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "주요 경쟁자가 이미 대부분의 축에 들어와 있다. 1차 병용(osimertinib + 화학요법, amivantamab + lazertinib), 엑손 20 삽입 3상 3건, EGFR x HER3 ADC의 1차 병용 3상이 진행 중이다. 비어 있는 곳은 C797S 대응, 교모세포종, 비정형 변이 정도다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S61",
+              "S56",
+              "S58"
+            ]
+          }
+        ],
+        "note": "상 기준인 비어 있는 적응증 또는 모달리티 2개 이상을 충족하는지 판단이 갈려 낮은 쪽인 중으로 적었다."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "EGFR(ERBB1, HER1)는 ERBB 계열 수용체 티로신 키나아제다. 1210 아미노산 단백질로 세포외 부위(25-645), 막관통 1회(646-668), 세포질 부위(669-1210)이며 키나아제 도메인은 712-979에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "text": "변이 단위 구분이 해석의 핵심이다. (1) 감작 변이: 키나아제 도메인의 엑손 19 결손과 L858R이 대표이며 1세대 TKI에 민감하다. (2) 내성 변이: T790M(1세대 이후), C797S(osimertinib 이후). (3) 엑손 20 삽입: 기존 TKI에 둔감해 별도 약물이 필요하다. (4) 비정형 변이(G719X, L861Q, S768I 등): 환자 수가 적다. (5) EGFRvIII: 세포외 부위 결손으로 리간드 비의존 활성화되는 변이체이며 교모세포종에서 보고된다. (6) 야생형 과발현 또는 증폭: 대장암, 두경부암 등.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41",
+          "S40",
+          "S16",
+          "S17",
+          "S28",
+          "S19"
+        ],
+        "note": "엑손 20 삽입, 비정형 변이의 구체 하위 변이명은 본 서술에서 개별 문헌으로 확인하지 못했다. 변이 분류는 일반적 분류에 따른 것이며 근거 문헌을 보강해야 한다."
+      },
+      {
+        "text": "Reactome은 EGFR 키나아제 도메인 변이가 NSCLC의 약 16퍼센트에서 발견된다고 기술하고, EGFRvIII는 교모세포종의 약 25퍼센트에서 보고된다고 기술한다. 원문 PMID는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41",
+          "S40"
+        ]
+      },
+      {
+        "text": "같은 계열에는 ERBB2(HER2), ERBB3(HER3), ERBB4가 있다. SIGNOR에서 EGFR는 ERBB2 및 ERBB3와 결합하는 것으로 기재되며 Reactome은 ERBB 계열 간 이량체화를 EGFR 신호의 입력으로 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45",
+          "S39"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "정상 조직에서 EGF 계열 리간드가 결합하면 이량체화와 자가인산화가 일어나 상피 세포의 증식, 생존, 이동을 조절한다. 사람 EGFR는 유비쿼터스하게 발현한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39",
+          "S30"
+        ]
+      },
+      {
+        "text": "마우스 Egfr 표적 제거는 유전적 배경에 따라 표현형이 달라진다고 보고되었다(논문 제목 기준). Open Targets에는 짧은 하악, 구개열, 모낭 이상, 대동맥과 심근 형태 이상 등 181건의 표현형이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S29"
+        ],
+        "note": "Threadgill 1995는 서지와 제목만 확인했고 초록 본문은 읽지 않아 치사 시기와 장기별 표현형은 미확인이다."
+      },
+      {
+        "text": "사람의 생식세포 기능 상실은 신생아 염증성 피부 및 장 질환 2형(NISBD2, 신생아 신피부 염증 증후군)을 일으킨다. 피부 취약, 반복 감염, 설사, 괴사성 장염, 신석회화를 보이며 EGFR 기능 결손이 상피 항상성에 필수임을 보여 준다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S23",
+          "S25"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "감작 변이는 키나아제 도메인에서 리간드 비의존적 이량체화와 자가인산화를 일으킨다. Reactome은 리간드 반응성 EGFR 암 변이가 자발적으로 이량체화하고 GRB2와 SOS1을 통해 RAS 신호를 켠다고 기술한다. 종양은 이 신호에 의존하는 상태가 된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "text": "EGFRvIII는 리간드를 결합하지 못하지만 구성적으로 이량체화하고 자가인산화한다. 교모세포종에서 증폭과 함께 과발현된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "text": "야생형 과발현 암종에서는 변이가 아니라 리간드 의존 신호의 증가가 기전이며, 이 경우 항체가 리간드 결합과 수용체 신호를 막아 효과를 낸다. 다만 CRYSTAL에서 보듯 이익의 크기가 작고 RAS 변이가 있으면 효과가 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S42",
+          "S9",
+          "S11"
+        ]
+      },
+      {
+        "text": "정상 상피에서는 EGFR 신호가 조직 항상성을 유지하고, 종양에서는 같은 신호가 증식 우위의 원천이 된다. 변이 유형에 따라 의존성이 다르므로(감작 변이는 강한 의존, 야생형은 약한 의존) 억제 효과의 크기도 다르다는 것이 분석 의견이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S9"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "EGFR 활성화 변이 보유 폐선암 분획",
+        "evidence_level": "상",
+        "basis": {
+          "text": "EGFR 키나아제 도메인 변이는 gefitinib 반응성과 연결된 체세포 변이로 처음 보고되었고(Lynch, Paez 2004), IPASS와 FLAURA 등 무작위 3상에서 변이 선별 투여가 확인되었다. LCMC에서 감작 EGFR 변이는 전이성 폐선암 733례 중 17퍼센트였다. UniProt는 이 유전자가 폐암 발병에 관여한다고 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S18",
+            "S21",
+            "S30"
+          ],
+          "note": "evidence_level은 질병 원인으로서의 근거 수준을 상, 중, 하로 매긴 것이다. 체세포 드라이버로서의 근거이며 생식세포 인과 근거가 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "신생아 염증성 피부 및 장 질환 2형(NISBD2, 신생아 신피부 염증 증후군)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "생식세포 EGFR 기능 상실 이중대립 변이로 생기는 상염색체 열성 질환이다. Open Targets는 MONDO_0014481에 UniProt 변이, ClinVar 계열(EVA) 근거를 연결하고(유전적 연관 점수 0.79), 독립 보고가 3건 있다(Campbell 2014, Hayashi 2018, Mazurova 2020 로마 아동 18례).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S24",
+            "S25",
+            "S29",
+            "S30"
+          ],
+          "note": "이 질환은 기능 상실이 원인이므로 EGFR 억제 약물의 on-target 독성(피부, 장)을 예측하는 근거로 쓰인다. 치료 대상이 아니다."
+        }
+      },
+      {
+        "name": "EGFRvIII 발현 교모세포종 분획",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Reactome은 EGFRvIII가 구성적 신호를 일으키며 교모세포종의 약 25퍼센트에서 보고된다고 기술한다. 환자 수준에서 EGFRvIII 억제가 질환을 개선한다는 무작위 근거는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40"
+          ],
+          "note": "인과(드라이버) 근거 문헌 PMID는 확인하지 못했다. 보강 필요."
+        },
+        "variant_ids": [
+          "V6"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "EGFR 감작 변이(엑손 19 결손, L858R) 양성 NSCLC, 1차 및 전이성",
+        "stage": "승인",
+        "basis": {
+          "text": "osimertinib 단독 또는 pemetrexed와 플래티넘 병용, amivantamab + lazertinib이 FDA 승인 검사로 확인된 변이에 대해 1차 치료로 라벨에 등재되어 있다. afatinib 등 1세대와 2세대 TKI도 비내성 EGFR 변이 1차 치료로 승인되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S36",
+            "S37"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "EGFR 감작 변이 양성 NSCLC, 수술 후 보조 및 3기 절제불가",
+        "stage": "승인",
+        "basis": {
+          "text": "osimertinib이 수술 후 보조요법(ADAURA)과 동시항암방사선 후 3기 절제불가 치료(LAURA)에 라벨 등재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S6",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "EGFR T790M 양성 NSCLC, EGFR TKI 진행 후",
+        "stage": "승인",
+        "basis": {
+          "text": "osimertinib 라벨에 등재되어 있으며 AURA3에서 platinum-pemetrexed 대비 무진행생존 중앙값 10.1개월 대 4.4개월이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "EGFR 감작 변이 NSCLC, EGFR TKI 진행 후",
+        "stage": "승인",
+        "basis": {
+          "text": "amivantamab + carboplatin + pemetrexed가 EGFR TKI 진행 후 치료로 라벨 등재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "EGFR 엑손 20 삽입 NSCLC",
+        "stage": "승인",
+        "basis": {
+          "text": "amivantamab + carboplatin + pemetrexed가 1차 치료, amivantamab 단독이 플래티넘 이후 치료로, sunvozertinib이 플래티넘 이후 치료로(신속승인, 반응률과 반응 지속기간 기반) FDA에 등재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S35",
+            "S5"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "야생형 EGFR 발현, RAS 야생형 전이성 대장암",
+        "stage": "승인",
+        "basis": {
+          "text": "cetuximab은 K-Ras 야생형, EGFR 발현 전이성 대장암에서 FOLFIRI 병용 1차 치료 등으로, panitumumab은 FOLFOX 병용에서 RAS 야생형에서 이익이 확인되었다. RAS 변이 대장암은 라벨상 비적응이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S9",
+            "S11"
+          ],
+          "note": "panitumumab의 라벨 적응증 문구는 본 조회에서 읽지 않았다. 박스 경고만 확인했다."
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "두경부 편평세포암",
+        "stage": "승인",
+        "basis": {
+          "text": "cetuximab이 방사선 병용(국소 진행), 플래티넘 + fluorouracil 병용(재발 또는 전이), 플래티넘 이후 단독으로 라벨 등재되어 있다. 방사선 병용 무작위 시험에서 전체생존 중앙값 49.0개월 대 29.3개월이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S15"
+          ],
+          "note": "EGFR 변이 선별 없이 쓰이는 적응증이다."
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "편평 NSCLC, 1차 치료",
+        "stage": "승인",
+        "basis": {
+          "text": "necitumumab + gemcitabine + cisplatin이 SQUIRE에서 전체생존 중앙값 11.5개월 대 9.9개월(위험비 0.84)로 1차 평가변수를 충족했다. Open Targets는 necitumumab의 최고 임상 단계를 승인으로 기록한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S29"
+          ],
+          "note": "FDA 라벨 조회에서 necitumumab 항목을 찾지 못해 승인 일자와 라벨 문구는 미확인이다."
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "EGFR 변이 NSCLC, osimertinib 또는 EGFR TKI 이후 및 1차 병용(ADC, 4세대 TKI)",
+        "stage": "임상",
+        "basis": {
+          "text": "EGFR x HER3 이중특이 ADC인 BL-B01D1(izalontamab brengitecan)이 EGFR TKI 실패 NSCLC와 osimertinib 병용 1차 치료 3상을 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S60",
+            "S61"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "name": "EGFR 엑손 20 삽입 및 PACC 변이 NSCLC, 신규 TKI",
+        "stage": "임상",
+        "basis": {
+          "text": "firmonertinib(FURVENT, PACC 3상), zipalertinib(REZILIENT3), sunvozertinib(WU-KONG28)이 3상 단계다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S68",
+            "S57",
+            "S58"
+          ]
+        },
+        "variant_ids": [
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "name": "두경부 편평세포암, 신규 EGFR 이중특이 항체",
+        "stage": "임상",
+        "basis": {
+          "text": "petosemtamab(EGFR x LGR5)이 전치료 단독과 pembrolizumab 병용 1차 3상을 진행 중이고, ficerafusp alfa가 2/3상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S63",
+            "S64",
+            "S69"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "name": "교모세포종 및 EGFR 변이 NSCLC, 뇌투과 4세대 TKI",
+        "stage": "임상",
+        "basis": {
+          "text": "silevertinib(BDTX-1535)이 교모세포종과 NSCLC 1/2상에 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S65"
+          ]
+        },
+        "variant_ids": [
+          "V6"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "모달리티에 따라 원리가 다르다. TKI(1세대에서 4세대)는 키나아제 ATP 부위를 막아 신호를 억제한다. osimertinib 같은 3세대는 감작 변이와 T790M을 선택적으로 억제하고 야생형 억제를 줄이도록 설계되었다. 항체(cetuximab, panitumumab, necitumumab)는 리간드 결합과 수용체 신호를 차단한다. amivantamab은 EGFR와 MET를 겨냥하는 이중항체이고, BL-B01D1은 EGFR와 HER3를 겨냥한 ADC로 세포독성 payload를 전달한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S42",
+          "S32",
+          "S59",
+          "S72"
+        ],
+        "note": "3세대 TKI의 야생형 억제 감소 설계 서술은 Reactome의 covalent TKI 기술과 일반 지식에 근거한다. ADC payload 종류는 BusinessWire 보도에서 topoisomerase 억제제로 확인했다(pr_bms 참조)."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "리간드 EGF는 EGFR에 결합해 이량체화를 유도한다(Reactome). SIGNOR에서 EGFR는 ERBB2 및 ERBB3와 결합하고 GRB2, SHC1, GAB1, PLCG1, PIK3R1, CBL을 직접 인산화하거나 결합한다. 항체(cetuximab)는 리간드 결합을 막는 길항제다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S45",
+            "S42"
+          ],
+          "note": "Open Targets가 SIGNOR 출처로 반환한 EGFR 상호작용은 157건이며 본 조회에서는 25건만 확인했다. 방향과 부호는 Open Targets 응답에 없어 SIGNOR 원본으로 확인했다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets가 EGFR에 연결한 Reactome 경로는 37건이다. EGFR 신호(R-HSA-177929), GRB2, SHC1, GAB1, PLCG1 하위 경로, EGFR 하향조절, RAF/MAP kinase 연쇄, PIP3 - AKT 신호, 리간드 반응성 EGFR 변이(R-HSA-1236382), EGFRvIII(R-HSA-5637810), 과발현 EGFR 억제(R-HSA-5638303)가 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S39"
+          ]
+        },
+        {
+          "text": "WikiPathways 사람 경로 중 EGFR 관련은 EGF/EGFR signaling(WP437), ErbB signaling(WP673), EGFR tyrosine kinase inhibitor resistance(WP4806) 등이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets에 마우스 표현형이 181건 있다. 반환된 10건은 짧은 하악, 구개열, 백혈구 수 감소, 대동맥 형태 이상, 심근 섬유 형태 이상, 모낭 형태 이상, 모낭 수 감소, 모낭 방향 이상, 모낭 패턴 왜곡, 털 굽음 증가다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "목록이 10건만 반환되는 한계가 있어 나머지 171건은 확인하지 못했다. 피부 모낭 표현형이 사람의 발진 독성과 방향이 맞을 수 있다는 것은 분석 의견이다."
+        },
+        {
+          "text": "Egfr 제거 마우스는 유전적 배경에 따라 표현형이 달라진다고 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets의 DepMap 의존성(gene effect, 음수일수록 의존)에서 대장 선암 계열과 오가노이드에 강한 의존이 보였다(예: C2BBe1 -1.33, SNU-C4 -1.12, 오가노이드 HCM-CSHL-0322-C20 -2.02). 교모세포종 계열에서도 일부 강한 의존이 있다(예: BT359 -1.47). 신경모세포종, 자궁경부, 유방 계열은 대부분 -1 초과(약한 의존)였고, 자궁내막 계열에는 일부 강한 의존(예: HCM-CSHL-0810-C54 -1.58)이 섞여 있었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "응답이 조직별 묶음으로 나왔으나 폐 계열이 포함되어 있지 않았다. 폐암 EGFR 변이 세포주의 의존성은 별도 조회가 필요하며 미확인이다. isEssential은 false로 반환되었다. 조직별 요약 통계는 산출하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "감작 변이 3세대 TKI: 변이 EGFR 신호 억제로 종양 퇴행(1차 객관 반응률 80퍼센트), 야생형 억제가 상대적으로 적어 발진과 설사가 1세대보다 덜하나 ILD 4퍼센트가 남는다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S31"
+          ]
+        },
+        {
+          "text": "항체: 야생형 신호 차단이므로 피부와 장 on-target 독성이 크고(panitumumab 피부 독성 90퍼센트), RAS 변이가 있으면 무효다. 효과는 화학요법 병용이 전제다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S11"
+          ]
+        },
+        {
+          "text": "이중항체와 ADC: amivantamab은 EGFR와 MET 이중 차단, ADC는 EGFR 발현 세포에 payload를 전달해 변이 비의존 활성을 기대한다. 이 가설은 BL-B01D1이 EGFR 야생형 NSCLC에서도 3상을 진행한다는 사실과 부합한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S62",
+            "S32"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "GRB2 - SOS1 - RAS - RAF - MEK - ERK(RAF/MAP kinase 연쇄). EGFR 인산화 티로신에 GRB2:SOS1이 결합해 RAS 구아닌 뉴클레오티드 교환을 일으킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S43"
+          ]
+        },
+        {
+          "text": "GAB1 - PI3K - AKT. GRB2:GAB1이 인산화 EGFR에 결합하고 PI3K를 모집해 AKT를 활성화한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S44",
+            "S45"
+          ]
+        },
+        {
+          "text": "PLCG1. EGFR가 PLCG1을 직접 인산화한다(SIGNOR).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S39"
+          ]
+        },
+        {
+          "text": "STAT3와 STAT5. SIGNOR에서 EGFR는 STAT3(활성 증가), STAT1, STAT5A, STAT5B를 상향 조절한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "종양 조직 또는 말초 조직에서 인산화 EGFR(예: Tyr1172 자가인산화 부위), 인산화 ERK, 인산화 AKT 감소를 약력학 지표로 쓸 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S45"
+          ],
+          "note": "SIGNOR에 EGFR Tyr1172 자가인산화 항목이 있다. 임상에서 검증된 PD 마커로 확인한 근거는 없다."
+        },
+        {
+          "text": "혈장 순환종양 DNA의 EGFR 변이 대립유전자 비율 변화와 임상 약력학 지표로서의 피부 발진.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "순환종양 DNA와 발진을 PD 지표로 쓴 근거 문헌을 본 조회에서 확인하지 못했다. 가설로만 둔다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "1세대에서 2세대 TKI 이후 T790M 이차 변이로 내성이 생긴다. 이 변이를 겨냥해 osimertinib이 개발되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S13"
+          ]
+        },
+        {
+          "text": "osimertinib 이후에는 C797S 변이가 보고되었다. 3세대 TKI의 공유 결합 부위 잔기 변화로 인해 약물이 듣지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        {
+          "text": "MET 증폭이 ERBB3 신호를 활성화해 gefitinib 내성을 일으킨다. 이것이 amivantamab(EGFR와 MET 이중항체) 설계의 배경이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S32"
+          ],
+          "note": "배경 해석은 분석 의견이다. 두 출처에서 직접 연결해 서술한 문장은 없다."
+        },
+        {
+          "text": "대장암에서는 KRAS와 NRAS 변이가 항체에 대한 선천 내성이다. RAS 변이가 있으면 panitumumab 병용의 무진행생존과 전체생존이 나빠졌다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S27"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 리간드 결합과 이량체화, 자가인산화. EGF가 EGFR에 결합해 이량체를 만들고 세포질 티로신이 인산화된다. 감작 변이와 EGFRvIII는 리간드 없이도 이 단계가 켜진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S41",
+            "S40"
+          ]
+        },
+        {
+          "text": "2단계. 어댑터 모집. 인산화 티로신에 GRB2:SOS1, SHC1, GAB1(PI3K 모집), PLCG1이 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S45"
+          ]
+        },
+        {
+          "text": "3단계. 하류 키나아제 연쇄. RAS - RAF - MEK - ERK(증식)와 PI3K - AKT(생존), STAT3와 STAT5(전사)가 활성화된다. CBL과 ERRFI1 등이 음성 되먹임으로 수용체를 하향조절한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S44",
+            "S45"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome(R-HSA-177929 이하 반응)과 SIGNOR(P00533, EGFR를 조절자로 둔 단백질 대상 항목)에서 핵심 연결 20개를 발췌했다. WikiPathways는 경로 목록은 확인했으나 구조 파싱을 하지 않아 연결을 생성하지 못했다. evidence_level 상, 중, 하의 정의는 스키마에 없어 임시 규칙을 썼다. 상은 Reactome이 표준 반응으로 등재하고 문헌이 여럿 연결된 핵심 연결, 중은 단일 논문에 근거한 SIGNOR 연결, 하는 SIGNOR가 unknown으로 표시하거나 세포 맥락에 의존하는 연결이다. SIGNOR 전체 EGFR 항목 308건 중 일부만 담았다.",
+        "edges": [
+          {
+            "source": "EGF",
+            "target": "EGFR",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-177942",
+            "note": "리간드 결합"
+          },
+          {
+            "source": "EGFR",
+            "target": "EGFR",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-177922",
+            "note": "이량체화"
+          },
+          {
+            "source": "EGFR",
+            "target": "EGFR",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-177934",
+            "note": "자가인산화"
+          },
+          {
+            "source": "EGFR",
+            "target": "GRB2",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-179812",
+            "note": "GRB2:SOS1 모집 후 RAS 활성화"
+          },
+          {
+            "source": "EGFR",
+            "target": "SHC1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-180336"
+          },
+          {
+            "source": "EGFR",
+            "target": "GAB1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-180292",
+            "note": "GAB1 signalosome. PI3K 모집"
+          },
+          {
+            "source": "EGFR",
+            "target": "PLCG1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-212718"
+          },
+          {
+            "source": "GRB2:SOS1",
+            "target": "RAS",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-5673001",
+            "note": "RAF/MAP kinase 연쇄의 입력"
+          },
+          {
+            "source": "EGFR",
+            "target": "AKT",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-1257604",
+            "note": "PIP3 활성 경로를 통한 간접 연결"
+          },
+          {
+            "source": "EGFR(리간드 반응성 변이)",
+            "target": "GRB2:SOS1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-1236382",
+            "note": "변이 EGFR에서 리간드 비의존 신호. 변이 맥락에 한정"
+          },
+          {
+            "source": "EGFRvIII",
+            "target": "GRB2:SOS1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-5637810",
+            "note": "EGFRvIII 변이체 맥락에 한정"
+          },
+          {
+            "source": "cetuximab",
+            "target": "EGFR",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-5638303",
+            "note": "과발현 야생형 EGFR 맥락에 한정. 약물 연결"
+          },
+          {
+            "source": "EGFR",
+            "target": "GAB1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR:P00533",
+            "note": "Tyr406과 Tyr472 인산화. PMID 9890893"
+          },
+          {
+            "source": "EGFR",
+            "target": "PLCG1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR:P00533",
+            "note": "Tyr472 인산화. PMID 1689310"
+          },
+          {
+            "source": "EGFR",
+            "target": "PIK3R1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR:P00533",
+            "note": "결합. PMID 14967450"
+          },
+          {
+            "source": "EGFR",
+            "target": "STAT3",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR:P00533",
+            "note": "인산화. PMID 22693070"
+          },
+          {
+            "source": "EGFR",
+            "target": "ERBB2",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR:P00533",
+            "note": "Tyr1248 인산화와 결합. PMID 12354693, 11279155"
+          },
+          {
+            "source": "EGFR",
+            "target": "CBL",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR:P00533",
+            "note": "CBL 재배치와 인산화로 수용체 하향조절을 유도. PMID 11823423"
+          },
+          {
+            "source": "EGFR",
+            "target": "ERRFI1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR:P00533",
+            "note": "Tyr394 인산화로 활성 증가. 음성 되먹임 후보. PMID 26280531"
+          },
+          {
+            "source": "EGFR",
+            "target": "BECN1",
+            "effect": "억제",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR:P00533",
+            "note": "Tyr233 인산화로 자가포식 관련 BECN1 활성 감소. 세포 맥락 의존. PMID 24034250"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 상피에서 리간드 의존적으로 짧게 켜지는 EGFR 신호와, 감작 변이 또는 EGFRvIII에서 리간드 없이 지속되는 신호를 나란히 비교하는 그림. TKI는 키나아제 도메인, 항체는 세포외 부위, ADC는 표면 발현 세포를 겨냥하는 지점을 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "체세포 활성화 변이가 폐선암의 드라이버이며 독립 코호트에서 반복 확인되었다(Lynch, Paez 2004, LCMC 17퍼센트, PIONEER 아시아 51.4퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S21",
+            "S22"
+          ]
+        },
+        {
+          "text": "생식세포 기능 상실 이중대립 변이가 NISBD2를 일으키며 독립 보고가 3건 있다(Campbell 2014, Hayashi 2018, Mazurova 2020). Open Targets 유전적 연관 점수는 0.79다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S24",
+            "S25",
+            "S29"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "생식세포 근거는 기능 상실이어서 억제 약물의 안전성 예측 근거이지 치료 가설의 인과 검증이 아니다. 체세포 드라이버 근거는 변이 보유 폐선암에 한정되고 야생형 과발현 암종에는 해당하지 않는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S29"
+          ]
+        }
+      ],
+      "note": "상과 중 사이에서 판단이 갈렸다. 생식세포 기능 상실 재현과 체세포 드라이버 재현을 모두 상 기준으로 볼 수 있으나, 생식세포 근거가 치료 방향(억제)과 반대 방향의 기능 상실이라 낮은 쪽인 중으로 적었다. Cancer Gene Census 등재 여부는 확인하지 못했다. Open Targets 점수는 근거량 요약이며 임상 성공확률이 아니다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "생식세포 기능 상실(NISBD2)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "독립 보고 3건으로 인과가 확립되었으나 기능 상실이라 치료 방향(억제)과 반대다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S16",
+                "S17",
+                "S21"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "기준 5-1이 인과와 적응증 지지 중 무엇을 묻는지 정해야 한다."
+        },
+        {
+          "scope_type": "variant",
+          "scope": "체세포 드라이버(활성화 변이)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "체세포 드라이버로 재현되나 Cancer Gene Census 등재는 확인하지 못했다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S16",
+                "S17",
+                "S21"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "중",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "EGFR 변이 폐암 세포가 gefitinib에 민감하다는 세포 수준 근거가 있다(Lynch, Paez 2004). DepMap에서 대장 선암 계열과 오가노이드, 교모세포종 계열 일부가 강한 유전적 의존을 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S29"
+          ]
+        },
+        {
+          "text": "유전적 제거(마우스 Egfr 표적 제거)는 배경 의존적 표현형을 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "약리학적 억제의 이종이식과 환자 유래 모델 재현 문헌을 본 조회에서 확인하지 못했다. 상 기준(유전적 제거와 약리학적 억제의 독립 2개 모델 재현)을 입증하는 자료를 직접 인용하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "보강 필요. EGFR는 임상 근거가 압도적이라 전임상 기둥의 비중이 낮다."
+        }
+      ],
+      "note": "임상 결과로 가설이 입증된 표적이라 전임상 기둥의 정보량이 적다. 상 가능성이 있으나 근거 문헌을 직접 인용하지 못해 중으로 적었다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "감작 변이 1차 치료에서 FLAURA(무진행생존 중앙값 18.9 대 10.2개월, 전체생존 38.6 대 31.8개월), FLAURA2, MARIPOSA가 무작위 3상에서 1차 평가변수를 충족했고 FDA 승인으로 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S31"
+          ]
+        },
+        {
+          "text": "엑손 20 삽입은 PAPILLON이 충족했고, T790M은 AURA3, 보조요법은 ADAURA와 전체생존까지, 3기는 LAURA가 충족했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S13",
+            "S7",
+            "S8"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "변이별로 편차가 크다. 야생형 과발현 대장암은 CRYSTAL에서 전체생존 이익이 없었고, 엑손 20 삽입 1차 치료의 mobocertinib 3상(EXCLAIM-2)은 위험비 1.04로 실패했다. EGFRvIII와 교모세포종은 승인 약물이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S12"
+          ]
+        }
+      ],
+      "note": "감작 변이 기준 상. 변이별로 나누면 야생형 과발현은 중, EGFRvIII는 자료 없음에 가깝다. 사용자 확정 시 변이 단위 등급을 별도로 둘지 결정이 필요하다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "감작 변이",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 다수와 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S2",
+                "S3"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "엑손 20 삽입",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 승인. 같은 변이에서 3상 실패 사례가 있다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S2",
+                "S3"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "야생형 EGFR 발현 또는 과발현",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "무작위 임상 충족은 있으나 효과 크기가 작다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S2",
+                "S3"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "EGFRvIII",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "임상 PoC 자료를 확인하지 못했다.",
+              "kind": "analysis",
+              "certainty": "estimate"
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V6"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 Egfr 제거는 유전적 배경에 따라 표현형이 달라 약리학적 억제의 사람 독성(피부, 장, 폐)을 직접 예측하지 못한다. 사람 감작 변이 폐암을 재현하는 모델의 한계도 별도로 확인해야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S29"
+        ],
+        "note": "마우스 모델 한계의 구체 서술은 일반 지식이며 직접 확인한 문헌은 Threadgill 1995 제목 수준이다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "cetuximab, amivantamab, 3세대 TKI의 종간 교차반응성과 독성시험 종 정보는 FDA 라벨 비임상 항목을 읽지 않아 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "FDA 비임상 리뷰와 EPAR에서 확인할 것. 인간 특이 항체는 마우스 모델에서 야생형 EGFR 독성을 반영하지 못할 수 있다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "규제 승인된 PD 마커는 확인하지 못했다. 환자 선별 바이오마커(EGFR 변이, RAS 변이)는 선별 기준이지 약력학 지표가 아니다. 인산화 EGFR와 ERK 감소가 후보다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S45",
+          "S31"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "야생형 과발현 표적의 가치에 대한 평가가 갈린다. CRYSTAL에서 cetuximab + FOLFIRI는 무진행생존에서 위험비 0.85(P=0.048)였으나 전체생존 차이는 없었고(위험비 0.93), 이익은 KRAS 야생형에 한정되었다. 반면 panitumumab-FOLFOX4는 RAS 야생형에서 전체생존 26.0개월 대 20.2개월(위험비 0.78)이었다. 임상이 다르므로 직접 비교할 수 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S11"
+        ],
+        "note": "서로 다른 임상이라 직접 비교가 아니다."
+      },
+      {
+        "text": "osimertinib 1차 치료에 병용 이익이 추가로 보고되었다. FLAURA2는 무진행생존 위험비 0.62, MARIPOSA는 amivantamab + lazertinib이 osimertinib 대비 위험비 0.70이었으나 MARIPOSA의 중단율은 10퍼센트 대 3퍼센트였다. 이익과 독성의 균형 판단이 갈린다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S4"
+        ],
+        "note": "FLAURA2와 MARIPOSA는 서로 다른 임상이며 대조군 구성이 달라 직접 비교가 아니다."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "osimertinib 이후 C797S와 MET 증폭 외 내성 기전별로 어떤 후속 약물이 이익을 주는지 무작위 근거가 부족하다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "FLAURA2 이후 병용 요법의 내성 양상은 이 조회에서 확인하지 못했다."
+      },
+      {
+        "text": "EGFRvIII와 교모세포종에서 뇌투과 TKI나 ADC가 임상적 이익을 보이는가. 본 조회에서 임상 성적을 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "엑손 20 삽입 1차 치료에서 신규 TKI(firmonertinib, sunvozertinib, zipalertinib)가 amivantamab + 화학요법 대비 우월한가. 3상 결과 공개 전이다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "EGFR x HER3 ADC가 EGFR 변이 폐암과 야생형 폐암에서 모두 활성을 갖는 기전은 무엇인가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "소분자 TKI, 3세대 공유 결합(osimertinib, lazertinib)",
+        "binding_site": "키나아제 도메인 ATP 부위. 공유 결합 잔기(C797) 관련",
+        "resistance": "C797S, MET 증폭, 우회 신호 활성화",
+        "assessment": {
+          "text": "osimertinib이 감작 변이와 T790M을 겨냥하는 3세대 TKI로 승인되었고 C797S 변이가 내성 기전으로 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S19"
+          ],
+          "note": "공유 결합 부위가 C797이라는 직접 서술은 Thress 2015 제목(C797S가 AZD9291 내성을 매개)에서 추론한 것이다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "소분자 TKI, 엑손 20 삽입 선택(sunvozertinib, firmonertinib, zipalertinib, mobocertinib)",
+        "binding_site": "키나아제 도메인. 삽입이 일으키는 구조 변화에 맞춘 선택성 설계",
+        "resistance": "미확인. 3상 결과 공개 전",
+        "assessment": {
+          "text": "sunvozertinib은 신속승인(반응률과 반응 지속기간 기반)을 받았고, mobocertinib은 1차 3상에서 화학요법 대비 우월성을 보이지 못했다(위험비 1.04). 야생형 억제로 인한 설사가 3등급 이상 20퍼센트로 높았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S12"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "단클론항체(cetuximab, panitumumab, necitumumab)",
+        "binding_site": "세포외 리간드 결합부. 리간드 결합을 막고 수용체를 내재화",
+        "resistance": "KRAS와 NRAS 변이 등 RAS 경로 변이, 선천 내성",
+        "assessment": {
+          "text": "RAS 변이 대장암에서는 라벨상 비적응이고 panitumumab 병용의 이익이 사라진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S11"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      },
+      {
+        "modality": "이중항체 EGFR x MET(amivantamab)",
+        "binding_site": "EGFR와 MET 세포외 부위(라벨상 EGF receptor-directed and MET receptor-directed)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "PAPILLON(엑손 20 삽입)과 MARIPOSA(감작 변이, lazertinib 병용)에서 무작위 3상 이익이 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S4",
+            "S32"
+          ]
+        }
+      },
+      {
+        "modality": "이중특이 ADC EGFR x HER3(izalontamab brengitecan, BL-B01D1)",
+        "binding_site": "EGFR와 HER3 세포외 부위. topoisomerase 억제제 payload 전달",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "EGFR TKI 실패 NSCLC, osimertinib 병용 1차, EGFR 야생형 NSCLC에서 3상이 진행 중이다. 임상 성적은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S60",
+            "S62",
+            "S72"
+          ]
+        }
+      },
+      {
+        "modality": "4세대 TKI와 알로스테릭 계열(BLU-945, silevertinib)",
+        "binding_site": "C797S 이중 변이 겨냥. 구조 기전 미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "BLU-945 1/2상은 후원사 결정으로 종료되었고(안전성 이유 아님), silevertinib은 1/2상을 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S66",
+            "S65"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "EGFR는 유비쿼터스하게 발현한다. 피부 상피, 위장관 상피가 on-target 독성의 표적 조직이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S29"
+          ],
+          "note": "조직별 발현량 수치(면역조직화학, 단일세포)는 본 조회에서 확인하지 못했다. 독성 부위는 Open Targets 안전성 항목에서 확인했다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "Open Targets 안전성 근거에 발진, 설사, 간질성 폐질환, 각막염, 탈모, 심근병증, AST와 ALT 상승이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ]
+        },
+        {
+          "text": "osimertinib 단독은 ILD/폐렴이 4퍼센트(치명 0.4퍼센트)다. 동시항암방사선 후 LAURA에서는 방사선 폐렴 포함 ILD가 osimertinib군 56퍼센트였다. 심근병증 3.8퍼센트, 각막염, QTc 연장이 경고에 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S8"
+          ]
+        },
+        {
+          "text": "amivantamab + lazertinib에서 발진 86퍼센트(3등급 26퍼센트), 주입 관련 반응 63퍼센트(4등급 1퍼센트), ILD 3.1퍼센트, VTE 예방 항응고가 첫 4개월 권고된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        {
+          "text": "cetuximab은 주입 반응과 심폐 정지에 대한 박스 경고를 둔다. 저마그네슘혈증, 피부 독성이 경고에 있다. 주입 반응은 8.4퍼센트이고 중증(3등급과 4등급)은 2.2퍼센트다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ]
+        },
+        {
+          "text": "necitumumab + gemcitabine + cisplatin에서 3등급과 4등급 저마그네슘혈증 9퍼센트(대조 1퍼센트), 3등급 발진 4퍼센트(대조 1퍼센트 미만)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "항체 계열의 피부 독성은 panitumumab 라벨 박스 경고로 90퍼센트(중증 15퍼센트)다. cetuximab + FOLFIRI는 3등급 피부 반응이 19.7퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S9"
+          ],
+          "note": "두 수치는 서로 다른 임상과 환자군에서 나왔고 직접 비교가 아니다."
+        },
+        {
+          "text": "Reactome은 유효 농도의 공유 결합 TKI가 야생형 EGFR도 억제해 중대한 부작용을 일으키므로 변이 선택적 설계가 필요하다고 기술한다. 엑손 20 삽입 선택 TKI인 mobocertinib은 3등급 이상 설사가 20퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42",
+            "S12"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "동물 NOAEL 대비 임상 노출 비율을 산출할 자료를 확보하지 못했다. 3세대 TKI는 감작 변이 대비 야생형 억제를 줄이는 방식으로 치료역을 넓혔으나 수치는 미확인이다. 엑손 20 삽입 TKI는 설사가 용량 제한이 되는 경향이 보인다는 것은 분석 의견이다."
+      }
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "감작 EGFR 변이 비율(전이성 폐선암, 미국 LCMC)",
+          "value": "17",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ],
+          "unit": "퍼센트",
+          "population": "전이성 폐선암 전체 유전자형 검사 733례 중 122례",
+          "note": "'기타 EGFR' 변이는 29례(4퍼센트)로 별도 보고되었다. 비정형이나 엑손 20 삽입의 구분은 본 출처에서 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "EGFR 변이 양성 비율(아시아 미치료 3기B/4기 폐선암, PIONEER)",
+          "value": "51.4",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ],
+          "unit": "퍼센트",
+          "population": "평가 가능 1450례 중 746례",
+          "note": "PIONEER의 연구 등록 번호는 NCT01185314.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "EGFR 엑손 20 삽입 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S72"
+          ],
+          "population": "NSCLC",
+          "note": "본 조회에서 개별 문헌으로 빈도를 확인하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "name": "KRAS 엑손 2 야생형 중 다른 RAS 변이 보유 비율(PRIME, 대장암)",
+          "value": "17",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "퍼센트",
+          "population": "KRAS 엑손 2 야생형 639례 중 108례",
+          "trial_id": "NCT00364013",
+          "note": "RAS 선별은 항체 적응 결정에 필요하다.",
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "name": "EGFRvIII 보유 비율(교모세포종)",
+          "value": "약 25",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "estimate",
+          "source_ids": [
+            "S40"
+          ],
+          "unit": "퍼센트",
+          "population": "교모세포종",
+          "note": "Reactome 기술 인용이며 원문 PMID는 확인하지 못했다.",
+          "variant_ids": [
+            "V6"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "osimertinib (TAGRISSO)",
+          "criterion": "EGFR 엑손 19 결손 또는 엑손 21 L858R(1차, 보조, 3기), T790M(TKI 진행 후)",
+          "assay": "FDA 승인 검사(검사명은 본 조회에서 미확인)",
+          "source_ids": [
+            "S31"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "program": "amivantamab (RYBREVANT)",
+          "criterion": "엑손 19 결손 또는 L858R(lazertinib 병용 1차, TKI 진행 후 화학요법 병용) 및 엑손 20 삽입",
+          "assay": "FDA 승인 검사(검사명은 본 조회에서 미확인)",
+          "source_ids": [
+            "S32"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "program": "sunvozertinib (ZEGFROVY)",
+          "criterion": "EGFR 엑손 20 삽입 변이, 플래티넘 화학요법 후 진행",
+          "assay": "FDA 승인 검사(검사명은 본 조회에서 미확인)",
+          "source_ids": [
+            "S35"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "cetuximab (ERBITUX)",
+          "criterion": "K-Ras 야생형, EGFR 발현 대장암(RAS 변이 또는 RAS 검사 결과 미상은 비적응). 두경부암은 변이 선별 없음",
+          "assay": "FDA 승인 검사(RAS 검사)",
+          "source_ids": [
+            "S33"
+          ],
+          "note": "RAS 판정이 KRAS 엑손 2만인지 확장 RAS인지는 라벨 본문에서 확인하지 못했다. PRIME은 확장 RAS 분석에서 이익 소실을 보였다.",
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "program": "BL-B01D1 (izalontamab brengitecan)",
+          "criterion": "EGFR TKI 실패 NSCLC(NCT06382116), EGFR 변이 1차 osimertinib 병용(NCT06838273), EGFR 야생형 NSCLC(NCT06382129)",
+          "assay": "미확인",
+          "source_ids": [
+            "S59",
+            "S60",
+            "S62"
+          ],
+          "note": "프로그램마다 변이 상태 기준이 다르므로 반응률을 같은 모집단으로 비교할 수 없다.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "EGFR 변이 NSCLC 약물은 FDA 승인 검사로 변이를 확인하도록 라벨에 요구하고, cetuximab은 FDA 승인 RAS 검사를 요구한다. 구체적인 검사명과 제조사는 본 조회에서 읽지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S33"
+          ],
+          "note": "검사명은 미확인. 라벨의 clinical pharmacology 항목 또는 FDA 동반진단 목록에서 확인할 것."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S21",
+            "S22"
+          ],
+          "population": "EGFR 감작 변이 NSCLC, 엑손 20 삽입, RAS 야생형 대장암 등 변이별",
+          "note": "지역별 발생률과 변이 비율이 확보되지 않아 산출하지 않았다. 추정하지 않는다. 확보되면 산출식(발생 환자 수 x 병기 비율 x 변이 비율)을 함께 적는다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov에서 intervention 기준으로 firmonertinib, furmonertinib, alflutinib, zipalertinib, sunvozertinib, izalontamab brengitecan, BL-B01D1, petosemtamab, ficerafusp alfa, BDTX-1535, silevertinib, BLU-945를 검색했고, 승인 약물은 Drugs@FDA와 라벨로 확인했다. Open Targets 26.12의 EGFR 약물 목록은 99건이지만 응답이 10건만 반환되어 대조는 일부에 그쳤다. 집계는 약물 단위이며 연구자 주도 임상은 제외했다. afatinib, dacomitinib, gefitinib, erlotinib 등 1세대와 2세대 TKI, aumolertinib, befotertinib, nimotuzumab 등 중국 중심 약물, 방사성 의약품과 CAR-T 접근은 본 조회에서 개별 확인하지 않아 표에 넣지 않았다.",
+      "programs": [
+        {
+          "drug": "osimertinib (TAGRISSO)",
+          "company": "AstraZeneca",
+          "modality": "소분자 3세대 EGFR TKI",
+          "highest_phase": "승인",
+          "line": "1차, 보조, 3기, T790M 2차",
+          "indication": "EGFR 감작 변이와 T790M NSCLC",
+          "key_trials": [
+            "NCT02296125",
+            "NCT04035486",
+            "NCT02511106",
+            "NCT03521154",
+            "NCT02151981"
+          ],
+          "status": "FDA 최초 승인 2015-11-13. 라벨 효력 2026-09-14",
+          "source_ids": [
+            "S31",
+            "S38",
+            "S47",
+            "S48",
+            "S51",
+            "S52"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "amivantamab (RYBREVANT)",
+          "company": "Janssen Biotech (Johnson & Johnson)",
+          "modality": "EGFR x MET 이중항체",
+          "highest_phase": "승인",
+          "line": "1차(lazertinib 병용), TKI 진행 후, 엑손 20 삽입 1차",
+          "indication": "EGFR 감작 변이와 엑손 20 삽입 NSCLC",
+          "key_trials": [
+            "NCT04487080",
+            "NCT04538664",
+            "NCT04988295"
+          ],
+          "status": "FDA 최초 승인 2021-05-21. 라벨 효력 2025-11-11",
+          "source_ids": [
+            "S32",
+            "S38",
+            "S49",
+            "S50",
+            "S70"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "drug": "lazertinib (LAZCLUZE)",
+          "company": "Janssen Biotech (Johnson & Johnson)",
+          "modality": "소분자 3세대 EGFR TKI",
+          "highest_phase": "승인",
+          "line": "1차(amivantamab 병용)",
+          "indication": "EGFR 엑손 19 결손과 L858R NSCLC",
+          "key_trials": [
+            "NCT04487080"
+          ],
+          "status": "FDA 최초 승인 2024-08-19. 라벨 효력 2026-11-18",
+          "source_ids": [
+            "S36",
+            "S38",
+            "S49"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "sunvozertinib (ZEGFROVY)",
+          "company": "Dizal",
+          "modality": "소분자 EGFR 엑손 20 삽입 선택 TKI",
+          "highest_phase": "승인",
+          "line": "플래티넘 이후(신속승인), 1차 3상 진행",
+          "indication": "EGFR 엑손 20 삽입 NSCLC",
+          "key_trials": [
+            "NCT05668988"
+          ],
+          "status": "FDA 최초 승인 2025-07-02(신속승인). WU-KONG28 1차 평가 완료 2026-01-16(실제)",
+          "source_ids": [
+            "S35",
+            "S38",
+            "S58"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "cetuximab (ERBITUX)",
+          "company": "ImClone (Eli Lilly 계열 여부 미확인)",
+          "modality": "키메라 IgG1 단클론항체",
+          "highest_phase": "승인",
+          "line": "1차와 후속",
+          "indication": "RAS 야생형 대장암, 두경부 편평세포암, BRAF V600E 대장암(encorafenib 병용)",
+          "key_trials": [
+            "NCT00154102"
+          ],
+          "status": "FDA 최초 승인 2004-02-12. 라벨 효력 2026-04-16",
+          "source_ids": [
+            "S33",
+            "S38",
+            "S53"
+          ],
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "drug": "panitumumab (VECTIBIX)",
+          "company": "Amgen",
+          "modality": "완전 사람 단클론항체",
+          "highest_phase": "승인",
+          "line": "대장암(RAS 야생형)",
+          "indication": "대장암",
+          "key_trials": [
+            "NCT00364013"
+          ],
+          "status": "FDA 최초 승인 2006-09-27. 라벨 효력 2026-06-23",
+          "source_ids": [
+            "S34",
+            "S38",
+            "S71"
+          ],
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "drug": "necitumumab (PORTRAZZA)",
+          "company": "Eli Lilly",
+          "modality": "사람 IgG1 단클론항체",
+          "highest_phase": "승인",
+          "line": "편평 NSCLC 1차",
+          "indication": "편평 NSCLC",
+          "key_trials": [
+            "NCT00981058"
+          ],
+          "status": "Open Targets 최고 단계 승인. FDA 라벨 조회에서 항목을 찾지 못해 승인 일자 미확인",
+          "source_ids": [
+            "S29",
+            "S54"
+          ],
+          "note": "상용명은 미확인이며 Open Targets 약물명 기준이다.",
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "drug": "firmonertinib (furmonertinib)",
+          "company": "Allist Pharmaceuticals, ArriVent BioPharma(중국 외)",
+          "modality": "소분자 EGFR TKI",
+          "highest_phase": "3상",
+          "line": "엑손 20 삽입 1차, PACC 1차, 보조",
+          "indication": "EGFR 엑손 20 삽입, PACC 변이 NSCLC",
+          "key_trials": [
+            "NCT05607550",
+            "NCT06956001",
+            "NCT04853342"
+          ],
+          "status": "FURVENT 1차 평가 완료 2026-10-06(실제), 결과 공개 미확인",
+          "source_ids": [
+            "S56",
+            "S68",
+            "S67"
+          ],
+          "variant_ids": [
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "drug": "zipalertinib",
+          "company": "Taiho Oncology",
+          "modality": "소분자 EGFR 엑손 20 삽입 TKI",
+          "highest_phase": "3상",
+          "line": "1차(화학요법 병용)",
+          "indication": "EGFR 엑손 20 삽입 NSCLC",
+          "key_trials": [
+            "NCT05973773"
+          ],
+          "status": "REZILIENT3 ACTIVE_NOT_RECRUITING, 1차 평가 완료 예정 2027-05-27",
+          "source_ids": [
+            "S57"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "izalontamab brengitecan (BL-B01D1, BMS-986507)",
+          "company": "Sichuan Baili Pharmaceutical (SystImmune), Bristol Myers Squibb",
+          "modality": "EGFR x HER3 이중특이 ADC",
+          "highest_phase": "3상",
+          "line": "TKI 실패 후, 1차 osimertinib 병용, EGFR 야생형 후속",
+          "indication": "EGFR 변이 및 야생형 NSCLC, 기타 고형암",
+          "key_trials": [
+            "NCT06382116",
+            "NCT06838273",
+            "NCT07680790",
+            "NCT06382129"
+          ],
+          "status": "다수 3상 진행. EGFR TKI 실패 3상 1차 평가 완료 예정 2026-08(등록상)",
+          "source_ids": [
+            "S59",
+            "S60",
+            "S61",
+            "S62",
+            "S72"
+          ],
+          "note": "EGFR와 HER3를 함께 겨냥하는 약물이어서 순수 EGFR 표적 프로그램이 아니다. 집계에서 EGFR 프로그램으로 센다."
+        },
+        {
+          "drug": "petosemtamab",
+          "company": "Genmab (Merus 인수)",
+          "modality": "EGFR x LGR5 이중특이 항체",
+          "highest_phase": "3상",
+          "line": "두경부 1차(pembrolizumab 병용)와 전치료",
+          "indication": "두경부 편평세포암",
+          "key_trials": [
+            "NCT06496178",
+            "NCT06525220"
+          ],
+          "status": "3상 2건 ACTIVE_NOT_RECRUITING, 1차 평가 완료 예정 2028",
+          "source_ids": [
+            "S63",
+            "S64",
+            "S73"
+          ],
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "drug": "silevertinib (BDTX-1535)",
+          "company": "Black Diamond Therapeutics",
+          "modality": "소분자 뇌투과 4세대 EGFR TKI",
+          "highest_phase": "2상",
+          "line": "교모세포종, NSCLC",
+          "indication": "교모세포종, EGFR 변이 NSCLC",
+          "key_trials": [
+            "NCT05256290"
+          ],
+          "status": "1/2상 모집 중",
+          "source_ids": [
+            "S65"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "osimertinib",
+        "trial_id": "NCT02296125",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "18.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.46(95% CI 0.37-0.57)",
+            "arm": "osimertinib",
+            "population": "EGFR 엑손 19 결손 또는 L858R, 미치료 진행성 NSCLC",
+            "trial_id": "NCT02296125"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "38.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "개월",
+            "ci": "95% CI 34.5-41.8",
+            "arm": "osimertinib",
+            "population": "FLAURA 최종 분석",
+            "trial_id": "NCT02296125",
+            "note": "위험비 0.80(95.05% CI 0.64-1.00, P=0.046)"
+          },
+          {
+            "name": "객관 반응률",
+            "value": "80",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "unit": "퍼센트",
+            "arm": "osimertinib",
+            "population": "FLAURA",
+            "trial_id": "NCT02296125"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응은 osimertinib 42퍼센트, 대조 TKI 47퍼센트였다(최종 분석, 노출 기간은 osimertinib이 더 길었다).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "osimertinib + pemetrexed + 플래티넘",
+        "trial_id": "NCT04035486",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비(대 osimertinib 단독)",
+            "value": "0.62",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "ci": "95% CI 0.49-0.79",
+            "arm": "osimertinib + 화학요법",
+            "population": "EGFR 엑손 19 결손 또는 L858R, 미치료",
+            "trial_id": "NCT04035486"
+          },
+          {
+            "name": "객관 반응률",
+            "value": "83",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "unit": "퍼센트",
+            "arm": "osimertinib + 화학요법",
+            "population": "FLAURA2",
+            "trial_id": "NCT04035486",
+            "note": "단독군 76퍼센트"
+          },
+          {
+            "name": "24개월 무진행 생존 비율",
+            "value": "57",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 50-63",
+            "arm": "osimertinib + 화학요법",
+            "population": "FLAURA2",
+            "trial_id": "NCT04035486",
+            "note": "단독군 41퍼센트(95% CI 35-47)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응은 병용군이 더 많았고 화학요법 관련으로 보고되었다. osimertinib 병용군 ILD는 3.3퍼센트(0.4퍼센트 치명)다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S31"
+            ],
+            "note": "병용군 3등급 이상 비율 수치는 초록에서 확인하지 못했다."
+          }
+        ]
+      },
+      {
+        "drug": "amivantamab + lazertinib",
+        "trial_id": "NCT04487080",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "23.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.70(95% CI 0.58-0.85)",
+            "arm": "amivantamab + lazertinib",
+            "population": "EGFR 엑손 19 결손 또는 L858R, 미치료. 대조 osimertinib 16.6개월",
+            "trial_id": "NCT04487080"
+          },
+          {
+            "name": "객관 반응률",
+            "value": "86",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 83-89",
+            "arm": "amivantamab + lazertinib",
+            "population": "MARIPOSA",
+            "trial_id": "NCT04487080",
+            "note": "osimertinib군 85퍼센트"
+          },
+          {
+            "name": "전체생존 위험비(중간 분석)",
+            "value": "0.80",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "ci": "95% CI 0.61-1.05",
+            "arm": "amivantamab + lazertinib",
+            "population": "MARIPOSA",
+            "trial_id": "NCT04487080",
+            "note": "사전 설정된 중간 분석이며 유의하지 않았다."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "치료 관련 이상반응으로 모든 약물을 중단한 비율이 amivantamab + lazertinib 10퍼센트, osimertinib 3퍼센트였다. 라벨상 발진 86퍼센트(3등급 26퍼센트), 주입 관련 반응 63퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S32"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "amivantamab + 화학요법",
+        "trial_id": "NCT04538664",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "11.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.40(95% CI 0.30-0.53)",
+            "arm": "amivantamab + carboplatin + pemetrexed",
+            "population": "EGFR 엑손 20 삽입, 미치료. 대조 화학요법 6.7개월",
+            "trial_id": "NCT04538664"
+          },
+          {
+            "name": "객관 반응률(데이터 컷오프)",
+            "value": "73",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "arm": "amivantamab + 화학요법",
+            "population": "PAPILLON",
+            "trial_id": "NCT04538664",
+            "note": "화학요법군 47퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "혈액학적 이상과 EGFR 관련 독성이 주였고 amivantamab 중단은 이상반응으로 7퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "osimertinib 보조요법",
+        "trial_id": "NCT02511106",
+        "metrics": [
+          {
+            "name": "5년 전체생존율(2기에서 3A기)",
+            "value": "85",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "unit": "퍼센트",
+            "arm": "osimertinib",
+            "population": "완전 절제된 EGFR 변이 NSCLC. 위약군 73퍼센트, 위험비 0.49(95.03% CI 0.33-0.73)",
+            "trial_id": "NCT02511106"
+          },
+          {
+            "name": "24개월 무질병 생존율(2기에서 3A기)",
+            "value": "90",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 84-93",
+            "arm": "osimertinib",
+            "population": "ADAURA 1차 평가변수",
+            "trial_id": "NCT02511106",
+            "note": "위약군 44퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ADAURA 최종 전체생존 분석에서 안전성은 1차 분석과 일관되었다. 새로운 안전성 신호는 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "osimertinib, 동시항암방사선 후",
+        "trial_id": "NCT03521154",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "39.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.16(95% CI 0.10-0.24)",
+            "arm": "osimertinib",
+            "population": "3기 절제불가 EGFR 변이 NSCLC. 위약 5.6개월",
+            "trial_id": "NCT03521154"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응은 osimertinib 35퍼센트, 위약 12퍼센트였고 방사선 폐렴이 각각 48퍼센트와 38퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "cetuximab + FOLFIRI",
+        "trial_id": "NCT00154102",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.85",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI 0.72-0.99, P=0.048",
+            "arm": "cetuximab + FOLFIRI",
+            "population": "EGFR 양성 전이성 대장암 1차",
+            "trial_id": "NCT00154102"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.93",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI 0.81-1.07, P=0.31",
+            "arm": "cetuximab + FOLFIRI",
+            "population": "CRYSTAL",
+            "trial_id": "NCT00154102"
+          },
+          {
+            "name": "무진행생존 위험비, KRAS 야생형",
+            "value": "0.68",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "ci": "95% CI 0.50-0.94",
+            "arm": "cetuximab + FOLFIRI",
+            "population": "KRAS 야생형 부분군",
+            "trial_id": "NCT00154102"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급과 4등급 피부 반응 19.7퍼센트 대 0.2퍼센트, 주입 관련 반응 2.5퍼센트 대 0퍼센트, 설사 15.7퍼센트 대 10.5퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "necitumumab + gemcitabine + cisplatin",
+        "trial_id": "NCT00981058",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "11.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ],
+            "unit": "개월",
+            "ci": "위험비 0.84(95% CI 0.74-0.96)",
+            "arm": "necitumumab + gemcitabine + cisplatin",
+            "population": "stage IV 편평 NSCLC 1차. 대조 9.9개월",
+            "trial_id": "NCT00981058"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 72퍼센트 대 62퍼센트, 3등급과 4등급 저마그네슘혈증 9퍼센트 대 1퍼센트, 3등급 발진 4퍼센트 대 1퍼센트 미만이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "gefitinib 또는 erlotinib(FLAURA 대조군)",
+        "trial_id": "NCT02296125",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "10.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "unit": "개월",
+            "arm": "gefitinib 또는 erlotinib",
+            "population": "EGFR 엑손 19 결손 또는 L858R 1차",
+            "trial_id": "NCT02296125"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "31.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "개월",
+            "ci": "95% CI 26.6-36.0",
+            "arm": "gefitinib 또는 erlotinib",
+            "population": "FLAURA 최종 분석",
+            "trial_id": "NCT02296125"
+          }
+        ]
+      },
+      {
+        "regimen": "platinum + pemetrexed(엑손 20 삽입 PAPILLON 대조군)",
+        "trial_id": "NCT04538664",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "6.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "개월",
+            "arm": "carboplatin + pemetrexed",
+            "population": "EGFR 엑손 20 삽입 1차",
+            "trial_id": "NCT04538664"
+          }
+        ]
+      },
+      {
+        "regimen": "platinum + pemetrexed(AURA3 대조군, T790M)",
+        "trial_id": "NCT02151981",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "4.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "unit": "개월",
+            "arm": "platinum + pemetrexed",
+            "population": "T790M 양성, 1차 EGFR TKI 진행 후",
+            "trial_id": "NCT02151981"
+          }
+        ]
+      },
+      {
+        "regimen": "FOLFOX4 단독(PRIME, RAS 야생형)",
+        "trial_id": "NCT00364013",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "20.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "unit": "개월",
+            "arm": "FOLFOX4",
+            "population": "RAS 야생형 전이성 대장암 1차",
+            "trial_id": "NCT00364013",
+            "note": "병용군 26.0개월, 위험비 0.78. 후향 분석(prospective-retrospective)이다."
+          }
+        ]
+      },
+      {
+        "regimen": "gemcitabine + cisplatin(SQUIRE 대조군)",
+        "trial_id": "NCT00981058",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "9.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ],
+            "unit": "개월",
+            "arm": "gemcitabine + cisplatin",
+            "population": "stage IV 편평 NSCLC 1차",
+            "trial_id": "NCT00981058"
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "mobocertinib (EXCLAIM-2, NCT04129502)",
+        "stage_stopped": "3상, 중간 분석에서 무용성 경계 도달",
+        "reason": {
+          "text": "엑손 20 삽입 1차 치료에서 무진행생존 중앙값이 양 군 9.6개월(위험비 1.04, 95% CI 0.77-1.39)로 화학요법 대비 우월성을 보이지 못했다. 반응률은 32퍼센트 대 30퍼센트였고 3등급 이상 설사가 20퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S55"
+          ],
+          "note": "시장 철수 여부는 본 조회에서 확인하지 못했다."
+        }
+      },
+      {
+        "program": "BLU-945 (SYMPHONY, NCT04862780)",
+        "stage_stopped": "1/2상 종료",
+        "reason": {
+          "text": "후원사 결정으로 종료되었고 안전성 우려와 무관하다고 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S66"
+          ],
+          "note": "종료 이유의 사업적 배경은 확인하지 못했다."
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "감작 변이 1차 치료는 osimertinib 단독, osimertinib + 화학요법, amivantamab + lazertinib이 모두 승인 또는 3상 충족 상태라 진입 여지가 없다. 대형 제약사가 선점했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "text": "엑손 20 삽입 1차 치료는 amivantamab + 화학요법이 기준이며 신규 TKI 3상 3건(firmonertinib, zipalertinib, sunvozertinib)이 같은 자리를 노린다. 후발 진입은 3상 결과 공개 전후에 판단해야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S56"
+        ]
+      },
+      {
+        "text": "비어 있어 보이는 곳은 osimertinib 이후 C797S 대응 4세대 TKI(BLU-945 종료), 교모세포종, 비정형 변이, EGFR x HER3 ADC와 겹치지 않는 모달리티다. 다만 검색 한계로 누락 가능성이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S66",
+          "S65"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "FURVENT(firmonertinib) 엑손 20 삽입 1차 치료 3상 결과 공개",
+        "why_it_matters": "신규 TKI가 amivantamab + 화학요법 기준 시장에 진입할 수 있는지가 결정된다. mobocertinib 실패 이후 엑손 20 삽입 TKI의 1차 치료 3상 가치를 재평가하는 계기다",
+        "expected_date": "1차 평가 완료 2026-10-06(실제). 결과 공개 시점 미확인",
+        "source_ids": [
+          "S56",
+          "S12"
+        ]
+      },
+      {
+        "event": "BL-B01D1 EGFR TKI 실패 NSCLC 3상 결과 공개",
+        "why_it_matters": "EGFR x HER3 ADC가 osimertinib 이후 화학요법을 대체하면 후속 단계의 기준이 바뀐다",
+        "expected_date": "1차 평가 완료 예정 2026-08(등록상). 공개 시점 미확인",
+        "source_ids": [
+          "S59"
+        ]
+      },
+      {
+        "event": "REZILIENT3(zipalertinib + 화학요법) 1차 평가 완료",
+        "why_it_matters": "엑손 20 삽입 1차 치료의 경쟁 구도가 정해진다",
+        "expected_date": "2027-05-27(등록상 예정)",
+        "source_ids": [
+          "S57"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Sichuan Baili Pharmaceutical (SystImmune 계열)",
+        "country": "중국",
+        "stage": "EGFR x HER3 ADC 다수 3상, Bristol Myers Squibb와 공동 개발",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S72"
+          ],
+          "note": "BMS 선급금 8억 달러는 deals 항목 참조."
+        },
+        "source_ids": [
+          "S72",
+          "S59"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Allist Pharmaceuticals",
+        "country": "중국",
+        "stage": "firmonertinib 중국 개발, 중국 외 권리는 ArriVent에 라이선스",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S75"
+          ],
+          "note": "라이선스 선급금과 마일스톤은 비공개였다."
+        },
+        "source_ids": [
+          "S75",
+          "S56"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Dizal",
+        "country": "중국",
+        "stage": "sunvozertinib FDA 신속승인 보유",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S35"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2023-12-10",
+        "licensor": "SystImmune (Sichuan Baili 계열)",
+        "licensee": "Bristol Myers Squibb",
+        "asset": "BL-B01D1(EGFR x HER3 이중특이 ADC)",
+        "upfront": "8억 달러",
+        "milestones": "단기 조건부 지급 최대 5억 달러, 이후 개발, 허가, 매출 마일스톤 최대 71억 달러, 총 최대 84억 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S72"
+        ],
+        "note": "미국은 공동 개발과 공동 상업화, 중국은 SystImmune가 유지, 그 외는 BMS. 공개 보도자료 기준이며 kind는 company에 해당한다."
+      },
+      {
+        "date": "2025-09-29",
+        "licensor": "Merus 주주(인수 대상)",
+        "licensee": "Genmab",
+        "asset": "petosemtamab(EGFR x LGR5 이중특이 항체)",
+        "upfront": "주당 97달러 현금, 거래 가치 약 80억 달러",
+        "milestones": "해당 없음(인수)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S73"
+        ],
+        "note": "공개매수 완료 공지 2025-12-11(BusinessWire 제목 기준). 후속 공개매수 기간 개시. 인수이므로 라이선스가 아니다."
+      },
+      {
+        "date": "2022-05-12",
+        "licensor": "Cullinan Oncology",
+        "licensee": "Taiho Pharmaceutical",
+        "asset": "CLN-081(TAS6417, 현 zipalertinib, EGFR 엑손 20 삽입 TKI)",
+        "upfront": "2억 7,500만 달러",
+        "milestones": "개발 마일스톤 최대 1억 3,000만 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S74"
+        ],
+        "note": "Taiho가 2019년 Cullinan에 라이선스했던 권리를 중국과 미국 외 지역에서 되사고 미국은 공동 개발과 이익 공유. BioPharma Dive 보도 기준이며 독립 확인은 하지 않았다."
+      },
+      {
+        "date": "2021-06-30",
+        "licensor": "Allist Pharmaceuticals",
+        "licensee": "ArriVent BioPharma",
+        "asset": "furmonertinib(중국 외 권리)",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S75"
+        ],
+        "note": "라이선스 조건은 비공개. 같은 발표의 Series A 최대 1억 5,000만 달러(선급 9,000만 달러)는 라이선스 대가가 아니다."
+      }
+    ],
+    "patents": [
+      {
+        "number_or_family": "미확인",
+        "holder": "AstraZeneca(osimertinib) 외",
+        "subject": "EGFR 변이 선택 TKI와 항체 조성물, 용도",
+        "expiry": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S31"
+        ],
+        "note": "특허 조사를 수행하지 않았다. Orange Book과 Purple Book, 특허 데이터베이스는 이 환경에서 접근하지 못했다. 보강 필요."
+      }
+    ],
+    "thesis_breakers": [
+      {
+        "text": "osimertinib 1차 병용(FLAURA2, MARIPOSA)이 전체생존에서 단독 대비 명확한 이익을 입증하면 후속 TKI의 1차 진입 논거가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "text": "EGFR x HER3 ADC가 EGFR TKI 실패 후와 1차 병용 모두에서 성공하면 4세대 TKI와 항체 접근의 가치가 크게 떨어진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59",
+          "S61"
+        ]
+      },
+      {
+        "text": "엑손 20 삽입 TKI 3상에서 FURVENT 등이 mobocertinib처럼 실패하면 이 영역 TKI 투자 논거가 무너진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12",
+          "S56"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "furmonertinib 보조요법 3상(NCT04853342) 1차 평가 완료",
+        "expected_date": "2026-12(등록상 예정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S67"
+        ]
+      },
+      {
+        "event": "BL-B01D1 대 docetaxel EGFR 야생형 NSCLC 3상(NCT06382129) 1차 평가 완료",
+        "expected_date": "2026-12(등록상 예정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      {
+        "event": "REZILIENT3(NCT05973773) 1차 평가 완료",
+        "expected_date": "2027-05-27(등록상 예정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S57"
+        ]
+      },
+      {
+        "event": "firmonertinib PACC 변이 1차 치료 3상(NCT06956001) 1차 평가 완료",
+        "expected_date": "2027-12(등록상 예정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S68"
+        ]
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Orange Book, Purple Book, Google Patents 접근 불가(프록시 403)."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 변이를 무엇으로 정의했고(감작, 엑손 20 삽입, 비정형, C797S), 변이별 근거 수준과 환자 수를 분리해 제시했는가. 변이 단위 등급이 다른데 유전자 단위로 묶어 가치를 평가하지 않았는가.",
+      "osimertinib 또는 amivantamab + lazertinib 대비 어떤 환자군에서 우월한가. 1차 치료는 선점되어 있는데 후속 차수나 내성 변이 환자군으로 한정되는가.",
+      "야생형 EGFR 억제에 따른 발진, 설사, ILD를 모달리티별로 어떻게 관리하는가. 용량 제한 독성과 치료 중단율 자료는 무엇인가.",
+      "내성 기전(C797S, MET 증폭, 조직학 전환) 대응 계획과 병용 설계는 무엇인가. 뇌전이에서의 활성은 입증되었는가.",
+      "동반진단은 어떤 검사로 하며 변이 판정 기준이 경쟁 약물의 라벨 기준과 같은가. 순환종양 DNA 기반 판정을 허용하는가.",
+      "EGFR x HER3 ADC 3상(BL-B01D1)과 신규 TKI 3상(FURVENT, REZILIENT3, WU-KONG28) 결과 이후 가치가 어떻게 변하는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "표적의 임상적 타당성이 충분히 입증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "감작 변이에서는 무작위 3상이 다수이며 FLAURA는 무진행생존 위험비 0.46, 전체생존 위험비 0.80, ADAURA는 5년 전체생존 위험비 0.49로 충족했고 FDA 승인으로 확인되었다. 다만 야생형 과발현(CRYSTAL 전체생존 위험비 0.93)과 EGFRvIII는 같은 수준이 아니므로 변이별로 구분해 답해야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S7",
+            "S9",
+            "S31"
+          ]
+        }
+      },
+      {
+        "question": "경쟁이 포화되어 있는데 신규 자산의 차별점은 무엇인가.",
+        "answer_logic": {
+          "text": "1차 치료는 선점되었으므로 osimertinib 이후 내성, 엑손 20 삽입, 비정형 변이, 중추신경계 병변, 교모세포종 등 근거가 적은 환자군과 모달리티 차별성을 중심으로 답해야 한다. 3상 결과 공개 시점(FURVENT, REZILIENT3, BL-B01D1)을 기준으로 가정이 깨지는 조건을 함께 제시해야 한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S56",
+            "S57",
+            "S59"
+          ]
+        }
+      },
+      {
+        "question": "안전성 리스크는 허용 범위인가.",
+        "answer_logic": {
+          "text": "EGFR는 피부와 위장관 상피 발현 때문에 발진과 설사가 모든 모달리티에서 나타나고, osimertinib 단독 ILD는 4퍼센트(치명 0.4퍼센트), amivantamab + lazertinib은 발진 86퍼센트와 중단율 10퍼센트다. 전처치와 용량조절로 관리되지만 신규 자산은 이 기준 이상으로 개선되어야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S4"
+          ]
+        }
+      },
+      {
+        "question": "변이 비율과 시장 규모의 근거는 무엇인가.",
+        "answer_logic": {
+          "text": "감작 EGFR 변이는 미국 전이성 폐선암 733례 중 17퍼센트(LCMC), 아시아 미치료 진행성 폐선암 평가 가능 1450례 중 51.4퍼센트(PIONEER)로 지역 차이가 크다. 엑손 20 삽입과 연간 환자 수는 미확인이므로 추정하지 않고 확인 후 제시해야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S22"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome Signaling by EGFR (R-HSA-177929)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "변이 EGFR와 EGFRvIII 하류 경로, 과발현 억제 항목을 포함한다.",
+        "source_ids": [
+          "S39",
+          "S40"
+        ]
+      },
+      {
+        "name": "SIGNOR EGFR(P00533) 연결",
+        "type": "신호 인과 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "방향과 부호가 있는 연결이 308행이다.",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12 EGFR",
+        "type": "표적 증거 통합",
+        "vendor_or_source": "Open Targets",
+        "note": "DepMap 의존성, 마우스 표현형, 안전성 항목, 질환 연관. 목록 반환이 10건으로 제한되는 한계가 있다.",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "name": "WikiPathways EGFR 경로 WP437, WP673, WP4806",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "WikiPathways",
+        "note": "TKI 내성 경로(WP4806)를 포함한다. 구조 파싱은 하지 않았다.",
+        "source_ids": [
+          "S46"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "15118073",
+        "title": "Activating mutations in the epidermal growth factor receptor underlying responsiveness of non-small-cell lung cancer to gefitinib",
+        "why": "EGFR 활성화 변이와 TKI 반응성을 처음 연결한 보고. 변이 단위 해석의 출발점"
+      },
+      {
+        "pmid": "15118125",
+        "title": "EGFR mutations in lung cancer: correlation with clinical response to gefitinib therapy",
+        "why": "같은 시기 독립 보고로 감작 변이와 반응의 상관을 재현"
+      },
+      {
+        "pmid": "29151359",
+        "title": "Osimertinib in Untreated EGFR-Mutated Advanced Non-Small-Cell Lung Cancer",
+        "why": "FLAURA. 3세대 TKI 1차 치료의 기준 임상"
+      },
+      {
+        "pmid": "37937763",
+        "title": "Osimertinib with or without Chemotherapy in EGFR-Mutated Advanced NSCLC",
+        "why": "FLAURA2. 1차 치료 병용 전략의 근거"
+      },
+      {
+        "pmid": "38924756",
+        "title": "Amivantamab plus Lazertinib in Previously Untreated EGFR-Mutated Advanced NSCLC",
+        "why": "MARIPOSA. 이중항체와 TKI 병용으로 osimertinib 대비 무진행생존 개선과 독성 비용을 함께 보여 준다"
+      },
+      {
+        "pmid": "37870976",
+        "title": "Amivantamab plus Chemotherapy in NSCLC with EGFR Exon 20 Insertions",
+        "why": "PAPILLON. 엑손 20 삽입 1차 치료의 기준 임상"
+      },
+      {
+        "pmid": "39879577",
+        "title": "First-Line Mobocertinib Versus Platinum-Based Chemotherapy in Patients With EGFR Exon 20 Insertion-Positive Metastatic Non-Small Cell Lung Cancer",
+        "why": "EXCLAIM-2. 엑손 20 삽입 TKI 1차 3상의 실패 사례"
+      },
+      {
+        "pmid": "25939061",
+        "title": "Acquired EGFR C797S mutation mediates resistance to AZD9291 in non-small cell lung cancer harboring EGFR T790M",
+        "why": "osimertinib 이후 내성 기전. 4세대 TKI 설계의 근거"
+      },
+      {
+        "pmid": "17463250",
+        "title": "MET amplification leads to gefitinib resistance in lung cancer by activating ERBB3 signaling",
+        "why": "MET 우회 경로. amivantamab 설계의 생물학적 배경"
+      },
+      {
+        "pmid": "19339720",
+        "title": "Cetuximab and chemotherapy as initial treatment for metastatic colorectal cancer",
+        "why": "CRYSTAL. 야생형 과발현 대장암에서 이익이 작고 KRAS 야생형에 한정됨을 보여 준다"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "감작 변이(엑손 19 결손, L858R)",
+      "category": "변이",
+      "description": {
+        "text": "폐선암에서 EGFR TKI 감수성을 부여하는 주요 활성화 변이다. 1차부터 보조요법까지 승인 근거가 가장 두터운 변이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S32",
+          "S36",
+          "S37",
+          "S6",
+          "S8",
+          "S14",
+          "S59",
+          "S60",
+          "S62",
+          "S21",
+          "S22"
+        ]
+      },
+      "source_ids": [
+        "S31",
+        "S32",
+        "S36",
+        "S37",
+        "S6",
+        "S8",
+        "S14",
+        "S59",
+        "S60",
+        "S62",
+        "S21",
+        "S22"
+      ],
+      "modalities": [
+        "3세대 TKI",
+        "이중항체"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "내성 변이(T790M, C797S)",
+      "category": "변이",
+      "description": {
+        "text": "1세대와 2세대 TKI 이후 T790M, 3세대 TKI 이후 C797S 등이 획득 내성으로 나타난다. T790M은 3세대 TKI 적응증이 있고 C797S는 임상 단계다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S13"
+        ]
+      },
+      "source_ids": [
+        "S31",
+        "S13"
+      ],
+      "modalities": [
+        "3세대 TKI",
+        "4세대 TKI"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "엑손 20 삽입",
+      "category": "변이",
+      "description": {
+        "text": "기존 TKI에 둔감한 변이로 별도의 선택적 약물과 이중항체 병용이 승인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S35",
+          "S5",
+          "S72"
+        ]
+      },
+      "source_ids": [
+        "S32",
+        "S35",
+        "S5",
+        "S72"
+      ],
+      "modalities": [
+        "엑손 20 선택 TKI",
+        "이중항체"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "비정형 변이(PACC 등)",
+      "category": "변이",
+      "description": {
+        "text": "감작 변이와 엑손 20 삽입에 속하지 않는 비정형 변이로 신규 TKI 임상이 진행 중이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56",
+          "S68",
+          "S57",
+          "S58"
+        ]
+      },
+      "source_ids": [
+        "S56",
+        "S68",
+        "S57",
+        "S58"
+      ]
+    },
+    {
+      "id": "V5",
+      "name": "야생형 EGFR 발현 또는 과발현",
+      "category": "증폭 또는 과발현",
+      "description": {
+        "text": "변이 없이 야생형 EGFR가 발현되는 대장암, 두경부암, 편평 폐암이다. 항체 적응증이 있으나 효과 크기가 작다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33",
+          "S9",
+          "S11",
+          "S15",
+          "S63",
+          "S64",
+          "S69",
+          "S10",
+          "S29"
+        ]
+      },
+      "source_ids": [
+        "S33",
+        "S9",
+        "S11",
+        "S15",
+        "S63",
+        "S64",
+        "S69",
+        "S10",
+        "S29"
+      ],
+      "modalities": [
+        "단클론항체"
+      ]
+    },
+    {
+      "id": "V6",
+      "name": "EGFRvIII",
+      "category": "변이",
+      "description": {
+        "text": "교모세포종에서 보고되는 세포외 도메인 결실 변이이며 치료 근거는 임상 초기 단계다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S40",
+          "S65"
+        ]
+      },
+      "source_ids": [
+        "S40",
+        "S65"
+      ]
+    }
+  ]
+}

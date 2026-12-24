@@ -1,0 +1,4088 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "CD38",
+    "hgnc_id": "HGNC:1667",
+    "approved_name": "CD38 molecule",
+    "aliases": [
+      "ADPRC1",
+      "ADPRC 1",
+      "cADPR hydrolase 1",
+      "cADPR1",
+      "T10",
+      "ADP-ribosyl cyclase 1"
+    ],
+    "isoform_focus": "해당 없음. 단백질 아형이 아니라 적응증 맥락(V1 형질세포 질환, V2 자가면역과 이식 거부, V3 발현 감소 또는 내성)과 모달리티로 해석이 갈린다",
+    "ensembl_gene_id": "ENSG00000004468",
+    "uniprot": [
+      "P28907"
+    ],
+    "locus": "4번 염색체 15,778,275-15,853,232, 정방향 가닥(Open Targets 26.12 응답 기준. 좌표계 버전과 세포밴드는 응답에 없어 미확인)",
+    "protein_family": "ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 계열. 제2형 단일 막관통 세포 표면 단백질로 효소와 수용체 기능을 함께 가진다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축, 타당성 세 기둥, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 모달리티별 by_scope의 대표 항목은 지침에 따라 낮은 쪽으로 두었으므로 노드 등급이 가장 앞선 모달리티의 상태를 반영하지 않는다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "DARZALEX": "2026-11-10",
+      "DARZALEX FASPRO": "2026-10-12",
+      "SARCLISA": "2026-07-07",
+      "SARCLISA ESCENA": "2026-07-10"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99. UniProt P28907 매핑 경로 1건(R-HSA-196807)과 반응 1건(R-HSA-8938076)",
+      "signor": "접근 불가. signor.org와 signor.uniprot.org가 프록시 403으로 차단되어 원본을 조회하지 못했다. Open Targets가 SIGNOR 출처로 반환한 상호작용 2건만 확인",
+      "wikipathways": "접근 불가. rest.wikipathways.org가 프록시 403으로 차단됨"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "fda_label",
+      "value": "DARZALEX BLA761036 effective 2026-11-10",
+      "title": "DARZALEX (daratumumab) injection for intravenous use, openFDA drug label (set id fe82b5b1-523f-4973-88b2-881840691fff)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=id:fe82b5b1-523f-4973-88b2-881840691fff"
+    },
+    {
+      "id": "S2",
+      "type": "fda_label",
+      "value": "DARZALEX FASPRO BLA761145 effective 2026-10-12",
+      "title": "DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), openFDA drug label (set id 7f8d76d6-da40-408e-8dcc-e16df836db77)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=id:7f8d76d6-da40-408e-8dcc-e16df836db77"
+    },
+    {
+      "id": "S3",
+      "type": "fda_label",
+      "value": "SARCLISA BLA761113 effective 2026-07-07",
+      "title": "SARCLISA (isatuximab-irfc) injection for intravenous use, openFDA drug label (set id 7bfd2975-f348-4a3b-890e-63006967b82a)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=id:7bfd2975-f348-4a3b-890e-63006967b82a"
+    },
+    {
+      "id": "S4",
+      "type": "fda_label",
+      "value": "SARCLISA ESCENA BLA761445 effective 2026-07-10",
+      "title": "SARCLISA ESCENA (isatuximab-irfc) subcutaneous, openFDA drug label (set id 564889eb-80a7-336a-e063-6294a90a30c8)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=id:564889eb-80a7-336a-e063-6294a90a30c8"
+    },
+    {
+      "id": "S5",
+      "type": "fda_approval",
+      "value": "BLA761036",
+      "title": "Drugs@FDA openFDA record, DARZALEX BLA761036, original approval 2015-11-16",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761036"
+    },
+    {
+      "id": "S6",
+      "type": "fda_approval",
+      "value": "BLA761145",
+      "title": "Drugs@FDA openFDA record, DARZALEX FASPRO BLA761145, original approval 2020-05-01",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761145"
+    },
+    {
+      "id": "S7",
+      "type": "fda_approval",
+      "value": "BLA761113",
+      "title": "Drugs@FDA openFDA record, SARCLISA BLA761113, original approval 2020-03-02",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761113"
+    },
+    {
+      "id": "S8",
+      "type": "fda_approval",
+      "value": "BLA761445",
+      "title": "Drugs@FDA openFDA record, SARCLISA ESCENA BLA761445, original approval 2026-07-09",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761445"
+    },
+    {
+      "id": "S9",
+      "type": "open_targets",
+      "value": "ENSG00000004468 release 26.12",
+      "title": "Open Targets Platform 26.12, CD38 target page (tractability, associations, mouse phenotypes, clinical candidates, interactions)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000004468"
+    },
+    {
+      "id": "S10",
+      "type": "reactome",
+      "value": "R-HSA-8938076",
+      "title": "Reactome, CD38 hydrolyses NAD+ to NAM and ADP-ribose",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-8938076"
+    },
+    {
+      "id": "S11",
+      "type": "reactome",
+      "value": "R-HSA-196807",
+      "title": "Reactome, Nicotinate metabolism",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-196807"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "27705267",
+      "title": "Daratumumab, Lenalidomide, and Dexamethasone for Multiple Myeloma (POLLUX), N Engl J Med 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27705267/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "27557302",
+      "title": "Daratumumab, Bortezomib, and Dexamethasone for Multiple Myeloma (CASTOR), N Engl J Med 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27557302/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "31141632",
+      "title": "Daratumumab plus Lenalidomide and Dexamethasone for Untreated Myeloma (MAIA), N Engl J Med 2019",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31141632/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "29231133",
+      "title": "Daratumumab plus Bortezomib, Melphalan, and Prednisone for Untreated Myeloma (ALCYONE), N Engl J Med 2018",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29231133/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "38084760",
+      "title": "Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone for Multiple Myeloma (PERSEUS), N Engl J Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38084760/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "32213342",
+      "title": "Subcutaneous versus intravenous daratumumab in relapsed or refractory multiple myeloma (COLUMBA), Lancet Haematol 2020",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32213342/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "34192431",
+      "title": "Daratumumab-Based Treatment for Immunoglobulin Light-Chain Amyloidosis (ANDROMEDA), N Engl J Med 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34192431/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "39652675",
+      "title": "Daratumumab or Active Monitoring for High-Risk Smoldering Multiple Myeloma (AQUILA), N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39652675/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "31735560",
+      "title": "Isatuximab plus pomalidomide and low-dose dexamethasone versus pomalidomide and low-dose dexamethasone (ICARIA-MM), Lancet 2019",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31735560/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "34097854",
+      "title": "Isatuximab, carfilzomib, and dexamethasone in relapsed multiple myeloma (IKEMA), Lancet 2021",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34097854/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "38832972",
+      "title": "Isatuximab, Bortezomib, Lenalidomide, and Dexamethasone for Multiple Myeloma (IMROZ), N Engl J Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38832972/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "40459178",
+      "title": "Isatuximab Subcutaneous by On-Body Injector Versus Isatuximab Intravenous Plus Pomalidomide and Dexamethasone (IRAKLIA), J Clin Oncol 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40459178/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "38804514",
+      "title": "A Randomized Phase 2 Trial of Felzartamab in Antibody-Mediated Rejection, N Engl J Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38804514/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "39291206",
+      "title": "Phase 1b/2a Study of Felzartamab in Anti-PLA2R Autoantibody-Positive Primary Membranous Nephropathy (M-PLACE), Kidney Int Rep 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39291206/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "26308596",
+      "title": "Targeting CD38 with Daratumumab Monotherapy in Multiple Myeloma, N Engl J Med 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26308596/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "21187443",
+      "title": "Daratumumab, a novel therapeutic human CD38 monoclonal antibody, induces killing of multiple myeloma and other hematological tumors, J Immunol 2011",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21187443/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "25760767",
+      "title": "Antibody-mediated phagocytosis contributes to the anti-tumor activity of daratumumab in lymphoma and multiple myeloma, MAbs 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25760767/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "27222480",
+      "title": "Daratumumab depletes CD38+ immune regulatory cells, promotes T-cell expansion, and skews T-cell repertoire in multiple myeloma, Blood 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27222480/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "29296857",
+      "title": "Effects of daratumumab on natural killer cells and impact on clinical outcomes in relapsed or refractory multiple myeloma, Blood Adv 2017",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29296857/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "18626062",
+      "title": "Evolution and function of the ADP ribosyl cyclase/CD38 gene family in physiology and pathology, Physiol Rev 2008",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18626062/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "27304511",
+      "title": "CD38 Dictates Age-Related NAD Decline and Mitochondrial Dysfunction through an SIRT3-Dependent Mechanism, Cell Metab 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27304511/"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "25764134",
+      "title": "Resolving the daratumumab interference with blood compatibility testing, Transfusion 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25764134/"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "27600566",
+      "title": "International validation of a dithiothreitol (DTT)-based method to resolve the daratumumab interference with blood compatibility testing, Transfusion 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27600566/"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "27307294",
+      "title": "CD38 expression and complement inhibitors affect response and resistance to daratumumab therapy in myeloma, Blood 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27307294/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "37153876",
+      "title": "NK Cell Phenotype Is Associated With Response and Resistance to Daratumumab in Relapsed/Refractory Multiple Myeloma, Hemasphere 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37153876/"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "42587741",
+      "title": "Mechanistic and Clinical Differences Between Daratumumab and Isatuximab in Multiple Myeloma, Cells 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42587741/"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "39261676",
+      "title": "ISB 2001 trispecific T cell engager shows strong tumor cytotoxicity and overcomes immune escape mechanisms of multiple myeloma cells, Nat Cancer 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39261676/"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "42206665",
+      "title": "Clinical Validation of a QSP Model for ISB 2001, a Trispecific T Cell Engager to Support Optimal FIH Study Design in RRMM Patients, Clin Pharmacol Ther 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42206665/"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "42085642",
+      "title": "Infections in patients receiving daratumumab for newly diagnosed multiple myeloma: a pooled analysis of MAIA and ALCYONE, Blood Adv 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42085642/"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT02076009",
+      "title": "POLLUX: daratumumab, lenalidomide, dexamethasone vs lenalidomide and dexamethasone in relapsed or refractory MM, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02076009"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT02136134",
+      "title": "CASTOR: daratumumab added to bortezomib and dexamethasone in relapsed or refractory MM, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02136134"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT02252172",
+      "title": "MAIA: daratumumab, lenalidomide, dexamethasone vs Rd in newly diagnosed MM, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02252172"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT02195479",
+      "title": "ALCYONE: daratumumab with VMP vs VMP, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02195479"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT03710603",
+      "title": "PERSEUS: daratumumab with VRd vs VRd (European Myeloma Network), Phase 3, active not recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03710603"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT03277105",
+      "title": "COLUMBA: subcutaneous vs intravenous daratumumab in MM, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03277105"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT03201965",
+      "title": "ANDROMEDA: daratumumab with cyclophosphamide, bortezomib, dexamethasone in AL amyloidosis, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03201965"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT03301220",
+      "title": "AQUILA: subcutaneous daratumumab vs active monitoring in high-risk smoldering MM, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03301220"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT02990338",
+      "title": "ICARIA-MM: isatuximab, pomalidomide, dexamethasone vs Pd, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02990338"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT03275285",
+      "title": "IKEMA: isatuximab, carfilzomib, dexamethasone vs Kd, Phase 3, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03275285"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT03319667",
+      "title": "IMROZ: isatuximab with VRd in transplant-ineligible newly diagnosed MM, Phase 3, active not recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03319667"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT05405166",
+      "title": "IRAKLIA: SC vs IV isatuximab with Pd in RRMM, Phase 3, active not recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05405166"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT05021484",
+      "title": "Felzartamab in late antibody-mediated rejection, Phase 2, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05021484"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT06685757",
+      "title": "Felzartamab infusions in adults with kidney transplant antibody-mediated rejection, Phase 3, active not recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06685757"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT06935357",
+      "title": "Felzartamab infusions in adults with IgA nephropathy, Phase 3, recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06935357"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT06962800",
+      "title": "Felzartamab infusions in adults with primary membranous nephropathy, Phase 3, recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06962800"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT04145440",
+      "title": "M-PLACE: MOR202 (felzartamab) in anti-PLA2R positive membranous nephropathy, Phase 1/2, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04145440"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT06064929",
+      "title": "Felzartamab in adults with lupus nephritis, Phase 1, completed",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06064929"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT06963827",
+      "title": "Mezagitamab in adults with IgA nephropathy, Phase 3, recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06963827"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT06722235",
+      "title": "Mezagitamab in adults with chronic primary immune thrombocytopenia, Phase 3, recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06722235"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT07613359",
+      "title": "Mezagitamab in adults with late antibody-mediated rejection after kidney transplant, Phase 2, recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07613359"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT07910903",
+      "title": "CM336 plus CM313 combination in relapsed or refractory MM, Phase 3, not yet recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07910903"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT06594146",
+      "title": "CM313 (SC) in primary immune thrombocytopenia, Phase 2, active not recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06594146"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT06791772",
+      "title": "CM313 (SC) in systemic lupus erythematosus, Phase 2, not yet recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06791772"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT05862012",
+      "title": "TRIgnite-1: ISB 2001 in relapsed or refractory multiple myeloma, Phase 1, recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05862012"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT04824794",
+      "title": "GEN3014 in relapsed or refractory hematologic malignancies, Phase 1/2, terminated (sponsor discontinued development)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04824794"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT03215030",
+      "title": "Modakafusp alfa in relapsed or refractory multiple myeloma, Phase 1/2, terminated for strategic reasons",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03215030"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT05692908",
+      "title": "STI-6129 anti-CD38 antibody drug conjugate in AL amyloidosis, Phase 1, withdrawn (sponsor bankruptcy)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05692908"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT06895512",
+      "title": "HLX15-IV vs DARZALEX with combination therapy in newly diagnosed MM, Phase 3, not yet recruiting",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06895512"
+    },
+    {
+      "id": "S70",
+      "type": "company_release",
+      "value": "Biogen 2026-04-20",
+      "title": "Biogen Enters into Agreement with TJ Biopharma for Felzartamab Assets in the Greater China Region (Biogen investor relations, 2026-04-20)",
+      "accessed": "2026-12-24",
+      "url": "https://investors.biogen.com/node/30491"
+    },
+    {
+      "id": "S71",
+      "type": "company_release",
+      "value": "GlobeNewswire 2026-04-20 (repost)",
+      "title": "Biogen Enters into Agreement with TJ Biopharma for Felzartamab Assets in the Greater China Region (GlobeNewswire release, finviz repost)",
+      "accessed": "2026-12-24",
+      "url": "https://finviz.com/news/345711/biogen-enters-into-agreement-with-tj-biopharma-for-felzartamab-assets-in-the-greater-china-region"
+    },
+    {
+      "id": "S72",
+      "type": "company_release",
+      "value": "AbbVie 2025-07-10",
+      "title": "AbbVie and Ichnos Glenmark Innovation (IGI) Announce Exclusive Global Licensing Agreement for ISB 2001, a First-in-Class CD38xBCMAxCD3 Trispecific Antibody (AbbVie news, 2025-07-10)",
+      "accessed": "2026-12-24",
+      "url": "https://news.abbvie.com/2025-07-10-AbbVie-and-Ichnos-Glenmark-Innovation-IGI-Announce-Exclusive-Global-Licensing-Agreement-for-ISB-2001%2C-a-First-in-Class-CD38xBCMAxCD3-Trispecific-Antibody"
+    },
+    {
+      "id": "S73",
+      "type": "company_release",
+      "value": "Keymed HKEX announcement 2025-01-10",
+      "title": "Keymed Biosciences voluntary announcement on CM313 license agreement with Timberlyne Therapeutics (HKEXnews, 2025-01-10)",
+      "accessed": "2026-12-24",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0110/2025011000036.pdf"
+    },
+    {
+      "id": "S74",
+      "type": "other",
+      "value": "Covington 2025-07",
+      "title": "Covington represents IGI Therapeutics in exclusive global licensing agreement with AbbVie (law firm news, secondary cross-check)",
+      "accessed": "2026-12-24",
+      "url": "https://www.cov.com/en/news-and-insights/news/2025/07/covington-represents-igi-therapeutics-in-exclusive-global-licensing-agreement-with-abbvie"
+    },
+    {
+      "id": "S75",
+      "type": "press",
+      "value": "Fierce Biotech 2026-04-20",
+      "title": "Biogen inks $850M biobucks deal with TJ Biopharma for China rights to late-stage immune antibody (secondary cross-check)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/biogen-inks-850m-biobucks-deal-tj-china-rights-late-stage-immune-antibody"
+    },
+    {
+      "id": "S76",
+      "type": "other",
+      "value": "Clifford Chance 2025-01",
+      "title": "Clifford Chance advises Keymed on out-licensing transaction with Timberlyne (law firm news, secondary cross-check)",
+      "accessed": "2026-12-24",
+      "url": "https://www.cliffordchance.com/news/news/2025/01/clifford-chance-advises-keymed-on-out-licensing-transaction-with.html"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "CD38는 항체 모달리티에서 다발골수종을 중심으로 무작위 3상 다수와 FDA 승인(정맥, 피하)으로 검증이 끝났고 선점이 완료된 시장이다. 신규 진입 여지는 자가항체 매개 질환과 이식 거부로의 확장, 항CD38 항체 이후 재발 환자를 겨냥한 CD38 x BCMA x CD3 삼중특이 T세포 인게이저에 한정되며, 이 두 영역은 근거가 2상 이하다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S12",
+        "S14",
+        "S16",
+        "S24",
+        "S72"
+      ],
+      "note": "제안, 사용자 확정 필요"
+    },
+    "key_risks": [
+      {
+        "text": "확장 영역의 근거가 얇다. 항체 매개 거부반응의 무작위 위약 대조 근거는 22명 2상이고, 막성 신증은 비대조 1b/2a상이다. 3상 결과가 나오기 전에는 다발골수종 수준의 검증으로 볼 수 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S25",
+          "S54"
+        ]
+      },
+      {
+        "text": "승인 항체는 감염 위험이 크다. DARZALEX 정맥 라벨은 병용 요법 포함 풀링 분석에서 중증 감염 22.6%, 치명 감염 1.2%를, SARCLISA 라벨은 중증 감염 46%, 치명 감염 4.7%를 기재한다. 병용 약물의 기여는 분리되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "note": "서로 다른 임상 풀링이며 직접 비교가 아니다."
+      },
+      {
+        "text": "적혈구 CD38 결합으로 간접 항글로불린 검사가 양성이 되고 약 6개월 지속될 수 있어 수혈 전 혈액은행 사전 통보와 검사가 필요하다. 이는 계열 전반의 운영상 부담이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "text": "선점된 승인 약물(daratumumab 정맥과 피하, isatuximab 정맥과 피하)이 이미 1차 병용부터 3차 이상까지 라벨에 있어 후발 항체의 다발골수종 차별화가 어렵다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "felzartamab 항체 매개 거부반응 3상 Part A 조직학적 해소 결과(NCT06685757)",
+        "expected_date": "1차 평가 완료 2026-11-04(등록상). 결과 공개 시점 미확인",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 ACTIVE_NOT_RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "event": "felzartamab IgA 신증 3상 1차 평가 완료(NCT06935357)",
+        "expected_date": "2027-05-31(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 1차 평가변수는 요단백 대 크레아티닌 비 변화율",
+        "certainty": "estimate",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "event": "felzartamab 다발골수종 중국 NMPA 허가 판단",
+        "expected_date": "미확인",
+        "basis": "TJ Biopharma가 2024년 12월 BLA를 제출해 심사 중이라고 Biogen 보도자료가 기재함. 판단 시점은 공개되지 않음",
+        "certainty": "unverified",
+        "source_ids": [
+          "S71"
+        ]
+      },
+      {
+        "event": "CM336 + CM313(lumrotatug) 재발 또는 불응 다발골수종 3상 개시(NCT07910903)",
+        "expected_date": "2026-12(등록상 시작 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 NOT_YET_RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "항체 모달리티(정맥, 피하)는 다발골수종에서 무작위 3상 다수가 1차 평가변수를 충족했고 FDA 승인이 있어 상에 해당한다. 예: POLLUX 무진행생존 위험비 0.37, MAIA 30개월 무진행생존 70.6% 대 55.6%(위험비 0.56), PERSEUS 48개월 84.3% 대 67.7%(위험비 0.42).",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S14",
+              "S16",
+              "S1"
+            ]
+          },
+          {
+            "text": "AQUILA는 고위험 지속성 골수종에서 피하 daratumumab 단독이 무진행생존 위험비 0.49, 전체생존 위험비 0.52로 3상 1차 평가변수를 충족했다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          {
+            "text": "확장 영역(felzartamab)은 무작위 위약 대조 2상 1건(22명)이고, 삼중특이 ISB 2001은 1상이다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S65"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "모달리티별로 등급이 갈린다. 항체 다발골수종은 상이지만 확장과 삼중특이 영역은 중과 하다. 대표를 낮은 쪽으로 두었기 때문에 노드가 하로 나온다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S24",
+              "S65"
+            ]
+          },
+          {
+            "text": "CD38 타깃 가설 자체가 검증된 것은 다발골수종 항체 요법이며, 다른 질환에서 CD38 억제가 질환 경과를 바꾼다는 3상 근거는 아직 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S54"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "지침(낮은 쪽 대표)을 문자 그대로 적용했다. 항체 다발골수종만 보면 상이다. 인간 유전학 상향 보정은 쓰지 않았다(유전학 자료 없음). 상위 모델이 대표 범위를 다시 정해야 한다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항체 정맥투여(daratumumab, isatuximab), 다발골수종",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "POLLUX, CASTOR, MAIA, ALCYONE, PERSEUS(daratumumab)와 ICARIA-MM, IKEMA, IMROZ(isatuximab)에서 무작위 3상 1차 평가변수인 무진행생존이 개선되었고 FDA 승인으로 확인된다.",
+                "kind": "analysis",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S12",
+                  "S13",
+                  "S14",
+                  "S16",
+                  "S20",
+                  "S22",
+                  "S1",
+                  "S3"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "모달리티 범위이므로 변이 id는 붙이지 않았다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "항체 피하투여(daratumumab and hyaluronidase-fihj, isatuximab 피하)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "COLUMBA와 IRAKLIA에서 정맥 대비 반응률과 최저 농도의 비열등성이 확인되었고, PERSEUS와 AQUILA, ANDROMEDA는 피하 daratumumab으로 3상 평가변수를 충족했다.",
+                "kind": "analysis",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S23",
+                  "S16",
+                  "S19",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "felzartamab 등 자가면역과 이식 거부 확장 항체(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "항체 매개 거부반응 무작위 위약 대조 2상에서 24주 조직학적 해소가 felzartamab 9/11(82%) 대 위약 2/10(20%)였다. 다만 1차 평가변수는 안전성이었고 22명 규모이며 3상은 진행 중이다.",
+                "kind": "analysis",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S24",
+                  "S54"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "1차 평가변수가 효능이 아닌 안전성이므로 중으로 적었다. 낮은 쪽 선택 가능성 있음."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이 T세포 인게이저(ISB 2001, CD38 x BCMA x CD3)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "ISB 2001은 1상(NCT05862012) 진행 중이며 대조군 비교 자료가 없다. 임상 결과 보고는 이 조회에서 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S65",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V3"
+            ],
+            "note": "대표 범위는 지침(낮은 쪽)에 따라 지정했다. 노드 등급 하는 ISB 2001의 근거 수준이며 항체 모달리티의 검증을 반영하지 않는다. 상위 모델 검토 필요."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "항체 정맥투여(daratumumab, isatuximab), 다발골수종"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "삼중특이 T세포 인게이저(ISB 2001, CD38 x BCMA x CD3)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "항체 모달리티에는 FDA 승인 약물이 있다. daratumumab 정맥(2015-11-16), SARCLISA(2020-03-02), DARZALEX FASPRO(2020-05-01), SARCLISA ESCENA(2026-07-09)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S7",
+              "S6",
+              "S8"
+            ]
+          },
+          {
+            "text": "자가면역 확장에서는 felzartamab 3상 3건과 mezagitamab 3상 2건이 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S54",
+              "S55",
+              "S56",
+              "S59",
+              "S60"
+            ]
+          },
+          {
+            "text": "삼중특이 CD38 x BCMA x CD3는 ISB 2001 1상 하나가 확인된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S65"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "항체 다발골수종만 보면 경쟁 강도는 상이다. 승인 약물 2종에 피하 제형까지 있고 3상이 더 있다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S3",
+              "S62"
+            ]
+          },
+          {
+            "text": "집계는 약물 단위이며 CD38를 겨냥한 약물만 셌다. BCMA, GPRC5D 이중특이와 CAR-T 등 다발골수종의 비CD38 경쟁은 포함하지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S65"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "경쟁 축은 상이 불리한 방향이라 '낮은 쪽 대표' 규칙이 사업적으로 낙관적인 값을 고르게 된다. 항체 다발골수종 기준 상이 현실에 가깝다. 상위 모델 검토 필요. 집계 기준일 2026-12-24, 쿼리는 ClinicalTrials.gov intervention 기준 daratumumab, isatuximab, felzartamab, mezagitamab, CM313, ISB 2001이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항체 정맥투여, 다발골수종",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "FDA 승인 약물이 2개(DARZALEX, SARCLISA)이고 3상 경쟁 프로그램이 daratumumab 바이오시밀러(HLX15, NCT06895512), lumrotatug(CM313, NCT07910903) 등으로 늘고 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S3",
+                  "S69",
+                  "S62"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "항체 피하투여",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "피하 제형이 DARZALEX FASPRO(2020-05-01)와 SARCLISA ESCENA(2026-07-09)로 이미 승인되어 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S8"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "자가면역과 이식 거부 확장 항체(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물은 없고 3상이 felzartamab(항체 매개 거부반응, IgA 신증, 막성 신증)과 mezagitamab(IgA 신증, ITP)에서 진행 중이다. 약물 단위로 3상 2개다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S54",
+                  "S55",
+                  "S56",
+                  "S59",
+                  "S60"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이 T세포 인게이저(ISB 2001)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "CD38 x BCMA x CD3 삼중특이 프로그램은 1상 ISB 2001 하나가 확인된다. 다만 BCMA 이중특이 T세포 인게이저 등 비CD38 경쟁은 이 조회 범위 밖이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S65"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V3"
+            ],
+            "note": "'낮은 쪽' 규칙을 경쟁 축에 적용하면 경쟁이 약하다는 쪽이 대표가 되어 사업적으로 낙관적인 방향이다. 스키마 문제로 노트에 적었다."
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "항체 정맥투여에서 주입 반응, 감염, 호중구 감소가 예측 가능하게 나타나고 전처치와 용량 조절로 관리된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S3"
+            ]
+          },
+          {
+            "text": "on-target 계열 효과로 적혈구 결합에 따른 혈액은행 검사 간섭과 NK 세포 감소가 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S30",
+              "S29"
+            ]
+          },
+          {
+            "text": "피하 제형은 전신 투여 반응을 정맥보다 낮춘다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S4",
+              "S23"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "SARCLISA 라벨은 중증 감염 46%, 치명 감염 4.7%, 호중구 감소 81%(3등급 이상 52%)를 기재해 감염과 혈구 감소의 부담이 크다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "병용 요법 풀링이며 항체 단독 기여는 분리되지 않았다."
+          },
+          {
+            "text": "ISB 2001의 안전성 자료가 없어 신규 모달리티의 안전성은 평가하지 못했다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S65"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "승인 항체 기준 중이다. 지침(낮은 쪽 대표)을 따르면 자료 없음 범위를 대표로 지정할 수 없어 중 범위 중 하나를 대표로 두었다. 치료 중단율 10% 미만은 isatuximab 주입 반응 중단 1%만 직접 확인했고 전체 중단율은 확인하지 못했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항체 정맥투여(daratumumab, isatuximab)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "주입 반응이 daratumumab 37%(첫 16 mg/kg 투여, 3등급 이상은 2주차 이후 1% 미만), isatuximab 35%(3등급 이상 1.2%)로 흔하지만 전처치로 관리되고 isatuximab의 주입 반응에 따른 중단은 1%였다. 서로 다른 임상이며 직접 비교가 아니다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S3"
+                ]
+              },
+              {
+                "text": "중증 감염이 daratumumab 22.6%, isatuximab 46%이고 치명 감염이 각각 1.2%, 4.7%다. 병용 약물의 기여는 분리되지 않았다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S3"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "항체 피하투여",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "피하 제형은 전신 투여 반응이 DARZALEX FASPRO 7%, SARCLISA ESCENA 3.2%로 정맥보다 낮다. IRAKLIA에서 주입 반응은 피하 1.5% 대 정맥 25.0%였다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2",
+                  "S4",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "felzartamab 등 자가면역 확장 항체(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "항체 매개 거부반응 2상에서 경증 또는 중등도 주입 반응이 felzartamab군 8명에서 있었고 중대 이상반응은 felzartamab 1명 대 위약 4명이었다. 막성 신증 1b/2a상에서 이상반응은 87.1%, 주입 관련 반응 29.0%, 저감마글로불린혈증 25.8%였다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S24",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "추적 기간이 짧고 소규모라 장기 감염 위험은 확인되지 않았다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이 T세포 인게이저(ISB 2001)",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "임상 안전성 결과를 이 조회에서 확인하지 못했다. T세포 인게이저 계열의 일반적 위험(사이토카인 방출 증후군 등)은 일반 지식이며 ISB 2001 자료가 아니다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S65"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "다발골수종 항체 영역은 정맥, 피하, 1차부터 후기 치료까지 승인되어 후발 항체의 공백이 적다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ]
+          },
+          {
+            "text": "자가면역과 이식 거부는 승인 약물이 없어 공백이 크지만 felzartamab과 mezagitamab이 3상에 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S54",
+              "S59"
+            ]
+          },
+          {
+            "text": "항CD38 이후 재발은 삼중특이 접근이 있으나 대형 제약사가 선점했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S72",
+              "S65"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "자가면역 확장에서 적응증 폭이 넓다(막성 신증, IgA 신증, 항체 매개 거부반응, ITP, 루푸스, 중증 근무력증, Graves병 등 등록 시험). 아직 비어 있는 적응증이 2개 이상이므로 이 범위만 보면 상에 가깝다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S54",
+              "S56",
+              "S60",
+              "S64"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "다발골수종 항체 범위(하)를 대표로 두었다. 자가면역 범위는 중이지만 적응증 폭이 넓고 후발 진입 가능성은 개별 적응증의 3상 결과에 달려 있다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "항체 정맥 및 피하투여, 다발골수종",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선도 약물이 1차 병용부터 3차 이상까지 라벨에 있고 피하 제형과 짧은 투여 시간으로 편의성도 해결해 남은 공백이 적다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S2",
+                  "S3",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "자가면역과 이식 거부 확장 항체(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 분명하나(항체 매개 거부반응 등 승인 치료가 제한적) felzartamab과 mezagitamab이 이미 3상에 들어와 있어 선점되었다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S54",
+                  "S59",
+                  "S60"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이 T세포 인게이저(항CD38 이후 재발, V3)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "항CD38 항체 노출 후 재발 환자에서 CD38 단독 표적 항체의 공백을 겨냥하나, AbbVie가 ISB 2001을 이미 1상에 올렸고 BCMA 등 다른 이중특이가 경쟁한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S65",
+                  "S72"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "CD38는 제2형 단일 막관통 세포 표면 당단백질로, NAD+ 분해와 고리형 ADP-ribose(cADPR) 합성을 하는 효소이면서 CD31(PECAM1)을 결합 상대로 하는 수용체로도 작용한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S10",
+          "S31"
+        ]
+      },
+      {
+        "text": "UniProt는 CD38를 cADPR과 NAADP(nicotinate-adenine dinucleotide phosphate)를 만드는 다기능 막 단백질로 기술하며, 세포 위치는 세포 표면과 세포막이다. Open Targets 도달성 항목에서 항체 모달리티는 승인 약물 보유, 세포 표면 위치(고신뢰)로 표시된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "text": "CD38는 NK 세포, 면역 조절 세포, T세포, 수지상세포, 적혈구에서 보고되며 다발골수종 세포는 균일하게 과발현한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S29",
+          "S30",
+          "S9",
+          "S2"
+        ],
+        "note": "조직별 발현량 수치(면역조직화학, 단일세포)는 이 조회에서 확인하지 못했다. 위 문장의 정상 세포 분포는 라벨(적혈구 결합)과 논문 제목(NK 세포, 면역 조절 세포 고갈)에서 확인한 범위다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "CD38는 세포 밖에서 NAD+를 nicotinamide와 ADP-ribose로 분해하거나 cADPR로 고리화하며, NAADP도 만든다. cADPR과 NAADP는 세포 내 칼슘 동원 신호 분자다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S9"
+        ]
+      },
+      {
+        "text": "CD38는 내피세포의 CD31과 결합해 림프구 활성화, 증식, 이동을 촉진하는 수용체로 작용하며, 수지상세포의 CCL21 유도 이동과 생존에도 관여한다고 UniProt가 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "text": "CD38는 노화에 따른 조직 NAD+ 감소와 미토콘드리아 기능 저하에 관여한다고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ],
+        "note": "동물과 조직 수준 보고이며 항CD38 치료의 안전성 평가로 연결되지 않았다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "다발골수종과 AL 아밀로이드증에서 CD38는 원인 유전자가 아니라 클론 형질세포의 표면 표지이며 항체가 세포를 제거하는 표적으로 쓰인다. 자가면역과 이식 거부에서는 자가항체와 공여자 특이 항체를 만드는 형질세포, 그리고 NK 세포 매개 손상을 줄이는 표적으로 쓰인다는 것이 확장 가설이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S18",
+          "S24"
+        ],
+        "note": "작성자의 해석이다. 질환 자체의 원인으로 CD38 효소 활성이 확인된 근거는 이 조회에서 찾지 못했다."
+      },
+      {
+        "text": "daratumumab은 CD38 양성 종양세포에 대해 보체 의존 살상, 항체 의존 세포 독성, 식세포작용으로 작용하고, CD38 양성 면역 조절 세포를 줄여 T세포 확장을 유도한다고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27",
+          "S28",
+          "S29"
+        ],
+        "note": "세부 기전별 기여도는 문헌 간 직접 비교가 없다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "CD38 유전자 변이가 원인으로 확인된 질환",
+        "evidence_level": "자료 없음",
+        "basis": {
+          "text": "Open Targets 26.12의 직접 연관 질환에서 유전 증거(GWAS 신용 집합)는 파킨슨병과 자해 사고 등에서만 나타났고 다발골수종이나 자가면역 적응증에서는 나타나지 않았다. 질환의 원인 유전자라는 근거는 찾지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "Open Targets 연관 점수 상위(다발골수종 0.61)는 임상 선례(clinical_precedence)와 문헌 점수가 만든 값이며 인과 근거가 아니다. 임상 성공확률로 읽지 않는다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "다발골수종, 신규 진단과 재발 또는 불응(daratumumab 정맥과 피하, isatuximab 정맥과 피하 병용 요법)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "DARZALEX와 DARZALEX FASPRO, SARCLISA와 SARCLISA ESCENA가 다발골수종 병용 요법과(daratumumab) 단독 요법에 FDA 라벨로 등재되어 있다. 유럽, 일본 등 타 지역 승인은 이 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S4"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "고위험 지속성 다발골수종(daratumumab 피하 단독)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "DARZALEX FASPRO 라벨에 고위험 지속성 다발골수종 단독 요법이 등재되어 있으며 AQUILA 3상이 근거다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "AL 아밀로이드증(daratumumab 피하 + bortezomib, cyclophosphamide, dexamethasone)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "DARZALEX FASPRO 라벨에 신규 진단 AL 아밀로이드증 병용 요법이 등재되어 있으며 ANDROMEDA 3상이 근거다. NYHA IIIB와 IV 또는 Mayo IIIB 환자는 임상 밖 사용이 권고되지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "다발골수종(felzartamab, 중국 NMPA 허가 심사 중)",
+        "stage": "임상",
+        "regions": [
+          "중국"
+        ],
+        "basis": {
+          "text": "TJ Biopharma가 2024년 12월 다발골수종 BLA를 NMPA에 제출했으며 심사 중이라고 Biogen 보도자료가 기재한다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S71"
+          ],
+          "note": "회사 주장이며 NMPA 문서로 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "다발골수종, 항CD38 이후 재발(삼중특이 ISB 2001)",
+        "stage": "임상",
+        "basis": {
+          "text": "ISB 2001은 재발 또는 불응 다발골수종 1상(TRIgnite-1, NCT05862012)이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S65"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "name": "항체 매개 거부반응(kidney transplant, felzartamab 3상, mezagitamab 2상)",
+        "stage": "임상",
+        "basis": {
+          "text": "felzartamab 3상(NCT06685757)과 mezagitamab 2상(NCT07613359)이 진행 중이다. felzartamab 무작위 2상은 24주 조직학적 해소를 9/11 대 2/10으로 보고했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54",
+            "S61",
+            "S24"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "막성 신증(felzartamab 3상)",
+        "stage": "임상",
+        "basis": {
+          "text": "felzartamab 3상(NCT06962800)이 진행 중이며 1차 평가변수는 104주 완전 관해율이다. M-PLACE 1b/2a상은 항PLA2R 역가 50% 이상 감소가 26명 중 20명(76.9%)이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S25"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "IgA 신증(felzartamab 3상, mezagitamab 3상)",
+        "stage": "임상",
+        "basis": {
+          "text": "felzartamab 3상(NCT06935357)과 mezagitamab 3상(NCT06963827)이 진행 중이다. 두 시험 모두 요단백 지표가 1차 평가변수다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S59"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "면역성 혈소판 감소증(mezagitamab 3상, CM313 2상)",
+        "stage": "임상",
+        "basis": {
+          "text": "mezagitamab 3상(NCT06722235)과 CM313 2상(NCT06594146)이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S60",
+            "S63"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "전신 홍반 루푸스와 루푸스 신염(felzartamab 1상 완료, CM313 2상)",
+        "stage": "임상",
+        "basis": {
+          "text": "felzartamab 루푸스 신염 1상(NCT06064929)은 완료되었고 CM313 전신 홍반 루푸스 2상(NCT06791772)은 개시 전이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58",
+            "S64"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "항체는 CD38 양성 세포에 결합해 보체 의존 살상, 항체 의존 세포 독성, 식세포작용으로 세포를 제거한다. isatuximab은 daratumumab과 작용 기전과 임상 양상에 차이가 있는 것으로 정리된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27",
+          "S28",
+          "S37"
+        ],
+        "note": "isatuximab의 결합 부위와 효소 억제 차이는 이 조회에서 1차 논문으로 확인하지 못했다."
+      },
+      {
+        "text": "삼중특이 T세포 인게이저는 CD38와 BCMA를 동시에 결합해 CD3 양성 T세포가 종양세포를 죽이게 하는 방식이다. 한 표적이 낮아져도 다른 표적으로 작용해 면역 회피를 극복한다는 것이 전임상 논문의 취지다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S72"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "CD38는 CD31(PECAM1)과 결합한다고 UniProt가 기술하며, Open Targets의 SIGNOR 출처 상호작용 2건 중 PECAM1이 조절자로 표시된다. NAD+는 반응 기질이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ],
+          "note": "SIGNOR 원본에는 접근하지 못해 방향과 점수는 확인하지 못했다. 나머지 1건은 OXT(oxytocin)이며 의미를 확인하지 못해 서술하지 않았다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets가 CD38에 연결한 Reactome 경로는 Nicotinate metabolism(R-HSA-196807) 1건이다. 반응 R-HSA-8938076은 CD38가 NAD+를 nicotinamide와 ADP-ribose로 가수분해하는 반응이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10",
+            "S11"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets에 마우스 표현형이 3건 있다. 췌도염(insulitis), 자가면역 당뇨 감수성 증가, T세포 세포자멸 증가다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "CD38 결손 마우스의 면역 표현형은 항체 치료의 사람 안전성을 직접 예측하지 못한다. 항체가 세포를 제거하는 방식과 유전적 결손은 다르다는 것은 분석 의견이다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "DepMap 의존성은 이 조회에서 확인하지 못했다. 항체의 작용은 세포 생존 의존성이 아니라 표면 항원 발현에 의존하므로 의존성 자료의 해석 가치도 제한적이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "미확인. 필요하면 Open Targets depMapEssentiality를 따로 조회한다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "정맥 항체(daratumumab, isatuximab): CD38 양성 형질세포, NK 세포, 일부 면역 조절 세포를 줄이고 병용 요법에서 무진행생존을 개선한다. 감염, 주입 반응, 혈액은행 검사 간섭이 따른다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S29"
+          ]
+        },
+        {
+          "text": "피하 항체: 정맥과 반응률, 최저 농도가 비열등하면서 전신 투여 반응이 낮아진다(COLUMBA, IRAKLIA).",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S23"
+          ]
+        },
+        {
+          "text": "felzartamab: 형질세포와 NK 세포 감소로 항PLA2R 역가와 공여자 특이 항체, 조직학적 염증을 낮추는 것이 기대된다. 단기 2상에서 방향은 맞았으나 지속성과 장기 감염 위험은 미확인이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S24",
+            "S25"
+          ]
+        },
+        {
+          "text": "삼중특이 T세포 인게이저: 항체와 달리 T세포 매개로 종양을 제거하며 항CD38 노출 후 재발에서 작용 가능성이 가설이다. 임상 결과는 미확인이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S38",
+            "S65"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "cADPR과 NAADP가 세포 내 칼슘 동원을 일으키는 2차 전령이며, 반응 산물은 nicotinamide와 ADP-ribose다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S9"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "말초 NK 세포 수는 daratumumab 투여로 감소하며(연관 임상 보고), 항체 매개 거부반응 2상에서도 말초 NK 세포 수와 공여자 특이 항체, 공여자 유래 무세포 DNA가 핵심 이차 평가변수였다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S24"
+          ]
+        },
+        {
+          "text": "막성 신증은 항PLA2R 항체 역가, 다발골수종은 M-단백과 미세잔존병이 효력 지표다. 항CD38 항체는 M-단백 검사를 간섭하므로 해석에 주의한다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S16",
+            "S3"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "치료 후 CD38 발현 감소와 보체 억제 분자 발현이 반응과 내성에 영향을 주고, NK 세포 표현형이 반응과 내성에 연관된다고 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S36"
+          ],
+          "note": "연관 보고이며 인과로 확정되지 않았다."
+        },
+        {
+          "text": "CD38 발현이 낮아진 환자에서는 BCMA 병용 표적 접근(ISB 2001)이 가설적 우회로다. 임상 근거는 없다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S38",
+            "S65"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 세포 밖 NAD+가 CD38에 의해 nicotinamide와 ADP-ribose로 분해되거나 cADPR로 고리화된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        },
+        {
+          "text": "2단계. cADPR과 NAADP가 세포 내 칼슘을 동원한다. 별개로 CD38는 CD31과 결합해 림프구 활성화와 이동 신호를 낸다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ]
+        },
+        {
+          "text": "3단계. 항체는 이 효소와 수용체 기능과 무관하게 표면 항원으로 면역 효과 기전(보체, NK, 식세포)을 동원해 세포를 제거한다. 효소 억제가 치료 효과의 주된 기전이라는 근거는 이 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S27",
+            "S28"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome R-HSA-8938076과 Open Targets가 반환한 SIGNOR 출처 상호작용 2건만 담았다. SIGNOR와 WikiPathways 원본은 프록시 403으로 접근하지 못했다. evidence_level 규칙은 스키마에 없어 임시로 썼다. 상은 Reactome 표준 반응, 하는 Open Targets 경유로만 확인한 SIGNOR 항목이다.",
+        "edges": [
+          {
+            "source": "NAD+",
+            "target": "CD38",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8938076",
+            "note": "세포 밖 NAD+가 기질"
+          },
+          {
+            "source": "CD38",
+            "target": "ADP-ribose",
+            "effect": "미확인",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8938076",
+            "note": "효소 반응 산물 생성. 스키마의 효과 유형(활성화, 억제, 결합)에 해당하지 않아 미확인으로 적음"
+          },
+          {
+            "source": "CD38",
+            "target": "nicotinamide",
+            "effect": "미확인",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-8938076",
+            "note": "효소 반응 산물 생성. 스키마의 효과 유형(활성화, 억제, 결합)에 해당하지 않아 미확인으로 적음"
+          },
+          {
+            "source": "CD38",
+            "target": "cADPR",
+            "effect": "미확인",
+            "evidence_level": "중",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-8938076",
+            "note": "반응 요약문에 고리화가 기재됨. 산물 생성이라 효과 유형은 미확인으로 적음. 반응 산물 목록에는 cADPR이 없다"
+          },
+          {
+            "source": "CD38",
+            "target": "NAADP",
+            "effect": "미확인",
+            "evidence_level": "중",
+            "db": "reactome",
+            "context_dependent": true,
+            "db_id": "R-HSA-8938076",
+            "note": "반응 요약문에 기재됨. 산물 생성이라 효과 유형은 미확인으로 적음"
+          },
+          {
+            "source": "PECAM1",
+            "target": "CD38",
+            "effect": "미확인",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "Open Targets 경유 확인. 방향과 점수는 SIGNOR 접근 불가로 미확인",
+            "interaction_type": "regulator"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "세포 밖 NAD+ 분해와 CD31 결합이라는 CD38의 두 기능과, 항체(보체, NK, 식세포 동원), 삼중특이 인게이저(T세포 연결)가 세포 표면 항원을 이용해 종양세포를 제거하는 지점을 나란히 보이는 그림.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "Open Targets 26.12에서 CD38의 GWAS 신용 집합 근거는 파킨슨병(점수 0.70)과 자해 사고 등에서 나타났고 다발골수종이나 자가면역 적응증에서는 나타나지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ]
+        },
+        {
+          "text": "유전자 제약 지표에서 기능 상실 변이 oe 상한이 1.15로 상실 변이에 제약이 강하지 않다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "파킨슨병 GWAS 신호는 치료 적응증과 무관하며 CD38 억제의 방향성도 확인되지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전자와 질환의 인과가 아니라 적응증 지지 관점에서 평가했고 적응증 쪽 유전학 근거가 없어 자료 없음으로 적었다. 상향 보정은 쓰지 않았다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "daratumumab은 보체 의존 살상, 항체 의존 세포 독성, 식세포작용, 면역 조절 세포 고갈 등 여러 기전으로 골수종과 림프종 모델에서 살상을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S28",
+            "S29"
+          ]
+        },
+        {
+          "text": "CD38 결손 마우스는 췌도염, 자가면역 당뇨 감수성, T세포 세포자멸 증가를 보인다(Open Targets).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        },
+        {
+          "text": "ISB 2001은 전임상에서 종양 세포독성을 보이고 면역 회피 기전을 극복한다고 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "약리적 억제(항체)는 여러 모델에서 확인되나 유전적 제거가 항종양 표현형 개선을 보인 근거는 찾지 못했다. 마우스 결손 표현형은 오히려 면역 이상이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "약리학적 근거는 풍부하나 유전적 제거 근거가 질환 개선 방향이 아니므로 중으로 적었다. 자가면역 적응증의 전임상 모델 근거는 이 조회에서 확인하지 못했다."
+    },
+    "clinical_poc": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "항체 다발골수종은 무작위 3상 다수와 승인으로 상 수준이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S14",
+            "S16",
+            "S1"
+          ]
+        },
+        {
+          "text": "자가면역 확장은 felzartamab 항체 매개 거부반응 무작위 위약 대조 2상이 방향을 지지한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        },
+        {
+          "text": "삼중특이 인게이저는 임상 결과를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S65"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "항체 매개 거부반응 2상은 22명이고 1차 평가변수가 안전성이다. 막성 신증은 비대조 1b/2a상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대표 범위는 낮은 쪽인 felzartamab 자가면역 확장(중)으로 지정했다. 항체 다발골수종만 보면 상이다. ISB 2001은 자료 없음이라 대표에서 제외했다. 상위 모델 검토 필요.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "항체 정맥투여, 다발골수종",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "POLLUX, CASTOR, MAIA, ALCYONE, PERSEUS, ICARIA-MM, IKEMA, IMROZ 등 무작위 3상 1차 평가변수 충족과 FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S12",
+                "S13",
+                "S14",
+                "S15",
+                "S16",
+                "S20",
+                "S21",
+                "S22"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "modality",
+          "scope": "항체 피하투여",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "COLUMBA와 IRAKLIA에서 정맥 대비 비열등성, AQUILA와 ANDROMEDA에서 피하 daratumumab 3상 1차 평가변수 충족.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S17",
+                "S23",
+                "S19",
+                "S18"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "modality",
+          "scope": "felzartamab 등 자가면역 확장 항체(V2)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "항체 매개 거부반응 무작위 위약 대조 2상에서 24주 조직학적 해소가 9/11 대 2/10이었다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S24"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "1차 평가변수는 안전성이었다. 효능 1차 평가변수를 충족한 3상은 아직 없다."
+        },
+        {
+          "scope_type": "modality",
+          "scope": "삼중특이 T세포 인게이저(ISB 2001)",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "1상 진행 중이며 결과를 이 조회에서 확인하지 못했다.",
+              "kind": "analysis",
+              "certainty": "unverified",
+              "source_ids": [
+                "S65"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "항체 모달리티의 효력은 사람 Fc 수용체, 보체, NK 세포에 의존해 마우스 모델이 사람 반응을 충분히 반영하지 못할 수 있다는 것은 일반 지식이며 CD38 항체 모델에 대한 직접 확인은 이 조회에 없다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "daratumumab과 isatuximab의 종간 교차반응성과 독성시험 종 정보는 라벨 비임상 항목을 읽지 않아 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "FDA 비임상 리뷰에서 확인할 것. 사람 특이 항체이면 동물 독성 자료의 해석에 한계가 있다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "말초 NK 세포 감소는 daratumumab 치료의 약력학 변화로 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S29"
+        ]
+      },
+      {
+        "text": "항체 매개 거부반응 2상에서 공여자 특이 항체 수준, 말초 NK 세포 수, 공여자 유래 무세포 DNA가 이차 평가변수였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "항CD38 항체 정맥투여는 SARCLISA 라벨에서 중증 감염 46%, 치명 감염 4.7%를 기재하며 daratumumab 정맥 라벨은 중증 감염 22.6%를 기재한다. 서로 다른 임상 풀링이며 직접 비교가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S1"
+        ],
+        "note": "cross_trial_not_comparable"
+      },
+      {
+        "text": "자가면역 확장에서 felzartamab 막성 신증 1b/2a상의 부분 단백뇨 관해는 26명 중 9명(34.6%)이고 면역학적 반응률(76.9%)보다 낮아 면역 반응이 임상 관해로 이어지는 정도는 제한적이다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "자가면역 확장에서 CD38 항체의 효과가 지속되는지, 반복 투여 시 감염과 저감마글로불린혈증이 어떻게 변하는지 확인되지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S25",
+          "S56"
+        ]
+      },
+      {
+        "text": "항CD38 항체 이후 재발 환자에서 삼중특이 T세포 인게이저의 효과와 안전성은 임상 결과가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S65"
+        ]
+      },
+      {
+        "text": "daratumumab과 isatuximab 사이의 효력 우열과 교차 내성 여부는 직접 비교 3상이 없어 불분명하다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S37"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "항CD38 IgG1 항체 정맥투여(daratumumab, isatuximab)",
+        "binding_site": "CD38 세포외 도메인. 두 항체의 결합 부위 차이는 1차 논문으로 확인하지 못했다",
+        "resistance": "치료 후 CD38 발현 감소, 보체 억제 분자, NK 세포 표현형 변화",
+        "assessment": {
+          "text": "두 항체가 FDA 승인을 받았고 다발골수종에서 병용 요법으로 무진행생존을 개선했다. 정맥 투여는 첫 투여에서 길고 주입 반응이 흔하다(daratumumab 첫 16 mg/kg 투여에서 37%).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S35"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "modality": "항CD38 항체 피하투여(daratumumab and hyaluronidase-fihj, 피하 isatuximab)",
+        "binding_site": "정맥 제형과 같은 항체. daratumumab은 hyaluronidase 병용, isatuximab은 IRAKLIA에서 온바디 주입기 사용(SARCLISA ESCENA 라벨의 투여 기구는 읽지 않음)",
+        "resistance": "정맥 제형과 같음",
+        "assessment": {
+          "text": "피하 daratumumab은 COLUMBA에서 반응률(41% 대 37%)과 최저 농도가 정맥과 비열등했고, 피하 isatuximab은 IRAKLIA에서 반응률(71.1% 대 70.5%)과 최저 농도가 비열등했다. 주입 반응은 피하에서 낮다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S23",
+            "S2",
+            "S4"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "자가면역 확장용 항CD38 항체(felzartamab, mezagitamab, lumrotatug)",
+        "binding_site": "미확인(1차 자료 미조회)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "felzartamab이 항체 매개 거부반응과 막성 신증에서 단기 2상 근거를 보였고 3상 3건이 진행 중이다. mezagitamab은 IgA 신증과 ITP 3상, lumrotatug(CM313)는 ITP와 루푸스 등 2상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S54",
+            "S59",
+            "S63"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "삼중특이 T세포 인게이저(ISB 2001, CD38 x BCMA x CD3)",
+        "binding_site": "CD38, BCMA, CD3 세 부위. 구조 세부는 미확인",
+        "resistance": "미확인. 전임상은 면역 회피 기전을 극복한다고 보고",
+        "assessment": {
+          "text": "ISB 2001은 전임상에서 종양 세포독성을 보였고 정량 시스템 약리 모델 논문이 1상 설계를 지원했다. 임상은 1상 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38",
+            "S39",
+            "S65"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "CD38는 적혈구 표면에서도 항체와 결합해 혈액은행 검사 간섭을 일으킨다. NK 세포와 면역 조절 세포에도 있어 항체 치료로 줄어든다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S30",
+            "S29"
+          ],
+          "note": "조직별 발현량 수치와 생명 유지 조직 발현 여부는 이 조회에서 확인하지 못했다(Human Protein Atlas 미조회)."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "on-target로 해석되는 독성은 NK 세포 감소, 적혈구 결합에 의한 혈액은행 검사 간섭, 형질세포 감소에 따른 면역글로불린 감소다. 감염과 주입 반응의 표적 귀속은 라벨에서 분리되지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S30",
+            "S25"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "항CD38 항체 계열 전반에 주입 반응, 감염, 호중구 감소, 혈액은행 검사 간섭이 라벨에 있다. 피하 제형은 전신 투여 반응이 낮다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S4"
+          ],
+          "note": "수치는 서로 다른 임상 풀링이며 직접 비교가 아니다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "용량 제한 독성 대비 치료 용량 비율을 산출할 자료를 확보하지 못했다. 1/2상에서 최대 내약 용량은 확인되지 않았다고 보고되었다(Lokhorst 2015)."
+      },
+      "toxicity_items": [
+        {
+          "event": "혈액은행 검사 간섭, 간접 항글로불린 검사(간접 쿰스) 위양성",
+          "rate": "isatuximab 병용 검사 양성 68%(Isa-Pd 검사 환자), 63%(Isa-Kd). daratumumab 라벨은 빈도 미기재(결합이 적혈구에서 일어남)",
+          "drug": "daratumumab, isatuximab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "적혈구 CD38에 항체가 결합해 간접 항글로불린 검사가 양성이 되고 약 6개월 지속될 수 있다. ABO와 Rh 혈액형 판정은 영향받지 않는다. 투여 전 혈액형과 선별 검사를 하고 혈액은행에 통보해야 하며 dithiothreitol 처리 적혈구로 간섭을 해소할 수 있다. 응급 수혈 시 비교차 ABO/RhD 적합 적혈구가 사용될 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S3",
+              "S33",
+              "S34"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "혈청 단백 전기영동과 면역고정 검사 간섭(완전 관해 판정에 영향)",
+          "rate": "미확인",
+          "drug": "daratumumab, isatuximab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "항체가 IgG kappa이므로 M-단백 모니터링 검사에서 검출되어 IgG kappa 골수종의 완전 관해와 진행 판정에 영향을 줄 수 있다. 약리 독성이 아니라 분석 간섭이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주입 반응 또는 전신 투여 반응",
+          "rate": "DARZALEX 정맥 37%(첫 16 mg/kg 투여, 라벨 풀링 N=2,066). SARCLISA 정맥 35%(3등급 이상 1.2%, N=592). DARZALEX FASPRO 7%(N=1,446). SARCLISA ESCENA 3.2%(N=411). IRAKLIA 주입 반응 1.5%(피하) 대 25.0%(정맥)",
+          "drug": "daratumumab 정맥, daratumumab 피하, isatuximab 정맥, isatuximab 피하",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "전처치(항히스타민, 아세트아미노펜, 코르티코스테로이드)와 투여 속도 조절로 관리한다. 아나필락시스는 isatuximab에서 1% 미만이며 daratumumab 라벨은 치명 사례를 보고한다. 서로 다른 임상이며 직접 비교가 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S4",
+              "S23"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "felzartamab 주입 관련 반응과 저감마글로불린혈증",
+          "rate": "막성 신증 1b/2a: 주입 관련 반응 29.0%, 저감마글로불린혈증 25.8%(n=31). 항체 매개 거부반응 2상: 경증 또는 중등도 주입 반응 felzartamab군 11명 중 8명",
+          "drug": "felzartamab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "형질세포 감소에 따른 면역글로불린 감소는 CD38 표적 효과로 해석되나 라벨이나 논문에서 기전 귀속을 명시하지는 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S25",
+              "S24"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "중증 및 치명 감염",
+          "rate": "DARZALEX 정맥 풀링: 중증 22.6%, 3등급 이상 24.3%, 치명 1.2%. DARZALEX FASPRO 풀링: 중증 24%, 3등급 이상 22%, 치명 2.5%. SARCLISA 풀링: 중증 46%, 3등급 이상 43%, 치명 4.7%",
+          "drug": "daratumumab, isatuximab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "가장 흔한 중증 감염은 폐렴이다. 병용 요법(렌날리도마이드, 보르테조밉 등) 효과가 섞여 있어 항체 단독 기여는 분리되지 않는다. 라벨은 항생제 예방 투여를 권고한다. MAIA와 ALCYONE 풀링 감염 분석 논문이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S3",
+              "S40"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "호중구 감소",
+          "rate": "SARCLISA 풀링: 검사값 기준 81%, 3등급 이상 52%, 발열성 호중구 감소 4%. daratumumab은 병용 요법의 호중구 감소를 악화시킨다고 라벨이 기재",
+          "drug": "isatuximab, daratumumab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "병용 요법 효과와 분리되지 않는다. 라벨은 정기 혈구 계수와 필요 시 성장 인자 사용을 권고한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "NK 세포 감소",
+          "rate": "미확인",
+          "drug": "daratumumab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "daratumumab 치료로 말초 NK 세포가 줄어드는 것이 보고되었고 CD38 양성 면역 조절 세포도 고갈된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S29"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "이차 원발성 악성종양",
+          "rate": "미확인",
+          "drug": "isatuximab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "SARCLISA 라벨의 경고 및 주의 항목에 이차 원발성 악성종양이 있다. 빈도와 기전 귀속은 이 조회에서 읽지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "사이토카인 방출 증후군 등 T세포 인게이저 계열 독성",
+          "rate": "미확인",
+          "drug": "ISB 2001",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "ISB 2001의 임상 안전성 자료를 확인하지 못했다. 계열 독성이 있을 수 있다는 일반 지식이며 ISB 2001 자료가 아니다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S65"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "다발골수종 발생 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "다발골수종",
+          "note": "1차 역학 자료를 확인하지 못해 수치를 적지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "고위험 지속성 골수종 대조군 5년 무진행생존율(AQUILA 능동 감시)",
+          "value": "40.8",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ],
+          "unit": "퍼센트",
+          "arm": "active monitoring",
+          "population": "고위험 지속성 다발골수종",
+          "trial_id": "NCT03301220",
+          "note": "유병률이 아니라 질환 진행 위험의 참고 값이다. 대조군 단일 군 수치.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "항PLA2R 양성 막성 신증 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "원발성 막성 신증",
+          "note": "1차 자료를 확인하지 못했다.",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "daratumumab (DARZALEX, DARZALEX FASPRO)",
+          "criterion": "다발골수종, 고위험 지속성 골수종, AL 아밀로이드증으로 진단. 적응증 문구에서 CD38 발현 검사 요건은 확인되지 않는다",
+          "assay": "해당 없음(질환 진단 기준)",
+          "source_ids": [
+            "S1",
+            "S2"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "isatuximab (SARCLISA, SARCLISA ESCENA)",
+          "criterion": "다발골수종(전처치 라인과 병용 요법별). 적응증 문구에서 CD38 발현 검사 요건은 확인되지 않는다",
+          "assay": "해당 없음(질환 진단 기준)",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "felzartamab 막성 신증 1b/2a상(M-PLACE, NCT04145440)",
+          "criterion": "항PLA2R 자가항체 양성 원발성 막성 신증, 신규 또는 재발(코호트 1)과 면역억제 불응(코호트 2)",
+          "assay": "항PLA2R 항체 검사(검사법 미확인)",
+          "source_ids": [
+            "S25",
+            "S57"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "felzartamab 항체 매개 거부반응 2상(NCT05021484)",
+          "criterion": "이식 후 180일 이상 지난 항체 매개 거부반응",
+          "assay": "신장 생검 조직학(Banff 기준 세부 미확인)",
+          "source_ids": [
+            "S24",
+            "S53"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "CD38 발현을 선별하는 동반진단은 승인 라벨에서 확인되지 않는다. 대신 투여 전 혈액은행 사전 검사(type and screen)와 통보가 운영상 필수다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3"
+          ],
+          "note": "막성 신증은 항PLA2R 항체 검사가 환자 선별에 쓰였다(M-PLACE)."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "1차 역학 자료를 확인하지 못해 추정하지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov에서 intervention 기준 daratumumab, isatuximab, felzartamab, mezagitamab, CM313, ISB 2001, modakafusp alfa, 'anti-CD38 antibody'를 검색했다. 승인은 openFDA 라벨과 Drugs@FDA로 확인했다. 집계는 약물 단위이며 연구자 주도 임상(예: 225Ac-daratumumab 방사성 접합체 1상)은 제외하고 note에만 적었다. Open Targets 26.12의 CD38 임상 후보는 7건(daratumumab, isatuximab, felzartamab, lumrotatug, mezagitamab, modakafusp alfa, erzotabart)이다. Y150(Wuhan YZY) 1상은 완료로 표시되어 있으나 상세 확인을 하지 않아 표에 넣지 않았다. 미국 외 승인(EU, 일본, 중국)은 확인하지 못했다.",
+      "programs": [
+        {
+          "drug": "daratumumab (DARZALEX)",
+          "company": "Janssen Biotech (Johnson & Johnson)",
+          "modality": "항CD38 IgG1 항체 정맥투여",
+          "highest_phase": "승인",
+          "line": "1차(이식 적격과 부적격 병용)부터 3차 이상 단독까지",
+          "indication": "다발골수종",
+          "key_trials": [
+            "NCT02076009",
+            "NCT02136134",
+            "NCT02252172",
+            "NCT02195479"
+          ],
+          "status": "FDA 최초 승인 2015-11-16(BLA761036). 라벨 효력 2026-11-10",
+          "source_ids": [
+            "S1",
+            "S5",
+            "S41",
+            "S42",
+            "S43",
+            "S44"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "daratumumab and hyaluronidase-fihj (DARZALEX FASPRO)",
+          "company": "Janssen Biotech (Johnson & Johnson)",
+          "modality": "항CD38 항체 피하투여",
+          "highest_phase": "승인",
+          "line": "다발골수종 1차 이상 병용과 단독, 고위험 지속성 골수종, AL 아밀로이드증",
+          "indication": "다발골수종, 고위험 지속성 골수종, AL 아밀로이드증",
+          "key_trials": [
+            "NCT03277105",
+            "NCT03710603",
+            "NCT03201965",
+            "NCT03301220"
+          ],
+          "status": "FDA 최초 승인 2020-05-01(BLA761145). 라벨 효력 2026-10-12",
+          "source_ids": [
+            "S2",
+            "S6",
+            "S46",
+            "S45",
+            "S47",
+            "S48"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "isatuximab-irfc (SARCLISA)",
+          "company": "Sanofi",
+          "modality": "항CD38 IgG1 항체 정맥투여",
+          "highest_phase": "승인",
+          "line": "재발 또는 불응 2차 이상 병용, 이식 부적격 신규 진단 병용",
+          "indication": "다발골수종",
+          "key_trials": [
+            "NCT02990338",
+            "NCT03275285",
+            "NCT03319667"
+          ],
+          "status": "FDA 최초 승인 2020-03-02(BLA761113). 라벨 효력 2026-07-07",
+          "source_ids": [
+            "S3",
+            "S7",
+            "S49",
+            "S50",
+            "S51"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "isatuximab-irfc (SARCLISA ESCENA)",
+          "company": "Sanofi",
+          "modality": "항CD38 항체 피하투여",
+          "highest_phase": "승인",
+          "line": "재발 또는 불응 1차 이상 병용, 이식 부적격 신규 진단 병용",
+          "indication": "다발골수종",
+          "key_trials": [
+            "NCT05405166"
+          ],
+          "status": "FDA 최초 승인 2026-07-09(BLA761445). 라벨 효력 2026-07-10",
+          "source_ids": [
+            "S4",
+            "S8",
+            "S52"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "felzartamab",
+          "company": "Biogen (중국 권리는 TJ Biopharma에서 2026-04 Biogen이 취득)",
+          "modality": "항CD38 IgG1 항체",
+          "highest_phase": "3상",
+          "line": "해당 없음",
+          "indication": "항체 매개 거부반응, IgA 신증, 원발성 막성 신증, 다발골수종(중국 허가 심사)",
+          "key_trials": [
+            "NCT06685757",
+            "NCT06935357",
+            "NCT06962800"
+          ],
+          "status": "3상 3건 진행(AMR 1차 평가 완료 2026-11-04 등록상, IgAN 2027-05-31, PMN 2030-01-28). 다발골수종은 중국 NMPA BLA 심사 중이라고 회사가 기재",
+          "source_ids": [
+            "S54",
+            "S55",
+            "S56",
+            "S71"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "mezagitamab (TAK-079)",
+          "company": "Takeda",
+          "modality": "항CD38 IgG1 항체 피하투여",
+          "highest_phase": "3상",
+          "line": "해당 없음",
+          "indication": "IgA 신증, 만성 원발성 ITP, 항체 매개 거부반응(2상)",
+          "key_trials": [
+            "NCT06963827",
+            "NCT06722235",
+            "NCT07613359"
+          ],
+          "status": "3상 2건 모집 중(IgAN 1차 평가 2028-09, ITP 2028-03 등록상)",
+          "source_ids": [
+            "S59",
+            "S60",
+            "S61"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "lumrotatug (CM313)",
+          "company": "Keymed Biosciences(중국), Timberlyne Therapeutics(중국 외)",
+          "modality": "항CD38 항체 피하투여",
+          "highest_phase": "3상",
+          "line": "해당 없음",
+          "indication": "다발골수종(CM336 병용 3상 미개시), ITP, 루푸스 등 2상",
+          "key_trials": [
+            "NCT07910903",
+            "NCT06594146",
+            "NCT06791772"
+          ],
+          "status": "3상 NCT07910903은 NOT_YET_RECRUITING(2026-12 시작 예정). 자가면역은 2상",
+          "source_ids": [
+            "S62",
+            "S63",
+            "S64",
+            "S73"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "ISB 2001",
+          "company": "AbbVie(라이선스 도입), Ichnos Glenmark Innovation",
+          "modality": "CD38 x BCMA x CD3 삼중특이 T세포 인게이저",
+          "highest_phase": "1상",
+          "line": "재발 또는 불응(항CD38 이후 포함)",
+          "indication": "다발골수종",
+          "key_trials": [
+            "NCT05862012"
+          ],
+          "status": "1상 TRIgnite-1 모집 중, 1차 평가 완료 2028-07 등록상",
+          "source_ids": [
+            "S65",
+            "S72"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "drug": "HLX15 (daratumumab 바이오시밀러)",
+          "company": "Shanghai Henlius Biotech",
+          "modality": "항CD38 항체 바이오시밀러(정맥)",
+          "highest_phase": "3상",
+          "line": "신규 진단 병용",
+          "indication": "다발골수종",
+          "key_trials": [
+            "NCT06895512"
+          ],
+          "status": "3상 NOT_YET_RECRUITING(등록상)",
+          "source_ids": [
+            "S69"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "daratumumab 정맥 + lenalidomide + dexamethasone",
+        "trial_id": "NCT02076009",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비(중간 분석)",
+            "value": "0.37",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "arm": "daratumumab 병용",
+            "population": "재발 또는 불응 다발골수종 1회 이상 치료 (n=569)",
+            "trial_id": "NCT02076009",
+            "ci": "95% CI 0.27-0.52",
+            "effect_measure": "hazard_ratio",
+            "comparator": "lenalidomide + dexamethasone"
+          },
+          {
+            "name": "전체 반응률",
+            "value": "92.9 대 76.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "unit": "퍼센트",
+            "arm": "daratumumab 병용 대 대조",
+            "population": "POLLUX 중간 분석",
+            "trial_id": "NCT02076009",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주입 반응과 호중구 감소가 대조보다 많았다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "daratumumab 정맥 + bortezomib + dexamethasone",
+        "trial_id": "NCT02136134",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비(중간 분석)",
+            "value": "0.39",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "arm": "daratumumab 병용",
+            "population": "재발 또는 불응 다발골수종 (n=498)",
+            "trial_id": "NCT02136134",
+            "ci": "95% CI 0.28-0.53",
+            "effect_measure": "hazard_ratio",
+            "comparator": "bortezomib + dexamethasone"
+          },
+          {
+            "name": "12개월 무진행생존율",
+            "value": "60.7 대 26.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "unit": "퍼센트",
+            "arm": "daratumumab 병용 대 대조",
+            "population": "CASTOR 중간 분석",
+            "trial_id": "NCT02136134",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주입 반응, 혈소판 감소, 호중구 감소가 대조보다 많았다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "daratumumab + lenalidomide + dexamethasone (이식 부적격 신규 진단)",
+        "trial_id": "NCT02252172",
+        "metrics": [
+          {
+            "name": "30개월 무진행생존율",
+            "value": "70.6 대 55.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "퍼센트",
+            "arm": "daratumumab 병용 대 대조",
+            "population": "이식 부적격 신규 진단 다발골수종 (n=737)",
+            "trial_id": "NCT02252172",
+            "ci": "위험비 0.56(95% CI 0.43-0.73)",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "미세잔존병 음성률",
+            "value": "24.2 대 7.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "퍼센트",
+            "arm": "daratumumab 병용 대 대조",
+            "population": "MAIA",
+            "trial_id": "NCT02252172",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "호중구 감소와 폐렴이 daratumumab군에서 더 많았다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "daratumumab 피하 + VRd (이식 적격 신규 진단)",
+        "trial_id": "NCT03710603",
+        "metrics": [
+          {
+            "name": "48개월 무진행생존율",
+            "value": "84.3 대 67.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "퍼센트",
+            "arm": "D-VRd 대 VRd",
+            "population": "이식 적격 신규 진단 다발골수종 (n=709)",
+            "trial_id": "NCT03710603",
+            "ci": "위험비 0.42(95% CI 0.30-0.59)",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "미세잔존병 음성률",
+            "value": "75.2 대 47.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "퍼센트",
+            "arm": "D-VRd 대 VRd",
+            "population": "PERSEUS",
+            "trial_id": "NCT03710603",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응은 양 군 대부분에서 발생했고 호중구 감소가 62.1% 대 51.0%였다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "daratumumab 피하 vs 정맥",
+        "trial_id": "NCT03277105",
+        "metrics": [
+          {
+            "name": "전체 반응률",
+            "value": "41 대 37",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "퍼센트",
+            "arm": "피하 대 정맥",
+            "population": "3회 이상 치료받은 재발 또는 불응 다발골수종 (n=522)",
+            "trial_id": "NCT03277105",
+            "ci": "상대위험 1.11(95% CI 0.89-1.37)",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "최저 농도 기하평균 비",
+            "value": "107.93",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "unit": "퍼센트",
+            "arm": "피하 대 정맥",
+            "population": "COLUMBA",
+            "trial_id": "NCT03277105",
+            "ci": "90% CI 95.74-121.67",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "비열등성 기준 충족, 안전성 프로파일이 개선되었다고 저자가 결론(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "daratumumab 피하 단독 (고위험 지속성 골수종)",
+        "trial_id": "NCT03301220",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.49",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "arm": "daratumumab 피하 단독",
+            "population": "고위험 지속성 다발골수종 (n=390)",
+            "trial_id": "NCT03301220",
+            "ci": "95% CI 0.36-0.67",
+            "effect_measure": "hazard_ratio",
+            "comparator": "active monitoring"
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.52",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "arm": "daratumumab 피하 단독",
+            "population": "AQUILA",
+            "trial_id": "NCT03301220",
+            "ci": "95% CI 0.27-0.98",
+            "effect_measure": "hazard_ratio",
+            "comparator": "active monitoring"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 가장 흔한 이상반응은 고혈압(5.7% 대 4.6%)이었다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "daratumumab 피하 + bortezomib + cyclophosphamide + dexamethasone (AL 아밀로이드증)",
+        "trial_id": "NCT03201965",
+        "metrics": [
+          {
+            "name": "혈액학적 완전 반응률",
+            "value": "53.3 대 18.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "퍼센트",
+            "arm": "daratumumab 병용 대 VCd",
+            "population": "신규 진단 AL 아밀로이드증 (n=388)",
+            "trial_id": "NCT03201965",
+            "ci": "상대위험 2.9(95% CI 2.1-4.1)",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 림프구 감소 13.0%, 폐렴 7.8%, 심부전 6.2%가 흔했다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "isatuximab + pomalidomide + dexamethasone",
+        "trial_id": "NCT02990338",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "11.5 대 6.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "unit": "개월",
+            "arm": "isatuximab 병용 대 Pd",
+            "population": "2회 이상 치료받은 재발 또는 불응 다발골수종 (n=307)",
+            "trial_id": "NCT02990338",
+            "ci": "위험비 0.596(95% CI 0.44-0.81)",
+            "effect_measure": "median"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주입 반응 38%가 isatuximab군에서만 있었다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "isatuximab + carfilzomib + dexamethasone",
+        "trial_id": "NCT03275285",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.53",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "arm": "isatuximab 병용",
+            "population": "1-3회 치료받은 재발 다발골수종 (n=302)",
+            "trial_id": "NCT03275285",
+            "ci": "99% CI 0.32-0.89",
+            "effect_measure": "hazard_ratio",
+            "comparator": "carfilzomib + dexamethasone"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 77% 대 67%, 치료 중단 8% 대 14%였다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "isatuximab + VRd (이식 부적격 신규 진단)",
+        "trial_id": "NCT03319667",
+        "metrics": [
+          {
+            "name": "60개월 무진행생존율",
+            "value": "63.2 대 45.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "unit": "퍼센트",
+            "arm": "isatuximab + VRd 대 VRd",
+            "population": "이식 부적격 신규 진단 다발골수종 (n=446)",
+            "trial_id": "NCT03319667",
+            "ci": "위험비 0.60(98.5% CI 0.41-0.88)",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "새로운 안전성 신호는 관찰되지 않았다고 저자가 보고(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "isatuximab 피하 온바디 vs 정맥 + pomalidomide + dexamethasone",
+        "trial_id": "NCT05405166",
+        "metrics": [
+          {
+            "name": "전체 반응률",
+            "value": "71.1 대 70.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "퍼센트",
+            "arm": "피하 온바디 대 정맥",
+            "population": "1회 이상 치료받은 재발 또는 불응 다발골수종 (n=531)",
+            "trial_id": "NCT05405166",
+            "ci": "상대위험 1.008(95% CI 0.903-1.126)",
+            "effect_measure": "rate"
+          },
+          {
+            "name": "주입 반응 발생",
+            "value": "1.5 대 25.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "퍼센트",
+            "arm": "피하 온바디 대 정맥",
+            "population": "IRAKLIA",
+            "trial_id": "NCT05405166",
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 반응은 주사의 0.4%이고 모두 1-2등급이었다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "felzartamab (late 항체 매개 거부반응)",
+        "trial_id": "NCT05021484",
+        "metrics": [
+          {
+            "name": "24주 형태학적 항체 매개 거부반응 해소",
+            "value": "9/11 대 2/10",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24"
+            ],
+            "arm": "felzartamab 대 위약",
+            "population": "이식 후 180일 이상 지난 항체 매개 거부반응 (n=22)",
+            "trial_id": "NCT05021484",
+            "ci": "위험비 0.23(95% CI 0.06-0.83), 차이 62 퍼센트포인트",
+            "note": "1차 평가변수는 안전성이었다.",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "경증 또는 중등도 주입 반응 8명, 중대 이상반응 1명 대 위약 4명(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "felzartamab (항PLA2R 양성 막성 신증)",
+        "trial_id": "NCT04145440",
+        "metrics": [
+          {
+            "name": "항PLA2R 역가 50% 이상 감소",
+            "value": "20/26",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "arm": "felzartamab",
+            "population": "평가 가능 26명(코호트 1 13/15, 코호트 2 7/11)",
+            "trial_id": "NCT04145440",
+            "note": "비대조 1b/2a상.",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "proportion"
+          },
+          {
+            "name": "부분 단백뇨 관해",
+            "value": "9/26",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "arm": "felzartamab",
+            "population": "평가 가능 26명",
+            "trial_id": "NCT04145440",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주입 관련 반응 29.0%, 저감마글로불린혈증 25.8%였다(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "lenalidomide + dexamethasone (POLLUX 대조군)",
+        "trial_id": "NCT02076009",
+        "metrics": [
+          {
+            "name": "12개월 무진행생존율",
+            "value": "60.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "unit": "퍼센트",
+            "arm": "lenalidomide + dexamethasone",
+            "population": "재발 또는 불응 다발골수종",
+            "trial_id": "NCT02076009"
+          }
+        ],
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "regimen": "bortezomib + dexamethasone (CASTOR 대조군)",
+        "trial_id": "NCT02136134",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "7.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "unit": "개월",
+            "arm": "bortezomib + dexamethasone",
+            "population": "재발 또는 불응 다발골수종",
+            "trial_id": "NCT02136134"
+          }
+        ],
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "regimen": "lenalidomide + dexamethasone (MAIA 대조군)",
+        "trial_id": "NCT02252172",
+        "metrics": [
+          {
+            "name": "30개월 무진행생존율",
+            "value": "55.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "퍼센트",
+            "arm": "lenalidomide + dexamethasone",
+            "population": "이식 부적격 신규 진단",
+            "trial_id": "NCT02252172"
+          }
+        ],
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "regimen": "bortezomib + lenalidomide + dexamethasone (PERSEUS 대조군)",
+        "trial_id": "NCT03710603",
+        "metrics": [
+          {
+            "name": "48개월 무진행생존율",
+            "value": "67.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "퍼센트",
+            "arm": "VRd",
+            "population": "이식 적격 신규 진단",
+            "trial_id": "NCT03710603"
+          }
+        ],
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "regimen": "pomalidomide + dexamethasone (ICARIA-MM 대조군)",
+        "trial_id": "NCT02990338",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "6.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "unit": "개월",
+            "arm": "pomalidomide + dexamethasone",
+            "population": "2회 이상 치료받은 재발 또는 불응",
+            "trial_id": "NCT02990338"
+          }
+        ],
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "regimen": "carfilzomib + dexamethasone (IKEMA 대조군)",
+        "trial_id": "NCT03275285",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "19.15",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "unit": "개월",
+            "arm": "carfilzomib + dexamethasone",
+            "population": "1-3회 치료받은 재발",
+            "trial_id": "NCT03275285",
+            "ci": "95% CI 15.77-미도달"
+          }
+        ],
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "regimen": "bortezomib + lenalidomide + dexamethasone (IMROZ 대조군)",
+        "trial_id": "NCT03319667",
+        "metrics": [
+          {
+            "name": "60개월 무진행생존율",
+            "value": "45.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "unit": "퍼센트",
+            "arm": "VRd",
+            "population": "이식 부적격 신규 진단",
+            "trial_id": "NCT03319667"
+          }
+        ],
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "regimen": "active monitoring (AQUILA 대조군)",
+        "trial_id": "NCT03301220",
+        "metrics": [
+          {
+            "name": "5년 무진행생존율",
+            "value": "40.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "퍼센트",
+            "arm": "active monitoring",
+            "population": "고위험 지속성 골수종",
+            "trial_id": "NCT03301220"
+          }
+        ],
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "GEN3014(erzotabart, Genmab) 항CD38 항체",
+        "stage_stopped": "1/2상, 스폰서가 개발 중단(NCT04824794)",
+        "reason": {
+          "text": "스폰서가 자료, 시장 환경, 전략 우선순위를 검토한 뒤 개발 중단을 결정했다고 등록 기록이 기재한다. 안전성이나 효능 문제의 명시는 확인되지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S66"
+          ]
+        },
+        "source_ids": [
+          "S66"
+        ]
+      },
+      {
+        "program": "modakafusp alfa(TAK-573, Open Targets가 CD38 연결 약물로 분류한 단백질 약물)",
+        "stage_stopped": "1/2상, 전략적 사유로 종료(NCT03215030)",
+        "reason": {
+          "text": "스폰서가 전략적 사유로 종료했다고 등록 기록이 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S67"
+          ]
+        },
+        "source_ids": [
+          "S67"
+        ]
+      },
+      {
+        "program": "STI-6129(Sorrento, 항CD38 항체약물접합체)",
+        "stage_stopped": "AL 아밀로이드증 1상 철회(NCT05692908)",
+        "reason": {
+          "text": "스폰서의 파산 신청으로 철회되었다. 임상 사유가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S68"
+          ]
+        },
+        "source_ids": [
+          "S68"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "다발골수종 항체 영역은 정맥, 피하, 신규 진단부터 후기 치료까지 승인되어 후발 항체의 진입 여지가 거의 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "text": "자가면역과 이식 거부는 승인 약물이 없고 적응증이 넓다(막성 신증, IgA 신증, 항체 매개 거부반응, ITP, 루푸스 등). 선도 felzartamab과 mezagitamab이 3상에 있어 결과 이후의 후발 진입 창은 좁아질 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S54",
+          "S55",
+          "S56",
+          "S59",
+          "S60"
+        ]
+      },
+      {
+        "text": "항CD38 항체 이후 재발과 CD38 저발현은 삼중특이 접근이 대형 제약사 소유로 1상이며, 다른 모달리티(CAR-T, 방사성 접합체 등)의 CD38 접근은 연구자 주도 1상에 그친다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S65",
+          "S72"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "felzartamab 항체 매개 거부반응 3상 Part A 결과 공개",
+        "why_it_matters": "이식 거부 영역에서 CD38 항체의 첫 3상 검증이다. 자가면역 확장 구간의 근거 수준(2상 22명)을 3상으로 끌어올릴 수 있다.",
+        "expected_date": "1차 평가 완료 2026-11-04(등록상). 결과 공개 시점 미확인",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "event": "felzartamab IgA 신증과 막성 신증 3상 결과",
+        "why_it_matters": "신장 질환 2개 적응증에서 단백뇨와 완전 관해 지표로 검증된다.",
+        "expected_date": "IgAN 2027-05-31, PMN 2030-01-28(등록상 1차 평가 완료)",
+        "source_ids": [
+          "S55",
+          "S56"
+        ]
+      },
+      {
+        "event": "mezagitamab IgA 신증과 ITP 3상 결과",
+        "why_it_matters": "felzartamab의 경쟁 항체로 피하 제형 차별성의 시험대다.",
+        "expected_date": "ITP 2028-03, IgAN 2028-09(등록상)",
+        "source_ids": [
+          "S60",
+          "S59"
+        ]
+      },
+      {
+        "event": "ISB 2001 1상(TRIgnite-1) 효능과 안전성 공개",
+        "why_it_matters": "AbbVie가 선급 7억 달러를 지급한 자산으로, 항CD38 이후 재발에서 CD38 x BCMA 접근의 첫 임상 근거가 된다.",
+        "expected_date": "1차 평가 완료 2028-07(등록상). 중간 결과 공개 시점 미확인",
+        "source_ids": [
+          "S65",
+          "S72"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Timberlyne Therapeutics",
+        "country": "미확인",
+        "stage": "CM313(lumrotatug)의 중국 외 권리 보유, 1.8억 달러 시리즈 A",
+        "funding": {
+          "text": "Keymed가 Timberlyne 지분 25.79%를 보유한 최대 주주이며 Bain Capital과 Venrock Healthcare Capital도 주요 주주라고 Keymed 공시가 기재한다. 시리즈 A 규모 1.8억 달러는 법무법인 보도에서 확인했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S73",
+            "S76"
+          ]
+        },
+        "source_ids": [
+          "S73",
+          "S76"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "TJ Biopharma",
+        "country": "중국",
+        "stage": "felzartamab 중국 권리를 2026-04 Biogen에 넘김. 다발골수종 NMPA BLA 제출 주체",
+        "funding": {
+          "text": "조달 내역과 상장 여부는 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S71"
+          ]
+        },
+        "source_ids": [
+          "S71"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Ichnos Glenmark Innovation (IGI)",
+        "country": "미확인",
+        "stage": "ISB 2001 보유 후 AbbVie에 라이선스 이전",
+        "funding": {
+          "text": "조달 내역과 상장 여부는 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S72"
+          ]
+        },
+        "source_ids": [
+          "S72"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-04-20",
+        "licensor": "TJ Biopharma",
+        "licensee": "Biogen",
+        "asset": "felzartamab(항CD38 항체)의 Greater China 권리",
+        "upfront": "1억 달러",
+        "milestones": "상업 및 매출 마일스톤 최대 7.5억 달러, 순매출 기준 중간 한 자릿수에서 낮은 두 자릿수 퍼센트 로열티",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S70",
+          "S71",
+          "S75"
+        ],
+        "note": "Biogen 투자자 페이지와 GlobeNewswire 배포문으로 1차 확인. 총 최대 8.5억 달러(1억 + 7.5억)이며 후보 파일의 금액과 일치한다. Biogen은 이미 HI-Bio 인수(2024-07)로 중국 외 권리를 가졌고 이번 거래로 전 세계 독점권을 확보했다. Biogen은 기존 MorphoSys(Novartis) 라이선스의 마일스톤과 로열티 의무도 부담한다. 구조는 권리 이전이라 deal_type을 other로 두었다.",
+        "deal_type": "other",
+        "value_total": "최대 8.5억 달러",
+        "date_precision": "day"
+      },
+      {
+        "date": "2025-07-10",
+        "licensor": "IGI Therapeutics SA(Ichnos Glenmark Innovation 자회사)",
+        "licensee": "AbbVie",
+        "asset": "ISB 2001(CD38 x BCMA x CD3 삼중특이 T세포 인게이저)",
+        "upfront": "7억 달러",
+        "milestones": "개발, 허가, 상업 마일스톤 최대 12.25억 달러, 순매출 기준 계단식 두 자릿수 로열티",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S72",
+          "S74"
+        ],
+        "note": "AbbVie 보도자료로 1차 확인. 후보 파일의 'global'과 달리 보도자료의 권리 지역은 북미, 유럽, 일본, Greater China이며 나머지 지역은 확인하지 못했다. 총액 약 19.25억 달러(7억 + 12.25억)는 후보 파일(19.2억)과 일치한다. 선급금은 규제 승인 조건부.",
+        "deal_type": "license",
+        "value_total": "최대 19.25억 달러(선급금과 최대 마일스톤 합, 로열티 제외)",
+        "date_precision": "day"
+      },
+      {
+        "date": "2025-01-09",
+        "licensor": "Keymed Biosciences (Chengdu) Co., Ltd.(Keymed Biosciences Inc. 완전 자회사)",
+        "licensee": "Timberlyne Therapeutics",
+        "asset": "CM313(lumrotatug, 인간화 항CD38 단클론항체)의 중국 본토, 홍콩, 마카오, 대만을 제외한 전 세계 권리",
+        "upfront": "3천만 달러(선급금과 단기 지급 합계)",
+        "milestones": "개발과 매출 마일스톤 최대 3.375억 달러, 순매출 기준 계단식 로열티(요율 미공개)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S73",
+          "S76"
+        ],
+        "note": "HKEX 공시(2025-01-10, 계약 체결 2025-01-09)로 1차 확인. 후보 파일의 3.7억 달러는 3천만 + 3.375억의 합계(3.675억)와 일치한다. 계약 체결과 함께 Timberlyne이 1.8억 달러 시리즈 A를 마쳤고 Keymed가 지분 25.79%를 보유한다. BioWorld 제목의 3.37억 달러는 마일스톤만 센 값으로 보인다는 것은 추정이다.",
+        "deal_type": "license",
+        "value_total": "최대 3.675억 달러(선급금 3천만 + 마일스톤 3.375억, 로열티 제외)",
+        "date_precision": "day"
+      },
+      {
+        "date": "2024-07",
+        "licensor": "Human Immunology Biosciences (HI-Bio) 주주",
+        "licensee": "Biogen",
+        "asset": "HI-Bio(felzartamab의 중국 외 권리 보유 회사) 인수",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S71"
+        ],
+        "note": "2026-04-20 Biogen 보도자료에 '2024년 7월 HI-Bio 인수'가 언급되어 있다. 인수 보도자료 원문을 확인하지 못해 금액은 적지 않았다.",
+        "deal_type": "acquisition",
+        "date_precision": "month"
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore가 사용 한도 초과로 거절했다(2027-01-22 재설정). Orange Book, Purple Book, Google Patents는 이 세션에서 조회하지 않았다. 특허 만료와 바이오시밀러 진입 시점은 미확인."
+    },
+    "thesis_breakers": [
+      {
+        "text": "felzartamab 항체 매개 거부반응 또는 신장 질환 3상이 1차 평가변수를 충족하지 못하면 자가면역 확장 가설의 신뢰도가 크게 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S54",
+          "S55",
+          "S56"
+        ]
+      },
+      {
+        "text": "반복 투여 자가면역 적응증에서 감염과 저감마글로불린혈증 부담이 다발골수종의 항암 치료 맥락보다 허용되기 어려우면 이익 대 위험이 맞지 않는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25",
+          "S1"
+        ]
+      },
+      {
+        "text": "ISB 2001 1상에서 사이토카인 방출 증후군 등 독성이 효능을 상쇄하거나 BCMA 단독 이중특이 대비 이점이 없으면 CD38 x BCMA 접근의 차별성이 사라진다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S65"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "felzartamab 항체 매개 거부반응 3상 Part A 결과(NCT06685757)",
+        "expected_date": "2026-11-04 1차 평가 완료(등록상). 결과 공개 시점 미확인",
+        "certainty": "estimate",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "event": "CM336 + CM313 3상 시작(NCT07910903)",
+        "expected_date": "2026-12(등록상)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      {
+        "event": "felzartamab IgA 신증 3상 1차 평가 완료(NCT06935357)",
+        "expected_date": "2027-05-31(등록상)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "event": "IMROZ 최종 분석 시점(NCT03319667)",
+        "expected_date": "2027-04-05(등록상 1차 평가 완료)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S51"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 범위를 모달리티와 적응증으로 어떻게 정의했는가(다발골수종 항체, 자가면역과 이식 거부 확장, 삼중특이 T세포 인게이저). 범위별 근거 수준과 환자 수를 분리해 제시했는가.",
+      "자가면역 확장의 근거가 소규모 2상(항체 매개 거부반응 22명)과 비대조 1b/2a상임을 가치 평가에 반영했는가. 3상 결과 전후 시나리오를 나눴는가.",
+      "항체 계열의 감염과 저감마글로불린혈증 부담이 반복 투여가 필요한 자가면역에서 허용 가능한지, 장기 자료가 있는가.",
+      "혈액은행 검사 간섭(간접 항글로불린 검사 양성 약 6개월 지속)의 운영 부담이 이식 환자(수혈 빈도가 높은 군)에서 문제가 되는지 확인했는가.",
+      "항CD38 이후 재발 환자에서 CD38 x BCMA x CD3 접근과 BCMA 단독 이중특이 및 CAR-T의 차별성을 어떻게 비교했는가. ISB 2001 임상 자료가 있는가.",
+      "특허 만료, 바이오시밀러(HLX15 등) 진입, 피하 제형 보호 기간을 확인했는가(이 파일은 특허 조사를 하지 못했다)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "표적의 임상적 타당성이 충분히 입증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "다발골수종 항체 요법에서는 무작위 3상 다수가 무진행생존을 개선했고(POLLUX 위험비 0.37, MAIA 30개월 70.6% 대 55.6%, PERSEUS 48개월 84.3% 대 67.7%, IMROZ 60개월 63.2% 대 45.2%) FDA 승인이 있다. 다만 자가면역과 이식 거부로의 확장은 22명 2상과 비대조 1b/2a상 수준이므로 모달리티와 적응증별로 구분해 답해야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S14",
+            "S16",
+            "S22",
+            "S24",
+            "S25",
+            "S1"
+          ]
+        },
+        "source_ids": [
+          "S12",
+          "S14",
+          "S16",
+          "S22",
+          "S24",
+          "S25"
+        ]
+      },
+      {
+        "question": "안전성 우려는 무엇인가.",
+        "answer_logic": {
+          "text": "주입 반응(daratumumab 정맥 37%, isatuximab 35%), 중증 감염(daratumumab 22.6%, isatuximab 46%), 호중구 감소, 그리고 적혈구 CD38 결합에 따른 혈액은행 검사 간섭이 주된 항목이다. 피하 제형은 전신 투여 반응이 낮다. 수치는 서로 다른 임상 풀링이며 직접 비교가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S2",
+            "S23"
+          ]
+        },
+        "source_ids": [
+          "S1",
+          "S3",
+          "S2",
+          "S23"
+        ]
+      },
+      {
+        "question": "최근 거래는 어떤 의미인가.",
+        "answer_logic": {
+          "text": "2025-07 AbbVie가 ISB 2001(CD38 x BCMA x CD3)에 선급 7억 달러와 최대 12.25억 달러 마일스톤을, 2025-01 Timberlyne이 CM313에 3천만 달러와 최대 3.375억 달러를, 2026-04 Biogen이 felzartamab 중국 권리에 1억 달러와 최대 7.5억 달러를 지급하기로 했다. 대형 제약사가 다발골수종 외 영역과 삼중특이 접근에 자금을 투입하고 있다는 신호다. 각 금액은 보도자료와 공시 기준이며 성공확률과 무관하다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S72",
+            "S73",
+            "S70"
+          ]
+        },
+        "source_ids": [
+          "S72",
+          "S73",
+          "S70"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome R-HSA-8938076 (CD38 hydrolyses NAD+ to NAM and ADP-ribose)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "CD38 효소 반응의 표준 항목. 기질과 산물, 문헌 4건이 연결됨.",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "name": "dithiothreitol 처리 적혈구를 쓴 항체 선별 검사",
+        "type": "혈액은행 검사 방법",
+        "vendor_or_source": "Transfusion 논문",
+        "note": "daratumumab 간섭 해소법. 국제 검증 논문이 있다.",
+        "source_ids": [
+          "S33",
+          "S34"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상 등록",
+        "vendor_or_source": "NIH/NLM",
+        "note": "경쟁 프로그램 집계에 사용한 검색 도구.",
+        "source_ids": [
+          "S65"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12 CD38",
+        "type": "표적 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "임상 후보 7건, 연관 질환 926건(점수는 임상 성공확률이 아니다).",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "26308596",
+        "title": "Targeting CD38 with Daratumumab Monotherapy in Multiple Myeloma",
+        "why": "CD38 항체의 첫 임상 근거와 최대 내약 용량 미확인 보고"
+      },
+      {
+        "pmid": "27705267",
+        "title": "Daratumumab, Lenalidomide, and Dexamethasone for Multiple Myeloma (POLLUX)",
+        "why": "daratumumab 재발 환자 무작위 3상의 시작점",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "38084760",
+        "title": "Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone for Multiple Myeloma (PERSEUS)",
+        "why": "이식 적격 신규 진단에서 피하 daratumumab 4제 요법 3상",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "31735560",
+        "title": "Isatuximab plus pomalidomide and low-dose dexamethasone versus pomalidomide and low-dose dexamethasone (ICARIA-MM)",
+        "why": "isatuximab 최초 3상",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "38832972",
+        "title": "Isatuximab, Bortezomib, Lenalidomide, and Dexamethasone for Multiple Myeloma (IMROZ)",
+        "why": "isatuximab 신규 진단 3상",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "39652675",
+        "title": "Daratumumab or Active Monitoring for High-Risk Smoldering Multiple Myeloma (AQUILA)",
+        "why": "질환 조기 개입에서 전체생존 이익",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "38804514",
+        "title": "A Randomized Phase 2 Trial of Felzartamab in Antibody-Mediated Rejection",
+        "why": "자가면역 확장의 무작위 위약 대조 근거",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "pmid": "39291206",
+        "title": "Phase 1b/2a Study of Felzartamab in Anti-PLA2R Autoantibody-Positive Primary Membranous Nephropathy",
+        "why": "막성 신증 비대조 근거와 감염, 저감마글로불린혈증 수치",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "pmid": "39261676",
+        "title": "ISB 2001 trispecific T cell engager shows strong tumor cytotoxicity and overcomes immune escape mechanisms of multiple myeloma cells",
+        "why": "삼중특이 모달리티의 전임상 근거",
+        "source_ids": [
+          "S38"
+        ]
+      },
+      {
+        "pmid": "25764134",
+        "title": "Resolving the daratumumab interference with blood compatibility testing",
+        "why": "혈액은행 검사 간섭 해소 방법",
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "형질세포 질환의 CD38 고발현(다발골수종, AL 아밀로이드증, 고위험 지속성 골수종)",
+      "category": "발현 수준 구간",
+      "description": {
+        "text": "다발골수종 세포는 CD38를 균일하게 과발현하며, AL 아밀로이드증은 CD38 양성 클론 형질세포가 만드는 경쇄가 침착해 생기는 질환이다. 항CD38 항체의 FDA 승인 적응증은 모두 이 구간에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S18",
+          "S2"
+        ]
+      },
+      "source_ids": [
+        "S26",
+        "S18",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "modalities": [
+        "항CD38 IgG1 항체 정맥투여",
+        "항CD38 항체 피하투여",
+        "삼중특이 T세포 인게이저"
+      ],
+      "biomarker": "승인 라벨의 적응증 문구에서 CD38 발현 검사 요건이 확인되지 않는다. 질환 정의(다발골수종, AL 아밀로이드증, 고위험 지속성 골수종)로 선별한다.",
+      "note": "다발골수종 안에서도 신규 진단, 재발 또는 불응, 이식 적격 여부로 병용 요법이 갈리지만 표적 변이의 구분이 아니므로 하나의 구간으로 묶었다."
+    },
+    {
+      "id": "V2",
+      "name": "자가항체 매개 질환과 이식 거부로의 확장(막성 신증, IgA 신증, 항체 매개 거부반응, ITP, 루푸스 등)",
+      "category": "기타",
+      "description": {
+        "text": "자가항체나 공여자 특이 항체를 만드는 형질세포와 NK 세포를 CD38 항체로 줄인다는 것이 이 구간의 치료 가설이다. 항체 매개 거부반응 2상(무작위, 위약 대조, 22명)과 막성 신증 1b/2a상이 보고되었고 felzartamab 3상이 진행 중이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S25",
+          "S54",
+          "S55",
+          "S56"
+        ],
+        "note": "치료 가설은 작성자의 해석이다. 무작위 위약 대조 근거는 소규모 2상 하나이며 다발골수종 구간과 근거 수준이 다르다."
+      },
+      "source_ids": [
+        "S24",
+        "S25",
+        "S54",
+        "S55",
+        "S56",
+        "S59",
+        "S60",
+        "S63"
+      ],
+      "modalities": [
+        "항CD38 IgG1 항체 정맥 또는 피하투여"
+      ],
+      "biomarker": "막성 신증 1b/2a상은 항PLA2R 항체 양성 환자를 대상으로 했다(M-PLACE 초록). 다른 적응증의 선별 기준은 미확인.",
+      "note": "적응증 확장 구간이다. 약물, 적응증, 안전성 양상이 다발골수종과 달라 별도 구간으로 분리했다."
+    },
+    {
+      "id": "V3",
+      "name": "CD38 발현 감소 또는 항CD38 치료 후 재발(내성)",
+      "category": "발현 수준 구간",
+      "description": {
+        "text": "daratumumab 치료와 관련해 골수종 세포의 CD38 발현과 보체 억제 분자가 반응과 내성에 영향을 준다고 보고되었다. NK 세포 표현형도 반응과 내성에 연관된다고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S35",
+          "S36"
+        ],
+        "note": "연관 보고 수준이며 인과로 확정된 내성 기전이 아니다."
+      },
+      "source_ids": [
+        "S35",
+        "S36",
+        "S65",
+        "S38"
+      ],
+      "modalities": [
+        "삼중특이 T세포 인게이저(CD38 x BCMA x CD3)"
+      ],
+      "biomarker": "CD38 발현 정도(검사법 미확인), 항CD38 항체 노출력.",
+      "note": "ISB 2001 전임상 논문은 제목에서 골수종 세포의 면역 회피 기전을 극복한다고 보고한다. 임상에서 CD38 저발현 환자에게 이익이 있는지는 확인된 바 없다."
+    }
+  ]
+}

@@ -1,0 +1,3162 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "IL33",
+    "hgnc_id": "HGNC:16028",
+    "approved_name": "interleukin 33",
+    "aliases": [
+      "IL-33",
+      "IL1F11",
+      "NF-HEV",
+      "NFEHEV",
+      "C9orf26",
+      "DVS27"
+    ],
+    "isoform_focus": "해당 없음. 분비형 알라민 사이토카인이며 변이나 아형 단위 구분 없이 단일 단백질로 다룬다. 단, 세포 밖에서 환원형(IL-33red)과 산화형(IL-33ox)으로 기능이 갈리며 이는 변이 구분이 아니라 단백질 상태 구분이다",
+    "ensembl_gene_id": "ENSG00000137033",
+    "uniprot": [
+      "O95760"
+    ],
+    "locus": "9번 염색체 6,215,136-6,281,596 (GRCh38, Open Targets 26.12)",
+    "protein_family": "IL-1 사이토카인 계열(IL-1F11). 핵 내 염색질 연관 알라민이며 세포 손상 시 방출되어 수용체 IL1RL1(ST2)와 보조수용체 IL1RAP 복합체로 신호를 전달한다. 수용체 IL1RL1은 별도 유전자이며 이 파일의 약물 분류에서 리간드(IL33)와 수용체(IL1RL1)를 구분한다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이 이상으로 작성했다. 4개 축 등급, 타당성 세 기둥 등급, 한 줄 판단은 제안이며 사용자 확정이 필요하다. 딜 2건은 당사자 보도자료를 열람했으나 선급금은 비공개다. 수용체(IL1RL1) 표적 약물은 경쟁 집계에서 제외하고 note로만 교차 참조했다"
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "DUPIXENT": "2026-04-22",
+      "NUCALA": "2025-08-06"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99. R-HSA-9014843, R-HSA-448629, R-HSA-448603 직접 조회",
+      "signor": "getData 조회일 2026-12-24(IL1RL1 Q01638, IL33 O95760 항목)",
+      "wikipathways": "접근 불가(webservice 404). 연결 수집 생략"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "company_release",
+      "value": "Regeneron와 Sanofi 2025-05-30 AERIFY",
+      "title": "Regeneron와 Sanofi 보도자료(Nasdaq 게재본). itepekimab COPD 3상 2건 중 1건에서 1차 평가변수 충족(2025-05-30)",
+      "accessed": "2026-12-24",
+      "url": "https://www.nasdaq.com/press-release/itepekimab-met-primary-endpoint-one-two-chronic-obstructive-pulmonary-disease-copd"
+    },
+    {
+      "id": "S2",
+      "type": "company_release",
+      "value": "Sanofi Q2 2026 results 2026-07-30",
+      "title": "Sanofi Q2 2026 실적 보도자료. Strategic pipeline decisions 항목에 Itepekimab and balinatunfib clinical development programmes discontinued 기재(2026-07-30)",
+      "accessed": "2026-12-24",
+      "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-30-05-30-00-3335767"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "42708515",
+      "title": "Tozorakimab to Prevent COPD Exacerbations",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42708515/"
+    },
+    {
+      "id": "S4",
+      "type": "company_release",
+      "value": "AstraZeneca 2026-04-20 MIRANDA",
+      "title": "AstraZeneca 보도자료. tozorakimab MIRANDA 3상 1차 평가변수 충족(2026-04-20)",
+      "accessed": "2026-12-24",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/third-tozorakimab-positive-phase-iii-in-copd.html"
+    },
+    {
+      "id": "S5",
+      "type": "company_release",
+      "value": "AstraZeneca 2026-09-08 OBERON TITANIA",
+      "title": "AstraZeneca 보도자료. tozorakimab OBERON와 TITANIA 3상 결과, FDA BLA 우선심사 수리, NEJM 동시 게재(2026-09-08)",
+      "accessed": "2026-12-24",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/tozorakimab-demonstrated-statistically-significant-highly-clinically-meaningful-reduction-copd-exacerbations-oberon-titania-phase-iii-trials.html"
+    },
+    {
+      "id": "S6",
+      "type": "nct",
+      "value": "NCT03736967",
+      "title": "REGN3500(itepekimab) 아토피 피부염 2상, 효능 부족으로 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03736967"
+    },
+    {
+      "id": "S7",
+      "type": "nct",
+      "value": "NCT03738423",
+      "title": "REGN3500(itepekimab) 아토피 피부염 2상, 효능 부족으로 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03738423"
+    },
+    {
+      "id": "S8",
+      "type": "nct",
+      "value": "NCT03831191",
+      "title": "ADmIRe LY3375880(torudokimab) 아토피 피부염 2상, 효능 부족으로 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03831191"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT03533751",
+      "title": "ATLAS etokimab 아토피 피부염 2상, 완료, 결과 게시",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03533751"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "41736737",
+      "title": "FRONTIER-3: a randomised phase 2a study to investigate tozorakimab, an anti-interleukin-33 monoclonal antibody, in early-onset asthma",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41736737/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "42260523",
+      "title": "Targeting IL-33 in COPD: mechanistic lessons from clinical trials and the path forward",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42260523/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "42540646",
+      "title": "Safety Profile of Tozorakimab (an Anti-IL-33 Monoclonal Antibody): Data from the FRONTIER Phase 2 Program",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42540646/"
+    },
+    {
+      "id": "S13",
+      "type": "company_release",
+      "value": "TCG Labs Soleil 2026-12-16 Clement",
+      "title": "TCG Labs Soleil 보도자료(GlobeNewswire). GSK의 Clement Therapeutics 인수 계약, CMT-133(TSLP x IL-33) 1상(2026-12-16)",
+      "accessed": "2026-12-24",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423107/0/en/tcg-labs-soleil-enters-agreement-with-gsk-for-acquisition-of-respiratory-disease-focused-portfolio-company-clement-therapeutics.html"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT07915791",
+      "title": "ALARMONY GSK3862995B와 GSK5784283 병용 COPD 2상, 모집 중",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07915791"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT05995964",
+      "title": "Pfizer PF-07275315와 PF-07264660 아토피 피부염 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05995964"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT05624450",
+      "title": "TILIA tozorakimab 바이러스성 하기도 감염 입원 3상, 모집 중",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05624450"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT07201051",
+      "title": "GSK3862995B 기관지확장증 2상, 모집 중",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07201051"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT06932263",
+      "title": "UMBRIEL tozorakimab 천식 용량 탐색 2상, 모집 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06932263"
+    },
+    {
+      "id": "S19",
+      "type": "company_release",
+      "value": "Tolerance Bio 2026-09-28 TLB-33",
+      "title": "Tolerance Bio 보도자료(BusinessWire). Tanabe Pharma의 항 IL-33 항체 TLB-33(구 MT-2990) 라이선스(2026-09-28)",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20260928078387/en/Tolerance-Bio-Licenses-Clinical-Stage-Anti-IL-33-Monoclonal-Antibody-from-Tanabe-Pharma-to-Expand-Thymus-Focused-Clinical-Pipeline"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT05166889",
+      "title": "OBERON tozorakimab COPD 3상, 완료, AstraZeneca",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05166889"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT05158387",
+      "title": "TITANIA tozorakimab COPD 3상, 완료, AstraZeneca",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05158387"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT06040086",
+      "title": "MIRANDA tozorakimab COPD 3상, 완료, AstraZeneca",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06040086"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "34706171",
+      "title": "Efficacy and Safety of Itepekimab in Patients with Moderate-to-Severe Asthma",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34706171/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "31645451",
+      "title": "Proof-of-concept clinical trial of etokimab shows a key role for IL-33 in atopic dermatitis pathogenesis",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31645451/"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT03614923",
+      "title": "etokimab CRSwNP 2상, 완료, 결과 게시",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03614923"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "28273074",
+      "title": "A rare IL33 loss-of-function mutation reduces blood eosinophil counts and protects from asthma",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28273074/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "20860503",
+      "title": "A large-scale, consortium-based genomewide association study of asthma",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20860503/"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT07566195",
+      "title": "ROMEO tozorakimab COPD 장기 안전성 3상, 모집 중",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07566195"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT07926737",
+      "title": "CMT-133 건강 성인 1상, 모집 전(NOT_YET_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07926737"
+    },
+    {
+      "id": "S30",
+      "type": "open_targets",
+      "value": "IL33 ENSG00000137033",
+      "title": "Open Targets Platform 릴리스 26.12. IL33 연관 질환, 접근성, 유전 제약, 마우스 표현형, 약물 후보 조회 2026-12-24",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000137033"
+    },
+    {
+      "id": "S31",
+      "type": "fda_label",
+      "value": "openFDA IL-33 약물 라벨 없음",
+      "title": "openFDA drug label 검색에서 tozorakimab와 astegolimab 라벨 없음(NOT_FOUND), itepekimab는 429로 재확인 못함(2026-12-24). 승인 IL-33 계열 약물 없음으로 판단",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:tozorakimab"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "41765683",
+      "title": "Structures of clinical antibodies bound to IL-33 uncover two distinct epitopes underlying differential efficacy",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41765683/"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "37442582",
+      "title": "Oxidised IL-33 drives COPD epithelial pathogenesis via ST2-independent RAGE/EGFR signalling complex",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37442582/"
+    },
+    {
+      "id": "S34",
+      "type": "other",
+      "value": "UniProt O95760",
+      "title": "UniProtKB O95760 (IL33_HUMAN). 기능, 하위 위치, 조직 특이성, 번역 후 변형",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/O95760.json"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "18836528",
+      "title": "The IL-1-like cytokine IL-33 is constitutively expressed in the nucleus of endothelial cells and epithelial cells in vivo: a novel 'alarmin'?",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18836528/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "16286016",
+      "title": "IL-33, an interleukin-1-like cytokine that signals via the IL-1 receptor-related protein ST2 and induces T helper type 2-associated cytokines",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16286016/"
+    },
+    {
+      "id": "S37",
+      "type": "reactome",
+      "value": "R-HSA-448629",
+      "title": "Reactome 이벤트 IL33 binds IL1RL1 (R-HSA-448629)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-448629"
+    },
+    {
+      "id": "S38",
+      "type": "reactome",
+      "value": "R-HSA-448603",
+      "title": "Reactome 이벤트 IL33:IL1RL1 binds IL1RAP-1 (R-HSA-448603)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-448603"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "39258338",
+      "title": "A model-based approach using GSK3772847, an anti-interleukin-33 receptor monoclonal antibody, as a showcase to predict SC administration PK and free target dynamics based on PK and total target measurements after IV administration",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39258338/"
+    },
+    {
+      "id": "S40",
+      "type": "open_targets",
+      "value": "IL1RL1 ENSG00000115602",
+      "title": "Open Targets Platform 릴리스 26.12. IL1RL1(ST2) 식별자와 약물 대상 매핑(astegolimab, melrilimab) 조회 2026-12-24",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000115602"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "26365875",
+      "title": "Oxidation of the alarmin IL-33 regulates ST2-dependent inflammation",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26365875/"
+    },
+    {
+      "id": "S42",
+      "type": "pmid",
+      "value": "20937871",
+      "title": "IL-33 is a crucial amplifier of innate rather than acquired immunity (제목만 확인)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20937871/"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "42150581",
+      "title": "Safety and efficacy of astegolimab for COPD with frequent exacerbations regardless of baseline blood eosinophil counts (ALIENTO and ARNASA): randomised, double-blind, placebo-controlled, phase 2b and 3 trials",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42150581/"
+    },
+    {
+      "id": "S44",
+      "type": "pmid",
+      "value": "19198610",
+      "title": "Sequence variants affecting eosinophil numbers associate with asthma and myocardial infarction",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19198610/"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "34302758",
+      "title": "Safety and efficacy of itepekimab in patients with moderate-to-severe COPD: a genetic association study and randomised, double-blind, phase 2a trial",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34302758/"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06280391",
+      "title": "itepekimab 기관지확장증 2상, 완료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06280391"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT06691113",
+      "title": "itepekimab 비용종 없는 만성 부비동염 2상, 완료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06691113"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT06834347",
+      "title": "CEREN-1 itepekimab CRSwNP 3상, 등록상 ACTIVE_NOT_RECRUITING",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06834347"
+    },
+    {
+      "id": "S49",
+      "type": "pmid",
+      "value": "31723064",
+      "title": "Phase 2a randomized, placebo-controlled study of anti-IL-33 in peanut allergy",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31723064/"
+    },
+    {
+      "id": "S50",
+      "type": "signor",
+      "value": "SIGNOR IL1RL1 Q01638",
+      "title": "SIGNOR 2.0 IL1RL1와 IL33 연결(getData, 조회 2026-12-24). SIGNOR-277711, 277715, 277704, 277705, 277706, 277707, 277716",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=Q01638"
+    },
+    {
+      "id": "S51",
+      "type": "reactome",
+      "value": "R-HSA-9014843",
+      "title": "Reactome Interleukin-33 signaling (R-HSA-9014843), 데이터베이스 버전 99",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-9014843"
+    },
+    {
+      "id": "S52",
+      "type": "press",
+      "value": "Healio 2026-07-15 ATS 2026 itepekimab (2차)",
+      "title": "Healio 기사. ATS 2026에서 발표된 itepekimab AERIFY-1과 AERIFY-2 상세 결과(연간 악화율, P 값)",
+      "accessed": "2026-12-24",
+      "url": "https://www.healio.com/news/pulmonology/20260715/former-smokers-with-copd-see-lower-exacerbation-rate-with-itepekimab-in-phase-3-trial"
+    },
+    {
+      "id": "S53",
+      "type": "company_release",
+      "value": "Genentech 2025-07-20 astegolimab",
+      "title": "Genentech 보도자료(BusinessWire). astegolimab ALIENTO 2b상 충족, ARNASA 3상 미충족(수용체 표적, 2025-07-20)",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20250720149499/en/Genentech-Provides-Update-on-Astegolimab-in-Chronic-Obstructive-Pulmonary-Disease"
+    },
+    {
+      "id": "S54",
+      "type": "pmid",
+      "value": "39319046",
+      "title": "AERIFY-1/2: two phase 3, randomised, controlled trials of itepekimab in former smokers with moderate-to-severe COPD",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39319046/"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT05742802",
+      "title": "PROSPERO tozorakimab COPD 장기 3상, 완료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05742802"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT04701983",
+      "title": "AERIFY-1 itepekimab COPD 3상, 완료, Sanofi",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04701983"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT04751487",
+      "title": "AERIFY-2 itepekimab COPD 3상, 완료, Sanofi",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04751487"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT06208306",
+      "title": "AERIFY-4 itepekimab COPD 장기 안전성 3상, 완료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06208306"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT06834360",
+      "title": "CEREN-2 itepekimab CRSwNP 3상, 등록상 ACTIVE_NOT_RECRUITING",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06834360"
+    },
+    {
+      "id": "S60",
+      "type": "press",
+      "value": "European Biotechnology 2026-07-30 (2차)",
+      "title": "European Biotechnology 기사. Sanofi가 itepekimab와 balinatunfib 개발을 중단했다고 보도(사유는 2차 자료 기준)",
+      "accessed": "2026-12-24",
+      "url": "https://european-biotechnology.com/latest-news/sanofi-axes-two-more-inflammatory-disease-drugs/"
+    },
+    {
+      "id": "S61",
+      "type": "other",
+      "value": "HRA 요약 GSK3862995B",
+      "title": "NHS Health Research Authority 연구 요약. GSK3862995B는 IL-33 활성을 차단하는 단클론 항체로 COPD를 겨냥한다(1상 요약)",
+      "accessed": "2026-12-24",
+      "url": "https://hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/a-two-part-ph-1-study-to-investigate-gsk3862995b-in-healthy-participants-and-participants-with-copd"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT06154837",
+      "title": "GSK3862995B 건강인과 COPD 1상, 모집 종료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06154837"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT03840993",
+      "title": "MT-2990 자궁내막증 2상, 완료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03840993"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT06196905",
+      "title": "MT-2990 ANCA 연관 혈관염 탐색 1상, 완료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06196905"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT03469934",
+      "title": "etokimab 호산구성 천식 2상, 완료, 결과 게시",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03469934"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT02920021",
+      "title": "etokimab 땅콩 알레르기 2상, 완료",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02920021"
+    },
+    {
+      "id": "S67",
+      "type": "press",
+      "value": "Endpoints News etokimab (제목만 확인)",
+      "title": "Endpoints News 기사 제목. AnaptysBio's etokimab provides more disappointing results, raising questions about compound's future. 검색 결과 제목만 확인, 본문 미열람",
+      "accessed": "2026-12-24",
+      "url": "https://endpts.com/?p=269348"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT05595642",
+      "title": "ARNASA astegolimab COPD 3상, TERMINATED(일본 연장군 조기 종료)(수용체 표적)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05595642"
+    },
+    {
+      "id": "S69",
+      "type": "fda_label",
+      "value": "DUPIXENT BLA761055",
+      "title": "openFDA drug label DUPIXENT(dupilumab). 라벨 effective_time 2026-04-22. COPD 호산구 표현형 add-on 유지요법 적응증",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DUPIXENT"
+    },
+    {
+      "id": "S70",
+      "type": "fda_label",
+      "value": "NUCALA BLA125526 BLA761122",
+      "title": "openFDA drug label NUCALA(mepolizumab). 라벨 effective_time 2025-08-06. COPD 호산구 표현형 add-on 유지요법 적응증",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:NUCALA"
+    },
+    {
+      "id": "S71",
+      "type": "press",
+      "value": "Fierce Biotech 2026-09 Tolerance Tanabe (2차)",
+      "title": "Fierce Biotech 기사. Tolerance Bio가 Tanabe의 임상 단계 IL-33 항체를 최대 5.6억 달러 마일스톤 조건으로 도입",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/tolerance-continues-thymus-focused-deals-560m-pact-tanabe"
+    },
+    {
+      "id": "S72",
+      "type": "press",
+      "value": "Fierce Biotech 2026-12 GSK Clement (2차)",
+      "title": "Fierce Biotech 기사. GSK가 Clement를 최대 14억 달러에 인수, 후보 파일의 라이선스 표현과 달리 회사 인수로 보도",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/gsk-caps-2026-ma-run-14b-respiratory-bispecific-deal"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "IL-33 중화 항체 tozorakimab이 COPD 3상 3건에서 1차 평가변수를 충족해 FDA 우선심사 중(PDUFA 2027년 1분기)인 반면, itepekimab은 COPD 3상이 엇갈려 2026-07 개발이 중단되었고 천식, 피부염, 비용종 등 비COPD 적응증은 근거가 약하다. 즉 타깃 가설은 COPD에서 처음 입증 직전이나 다른 적응증과 단일 약물 의존성이 남은 위험이다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "note": "한 줄 판단은 제안이며 사용자 확정 전까지 unverified"
+    },
+    "key_risks": [
+      {
+        "text": "같은 타깃 약물 사이에서 COPD 3상 결과가 갈렸다. itepekimab은 AERIFY-1만 충족(52주 27%, 21% 감소)하고 AERIFY-2는 미충족(2%, 12%)이었으며 Sanofi는 2026-07-30 개발 중단을 공시했다. 반면 tozorakimab은 OBERON, TITANIA, MIRANDA 모두 충족했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "note": "에피토프 차이(tozorakimab은 ST2 결합 부위 1 점유, itepekimab과 etokimab은 부위 2 점유)가 설명 후보로 제시되었으나 임상 직접 비교는 없다(PMID 41765683)"
+      },
+      {
+        "text": "승인 IL-33 계열 약물이 아직 없고 tozorakimab 하나의 BLA 결과에 타깃 상업화가 걸려 있다. 심사 지연이나 거절 시 대체 약물이 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ],
+        "note": "AstraZeneca 발표 기준 PDUFA 2027년 1분기 예상"
+      },
+      {
+        "text": "COPD 이외 적응증의 근거가 약하다. 아토피 피부염에서 itepekimab 2상 2건과 torudokimab 2상은 효능 부족으로 종료되었고 etokimab 2b상(ATLAS)은 1차 평가변수 EASI 변화에서 P 0.4498이었다. 천식에서 tozorakimab FRONTIER-3은 1차 평가변수 미충족이었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10"
+        ],
+        "note": "ATLAS P 값은 ClinicalTrials.gov 결과 게시 기준"
+      },
+      {
+        "text": "이론상 숙주 방어 위험이 있다. IL-33/ST2 경로가 호중구 매개 항균 방어에 필요하다는 보고와 IL-33 항체의 감염 위험 증가를 시사하는 실험 자료가 종설에서 논의되었다. 3상 안전성은 위약과 유사했으나 장기 자료(PROSPERO, ROMEO, AERIFY-4)는 아직 결론 전이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S12",
+          "S3"
+        ],
+        "note": "종설 기반 가설이며 3상에서 실제 신호는 확인되지 않았다"
+      },
+      {
+        "text": "대형사 점유가 빠르게 진행 중이다. AstraZeneca(tozorakimab), GSK(GSK3862995B와 TSLP x IL-33 CMT-133 인수), Pfizer(다중특이 후보)가 이미 임상에 있어 신규 진입 여지가 좁다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S15"
+        ],
+        "note": "Pfizer 후보의 표적 구성은 Open Targets 매핑 기준이며 회사 문서로 확인하지 못했다"
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "tozorakimab FDA BLA 심사 결과(COPD add-on 유지요법, 우선심사)",
+        "expected_date": "2027년 1분기(회사 예상)",
+        "basis": "AstraZeneca 2026-09-08 보도자료의 PDUFA 예상 시기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "event": "tozorakimab TILIA 3상(바이러스성 하기도 감염 입원) 1차 평가 완료",
+        "expected_date": "2027-11(등록상 예정)",
+        "basis": "ClinicalTrials.gov NCT05624450, 상태 RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "event": "GSK3862995B 기관지확장증 2상 1차 평가 완료",
+        "expected_date": "2027-08(등록상 예정)",
+        "basis": "ClinicalTrials.gov NCT07201051, 상태 RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "event": "tozorakimab UMBRIEL 천식 2상 1차 평가 완료",
+        "expected_date": "2027-06(등록상 예정)",
+        "basis": "ClinicalTrials.gov NCT06932263",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "event": "TLB-33 2상 개시",
+        "expected_date": "2027(회사 계획)",
+        "basis": "Tolerance Bio 보도자료",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "COPD 무작위 3상 3건(OBERON, TITANIA, MIRANDA)에서 tozorakimab이 1차 평가변수를 충족했고 FDA가 BLA를 우선심사로 수리했다. 이는 가장 앞선 범위이며 등급은 중(제안)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S5"
+            ]
+          },
+          {
+            "text": "itepekimab은 COPD 3상 2건 중 1건만 충족했고 2026-07 개발이 중단되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "text": "아토피 피부염과 비용종에서는 같은 표적 약물의 무작위 2상이 연속 미충족이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S25",
+              "S8"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "인간 유전학 기둥이 상(제안)이어서 검증 수준을 1단계 올릴 수 있으나 올리지 않았다. 올리면 대표 범위가 중이 된다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S26",
+              "S27"
+            ],
+            "note": "문서 보정 규칙에 따른 선택이며 사용자 판단 사항"
+          },
+          {
+            "text": "연간 악화율 감소 폭이 모두 약 30% 수준이고 itepekimab AERIFY-2는 유의성 없음이어서 효과 크기가 제한적이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "적응증별로 갈린다. 대표 범위는 가장 낮은 아토피 피부염(하)이며, 가장 앞선 범위인 COPD는 중(제안)이다. 승인 시 COPD는 상으로 오를 수 있다. 수용체(IL1RL1) 약물 astegolimab은 ALIENTO 2b상에서 q2w 비 0.85(P 0.049)였으나 ARNASA 3상 q2w는 비 0.85(P 0.068)로 1차 평가변수 미충족이며 리간드 파일 범위 밖이라 등급에서 제외했다(IL1RL1 파일 교차 참조)",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "COPD (tozorakimab 중심)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "tozorakimab 무작위 3상 OBERON과 TITANIA가 모두 1차 평가변수를 충족했다(연간 중등도 이상 악화율 비 0.71, 0.66, 모두 P 0.002 이하). MIRANDA 3상도 1차 평가변수를 충족했다고 발표되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S20",
+                  "S21",
+                  "S22"
+                ],
+                "note": "OBERON과 TITANIA는 같은 스폰서의 반복 설계 시험이라 문서 기준의 독립 재현인지 판단이 갈린다. 승인 전이므로 낮은 쪽(중)으로 둔다. 승인되면 상 후보"
+              }
+            ],
+            "representative": false,
+            "note": "승인 전이라 중. FDA 우선심사 수리(PDUFA 2027년 1분기 예상)"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "천식",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "itepekimab 2상 PoC에서 12주 천식 조절 상실 사건이 22% 대 41%였다(OR 0.42, 95% CI 0.20-0.88, P 0.02). 같은 표적의 tozorakimab FRONTIER-3 2a상은 1차 평가변수 FEV1에서 미충족이었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S23",
+                  "S10"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "itepekimab 개발 중단으로 재현 경로가 불확실. 비일관"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "아토피 피부염",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "itepekimab 2상 2건과 torudokimab(LY3375880) 2상은 효능 부족으로 종료되었고, etokimab 2b상 ATLAS는 1차 평가변수 EASI 변화에서 대조와 차이가 없었다(P 0.4498). 양성 신호는 etokimab 단일군 2a상(12명, EASI50 83%)뿐이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S7",
+                  "S8",
+                  "S9",
+                  "S24"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "대표 범위. 가장 낮은 등급을 대표로 둔다(브리프 추가 규칙)"
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 부비동염 비용종(CRSwNP)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "etokimab 2상은 비용종 점수와 SNOT-22 모두에서 위약과 유의한 차이가 없었다(비용종 점수 P 0.2364). itepekimab CRSwNP 3상(CEREN) 프로그램은 2026-07 개발 중단 공시로 결과 없이 종료된 것으로 보인다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S25",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "CEREN 시험의 결과 공개 여부는 미확인. 등록 상태는 갱신되지 않았다"
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "COPD (tozorakimab 중심)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "아토피 피부염"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 IL-33 중화 약물이 없고 3상 후보는 tozorakimab 하나다(itepekimab 중단).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S2",
+              "S31"
+            ]
+          },
+          {
+            "text": "모달리티 확장 경쟁이 시작되었다. GSK는 Clement 인수로 TSLP x IL-33 이중특이를 확보했고 GSK3862995B 병용 2상(ALARMONY)을 시작했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S13",
+              "S14"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "tozorakimab이 승인되면 승인 1개와 3상 후속(TILIA, ROMEO)으로 상 기준에 접근한다. 집계 시점의 중은 승인 전 한시적 판정이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S5",
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-24. 기준 쿼리와 연구자 주도 임상 제외는 pipeline.note 참조. 수용체 IL1RL1 표적(astegolimab, melrilimab)과 COPD 승인 비IL-33 생물제제(dupilumab, mepolizumab, 호산구 표현형)는 집계에서 제외하고 note로만 교차 참조했다",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단일 IL-33 중화 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물은 없다. 3상은 tozorakimab 1개(OBERON, TITANIA, MIRANDA 완료, TILIA와 ROMEO 진행)이며 itepekimab은 개발이 중단되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S16",
+                  "S28",
+                  "S2"
+                ]
+              },
+              {
+                "text": "2상 이하 활성 프로그램은 GSK3862995B(2상 2건)와 TLB-33(2상 예정) 정도라 상 기준(승인과 3상 2개 이상)에 못 미친다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S17",
+                  "S14",
+                  "S19"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "대표 범위(더 치열한 범위). tozorakimab 승인 시 상으로 이동"
+          },
+          {
+            "scope_type": "modality",
+            "scope": "IL-33 포함 다중특이 항체",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "CMT-133(TSLP x IL-33)은 1상 모집 전이고 ompekimig(Open Targets 기준 IL-33, IL-4, IL-13 억제)는 2상이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S29",
+                  "S13",
+                  "S30"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "TSLP 파일과 교차 참조. 후발이나 대형사(GSK) 소유"
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "COPD 3상 OBERON과 TITANIA에서 이상반응 비율이 시험군과 위약군에서 비슷했다(OBERON 70.4% 대 77.2%, TITANIA 80.1% 대 79.8%). AstraZeneca는 약물 이상반응으로 주사 부위 반응만 보고했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S5"
+            ]
+          },
+          {
+            "text": "FRONTIER 2상 4건 통합(1,076명)에서 심부전 악화 등 관심 이상반응은 낮고 군 간 차이가 없었으며 주사 부위 반응만 시험군에서 높았다(1.2-20.9% 대 0.0-4.9%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          {
+            "text": "itepekimab AERIFY-2에서 중대 감염 10%(q2w) 대 7%(위약), 사망 3% 대 2%로 수치상 불균형이 있었으나 AERIFY-1에서는 반대 방향이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "회사 발표 수치이며 P 값 없음"
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "IL-33/ST2는 호중구 매개 항균 방어에 필요하다는 보고가 있고 IL-33 항체의 감염 위험 증가 가능성이 종설에서 거론된다. 3상에서는 확인되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          {
+            "text": "Il33 결손 마우스에 신경 변성, 난소 형태 이상 표현형이 있다(Open Targets 27건 중 10건 조회).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30"
+            ],
+            "note": "마우스 결손 표현형이 항체 중화의 사람 안전성을 예측하는지는 확인되지 않았다"
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "상 후보다. 정상조직 안전성 신호가 3상에서 확인되지 않았으나 판단이 갈려 낮은 쪽(중)으로 두었다. 사유는 장기 안전성 시험(PROSPERO, ROMEO, AERIFY-4) 결과 미공개, 감염 이론 위험, 마우스 결손 표현형이다. 가장 앞선 모달리티(단일 항체) 기준이며 다중특이(TSLP 동시 차단)의 안전성은 1상 전이라 미확인이다"
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "공백은 효과 크기(약 30% 감소), COPD 이외 적응증, 바이오마커 선택(산화 IL-33, 호산구)이다. tozorakimab은 호산구 ≥300에서 43% 감소를 보고(회사 발표, P 값 없음)했으나 전체 인구에서도 효과를 보여 선별 공백은 좁다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S5",
+              "S3"
+            ]
+          },
+          {
+            "text": "공백 영역(비COPD 적응증, 다중특이)에는 이미 대형사가 들어와 있다. GSK(CMT-133, GSK3862995B), Pfizer(Open Targets 매핑상 IL-33 포함 다중특이), AstraZeneca(천식 UMBRIEL).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S13",
+              "S14",
+              "S15",
+              "S18"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "산화형 IL-33(RAGE/EGFR 경로)을 포함한 이중 기능 차단과 에피토프 차이가 후발 설계의 차별 포인트가 될 수 있으나 임상 직접 비교가 없다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S32",
+              "S33",
+              "S11"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "미충족은 명확하나 주요 경쟁자가 이미 그 축을 선점해 임상에 들어 있어 중으로 두었다. 확정 필요"
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "IL-33은 UniProt O95760의 270개 아미노산 단백질로 IL-1 계열 알라민이다. 정상 상태에서 내피와 상피 세포 핵에 염색질 연관 형태로 구성적으로 존재하고 세포 손상이나 괴사 시 세포 밖으로 방출되어 IL1RL1(ST2)에 결합한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34",
+          "S35",
+          "S36"
+        ]
+      },
+      {
+        "text": "기능 수용체는 IL1RL1(ST2)와 IL1RAP의 이종 복합체다. 이 파일은 리간드 IL33을 겨냥하는 약물을 다루고, ST2를 겨냥하는 astegolimab과 melrilimab(GSK3772847, GSK의 항 IL-33 수용체 항체)은 수용체 표적 약물로 IL1RL1 파일 소관이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S37",
+          "S38",
+          "S39",
+          "S40"
+        ],
+        "note": "DrugBank는 melrilimab 표적으로 IL33과 IL1RL1을 모두 적었으나 PubMed 제목과 Open Targets 매핑은 수용체(IL1RL1) 항체로 일치한다"
+      },
+      {
+        "text": "같은 단백질에 대해 에피토프가 다른 항체가 있다. tozorakimab은 ST2 결합 부위 1을 완전히 가리고, etokimab과 itepekimab은 부위 2에 결합해 ST2 D3 도메인 인식을 방해하며 ST2 결합을 부분 차단한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ],
+        "note": "구조와 세포 분석 기반이며 임상 효능 차이와의 인과는 증명되지 않았다"
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "UniProt은 IL-33이 NF-kB와 MAPK 신호를 켜고 Th2 세포 성숙과 Th2형 사이토카인 분비, 비만세포, 호염기구, 호산구, NK 세포 활성화, M2형 대식세포 분극화에 관여한다고 기술한다. 핵 내에서는 NF-kB p65를 가두는 전사 억제 인자로도 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34",
+          "S36"
+        ]
+      },
+      {
+        "text": "Open Targets에서 Il33 결손 마우스(Snak 대립유전자)는 기도 반응성 감소와 염증 반응 감소 표현형을 보였고, 다른 결손 계통은 해마 신경 변성과 난소 형태 이상 표현형을 보였다(총 27건 중 10건 조회).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30"
+        ],
+        "note": "마우스 결손은 핵 내 기능까지 함께 제거하므로 세포 밖 항체 중화의 결과와 같지 않을 수 있다"
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "호흡기 상피 손상으로 방출된 환원형 IL-33이 ST2를 거쳐 ILC2와 Th2 세포를 활성화하고 IL-5, IL-13 등 제2형 사이토카인을 유도한다. 세포 밖에서는 이황화 결합 두 개로 산화되어 ST2 결합이 끊기는 분자 시계 기전이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41",
+          "S36",
+          "S42"
+        ],
+        "note": "Oboki 2010은 제목만 확인했다"
+      },
+      {
+        "text": "산화형 IL-33(IL-33ox)은 ST2와 무관하게 RAGE와 EGFR 복합체로 신호를 보내 상피 상처 회복 장애, 점액 생성 세포 증가, 상피 방어 기능 저하를 일으키며 COPD 상피 모델에서 중화 항체로 되돌려졌다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33"
+        ],
+        "note": "시험관 모델 근거이며 환자 수준 인과는 입증되지 않았다"
+      },
+      {
+        "text": "COPD에서 환원형과 산화형 두 경로를 모두 막는 항체(tozorakimab)가 3상을 충족했고 ST2 경로만 막는 약물은 결과가 엇갈렸다는 해석이 종설에서 제시되었다. 가설 단계이며 직접 비교가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S11",
+          "S3",
+          "S43"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "천식(생식세포 유전 연관)",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "IL33 스플라이스 수용 부위 기능상실 희귀변이(rs146597587-C, 대립유전자 빈도 0.65%)는 호산구 수 감소(β -0.21 SD, P 2.5e-16)와 유럽인 천식 위험 감소(OR 0.47, 95% CI 0.32-0.70, P 1.8e-4, 사례 6,465명)와 연관되었다. 변이형 IL-33은 ST2에 결합하지 못한다. 상 단계 판단은 기능상실 방향성과 GWAS 재현에 근거한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S27",
+            "S44"
+          ],
+          "note": "희귀변이의 천식 연관 P 값 자체는 게놈 수준 유의(5e-8)가 아니다. 점수는 임상 성공확률이 아니다"
+        }
+      },
+      {
+        "name": "COPD(유전 연관)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "itepekimab 2a상 논문의 유전 분석에서 IL33 기능상실은 COPD 위험 감소와, IL33과 IL1RL1 기능획득 변이는 위험 증가와 연관되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ],
+          "note": "초록만 확인했고 수치와 코호트는 읽지 않았다"
+        }
+      },
+      {
+        "name": "알레르기 비염과 아토피 질환(유전 연관)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "Open Targets에서 IL33과 allergic rhinitis의 유전 연관 점수 0.77, allergic disease 0.84, atopic eczema 0.58, CRSwNP 0.64이다. 천식 0.93(유전 연관 데이터유형).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ],
+          "note": "점수는 연관 강도 요약이며 임상 성공확률이 아니다. 인과 확정이 아니라 적응증 지지 수준이다"
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "COPD 악화 감소(add-on 유지요법, 항 IL-33 항체 치료)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA 심사 중)"
+        ],
+        "basis": {
+          "text": "tozorakimab 3상 3건 충족 후 FDA가 BLA를 우선심사로 수리했고 EU, 중국 등에서도 심사 중이다. 승인은 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S3"
+          ],
+          "note": "승인 전이므로 stage는 임상. PDUFA는 2027년 1분기 예상"
+        }
+      },
+      {
+        "name": "중등도 중증 천식(항 IL-33 항체 치료)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "itepekimab 2상 PoC 충족, tozorakimab 2a상(FRONTIER-3) 미충족, tozorakimab UMBRIEL 2상 진행 중.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S10",
+            "S18"
+          ]
+        }
+      },
+      {
+        "name": "기관지확장증과 비용종 만성 부비동염(항 IL-33 항체 치료)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "itepekimab 기관지확장증 2상과 비용종 없는 부비동염 2상은 완료되었고 비용종 있는 부비동염 3상(CEREN)은 등록상 유지되나 Sanofi가 itepekimab 전체 개발을 중단했다. GSK3862995B 기관지확장증 2상은 모집 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46",
+            "S47",
+            "S48",
+            "S2",
+            "S17"
+          ],
+          "note": "itepekimab 2상 결과 수치는 확인하지 못했다"
+        }
+      },
+      {
+        "name": "바이러스성 하기도 감염 입원 환자(항 IL-33 항체 치료)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "tozorakimab TILIA 3상이 모집 중이다(예상 3,527명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        }
+      },
+      {
+        "name": "중등도 중증 아토피 피부염과 식품 알레르기(항 IL-33 항체 치료)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "아토피 피부염은 itepekimab과 torudokimab 2상이 효능 부족으로 종료되었고 etokimab 2b상은 1차 평가변수 미충족이다. 땅콩 알레르기는 etokimab 2a상(n=20)에서 단회 투여 후 15일 땅콩 부하 내약 73% 대 0%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S8",
+            "S9",
+            "S49"
+          ],
+          "note": "땅콩 알레르기 1건은 소규모이며 후속 개발 상태는 미확인"
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "리간드 중화. 항체가 세포 밖 IL-33에 결합해 ST2/IL1RAP 신호를 막는다. tozorakimab은 환원형과 산화형 IL-33 활성을 모두 억제한다고 회사가 설명한다. 수용체 쪽 접근은 ST2 항체(astegolimab, melrilimab)이며 IL1RL1 파일 소관이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S32"
+        ],
+        "note": "에피토프 차이에 따른 효능 차이는 구조 근거만 있고 임상 직접 비교는 없다"
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR와 Reactome에서 IL33의 직접 결합 상대는 IL1RL1(ST2)이며 IL1RL1은 IL1RAP를 모집한다. 이후 MYD88, IRAK1, IRAK4, TRAF6가 ST2에 모집된다는 근거가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50",
+            "S37",
+            "S38"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome Interleukin-33 signaling(R-HSA-9014843)과 Open Targets 경로 4건(PIP3 activates AKT signaling 포함).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S51",
+            "S30"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 27건. 조회된 10건에 기도 반응성 감소, 염증 반응 감소, 폐 염증, 해마 신경 변성, 난소 형태 이상 등이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ],
+          "note": "27건 중 10건만 조회했다"
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "분비형 알라민이라 암세포 필수 유전자 분석(DepMap)의 해당성이 낮다. 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "해당 자료 조회 생략"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "리간드 항체는 COPD에서 연간 중등도 이상 악화율을 시험에 따라 약 30% 줄였다(tozorakimab 비 0.66-0.71). 호산구 감소와 제2형 바이오마커 감소가 천식에서 관찰되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S23"
+          ]
+        },
+        {
+          "text": "TSLP 병용 이중특이는 상류 알라민 두 개를 동시에 막아 제2형과 비제2형 염증을 함께 겨냥하는 가설이나 임상 효능 자료는 없다(1상 전).",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "TSLP 파일과 교차 참조"
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "IL1RL1(ST2)와 IL1RAP 복합체 형성. Reactome 이벤트 기준.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S38"
+          ]
+        },
+        {
+          "text": "MYD88, IRAK1, IRAK4, TRAF6 모집과 NF-kB, MAPK 활성화(SIGNOR 연결, UniProt 기능 기술).",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50",
+            "S34"
+          ]
+        },
+        {
+          "text": "IL-4, IL-5, IL-13 제2형 사이토카인 유도와 호산구, 비만세포 활성화.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S34"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈중 호산구 수가 PD 후보다. itepekimab 천식 2상에서 평균 혈중 호산구 수가 위약보다 더 크게 감소했다. 산화형 IL-33, 가용성 ST2, 가용성 RAGE는 제안된 층화 바이오마커이나 검증되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S11"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "IL-4/IL-13(IL-4Rα) 경로와 TSLP가 병렬 상류 신호다. itepekimab과 dupilumab 병용이 천식 2상에서 단독보다 우월하지 않았다. 산화형 IL-33의 ST2 비의존 경로(RAGE/EGFR)는 ST2 표적 약물이 막지 못할 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S23",
+            "S33"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 손상된 상피와 내피에서 IL-33이 방출되어 IL1RL1(ST2)에 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S36"
+          ]
+        },
+        {
+          "text": "2단계. IL1RL1:IL33 복합체가 IL1RAP를 모집하고 MYD88, IRAK, TRAF6가 ST2에 모집되어 NF-kB와 MAPK가 켜진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38",
+            "S50"
+          ]
+        },
+        {
+          "text": "3단계. ILC2, Th2, 비만세포에서 IL-5와 IL-13 등 제2형 염증이 유도된다. 항체는 1단계에서 리간드를 막는다. 산화형은 ST2 대신 RAGE/EGFR로 상피 리모델링을 일으킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S33"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome 이벤트 2건과 SIGNOR 연결 7건을 수동 선별했다. WikiPathways는 접근 불가(webservice 404)로 쓰지 않았다. SIGNOR의 up-regulates activity는 활성화, 단백질 결합은 결합으로 단순화했다. 산화형 IL-33의 RAGE/EGFR 경로는 두 DB에 없어 제외했다(PMID 37442582).",
+        "edges": [
+          {
+            "source": "IL33",
+            "target": "IL1RL1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-448629",
+            "note": "IL33 binds IL1RL1"
+          },
+          {
+            "source": "IL1RL1",
+            "target": "IL1RAP",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-448603",
+            "note": "IL33:IL1RL1 binds IL1RAP-1"
+          },
+          {
+            "source": "IL33",
+            "target": "IL1RL1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-277711",
+            "score": 0.928,
+            "note": "PMID 16286016. 점수는 SIGNOR 신뢰도"
+          },
+          {
+            "source": "IL1RL1",
+            "target": "MYD88",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-277704",
+            "score": 0.67,
+            "note": "PMID 16286016"
+          },
+          {
+            "source": "IL1RL1",
+            "target": "IRAK4",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-277705",
+            "score": 0.62,
+            "note": "PMID 16286016"
+          },
+          {
+            "source": "IL1RL1",
+            "target": "IRAK1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-277706",
+            "score": 0.62,
+            "note": "PMID 16286016"
+          },
+          {
+            "source": "IL1RL1",
+            "target": "TRAF6",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-277707",
+            "score": 0.611,
+            "note": "PMID 16286016. TRAF6 USP38 조절은 PMID 35238669"
+          },
+          {
+            "source": "IL1RL1",
+            "target": "MAP3K7",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-277716",
+            "score": 0.2,
+            "note": "PMID 35238669. 낮은 신뢰도"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "손상 상피에서 방출된 IL-33이 ST2와 IL1RAP 복합체를 거쳐 NF-kB와 제2형 염증을 켜는 경로를 보이고, 리간드 항체(tozorakimab, itepekimab)와 수용체 항체(astegolimab, melrilimab)의 차단 지점, 산화형 IL-33의 RAGE/EGFR 경로를 나란히 표시하는 그림.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "IL33 기능상실 희귀변이 rs146597587-C는 호산구 수 감소(P 2.5e-16)와 천식 위험 감소(OR 0.47, 95% CI 0.32-0.70)와 연관되고 IL-33 이형접합 보인자는 IL33 mRNA가 약 40% 낮으며 변이형 단백질은 ST2에 결합하지 못한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        {
+          "text": "천식 GWAS에서 IL33 주변(rs1342326, P 9e-10)과 IL1RL1/IL18R1(rs3771166, P 3e-9)이 게놈 수준 유의 신호를 보였고, 호산구 GWAS에서도 IL1RL1 변이가 천식과 연관(P 5.5e-12)되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S44"
+          ]
+        },
+        {
+          "text": "itepekimab COPD 2a상 논문의 유전 분석에서 IL33 기능상실은 COPD 위험 감소, IL33과 IL1RL1 기능획득은 위험 증가와 연관되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ],
+          "note": "초록 수준 확인"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "기능상실 희귀변이의 천식 연관 P 값(1.8e-4)은 게놈 수준 유의가 아니다. 유럽인 코호트 메타분석이며 비유럽 재현은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        {
+          "text": "Open Targets에서 IL33의 LoF 제약 oe 1.36(95% CI 1.04-1.78)로 기능상실 내성이 있어 결손 보인자가 흔히 존재한다. 이는 약물 중화의 안전성에 우호적이나 사람 결손 표현형 전수 조사는 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전자와 질환의 인과(천식)를 지지하는 근거이며 COPD와 피부염 등은 적응증 지지 수준이다. 판단이 갈릴 수 있다(희귀변이 P 값). 기능상실 방향이 항체 중화의 기전과 같은 점을 반영해 상(제안)으로 두었다. 인간 유전학 기둥이 상이므로 검증 수준을 1단계 올릴 수 있으나 올리지 않았다"
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Il33 결손 마우스(Snak)는 기도 반응성 감소와 염증 반응 감소 표현형을 보였다(Open Targets 마우스 표현형).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ]
+        },
+        {
+          "text": "IL-33이 선천 면역의 증폭 인자라는 보고, 환원형과 산화형 IL-33 기능을 분리한 시험관 상피 모델(COPD ALI 배양에서 중화 항체가 병적 특성을 되돌림)이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42",
+            "S33",
+            "S41"
+          ],
+          "note": "Oboki 2010은 제목만 확인"
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "약리학적 억제의 마우스 효능 논문과 독립 모델 재현은 이번 조회에서 읽지 않았다. 유전적 결손 중심 근거라 상 기준(유전적 제거와 약리학적 억제 모두)을 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S30"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "판단이 갈려 낮은 쪽(중)으로 적었다. 사람 임상에서 약리학적 억제의 효과가 COPD에서 확인된 점은 임상 PoC 기둥에서 평가한다"
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "COPD에서 tozorakimab 무작위 3상 3건이 1차 평가변수를 충족했다(OBERON 비 0.71, TITANIA 비 0.66, 모두 P 0.002 이하).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "text": "천식에서 itepekimab 2상이 충족했고(OR 0.42) 같은 표적 tozorakimab 2a상이 미충족이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S10"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "아토피 피부염과 비용종에서 무작위 2상이 연속 미충족이고 itepekimab COPD 3상은 2건 중 1건만 충족했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S25",
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "적응증별로 갈린다. 대표 범위는 가장 낮은 아토피 피부염(하)이다. 가장 앞선 COPD는 중(제안, 승인 시 상 후보), 천식은 중, 비용종은 하다",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "COPD",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "tozorakimab 3상 3건 충족, 승인 전.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S4",
+                "S5"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "승인 시 상"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "천식",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "itepekimab 2상 충족, tozorakimab 2a상 미충족.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S23",
+                "S10"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "비일관"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "아토피 피부염",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 2상이 연속 미충족. 양성 신호는 단일군 2a상(12명)뿐.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S9",
+                "S6",
+                "S24"
+              ]
+            }
+          ],
+          "representative": true,
+          "note": "대표 범위"
+        },
+        {
+          "scope_type": "indication",
+          "scope": "비용종 만성 부비동염",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "etokimab 2상 미충족. itepekimab 3상은 개발 중단으로 결과 불명.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S25",
+                "S2"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "해당 없음"
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 알라민 모델의 IL-33 의존성이 사람 COPD와 피부염에 그대로 옮겨지지 않았다. 마우스 Il33 결손은 핵 내 기능까지 제거해 세포 밖 중화와 다르다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30",
+          "S6",
+          "S1"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "tozorakimab, itepekimab 등 항체의 마우스와 시노몰구스 교차반응성과 독성시험 종 선택은 이번 조회에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "교차반응성 자료 미조회"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈중 호산구 감소는 itepekimab 천식 2상에서 PD 변화로 관찰되었다. tozorakimab COPD 3상은 기저 호산구 구간별 효과를 회사가 제시했다(<150 23%, ≥150 34%, ≥300 43% 감소, 합산 분석, P 값 없음).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S23",
+          "S5"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "itepekimab AERIFY-1은 충족(q2w 27% 감소, ATS 2026 보고 연간 악화율 0.65 대 0.891, P 0.002)했으나 AERIFY-2는 미충족(q2w 2% 감소, 0.865 대 0.879)이었다. 총 악화 건수가 예상보다 적어 검정력이 낮아졌고 COVID-19 시기 모집과 겹쳤다고 회사가 설명했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S52"
+        ],
+        "note": "Healio 수치는 ATS 2026 발표를 보도한 2차 자료"
+      },
+      {
+        "text": "수용체 쪽 약물 astegolimab도 ALIENTO(2b상)에서 q2w 비 0.85(P 0.049)였고 ARNASA(3상)에서 q2w 비 0.85(P 0.068) 미충족, q4w 비 0.82(P 0.024)였다. 두 시험에서 용량별 결과가 일관되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43",
+          "S53"
+        ],
+        "note": "수용체(IL1RL1) 표적 약물. 리간드 파일에서는 경로 수준 근거로만 인용"
+      },
+      {
+        "text": "tozorakimab FRONTIER-3 천식 2a상은 1차 평가변수 FEV1 미충족이었고 악화 2회 이상 하위군에서만 개선 신호가 있었다(600 mg 212 mL, P 0.007).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "itepekimab 실패와 tozorakimab 성공이 에피토프 차이, 용량, 모집 시기, 연령 분포, 우연 중 무엇 때문인지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "직접 비교 임상 없음. 구조 근거만 제시됨"
+      },
+      {
+        "text": "천식, 피부염, 비용종에서 IL-33 의존 환자군이 있는지와 이를 가르는 바이오마커(산화형 IL-33, 가용성 ST2 등)가 검증될지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "형태 구분 분석법 미검증"
+      },
+      {
+        "text": "TSLP x IL-33 병용 차단이 단일 항체보다 효능이 더 큰지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "임상 자료 없음(CMT-133은 1상 전)"
+      },
+      {
+        "text": "장기 투여 시 감염과 심혈관 안전성(PROSPERO, ROMEO 결과).",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "미공개"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "단일 IL-33 중화 IgG1 항체(tozorakimab, itepekimab, etokimab, torudokimab, TLB-33, GSK3862995B)",
+        "binding_site": "IL-33 리간드. tozorakimab은 ST2 결합 부위 1, etokimab과 itepekimab은 부위 2를 점유(구조 근거)",
+        "resistance": "미확인. 항약물 항체는 낮게 보고(AERIFY, FRONTIER)",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "리간드 중화 항체는 COPD 3상에서 임상 효능이 확인되었다(tozorakimab 3건). 약물 접근성은 항체로 입증되었으나 에피토프에 따른 효능 차이가 구조 수준에서 제시되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S32"
+          ]
+        }
+      },
+      {
+        "modality": "IL-33 포함 다중특이 항체(CMT-133 TSLP x IL-33, ompekimig IL-33/IL-4/IL-13)",
+        "binding_site": "IL-33과 TSLP 또는 IL-4, IL-13. CMT-133은 반감기 연장 설계",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "CMT-133은 건강 성인 1상이 준비 중이고 전임상에서 고활성과 긴 반감기를 회사가 보고했다. ompekimig는 2상(아토피 피부염)이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S15",
+            "S30"
+          ],
+          "note": "TSLP x IL-33 이중특이는 TSLP 파일에 교차 참조(주 항목 위치는 사용자 판단). ompekimig의 표적 구성은 Open Targets 매핑이며 회사 문서로 확인하지 못했다"
+        }
+      },
+      {
+        "modality": "수용체(IL1RL1, ST2) 항체(astegolimab, melrilimab). 교차 참조용",
+        "binding_site": "ST2 수용체. 리간드와 무관하게 수용체 신호 차단",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "astegolimab은 COPD 2b상 q2w에서 비 0.85(P 0.049), 3상 ARNASA q2w에서 비 0.85(P 0.068)였다. 수용체 표적이라 이 파일에서 등급 근거로 쓰지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S39"
+          ],
+          "note": "IL1RL1 파일 소관. 산화형 IL-33의 RAGE/EGFR 경로는 ST2 항체가 막지 못할 수 있다는 가설(PMID 37442582)이 있다"
+        }
+      },
+      {
+        "modality": "소분자 억제제",
+        "binding_site": "해당 없음",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "Open Targets 접근성에서 소분자 항목(고품질 리간드, 포켓, 결합체)이 모두 false이고 항체 항목만 임상 단계 true다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ],
+          "note": "알라민-수용체 단백질 간 상호작용이라 소분자 접근이 어렵다는 해석은 분석 의견"
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "IL-33은 정상 내피와 상피 세포 핵에 구성적으로 높게 존재하고 고내피세포 정맥(편도, 파이어 판, 장간막 림프절)에서 높게 발현하며 태반에서는 거의 검출되지 않는다. 세포 밖 중화 항체는 핵 내 IL-33에 접근하지 못한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35"
+          ],
+          "note": "핵 내 기능과 세포 밖 중화의 분리 여부는 사람 장기 자료로 확인되지 않았다"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "tozorakimab의 보고된 약물 이상반응은 주사 부위 반응이며(AstraZeneca), FRONTIER 통합에서 주사 부위 반응이 시험군에서 더 많았다(1.2-20.9% 대 0.0-4.9%).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S12"
+          ]
+        },
+        {
+          "text": "이론상 위험은 감염(호중구 항균 방어)이며 3상에서 불균형이 확인되지 않았다. FRONTIER 2상은 심부전 악화를 관심 이상반응으로 감시했고 빈도가 낮았다(시험군 0.0-1.5%).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11",
+            "S12"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "수용체(ST2) 항체 astegolimab의 두 시험에서 사망은 군 간 균형이었고 연구자가 치료 관련으로 본 사망은 3건(0.1%)이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43"
+          ],
+          "note": "수용체 표적 약물 자료. 리간드 항체로의 외삽은 확인되지 않았다"
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "동물 NOAEL 대비 임상 노출 비율 자료를 확보하지 못했다."
+      },
+      "toxicity_items": [
+        {
+          "event": "주사 부위 반응",
+          "rate": "1.2-20.9% (tozorakimab, FRONTIER 통합) 대 0.0-4.9% (위약)",
+          "drug": "tozorakimab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "FRONTIER 2상 4건 통합(1,076명)에서 주사 부위 반응 빈도가 시험군에서 높았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "note": "제형이나 용량 영향일 수 있어 on-target으로 단정하지 않았다"
+          }
+        },
+        {
+          "event": "중대 감염",
+          "rate": "10% (q2w) 대 7% (위약), AERIFY-2 / 7% 대 10% (AERIFY-1)",
+          "drug": "itepekimab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "회사 발표에서 AERIFY-2는 중대 감염 q2w 10%, q4w 7%, 위약 7%였고 AERIFY-1은 시험군 7%, 위약 10%였다. P 값 없음.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "시험 간 방향이 달라 on-target 신호로 단정할 수 없다"
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "IL33 rs146597587-C 대립유전자 빈도(기능상실 스플라이스 변이)",
+          "value": "0.65",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "아이슬란드 집단(유럽인에서 낮은 빈도로 존재)",
+          "trial_id": "해당 없음",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "환자 유병률이 아니라 인구 유전 빈도다. COPD, 천식 유병률은 이번 조회에서 1차 문헌 수치를 확보하지 못해 추정하지 않았다."
+        },
+        {
+          "name": "COPD, 천식 유병률",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "미확인",
+          "trial_id": "해당 없음",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "1차 문헌 수치를 확보하지 못했다. 추정하지 않는다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "tozorakimab(OBERON, TITANIA, MIRANDA)",
+          "criterion": "증상성 COPD이며 이전 12개월 중등도 이상 악화 2회 이상 또는 중증 1회 이상. 혈중 호산구 조건 없음. 1차 분석은 과거 흡연자, 이후 현재와 과거 흡연자 전체",
+          "assay": "해당 없음(흡연력 층화)",
+          "source_ids": [
+            "S5",
+            "S3"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "itepekimab(AERIFY-1, AERIFY-2)",
+          "criterion": "40-85세 중등도-중증 COPD이며 6개월 이상 금연한 과거 흡연자 대상(AERIFY-2는 현재 흡연자군 281명 별도 포함)",
+          "assay": "해당 없음(흡연력)",
+          "source_ids": [
+            "S1",
+            "S54",
+            "S52"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 또는 심사 중인 IL-33 약물에 사전 바이오마커 검사 요건이 확인되지 않았다. 흡연력 층화만 쓰였고 산화형 IL-33과 가용성 ST2 층화는 제안 단계다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S3",
+            "S11"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "COPD 등",
+          "trial_id": "해당 없음",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "지역별 발생률과 악화 빈도 분포를 확보하지 못해 산출하지 않았다. 추정하지 않는다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "programs": [
+        {
+          "drug": "tozorakimab (MEDI3506)",
+          "company": "AstraZeneca",
+          "modality": "IL-33 중화 인간 IgG1 단클론 항체(환원형과 산화형 모두)",
+          "highest_phase": "3상",
+          "line": "COPD 유지요법 add-on(전 흡연 상태, 호산구 무관)",
+          "indication": "COPD, 바이러스성 하기도 감염 입원, 천식(2상)",
+          "key_trials": [
+            "NCT05166889",
+            "NCT05158387",
+            "NCT06040086",
+            "NCT05742802",
+            "NCT05624450",
+            "NCT06932263",
+            "NCT07566195"
+          ],
+          "status": "OBERON, TITANIA, MIRANDA 3상 1차 충족. FDA BLA 우선심사 수리, PDUFA 2027년 1분기 예상. EU와 중국 심사 중. 승인 아직 없음",
+          "source_ids": [
+            "S5",
+            "S3",
+            "S4",
+            "S20",
+            "S21",
+            "S22",
+            "S55",
+            "S16",
+            "S18",
+            "S28"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "FDA Fast Track(COPD) 2024-12 지정(회사 발표). 천식 FRONTIER-3 2a상은 미충족. 당뇨병성 신질환 FRONTIER-1과 아토피 피부염 FRONTIER-2 결과는 확인하지 못했다"
+        },
+        {
+          "drug": "itepekimab (SAR440340, REGN3500)",
+          "company": "Sanofi, Regeneron(공동 개발)",
+          "modality": "IL-33 중화 인간 단클론 항체",
+          "highest_phase": "3상",
+          "line": "COPD 과거 흡연자, 비용종 부비동염(3상)",
+          "indication": "COPD, 비용종 부비동염, 기관지확장증, 천식",
+          "key_trials": [
+            "NCT04701983",
+            "NCT04751487",
+            "NCT06208306",
+            "NCT06834347",
+            "NCT06834360",
+            "NCT06280391"
+          ],
+          "status": "개발 중단. Sanofi Q2 2026 실적(2026-07-30)에 Itepekimab and balinatunfib clinical development programmes discontinued 기재. AERIFY-1 충족, AERIFY-2 미충족",
+          "source_ids": [
+            "S2",
+            "S1",
+            "S56",
+            "S57",
+            "S58",
+            "S48",
+            "S59",
+            "S46",
+            "S60"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "개발 중단 사유는 Sanofi 원문에 없고 European Biotechnology(2차)가 COPD 3상 비일관과 경쟁 심화로 전한다. ClinicalTrials.gov에서 CEREN-1과 2는 ACTIVE_NOT_RECRUITING이나 갱신 지연일 수 있다. IgG 하위형은 이번 조회에서 확인하지 못했다",
+          "approved_regions": []
+        },
+        {
+          "drug": "GSK3862995B",
+          "company": "GSK",
+          "modality": "IL-33 중화 단클론 항체",
+          "highest_phase": "2상",
+          "line": "COPD 병용(GSK5784283와), 기관지확장증",
+          "indication": "COPD, 기관지확장증",
+          "key_trials": [
+            "NCT07201051",
+            "NCT07915791",
+            "NCT06154837"
+          ],
+          "status": "기관지확장증 2상 모집 중(예상 363명), COPD 병용 2상 ALARMONY 2026-10 개시. 1상 모집 종료",
+          "source_ids": [
+            "S61",
+            "S17",
+            "S14",
+            "S62"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "GSK5784283의 표적은 미확인. 항체 하위형과 출처 기업 이력은 확인하지 못했다"
+        },
+        {
+          "drug": "CMT-133",
+          "company": "Clement Therapeutics(GSK 인수 계약 2026-12-16, 종결 조건 미확인)",
+          "modality": "반감기 연장 TSLP x IL-33 이중특이 항체",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "COPD, 천식 등 호흡기 염증 질환",
+          "key_trials": [
+            "NCT07926737"
+          ],
+          "status": "회사 발표는 첫 투여가 진행 중이라 하고 ClinicalTrials.gov는 NOT_YET_RECRUITING(예상 2026-11 개시, 64명). 불일치",
+          "source_ids": [
+            "S13",
+            "S29"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "TSLP 파일에 교차 참조. 주 항목 위치는 사용자 판단 필요. 건강 성인 시험이라 환자 효능 자료 없음"
+        },
+        {
+          "drug": "TLB-33 (구 MT-2990)",
+          "company": "Tolerance Bio(Tanabe Pharma에서 도입)",
+          "modality": "IL-33 중화 인간 IgG1 단클론 항체",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "흉선 보존이 주 목적, 추가 면역 질환 검토",
+          "key_trials": [
+            "NCT03840993",
+            "NCT06196905"
+          ],
+          "status": "Tanabe가 5개 임상에서 150명 이상 평가(회사 발표). Tolerance Bio는 2027년 2상 개시 계획. 등록된 Tanabe 2상은 자궁내막증(완료)",
+          "source_ids": [
+            "S19",
+            "S63",
+            "S64"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "2상 완료는 자궁내막증 시험이며 TLB-33의 목표 적응증(흉선 보존)에서는 2상 전이다. 자궁내막증 결과 수치는 확인하지 못했다"
+        },
+        {
+          "drug": "ompekimig (PF-07264660)",
+          "company": "Pfizer",
+          "modality": "IL-33, IL-4, IL-13 다중특이 항체(Open Targets 기전 기준)",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "중등도-중증 아토피 피부염",
+          "key_trials": [
+            "NCT05995964"
+          ],
+          "status": "2상 NCT05995964 1차 평가 2026-11-13 완료, 모집 종료, 예상 종료 2027-04",
+          "source_ids": [
+            "S15",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "PF-07264660과 ompekimig의 동일성은 Open Targets 검색 매핑 기준이다. 표적 구성은 회사 문서로 미확인. PF-07275315는 상대 약물이며 표적 미확인"
+        },
+        {
+          "drug": "etokimab (ANB020)",
+          "company": "AnaptysBio",
+          "modality": "IL-33 중화 인간 IgG1 단클론 항체",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "아토피 피부염, 비용종 부비동염, 호산구성 천식, 땅콩 알레르기",
+          "key_trials": [
+            "NCT03533751",
+            "NCT03614923",
+            "NCT03469934",
+            "NCT02920021"
+          ],
+          "status": "2상 4건 완료. 아토피 피부염 2b상과 비용종 2상은 1차 평가변수 미충족. 현재 개발 상태 미확인",
+          "source_ids": [
+            "S9",
+            "S25",
+            "S65",
+            "S66",
+            "S67"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "개발 중단 여부는 확인하지 못했다. 기사 본문은 열람하지 못했다"
+        },
+        {
+          "drug": "torudokimab (LY3375880)",
+          "company": "Eli Lilly",
+          "modality": "IL-33 중화 단클론 항체",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "중등도-중증 아토피 피부염",
+          "key_trials": [
+            "NCT03831191"
+          ],
+          "status": "중간 분석 후 효능 부족으로 종료(2020-02)",
+          "source_ids": [
+            "S8",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "torudokimab과 LY3375880의 동일성은 Open Targets 검색 매핑 기준이다"
+        }
+      ],
+      "note": "집계 쿼리: ClinicalTrials.gov API v2 query.intr = itepekimab, tozorakimab, astegolimab, etokimab, ANB020, MT-2990, LY3375880, GSK3772847, GSK3862995B, SAR440340, PF-07264660, ompekimig, IL-33, anti-IL-33(2026-12-24 조회). Open Targets 26.12 drugAndClinicalCandidates(IL33)는 itepekimab, tozorakimab, etokimab, ompekimig, torudokimab 5건. 연구자 주도 임상은 제외했다(NCT03615040 COPD-ST2OP 등은 수용체 표적). 수용체(IL1RL1, ST2) 표적은 집계에서 제외하고 교차 참조한다. astegolimab(Genentech, Roche): ALIENTO 2b상(NCT05037929)과 ARNASA 3상(NCT05595642, TERMINATED, 일본 연장군 조기 종료), 장기 안전성 3상 NCT05878769. melrilimab(GSK3772847, CNTO-7160): 천식 2상 NCT03207243 완료(등록상 조절 상실 81% 대 67%, 비 0.82, 95% CI 0.66-0.99), 반복 투여 2상 NCT03393806은 높은 선별 탈락으로 종료. COPD 승인 생물제제는 dupilumab(2026-04-22 라벨)과 mepolizumab(2025-08-06 라벨)으로 모두 호산구 표현형 add-on이며 IL-4Rα와 IL-5 표적이라 집계에서 제외했다."
+    },
+    "lead_assets": [
+      {
+        "drug": "tozorakimab (OBERON)",
+        "trial_id": "NCT05166889",
+        "metrics": [
+          {
+            "name": "연간 중등도 이상 악화율(1차, 과거 흡연자)",
+            "value": "1.34",
+            "unit": "건/년",
+            "arm": "tozorakimab 300 mg q4w",
+            "population": "OBERON 과거 흡연자 52주",
+            "trial_id": "NCT05166889",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "ci": "비 0.71, 95% CI 0.57-0.88, P 0.002",
+            "comparator": "위약 1.90",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "연간 중등도 이상 악화율(핵심 2차, 현재와 과거 흡연자 전체)",
+            "value": "1.41",
+            "unit": "건/년",
+            "arm": "tozorakimab 300 mg q4w",
+            "population": "OBERON 전체 인구(시험군 446명, 위약 431명)",
+            "trial_id": "NCT05166889",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "ci": "비 0.70, 95% CI 0.58-0.85, P<0.001",
+            "comparator": "위약 2.00",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "OBERON 이상반응 비율은 시험군 70.4%, 위약군 77.2%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tozorakimab (TITANIA)",
+        "trial_id": "NCT05158387",
+        "metrics": [
+          {
+            "name": "연간 중등도 이상 악화율(1차, 과거 흡연자)",
+            "value": "1.37",
+            "unit": "건/년",
+            "arm": "tozorakimab 300 mg q4w",
+            "population": "TITANIA 과거 흡연자 52주",
+            "trial_id": "NCT05158387",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "ci": "비 0.66, 95% CI 0.55-0.80, P<0.001",
+            "comparator": "위약 2.07",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "연간 중등도 이상 악화율(핵심 2차, 전체)",
+            "value": "1.44",
+            "unit": "건/년",
+            "arm": "tozorakimab 300 mg q4w",
+            "population": "TITANIA 전체 인구(시험군 438명, 위약 435명)",
+            "trial_id": "NCT05158387",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "ci": "비 0.71, 95% CI 0.59-0.84, P<0.001",
+            "comparator": "위약 2.03",
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "TITANIA 이상반응 비율은 시험군 80.1%, 위약군 79.8%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tozorakimab (MIRANDA)",
+        "trial_id": "NCT06040086",
+        "metrics": [
+          {
+            "name": "연간 중등도 이상 악화율(1차, 과거 흡연자)",
+            "value": "미확인",
+            "unit": "해당 없음",
+            "arm": "tozorakimab 300 mg q2w",
+            "population": "MIRANDA 1,454명 52주 이상",
+            "trial_id": "NCT06040086",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [],
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "AstraZeneca 발표(2026-04-20)는 통계적으로 유의하고 임상적으로 의미 있는 감소라고만 하고 수치와 P 값을 공개하지 않았다."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "미확인",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "note": "발표문에 안전성 수치 없음"
+          }
+        ]
+      },
+      {
+        "drug": "itepekimab (AERIFY-1)",
+        "trial_id": "NCT04701983",
+        "metrics": [
+          {
+            "name": "연간 중등도 이상 악화율 감소율(52주, 1차)",
+            "value": "27",
+            "unit": "퍼센트",
+            "arm": "itepekimab 300 mg q2w",
+            "population": "AERIFY-1 과거 흡연자 1,127명(q2w 375, q4w 377, 위약 375)",
+            "trial_id": "NCT04701983",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약",
+            "effect_measure": "rate",
+            "note": "q4w는 21% 감소. 회사 발표 수치이며 P 값은 발표문에 없었다"
+          },
+          {
+            "name": "연간 중등도 이상 악화율(ATS 2026 보고, q2w)",
+            "value": "0.65",
+            "unit": "건/년",
+            "arm": "itepekimab 300 mg q2w",
+            "population": "AERIFY-1 과거 흡연자",
+            "trial_id": "NCT04701983",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S52"
+            ],
+            "ci": "-27.1%, P 0.002",
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 0.891",
+            "effect_measure": "rate",
+            "note": "q4w 0.708(-20.5%, P 0.021). 2차 자료(기사)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 67%(q2w), 68%(q4w), 68%(위약). 중대 감염 7% 대 10%, 사망 1% 대 2%.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "itepekimab (AERIFY-2)",
+        "trial_id": "NCT04751487",
+        "metrics": [
+          {
+            "name": "연간 중등도 이상 악화율 감소율(52주, 1차)",
+            "value": "2",
+            "unit": "퍼센트",
+            "arm": "itepekimab 300 mg q2w",
+            "population": "AERIFY-2 과거 흡연자 953명(q2w 326, q4w 303, 위약 324)",
+            "trial_id": "NCT04751487",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약",
+            "effect_measure": "rate",
+            "note": "q4w는 12% 감소. 1차 평가변수 미충족. 현재 흡연자 281명은 별도 하위군"
+          },
+          {
+            "name": "연간 중등도 이상 악화율(ATS 2026 보고, q2w)",
+            "value": "0.865",
+            "unit": "건/년",
+            "arm": "itepekimab 300 mg q2w",
+            "population": "AERIFY-2 과거 흡연자",
+            "trial_id": "NCT04751487",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S52"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 0.879",
+            "effect_measure": "rate",
+            "note": "q4w 0.77. 유의한 차이 없음. 2차 자료(기사)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 64%(q2w), 71%(q4w), 64%(위약). 중대 감염 10%(q2w), 7%(q4w), 7%(위약). 사망 3% 대 2%.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "itepekimab (천식 2상)",
+        "trial_id": "NCT03387852",
+        "metrics": [
+          {
+            "name": "12주 내 천식 조절 상실 사건 비율",
+            "value": "22",
+            "unit": "퍼센트",
+            "arm": "itepekimab 300 mg q2w",
+            "population": "중등도-중증 천식 296명(4군 1:1:1:1)",
+            "trial_id": "NCT03387852",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "ci": "OR 0.42, 95% CI 0.20-0.88, P 0.02",
+            "variant_ids": [
+              "V1"
+            ],
+            "comparator": "위약 41%",
+            "effect_measure": "odds_ratio",
+            "note": "dupilumab 단독 19%, 병용 27%(OR 0.52, P 0.07)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 발생률은 4개 군에서 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "위약 + 흡입 유지요법(OBERON와 TITANIA 대조군)",
+        "trial_id": "NCT05166889",
+        "source_ids": [
+          "S3"
+        ],
+        "metrics": [
+          {
+            "name": "연간 중등도 이상 악화율(과거 흡연자, 위약)",
+            "value": "1.90",
+            "unit": "건/년",
+            "arm": "위약 + 흡입 유지요법",
+            "population": "OBERON 과거 흡연자 52주",
+            "trial_id": "NCT05166889",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      },
+      {
+        "regimen": "위약 + 흡입 유지요법(TITANIA 대조군)",
+        "trial_id": "NCT05158387",
+        "source_ids": [
+          "S3"
+        ],
+        "metrics": [
+          {
+            "name": "연간 중등도 이상 악화율(과거 흡연자, 위약)",
+            "value": "2.07",
+            "unit": "건/년",
+            "arm": "위약 + 흡입 유지요법",
+            "population": "TITANIA 과거 흡연자 52주",
+            "trial_id": "NCT05158387",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "effect_measure": "rate",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "itepekimab 전체 개발(COPD, 비용종 부비동염)",
+        "stage_stopped": "3상 이후 개발 중단 공시",
+        "source_ids": [
+          "S2",
+          "S60",
+          "S1"
+        ],
+        "reason": {
+          "text": "Sanofi가 2026-07-30 실적 발표에서 itepekimab 임상 개발 프로그램 중단을 공시했다. 사유는 원문에 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "2차 자료(European Biotechnology)는 COPD 3상 비일관과 경쟁 심화를 사유로 전한다. 비용종 부비동염 3상 CEREN-4는 WITHDRAWN"
+        }
+      },
+      {
+        "program": "itepekimab 아토피 피부염 2상(NCT03736967, NCT03738423)",
+        "stage_stopped": "2상 종료",
+        "source_ids": [
+          "S6",
+          "S7"
+        ],
+        "reason": {
+          "text": "ClinicalTrials.gov 등록상 종료 사유가 효능 부족(Lack of efficacy)이다. 결과 수치는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7"
+          ]
+        }
+      },
+      {
+        "program": "torudokimab(LY3375880) 아토피 피부염 2상 ADmIRe",
+        "stage_stopped": "2상 중간 분석 후 종료",
+        "source_ids": [
+          "S8"
+        ],
+        "reason": {
+          "text": "중간 분석 후 효능 부족으로 종료되었다고 등록되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      },
+      {
+        "program": "etokimab 아토피 피부염 2b상, 비용종 2상, 호산구성 천식 2상",
+        "stage_stopped": "2상 1차 평가변수 미충족",
+        "source_ids": [
+          "S9",
+          "S25",
+          "S65",
+          "S67"
+        ],
+        "reason": {
+          "text": "ATLAS는 EASI 변화 P 0.4498, 비용종은 비용종 점수 P 0.2364와 SNOT-22 P 0.1330, 천식은 말초 호산구 변화 P 0.5703(ClinicalTrials.gov 게시 결과).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S25",
+            "S65"
+          ],
+          "note": "개발 중단 공식 발표는 확인하지 못했다"
+        }
+      },
+      {
+        "program": "tozorakimab 천식 2a상 FRONTIER-3",
+        "stage_stopped": "1차 평가변수 미충족(개발은 UMBRIEL 2상으로 계속)",
+        "source_ids": [
+          "S10",
+          "S18"
+        ],
+        "reason": {
+          "text": "16주 기관지확장제 투여 전 FEV1 변화가 위약과 유의한 차이가 없었다(600 mg 4 mL, P 0.473, 300 mg 36 mL, P 0.267).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      },
+      {
+        "program": "참고(수용체 표적): astegolimab ARNASA 3상",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "source_ids": [
+          "S53",
+          "S43",
+          "S68"
+        ],
+        "reason": {
+          "text": "ARNASA q2w 비 0.85(95% CI 0.72-1.01, P 0.068). 다만 q4w는 비 0.82(P 0.024)로 용량 간 비일관.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43"
+          ],
+          "note": "IL1RL1 파일 소관. 일본 연장군은 프로그램 재평가로 조기 종료(등록 기준)"
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "COPD는 승인 직전 선점 단계다. tozorakimab이 3상 3건 충족과 우선심사로 앞서 있고 itepekimab이 철수해 단일 IL-33 항체 후발은 에피토프나 용량으로 차별화하지 못하면 어렵다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S2"
+        ]
+      },
+      {
+        "text": "비어 있는 구간은 비COPD 호흡기(천식 호산구 비의존, 기관지확장증), 흉선 보존 같은 새 적응증, TSLP 또는 IL-4/IL-13과의 다중특이다. 그러나 GSK(CMT-133, GSK3862995B 병용), Pfizer(ompekimig 2상), Tolerance Bio(TLB-33)가 이미 들어와 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S15",
+          "S19"
+        ]
+      },
+      {
+        "text": "COPD에는 호산구 표현형 add-on 생물제제 dupilumab과 mepolizumab이 이미 승인되어 있다. IL-33 항체는 호산구 조건 없이 전 인구를 대상으로 한 점이 차이이나 직접 비교는 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S69",
+          "S70",
+          "S5"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "tozorakimab FDA 승인 여부",
+        "why_it_matters": "IL-33 계열 첫 승인이 되면 타깃 검증 수준과 경쟁 강도가 한 단계씩 오르고 후발 약물의 기준선이 생긴다. 거절이나 지연이면 타깃 전체 가설이 약해진다.",
+        "expected_date": "2027년 1분기(회사 예상 PDUFA)",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "event": "TSLP x IL-33 병용 차단의 첫 환자 자료(CMT-133 이후 단계)",
+        "why_it_matters": "단일 항체 대비 병용 우월성이 확인되면 IL-33 단독 자산의 상대 가치가 달라진다. 건강 성인 1상 이후 환자 시험은 아직 없다.",
+        "expected_date": "건강 성인 1상 종료 2028-05(등록상 예정), 환자 자료는 그 이후",
+        "source_ids": [
+          "S13",
+          "S29"
+        ]
+      },
+      {
+        "event": "GSK3862995B 기관지확장증 2상과 TILIA 3상",
+        "why_it_matters": "COPD 이외 적응증에서 IL-33 차단이 확인되는지를 가른다.",
+        "expected_date": "2027-08와 2027-11(등록상 예정)",
+        "source_ids": [
+          "S17",
+          "S16"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Tolerance Bio",
+        "country": "미국",
+        "stage": "TLB-33(항 IL-33, 구 MT-2990) 2상 개시 2027년 계획. 흉선 보존 중심 플랫폼",
+        "listing": "미확인",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "보도자료에서 Tanabe에 지급하는 지분과 로열티 구조만 언급되고 금액은 비공개"
+        },
+        "source_ids": [
+          "S19",
+          "S71"
+        ]
+      },
+      {
+        "company": "Clement Therapeutics",
+        "country": "미확인",
+        "stage": "CMT-133(TSLP x IL-33) 1상. GSK 인수 계약 체결(2026-12-16). 종결 여부 미확인",
+        "listing": "비상장",
+        "funding": {
+          "text": "TCG Labs Soleil 포트폴리오 회사. 조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "보도자료에 투자 라운드 금액 없음"
+        },
+        "source_ids": [
+          "S13",
+          "S72"
+        ]
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-16",
+        "licensor": "TCG Labs Soleil와 Clement Therapeutics 주주",
+        "licensee": "GSK",
+        "asset": "Clement Therapeutics 회사 전체와 CMT-133(TSLP x IL-33 이중특이 항체) 전 세계 권리",
+        "upfront": "미확인(비공개)",
+        "milestones": "미확인(성공 기반 개발, 허가, 상업 마일스톤과 판매 연동 지급 포함, 개별 금액 비공개)",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S72"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "최대 약 14억 달러(선급금 포함 총 잠재 가치)",
+        "date_precision": "day",
+        "note": "당사자(TCG Labs Soleil) 보도자료를 열람해 확인했다. 후보 파일은 라이선스 거래로 적었으나 원문은 회사 인수 계약이다. 총액에는 선급금(금액 비공개)과 성공 기반 마일스톤이 포함된 최대 잠재 가치이며 IL-33 단독 타깃 가치가 아니다(TSLP와 단일 자산 이중특이 값이다). 종결 조건과 종결 여부는 원문에서 확인하지 못했다. 열람은 WebFetch 요약을 거쳤다. GSK 자체 보도자료는 찾지 못했다. TSLP 파일에 같은 거래를 교차 기재."
+      },
+      {
+        "date": "2026-09-28",
+        "licensor": "Tanabe Pharma",
+        "licensee": "Tolerance Bio",
+        "asset": "TLB-33(구 MT-2990, 항 IL-33 인간 IgG1 단클론 항체). 전 세계 개발과 제조 권리, 일본 외 상업화 독점 권리, 모든 적응증",
+        "upfront": "미확인(비공개)",
+        "milestones": "개발과 판매 마일스톤 합산 최대 약 5.6억 달러",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S71"
+        ],
+        "deal_type": "license",
+        "value_total": "미확인(마일스톤 상한 약 5.6억 달러만 공개, 선급금, 지분 대가, 단계별 로열티는 금액 비공개)",
+        "date_precision": "day",
+        "note": "당사자(Tolerance Bio) 보도자료를 열람해 확인했다. 후보 파일의 총 5.6억 달러는 총액이 아니라 마일스톤 상한이며 선급금과 지분 대가와 로열티는 별도 비공개다. Tanabe는 일본 상업화 권리를 유지한다. 열람은 WebFetch 요약을 거쳤다."
+      }
+    ],
+    "patents": [],
+    "thesis_breakers": [
+      {
+        "text": "tozorakimab이 FDA에서 거절되거나 안전성 문제로 라벨이 제한되면 IL-33 리간드 차단의 COPD 가설이 단일 약물 예외로 남는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "itepekimab처럼 3상이 엇갈린 사례가 추가되면 에피토프나 용량이 아닌 우연이나 인구 차이가 설명이 되어 후발 약물의 성공 확률이 낮아진다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1",
+          "S32"
+        ]
+      },
+      {
+        "text": "TSLP x IL-33 병용이 단일 항체 대비 효능 우위를 보이지 못하면 다중특이 모달리티 가치가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "tozorakimab FDA 심사 결과(PDUFA 예상)",
+        "expected_date": "2027년 1분기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "event": "tozorakimab UMBRIEL 천식 2상 1차 평가 완료",
+        "expected_date": "2027-06",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "event": "GSK3862995B 기관지확장증 2상 1차 평가 완료",
+        "expected_date": "2027-08",
+        "certainty": "estimate",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "event": "TLB-33 2상 개시",
+        "expected_date": "2027년(회사 계획, 월 미확인)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "event": "tozorakimab TILIA 3상 1차 평가 완료",
+        "expected_date": "2027-11",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16"
+        ]
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과(2027-01-22 재설정), Firecrawl도 한도 소진 가능성이 있어 patents는 비웠다. 에피토프 차이로 항체 청구항이 갈릴 수 있어 특허 조회가 필요하다."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "tozorakimab BLA의 제출 근거에 OBERON, TITANIA, MIRANDA 중 무엇이 포함되었고 FDA 질의 사항(1차 분석군이 과거 흡연자인 점, 현재 흡연자 포함 라벨 문구)은 무엇인가.",
+      "itepekimab과 tozorakimab의 에피토프와 기전 차이(환원형과 산화형 IL-33 중화, ST2 결합 부위)가 임상 차이를 설명한다는 직접 근거가 있는가.",
+      "대상 모달리티(단일 IL-33 항체, TSLP x IL-33 이중특이, 다중특이)와 리간드 대 수용체(IL1RL1) 표적을 구분했는가.",
+      "비COPD 적응증(천식, 비용종, 기관지확장증, 흉선 보존)에서 IL-33 의존 환자군을 가르는 바이오마커가 검증되었는가.",
+      "장기 투여 시 감염과 심혈관 안전성(PROSPERO, ROMEO, AERIFY-4) 결과는 무엇인가.",
+      "GSK의 CMT-133 인수 종결 조건과 선급금, GSK3862995B와의 중복 정리 계획은 어떠한가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "IL-33이 타깃으로 충분히 검증되었는가.",
+        "answer_logic": {
+          "text": "COPD에서 tozorakimab 무작위 3상 3건이 1차 평가변수를 충족했고 FDA가 BLA를 우선심사로 수리했으나 승인은 아직 없다. 천식, 피부염, 비용종에서는 근거가 약하다. 적응증별로 구분해 답해야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5",
+            "S9"
+          ]
+        }
+      },
+      {
+        "question": "itepekimab이 중단되었는데 같은 타깃이 안전한 선택인가.",
+        "answer_logic": {
+          "text": "itepekimab은 AERIFY-1만 충족해 2026-07 개발이 중단되었으나 tozorakimab은 3상 3건을 충족했다. 약물 간 차이를 에피토프 차이로 설명하는 구조 근거가 있으나 임상 직접 비교는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S32"
+          ]
+        }
+      },
+      {
+        "question": "리간드(IL-33)와 수용체(IL1RL1) 중 어느 쪽이 유리한가.",
+        "answer_logic": {
+          "text": "수용체 항체 astegolimab은 3상 ARNASA q2w에서 비 0.85(P 0.068)로 미충족이고 리간드 항체 tozorakimab은 3상 3건을 충족했다. 산화형 IL-33의 ST2 비의존 경로가 한 이유라는 가설이 있으나 입증되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S3",
+            "S33"
+          ],
+          "note": "비교는 시험 간 직접 비교가 아니다"
+        }
+      },
+      {
+        "question": "IL-33 유전학 근거는 어느 수준인가.",
+        "answer_logic": {
+          "text": "IL33 기능상실 희귀변이가 호산구 수와 천식 위험을 낮추고(OR 0.47) 천식 GWAS에서 IL33 주변이 게놈 수준 유의 신호를 보인다. 방향성이 약물 중화와 일치한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S27"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Reactome Interleukin-33 signaling(R-HSA-9014843)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "IL33과 IL1RL1, IL1RAP 결합 이벤트",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "name": "SIGNOR IL1RL1 연결망",
+        "type": "신호 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "ST2 하류 MYD88, IRAK, TRAF6 연결",
+        "source_ids": [
+          "S50"
+        ]
+      },
+      {
+        "name": "Open Targets IL33(ENSG00000137033)",
+        "type": "표적 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "유전 연관, 마우스 표현형, 약물 후보",
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "28273074",
+        "title": "A rare IL33 loss-of-function mutation reduces blood eosinophil counts and protects from asthma",
+        "why": "IL33 기능상실과 천식 보호",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "20860503",
+        "title": "A large-scale, consortium-based genomewide association study of asthma",
+        "why": "천식 GWAS에서 IL33과 IL1RL1 신호",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "42708515",
+        "title": "Tozorakimab to Prevent COPD Exacerbations",
+        "why": "tozorakimab COPD 3상(OBERON, TITANIA)",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "34302758",
+        "title": "Safety and efficacy of itepekimab in patients with moderate-to-severe COPD: a genetic association study and randomised, double-blind, phase 2a trial",
+        "why": "itepekimab COPD 2a상과 IL-33 유전 분석",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "pmid": "34706171",
+        "title": "Efficacy and Safety of Itepekimab in Patients with Moderate-to-Severe Asthma",
+        "why": "itepekimab 천식 2상",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "41765683",
+        "title": "Structures of clinical antibodies bound to IL-33 uncover two distinct epitopes underlying differential efficacy",
+        "why": "항체 에피토프 두 종류 구조",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "pmid": "37442582",
+        "title": "Oxidised IL-33 drives COPD epithelial pathogenesis via ST2-independent RAGE/EGFR signalling complex",
+        "why": "산화형 IL-33의 RAGE/EGFR 경로",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "pmid": "26365875",
+        "title": "Oxidation of the alarmin IL-33 regulates ST2-dependent inflammation",
+        "why": "IL-33 산화 분자 시계",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "pmid": "42150581",
+        "title": "Safety and efficacy of astegolimab for COPD with frequent exacerbations regardless of baseline blood eosinophil counts (ALIENTO and ARNASA): randomised, double-blind, placebo-controlled, phase 2b and 3 trials",
+        "why": "수용체 ST2 항체 astegolimab 2b상과 3상(교차 참조)",
+        "source_ids": [
+          "S43"
+        ]
+      },
+      {
+        "pmid": "16286016",
+        "title": "IL-33, an interleukin-1-like cytokine that signals via the IL-1 receptor-related protein ST2 and induces T helper type 2-associated cytokines",
+        "why": "IL-33과 ST2 신호 최초 보고",
+        "source_ids": [
+          "S36"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "IL33은 분비형 알라민 사이토카인이며 약물 선택을 가르는 체세포 변이나 증폭 구분이 없다. 적응증(COPD, 천식, 피부염, 비용종)과 모달리티(단일 항체, 다중특이)로 등급과 경쟁이 갈려 by_scope에서 구분한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S34",
+          "S30"
+        ],
+        "note": "세포 밖 환원형(IL-33red)과 산화형(IL-33ox)의 기능 차이는 변이가 아니라 단백질 상태이며 환자 선별 기준으로 승인된 바 없다. 희귀 기능상실 변이 rs146597587은 인구 유전학 근거이고 약물 선택 기준이 아니다"
+      },
+      "source_ids": [
+        "S34",
+        "S30",
+        "S26"
+      ],
+      "modalities": [
+        "단일 IL-33 중화 항체",
+        "IL-33 포함 다중특이 항체(TSLP 또는 IL-4, IL-13 병용)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2805 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "LPA",
+    "hgnc_id": "HGNC:6667",
+    "approved_name": "lipoprotein(a)",
+    "aliases": [
+      "apolipoprotein(a)",
+      "apo(a)",
+      "Lp(a)",
+      "AK38",
+      "APOA"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증을 가르는 아형 구분은 없다. apo(a)의 kringle IV type 2 반복 수(크기 다형성)가 혈중 Lp(a) 농도를 가르는 유전 다형성이나 약물 선택 근거로는 확인하지 못했다. 아형별 약물 반응 자료와 조직별 발현은 미확인이다(Clarke 2009는 LPA 변이와 작은 Lp(a) 크기, KIV-2 반복 수 감소의 연관을 보고, S16)",
+    "ensembl_gene_id": "ENSG00000198670",
+    "uniprot": [
+      "P08519"
+    ],
+    "locus": "6번 염색체 160,531,482-160,664,276, 역방향(Open Targets 26.12 기준)",
+    "protein_family": "plasminogen 계열 kringle 단백질. apo(a)는 apoB100과 이황화 결합해 Lp(a) 입자를 이룬다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": "해당 없음(승인 약물 없음. openFDA 라벨 조회 결과 없음)",
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000198670",
+      "title": "Open Targets Platform LPA 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000198670"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-8964041",
+      "title": "Reactome LDL remodeling. 사건 apolipoprotein(a) + LDL => Lp(a) 포함. 데이터베이스 버전 99",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-8964041"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "43001734",
+      "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a). N Engl J Med 2026 (Lp(a)HORIZON 1차 결과)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43001734/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "42998055",
+      "title": "Extended Analyses of Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a). NEJM Evid 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42998055/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "40185318",
+      "title": "Design and Rationale of Lp(a)HORIZON Trial. Am Heart J 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40185318/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "31893580",
+      "title": "Lipoprotein(a) Reduction in Persons with Cardiovascular Disease. N Engl J Med 2020 (pelacarsen 2상)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31893580/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "26210642",
+      "title": "Antisense therapy targeting apolipoprotein(a): a randomised, double-blind, placebo-controlled phase 1 study. Lancet 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26210642/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "36342163",
+      "title": "Small Interfering RNA to Reduce Lipoprotein(a) in Cardiovascular Disease. N Engl J Med 2022 (olpasiran OCEAN(a)-DOSE)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36342163/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "39168564",
+      "title": "The Off-Treatment Effects of Olpasiran on Lipoprotein(a) Lowering: OCEAN(a)-DOSE Extension Period Results. J Am Coll Cardiol 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39168564/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "37952254",
+      "title": "Lepodisiran, an Extended-Duration Short Interfering RNA Targeting Lipoprotein(a): A Randomized Dose-Ascending Clinical Trial. JAMA 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37952254/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "40162643",
+      "title": "Lepodisiran - A Long-Duration Small Interfering RNA Targeting Lipoprotein(a). N Engl J Med 2025 (ALPACA)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40162643/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "38587822",
+      "title": "Single Ascending and Multiple-Dose Trial of Zerlasiran, a Short Interfering RNA Targeting Lipoprotein(a). JAMA 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38587822/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "39556769",
+      "title": "Zerlasiran-A Small-Interfering RNA Targeting Lipoprotein(a): A Phase 2 Randomized Clinical Trial. JAMA 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39556769/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "37638695",
+      "title": "Muvalaplin, an Oral Small Molecule Inhibitor of Lipoprotein(a) Formation: A Randomized Clinical Trial. JAMA 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37638695/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "39556768",
+      "title": "Oral Muvalaplin for Lowering of Lipoprotein(a): A Randomized Clinical Trial. JAMA 2025 (KRAKEN)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39556768/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "20032323",
+      "title": "Genetic variants associated with Lp(a) lipoprotein level and coronary disease. N Engl J Med 2009",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20032323/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "18086931",
+      "title": "Extreme lipoprotein(a) levels and risk of myocardial infarction in the general population: the Copenhagen City Heart Study. Circulation 2008",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18086931/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "29926099",
+      "title": "Association of LPA Variants With Risk of Coronary Disease and the Implications for Lipoprotein(a)-Lowering Therapies: A Mendelian Randomization Analysis. JAMA Cardiol 2018",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29926099/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "40297899",
+      "title": "Causal Relevance of Lp(a) for Coronary Heart Disease and Stroke Types in East Asian and European Ancestry Populations: A Mendelian Randomization Study. Circulation 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40297899/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "38233012",
+      "title": "Lipoprotein(a) Is Markedly More Atherogenic Than LDL: An Apolipoprotein B-Based Genetic Analysis. J Am Coll Cardiol 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38233012/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "43063768",
+      "title": "The clinical relevance of lipoprotein(a) in the post-Lp(a)HORIZON era: A statement of the European Atherosclerosis Society. Atherosclerosis 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43063768/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "42979111",
+      "title": "Five Trials, Five Different Questions: Design Heterogeneity Among Lipoprotein(a)-Lowering Cardiovascular Outcomes Trials After Lp(a)HORIZON. Cureus 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42979111/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "42664979",
+      "title": "Safety and lipoprotein(a)-lowering effects of Kylo-11, a non-canonical, long-duration small interfering RNA targeting lipoprotein(a): a first-in-human phase 1 trial. Lancet 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42664979/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "43055113",
+      "title": "Apo(a) Determines Cell State and Plaque Composition in Advanced Atherosclerotic Lesions in Mice. Arterioscler Thromb Vasc Biol 2027",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43055113/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "42814209",
+      "title": "The Roles of Lipoprotein(a) in Atherosclerosis - Minding the Knowledge Gaps. Curr Atheroscler Rep 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42814209/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "39937508",
+      "title": "Olpasiran, Oxidized Phospholipids, and Systemic Inflammatory Biomarkers: Results From the OCEAN(a)-DOSE Trial. JAMA Cardiol 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39937508/"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT04023552",
+      "title": "Lp(a)HORIZON. Pelacarsen 3상(Novartis). 상태 COMPLETED, 8,323명, 1차 평가 완료 2026-07-16(실제)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04023552"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT05581303",
+      "title": "OCEAN(a)-Outcomes. Olpasiran 3상(Amgen). ACTIVE_NOT_RECRUITING, 7,297명, 1차 평가 완료 2028-03-31(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05581303"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT07136012",
+      "title": "OCEAN(a)-PreEvent. Olpasiran 3상(Amgen). RECRUITING, 11,000명(예정), 1차 평가 완료 2031-10-20(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07136012"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT07293260",
+      "title": "OCEAN(a)-CCTA. Olpasiran 3상 영상 평가(Amgen). RECRUITING, 406명(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07293260"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT06292013",
+      "title": "ACCLAIM-Lp(a). Lepodisiran 3상(Lilly). ACTIVE_NOT_RECRUITING, 17,300명(예정), 1차 평가 완료 2029-03(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06292013"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT07613294",
+      "title": "ACCLAIM-CTA. Lepodisiran 3상 플라크 평가(Lilly). RECRUITING, 252명(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07613294"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT05565742",
+      "title": "ALPACA. LY3819469(lepodisiran) 2상(Lilly). COMPLETED, 320명",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05565742"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07157774",
+      "title": "MOVE-Lp(a). Muvalaplin 3상 심혈관 사건(Lilly). RECRUITING, 10,450명(예정), 1차 평가 완료 2031-03(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07157774"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT05563246",
+      "title": "KRAKEN. LY3473329(muvalaplin) 2상(Lilly). COMPLETED, 233명",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05563246"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT05537571",
+      "title": "SLN360(zerlasiran) 2상(Silence). COMPLETED, 180명",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05537571"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT04270760",
+      "title": "OCEAN(a)-DOSE. Olpasiran 2상(Amgen). COMPLETED, 281명",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04270760"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT05646381",
+      "title": "Pelacarsen 대동맥판 협착 진행 2상(Novartis). RECRUITING, 502명(예정), 1차 평가 완료 2030-03-12(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05646381"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT07517263",
+      "title": "Pelacarsen 공개 연장 시험(Novartis). TERMINATED. 중단 사유 Lp(a)HORIZON 1차 평가변수 미충족",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07517263"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT06813911",
+      "title": "Pelacarsen과 inclisiran 병용 Lp(a) 감소 3상(Novartis). TERMINATED. 중단 사유 Lp(a)HORIZON 결과",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06813911"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT06875973",
+      "title": "Pelacarsen 롤오버 연장 프로그램(Novartis). TERMINATED. 중단 사유 Lp(a)HORIZON 결과",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06875973"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT03070782",
+      "title": "ISIS 681257(pelacarsen) 2상(Akcea). COMPLETED, 286명",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03070782"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06816264",
+      "title": "HRS-5346 정제 2상(Shandong Suncadia). COMPLETED",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06816264"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT07614984",
+      "title": "MK-7262와 enlicitide 고 Lp(a) 2상(Merck). RECRUITING",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07614984"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT07327840",
+      "title": "Kylo-11 ASCVD 및 Lp(a) 상승 2상(Kylonova). ACTIVE_NOT_RECRUITING",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07327840"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06267560",
+      "title": "Pelacarsen 미국 흑인 및 히스패닉 참가자 Lp(a) 감소 3상(Novartis). COMPLETED, 422명",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06267560"
+    },
+    {
+      "id": "S47",
+      "type": "company_release",
+      "value": "2026-09-04",
+      "title": "Novartis announces Lp(a)HORIZON Phase III topline results for pelacarsen in patients with elevated Lp(a) and established cardiovascular disease (CVD). 2026-09-04",
+      "accessed": "2026-12-24",
+      "url": "https://www.novartis.com/news/media-releases/novartis-announces-lpahorizon-phase-iii-topline-results-pelacarsen-patients-elevated-lpa-and-established-cardiovascular-disease-cvd"
+    },
+    {
+      "id": "S48",
+      "type": "company_release",
+      "value": "2025-03-25",
+      "title": "Merck Enters Exclusive License Agreement for HRS-5346, an Investigational Oral Lipoprotein(a) Inhibitor (Merck 보도자료, Business Wire 배포 20250325). 원문 미열람, 검색 결과 제목과 날짜만 확인",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20250325260661/en/Merck-Enters-Exclusive-License-Agreement-for-HRS-5346-an-Investigational-Oral-Lipoprotein-a-Inhibitor-for-Cardiovascular-Disease-from-Jiangsu-Hengrui-Pharmaceuticals-Co.-Ltd."
+    },
+    {
+      "id": "S49",
+      "type": "press",
+      "value": "2025-03",
+      "title": "Fierce Biotech. Merck & Co. pens $200M upfront deal for Hengrui's midstage heart disease med (2차 보도, 제목만 확인)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/merck-co-pens-2b-deal-hengruis-phase-2-stage-heart-disease-med"
+    },
+    {
+      "id": "S50",
+      "type": "company_release",
+      "value": "2019-02-25",
+      "title": "Akcea. AKCEA-APO(a)-LRx Advances as Leading Pharmaceutical Company Exercises Option to License (2019-02-25). 원문 미열람, 검색 결과 제목과 주소 날짜만 확인",
+      "accessed": "2026-12-24",
+      "url": "https://ir.akceatx.com/2019-02-25-AKCEA-APO-a-LRx-Advances-as-Leading-Pharmaceutical-Company-Exercises-Option-to-License"
+    },
+    {
+      "id": "S51",
+      "type": "press",
+      "value": "Silence zerlasiran",
+      "title": "Fierce Biotech. Silence slows phase 3 plans for cardio drug, as Hansoh opts out of $1.3B biobucks collab (2차 보도, 제목만 확인. 원문 열람 실패)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/silence-slows-phase-3-plans-cardio-drug-hansoh-opts-out-13b-biobuck-collab"
+    },
+    {
+      "id": "S52",
+      "type": "regulatory",
+      "value": "openFDA label",
+      "title": "openFDA drug label API 조회(2026-12-24). olpasiran, lepodisiran, muvalaplin, zerlasiran 라벨 없음(NOT_FOUND), pelacarsen은 Drugs@FDA API에서 없음",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT07914738",
+      "title": "Lepodisiran 고 Lp(a) 1상(Lilly). RECRUITING, 66명(예정), 1차 평가 완료 2027-03(예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07914738"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "LPA는 약물과 적응증을 가르는 체세포 변이나 융합이 없는 생식세포 유전 지질 표적이다. 약물 간 차이는 변이가 아니라 모달리티(안티센스, siRNA, 경구 소분자)와 시험별 Lp(a) 선정 기준에서 생긴다. 이 변이는 Lp(a) 상승 전체를 가리킨다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "note": "Lp(a) 농도 단위(mg/dL, nmol/L)와 측정법이 시험마다 달라 선정 기준을 직접 비교할 수 없다."
+      },
+      "source_ids": [
+        "S1",
+        "S3",
+        "S21"
+      ],
+      "modalities": [
+        "안티센스 올리고뉴클레오타이드",
+        "siRNA",
+        "경구 소분자 Lp(a) 형성 억제제"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "V2 Lp(a) 90 mg/dL 이상 고농도 구간",
+      "category": "발현 수준 구간",
+      "description": {
+        "text": "Lp(a)HORIZON은 기준선 Lp(a) 70 mg/dL 이상을 등록하고, 90 mg/dL 이상을 사전 정의 하위집단으로 따로 평가했다. 이 구간에서도 1차 평가변수는 충족되지 않았다(위험비 1.00).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S27"
+        ],
+        "note": "CT.gov 1차 평가변수에 70 mg/dL 이상 전체와 90 mg/dL 이상 두 모집단이 모두 적혀 있다."
+      },
+      "source_ids": [
+        "S3",
+        "S27"
+      ],
+      "biomarker": "기준선 Lp(a) 90 mg/dL 이상(Lp(a)HORIZON 사전 정의 하위집단)",
+      "modalities": [
+        "안티센스 올리고뉴클레오타이드"
+      ]
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "Lp(a)는 인간 유전학상 인과가 가장 단단히 지지되는 지질 표적이나, 최초 3상(pelacarsen, Lp(a)HORIZON)이 1차 평가변수를 충족하지 못해 인과 확립과 임상 PoC가 분리된 표적이다. 후속 siRNA와 경구 3상(2028년 이후) 결과 전까지 검증 수준은 하이며 신규 진입은 그 결과에 종속된다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S16",
+        "S18",
+        "S28"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "가설 반증 위험. Lp(a)를 크게 낮춰도 사건이 줄지 않는 결과가 최초 3상에서 나왔다(위험비 1.02).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "pelacarsen 음성이 안티센스 특이인지(투여 기간 4.7년, 2차 예방 모집단, 평가변수 구성, 절대 감소폭) 표적 전체의 문제인지 후속 3상 전에는 구분되지 않는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S18",
+          "S22"
+        ]
+      },
+      {
+        "text": "후속 3상 시험들은 선정 기준, 평가변수 구성(olpasiran은 관상동맥 사건만), 모달리티가 달라 서로의 결과를 대신 해석할 수 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "text": "승인 약물이 없어 상업성과 가격은 미확인이며, 첫 양성 3상 전까지 신규 자금 조달과 거래 가치가 불확실하다(분석 의견).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S52"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "OCEAN(a)-Outcomes olpasiran 3상 1차 평가 완료(예정)",
+        "expected_date": "2028-03-31(ClinicalTrials.gov 예정일)",
+        "basis": "등록 정보. 상태 active, not recruiting, 7,297명",
+        "source_ids": [
+          "S28"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "ACCLAIM-Lp(a) lepodisiran 3상 1차 평가 완료(예정)",
+        "expected_date": "2029-03(ClinicalTrials.gov 예정일)",
+        "basis": "등록 정보. 17,300명(예정)",
+        "source_ids": [
+          "S31"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "pelacarsen 대동맥판 협착 2상 1차 평가 완료(예정)",
+        "expected_date": "2030-03-12(ClinicalTrials.gov 예정일)",
+        "basis": "등록 정보. RECRUITING",
+        "source_ids": [
+          "S38"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "MOVE-Lp(a) muvalaplin 3상 1차 평가 완료(예정)",
+        "expected_date": "2031-03(ClinicalTrials.gov 예정일)",
+        "basis": "등록 정보. RECRUITING",
+        "source_ids": [
+          "S34"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "Lp(a)를 직접 낮추는 약물 중 사전 설정 임상 평가변수를 충족한 3상이 없다. 최초 3상 Lp(a)HORIZON(pelacarsen, 8,322명 분석, 중앙 추적 4.7년)에서 1차 복합 평가변수 사건은 pelacarsen 511건(12.3%) 대 위약 503건(12.1%), 위험비 1.02(95% CI 0.90-1.15, P=0.76)였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S27",
+              "S47"
+            ]
+          },
+          {
+            "text": "기준선 Lp(a) 90 mg/dL 이상 하위집단도 pelacarsen 402/3,266(12.3%) 대 위약 403/3,274(12.3%), 위험비 1.00(95% CI 0.87-1.15)이었고, 12개월 중앙 Lp(a)는 64.4 대 233.4 nmol/L로 크게 낮아졌다. 즉 표적 결합 지표(Lp(a))는 움직였으나 사건은 줄지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "무작위 2상은 모두 Lp(a) 농도 변화(대리 지표)를 1차 평가변수로 충족했을 뿐 임상 사건 자료가 아니므로 검증 수준 중 기준(질환 개선)을 충족한다고 보지 않는다. 남은 3상(olpasiran, lepodisiran, muvalaplin)은 2028년 이후 결과가 예정이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8",
+              "S11",
+              "S13",
+              "S15",
+              "S28",
+              "S31",
+              "S34"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "유전학과 관찰 연구는 Lp(a)가 관상동맥 질환의 인과 위험인자임을 일관되게 지지한다(Clarke 2009, Burgess 2018, 2025 다민족 멘델 무작위화). 인간 유전학 기둥은 상이므로 1단계 상향 보정 여지가 있으나, 임상 PoC가 음성이어서 상향하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S18",
+              "S19"
+            ]
+          },
+          {
+            "text": "다른 3개 3상(OCEAN(a)-Outcomes, ACCLAIM-Lp(a), MOVE-Lp(a))이 진행 중이어서 표적 가설 전체가 반증되었다고 볼 수 없다. 시험마다 모달리티, 선정 기준, 평가변수 구성(olpasiran은 관상동맥 사건 한정)이 다르다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S28",
+              "S31",
+              "S34"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "기준 규칙(질환 개선이 사람에서 입증)에 따라 하로 제안한다. 중 기준을 충족하는 무작위 임상 평가변수 충족 자료가 없고, 가장 큰 3상이 중립이다. 판단이 갈리는 지점: (1) 2상의 Lp(a) 감소를 PD 지표로만 볼지, (2) pelacarsen 실패를 모달리티(안티센스) 특이로 볼지 표적 전체로 볼지. 후자는 후속 3상이 나와야 정할 수 있어 낮은 쪽을 택했다. 인간 유전학 기둥이 상이므로 3상 중 하나라도 충족하면 중 이상으로 재평가가 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "안티센스(pelacarsen)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "3상 1차 평가변수 미충족(위험비 1.02). 대조군 비교 자료는 있으나 음성이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA(olpasiran, lepodisiran, zerlasiran)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "임상 사건 자료 없음. 2상 Lp(a) 감소만 확인(olpasiran 36주 -70.5%에서 -101.1%, lepodisiran 60-180일 -93.9%, zerlasiran 36주 -81%에서 -86%). 3상 결과는 2028년 이후.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S11",
+                  "S13",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "결과 대기이므로 하이나 근거가 약한 하(자료 부재)다. pelacarsen 음성과 성격이 다르다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자(muvalaplin)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "2상 12주 Lp(a) 감소(intact 기준 -81.7%에서 -85.8%, 60-240 mg/일)만 있고 사건 자료 없음. 3상 MOVE-Lp(a)는 1차 평가 완료 2031-03 예정.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S34"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "하",
+            "scope": "안티센스(pelacarsen)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "안티센스(pelacarsen)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "Lp(a) 저하를 적응증으로 승인받은 약물이 없다. openFDA 라벨 조회에서 olpasiran, lepodisiran, muvalaplin, zerlasiran은 없고 pelacarsen은 Drugs@FDA에서 없다. Open Targets 약물성 항목에서 모든 모달리티의 Approved Drug가 거짓이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S52",
+              "S1"
+            ]
+          },
+          {
+            "text": "3상 약물 4개: pelacarsen(완료, 미충족), olpasiran(OCEAN(a)-Outcomes 외 PreEvent, CCTA), lepodisiran(ACCLAIM-Lp(a), ACCLAIM-CTA), muvalaplin(MOVE-Lp(a)). 2상은 zerlasiran, HRS-5346(MK-7262), Kylo-11.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27",
+              "S28",
+              "S29",
+              "S31",
+              "S34",
+              "S36",
+              "S43",
+              "S44",
+              "S45"
+            ]
+          },
+          {
+            "text": "승인 약물이 없고 3상이 1개 이상이므로 중 기준에 해당한다. Lilly(lepodisiran, muvalaplin), Amgen, Novartis, Merck 등 대형 제약사가 보유한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S28",
+              "S31",
+              "S34",
+              "S48"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "3상 약물이 3개 이상(진행 중 olpasiran, lepodisiran, muvalaplin)이라 첫 승인이 나오면 상으로 바뀐다. 승인 시점은 가장 빠른 OCEAN(a)-Outcomes 1차 평가 완료가 2028-03-31(예정)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28",
+              "S31",
+              "S34"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "승인이 없어 중이다. pelacarsen 실패 이후 3상 4개 중 진행 중 3개로 경쟁은 줄지 않았다. 집계 기준일 2026-12-24, 약물 단위 계수, 연구자 주도 임상 제외. 쿼리: ClinicalTrials.gov intervention 검색 lepodisiran, zerlasiran(SLN360), muvalaplin(LY3473329), olpasiran(AMG 890), pelacarsen(TQJ230, ISIS 681257), HRS-5346, Kylo-11. 대표 범위는 더 치열한 siRNA로 두었다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "안티센스(pelacarsen)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "3상 완료(미충족). 후속 연장과 병용 시험은 Lp(a)HORIZON 결과로 중단되었고 대동맥판 협착 2상(NCT05646381)이 모집 중이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S27",
+                  "S39",
+                  "S40",
+                  "S41",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA(olpasiran, lepodisiran 3상, zerlasiran, Kylo-11 2상)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "3상 2개 약물(olpasiran, lepodisiran)에 시험 5건(OCEAN(a) 3건, ACCLAIM 2건)이 등록되어 있고 2상 2개 약물이 뒤따른다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S28",
+                  "S29",
+                  "S30",
+                  "S31",
+                  "S32",
+                  "S36",
+                  "S45"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자(muvalaplin, HRS-5346)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "muvalaplin 3상 MOVE-Lp(a) 모집 중. HRS-5346(MK-7262)는 2상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S34",
+                  "S43",
+                  "S44"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "Lp(a)는 간에서 합성되는 apo(a)와 apoB100의 결합체이며 siRNA와 안티센스는 간 합성을 표적한다. Lp(a)HORIZON(안티센스, 4.7년)에서 중대 이상반응은 pelacarsen 37.3% 대 위약 41.1%로 위약보다 높지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S8",
+              "S10"
+            ]
+          },
+          {
+            "text": "siRNA 2상에서 중대 이상반응은 약물과 무관했고 주사부위 반응이 주된 이상반응이었다(olpasiran 주사부위 통증, lepodisiran 최고 용량 12%, zerlasiran 통증 2.3-7.1%). 경구 muvalaplin 12주 2상에서 안전성 우려는 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S11",
+              "S13",
+              "S15"
+            ]
+          },
+          {
+            "text": "on-target 중대 독성 근거는 없으나 장기 반복 투여와 siRNA, 경구 소분자의 안전성 자료는 2상(최장 약 1년) 수준이어서 상으로 올리지 않았다. 사람에서 LPA 기능 소실이 흔하다는 점은 낮은 위험을 시사하나 본 파일에서 출처를 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S11",
+              "S15"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "muvalaplin은 apoB를 8.9%에서 16.1% 낮추는 효과가 함께 관찰되어(60-240 mg/일 13.1-16.1%) Lp(a) 특이 효과와 분리되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          },
+          {
+            "text": "Kylo-11 1상에서 3등급 이상 사건 2건(일시적 고중성지방혈증, CK 상승)이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "note": "초록이 일부 잘려 확인한 범위만 적는다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 진도가 앞선 모달리티(안티센스) 기준으로는 상에 가까우나, 가장 낮은 범위를 대표로 두는 규칙을 따라 중으로 제안한다. 안티센스는 3상 자료(상), siRNA는 2상 중심(중), 경구는 12주 2상(중)이다. 가장 앞선 범위(안티센스)의 등급은 상이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "안티센스(pelacarsen)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "3상 8,322명, 중앙 4.7년에서 중대 이상반응이 위약보다 많지 않았다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "2상 수준이며 장기 3상 안전성 자료가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S11",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자(muvalaplin)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "12주 2상에서 우려는 없었으나 apoB 감소 동반과 장기 자료 부재.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "미충족은 명확하나 입증되지 않았다. 승인된 Lp(a) 저하 약물이 없고 EAS는 일회 보편 검사와 LDL 최적화를 권고한다. 즉 약물 수요보다 임상 이득 입증이 선행 과제다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          {
+            "text": "siRNA는 투여 간격(olpasiran 12주 또는 24주 투여, zerlasiran 16-24주, lepodisiran 2상에서 약 6개월 간격 용량)으로, 경구는 편의성으로 이미 차별화되어 있고 대형사가 3상에서 선점했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8",
+              "S11",
+              "S13",
+              "S34"
+            ]
+          },
+          {
+            "text": "후발 진입은 선도 약물 3상이 양성이어야 의미가 있고 음성이면 표적 자체가 약화된다. 공백 후보는 대동맥판 협착(pelacarsen 2상 진행), 1차 예방(OCEAN(a)-PreEvent), 비관상 적응증이나 아직 입증 자료가 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S29",
+              "S38"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "pelacarsen 실패에도 3개 3상이 계속되어 경쟁자가 이미 선점했고 비어 있는 모달리티는 유전자 편집 등 초기 단계 외 확인되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28",
+              "S31",
+              "S34"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "안티센스 범위가 하이고 가장 낮은 범위를 대표로 두는 규칙에 따라 하로 제안한다. siRNA와 경구는 중이다. 표적 전체의 하는 약물 차별화 부재라기보다 가설 입증 전 단계라는 뜻이므로 사용자 검토 때 중으로 올릴지 판단이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "안티센스(pelacarsen)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "3상 미충족 후 연장 시험이 종료되어 후발 진입 근거가 약하다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S39"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "투여 간격 6개월 이상 가능성 등 차별화는 있으나 Lilly, Amgen이 3상 선점.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S11",
+                  "S28",
+                  "S31"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "경구 편의성은 muvalaplin이 3상으로 선점, HRS-5346 등 후속이 2상.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S34",
+                  "S43"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "LPA는 apolipoprotein(a)를 암호화한다. apo(a)는 간에서 합성되어 LDL 입자의 apoB100과 결합해 Lp(a)를 이룬다. Reactome은 사건 'apolipoprotein(a) + LDL => Lp(a)'를 LDL remodeling 경로(R-HSA-8964041)에 둔다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S1"
+        ]
+      },
+      {
+        "text": "Open Targets 약물성: 항체 모달리티는 분비형 단백질 근거(GO CC, SigP)가 있고 소분자는 druggable family와 리간드 구조(structure with ligand)가 있다. 승인 약물 단계는 모든 모달리티에서 거짓이다. 임상 약물은 단백질이 아니라 전사체(안티센스, siRNA)나 apo(a)와 apoB100 결합(경구)을 겨냥한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S14"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "Lp(a)의 생리 기능은 확립되지 않았다. 사람에서 흔한 유전 다형성으로 Lp(a) 농도가 개인차가 크고, 농도의 대부분이 LPA 유전자에서 정해진다. 기능 소실 관찰 대 기대 비율(oe)은 1.005로 선택압이 약한 편이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S16"
+        ],
+        "note": "oe는 Open Targets 제약 지표이며 생리 기능 증명이 아니다."
+      },
+      {
+        "text": "apo(a)는 plasminogen과 상동이어서 muvalaplin은 plasminogen과의 상호작용을 피하도록 설계되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "text": "결손 마우스 표현형은 Open Targets에 없다. 설치류에는 apo(a)가 없어 사람 apo(a) 전이유전자 마우스가 쓰인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S24"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "Lp(a)는 LDL보다 입자당 죽상경화 위험이 크고(UK Biobank 유전 분석 약 6.6배), 산화 인지질(OxPL)과 apo(a)를 통해 염증, 석회화, 얇은 섬유막 플라크, 혈전 형성에 기여한다고 제시된다. 상당수가 시험관과 전이유전자 마우스 자료다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S24",
+          "S25"
+        ],
+        "note": "OxPL 감소가 olpasiran 2상에서 관찰되었다(S26). 인과 기전의 사람 입증은 미확정이다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "관상동맥 질환과 심근경색(유전 인과 근거)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "LPA 변이(rs10455872, rs3798220)가 Lp(a) 농도와 관상동맥 질환 위험을 함께 높이고(OR 1.70, 1.92), Lp(a) 농도를 보정하면 연관이 사라져 Lp(a) 매개를 지지했다. 멘델 무작위화에서 유전적으로 예측된 Lp(a) 10 mg/dL 감소는 관상동맥 질환 위험 5.8% 감소와 연관되었고, 동아시아와 유럽 조상에서 효과가 일치했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S18",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "허혈성 뇌졸중, 대혈관 뇌졸중(유전 인과 근거, 약함)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "100 nmol/L 낮은 유전 예측 Lp(a)당 위험 비율은 심근경색 0.78, 전체 허혈성 뇌졸중 0.94, 대혈관 허혈성 뇌졸중 0.80, 심장색전 0.92이고 소혈관 뇌졸중과 뇌출혈과는 연관이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "대동맥판 협착(유전 연관, 본 파일에서 상세 미확인)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "Phase 1 논문들은 Lp(a)를 죽상동맥경화와 대동맥판 협착의 위험인자로 서술한다. 변이 단위 근거는 이 파일에서 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S12",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "죽상동맥경화성 심혈관 질환의 2차 예방(Lp(a) 상승)",
+        "stage": "임상",
+        "basis": {
+          "text": "pelacarsen 3상은 1차 평가변수 미충족. olpasiran(OCEAN(a)-Outcomes), lepodisiran(ACCLAIM-Lp(a)), muvalaplin(MOVE-Lp(a)) 3상이 진행 중이다. 승인된 적응증은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S28",
+            "S31",
+            "S34",
+            "S52"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "심혈관 사건 1차 예방(Lp(a) 상승)",
+        "stage": "임상",
+        "basis": {
+          "text": "OCEAN(a)-PreEvent(olpasiran)와 ACCLAIM-Lp(a)의 위험 집단 포함 설계가 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S31"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "대동맥판 협착 진행 억제",
+        "stage": "임상",
+        "basis": {
+          "text": "pelacarsen 2상(NCT05646381)이 대동맥판 최고 속도와 석회 점수 변화를 평가 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "관상동맥 비석회 플라크 감소(영상 평가)",
+        "stage": "임상",
+        "basis": {
+          "text": "olpasiran OCEAN(a)-CCTA와 lepodisiran ACCLAIM-CTA 3상이 비석회 플라크 부피를 평가한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S32"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "치료 원리는 Lp(a) 입자 수를 줄이는 것이다. 안티센스와 siRNA는 간의 LPA mRNA를 줄여 apo(a) 합성을 막고, muvalaplin은 apo(a)와 apoB100 결합을 막아 Lp(a) 형성을 억제한다. 3개 모달리티 모두 승인 약물이 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S8",
+          "S10",
+          "S14"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "apoB100과 apo(a)가 결합해 Lp(a)를 이룬다(Reactome). SIGNOR는 이번에 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets는 LPA를 Reactome 경로 R-HSA-8964041(LDL remodeling) 한 곳에 배정한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형은 비어 있다(자료 없음). 사람 apo(a) 전이유전자 마우스가 6-24주 고지방 식이와 간 Ldlr 저하에서 병변 면적, 괴사, 석회화 증가를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S24"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성은 해당 사항이 없다. 암 의존 표적이 아니어서 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": []
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "안티센스(pelacarsen) 12개월 중앙 Lp(a) 64.4 대 233.4 nmol/L(위약). siRNA는 olpasiran 36주 -70.5%에서 -101.1%(10-225 mg), lepodisiran 60-180일 -93.9%(400 mg 풀링), zerlasiran 36주 시간 평균 -81.3%에서 -85.6%. 경구 muvalaplin 12주 intact 기준 -47.6%에서 -85.8%, apo(a) 기반 기준 -40.4%에서 -70.0%. 시험이 달라 직접 비교가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S8",
+            "S11",
+            "S13",
+            "S15"
+          ],
+          "note": "측정 단위와 검사법이 시험마다 달라 직접 비교하지 않는다."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "Lp(a) 입자와 OxPL 부하, apoB 입자 수, 혈전 및 섬유소 용해 저항성이 하류 후보이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S25",
+            "S26"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "Lp(a) 농도(nmol/L, 몰 농도 권장), OxPL-apoB, apoB가 PD로 쓰인다. 안티센스는 3개월 Lp(a) 감소 폭으로 위험 감소를 예측하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S15",
+            "S26"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "Lp(a) 저하 후 보상 기전은 확인되지 않았다. 사건이 줄지 않은 이유로는 투여 기간, 절대 감소폭, 모집단, 평가변수 구성이 논의된다(S22). 본 파일은 이를 검증하지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S22"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "LPA 발현(간) → apo(a) 합성 → apoB100과 결합해 Lp(a) 입자 형성 → 혈관벽 OxPL와 apo(a) 침착, 염증과 석회화, 혈전 형성.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S24",
+            "S25"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome R-HSA-8964041 사건 한 건만 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다(미조회). 간선에 점수는 없다.",
+        "edges": [
+          {
+            "source": "LPA",
+            "target": "Lp(a) 입자",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-8964041",
+            "context_dependent": false,
+            "note": "Reactome 사건 apolipoprotein(a) + LDL => Lp(a)",
+            "interaction_type": "complex formation"
+          },
+          {
+            "source": "LDL(APOB)",
+            "target": "Lp(a) 입자",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-8964041",
+            "context_dependent": false,
+            "note": "LDL 입자의 apoB100과 apo(a) 이황화 결합",
+            "interaction_type": "complex formation"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "간에서 합성된 apo(a)가 LDL 입자와 결합해 Lp(a)를 이루고, 안티센스와 siRNA는 mRNA 단계, 경구 소분자는 결합 단계에서 형성을 막는 모달리티별 작용 지점을 정상과 병적 상태로 비교하는 그림",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "희귀가 아닌 흔한 LPA 변이가 Lp(a) 농도와 관상동맥 질환을 함께 높이고(rs10455872 OR 1.70, rs3798220 OR 1.92), Lp(a) 보정 후 연관이 사라졌다. 독립 3개 복제 집단에서 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "text": "멘델 무작위화에서 유전 예측 Lp(a)와 관상동맥 위험은 절대 농도 변화에 선형으로 비례했고(10 mg/dL 낮을 때 OR 0.942) LDL-C 변이와 독립이었다. 2025년 동아시아와 유럽 조상 통합 분석에서도 심근경색 효과가 일치했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S19"
+          ]
+        },
+        {
+          "text": "관찰 연구에서 Lp(a) 120 mg/dL 이상은 심근경색 위험 3.6에서 3.7배 증가했고 역치 없이 단계적으로 증가했다. 유전 분석은 입자당 위험을 LDL의 약 6.6배로 추정했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S20"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "임상 PoC 실패(Lp(a)HORIZON)와 상충한다. 유전 인과는 평생 노출의 효과이며, MR은 약 100 mg/dL의 절대 감소가 LDL-C 38.67 mg/dL(1 mmol/L) 감소와 같은 효과라고 추정한다. 4.7년 시험의 효과 크기 한계가 해석 쟁점이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S3"
+          ]
+        },
+        {
+          "text": "뇌졸중에서는 인과 효과가 약하다(전체 허혈성 0.94, 소혈관과 뇌출혈 무연관). Lp(a)HORIZON 1차 평가변수는 뇌졸중을 포함했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S3"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "등급 상. 이 기둥은 유전자와 질환 사이의 생식세포 인과(관상동맥 질환)이며, 치료 가설의 입증(적응증 지지)이 아니다. 인과 확립 대 임상 PoC 실패 시 해석: (1) Lp(a)HORIZON 음성은 인과 자체를 반박하지 않는다. 유전 효과는 평생 노출 기반이고 임상 시험은 4.7년, 이미 LDL을 관리 중인 2차 예방 집단이다. (2) MR이 예측하는 이득은 절대 감소폭에 비례하므로 효과 크기가 시험 설계 대비 작았을 가능성이 있다(본 파일은 정량 산출하지 않았다). (3) 안티센스 모달리티 특이 문제나 평가변수 구성(뇌졸중 포함) 문제일 수 있다. 다만 이 해석들은 후속 siRNA와 경구 3상 결과로만 구분 가능하다. (4) 반대로, 3상이 모두 음성이면 유전 인과를 치료 가능성으로 번역하는 데 실패한 사례가 되어 이 기둥의 상은 '표적 가설 지지'의 근거로는 약해진다. 상위 모델 검토 필요."
+    },
+    "preclinical": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "설치류에는 apo(a)가 없어 사람 apo(a) 전이유전자 마우스가 쓰인다. 이 마우스에서 24주 고지방 식이와 간 Ldlr 저하 시 대조 대비 병변 면적, 괴사, OxPL 침착, 석회화가 증가했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        },
+        {
+          "text": "in vitro와 전이유전자 마우스에서 다양한 죽상경화 기전이 제시되었으나 총설은 근본 질문이 여전히 열려 있다고 정리한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "사람 Lp(a)를 낮췄을 때 이득을 보인 유전적 제거와 약리학적 억제의 독립 모델 재현은 이 파일에서 확인하지 못했다. Open Targets 마우스 표현형은 비어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S25"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "전이유전자 마우스 1편과 총설만 확인했으며 비인간 영장류 약리 연구는 조회하지 않아 하로 제안한다(판단이 갈리면 낮은 쪽). 검색 범위가 좁아 중 이상일 가능성이 있다. 상위 모델 검토 필요."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "무작위 3상(Lp(a)HORIZON, n=8,322)에서 pelacarsen은 1차 평가변수(심혈관 사망, 비치명 심근경색, 비치명 뇌졸중, 긴급 관상동맥 재관류)를 충족하지 못했다(위험비 1.02, 95% CI 0.90-1.15, P=0.76). Novartis는 2026-09-04 같은 결론을 발표했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S47",
+            "S27"
+          ]
+        },
+        {
+          "text": "확장 분석에서도 치료 중 분석(위험비 0.98), 중단 없는 치료 분석(1.09), 총 사건(비율비 1.00), 3개월 Lp(a) 감소 폭 층별 모두 효과가 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "무작위 2상 다수가 Lp(a) 감소(대리 평가변수)를 충족했다(olpasiran, lepodisiran, zerlasiran, muvalaplin, pelacarsen). Lp(a) 표적 결합과 농도 변화 자체는 입증되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S8",
+            "S11",
+            "S13",
+            "S15"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "임상 사건에서 음성이므로 하로 제안한다. 대리 평가변수(Lp(a) 농도)는 상 수준이어서 범위별로 나눴다. 대표는 낮은 쪽인 임상 사건 범위. 후속 3상 3개 중 하나라도 양성이면 중 이상으로 재평가한다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "주요 심혈관 사건 감소(2차 예방, 안티센스 3상)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "Lp(a)HORIZON 1차 평가변수 미충족.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S47"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "indication",
+          "scope": "Lp(a) 농도 저하(대리 평가변수)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "5개 약물이 무작위 2상에서 Lp(a) 감소를 1차 평가변수로 충족했다(olpasiran -70.5%에서 -101.1%, zerlasiran -81.3%에서 -85.6%, muvalaplin -81.7%에서 -85.8%, lepodisiran -93.9%).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S8",
+                "S11",
+                "S13",
+                "S15",
+                "S6"
+              ]
+            }
+          ],
+          "representative": false,
+          "note": "임상 이득 입증이 아니므로 노드 등급에 쓰지 않는다."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "대동맥판 협착 진행",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "pelacarsen 2상 모집 중으로 결과가 없다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S38"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "설치류는 apo(a)를 발현하지 않아 사람 apo(a) 전이유전자 마우스에 의존한다. 영장류와 일부 동물에서만 Lp(a)가 존재한다는 서술은 이 파일에서 출처를 확인하지 못했다(미확인).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S25"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "종간 교차반응성과 비인간 영장류 독성 자료는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": []
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "Lp(a) 농도(몰 농도), OxPL-apoB, apoB, hsCRP가 쓰였다. muvalaplin은 hsCRP 변화가 없었고 apoB를 8.9-16.1% 낮췄다. 3개월 Lp(a) 감소 폭은 pelacarsen의 임상 이득을 예측하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S15",
+          "S26"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "멘델 무작위화와 관찰 연구는 Lp(a)의 인과를 강하게 지지하는데 Lp(a)를 크게 낮춘 최대 규모 3상이 중립이었다(위험비 1.02).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S18"
+        ]
+      },
+      {
+        "text": "EAS는 Lp(a)HORIZON 후에도 Lp(a)는 LDL-C와 독립적인 유전 위험 조절 인자이며 일회 보편 검사 권고를 유지한다고 밝혔다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "앞서 Lp(a)를 25-35%만 낮춘 치료들은 관상동맥 위험 감소를 보이지 못했다. MR은 절대 감소가 커야 이득이 난다고 추정했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "pelacarsen 실패 원인은 모달리티(안티센스), 투여 기간과 절대 감소폭, 모집단(2차 예방, 선정 70 mg/dL), 평가변수 구성(뇌졸중 포함) 중 무엇인가. 후속 3상이 구분한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S22"
+        ]
+      },
+      {
+        "text": "siRNA의 긴 투여 간격과 더 깊은 감소(약 90% 이상)가 사건 감소로 이어지는가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S11"
+        ]
+      },
+      {
+        "text": "1차 예방, 대동맥판 협착, 뇌졸중에서 Lp(a) 저하의 효과 크기는 관상동맥과 같은가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S29",
+          "S38"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "안티센스 올리고뉴클레오타이드(pelacarsen, 간 표적 접합체)",
+        "binding_site": "LPA mRNA(간세포) 분해 유도. 피하 80 mg 월 1회(Lp(a)HORIZON)",
+        "resistance": "내성 근거 없음. 사건 감소 실패가 주 한계",
+        "assessment": {
+          "text": "3상까지 진행해 12개월 Lp(a) 중앙값이 위약보다 약 72% 낮았으나(64.4 대 233.4 nmol/L, 계산값. EAS 성명은 78% 감소로 서술) 임상 사건을 줄이지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "siRNA(olpasiran, lepodisiran, zerlasiran, Kylo-11)",
+        "binding_site": "LPA mRNA 분해(간세포). 피하 투여, 6-24주 간격 가능",
+        "resistance": "내성 근거 없음",
+        "assessment": {
+          "text": "2상에서 Lp(a)를 80-100% 낮췄고 olpasiran은 투약 종료 후 효과 연장(OCEAN(a)-DOSE 연장 추적)이 보고되었다. 3상 사건 자료는 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S11",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "경구 소분자(muvalaplin, HRS-5346 또는 MK-7262)",
+        "binding_site": "apo(a)와 apoB100 결합 차단(Lp(a) 형성 억제). plasminogen 상호작용 회피 설계",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "muvalaplin 12주 2상 Lp(a) 감소 -81.7%에서 -85.8%(intact 기준), 반감기 70-414시간(1상). 3상 MOVE-Lp(a) 진행 중. apoB 감소 동반.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "apo(a)는 간에서 합성되며(siRNA와 안티센스 기전 서술) 조직 발현 분포 자료는 이 파일에서 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S10"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "Lp(a)HORIZON 중대 이상반응 pelacarsen 37.3%(1,553/4,166) 대 위약 41.1%(1,709/4,154). 위약보다 높지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "siRNA 2상: olpasiran 이상반응 빈도는 군 간 유사하고 주사부위 통증이 주였다. lepodisiran 중대 이상반응은 약물 관련이 아니었고 주사부위 반응이 최고 용량 12%. zerlasiran 중대 이상반응 20건 중 약물 관련 없음, 주사부위 통증 2.3-7.1%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S11",
+            "S13"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "모달리티별로 안티센스와 siRNA는 간 표적 주사 제제이고 muvalaplin은 apoB 8.9-16.1% 감소를 동반한다. Kylo-11 1상에서 3등급 이상 사건은 일시적 고중성지방혈증과 CK 상승이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S23"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "치료역 산출 자료를 확보하지 못했다. 용량 반응은 olpasiran 10 mg(-70.5%)에서 75 mg 이상(-97% 이상)로 포화를 보였다(S8)."
+      },
+      "toxicity_items": [
+        {
+          "event": "중대 이상반응(전체)",
+          "rate": "pelacarsen 37.3% 대 위약 41.1%(중앙 4.7년)",
+          "drug": "pelacarsen",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "약물 귀속은 논문 초록에서 구분되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "주사부위 반응",
+          "rate": "lepodisiran 400 mg군 최대 12%(8/69), zerlasiran 통증 2.3-7.1%",
+          "drug": "lepodisiran, zerlasiran",
+          "attribution": "off_target",
+          "basis": {
+            "text": "국소 주사 반응이며 표적 기전과 무관하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "apoB 감소(약리 효과)",
+          "rate": "8.9%(10 mg), 13.1%(60 mg), 16.1%(240 mg)",
+          "drug": "muvalaplin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "Lp(a) 특이 효과인지 별도 지질 효과인지 구분하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S15"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "일시적 고중성지방혈증과 CK 상승(3등급 이상)",
+          "rate": "2건(1상 70명 중)",
+          "drug": "Kylo-11",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "1상 보고로 표본이 작다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "Lp(a) 상승 인구 비율(예: 70 mg/dL 또는 90 mg/dL 이상)",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "이 파일에서 출처를 확인하지 못했다. 추정하지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "name": "Lp(a)HORIZON 등록 중 90 mg/dL 이상 비율",
+          "value": "78.6",
+          "unit": "%",
+          "arm": "pelacarsen과 위약 합산",
+          "population": "Lp(a)HORIZON 효능 분석군 중 90 mg/dL 이상 하위집단(6,540/8,322)",
+          "trial_id": "NCT04023552",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "numerator": "6540",
+          "denominator": "8322",
+          "effect_measure": "proportion",
+          "note": "3,266+3,274=6,540을 8,322로 나눈 산출값(78.6%)이다. 계산 근거를 note에 둔다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "pelacarsen(Lp(a)HORIZON)",
+          "criterion": "Lp(a) 70 mg/dL 이상, 기존 심혈관 질환. 1차 평가는 70 이상과 90 이상 두 모집단",
+          "assay": "혈중 Lp(a) 농도(mg/dL 보고)",
+          "source_ids": [
+            "S3",
+            "S27"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "program": "olpasiran 2상 OCEAN(a)-DOSE",
+          "criterion": "Lp(a) 150 nmol/L 초과, 죽상동맥경화성 심혈관 질환",
+          "assay": "혈중 Lp(a) 몰 농도",
+          "source_ids": [
+            "S8"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "zerlasiran 2상",
+          "criterion": "Lp(a) 125 nmol/L 이상, 안정 ASCVD",
+          "assay": "혈중 Lp(a) 몰 농도",
+          "source_ids": [
+            "S13"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "muvalaplin 2상 KRAKEN",
+          "criterion": "Lp(a) 175 nmol/L 이상, ASCVD 또는 당뇨 또는 가족성 고콜레스테롤혈증",
+          "assay": "intact Lp(a) 검사와 apo(a) 기반 검사 두 가지",
+          "source_ids": [
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인된 동반진단은 없다. 선정은 Lp(a) 농도 컷오프(70 mg/dL, 150 nmol/L, 175 nmol/L 등)로 시험마다 달라 시험 간 직접 비교가 어렵다. EAS는 일회 보편 Lp(a) 검사를 권고한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S8",
+            "S13",
+            "S15",
+            "S21"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "population": "전 세계 및 한국",
+          "note": "출처 확인 전이라 추정하지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준 2026-12-24. 약물 단위 집계, 연구자 주도 임상 제외. 쿼리: ClinicalTrials.gov intervention 검색 lepodisiran, LY3819469, LY3473329, muvalaplin, zerlasiran, SLN360, olpasiran, AMG 890, pelacarsen, TQJ230, ISIS 681257, HRS-5346, Kylo-11, 및 용어 검색 lipoprotein(a) siRNA. 승인 상태는 openFDA 라벨 API로 확인(전부 없음). EMA는 미조회. 중국 등 미조회 지역의 승인과 다른 초기 약물은 누락 가능.",
+      "programs": [
+        {
+          "drug": "pelacarsen (TQJ230, ISIS 681257, AKCEA-APO(a)-LRx)",
+          "company": "Novartis (Ionis 발견, Akcea 경유 라이선스)",
+          "modality": "안티센스 올리고뉴클레오타이드",
+          "highest_phase": "3상",
+          "line": "2차 예방",
+          "indication": "Lp(a) 70 mg/dL 이상 기존 심혈관 질환의 주요 심혈관 사건 감소",
+          "key_trials": [
+            "NCT04023552",
+            "NCT05646381",
+            "NCT06267560"
+          ],
+          "status": "Lp(a)HORIZON 1차 평가변수 미충족(2026-09-04 Novartis 발표, NEJM 2026-11-07). 연장 시험 3건(NCT07517263, NCT06813911, NCT06875973)은 결과 후 종료. 대동맥판 협착 2상은 모집 중",
+          "source_ids": [
+            "S3",
+            "S27",
+            "S39",
+            "S40",
+            "S41",
+            "S38",
+            "S47",
+            "S5",
+            "S7",
+            "S42",
+            "S46"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "note": "3상 완료이나 미충족이므로 3상 단계로 적었다. 경쟁 집계에서는 실패 약물이다."
+        },
+        {
+          "drug": "olpasiran (AMG 890)",
+          "company": "Amgen",
+          "modality": "siRNA",
+          "highest_phase": "3상",
+          "line": "2차 예방(OCEAN(a)-Outcomes), 1차 예방(PreEvent)",
+          "indication": "Lp(a) 상승 죽상동맥경화성 심혈관 질환의 관상동맥 사건(관상동맥 사망, 심근경색, 긴급 재관류) 감소",
+          "key_trials": [
+            "NCT05581303",
+            "NCT07136012",
+            "NCT07293260",
+            "NCT04270760"
+          ],
+          "status": "OCEAN(a)-Outcomes 7,297명 등록 완료, 1차 평가 완료 2028-03-31(예정)",
+          "source_ids": [
+            "S28",
+            "S29",
+            "S30",
+            "S37",
+            "S8"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "1차 평가변수에 뇌졸중이 없어 pelacarsen과 구성이 다르다(S22)."
+        },
+        {
+          "drug": "lepodisiran (LY3819469)",
+          "company": "Eli Lilly and Company",
+          "modality": "siRNA(장기 지속)",
+          "highest_phase": "3상",
+          "line": "2차 예방과 위험 집단 1차 예방",
+          "indication": "Lp(a) 상승 성인의 MACE-4 감소(ACCLAIM-Lp(a)), 관상동맥 플라크(ACCLAIM-CTA)",
+          "key_trials": [
+            "NCT06292013",
+            "NCT07613294",
+            "NCT05565742"
+          ],
+          "status": "ACCLAIM-Lp(a) 17,300명(예정), 1차 평가 완료 2029-03(예정)",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S33",
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "muvalaplin (LY3473329)",
+          "company": "Eli Lilly and Company",
+          "modality": "경구 소분자",
+          "highest_phase": "3상",
+          "line": "MACE 감소",
+          "indication": "Lp(a) 상승 성인의 MACE-4 감소(MOVE-Lp(a))",
+          "key_trials": [
+            "NCT07157774",
+            "NCT05563246"
+          ],
+          "status": "MOVE-Lp(a) 모집 중, 10,450명(예정), 1차 평가 완료 2031-03(예정)",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "zerlasiran (SLN360)",
+          "company": "Silence Therapeutics",
+          "modality": "siRNA",
+          "highest_phase": "2상",
+          "line": "2차 예방(2상)",
+          "indication": "안정 ASCVD, Lp(a) 125 nmol/L 이상",
+          "key_trials": [
+            "NCT05537571"
+          ],
+          "status": "2상 완료(JAMA 2024). 3상 개시는 확인하지 못함. 2차 보도는 Silence가 3상 계획을 늦추고 파트너 Hansoh가 옵션을 행사하지 않았다고 전함(원문 미열람)",
+          "source_ids": [
+            "S36",
+            "S13",
+            "S51"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "3상 지연 보도는 제목만 확인한 2차 자료다(unverified)."
+        },
+        {
+          "drug": "HRS-5346 (MK-7262)",
+          "company": "Jiangsu Hengrui(Shandong Suncadia), Merck 라이선스",
+          "modality": "경구 소분자",
+          "highest_phase": "2상",
+          "line": "고위험 Lp(a) 상승",
+          "indication": "Lp(a) 상승 성인의 심혈관 위험",
+          "key_trials": [
+            "NCT06816264",
+            "NCT07614984"
+          ],
+          "status": "중국 2상 완료(NCT06816264). Merck 2상 MK-7262와 enlicitide 병용 모집 중(NCT07614984)",
+          "source_ids": [
+            "S43",
+            "S44",
+            "S48"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "Kylo-11",
+          "company": "Kylonova (Xiamen) Biopharma",
+          "modality": "siRNA(비정규형, 장기 지속)",
+          "highest_phase": "2상",
+          "line": "ASCVD",
+          "indication": "ASCVD와 Lp(a) 상승",
+          "key_trials": [
+            "NCT06363851",
+            "NCT07327840"
+          ],
+          "status": "1상 완료(Lancet 2026), 2상 ACTIVE_NOT_RECRUITING",
+          "source_ids": [
+            "S23",
+            "S45"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "pelacarsen",
+        "trial_id": "NCT04023552",
+        "metrics": [
+          {
+            "name": "1차 복합 평가변수 사건(심혈관 사망, 비치명 심근경색, 비치명 뇌졸중, 긴급 관상동맥 재관류)",
+            "value": "12.3",
+            "unit": "%",
+            "arm": "pelacarsen 80 mg 월 1회(n=4,157)",
+            "population": "Lp(a) 70 mg/dL 이상 기존 심혈관 질환(n=8,322 분석)",
+            "trial_id": "NCT04023552",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "위험비 1.02, 95% CI 0.90-1.15, P=0.76",
+            "numerator": "511",
+            "denominator": "4157",
+            "effect_measure": "hazard_ratio",
+            "comparator": "위약 12.1%(503/4,165)"
+          },
+          {
+            "name": "1차 평가 사건, 기준선 Lp(a) 90 mg/dL 이상 하위집단",
+            "value": "12.3",
+            "unit": "%",
+            "arm": "pelacarsen",
+            "population": "90 mg/dL 이상(n=6,540)",
+            "trial_id": "NCT04023552",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "ci": "위험비 1.00, 95% CI 0.87-1.15, P=0.99",
+            "numerator": "402",
+            "denominator": "3266",
+            "effect_measure": "hazard_ratio",
+            "comparator": "위약 12.3%(403/3,274)"
+          },
+          {
+            "name": "12개월 Lp(a) 중앙값",
+            "value": "64.4",
+            "unit": "nmol/L",
+            "arm": "pelacarsen",
+            "population": "Lp(a)HORIZON",
+            "trial_id": "NCT04023552",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "median",
+            "comparator": "위약 233.4 nmol/L"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 이상반응 37.3% 대 41.1%(위약).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "olpasiran",
+        "trial_id": "NCT04270760",
+        "metrics": [
+          {
+            "name": "Lp(a) 변화 36주(위약 보정 평균 변화율)",
+            "value": "-101.1",
+            "unit": "%",
+            "arm": "olpasiran 225 mg 12주 간격",
+            "population": "ASCVD, Lp(a) 150 nmol/L 초과(n=281)",
+            "trial_id": "NCT04270760",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 +3.6%"
+          },
+          {
+            "name": "Lp(a) 변화 36주(위약 보정 평균 변화율)",
+            "value": "-70.5",
+            "unit": "%",
+            "arm": "olpasiran 10 mg 12주 간격",
+            "population": "ASCVD, Lp(a) 150 nmol/L 초과(n=281)",
+            "trial_id": "NCT04270760",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "가장 흔한 약물 관련 이상반응은 주사부위 통증이며 전체 이상반응 빈도는 군 간 유사.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "lepodisiran",
+        "trial_id": "NCT05565742",
+        "metrics": [
+          {
+            "name": "Lp(a) 시간 평균 변화(60-180일, 위약 보정)",
+            "value": "-93.9",
+            "unit": "퍼센트포인트",
+            "arm": "lepodisiran 400 mg 풀링",
+            "population": "Lp(a) 상승, 중앙 기준선 253.9 nmol/L(n=320)",
+            "trial_id": "NCT05565742",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -95.1 ~ -92.5",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사부위 반응이 최고 용량군 최대 12%(8/69), 중대 이상반응 35건은 약물 관련 아님.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "zerlasiran",
+        "trial_id": "NCT05537571",
+        "metrics": [
+          {
+            "name": "Lp(a) 시간 평균 변화(기준선에서 36주, 위약 보정)",
+            "value": "-85.6",
+            "unit": "%",
+            "arm": "zerlasiran 450 mg 24주 간격",
+            "population": "안정 ASCVD, Lp(a) 125 nmol/L 이상(n=178)",
+            "trial_id": "NCT05537571",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -90.9 ~ -80.3",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사부위 통증 2.3-7.1%, 중대 이상반응 17명 20건 약물 관련 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "muvalaplin",
+        "trial_id": "NCT05563246",
+        "metrics": [
+          {
+            "name": "Lp(a) 변화 12주(intact 검사, 위약 보정)",
+            "value": "-85.8",
+            "unit": "%",
+            "arm": "muvalaplin 240 mg 경구 매일",
+            "population": "ASCVD, 당뇨 또는 FH, Lp(a) 175 nmol/L 이상(n=233)",
+            "trial_id": "NCT05563246",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -88.0 ~ -83.1",
+            "effect_measure": "other"
+          },
+          {
+            "name": "Lp(a) 변화 12주(apo(a) 기반 검사, 위약 보정)",
+            "value": "-68.9",
+            "unit": "%",
+            "arm": "muvalaplin 240 mg 경구 매일",
+            "population": "동일",
+            "trial_id": "NCT05563246",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -73.3 ~ -63.8",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안전성과 내약성 우려 없음. apoB 8.9-16.1% 감소 동반.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "Lp(a) 특이 치료 없음. 위약군 배경 요법(Lp(a)HORIZON, 이미 LDL-C 관리 중인 2차 예방)",
+        "trial_id": "NCT04023552",
+        "metrics": [
+          {
+            "name": "위약군 1차 복합 평가변수 사건",
+            "value": "12.1",
+            "unit": "%",
+            "arm": "위약",
+            "population": "Lp(a) 70 mg/dL 이상 기존 심혈관 질환(n=4,165), 중앙 추적 4.7년",
+            "trial_id": "NCT04023552",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "503",
+            "denominator": "4165",
+            "effect_measure": "proportion"
+          }
+        ],
+        "source_ids": [
+          "S3",
+          "S21"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "pelacarsen Lp(a)HORIZON 3상",
+        "stage_stopped": "3상 완료, 1차 평가변수 미충족. 후속 연장 및 병용 시험 3건 종료",
+        "reason": {
+          "text": "Lp(a)를 중앙 약 72% 낮췄으나(계산값) 1차 복합 평가변수 위험비 1.02(P=0.76). 90 mg/dL 이상 하위집단 1.00. 확장 분석에서도 노출, 3개월 감소 폭, 총 사건 분석 모두 무효과. 원인은 확정되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S47"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S4",
+          "S47",
+          "S39",
+          "S40",
+          "S41"
+        ]
+      },
+      {
+        "program": "약한 Lp(a) 저하 치료(25-35% 감소, 예: 이전 시험들)",
+        "stage_stopped": "무작위 시험에서 관상동맥 위험 감소 근거 없음",
+        "reason": {
+          "text": "Burgess 2018은 25-35% 감소 치료가 관상동맥 위험 감소를 보이지 못했으며 멘델 무작위화로는 큰 절대 감소(약 100 mg/dL)가 필요하다고 추정했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "program": "zerlasiran 3상 개시 지연(2차 보도)",
+        "stage_stopped": "2상 후 3상 미개시",
+        "reason": {
+          "text": "제목 수준의 2차 보도(Fierce Biotech)에서 Silence가 3상 계획을 늦추고 Hansoh가 협력에서 빠졌다고 전한다. 사유와 날짜는 원문 미열람으로 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S51"
+          ]
+        },
+        "source_ids": [
+          "S51"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "pelacarsen 음성 이후 3개 3상(olpasiran 2028, lepodisiran 2029, muvalaplin 2031 예정)이 결정적이며, 신규 진입자가 3상을 시작할 시점은 이 결과 이후가 된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28",
+          "S31",
+          "S34"
+        ]
+      },
+      {
+        "text": "공백 후보: 대동맥판 협착(pelacarsen 2상 진행), 1차 예방(olpasiran PreEvent), 영상 평가(CCTA), 관상동맥 외 적응증. 모두 선도 임상이 이미 등록되어 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29",
+          "S30",
+          "S32",
+          "S38"
+        ]
+      },
+      {
+        "text": "유전자 편집 등 비투여형 모달리티는 이 파일에서 조회하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": []
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "Lp(a)HORIZON 중립 결과 발표(2026-09-04)와 NEJM 게재(2026-11-07)",
+        "why_it_matters": "Lp(a) 저하 가설의 첫 3상이 음성이어서 후속 3상 전 표적 가치가 재평가된다. Novartis는 연장 시험을 종료했다.",
+        "expected_date": "2026-09-04",
+        "source_ids": [
+          "S47",
+          "S3",
+          "S39"
+        ]
+      },
+      {
+        "event": "OCEAN(a)-Outcomes olpasiran 1차 평가 완료",
+        "why_it_matters": "관상동맥 사건 한정 평가변수의 첫 siRNA 3상. 표적 가설 판정의 다음 분기점",
+        "expected_date": "2028-03-31(예정)",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "event": "ACCLAIM-Lp(a) lepodisiran 3상 1차 평가 완료",
+        "why_it_matters": "17,300명으로 가장 큰 3상. 위험 집단 1차 예방 포함",
+        "expected_date": "2029-03(예정)",
+        "source_ids": [
+          "S31"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Silence Therapeutics",
+        "country": "영국",
+        "stage": "zerlasiran 2상 완료, 3상 계획 지연 보도",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다. 이 파일에서는 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S51"
+          ]
+        },
+        "source_ids": [
+          "S36",
+          "S51"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Kylonova (Xiamen) Biopharma",
+        "country": "중국",
+        "stage": "Kylo-11 2상",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        "source_ids": [
+          "S23",
+          "S45"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-03-25",
+        "licensor": "Jiangsu Hengrui Pharmaceuticals",
+        "licensee": "Merck",
+        "asset": "HRS-5346(경구 Lp(a) 억제제, 당시 2상). 단일 자산",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S48",
+          "S49"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "note": "1차 출처(Merck 보도자료)는 검색 결과 제목과 주소만 확인했고 열람에 실패해(WebFetch 한도, 도메인 차단) 금액을 확인하지 못했다. 2차 헤드라인(Fierce, Yahoo)이 선급 2억 달러, 총 약 20억 달러로 표기한다. 후보 파일의 19.7억 달러 합과 방향이 같으나 원문 대조 전이다. 추정하지 않는다."
+      },
+      {
+        "date": "2019-02-25",
+        "licensor": "Akcea Therapeutics(Ionis 자회사)",
+        "licensee": "Novartis",
+        "asset": "AKCEA-APO(a)-LRx(pelacarsen) 옵션 행사",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S50"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "note": "날짜는 Akcea 보도자료 주소에서 확인. 원문 미열람이라 금액 미확인. 원 협력(Ionis와 Akcea의 글로벌 제약사 협력, AKCEA-APOCIII-LRx 포함 패키지)은 별도이며 총액은 pelacarsen 가치가 아니다. 후보 파일의 24개월 내 LPA 라이선스는 Merck-Hengrui 1건이다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 한도 소진, Google Patents 등 접근 차단으로 조회하지 못했고 patents는 비웠다. 후속 조사 필요."
+    },
+    "thesis_breakers": [
+      {
+        "text": "olpasiran, lepodisiran, muvalaplin 3상 중 어느 것도 1차 평가변수를 충족하지 못하면 Lp(a)의 인과(유전)와 치료 가능성이 분리된 표적으로 굳어진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28",
+          "S31",
+          "S34"
+        ]
+      },
+      {
+        "text": "후속 3상이 양성이어도 관상동맥 사건에만 한정되고 뇌졸중이나 전체 MACE에는 효과가 없으면 상업 범위가 좁아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S22"
+        ]
+      },
+      {
+        "text": "siRNA 3상의 안전성 신호(간, 주사 반응, 장기 투여)가 새로 나오면 모달리티 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S13"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "lepodisiran 고 Lp(a) 1상(NCT07914738) 1차 평가 완료(예정)",
+        "expected_date": "2027-03",
+        "source_ids": [
+          "S54"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "Lp(a)HORIZON 실패 원인(모달리티, 기간, 절대 감소폭, 모집단, 평가변수 구성)을 후속 3상 설계가 어떻게 구분하는가.",
+      "olpasiran과 lepodisiran 3상의 Lp(a) 선정 기준과 목표 감소폭이 MR이 예측하는 이득 기준에 부합하는가.",
+      "siRNA 장기 투여(6-12개월 간격)와 muvalaplin 경구 투여의 장기 안전성 자료는 어디까지 있는가(apoB 감소 포함).",
+      "Lp(a) 측정 표준화(mg/dL 대 nmol/L, 몰 농도 검사)가 시험 간 비교와 임상 선정에 영향을 주는가.",
+      "대동맥판 협착과 1차 예방 같은 후발 적응증의 시험 설계와 결과 시기는 언제인가.",
+      "Merck-Hengrui, Novartis-Ionis 거래의 실제 금액과 조건(1차 출처 원문)은 무엇인가.",
+      "특허 상황(LPA 표적 서열, 제형, 사용 방법)과 만료는 어떻게 되는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "유전학으로 인과가 확립된 표적인데 왜 최대 3상이 실패했는가?",
+        "answer_logic": {
+          "text": "유전 인과는 평생 노출 효과이고 임상 시험은 수 년, 이미 LDL을 관리한 2차 예방 집단이다. MR은 절대 감소가 클수록 비례해 이득이 난다고 보며, 뇌졸중은 인과가 약해 복합 평가변수에 포함하면 희석될 수 있다. 다만 모달리티 특이 실패 가능성도 남아 후속 siRNA와 경구 3상이 구분한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S18",
+            "S19",
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S18",
+          "S19"
+        ]
+      },
+      {
+        "question": "신규 진입 가치는 어디에 있는가?",
+        "answer_logic": {
+          "text": "후속 3상 3개의 결과 이전에는 가치가 불확실하며, 양성이면 첫 승인 약물이 경쟁을 상으로 바꾼다. 차별화는 투여 간격, 경구 편의성, 비관상 적응증에 있으나 모두 선도 임상이 선점했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S28",
+            "S31",
+            "S34"
+          ]
+        },
+        "source_ids": [
+          "S28",
+          "S31",
+          "S34"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "릴리스 26.12. LPA 연관 점수는 임상 성공확률이 아니다. 마우스 표현형은 비어 있다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome LDL remodeling (R-HSA-8964041)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "apolipoprotein(a) + LDL => Lp(a) 사건을 포함한다.",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "43001734",
+        "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
+        "why": "Lp(a)HORIZON 3상. 위험비 1.02, Lp(a) 64.4 대 233.4 nmol/L.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "42998055",
+        "title": "Extended Analyses of Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
+        "why": "치료 중, 총 사건, 3개월 감소 폭 층별 모두 무효과.",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "20032323",
+        "title": "Genetic variants associated with Lp(a) lipoprotein level and coronary disease",
+        "why": "LPA 변이와 관상동맥 질환 인과의 유전 근거(OR 1.70, 1.92).",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "29926099",
+        "title": "Association of LPA Variants With Risk of Coronary Disease and the Implications for Lipoprotein(a)-Lowering Therapies",
+        "why": "멘델 무작위화. 이득은 절대 Lp(a) 감소폭에 비례, 약 100 mg/dL 필요 추정.",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "40297899",
+        "title": "Causal Relevance of Lp(a) for Coronary Heart Disease and Stroke Types in East Asian and European Ancestry Populations",
+        "why": "다민족 MR. 심근경색 효과는 크고 뇌졸중은 약함.",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "36342163",
+        "title": "Small Interfering RNA to Reduce Lipoprotein(a) in Cardiovascular Disease",
+        "why": "olpasiran 2상. 36주 -70.5%에서 -101.1%.",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "40162643",
+        "title": "Lepodisiran - A Long-Duration Small Interfering RNA Targeting Lipoprotein(a)",
+        "why": "lepodisiran 2상(ALPACA). 400 mg -93.9%.",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "39556769",
+        "title": "Zerlasiran-A Small-Interfering RNA Targeting Lipoprotein(a): A Phase 2 Randomized Clinical Trial",
+        "why": "zerlasiran 2상. 36주 -81%에서 -86%.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "39556768",
+        "title": "Oral Muvalaplin for Lowering of Lipoprotein(a): A Randomized Clinical Trial",
+        "why": "경구 소분자 2상. 12주 -81.7%에서 -85.8%(intact).",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "43063768",
+        "title": "The clinical relevance of lipoprotein(a) in the post-Lp(a)HORIZON era: A statement of the European Atherosclerosis Society",
+        "why": "실패 후 학회 입장. 보편 검사 권고 유지.",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ]
+  }
+}

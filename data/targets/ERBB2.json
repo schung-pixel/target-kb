@@ -1,0 +1,4130 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "ERBB2",
+    "hgnc_id": "HGNC:3430",
+    "approved_name": "erb-b2 receptor tyrosine kinase 2",
+    "aliases": [
+      "HER2",
+      "HER-2",
+      "HER2/neu",
+      "NEU",
+      "NGL",
+      "CD340",
+      "TKR1",
+      "MLN 19"
+    ],
+    "isoform_focus": "해당 없음. 정규 서열 P04626-1을 기준으로 하며, 증폭과 과발현, HER2-low, HER2-ultralow, TKD 활성 변이, 세포외 도메인 변이 같은 변형 단위 구분은 identity, causal_diseases, therapeutic_indications, prevalence, biomarker_criteria에 나누어 적는다",
+    "isoforms": [
+      {
+        "name": "isoform 1 (정규, HER2)",
+        "transcript": "P04626-1",
+        "expression": "세포막. 1255개 아미노산의 단일 막관통 제1형 단백질. 세포막 외에 초기 엔도솜, 핵 주변 세포질, 핵에도 위치",
+        "basis": {
+          "text": "UniProt P04626 정규 서열은 1255개 아미노산이며 세포외 영역 23-652, 막관통 653-675, 세포질 영역 676-1255, 단백질 키나아제 도메인 720-987로 기재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S65"
+          ]
+        }
+      },
+      {
+        "name": "isoform 2 (CTF-611)",
+        "transcript": "P04626-2",
+        "expression": "세포질과 핵",
+        "basis": {
+          "text": "UniProt는 isoform 2를 CTF-611이라는 이름으로 기재하고 세포질과 핵에 위치한다고 적고 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S65"
+          ],
+          "note": "p95HER2로 불리는 절단 형태와의 일대일 대응은 확인하지 못했다. 미확인."
+        }
+      },
+      {
+        "name": "isoform 3 (CTF-687)",
+        "transcript": "P04626-3",
+        "expression": "세포질과 핵",
+        "basis": {
+          "text": "UniProt는 isoform 3을 CTF-687이라는 이름으로 기재하고 세포질과 핵에 위치한다고 적고 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S65"
+          ],
+          "note": "UniProt에는 isoform 4, 5, 6도 등재되어 있으나 조직 분포와 기능 기재가 확인되지 않아 생략했다. herstatin 등 문헌상 아형의 UniProt 대응은 미확인."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000141736",
+    "uniprot": [
+      "P04626",
+      "P04626-1",
+      "P04626-2",
+      "P04626-3"
+    ],
+    "locus": "17번 염색체 39,687,914-39,730,426 (GRCh38), 17q12",
+    "protein_family": "ERBB(HER) 수용체 티로신 키나아제 계열(EGFR, ERBB2, ERBB3, ERBB4). 단일 막관통 제1형 막단백질"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 구조 검증 깊이로 작성했으며 수치는 대표값 위주다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "HERCEPTIN": "2026-11-13",
+      "ENHERTU": "2026-05-15",
+      "ZIIHERA": "2026-08-24",
+      "HERNEXEOS": "2026-08-13",
+      "HYRNUO": "2026-09-17"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24. UniProt P04626 매핑에서 경로 32개, 반응 112개 확인",
+      "signor": "getData.php?id=P04626 조회일 2026-12-24. 반환 100행이며 반환 상한 여부는 미확인",
+      "wikipathways": "조회일 2026-12-24. 노드 목록에 ERBB2가 있는 사람 경로 25개 확인. 경로 내 연결은 추출하지 않음"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "22149875",
+      "title": "Pertuzumab plus trastuzumab plus docetaxel for metastatic breast cancer (CLEOPATRA), N Engl J Med 2012",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22149875/"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "25693012",
+      "title": "Pertuzumab, trastuzumab, and docetaxel in HER2-positive metastatic breast cancer (CLEOPATRA final OS), N Engl J Med 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25693012/"
+    },
+    {
+      "id": "S3",
+      "type": "nct",
+      "value": "NCT00567190",
+      "title": "CLEOPATRA. pertuzumab + trastuzumab + docetaxel 1차 전이성 유방암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT00567190"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "35320644",
+      "title": "Trastuzumab Deruxtecan versus Trastuzumab Emtansine for Breast Cancer (DESTINY-Breast03), N Engl J Med 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35320644/"
+    },
+    {
+      "id": "S5",
+      "type": "nct",
+      "value": "NCT03529110",
+      "title": "DESTINY-Breast03 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03529110"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "35665782",
+      "title": "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer (DESTINY-Breast04), N Engl J Med 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35665782/"
+    },
+    {
+      "id": "S7",
+      "type": "nct",
+      "value": "NCT03734029",
+      "title": "DESTINY-Breast04 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03734029"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "39282896",
+      "title": "Trastuzumab Deruxtecan after Endocrine Therapy in Metastatic Breast Cancer (DESTINY-Breast06), N Engl J Med 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282896/"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT04494425",
+      "title": "DESTINY-Breast06 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04494425"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "41160818",
+      "title": "Trastuzumab Deruxtecan plus Pertuzumab for HER2-Positive Metastatic Breast Cancer (DESTINY-Breast09), N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41160818/"
+    },
+    {
+      "id": "S11",
+      "type": "nct",
+      "value": "NCT04784715",
+      "title": "DESTINY-Breast09 3상. 평가 완료 예정 2027-05-03",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04784715"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "20728210",
+      "title": "Trastuzumab plus chemotherapy vs chemotherapy alone, HER2-positive advanced gastric or GEJ cancer (ToGA), Lancet 2010",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20728210/"
+    },
+    {
+      "id": "S13",
+      "type": "nct",
+      "value": "NCT01041404",
+      "title": "ToGA 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT01041404"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "32469182",
+      "title": "Trastuzumab Deruxtecan in Previously Treated HER2-Positive Gastric Cancer (DESTINY-Gastric01), N Engl J Med 2020",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32469182/"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT03329690",
+      "title": "DESTINY-Gastric01 2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03329690"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "40454632",
+      "title": "Trastuzumab Deruxtecan or Ramucirumab plus Paclitaxel in Gastric Cancer (DESTINY-Gastric04), N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40454632/"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT04704934",
+      "title": "DESTINY-Gastric04 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04704934"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "37871604",
+      "title": "Pembrolizumab plus trastuzumab and chemotherapy for HER2-positive gastric or GEJ adenocarcinoma: interim analyses from KEYNOTE-811, Lancet 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37871604/"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT03615326",
+      "title": "KEYNOTE-811 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03615326"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "31825569",
+      "title": "Tucatinib, Trastuzumab, and Capecitabine for HER2-Positive Metastatic Breast Cancer (HER2CLIMB), N Engl J Med 2020",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31825569/"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT02614794",
+      "title": "HER2CLIMB 2상(무작위 이중맹검)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02614794"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "42202319",
+      "title": "Zanidatamab with and without Tislelizumab in HER2-Positive Gastroesophageal Cancer (HERIZON-GEA-01), N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42202319/"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT05152147",
+      "title": "HERIZON-GEA-01 3상. 1차 평가 완료 예정 2026-07-15",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05152147"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "37276871",
+      "title": "Zanidatamab for HER2-amplified biliary tract cancer (HERIZON-BTC-01), Lancet Oncol 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37276871/"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT04466891",
+      "title": "HERIZON-BTC-01 2상 단일군",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04466891"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "40293180",
+      "title": "Zongertinib in Previously Treated HER2-Mutant NSCLC (Beamion LUNG-1), N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40293180/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "41985129",
+      "title": "First-Line Zongertinib in Advanced HER2-Mutant NSCLC (Beamion LUNG-1), N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41985129/"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT04886804",
+      "title": "Beamion LUNG-1 1상(등록상 단계)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04886804"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT06151574",
+      "title": "Beamion LUNG-2 3상. 1차 평가 완료 등록일 2026-12-10",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06151574"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT07195695",
+      "title": "Beamion LUNG-3 3상 수술 후 보조요법",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07195695"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "41104928",
+      "title": "Sevabertinib in Advanced HER2-Mutant NSCLC (SOHO-01), N Engl J Med 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41104928/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "43198042",
+      "title": "Sevabertinib and Acquired Resistance in HER2-Mutant NSCLC, N Engl J Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198042/"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT05099172",
+      "title": "SOHO-01 1/2상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05099172"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT06452277",
+      "title": "SOHO-02 3상. 1차 평가 완료 예정 2027-10-28",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06452277"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "34534430",
+      "title": "Trastuzumab Deruxtecan in HER2-Mutant NSCLC (DESTINY-Lung01), N Engl J Med 2022",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34534430/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "37694347",
+      "title": "T-DXd in HER2-mutant metastatic NSCLC: primary results from the randomized phase II DESTINY-Lung02, J Clin Oncol 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37694347/"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT05048797",
+      "title": "DESTINY-Lung04 3상(T-DXd 1차 HER2 변이 NSCLC)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05048797"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "37870536",
+      "title": "Trastuzumab Deruxtecan in HER2-Expressing Solid Tumors: DESTINY-PanTumor02, J Clin Oncol 2024",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37870536/"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "36332179",
+      "title": "Margetuximab vs trastuzumab in HER2-positive advanced breast cancer (SOPHIA): final overall survival, J Clin Oncol 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36332179/"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT02492711",
+      "title": "SOPHIA 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02492711"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "30217672",
+      "title": "Pertuzumab plus trastuzumab and chemotherapy for HER2-positive metastatic gastric or GEJ cancer (JACOB), Lancet Oncol 2018",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30217672/"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT01774786",
+      "title": "JACOB 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT01774786"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "28343975",
+      "title": "Trastuzumab emtansine versus taxane in previously treated HER2-positive gastric or GEJ adenocarcinoma (GATSBY), Lancet Oncol 2017",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28343975/"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT01641939",
+      "title": "GATSBY 2/3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT01641939"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "24868024",
+      "title": "Lapatinib plus paclitaxel versus paclitaxel alone in HER2-amplified advanced gastric cancer in Asian populations (TyTAN), J Clin Oncol 2014",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24868024/"
+    },
+    {
+      "id": "S46",
+      "type": "pmid",
+      "value": "25038874",
+      "title": "HER2 screening data from ToGA: targeting HER2 in gastric and gastroesophageal junction cancer, Gastric Cancer 2015",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25038874/"
+    },
+    {
+      "id": "S47",
+      "type": "pmid",
+      "value": "22761469",
+      "title": "Prevalence, clinicopathologic associations, and molecular spectrum of ERBB2 (HER2) tyrosine kinase mutations in lung adenocarcinomas, Clin Cancer Res 2012",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22761469/"
+    },
+    {
+      "id": "S48",
+      "type": "pmid",
+      "value": "26723242",
+      "title": "HER2 Amplification and HER2 Mutation Are Distinct Molecular Targets in Lung Cancers, J Thorac Oncol 2016",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26723242/"
+    },
+    {
+      "id": "S49",
+      "type": "pmid",
+      "value": "29420467",
+      "title": "HER kinase inhibition in patients with HER2- and HER3-mutant cancers (SUMMIT), Nature 2018",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29420467/"
+    },
+    {
+      "id": "S50",
+      "type": "pmid",
+      "value": "40579589",
+      "title": "p95HER2, a truncated form of the HER2 oncoprotein, drives an immunosuppressive program in HER2-positive breast cancer, Nat Cancer 2025",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40579589/"
+    },
+    {
+      "id": "S51",
+      "type": "pmid",
+      "value": "12610629",
+      "title": "Structure of the extracellular region of HER2 alone and in complex with the Herceptin Fab, Nature 2003",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12610629/"
+    },
+    {
+      "id": "S52",
+      "type": "pmid",
+      "value": "3798106",
+      "title": "Human breast cancer: correlation of relapse and survival with amplification of the HER-2/neu oncogene, Science 1987",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3798106/"
+    },
+    {
+      "id": "S53",
+      "type": "pmid",
+      "value": "37284804",
+      "title": "HER2 Testing in Breast Cancer: ASCO-College of American Pathologists Guideline Update, J Clin Oncol 2023",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37284804/"
+    },
+    {
+      "id": "S54",
+      "type": "pmid",
+      "value": "43042926",
+      "title": "HER2 Testing and Clinical Decision-Making in Gastroesophageal Adenocarcinoma: Guideline Update from the College of American Pathologists et al., Arch Pathol Lab Med 2026",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43042926/"
+    },
+    {
+      "id": "S55",
+      "type": "fda_label",
+      "value": "HERCEPTIN (trastuzumab) USPI, SPL set id 492dbdb2-077e-4064-bff3-372d6af0a7a2",
+      "title": "HERCEPTIN 미국 처방정보. 발효일 2026-11-13. openFDA label API로 조회",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S56",
+      "type": "fda_label",
+      "value": "ENHERTU (fam-trastuzumab deruxtecan-nxki) USPI, SPL set id 7e67e73e-ddf4-4e4d-8b50-09d7514910b6",
+      "title": "ENHERTU 미국 처방정보. 발효일 2026-05-15",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S57",
+      "type": "fda_label",
+      "value": "ZIIHERA (zanidatamab-hrii) USPI, SPL set id ae5d9425-fae5-4541-a158-150998343348",
+      "title": "ZIIHERA 미국 처방정보. 발효일 2026-08-24",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S58",
+      "type": "fda_label",
+      "value": "HERNEXEOS (zongertinib) USPI, SPL set id d3fabf12-354e-4e5c-b5de-20fdb579b783",
+      "title": "HERNEXEOS 미국 처방정보. 발효일 2026-08-13",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S59",
+      "type": "fda_label",
+      "value": "HYRNUO (sevabertinib) USPI, SPL set id d7a11334-6e7a-445b-9a16-bdcd9acbe61f",
+      "title": "HYRNUO 미국 처방정보. 발효일 2026-09-17",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S60",
+      "type": "fda_approval",
+      "value": "Drugs@FDA openFDA API 조회 2026-12-24",
+      "title": "원 승인일(ORIG): Perjeta BLA125409 2012-06-08, Kadcyla BLA125427 2013-02-22, Enhertu BLA761139 2019-12-20, Tukysa NDA213411 2020-04-17, Margenza BLA761150 2020-12-16, Phesgo BLA761170 2020-06-29, Ziihera BLA761416 2024-11-20, Hernexeos NDA219042 2025-08-08, Hyrnuo NDA219972 2025-11-19, Nerlynx NDA208051 2017-07-17, Tykerb NDA022059 2007-03-13",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S61",
+      "type": "open_targets",
+      "value": "ENSG00000141736",
+      "title": "Open Targets Platform ERBB2 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000141736"
+    },
+    {
+      "id": "S62",
+      "type": "reactome",
+      "value": "UniProt P04626 매핑 (R-HSA-1227986 Signaling by ERBB2 외)",
+      "title": "Reactome ContentService data/mapping/UniProt/P04626/pathways, reactions. 조회 2026-12-24",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-1227986"
+    },
+    {
+      "id": "S63",
+      "type": "signor",
+      "value": "UniProt P04626",
+      "title": "SIGNOR getData.php?id=P04626 조회 2026-12-24. 반환 100행",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/"
+    },
+    {
+      "id": "S64",
+      "type": "wikipathways",
+      "value": "WP673 ErbB signaling 외 (WP437, WP4262, WP5496, WP2814)",
+      "title": "WikiPathways findPathwaysByText 조회 2026-12-24. 노드 목록에 ERBB2가 있는 사람 경로",
+      "accessed": "2026-12-24",
+      "url": "https://www.wikipathways.org/instance/WP673"
+    },
+    {
+      "id": "S65",
+      "type": "other",
+      "value": "UniProt P04626",
+      "title": "UniProtKB ERBB2 엔트리. 도메인, 아형, 위치, 조직 특이성",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/P04626.json"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT06282575",
+      "title": "HERIZON-BTC-302 3상. zanidatamab 담도암",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06282575"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT06435429",
+      "title": "zanidatamab 대 trastuzumab, 화학요법 병용 3상(유방암)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06435429"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT05911295",
+      "title": "disitamab vedotin + pembrolizumab 요로상피암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05911295"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT05980481",
+      "title": "RC48-ADC 병용 1차 위암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05980481"
+    },
+    {
+      "id": "S70",
+      "type": "nct",
+      "value": "NCT06057610",
+      "title": "SHR-A1811 ± pertuzumab HER2 양성 유방암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06057610"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT06430437",
+      "title": "SHR-A1811 1차 비소세포폐암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06430437"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT06018337",
+      "title": "DB-1303/BNT323 HR 양성 HER2-low 유방암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06018337"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT06265428",
+      "title": "DB-1303/BNT323 대 T-DM1 유방암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06265428"
+    },
+    {
+      "id": "S74",
+      "type": "nct",
+      "value": "NCT07384377",
+      "title": "JSKN003 HER2 양성 대장암 3상(등록 예정 단계)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07384377"
+    },
+    {
+      "id": "S75",
+      "type": "nct",
+      "value": "NCT07483684",
+      "title": "TQB2102 HER2 IHC3+ 대장암 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07483684"
+    },
+    {
+      "id": "S76",
+      "type": "press",
+      "value": "BioSpace 2019-03-29",
+      "title": "AstraZeneca and Daiichi Sankyo Sign $6.9 Billion Deal for a Single Cancer Drug",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospace.com/astrazeneca-and-daiichi-sankyo-ink-6-9-billion-cancer-collaboration"
+    },
+    {
+      "id": "S77",
+      "type": "company_release",
+      "value": "Zymeworks 2022-10-19",
+      "title": "Jazz Pharmaceuticals and Zymeworks announce exclusive license (zanidatamab)",
+      "accessed": "2026-12-24",
+      "url": "https://ir.zymeworks.com/news-releases/news-release-details/jazz-pharmaceuticals-and-zymeworks-announce-exclusive-license"
+    },
+    {
+      "id": "S78",
+      "type": "company_release",
+      "value": "Business Wire 20210809005208",
+      "title": "Seagen and RemeGen announce exclusive worldwide license and co-development agreement for disitamab vedotin",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20210809005208/en"
+    },
+    {
+      "id": "S79",
+      "type": "press",
+      "value": "BioPharma Dive 2023-04-03",
+      "title": "BioNTech and DualityBio ADC collaboration (DB-1303)",
+      "accessed": "2026-12-24",
+      "url": "https://www.biopharmadive.com/news/biontech-dualitybio-antibody-drug-conjugate-adc-her2/646625/"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "ERBB2는 증폭과 과발현 변형에서 무작위 3상 다수와 승인으로 검증이 끝났고 TKD 활성 변이 NSCLC에서는 단일군 근거로 가속 승인된 상태다. 승인 약물이 다수이고 3상 경쟁이 많아 신규 진입의 여지는 HER2-low 이하 저발현, 변이 선택적 TKI, 내성 이후 치료처럼 변형과 치료 차수를 좁힌 영역에 한정된다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S4",
+        "S6",
+        "S10",
+        "S22",
+        "S56",
+        "S26",
+        "S34"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified로 둔다. 변형별 해석이 갈려 상위 모델 검토 필요."
+    },
+    "key_risks": [
+      {
+        "text": "trastuzumab deruxtecan이 유방암 1차 치료(DESTINY-Breast09 HER2 양성 1차에서 trastuzumab deruxtecan + pertuzumab이 THP보다 무진행생존 중앙값 40.7개월 대 26.9개월)까지 진입해 선도 약물의 자리가 넓다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S56"
+        ],
+        "note": "DESTINY-Breast09는 시험 안의 비교이며 다른 임상과 직접 비교할 수 없다."
+      },
+      {
+        "text": "trastuzumab deruxtecan 계열의 간질성 폐질환이 반복적으로 보고된다. 라벨에 사망을 포함한 간질성 폐질환이 박스 경고로 들어 있고 DESTINY-Breast04에서 판정된 약물 관련 간질성 폐질환이 12.1%(5등급 0.8%), DESTINY-Gastric04에서 13.9%였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56",
+          "S6",
+          "S16"
+        ],
+        "note": "ADC 페이로드 기인 독성이어서 표적 자체의 on-target 독성과 구분해 읽어야 한다."
+      },
+      {
+        "text": "변형별로 판정 기준과 승인 범위가 다르다. 유방암은 IHC 3+ 또는 ISH 양성, HER2-low는 IHC 1+ 또는 2+/ISH 음성, 초저발현은 IHC 0 막 염색, 폐암은 TKD 활성 변이, 담도암 승인은 IHC 3+로 제한되어 같은 모집단의 수치로 비교할 수 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56",
+          "S57",
+          "S58"
+        ]
+      },
+      {
+        "text": "위식도암에서 pertuzumab(JACOB), trastuzumab emtansine(GATSBY), lapatinib(TyTAN)이 총생존기간 개선에 실패했고 trastuzumab 병용 pembrolizumab(KEYNOTE-811)도 중간 분석에서 총생존기간이 유의하지 않았다. 유방암의 성공을 위식도암으로 그대로 옮길 수 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41",
+          "S43",
+          "S45",
+          "S18"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "DESTINY-Breast09 최종 분석(trastuzumab deruxtecan 단독군 포함)",
+        "expected_date": "2027-05-03 (1차 평가 완료 예정일)",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 active, not recruiting. 2026년 NEJM 보고는 중간 분석이며 trastuzumab deruxtecan 단독군은 눈가림 유지",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S10"
+        ]
+      },
+      {
+        "event": "Beamion LUNG-2(zongertinib 1차 HER2 변이 NSCLC, 화학요법 대비) 결과 공개",
+        "expected_date": "1차 평가 완료 등록일 2026-12-10. 결과 공개 시점 미확인",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 active, not recruiting",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "event": "disitamab vedotin + pembrolizumab 요로상피암 3상 1차 평가 완료",
+        "expected_date": "2027-01-29",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 active, not recruiting. 스폰서 Seagen 계열",
+        "certainty": "estimate",
+        "source_ids": [
+          "S68"
+        ]
+      },
+      {
+        "event": "SOHO-02(sevabertinib 1차 HER2 변이 NSCLC 3상) 1차 평가 완료",
+        "expected_date": "2027-10-28",
+        "basis": "ClinicalTrials.gov 등록 정보. 모집 중",
+        "certainty": "estimate",
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "HER2 증폭 또는 과발현(IHC 3+ 또는 ISH 양성) 변형은 무작위 3상 다수에서 1차 평가변수를 충족했다. CLEOPATRA는 무진행생존 중앙값 18.5개월 대 12.4개월(위험비 0.62), 최종 총생존기간 56.5개월 대 40.8개월(위험비 0.68)이었고, ToGA는 위암에서 총생존기간 13.8개월 대 11.1개월(위험비 0.74)이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S12"
+            ]
+          },
+          {
+            "text": "HER2-low(IHC 1+ 또는 2+/ISH 음성) 변형도 무작위 3상 DESTINY-Breast04에서 무진행생존 9.9개월 대 5.1개월(위험비 0.50), 총생존기간 23.4개월 대 16.8개월(위험비 0.64)로 충족했고 FDA 라벨에 반영되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S56"
+            ]
+          },
+          {
+            "text": "TKD 활성 변이 NSCLC는 무작위 대조 자료가 없고 단일군 객관반응률로 가속 승인되었다. zongertinib 71%(n=75), sevabertinib 64%(n=81) 수준이며 확증 3상 Beamion LUNG-2와 SOHO-02가 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26",
+              "S28",
+              "S31",
+              "S58",
+              "S59"
+            ],
+            "note": "단일군 반응률이어서 이 변형만 별도로 보면 하 등급에 해당한다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "변형별로 검증 수준이 갈린다. 증폭과 과발현, HER2-low는 3상으로 상, TKD 변이는 단일군으로 하, 세포외 도메인 변이는 임상 근거를 확인하지 못했다. 타깃 단위로 상을 주면 변이 기반 접근의 근거를 과대평가할 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S58",
+              "S59",
+              "S62"
+            ]
+          },
+          {
+            "text": "위식도암에서는 같은 타깃 약물의 재현이 일관되지 않다. JACOB에서 pertuzumab 추가가 총생존기간 위험비 0.84(p=0.057)로 유의하지 않았고 GATSBY에서 trastuzumab emtansine이 taxane을 이기지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S41",
+              "S43"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "검증 수준은 임상에서 실제로 조절된 변형 기준으로 판정했다. 증폭과 과발현 및 HER2-low는 상, TKD 활성 변이는 하(단일군), 세포외 도메인 변이는 자료 없음이다. 변형별로 갈려 가장 근거가 큰 변형에 맞춘 상이며 사용자 확정과 상위 모델 검토가 필요하다. 인간 유전학 상향 보정은 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "증폭 또는 과발현",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "CLEOPATRA, DESTINY-Breast03 등 무작위 3상과 다수 승인으로 상 기준을 충족한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S2",
+                  "S12"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "HER2-low 및 ultralow",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "DESTINY-Breast04, DESTINY-Breast06 등 무작위 3상으로 상 기준을 충족한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S2",
+                  "S12"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "TKD 활성 변이",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "근거가 단일군 임상이어서 대조군 비교 자료가 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S1",
+                  "S2",
+                  "S12"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "세포외 도메인 변이",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "이 변이를 선택한 임상 자료를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "estimate"
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V4"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "증폭 또는 과발현"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "TKD 활성 변이"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 다수다. Drugs@FDA 기준 trastuzumab 계열, pertuzumab, trastuzumab emtansine, trastuzumab deruxtecan, tucatinib, margetuximab, zanidatamab, zongertinib, sevabertinib 등이 승인되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S60",
+              "S55",
+              "S56",
+              "S57",
+              "S58",
+              "S59"
+            ]
+          },
+          {
+            "text": "3상 진행 중인 경쟁 프로그램이 다수다. disitamab vedotin, SHR-A1811(trastuzumab rezetecan), DB-1303(BNT323), JSKN003, TQB2102, zanidatamab 추가 적응증, zongertinib과 sevabertinib의 1차 3상이 등록되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S68",
+              "S70",
+              "S72",
+              "S66",
+              "S29",
+              "S34"
+            ]
+          },
+          {
+            "text": "대형 제약사 보유 프로그램이 많고(Roche, AstraZeneca와 Daiichi Sankyo, Boehringer Ingelheim, Bayer, Jazz) 1차 치료 자리도 이미 선점되어 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S11",
+              "S23",
+              "S29"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "모든 변형에서 같은 강도의 경쟁이 있는 것은 아니다. 세포외 도메인 변이와 HER2-ultralow 이하는 경쟁 프로그램이 상대적으로 적다고 보이나 검색을 하지 않아 근거는 미확인이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S62",
+              "S56"
+            ],
+            "note": "estimate로 남긴 이유는 라벨과 경로 DB에서 변형 단위 기재만 확인했기 때문이다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 규칙을 지켜 약물 단위로 세었고 연구자 주도 임상은 제외했다. 상은 경쟁이 치열하다는 뜻이다. 쿼리와 기준일은 competition.pipeline.note에 있다."
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "정상 심장에서의 on-target 독성이 라벨에 박스 경고로 들어 있다. trastuzumab은 증상성 심근 기능 이상이 병용 치료군에서 비투여군보다 4-6배 높고 안트라사이클린 병용 시 위험이 가장 크다. 평가와 중단 규칙으로 관리한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S55"
+            ]
+          },
+          {
+            "text": "ToGA에서 심장 이상반응이 시험군 6%, 대조군 6%로 차이가 없었고 CLEOPATRA에서도 좌심실 수축기능 이상 증가가 없어 항체 계열은 관리 가능한 수준이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S1"
+            ]
+          },
+          {
+            "text": "ADC와 TKI에서는 양상이 다르다. trastuzumab deruxtecan은 간질성 폐질환 박스 경고, zanidatamab은 중증 설사 박스 경고가 있고, sevabertinib은 설사 84-91%, zongertinib은 간독성과 좌심실 기능 이상이 주의사항에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56",
+              "S57",
+              "S31",
+              "S58"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "trastuzumab deruxtecan의 간질성 폐질환은 DESTINY-Lung01에서 26%로 2건이 사망했고 DESTINY-Breast04에서 5등급 0.8%였다. 계열 전반의 중대 독성에 해당하면 하 등급이 될 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S35",
+              "S6"
+            ],
+            "note": "ADC 페이로드 기인으로 보이나 표적 발현 조직과의 관계는 미확인."
+          },
+          {
+            "text": "독성에 따른 영구 중단율이 10% 미만인지 이번 작성에서 확인하지 못했다. 중등급 기준의 확인이 빠져 있다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S56"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 진도가 앞선 모달리티인 항체 기준으로 중을 제안했다. ADC 기준으로 보면 간질성 폐질환 때문에 하에 가깝고, 변이 선택적 TKI는 야생형 EGFR 억제 부담이 적어 보이나 대조 자료가 없다. 판단이 갈려 낮은 쪽 후보까지 함께 적었다. 안전성 축은 상이 좋은 쪽이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단클론항체(심근병증 박스 경고, 관리 가능)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "가장 진도가 앞선 항체 기준으로 심근병증은 모니터링으로 관리된다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S55",
+                  "S12",
+                  "S1"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "항체약물접합체(간질성 폐질환)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "간질성 폐질환이 계열 독성으로 작용해 하 후보다. 낮은 쪽 규칙에 따라 병기하며 사용자 확정이 필요하다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S55",
+                  "S12",
+                  "S1"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "미충족이 남아 있다. HER2 양성 전이성 유방암 1차에서 THP의 무진행생존 중앙값이 26.9개월에 그치고, TKD 변이 NSCLC는 확증 근거가 단일군이며, 담도암은 IHC 3+로 승인이 한정되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S58",
+              "S57"
+            ]
+          },
+          {
+            "text": "그러나 주요 빈 자리를 경쟁자가 이미 선점했다. 1차 위식도암은 zanidatamab과 trastuzumab 병용 면역관문억제제가, 1차 NSCLC는 zongertinib과 sevabertinib 3상이, 저발현 유방암은 다수 ADC 3상이 겨냥한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S22",
+              "S29",
+              "S34",
+              "S72"
+            ]
+          },
+          {
+            "text": "변형 사이에도 공백이 있다. 세포외 도메인 변이와 HER2-ultralow 이하, trastuzumab deruxtecan 진행 이후 치료는 등록 3상이 확인되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S62",
+              "S56"
+            ],
+            "note": "검색을 하지 않아 미확인에 가깝다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "3상 경쟁이 매우 많아 차별화 여지가 하에 가까워 보일 수 있다. 중국 개발사 ADC 프로그램이 유방암 저발현, 대장암, 난소암까지 넓게 3상에 들어와 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S70",
+              "S74",
+              "S75"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "판단이 갈려 낮은 쪽인 중을 제안했다. 신규 진입 관점에서 상이 좋은 쪽이다."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "ERBB2(HER2)는 1255개 아미노산의 제1형 단일 막관통 수용체 티로신 키나아제다. 세포외 영역 23-652, 막관통 653-675, 세포질 영역 676-1255이며 단백질 키나아제 도메인이 720-987에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S65"
+        ]
+      },
+      {
+        "text": "ERBB(HER) 계열(EGFR, ERBB2, ERBB3, ERBB4)에 속하며 ERBB2는 독자적인 리간드가 없고 리간드로 활성화된 다른 ERBB 수용체와 이종이합체를 이룬다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S65",
+          "S62"
+        ],
+        "note": "Reactome 반응 R-HSA-1963589(ERBB2 forms heterodimers with ligand-activated ERBB receptors)."
+      },
+      {
+        "text": "세포외 영역의 구조가 trastuzumab Fab과의 복합체로 해석되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "text": "UniProt에는 정규형(isoform 1) 외에 세포질과 핵에 위치하는 CTF-611, CTF-687 형태가 등재되어 있고, 문헌에서 p95HER2로 불리는 절단형이 유방암에서 면역 회피와 치료 저항에 관여한다고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S65",
+          "S50"
+        ],
+        "note": "UniProt의 CTF 형태와 p95HER2의 대응은 미확인."
+      },
+      {
+        "text": "이 타깃은 아형보다 변형 단위로 임상 해석이 갈린다. 변형은 증폭과 과발현, HER2-low, HER2-ultralow, TKD 활성 변이, 세포외 도메인 변이로 나뉘며 각각 판정 기준, 승인 범위, 약물이 다르다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S56",
+          "S58",
+          "S62"
+        ],
+        "note": "Reactome에는 과발현, KD 변이, 세포외 도메인(ECD) 변이, TMD/JMD 변이가 별도 경로 모듈로 등재되어 있다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "ERBB2는 리간드 결합 없이 다른 ERBB 수용체의 공동수용체로 작용해 이종이합체 신호를 증폭하고 주변 미세소관의 성장과 안정화를 조절한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S65"
+        ]
+      },
+      {
+        "text": "Reactome에는 유선 관강 상피세포, 근상피세포, 유선 줄기세포의 발달 계통 경로에 ERBB2가 참여하는 것으로 등재되어 있고 WikiPathways에도 유선 발달 경로가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S62",
+          "S64"
+        ]
+      },
+      {
+        "text": "Open Targets 26.12의 마우스 표현형은 총 52개이며, 반환된 10개 중 심장(심실벽 얇아짐, 심근 소주 결손, 심장 비대)과 감각 및 운동 뉴런, 희소돌기아교세포 이상이 포함된다. 결손 시 심장과 신경계 발달 이상이 나타난다는 뜻이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S61"
+        ],
+        "note": "목록은 10건만 반환되어 전체 52개를 확인하지 못했다. 표현형의 치사성 여부는 미확인."
+      },
+      {
+        "text": "Open Targets의 유전적 제약 지표는 동의 1.05, 오접 4.72, 기능상실 0.245로 반환되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S61"
+        ],
+        "note": "수치의 척도와 해석은 미확인. 제약 정도를 결론으로 쓰지 않는다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "유전자 증폭으로 ERBB2가 과발현되면 리간드와 무관하게 동종이합체와 이종이합체가 늘어 증식 신호가 항진된다. Reactome은 이 상태를 별도 경로(Constitutive Signaling by Overexpressed ERBB2)로 기술한다. 유방암에서 증폭은 재발과 생존과 상관하는 것으로 1987년에 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S62",
+          "S52"
+        ]
+      },
+      {
+        "text": "TKD 활성 변이는 증폭과 다른 기전이다. 폐 선암에서 HER2 변이의 96%가 엑손 20 소삽입이었고 12 bp YVMA 삽입이 가장 흔했으며 증폭과 겹치지 않았다. Reactome도 KD 변이를 별도 경로로 둔다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S47",
+          "S48",
+          "S62"
+        ]
+      },
+      {
+        "text": "세포외 도메인 변이와 막관통, 근막 영역 변이는 Reactome에서 별도 경로로 기술되며 EGFR과의 이종이합체화, 트랜스 자가인산화, SHC1, GRB2, PI3K 활성화로 이어지는 반응이 등재되어 있다. 이 변형이 환자에서 병인인지에 대한 임상 근거는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      {
+        "text": "HER2-low는 증폭이나 과발현이 아니면서 trastuzumab deruxtecan에 반응하는 모집단이다. DESTINY-Lung01에서는 HER2 발현과 증폭이 검출되지 않은 환자에서도 반응이 관찰되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S35"
+        ],
+        "note": "HER2-low가 병인인지 단순히 ADC 표적 발현인지는 구분하지 못한다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "ERBB2 증폭 또는 과발현 구동 암(유방암의 HER2 양성 아형과 위식도 선암의 HER2 양성 분획)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "유방암에서 HER-2/neu 증폭이 재발과 생존과 상관한다는 보고(1987)와 항체 치료로 생존이 개선된 3상 결과가 인과를 뒷받침하나, 환자 수준의 유전학적 인과 입증(독립 코호트 재현 수준)은 별도로 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S52",
+            "S1",
+            "S12"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "ERBB2 TKD 활성 변이 구동 폐 선암",
+        "evidence_level": "중",
+        "basis": {
+          "text": "엑손 20 소삽입을 포함한 TKD 변이가 증폭과 독립된 분획으로 존재하고 변이를 선택해 억제한 단일군에서 반응이 나왔다. 다만 변이별 효능 차이가 있어 모든 변이가 구동 변이는 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S48",
+            "S49",
+            "S26"
+          ],
+          "note": "SUMMIT 보고에서 HER2 변이 암의 효능은 변이 유형에 따라 달랐다."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "ERBB2 세포외 도메인 변이 구동 암",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Reactome에 신호 반응이 등재되어 있으나 환자 수준의 인과 근거는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "HER2 양성(IHC 3+ 또는 ISH 양성) 유방암",
+        "stage": "승인",
+        "basis": {
+          "text": "trastuzumab, pertuzumab, trastuzumab emtansine, trastuzumab deruxtecan, tucatinib 등이 승인되어 있고 trastuzumab deruxtecan은 라벨에 조기 유방암 신보조와 보조요법, 전이성 1차(pertuzumab 병용)와 이후 치료가 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S56",
+            "S60",
+            "S2",
+            "S4",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "HER2-low(IHC 1+ 또는 2+/ISH 음성) 및 HER2-ultralow(IHC 0, 막 염색 있음) 전이성 유방암",
+        "stage": "승인",
+        "basis": {
+          "text": "trastuzumab deruxtecan 라벨은 호르몬수용체 양성 HER2-low와 HER2-ultralow의 내분비 치료 후 진행 환자, 그리고 HER2-low 환자의 전이성 상황 화학요법 후를 적응증으로 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S6",
+            "S8",
+            "S9"
+          ],
+          "note": "초저발현 근거 DESTINY-Breast06의 초저발현 군은 탐색적 분석이다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "HER2 양성 위 및 위식도접합부 선암(식도 선암 포함)",
+        "stage": "승인",
+        "basis": {
+          "text": "trastuzumab(1차, 화학요법 병용), trastuzumab deruxtecan(trastuzumab 치료 후), zanidatamab(1차, 화학요법 병용과 tislelizumab 병용)이 라벨에 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S56",
+            "S57",
+            "S12",
+            "S14",
+            "S15",
+            "S16",
+            "S17",
+            "S22"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "HER2 양성(IHC 3+) 담도암(치료 이력 있음)",
+        "stage": "승인",
+        "basis": {
+          "text": "zanidatamab이 가속 승인되었고 확증 3상이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57",
+            "S24",
+            "S25",
+            "S66"
+          ],
+          "note": "가속 승인은 객관반응률 41.3%(독립 중앙 평가, 단일군 2상 코호트 1)에 근거한다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "ERBB2 TKD 활성 변이 비소세포폐암",
+        "stage": "승인",
+        "basis": {
+          "text": "zongertinib과 sevabertinib이 FDA 가속 승인되었고 trastuzumab deruxtecan도 활성 HER2 변이 NSCLC에서 이전 전신치료 후 가속 승인 적응증이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58",
+            "S59",
+            "S56",
+            "S26",
+            "S31",
+            "S36"
+          ],
+          "note": "모두 객관반응률과 반응 지속기간에 근거한 가속 승인이며 확증 3상 진행 중."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "HER2 양성(IHC 3+) 고형암(종양 무관, 만족스러운 대안 없음)",
+        "stage": "승인",
+        "basis": {
+          "text": "trastuzumab deruxtecan이 이전 전신치료를 받은 IHC 3+ 고형암에서 가속 승인되었다. DESTINY-PanTumor02 전체 객관반응률 37.1%, IHC 3+ 61.3%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S38"
+          ],
+          "note": "단일군 2상 수치로 다른 임상과 직접 비교할 수 없다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "HER2 발현 요로상피암, 대장암, 난소암 등",
+        "stage": "임상",
+        "basis": {
+          "text": "disitamab vedotin + pembrolizumab 요로상피암 3상, JSKN003과 TQB2102의 대장암 3상, SHR-A1811과 JSKN003의 난소암 3상이 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S68",
+            "S74",
+            "S75",
+            "S70"
+          ],
+          "note": "SHR-A1811 난소암 3상은 NCT06828354이며 별도 출처로 확인하지 않았다. 중국 스폰서 임상 위주."
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "name": "ERBB2 세포외 도메인 변이 암",
+        "stage": "미확인",
+        "basis": {
+          "text": "경로 DB 수준에서만 확인되었고 이 변이를 선택한 등록 임상은 이번 작성에서 검색하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ],
+          "note": "단계 미확인. 경로 DB에서만 확인된 변이이며 이 변이를 선택한 등록 임상은 검색하지 않았다."
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "억제 방식이 여럿이다. pertuzumab은 수용체 이합체화를 억제하고 trastuzumab은 세포외 영역에 결합하며, tucatinib과 변이 선택적 TKI는 키나아제 도메인을 억제한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S65",
+          "S20",
+          "S58"
+        ]
+      },
+      {
+        "text": "약물 전달 방식은 ADC다. trastuzumab emtansine과 trastuzumab deruxtecan은 HER2 발현 세포에 세포독성 페이로드를 전달하며, DESTINY-Breast04와 DESTINY-Lung01에서 증폭이 없거나 발현이 낮은 환자에도 반응이 관찰되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S6",
+          "S35"
+        ]
+      },
+      {
+        "text": "이중특이 항체 zanidatamab은 HER2를 겨냥하는 이중특이 항체로 라벨에 기재되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S57"
+        ]
+      },
+      {
+        "text": "변형에 따라 알맞은 원리가 갈린다고 정리된다. 증폭과 과발현은 항체와 ADC, TKD 변이는 변이 선택적 TKI, HER2-low 이하는 ADC가 임상에서 입증되었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S56",
+          "S58",
+          "S59"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Open Targets 26.12의 IntAct 상호작용에서 점수가 높은 상대는 ERBB3(0.97), EGFR(0.95), GRB2(0.92), HSP90AA1(0.86), ERBB4(0.82) 순이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ],
+          "note": "전체 848건 중 상위 8건만 반환되어 확인했다. 점수는 상호작용 근거 점수이며 임상 성공확률이 아니다."
+        },
+        {
+          "text": "Reactome은 ERBB2가 EGFR, ERBB3, ERBB4와 이종이합체를 이루고 SHC1, GRB2:SOS1, PLCG1, PTK6, MEMO1과 결합하는 반응을 등재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 소속 경로 32개에는 Signaling by ERBB2, PI3K/AKT 신호, RAF/MAP kinase cascade, Constitutive Signaling by Overexpressed ERBB2, Signaling by ERBB2 KD mutants, Signaling by ERBB2 ECD mutants, Signaling by ERBB2 TMD/JMD mutants가 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        {
+          "text": "WikiPathways에는 ErbB signaling(WP673), Breast cancer pathway(WP4262), Targeted therapy in breast cancer(WP5496), EGF/EGFR signaling(WP437) 등 사람 경로 25개가 ERBB2를 노드로 포함한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S64"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 26.12 마우스 표현형 52개 중 반환된 10개는 심장 이상(심실벽 얇아짐, 심근 소주 결손, 방실 쿠션 축소, 심장 비대)과 감각, 운동 뉴런 이상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ],
+          "note": "10건만 반환. 이 결과는 심장독성과 신경계 영향 가능성을 시사하나 약리학적 억제의 영향은 아니다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets의 DepMap 유전자 효과 465건 중 -1 미만은 23건이며 그중 17건이 침윤성 유방암 세포주다. 가장 강한 의존성은 MDA-MB-361(-3.28), OCUB-M(-2.57), UACC-893(-2.43), MDA-MB-453(-2.41), AU565(-2.17)로 모두 유방암이다. 전체 중앙값은 -0.26으로 낮다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ],
+          "note": "이 반환은 조직별 10개 묶음에서 나온 값이며 전 세포주를 포괄하는지는 미확인. 증폭 상태와의 대응은 직접 확인하지 않았다. 미확인."
+        },
+        {
+          "text": "isEssential 값은 False로 반환되어 범필수 유전자가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ]
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "항체는 HER2 과발현 세포에서 이합체화 억제와 면역 효과기 작용으로, ADC는 세포독성 페이로드 전달로 작용하며 HER2-low에서도 효과를 낸다. TKI는 키나아제 활성을 억제하며 변이 선택적 약물은 야생형 EGFR 억제를 줄이는 방향이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S6",
+            "S26"
+          ]
+        },
+        {
+          "text": "정상 심근과 폐에서 ERBB2 억제 영향이 on-target 독성(심기능 저하)으로 나타나는지는 모달리티별로 다르다. 항체는 박스 경고 수준의 심근병증, ADC는 간질성 폐질환이 두드러진다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S55",
+            "S56"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "PI3K와 AKT. Reactome은 ERBB2:ERBB3 이종이합체에 결합한 PI3K가 PIP2를 PIP3로 전환하는 반응과 PIP3의 AKT 활성화를 등재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        {
+          "text": "RAS와 RAF/MAPK 축. SHC1 인산화와 GRB2:SOS1 모집으로 RAS 구아닌 뉴클레오티드 교환이 일어난다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        {
+          "text": "PLCG1. EGFR:ERBB2 이종이합체가 PLCG1을 인산화한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        {
+          "text": "PTK6(BRK). 활성 ERBB2가 PTK6에 결합해 자가인산화를 촉진한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        {
+          "text": "PTK2(FAK). SIGNOR는 ERBB2가 PTK2 Tyr397을 인산화해 활성화한다고 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S63"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "ERBB2 Tyr1248 인산화와 하류 AKT, ERK 인산화가 후보다. SIGNOR와 Reactome이 Tyr1248을 ERBB2 자가인산화 부위와 탈인산화 부위로 등재한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S63",
+            "S62"
+          ],
+          "note": "임상에서 PD 마커로 검증된 근거는 이번 작성에서 확인하지 못했다."
+        },
+        {
+          "text": "ADAM10에 의한 세포외 영역 절단이 SIGNOR에 기재되어 있어 혈중 가용성 세포외 도메인이 PD 마커 후보가 될 수 있다. 임상 검증은 미확인이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S63"
+          ]
+        },
+        {
+          "text": "순환 종양 DNA의 ERBB2 변이 대립유전자 분율과 획득 내성 변이(T862A)는 변이 선택적 TKI의 반응과 내성 모니터링 후보다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S32"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "sevabertinib 치료 후 쌍 대응 ctDNA 92건에서 29%가 획득 내성을 보였고 HER2 T862A가 16%, RAS-MAPK와 PI3K-PTEN 우회 변이가 17%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        {
+          "text": "Reactome은 ERBB2 KD 변이가 lapatinib, neratinib, afatinib, osimertinib, sapitinib, tesevatinib 결합을 잃는 내성 반응(T798M, T862A, T733I 등)과 trastuzumab 결합 상실을 별도로 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        {
+          "text": "ERBB3와 EGFR 이종이합체가 PI3K와 RAS 신호를 유지하는 보상 경로로 등재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S63"
+          ]
+        },
+        {
+          "text": "p95HER2는 유방암에서 PD-L1 발현과 면역억제 매개체 분비를 높여 trastuzumab deruxtecan의 효능을 떨어뜨린다고 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50"
+          ],
+          "note": "전임상 모델 결과이며 환자에서 재현은 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. EGFR, ERBB3, ERBB4가 리간드에 결합하면 ERBB2가 공동수용체로 들어가 이종이합체를 만든다. ERBB2가 과발현되면 리간드 없이도 동종이합체와 이종이합체가 늘어난다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S65"
+          ]
+        },
+        {
+          "text": "2단계. 이합체 안에서 키나아제 도메인이 트랜스 자가인산화되고 SHC1, GRB2:SOS1, PLCG1 같은 어댑터가 모집된다. ERBB3 쪽에는 PI3K가 붙는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        },
+        {
+          "text": "3단계. RAS와 RAF/MAPK 경로, PI3K에서 AKT로 이어지는 경로가 증식과 생존을 구동한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome(R-HSA 반응)과 SIGNOR(P04626 항목)에서 핵심 연결 24개를 선별했다. 증거 수준은 SIGNOR 점수 0.7 이상을 상, 0.5 이상 0.7 미만을 중, 0.5 미만을 하로 옮긴 임시 규칙이고 Reactome 큐레이션 반응은 점수가 없어 상으로 두었으며 DB가 정의한 등급이 아니다. SIGNOR 반환이 100행이어서 상한에 걸렸을 가능성이 있고 약물 연결은 제외했다. WikiPathways는 경로 포함 여부만 확인했고 연결은 추출하지 못했다.",
+        "edges": [
+          {
+            "source": "ERBB2",
+            "target": "ERBB3",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1963589",
+            "context_dependent": false,
+            "note": "리간드로 활성화된 ERBB 수용체와 이종이합체를 이룬다. SIGNOR 점수 0.603(SIGNOR-99569)과 일치."
+          },
+          {
+            "source": "ERBB2",
+            "target": "EGFR",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1963589",
+            "context_dependent": false,
+            "note": "SIGNOR-147838 점수 0.626과 일치."
+          },
+          {
+            "source": "ERBB2",
+            "target": "ERBB4",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1963589",
+            "context_dependent": false,
+            "note": "SIGNOR-43844 점수 0.547과 일치."
+          },
+          {
+            "source": "ERBB2:ERBB3",
+            "target": "PI3K",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1250462",
+            "context_dependent": false,
+            "note": "PIP2에서 PIP3로의 전환."
+          },
+          {
+            "source": "PI3K",
+            "target": "AKT",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1257604",
+            "context_dependent": false,
+            "note": "PIP3가 AKT 신호를 활성화한다."
+          },
+          {
+            "source": "ERBB2",
+            "target": "SHC1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1250195",
+            "context_dependent": false,
+            "note": "SHC1 인산화. SIGNOR-65579 점수 0.814."
+          },
+          {
+            "source": "SHC1",
+            "target": "GRB2:SOS1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1250486",
+            "context_dependent": false,
+            "note": "RAS 구아닌 뉴클레오티드 교환으로 이어진다."
+          },
+          {
+            "source": "GRB2:SOS1",
+            "target": "RAS",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1250463",
+            "context_dependent": false
+          },
+          {
+            "source": "ERBB2:EGFR",
+            "target": "PLCG1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1251922",
+            "context_dependent": false,
+            "note": "PLCG1 인산화."
+          },
+          {
+            "source": "ERBB2",
+            "target": "PTK6",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-8848005",
+            "context_dependent": false
+          },
+          {
+            "source": "ERBB2",
+            "target": "MEMO1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-6785636",
+            "context_dependent": false
+          },
+          {
+            "source": "STUB1",
+            "target": "ERBB2",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-1918092",
+            "context_dependent": false,
+            "note": "CHIP(STUB1)에 의한 ERBB2 유비퀴틴화. SIGNOR-278645 점수 0.642."
+          },
+          {
+            "source": "PTPN12",
+            "target": "ERBB2",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "reactome",
+            "db_id": "R-HSA-8863804",
+            "context_dependent": false,
+            "note": "Tyr1248 탈인산화. SIGNOR-277038 점수 0.634."
+          },
+          {
+            "source": "TFAP2",
+            "target": "ERBB2",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "db_id": "R-HSA-8864466",
+            "context_dependent": false,
+            "note": "TFAP2 계열 이합체와 YY1이 ERBB2 유전자 발현을 촉진한다."
+          },
+          {
+            "source": "ERBB2",
+            "target": "PTK2",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-278475",
+            "context_dependent": false,
+            "note": "Tyr397 인산화. 점수 0.664."
+          },
+          {
+            "source": "ERBB2",
+            "target": "GRB2",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-121968",
+            "context_dependent": false,
+            "note": "세포 내 재배치. 점수 0.856."
+          },
+          {
+            "source": "ERBB2",
+            "target": "PLCG1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-20815",
+            "context_dependent": false,
+            "note": "결합. 점수 0.663."
+          },
+          {
+            "source": "ERRFI1",
+            "target": "ERBB2",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-252077",
+            "context_dependent": false,
+            "note": "결합으로 활성 저해. 점수 0.686."
+          },
+          {
+            "source": "LRIG1",
+            "target": "ERBB2",
+            "effect": "억제",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-139948",
+            "context_dependent": false,
+            "note": "유비퀴틴화. 점수 0.395."
+          },
+          {
+            "source": "CBL",
+            "target": "ERBB2",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-30794",
+            "context_dependent": false,
+            "note": "유비퀴틴화로 불안정화. 점수 0.583."
+          },
+          {
+            "source": "ADAM10",
+            "target": "ERBB2",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "db_id": "SIGNOR-259845",
+            "context_dependent": true,
+            "note": "세포외 영역 절단. 점수 0.341. 절단이 활성화인지 억제인지 맥락에 따라 읽힌다."
+          },
+          {
+            "source": "ERBB2",
+            "target": "CTNNB1",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-279041",
+            "context_dependent": true,
+            "note": "Tyr654 인산화로 E-cadherin와 beta-catenin 복합체 해리, 점수 0.777. SIGNOR는 활성 하향으로 분류하나 원문 설명은 Wnt 표적 신호 증가이므로 방향 해석이 갈린다."
+          },
+          {
+            "source": "ERBB2",
+            "target": "ESR1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-124962",
+            "context_dependent": true,
+            "note": "유방암 세포 맥락에서 인산화. 점수 0.56. 호르몬 수용체 양성 맥락에 한정."
+          },
+          {
+            "source": "NRG1",
+            "target": "ERBB2",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-26875",
+            "context_dependent": true,
+            "note": "SIGNOR 점수 0.802이나 UniProt는 neuregulin이 ERBB2에 단독으로 결합하지 않는다고 기술한다. 데이터베이스 간 상충."
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 세포(낮은 ERBB2, 리간드 의존 이종이합체)와 병적 상태 세 가지(증폭과 과발현, TKD 활성 변이, HER2-low)를 한 장에 나란히 비교하는 기전 그림. 변형별로 달라지는 치료 접점(항체, ADC, 변이 선택적 TKI)을 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Open Targets 26.12에서 ERBB2는 비소세포폐암 체세포 변이 점수 0.71, 방광암 0.83, 유방암 0.61 등 다수 암종에서 체세포 변이 근거가 있고 비소세포폐암에는 cancer_gene_census 데이터 소스 점수 0.456이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ],
+          "note": "Open Targets 점수는 근거 집계 지표이며 임상 성공확률이 아니다. Cancer Gene Census의 tier 분류는 확인하지 못했다. 미확인."
+        },
+        {
+          "text": "폐 선암에서 ERBB2 TKD 변이는 EGFR, KRAS, ALK 음성 검체의 6%에서 확인되었고 변이의 96%가 엑손 20 소삽입이었다. 다른 코호트에서는 변이 3%, 증폭 3%였고 변이와 증폭은 겹치지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S48"
+          ]
+        },
+        {
+          "text": "SUMMIT 바스켓 시험에서 HER2 변이 암의 neratinib 효능은 변이 유형에 따라 달라 변이의 기능적 중요도가 다름을 시사한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S49"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "생식세포 변이와 질환의 인과를 보여주는 근거는 확인하지 못했다. Open Targets의 genetic_association 점수는 위암 0.55, 방광암 0으로 반환되나 근거 내용(GWAS 신호의 종류와 방향성)은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "종양 체세포 드라이버로 보아 중을 제안했다. 변형별로 갈려, 증폭은 유방암에서 임상 효능으로 간접 입증되고 TKD 변이는 변이 유형에 따라 기능이 다르며 세포외 도메인 변이는 근거가 없다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Open Targets DepMap에서 유전적 제거 효과가 큰 세포주가 유방암에 집중된다. 유전자 효과 -1 미만 23건 중 17건이 침윤성 유방암 세포주였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ]
+        },
+        {
+          "text": "SIGNOR에는 lapatinib, neratinib, afatinib, dacomitinib 등이 ERBB2를 억제하는 약리학적 근거가 다수 등재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S63"
+          ]
+        },
+        {
+          "text": "p95HER2가 유방암 전임상 모델에서 trastuzumab deruxtecan 효능을 감소시킨다는 보고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "환자 유래 이종이식 등 독립 모델의 재현은 이번 작성에서 모으지 않았다. 상 기준(독립 2개 이상 모델 또는 환자 유래 모델)의 확인이 빠져 낮은 쪽으로 제안했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S61"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "세포주 수준의 유전적 제거와 약리학적 억제는 모두 있으나 독립 모델 재현을 확인하지 못해 중으로 두었다. 실제로는 임상 근거가 훨씬 커서 상일 가능성이 있어 상위 모델 검토가 필요하다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "증폭과 과발현 변형은 무작위 3상에서 승인과 독립 재현이 있다. CLEOPATRA와 DESTINY-Breast03(trastuzumab emtansine 대비 무진행생존 위험비 0.28), DESTINY-Breast09, ToGA, DESTINY-Gastric04, HERIZON-GEA-01이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S4",
+            "S10",
+            "S12",
+            "S16",
+            "S22"
+          ]
+        },
+        {
+          "text": "HER2-low 변형은 DESTINY-Breast04와 DESTINY-Breast06에서 무작위 3상으로 충족했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S8"
+          ]
+        },
+        {
+          "text": "TKD 활성 변이는 Beamion LUNG-1, SOHO-01, DESTINY-Lung02에서 단일군이거나 용량 비교 시험의 반응률이며 대조군 비교는 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S31",
+            "S36"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "위식도암에서 같은 가설이 재현되지 않은 시험이 있다. JACOB(pertuzumab), GATSBY(trastuzumab emtansine), TyTAN(lapatinib)은 총생존기간 개선에 실패했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S43",
+            "S45"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "변형별로 등급이 갈린다. 증폭과 과발현, HER2-low는 상, TKD 변이는 하, 세포외 도메인 변이는 자료 없음이다. 가장 근거가 큰 변형에 맞춰 상으로 제안했고 이 판단은 상위 모델과 사용자 검토가 필요하다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "증폭 또는 과발현",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 다수와 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S4",
+                "S10"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "HER2-low 및 ultralow",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S4",
+                "S10"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "TKD 활성 변이",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군 임상의 객관 반응만 있다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S1",
+                "S4",
+                "S10"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "세포외 도메인 변이",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "임상 자료를 확인하지 못했다.",
+              "kind": "analysis",
+              "certainty": "estimate"
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V4"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 결손 모델에서 심장과 신경계 이상이 보고되어 발생 단계의 영향이 크고 성체에서 억제한 효과를 대변하지 못한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S61"
+        ],
+        "note": "표현형은 Open Targets가 반환한 10건 기준."
+      },
+      {
+        "text": "심근병증 같은 on-target 독성을 동물에서 재현하는 모델의 신뢰도와 종간 차이는 이번 작성에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S55"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "인간 HER2 선택적 항체와 ADC의 마우스, 원숭이 교차반응성은 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "가능한 후보는 pY1248 ERBB2, pAKT, pERK이며 임상 사용 근거는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S63",
+          "S62"
+        ]
+      },
+      {
+        "text": "선택 바이오마커는 IHC와 ISH 같은 발현 판정과 TKD 변이 검출 검사다. 라벨이 FDA 승인 검사를 요구한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56",
+          "S58",
+          "S59"
+        ],
+        "note": "이는 환자 선택용이며 PD 마커가 아니다."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "같은 HER2 양성이라도 암종에 따라 결과가 갈린다. 유방암에서 CLEOPATRA는 pertuzumab 추가로 총생존기간 위험비 0.68이었으나 위암 JACOB은 0.84(p=0.057)였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S41"
+        ],
+        "note": "다른 임상이어서 직접 비교가 아니다."
+      },
+      {
+        "text": "SOPHIA에서 margetuximab은 trastuzumab 대비 최종 총생존기간 중앙값이 21.6개월 대 21.9개월로 차이가 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "text": "KEYNOTE-811은 pembrolizumab 추가로 무진행생존이 개선됐으나(위험비 0.72) 중간 분석에서 총생존기간은 유의하지 않았다(위험비 0.84).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "text": "SIGNOR는 neuregulin이 ERBB2에 결합한다고 기술하나 UniProt는 단독 결합하지 않는다고 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S63",
+          "S65"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "HER2-low와 초저발현이 병인인지 ADC 표적 발현일 뿐인지, 발현량과 반응의 관계가 어디서 끊기는지는 미해결이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S6",
+          "S8"
+        ]
+      },
+      {
+        "text": "trastuzumab deruxtecan 진행 이후의 내성 기전과 다음 치료는 확립되지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S50",
+          "S32"
+        ]
+      },
+      {
+        "text": "세포외 도메인 변이와 TMD/JMD 변이를 겨냥한 임상 근거가 있는지는 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      {
+        "text": "HERIZON-GEA-01에서 zanidatamab 화학요법 단독군의 총생존기간 우위(위험비 0.80, p=0.06)가 최종 분석에서 확인될지 미해결이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "단클론항체(trastuzumab, pertuzumab, margetuximab)",
+        "binding_site": "세포외 영역(trastuzumab Fab과의 복합체 구조가 해석됨). pertuzumab은 이합체화를 억제",
+        "resistance": "p95HER2 같은 절단형, 세포외 도메인 변이는 trastuzumab에 결합한다는 Reactome 기술, 신호 우회(ERBB3, PI3K)",
+        "assessment": {
+          "text": "Open Targets 항체 모달리티의 Approved Drug가 True이며 trastuzumab 계열 승인 약물이 다수다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61",
+            "S55",
+            "S51"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "항체약물접합체(trastuzumab emtansine, trastuzumab deruxtecan 외)",
+        "binding_site": "세포외 영역. 발현이 낮아도 반응(HER2-low, 검출 불가 발현)",
+        "resistance": "p95HER2에 의한 면역 회피 보고, 간질성 폐질환으로 인한 치료 중단. 진행 이후의 내성 기전은 미확인",
+        "assessment": {
+          "text": "trastuzumab deruxtecan이 증폭이 없는 HER2-low와 HER2 변이 NSCLC에서도 활성을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S35",
+            "S50"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "저분자 TKI(tucatinib, 변이 선택적 zongertinib과 sevabertinib)",
+        "binding_site": "키나아제 도메인 ATP 부위. 변이 선택적 약물은 TKD 변이를 표적",
+        "resistance": "획득 T862A와 RAS-MAPK, PI3K-PTEN 우회. Reactome은 KD 변이가 여러 TKI 결합을 잃는 반응을 기술",
+        "assessment": {
+          "text": "Open Targets 저분자 모달리티에서 Approved Drug, High-Quality Pocket, Structure with Ligand가 True이고 변이 선택적 TKI 2개가 가속 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61",
+            "S58",
+            "S59",
+            "S32",
+            "S62"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "modality": "이중특이 항체(zanidatamab)",
+        "binding_site": "HER2를 겨냥하는 이중특이 결합. 세부 에피토프는 확인하지 못함",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "zanidatamab이 담도암과 위식도암에서 승인되었고 위식도암 1차에서 trastuzumab 병용 화학요법보다 무진행생존이 길었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57",
+            "S22"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "단백질 분해 유도, 세포치료, 방사성 의약품",
+        "binding_site": "미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "Open Targets 단백질 분해 모달리티에서 Small Molecule Binder, Literature, Database Ubiquitination이 True이나 Approved Drug와 Phase 1 Clinical은 False다. 이 모달리티의 등록 임상은 검색하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ],
+          "note": "단백질 분해 모달리티는 임상 자료 없음. 세포치료와 방사성 의약품은 검색하지 않아 미확인."
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "정상 조직 발현 분포(IHC, 단일세포 자료)는 이번 작성에서 조회하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S61"
+          ],
+          "note": "UniProt 조직 특이성은 종양 조직 중심으로만 기재되어 정상 분포 근거로 쓰기 어렵다."
+        },
+        {
+          "text": "마우스 결손 표현형이 심장과 신경계에 집중되어 이 조직의 기능적 필요성을 시사한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "trastuzumab 라벨은 심근병증, 주입 반응, 폐독성, 배아태아 독성을 박스 경고로 둔다. 심근병증은 안트라사이클린 병용 시 위험이 가장 크다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55"
+          ]
+        },
+        {
+          "text": "zanidatamab 라벨은 중증 설사와 배아태아 독성을 박스 경고로 두고 첫 주기 설사 예방을 요구한다. HERIZON-GEA-01에서 3등급 이상 설사가 zanidatamab + tislelizumab군 24.8%, trastuzumab군 12.9%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57",
+            "S22"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "trastuzumab deruxtecan의 간질성 폐질환은 DESTINY-Breast03에서 10.5%, DESTINY-Breast04에서 12.1%, DESTINY-Breast06에서 11.3%(5등급 3건), DESTINY-Breast09에서 12.1%(5등급 2건)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S6",
+            "S8",
+            "S10"
+          ],
+          "note": "시험별 대상이 달라 직접 비교가 아니다."
+        },
+        {
+          "text": "변이 선택적 TKI는 라벨에 박스 경고가 없고 zongertinib은 간독성, 좌심실 기능 이상, 간질성 폐질환, sevabertinib은 설사와 간독성이 주의사항이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58",
+            "S59"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 치료역을 산출할 근거를 확인하지 못했다. 항체와 ADC는 용량 비교가 있었고(DESTINY-Lung02에서 5.4 mg/kg이 6.4 mg/kg보다 3등급 이상 약물 관련 사건이 38.6% 대 58.0%로 적었다) 이 값은 한 시험 내 용량 비교다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S36"
+        ]
+      }
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "HER2 양성률(위 및 위식도접합부 선암 선별)",
+          "value": "22.1",
+          "unit": "%",
+          "population": "ToGA 선별 검체(IHC 또는 ISH 양성)",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46"
+          ],
+          "note": "장형 31.8%, 미만형 6.1%, 위식도접합부 32.2%, 위 21.4%로 위치와 아형에 따라 다르다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "ERBB2 TKD 변이율(폐 선암, EGFR, KRAS, ALK 음성 검체 중)",
+          "value": "6",
+          "unit": "%",
+          "population": "폐 선암 검체. 25건 중 24건이 엑손 20 소삽입",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47"
+          ],
+          "note": "모집단이 EGFR, KRAS, ALK 음성으로 한정되어 전체 폐 선암 유병률이 아니다.",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "name": "ERBB2 TKD 변이율과 증폭률(폐암 코호트)",
+          "value": "변이 3, 증폭 3",
+          "unit": "%",
+          "population": "변이 4/148, 증폭 5/175",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48"
+          ],
+          "note": "변이와 증폭은 겹치지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "name": "HER2 양성 및 HER2-low 유방암 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S53"
+          ],
+          "note": "이번 작성에서 유방암 유병률의 출처를 확인하지 못했다. 해당 지침 PMID는 판정 기준 근거로만 인용.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "trastuzumab 위식도암 1차(ToGA)",
+          "criterion": "HER2 과발현(IHC) 또는 유전자 증폭(FISH)",
+          "assay": "IHC 또는 FISH. 위식도 선암 전용 판독 지침이 별도로 있음",
+          "source_ids": [
+            "S12",
+            "S54"
+          ],
+          "note": "유방암과 판독 규칙이 다르다. ToGA 선별에서 IHC 염색 비율이 낮은 경우가 흔했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "trastuzumab deruxtecan HER2 양성 유방암",
+          "criterion": "IHC 3+ 또는 ISH 양성",
+          "assay": "FDA 승인 검사(검사명 미확인)",
+          "source_ids": [
+            "S56",
+            "S53"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "trastuzumab deruxtecan HER2-low 및 HER2-ultralow 유방암",
+          "criterion": "HER2-low는 IHC 1+ 또는 IHC 2+/ISH 음성, HER2-ultralow는 IHC 0이면서 막 염색 있음",
+          "assay": "FDA 승인 검사(검사명 미확인)",
+          "source_ids": [
+            "S56",
+            "S8"
+          ],
+          "note": "IHC 0 안에서 막 염색 유무로 나누는 판정이다. 판독자 간 일치도는 확인하지 못했다.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "trastuzumab deruxtecan 위 및 위식도접합부 선암, 고형암",
+          "criterion": "위식도암은 IHC 3+ 또는 IHC 2+/ISH 양성, 고형암은 IHC 3+",
+          "assay": "FDA 승인 검사(검사명 미확인)",
+          "source_ids": [
+            "S56"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "zanidatamab 위식도암과 담도암",
+          "criterion": "위식도암 화학요법 병용은 IHC 3+, tislelizumab 병용은 IHC 3+ 또는 IHC 2+/ISH 양성, 담도암은 IHC 3+",
+          "assay": "FDA 승인 검사(검사명 미확인)",
+          "source_ids": [
+            "S57"
+          ],
+          "note": "같은 약에서도 병용에 따라 기준이 다르다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "zongertinib, sevabertinib, trastuzumab deruxtecan NSCLC",
+          "criterion": "ERBB2 TKD 활성 변이(zongertinib, sevabertinib), 활성 HER2 변이(trastuzumab deruxtecan)",
+          "assay": "FDA 승인 검사(검사명 미확인). 시퀀싱 기반으로 추정되나 미확인",
+          "source_ids": [
+            "S58",
+            "S59",
+            "S56"
+          ],
+          "note": "발현 기준이 아닌 변이 기준이어서 IHC 판정과 별개의 모집단이다. 증폭과 변이는 겹치지 않았다.",
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "trastuzumab, trastuzumab deruxtecan, zanidatamab, zongertinib, sevabertinib 모두 라벨이 FDA 승인 검사를 요구한다. 구체적 검사 제품명과 승인 번호는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S56",
+            "S57",
+            "S58",
+            "S59"
+          ],
+          "note": "제품명은 미확인."
+        },
+        {
+          "text": "유방암과 위식도암의 HER2 판독 지침은 별도다(ASCO와 CAP 유방암 지침, CAP 위식도 선암 지침 개정 2026).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53",
+            "S54"
+          ],
+          "note": "판정 기준이 통일되지 않았다."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S46"
+          ],
+          "note": "발생 환자 수의 출처를 확인하지 못해 산출하지 않았다. 산출하려면 암종별 발생 수에 변형별 비율을 곱해야 하며 근거 수치를 확보한 뒤 estimate로 적는다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계는 약물 단위이며 연구자 주도 임상은 제외했다. ClinicalTrials.gov API v2에서 query.intr로 각 약물명을 넣고 filter.advanced를 AREA[Phase]PHASE3로 한정해 2026-12-24에 조회했다. 승인 약물은 openFDA Drugs@FDA(drugsfda)와 label API로 확인했다. neratinib(NDA208051), lapatinib(NDA022059), Phesgo는 집계에서 생략했다. JSKN003, TQB2102, ARX788, A166 등 이 밖의 중국 ADC 3상이 다수 있어 프로그램 수는 하한이며 중국 승인 여부는 확인하지 않았다. 연구자 주도 제외 예: NCT07693959(개인 스폰서), NCT07366840와 NCT07528716(Fudan University).",
+      "programs": [
+        {
+          "drug": "trastuzumab",
+          "company": "Genentech, Roche",
+          "modality": "단클론항체",
+          "highest_phase": "승인",
+          "line": "유방암 보조와 전이성, 위식도암 1차",
+          "indication": "HER2 과발현 유방암, HER2 양성 위 및 위식도접합부 선암",
+          "key_trials": [
+            "NCT01041404"
+          ],
+          "status": "FDA 승인. 라벨 발효 2026-11-13",
+          "source_ids": [
+            "S55",
+            "S12",
+            "S13"
+          ],
+          "note": "biosimilar는 집계에서 제외.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "pertuzumab",
+          "company": "Genentech, Roche",
+          "modality": "단클론항체",
+          "highest_phase": "승인",
+          "line": "전이성 1차",
+          "indication": "HER2 양성 유방암",
+          "key_trials": [
+            "NCT00567190"
+          ],
+          "status": "FDA 승인 2012-06-08(BLA125409)",
+          "source_ids": [
+            "S60",
+            "S2",
+            "S3"
+          ],
+          "note": "고정용량 병용제형 Phesgo(BLA761170, 2020-06-29)는 별도 집계하지 않음.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "trastuzumab emtansine",
+          "company": "Genentech, Roche",
+          "modality": "ADC",
+          "highest_phase": "승인",
+          "line": "이전 치료 이후",
+          "indication": "HER2 양성 유방암",
+          "key_trials": [
+            "NCT03529110"
+          ],
+          "status": "FDA 승인 2013-02-22(BLA125427)",
+          "source_ids": [
+            "S60",
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "trastuzumab deruxtecan",
+          "company": "Daiichi Sankyo, AstraZeneca",
+          "modality": "ADC",
+          "highest_phase": "승인",
+          "line": "유방암 1차부터 이후 치료, 위암 2차, 폐암 2차, 고형암",
+          "indication": "HER2 양성, HER2-low, HER2-ultralow 유방암, HER2 양성 위암, HER2 변이 NSCLC, IHC 3+ 고형암",
+          "key_trials": [
+            "NCT03529110",
+            "NCT03734029",
+            "NCT04494425",
+            "NCT04784715",
+            "NCT04704934",
+            "NCT05048797"
+          ],
+          "status": "FDA 승인. 라벨 발효 2026-05-15. 일부 적응증은 가속 승인",
+          "source_ids": [
+            "S56",
+            "S4",
+            "S6",
+            "S8",
+            "S10",
+            "S16",
+            "S37"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "drug": "tucatinib",
+          "company": "Seagen",
+          "modality": "TKI",
+          "highest_phase": "승인",
+          "line": "이전 치료 이후(trastuzumab, capecitabine 병용)",
+          "indication": "HER2 양성 전이성 유방암",
+          "key_trials": [
+            "NCT02614794"
+          ],
+          "status": "FDA 승인 2020-04-17(NDA213411)",
+          "source_ids": [
+            "S60",
+            "S20",
+            "S21"
+          ],
+          "note": "Drugs@FDA 스폰서 기재는 SEAGEN. 현재 보유사는 미확인.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "margetuximab",
+          "company": "MacroGenics, Tersera Therapeutics",
+          "modality": "단클론항체",
+          "highest_phase": "승인",
+          "line": "이전 치료 이후",
+          "indication": "HER2 양성 유방암",
+          "key_trials": [
+            "NCT02492711"
+          ],
+          "status": "FDA 승인 2020-12-16(BLA761150)",
+          "source_ids": [
+            "S60",
+            "S39",
+            "S40"
+          ],
+          "note": "임상 스폰서는 MacroGenics, Drugs@FDA 스폰서는 Tersera Therapeutics. SOPHIA 최종 총생존기간 차이 없음.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "zanidatamab",
+          "company": "Jazz Pharmaceuticals (Zymeworks 라이선스)",
+          "modality": "이중특이 항체",
+          "highest_phase": "승인",
+          "line": "위식도암 1차, 담도암 이전 치료 이후",
+          "indication": "HER2 양성 위식도 선암, HER2 양성 담도암",
+          "key_trials": [
+            "NCT05152147",
+            "NCT04466891",
+            "NCT06282575",
+            "NCT06435429"
+          ],
+          "status": "FDA 승인. 라벨 발효 2026-08-24. 담도암은 가속 승인",
+          "source_ids": [
+            "S57",
+            "S22",
+            "S24",
+            "S66",
+            "S67"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "zongertinib",
+          "company": "Boehringer Ingelheim",
+          "modality": "TKI(변이 선택적)",
+          "highest_phase": "승인",
+          "line": "이전 치료 이후와 1차(3상 진행)",
+          "indication": "ERBB2 TKD 활성 변이 비소세포폐암",
+          "key_trials": [
+            "NCT04886804",
+            "NCT06151574",
+            "NCT07195695"
+          ],
+          "status": "FDA 가속 승인 2025-08-08. 확증 3상 진행",
+          "source_ids": [
+            "S58",
+            "S26",
+            "S27",
+            "S29",
+            "S30"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "sevabertinib",
+          "company": "Bayer",
+          "modality": "TKI(변이 선택적)",
+          "highest_phase": "승인",
+          "line": "이전 치료 이후와 1차(3상 진행)",
+          "indication": "ERBB2 TKD 활성 변이 비소세포폐암",
+          "key_trials": [
+            "NCT05099172",
+            "NCT06452277"
+          ],
+          "status": "FDA 가속 승인 2025-11-19. SOHO-02 3상 모집 중",
+          "source_ids": [
+            "S59",
+            "S31",
+            "S33",
+            "S34"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "disitamab vedotin",
+          "company": "RemeGen, Seagen",
+          "modality": "ADC",
+          "highest_phase": "3상",
+          "line": "1차",
+          "indication": "HER2 발현 요로상피암, 위암, 유방암",
+          "key_trials": [
+            "NCT05911295",
+            "NCT05980481"
+          ],
+          "status": "3상 진행. 중국 승인 여부는 미확인",
+          "source_ids": [
+            "S68",
+            "S69",
+            "S78"
+          ],
+          "note": "아시아는 RemeGen, 그 외 지역은 Seagen에 라이선스(2021). 현재 권리 보유 구조는 미확인.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "trastuzumab rezetecan (SHR-A1811)",
+          "company": "Jiangsu HengRui Medicine",
+          "modality": "ADC",
+          "highest_phase": "3상",
+          "line": "다수",
+          "indication": "HER2 양성 유방암, 폐암, 난소암 등",
+          "key_trials": [
+            "NCT06057610",
+            "NCT06430437"
+          ],
+          "status": "3상 다수 진행. 중국 승인 여부는 미확인",
+          "source_ids": [
+            "S70",
+            "S71"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "DB-1303 (BNT323)",
+          "company": "DualityBio, BioNTech",
+          "modality": "ADC",
+          "highest_phase": "3상",
+          "line": "HR 양성 HER2-low 유방암 및 HER2 양성 유방암",
+          "indication": "HER2 발현 유방암, 자궁내막암",
+          "key_trials": [
+            "NCT06018337",
+            "NCT06265428"
+          ],
+          "status": "3상 진행",
+          "source_ids": [
+            "S72",
+            "S73",
+            "S79"
+          ],
+          "note": "자궁내막암 3상은 NCT06340568이며 별도 출처로 확인하지 않았다.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "trastuzumab deruxtecan (HER2 양성 유방암 2차)",
+        "trial_id": "NCT03529110",
+        "metrics": [
+          {
+            "name": "12개월 무진행생존율",
+            "value": "75.8",
+            "unit": "%",
+            "ci": "95% CI 69.8-80.7",
+            "arm": "trastuzumab deruxtecan",
+            "population": "HER2 양성 전이성 유방암, trastuzumab과 taxane 치료 후 (n=524)",
+            "trial_id": "NCT03529110",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S5"
+            ]
+          },
+          {
+            "name": "12개월 무진행생존율",
+            "value": "34.1",
+            "unit": "%",
+            "ci": "95% CI 27.7-40.5",
+            "arm": "trastuzumab emtansine",
+            "population": "같은 모집단",
+            "trial_id": "NCT03529110",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "name": "무진행생존 위험비",
+            "value": "0.28",
+            "ci": "95% CI 0.22-0.37",
+            "arm": "trastuzumab deruxtecan 대 trastuzumab emtansine",
+            "population": "같은 모집단",
+            "trial_id": "NCT03529110",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "name": "객관반응률",
+            "value": "79.7",
+            "unit": "%",
+            "ci": "95% CI 74.3-84.4",
+            "arm": "trastuzumab deruxtecan",
+            "population": "같은 모집단",
+            "trial_id": "NCT03529110",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "name": "객관반응률",
+            "value": "34.2",
+            "unit": "%",
+            "ci": "95% CI 28.5-40.3",
+            "arm": "trastuzumab emtansine",
+            "population": "같은 모집단",
+            "trial_id": "NCT03529110",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "판정된 약물 관련 간질성 폐질환이 trastuzumab deruxtecan군 10.5%, trastuzumab emtansine군 1.9%였고 4등급과 5등급은 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "text": "3등급 또는 4등급 약물 관련 이상반응이 45.1% 대 39.8%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "trastuzumab deruxtecan (HER2-low 유방암)",
+        "trial_id": "NCT03734029",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(전체)",
+            "value": "9.9",
+            "unit": "개월",
+            "arm": "trastuzumab deruxtecan",
+            "population": "HER2-low 전이성 유방암 (n=557, HR 양성 88.7%)",
+            "trial_id": "NCT03734029",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값(전체)",
+            "value": "5.1",
+            "unit": "개월",
+            "ci": "위험비 0.50",
+            "arm": "의사 선택 화학요법",
+            "population": "같은 모집단",
+            "trial_id": "NCT03734029",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값(전체)",
+            "value": "23.4",
+            "unit": "개월",
+            "arm": "trastuzumab deruxtecan",
+            "population": "같은 모집단",
+            "trial_id": "NCT03734029",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값(전체)",
+            "value": "16.8",
+            "unit": "개월",
+            "ci": "위험비 0.64",
+            "arm": "의사 선택 화학요법",
+            "population": "같은 모집단",
+            "trial_id": "NCT03734029",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "판정된 약물 관련 간질성 폐질환 12.1%이며 5등급 0.8%였다. 3등급 이상 이상반응은 52.6% 대 67.4%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "zanidatamab (위식도암 1차)",
+        "trial_id": "NCT05152147",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "12.4",
+            "unit": "개월",
+            "ci": "위험비 0.63, 95% CI 0.51-0.78",
+            "arm": "zanidatamab + tislelizumab + 화학요법",
+            "population": "HER2 양성 진행성 위식도 선암 1차 (n=302)",
+            "trial_id": "NCT05152147",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "8.1",
+            "unit": "개월",
+            "arm": "trastuzumab + 화학요법",
+            "population": "같은 시험 (n=308)",
+            "trial_id": "NCT05152147",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값",
+            "value": "26.4",
+            "unit": "개월",
+            "ci": "위험비 0.72, 95% CI 0.57-0.90",
+            "arm": "zanidatamab + tislelizumab + 화학요법",
+            "population": "같은 시험",
+            "trial_id": "NCT05152147",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값",
+            "value": "19.2",
+            "unit": "개월",
+            "arm": "trastuzumab + 화학요법",
+            "population": "같은 시험",
+            "trial_id": "NCT05152147",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응이 83.3%, 73.8%, 74.5%(병용, zanidatamab + 화학요법, trastuzumab + 화학요법)였고 설사가 가장 흔했다(24.8%, 20.0%, 12.9%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "zongertinib (HER2 변이 NSCLC)",
+        "trial_id": "NCT04886804",
+        "metrics": [
+          {
+            "name": "객관반응률(코호트 1, 이전 치료 후)",
+            "value": "71",
+            "unit": "%",
+            "ci": "95% CI 60-80",
+            "arm": "zongertinib 120 mg",
+            "population": "HER2 TKD 변이 NSCLC 이전 치료 (n=75)",
+            "trial_id": "NCT04886804",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ],
+            "note": "단일군이라 대조 비교가 아니다."
+          },
+          {
+            "name": "객관반응률(코호트 2, 미치료)",
+            "value": "76",
+            "unit": "%",
+            "ci": "95% CI 65-84",
+            "arm": "zongertinib 120 mg",
+            "population": "HER2 변이 NSCLC 1차 (n=74)",
+            "trial_id": "NCT04886804",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ],
+            "note": "단일군. 코호트가 달라 코호트 1과 직접 비교할 수 없다."
+          },
+          {
+            "name": "무진행생존 중앙값(코호트 1)",
+            "value": "12.4",
+            "unit": "개월",
+            "ci": "95% CI 8.2-NE",
+            "arm": "zongertinib 120 mg",
+            "population": "같은 모집단",
+            "trial_id": "NCT04886804",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 약물 관련 이상반응이 코호트 1에서 17%, 코호트 2의 치료 관련 이상반응에서 19%였고 약물 관련 간질성 폐질환은 보고되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26",
+              "S27"
+            ],
+            "note": "코호트 1, 3, 5 합산 기준 약물 관련 간질성 폐질환 없음."
+          }
+        ]
+      },
+      {
+        "drug": "sevabertinib (HER2 변이 NSCLC)",
+        "trial_id": "NCT05099172",
+        "metrics": [
+          {
+            "name": "객관반응률(코호트 D, 이전 치료 후)",
+            "value": "64",
+            "unit": "%",
+            "ci": "95% CI 53-75",
+            "arm": "sevabertinib",
+            "population": "HER2 변이 NSCLC (n=81)",
+            "trial_id": "NCT05099172",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ],
+            "note": "단일군."
+          },
+          {
+            "name": "객관반응률(코호트 F, 미치료)",
+            "value": "71",
+            "unit": "%",
+            "ci": "95% CI 59-81",
+            "arm": "sevabertinib",
+            "population": "HER2 변이 NSCLC 1차 (n=73)",
+            "trial_id": "NCT05099172",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ],
+            "note": "2025년 중간 보고. 이후 2026년 보고는 75%(데이터 컷오프 2026-03-16)."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 약물 관련 이상반응 31%, 약물 관련 이상반응으로 인한 중단 3%였고 설사가 가장 흔했다(84-91%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "pertuzumab + trastuzumab + docetaxel (HER2 양성 전이성 유방암 1차)",
+        "trial_id": "NCT00567190",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "18.5",
+            "unit": "개월",
+            "ci": "위험비 0.62, 95% CI 0.51-0.75",
+            "arm": "pertuzumab + trastuzumab + docetaxel",
+            "population": "미치료 HER2 양성 전이성 유방암 (n=808)",
+            "trial_id": "NCT00567190",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "12.4",
+            "unit": "개월",
+            "arm": "placebo + trastuzumab + docetaxel",
+            "population": "같은 시험",
+            "trial_id": "NCT00567190",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값",
+            "value": "56.5",
+            "unit": "개월",
+            "ci": "위험비 0.68, 95% CI 0.56-0.84",
+            "arm": "pertuzumab + trastuzumab + docetaxel",
+            "population": "같은 시험",
+            "trial_id": "NCT00567190",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값",
+            "value": "40.8",
+            "unit": "개월",
+            "arm": "placebo + trastuzumab + docetaxel",
+            "population": "같은 시험",
+            "trial_id": "NCT00567190",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "regimen": "taxane + trastuzumab + pertuzumab (THP, DESTINY-Breast09 대조군)",
+        "trial_id": "NCT04784715",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "26.9",
+            "unit": "개월",
+            "arm": "THP",
+            "population": "HER2 양성 전이성 유방암 1차",
+            "trial_id": "NCT04784715",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "40.7",
+            "unit": "개월",
+            "ci": "95% CI 0.44-0.71",
+            "arm": "trastuzumab deruxtecan + pertuzumab",
+            "population": "같은 시험 (중간 분석, 위험비 0.56)",
+            "trial_id": "NCT04784715",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "regimen": "trastuzumab + 백금계 화학요법 (HER2 양성 위식도암 1차)",
+        "trial_id": "NCT01041404",
+        "metrics": [
+          {
+            "name": "총생존기간 중앙값",
+            "value": "13.8",
+            "unit": "개월",
+            "ci": "위험비 0.74, 95% CI 0.60-0.91",
+            "arm": "trastuzumab + 화학요법",
+            "population": "HER2 양성 진행성 위 또는 위식도접합부 선암 (n=294)",
+            "trial_id": "NCT01041404",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값",
+            "value": "11.1",
+            "unit": "개월",
+            "arm": "화학요법 단독",
+            "population": "같은 시험 (n=290)",
+            "trial_id": "NCT01041404",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ]
+      },
+      {
+        "regimen": "pembrolizumab 또는 placebo + trastuzumab + 화학요법 (KEYNOTE-811)",
+        "trial_id": "NCT03615326",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값(2차 중간 분석)",
+            "value": "10.0",
+            "unit": "개월",
+            "ci": "위험비 0.72, 95% CI 0.60-0.87",
+            "arm": "pembrolizumab 병용",
+            "population": "HER2 양성 위식도암 1차",
+            "trial_id": "NCT03615326",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S19"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값(2차 중간 분석)",
+            "value": "8.1",
+            "unit": "개월",
+            "arm": "placebo 병용",
+            "population": "같은 시험",
+            "trial_id": "NCT03615326",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ]
+      },
+      {
+        "regimen": "tucatinib + trastuzumab + capecitabine (HER2 양성 유방암 후기 치료)",
+        "trial_id": "NCT02614794",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "7.8",
+            "unit": "개월",
+            "ci": "위험비 0.54, 95% CI 0.42-0.71",
+            "arm": "tucatinib 병용",
+            "population": "HER2 양성 전이성 유방암, 뇌전이 포함",
+            "trial_id": "NCT02614794",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "5.6",
+            "unit": "개월",
+            "arm": "placebo 병용",
+            "population": "같은 시험",
+            "trial_id": "NCT02614794",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값",
+            "value": "21.9",
+            "unit": "개월",
+            "ci": "위험비 0.66, 95% CI 0.50-0.88",
+            "arm": "tucatinib 병용",
+            "population": "같은 시험",
+            "trial_id": "NCT02614794",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "name": "총생존기간 중앙값",
+            "value": "17.4",
+            "unit": "개월",
+            "arm": "placebo 병용",
+            "population": "같은 시험",
+            "trial_id": "NCT02614794",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "margetuximab + 화학요법 (SOPHIA)",
+        "stage_stopped": "3상 완료. 총생존기간에서 차별화 실패",
+        "reason": {
+          "text": "최종 총생존기간 중앙값이 margetuximab 21.6개월, trastuzumab 21.9개월로 차이가 없었다. 무진행생존 1차 평가의 개선이 총생존기간으로 이어지지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S40"
+          ]
+        }
+      },
+      {
+        "program": "pertuzumab + trastuzumab + 화학요법 위식도암 1차 (JACOB)",
+        "stage_stopped": "3상 완료. 총생존기간 비유의",
+        "reason": {
+          "text": "총생존기간 중앙값 17.5개월 대 14.2개월(위험비 0.84, 95% CI 0.71-1.00, p=0.057)로 유의하지 않았다. 유방암 CLEOPATRA의 결과가 위식도암으로 이어지지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S42"
+          ]
+        }
+      },
+      {
+        "program": "trastuzumab emtansine 위암 2차 (GATSBY)",
+        "stage_stopped": "2/3상. 시험 종료 상태",
+        "reason": {
+          "text": "총생존기간 중앙값 7.9개월 대 8.6개월(위험비 1.15)로 taxane 대비 이점이 없었다. 시험 상태는 terminated.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S44"
+          ]
+        }
+      },
+      {
+        "program": "lapatinib + paclitaxel 위암 2차 (TyTAN)",
+        "stage_stopped": "3상. 총생존기간 비유의",
+        "reason": {
+          "text": "총생존기간 중앙값 11.0개월 대 8.9개월(p=0.1044)로 유의하지 않았다. 다만 IHC 3+에서 효과가 더 컸다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ],
+          "note": "IHC 3+ 하위군 효과는 사후 분석 성격이며 판정 기준과 효능의 관계를 시사한다."
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "증폭과 과발현 유방암과 위식도암은 1차 치료까지 선도 약물이 들어와 신규 진입이 어렵다. 경쟁 지표는 trastuzumab deruxtecan의 유방암 1차 확장과 zanidatamab의 위식도암 1차 승인이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S22",
+          "S57"
+        ]
+      },
+      {
+        "text": "TKD 변이 NSCLC는 승인이 단일군 근거이고 1차 3상이 진행 중이어서 확증 결과가 나오기 전까지가 진입 시점이다. 변이 선택적 TKI 2개가 이미 승인되어 후발 진입은 내성 변이(T862A)와 뇌전이 같은 차별 요소가 있어야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S58",
+          "S59",
+          "S32",
+          "S29"
+        ]
+      },
+      {
+        "text": "비어 보이는 영역은 세포외 도메인 변이, HER2-ultralow 이하의 확장, trastuzumab deruxtecan 진행 이후, 단백질 분해와 세포치료 모달리티다. 이번 작성에서 이 영역의 등록 임상을 검색하지 않아 근거는 미확인이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62",
+          "S61"
+        ],
+        "note": "estimate는 라벨과 경로 DB의 기재 범위에 근거한 것이며 임상 검색 결과가 아니다."
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "DESTINY-Breast09 최종 분석과 trastuzumab deruxtecan 단독군 공개",
+        "why_it_matters": "유방암 1차 치료에서 THP를 대체하는 범위가 단독 요법까지 넓어지는지 결정한다. 후발 ADC의 비교 기준이 된다.",
+        "expected_date": "2027-05-03(1차 평가 완료 예정일)",
+        "source_ids": [
+          "S11",
+          "S10"
+        ]
+      },
+      {
+        "event": "Beamion LUNG-2와 SOHO-02 확증 3상 결과",
+        "why_it_matters": "HER2 변이 NSCLC 가속 승인의 전환 여부와 1차 치료 순서를 정한다.",
+        "expected_date": "Beamion LUNG-2 1차 평가 완료 2026-12-10(결과 공개 미확인), SOHO-02 2027-10-28",
+        "source_ids": [
+          "S29",
+          "S34"
+        ]
+      },
+      {
+        "event": "중국 ADC 3상(SHR-A1811, DB-1303, JSKN003, TQB2102)의 1차 평가 완료",
+        "why_it_matters": "HER2-low 유방암과 대장암 등 확장 적응증에서 trastuzumab deruxtecan 대비 위치가 드러나고 글로벌 라이선스 거래 가치를 가른다.",
+        "expected_date": "2026-07부터 2027, 시험별로 다름",
+        "source_ids": [
+          "S70",
+          "S72",
+          "S74",
+          "S75"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "DualityBio",
+        "country": "중국(추정, 등록 기관명 기준)",
+        "stage": "DB-1303 3상 진행",
+        "funding": {
+          "text": "BioNTech이 선급금 1억 7천만 달러를 지급하고 최대 15억 달러의 마일스톤 가능성이 있는 협력을 2023년 4월에 발표했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S79"
+          ],
+          "note": "상장 여부와 후속 투자는 미확인. 선급금은 보도 기준."
+        },
+        "source_ids": [
+          "S72",
+          "S79"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Zymeworks",
+        "country": "미확인",
+        "stage": "zanidatamab 개발사이며 상업화는 Jazz Pharmaceuticals가 담당",
+        "funding": {
+          "text": "Jazz가 선급금 5천만 달러, 이후 3억 2,500만 달러 일시금, 최대 5억 2,500만 달러 허가 마일스톤과 8억 6,250만 달러 상업 마일스톤, 총 최대 17억 6천만 달러를 제시했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S77"
+          ],
+          "note": "회사 보도 기준. 상장사 여부와 국가는 미확인이어서 비상장 개발사 항목에 둔 것이 부적절할 수 있다."
+        },
+        "source_ids": [
+          "S77"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2019-03(기사 날짜 2019-03-29)",
+        "licensor": "Daiichi Sankyo",
+        "licensee": "AstraZeneca",
+        "asset": "trastuzumab deruxtecan (DS-8201)",
+        "upfront": "13억 5천만 달러(절반은 체결 시, 나머지는 12개월 후)",
+        "milestones": "최대 55억 5천만 달러(허가 38억 달러, 판매 17억 5천만 달러)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S76"
+        ],
+        "note": "보도 기사 기준이며 회사 원문 미확인. 비용은 공동 분담하고 지역별 상업화를 분담한다."
+      },
+      {
+        "date": "2021-08-09(보도자료 주소 기준)",
+        "licensor": "RemeGen",
+        "licensee": "Seagen",
+        "asset": "disitamab vedotin",
+        "upfront": "2억 달러",
+        "milestones": "최대 24억 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S78"
+        ],
+        "note": "RemeGen이 아시아(일본과 싱가포르 제외) 권리를 유지한다."
+      },
+      {
+        "date": "2022-10-19",
+        "licensor": "Zymeworks",
+        "licensee": "Jazz Pharmaceuticals",
+        "asset": "zanidatamab",
+        "upfront": "5천만 달러",
+        "milestones": "일시금 3억 2,500만 달러, 허가 마일스톤 최대 5억 2,500만 달러, 상업 마일스톤 최대 8억 6,250만 달러, 총 최대 17억 6천만 달러. 판매 로열티 10%에서 20%",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S77"
+        ],
+        "note": "아시아 태평양 일부(BeiGene에 이미 라이선스한 지역)는 제외."
+      },
+      {
+        "date": "2023-04-03",
+        "licensor": "DualityBio",
+        "licensee": "BioNTech",
+        "asset": "DB-1303(BNT323)과 DB13-11",
+        "upfront": "1억 7천만 달러",
+        "milestones": "최대 15억 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S79"
+        ],
+        "note": "서로 다른 자산과 적응증이어서 거래 간 직접 비교 대상이 아니다."
+      }
+    ],
+    "patents": [],
+    "thesis_breakers": [
+      {
+        "text": "trastuzumab deruxtecan이 HER2-low 이하와 1차 치료까지 장악해 신규 모달리티가 들어갈 자리가 없어지는 경우. DESTINY-Breast06과 09의 결과가 이 방향을 가리킨다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S10"
+        ]
+      },
+      {
+        "text": "ADC 계열 간질성 폐질환이 사망을 포함해 계열 전반의 개발 제약이 되는 경우. 라벨 박스 경고와 시험별 5등급 사례가 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S56",
+          "S8",
+          "S10"
+        ]
+      },
+      {
+        "text": "변이 선택적 TKI의 확증 3상이 화학요법이나 기존 치료 대비 우월성을 보이지 못하는 경우. 현재는 단일군 반응률 근거다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S58",
+          "S59",
+          "S29"
+        ]
+      },
+      {
+        "text": "세포외 도메인 변이처럼 근거가 경로 DB 수준인 변형이 환자에서 구동 변이로 확인되지 않는 경우 이 변형 기반 접근은 무효가 된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "DESTINY-Breast09 1차 평가 완료",
+        "expected_date": "2027-05-03",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "event": "disitamab vedotin + pembrolizumab 요로상피암 3상 1차 평가 완료",
+        "expected_date": "2027-01-29",
+        "certainty": "estimate",
+        "source_ids": [
+          "S68"
+        ]
+      },
+      {
+        "event": "SOHO-02 1차 평가 완료",
+        "expected_date": "2027-10-28",
+        "certainty": "estimate",
+        "source_ids": [
+          "S34"
+        ]
+      },
+      {
+        "event": "Beamion LUNG-2 결과 공개(1차 평가 완료 등록일은 이미 경과)",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass 사용 한도 소진으로 조회하지 못했다."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 변형을 어떻게 정의하는가. 증폭과 과발현, HER2-low, HER2-ultralow, TKD 변이, 세포외 도메인 변이 중 어느 변형이며 판정 검사와 컷오프가 무엇인가.",
+      "trastuzumab deruxtecan 대비 유방암 1차와 HER2-low에서 어떤 차별점(효능, 간질성 폐질환, 투여 편의)을 근거로 제시하는가.",
+      "변이 선택적 TKI라면 trastuzumab deruxtecan과 이미 승인된 두 TKI 대비 무엇이 다른가. T862A 같은 획득 내성 변이와 뇌전이 반응을 다루는가.",
+      "ADC라면 페이로드와 링커의 선택이 간질성 폐질환과 골수억제에 어떤 영향을 주었다는 근거가 있는가.",
+      "정상 조직 발현에 따른 on-target 독성(심기능)의 모니터링과 중단 기준은 어떻게 설계되었는가.",
+      "표적 환자의 판독자 간 일치도와 동반진단 승인 계획은 어떠한가. 특히 IHC 0 막 염색과 IHC 1+의 경계를 어떻게 다루는가.",
+      "중국 임상 자료가 글로벌 허가 자료로 받아들여질 근거는 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "HER2 표적은 이미 포화인데 왜 지금 진입하는가.",
+        "answer_logic": {
+          "text": "변형별로 잔여 공백을 제시한다. 증폭과 과발현 1차는 선점되었으나 HER2-ultralow 이하, TKD 변이 1차 확증, trastuzumab deruxtecan 진행 이후는 근거가 확립되지 않았다는 점을 임상 자료로 짚는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8",
+            "S10",
+            "S58",
+            "S32"
+          ]
+        }
+      },
+      {
+        "question": "단일군 반응률만으로 가속 승인된 변형의 근거 수준을 어떻게 보는가.",
+        "answer_logic": {
+          "text": "TKD 변이 NSCLC는 객관반응률 근거이고 확증 3상 결과가 나오기 전이라는 점을 인정하고, 같은 약물이 증폭과 과발현에서는 무작위 3상으로 입증되었다는 차이를 구분해 답한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S26",
+            "S31",
+            "S29"
+          ]
+        }
+      },
+      {
+        "question": "간질성 폐질환이 계열 문제가 아닌가.",
+        "answer_logic": {
+          "text": "ADC 페이로드 기인 독성과 on-target 독성을 구분하고, 항체와 TKI에서는 해당 독성이 박스 경고 수준이 아님을 라벨로 보인다. 단 ADC 기준으로는 대응책이 없으면 하 등급 가능성이 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S56",
+            "S55",
+            "S58"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "타깃 요약, 상호작용, 마우스 표현형, DepMap 의존성. 반환 목록이 10건으로 잘리는 한계가 있다.",
+        "source_ids": [
+          "S61"
+        ]
+      },
+      {
+        "name": "Reactome ERBB2 경로 모듈",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "과발현, KD 변이, ECD 변이, TMD/JMD 변이, 내성 반응이 별도 경로로 있어 변형 단위 해석에 유용하다.",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      {
+        "name": "SIGNOR",
+        "type": "신호 연결 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "ERBB2 연결에 점수가 있으며 약물과 억제제 항목이 섞여 있다.",
+        "source_ids": [
+          "S63"
+        ]
+      },
+      {
+        "name": "ASCO와 CAP HER2 유방암 판독 지침, CAP 위식도 선암 지침",
+        "type": "판독 지침",
+        "vendor_or_source": "ASCO, CAP",
+        "note": "HER2-low 판정과 위식도암 판독 규칙의 기준 문서.",
+        "source_ids": [
+          "S53",
+          "S54"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "3798106",
+        "title": "Human breast cancer: correlation of relapse and survival with amplification of the HER-2/neu oncogene.",
+        "why": "ERBB2 증폭을 예후와 연결한 최초 보고."
+      },
+      {
+        "pmid": "12610629",
+        "title": "Structure of the extracellular region of HER2 alone and in complex with the Herceptin Fab.",
+        "why": "항체 결합 구조 해석의 기반."
+      },
+      {
+        "pmid": "25693012",
+        "title": "Pertuzumab, trastuzumab, and docetaxel in HER2-positive metastatic breast cancer.",
+        "why": "이중 항체 차단의 최종 총생존기간. 표준요법 기준."
+      },
+      {
+        "pmid": "20728210",
+        "title": "Trastuzumab in combination with chemotherapy versus chemotherapy alone for treatment of HER2-positive advanced gastric or gastro-oesophageal junction cancer (ToGA)",
+        "why": "위식도암에서의 첫 입증과 HER2 선별 기준의 출발점."
+      },
+      {
+        "pmid": "35665782",
+        "title": "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer.",
+        "why": "HER2-low를 치료 대상 변형으로 만든 시험."
+      },
+      {
+        "pmid": "39282896",
+        "title": "Trastuzumab Deruxtecan after Endocrine Therapy in Metastatic Breast Cancer.",
+        "why": "HER2-ultralow까지 확장한 DESTINY-Breast06."
+      },
+      {
+        "pmid": "22761469",
+        "title": "Prevalence, clinicopathologic associations, and molecular spectrum of ERBB2 (HER2) tyrosine kinase mutations in lung adenocarcinomas.",
+        "why": "TKD 변이의 빈도와 엑손 20 소삽입 스펙트럼."
+      },
+      {
+        "pmid": "26723242",
+        "title": "HER2 Amplification and HER2 Mutation Are Distinct Molecular Targets in Lung Cancers.",
+        "why": "변형 단위로 모집단을 정의해야 한다는 근거."
+      },
+      {
+        "pmid": "40293180",
+        "title": "Zongertinib in Previously Treated HER2-Mutant Non-Small-Cell Lung Cancer.",
+        "why": "변이 선택적 TKI의 단일군 근거."
+      },
+      {
+        "pmid": "43198042",
+        "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.",
+        "why": "획득 내성 T862A와 우회 변이."
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "증폭 또는 과발현(HER2 양성, IHC 3+ 또는 ISH 양성)",
+      "category": "증폭 또는 과발현",
+      "description": {
+        "text": "면역조직화학 3+ 또는 ISH 양성으로 정의되는 HER2 양성군이다. 항체, 항체약물접합체, TKI, 이중특이 항체의 승인 근거가 가장 두터운 변형이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S55",
+          "S56",
+          "S57",
+          "S12",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S22",
+          "S60",
+          "S2",
+          "S4",
+          "S10",
+          "S54",
+          "S53",
+          "S46"
+        ]
+      },
+      "source_ids": [
+        "S55",
+        "S56",
+        "S57",
+        "S12",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S22",
+        "S60",
+        "S2",
+        "S4",
+        "S10",
+        "S54",
+        "S53",
+        "S46"
+      ],
+      "modalities": [
+        "단클론항체",
+        "항체약물접합체",
+        "저분자 TKI",
+        "이중특이 항체"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "HER2-low 및 HER2-ultralow",
+      "category": "발현 수준 구간",
+      "description": {
+        "text": "HER2-low는 IHC 1+ 또는 IHC 2+이면서 ISH 음성이고, ultralow는 IHC 0이면서 막 염색이 있는 경우다. 항체약물접합체 적응증이 이 구간까지 넓어졌다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56",
+          "S6",
+          "S8",
+          "S9",
+          "S53"
+        ]
+      },
+      "source_ids": [
+        "S56",
+        "S6",
+        "S8",
+        "S9",
+        "S53"
+      ],
+      "modalities": [
+        "항체약물접합체"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "티로신 키나아제 도메인(TKD) 활성 변이",
+      "category": "변이",
+      "description": {
+        "text": "비소세포폐암에서 보고되는 ERBB2 활성 변이다. 변이 선택적 TKI가 승인되었으나 근거는 주로 단일군 임상이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S58",
+          "S59",
+          "S56",
+          "S26",
+          "S31",
+          "S36",
+          "S47",
+          "S48"
+        ]
+      },
+      "source_ids": [
+        "S58",
+        "S59",
+        "S56",
+        "S26",
+        "S31",
+        "S36",
+        "S47",
+        "S48"
+      ],
+      "modalities": [
+        "저분자 TKI",
+        "항체약물접합체"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "세포외 도메인 변이",
+      "category": "변이",
+      "description": {
+        "text": "경로 DB 수준에서만 확인된 변이이며 이 변이를 선택한 등록 임상은 검색하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S62"
+        ]
+      },
+      "source_ids": [
+        "S62"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4159 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "MAPT",
+    "hgnc_id": "HGNC:6893",
+    "approved_name": "microtubule associated protein tau",
+    "aliases": [
+      "tau",
+      "TAU",
+      "MAPTL",
+      "MTBT1",
+      "MTBT2",
+      "FTDP-17",
+      "MSTD",
+      "PPND",
+      "DDPAC",
+      "FTD1",
+      "PPP1R103",
+      "PHF-tau"
+    ],
+    "isoform_focus": "해당 없음. 전체 tau를 다룬다. 3R과 4R 아형 구분보다 약물이 인식하는 병적 형태(세포외 seed, MTBR 단편, 아세틸화 K280)와 MAPT 변이 보유 여부가 약물과 적응증을 가르므로 variants에서 구분한다.",
+    "isoforms": [
+      {
+        "name": "CNS tau 아형군 (3R과 4R tau, UniProt Tau-A에서 Tau-G)",
+        "transcript": "P10636",
+        "expression": "UniProt는 PNS-tau를 제외한 아형이 중추신경계에서 발현된다고 기재한다. 4R tau는 성체 특이적이고 3R tau는 태아와 성체 뇌에 모두 있다.",
+        "basis": {
+          "text": "UniProt P10636은 아형 9종(PNS-tau, Fetal-tau, Tau-A에서 Tau-G)을 기재하고, 신경세포에서 발현하며 PNS-tau는 말초신경계에서 발현한다고 서술한다. 4반복(type II) tau는 성체에서만, 3반복(type I) tau는 태아와 성체 뇌에서 발견된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      },
+      {
+        "name": "PNS-tau (UniProt 정본 아형, 758개 아미노산)",
+        "transcript": "P10636",
+        "expression": "말초신경계. 중추신경계 표적 약물의 말초 영향을 가늠할 때 관련된다. 약물별 영향은 미확인.",
+        "basis": {
+          "text": "UniProt P10636의 정본 서열은 758개 아미노산이며 PNS-tau는 말초신경계에서 발현된다고 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000186868",
+    "uniprot": [
+      "P10636"
+    ],
+    "locus": "17번 염색체 45,894,278-46,028,334 (GRCh38, 양의 가닥)",
+    "protein_family": "미세소관 결합 단백질(MAP) 중 tau/MAP2/MAP4 계열. 신경세포 축삭에서 미세소관 조립과 안정화에 관여하며 C 말단부에 반복부 4개(미세소관 결합 영역, MTBR)가 있다. 계열 소속은 UniProt 반복부 주석(Tau/MAP repeat)에 근거한다."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": "해당 없음. tau 표적 승인 약물이 없어 라벨을 조회하지 않았다.",
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, UniProt P10636 사람 경로 매핑 3건, 조회일 2026-12-24",
+      "signor": "getData(P10636, 사람) 조회일 2026-12-24. MAPT를 표적으로 하는 관계 136건",
+      "wikipathways": "조회 못함. 이 환경에서 조회한 API가 유전자 번호로 걸러지지 않는 목록(무관한 경로)을 반환해 사용하지 않았다."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "other",
+      "value": "P10636",
+      "title": "UniProt P10636 (TAU_HUMAN). 기능, 조직 특이성, 아형 9종, 반복부 4개 항목",
+      "url": "https://rest.uniprot.org/uniprotkb/P10636.json",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S2",
+      "type": "company_release",
+      "value": "Ionis 보도자료 2026-07-14",
+      "title": "Ionis Partner Biogen Presents Phase 2 CELIA Data at AAIC (Business Wire, 2026-07-14). Bigdata.com 사본으로 열람",
+      "url": "https://www.businesswire.com/news/home/20260714961307/en/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "43008775",
+      "title": "Barton 2027. Safety, tolerability, and efficacy of bepranemab in prodromal-to-mild Alzheimer's disease: randomised phase 2 trial (Lancet Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008775/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S4",
+      "type": "other",
+      "value": "Voyager Therapeutics Form 8-K (2026-12-10)",
+      "title": "VY7523 MAD 시험 톱라인과 개발 중단 결정. SEC 공시의 Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/31F3B53BC40AFFE41DC9FDD09229CB03",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S5",
+      "type": "company_release",
+      "value": "Eisai 보도자료 2025-12-02, CTAD 2025 etalanetug eMTBR-tau243 데이터",
+      "title": "Eisai announces presentation of new data on etalanetug (E2814) at CTAD 2025. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/D12A3EE837E2F32EAC2A7E3CF12D41B3",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "31810826",
+      "title": "Moore 2020. Age at symptom onset and death and disease duration in genetic frontotemporal dementia (Lancet Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31810826/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S7",
+      "type": "nct",
+      "value": "NCT07868328",
+      "title": "NIO752 원발성 tau병증 2상 (Novartis, MAPT-FTLD 코호트 포함)",
+      "url": "https://clinicaltrials.gov/study/NCT07868328",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "22286308",
+      "title": "Lei 2012. Tau deficiency induces parkinsonism with dementia by impairing APP-mediated iron export (Nat Med)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22286308/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S9",
+      "type": "company_release",
+      "value": "Prothena 2026년 3분기 결과 보도자료 (2026-11-05)",
+      "title": "moponetug TargetTau-1 데이터 2027년 상반기 예상, NCT07780383. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/78FCC1BE7FFC66D2258F34B57BA636B8",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S10",
+      "type": "nct",
+      "value": "NCT06268886",
+      "title": "TargetTau-1. BMS-986446(moponetug) 조기 알츠하이머병 2상",
+      "url": "https://clinicaltrials.gov/study/NCT06268886",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S11",
+      "type": "other",
+      "value": "Denali Therapeutics Form 8-K (2026-11-03)",
+      "title": "DNL628(OTV:MAPT) 1b상, 초기 임상 바이오마커 데이터 2027년 상반기 예상. SEC 공시의 Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/4D2469CC1CD518D17504FD258230E546",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S12",
+      "type": "other",
+      "value": "UCB 2026년 상반기 보고서 (2026-07-30)",
+      "title": "bepranemab TOGETHER 1차 평가변수 미충족, 저 tau 하위군 신호, 2026-02 FDA Fast Track, 2027년 상반기 2상 계획. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/E558DE2F74A95F5C3C208461144EEE79",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S13",
+      "type": "other",
+      "value": "Biogen 2026년 3분기 실적 발표 보고서(2026-10-28)",
+      "title": "Biogen Q3 2026 Earnings Call Report. CELIA가 1차 평가변수를 충족하지 못했고 3상 진행 계획이라는 회사 서술. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/71B94D5981C5E1C9B23968BE1FB44C5D",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S14",
+      "type": "other",
+      "value": "Ionis Pharmaceuticals 2025 사업연도 Form 10-K (2026-02-26)",
+      "title": "Ionis FY2025 10-K. Biogen 협력과 IONIS-MAPTRx 조건. SEC 공시의 Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/5629DA255745B6AF0FB5A184A1428FE4",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "38012285",
+      "title": "Shulman 2023. TANGO: placebo-controlled randomized phase 2 study of gosuranemab in early Alzheimer's disease (Nat Aging)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38012285/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "35696185",
+      "title": "Teng 2022. Safety and efficacy of semorinemab in individuals with prodromal to mild Alzheimer disease (JAMA Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35696185/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "38386949",
+      "title": "Fleisher 2024. Zagotenemab in early symptomatic Alzheimer disease: PERISCOPE-ALZ phase 2 (Neurology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38386949/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S18",
+      "type": "company_release",
+      "value": "Arrowhead 보도자료 2026-10-14 (Business Wire)",
+      "title": "Arrowhead Announces ARO-MAPT Interim Phase 1/2a Clinical Data. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/AFC93C12FFE7D392C12A0698CEDE34C7",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S19",
+      "type": "other",
+      "value": "AC Immune Form 6-K (2026-08-05)",
+      "title": "ACI-35 1b/2a 결과 요약(안전, 항체 반응). SEC 공시의 Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/41246382A724BB71963AA3466ABDA31F",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "27863809",
+      "title": "Gauthier 2016. Efficacy and safety of tau-aggregation inhibitor therapy in mild or moderate Alzheimer's disease: phase 3 trial (Lancet)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27863809/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "30907729",
+      "title": "Silva 2019. Targeted degradation of aberrant tau in frontotemporal dementia patient-derived neuronal cell models (eLife)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30907729/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT05399888",
+      "title": "CELIA. diranersen(BIIB080) 조기 알츠하이머병 2상 (Biogen)",
+      "url": "https://clinicaltrials.gov/study/NCT05399888",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT05269394",
+      "title": "DIAN-TU Tau NexGen. E2814와 lecanemab, 우성 유전 알츠하이머병 2/3상",
+      "url": "https://clinicaltrials.gov/study/NCT05269394",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT06544616",
+      "title": "Retain. JNJ-64042056(ACI-35.030) 전임상 알츠하이머병 2상",
+      "url": "https://clinicaltrials.gov/study/NCT06544616",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT04867616",
+      "title": "TOGETHER. bepranemab(UCB0107) 전구기에서 경증 알츠하이머병 2상 (완료)",
+      "url": "https://clinicaltrials.gov/study/NCT04867616",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S26",
+      "type": "company_release",
+      "value": "Eisai 보도자료 2026-07-13, AAIC 2026 etalanetug 데이터",
+      "title": "Eisai Presents Latest Findings Showed Etalanetug Reduced MTBR-tau243 at AAIC 2026. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/FE906BBBFDBEB8642E219BA93801108C",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "type": "other",
+      "value": "Prothena Form 8-K (2026-10-29)",
+      "title": "Prothena 8-K. moponetug과 PRX019, BMS 협력(2018). BMS 지급 1억 3,500만 달러, 최대 5억 6,250만 달러 마일스톤. SEC 공시의 Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/F56174F96FA7042A66ECA5CDC469EE7B",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S28",
+      "type": "press",
+      "value": "J&J Autonomy 시험 중단 성명 (2025-11-21 발표) 보도 (Benzinga, Alliance News, Pharmaphorum)",
+      "title": "J&J가 posdinemab Phase 2b AuTonomy 시험을 통계적 유의성 미달로 중단한다고 밝힌 성명에 대한 보도. J&J 사이트 원문은 이 환경에서 열람하지 못함. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/77C1295E1411233ED44094330DB65549",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT06297590",
+      "title": "LY3954068 조기 증상성 알츠하이머병 1상 (Lilly, 척수강 투여)",
+      "url": "https://clinicaltrials.gov/study/NCT06297590",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S30",
+      "type": "company_release",
+      "value": "ADEL Inc. 보도자료 2025-12-15 (PR Newswire)",
+      "title": "ADEL Signs $1.04 Billion Global License Agreement with Sanofi for ADEL-Y01. Bigdata.com 사본",
+      "url": "https://www.prnewswire.com/news-releases/adel-signs-1-04-billion-global-license-agreement-with-sanofi-for-adel-y01--a-novel-investigational-alzheimers-disease-therapy-302642662.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT07221344",
+      "title": "ARO-MAPT-SC 1/2a상 (Arrowhead)",
+      "url": "https://clinicaltrials.gov/study/NCT07221344",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S32",
+      "type": "open_targets",
+      "value": "ENSG00000186868",
+      "title": "Open Targets Platform MAPT 타깃 레코드. 데이터 릴리스 26.12",
+      "url": "https://platform.opentargets.org/target/ENSG00000186868",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "8202139",
+      "title": "Harada 1994. Altered microtubule organization in small-calibre axons of mice lacking tau protein (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8202139/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S34",
+      "type": "signor",
+      "value": "P10636",
+      "title": "SIGNOR getData(P10636, 사람) 조회 2026-12-24. MAPT 표적 관계 136건",
+      "url": "https://signor.uniroma2.it/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "20869593",
+      "title": "Min 2010. Acetylation of tau inhibits its degradation and contributes to tauopathy (Neuron)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20869593/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "21427723",
+      "title": "Cohen 2011. The acetylation of tau inhibits its function and promotes pathological tau aggregation (Nat Commun)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21427723/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "19503072",
+      "title": "Clavaguera 2009. Transmission and spreading of tauopathy in transgenic mouse brain (Nat Cell Biol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19503072/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "1759558",
+      "title": "Braak 1991. Neuropathological stageing of Alzheimer-related changes (Acta Neuropathol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1759558/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "28077397",
+      "title": "Pontecorvo 2017. Relationships between flortaucipir PET tau binding and amyloid burden, clinical diagnosis, age and cognition (Brain)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28077397/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "9641683",
+      "title": "Hutton 1998. Association of missense and 5'-splice-site mutations in tau with the inherited dementia FTDP-17 (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9641683/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "9629852",
+      "title": "Poorkaj 1998. Tau is a candidate gene for chromosome 17 frontotemporal dementia (Ann Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9629852/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S42",
+      "type": "pmid",
+      "value": "9636220",
+      "title": "Spillantini 1998. Mutation in the tau gene in familial multiple system tauopathy with presenile dementia (PNAS)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9636220/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "21685912",
+      "title": "Hoglinger 2011. Identification of common variants influencing risk of the tauopathy progressive supranuclear palsy (Nat Genet)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21685912/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT06602258",
+      "title": "E2814와 lecanemab 병용, 조기 알츠하이머병 2상 (Eisai, Study 202)",
+      "url": "https://clinicaltrials.gov/study/NCT06602258",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT03068468",
+      "title": "PASSPORT. gosuranemab 진행성 핵상마비 2상 (종료)",
+      "url": "https://clinicaltrials.gov/study/NCT03068468",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT02985879",
+      "title": "tilavonemab(ABBV-8E12) 진행성 핵상마비 2상 (종료)",
+      "url": "https://clinicaltrials.gov/study/NCT02985879",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S47",
+      "type": "pmid",
+      "value": "33609476",
+      "title": "Hoglinger 2021. Safety and efficacy of tilavonemab in progressive supranuclear palsy: phase 2 trial (Lancet Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33609476/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S48",
+      "type": "pmid",
+      "value": "37095250",
+      "title": "Mummery 2023. Tau-targeting antisense oligonucleotide MAPTRx in mild Alzheimer's disease: a phase 1b, randomized, placebo-controlled trial (Nat Med)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37095250/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S49",
+      "type": "pmid",
+      "value": "36730056",
+      "title": "Florian 2023. Tilavonemab in early Alzheimer's disease: results from a phase 2, randomized, double-blind study (Brain)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36730056/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S50",
+      "type": "pmid",
+      "value": "27955995",
+      "title": "Novak 2017. Safety and immunogenicity of the tau vaccine AADvac1 in patients with Alzheimer's disease: phase 1 trial (Lancet Neurol)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27955995/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "type": "reactome",
+      "value": "UniProt P10636 사람 경로 매핑 3건 (ContentService 데이터베이스 버전 99)",
+      "title": "Reactome ContentService. MAPT가 매핑된 경로: Caspase-mediated cleavage of cytoskeletal proteins, Activation of AMPK downstream of NMDARs, PKR-mediated signaling",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P10636/pathways?species=9606",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S52",
+      "type": "pmid",
+      "value": "17478722",
+      "title": "Roberson 2007. Reducing endogenous tau ameliorates amyloid beta-induced deficits in an Alzheimer's disease mouse model (Science)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17478722/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S53",
+      "type": "pmid",
+      "value": "23904623",
+      "title": "DeVos 2013. Antisense reduction of tau in adult mice protects against seizures (J Neurosci)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23904623/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S54",
+      "type": "pmid",
+      "value": "28123067",
+      "title": "DeVos 2017. Tau reduction prevents neuronal loss and reverses pathological tau deposition and seeding in mice with tauopathy (Sci Transl Med)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28123067/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S55",
+      "type": "pmid",
+      "value": "36917188",
+      "title": "Song 2023. Monoclonal antibody Y01 prevents tauopathy progression induced by lysine 280-acetylated tau in cell and mouse models (J Clin Invest)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36917188/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S56",
+      "type": "pmid",
+      "value": "41964075",
+      "title": "Andreozzi 2026. Etalanetug (E2814) in dominantly inherited Alzheimer's disease: open-label phase 1b/2 study (Alzheimers Res Ther)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41964075/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S57",
+      "type": "press",
+      "value": "Biogen CTAD 2026 CELIA 2년 데이터 보도 (The Fly, MT Newswires, Benzinga)",
+      "title": "Biogen 2026-11-17 CELIA 2년 데이터 발표에 대한 보도 3건(Benzinga는 회사 보도자료 전재). Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/88F4342CD462B3490498684DD12565AC",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S58",
+      "type": "press",
+      "value": "BioSpace 2026-07-15, AAIC 2026 anti-tau space",
+      "title": "BioSpace. bepranemab, posdinemab, LY3372689 실패와 Roche의 협력 포기, Denali, Arrowhead, Lilly 프로그램 서술. 2차 출처. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/99E54654B2B3C76C0E8733608AE174F5",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S59",
+      "type": "press",
+      "value": "International Business Times 2026-12-21, ARO-MAPT 보도",
+      "title": "ARO-MAPT 시험 설계와 이상반응(주사 부위 반응 등), CSF tau 저감은 임상 개선을 입증하지 않는다는 설명. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/F0E5B5BB9D33360D4EF0876BE20CBDB5",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT06247345",
+      "title": "ADEL-Y01 1a/1b상 첫 사람 투여 시험 (종료)",
+      "url": "https://clinicaltrials.gov/study/NCT06247345",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT02579252",
+      "title": "ADAMANT. AADvac1 경증 알츠하이머병 2상 (Axon, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT02579252",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT05063539",
+      "title": "LY3372689(ceperognastat) 조기 증상성 알츠하이머병 2상 (완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05063539",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S63",
+      "type": "pmid",
+      "value": "39748851",
+      "title": "Kielbasa 2024. Discovery and clinical translation of ceperognastat, an O-GlcNAcase inhibitor, for Alzheimer's disease (Alzheimers Dement N Y)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39748851/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT03186989",
+      "title": "IONIS-MAPTRx 경증 알츠하이머병 1b상 (Ionis)",
+      "url": "https://clinicaltrials.gov/study/NCT03186989",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S65",
+      "type": "other",
+      "value": "Denali 2026년 3분기 실적 발표 (2026-11-03)",
+      "title": "DNL628 정맥 투여 OTV 설계와 1b상 무작위 위약 대조. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/B61B4CB7810C97D93D46C4985B86103B",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S66",
+      "type": "company_release",
+      "value": "Voyager 2026년 3분기 결과 (2026-11-05)",
+      "title": "VY1706 tau 침묵 유전자치료제 환자 스크리닝 중, 투여 시작 예상. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/7615BE2A6271154A1FC53E4B0B34046E",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S67",
+      "type": "nct",
+      "value": "NCT04971733",
+      "title": "E2814 Study 103. 우성 유전 알츠하이머병 1b/2상 (Eisai)",
+      "url": "https://clinicaltrials.gov/study/NCT04971733",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S68",
+      "type": "other",
+      "value": "UCB 2026년 상반기 실적 발표 녹취 (2026-07-30)",
+      "title": "UCB 경영진이 bepranemab 2상 진행 결정과 Biogen 결과 해석을 언급. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/C48EB14F593B8F1F85428D1ED696E4BD",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S69",
+      "type": "press",
+      "value": "조선일보 2026-11-18 보도, 아델 ADEL-Y01 1a상 완료",
+      "title": "ADEL이 1a상을 마쳤고 이후 시험은 Sanofi가 진행한다는 보도. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/FE334CA506B815978D62322CC4269C5B",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S70",
+      "type": "press",
+      "value": "이데일리 2026-10-28 오스코텍 대표 인터뷰",
+      "title": "Sanofi 기술이전 규모 최대 1.53조 원, 1b상 완료라는 대표 발언. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/5ED337F276CA0DF63ACD727F4B97651F",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S71",
+      "type": "nct",
+      "value": "NCT04445831",
+      "title": "ACI-35.030 등 tau 백신 1b/2a상 (AC Immune, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT04445831",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S72",
+      "type": "other",
+      "value": "AC Immune Form 20-F, FY2025 (2026-03-13)",
+      "title": "AC Immune 20-F. 2014-12 Janssen 협약(최대 CHF 5억), ACI-35.030. SEC 공시의 Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/5229A5892C021D7254F13A756E448C37",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT06957418",
+      "title": "Alzheimer's Tau Platform 마스터 프로토콜 (연구자 주도, AADvac1 등)",
+      "url": "https://clinicaltrials.gov/study/NCT06957418",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S74",
+      "type": "nct",
+      "value": "NCT06391827",
+      "title": "DA-7503 경구 1상, 건강 성인과 노인 (동아에스티, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT06391827",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S75",
+      "type": "press",
+      "value": "DelveInsight 2024-10-14 Tau inhibitors 파이프라인 보도 (Benzinga)",
+      "title": "tau 억제제 개발사로 동아에스티(DA-7503) 등을 언급. 2차 출처. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/755FBE5426E7579FEA8331ED3B6B1ACA",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S76",
+      "type": "nct",
+      "value": "NCT03352557",
+      "title": "TANGO. gosuranemab(BIIB092) 조기 알츠하이머병 2상 (종료)",
+      "url": "https://clinicaltrials.gov/study/NCT03352557",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S77",
+      "type": "pmid",
+      "value": "34385707",
+      "title": "Dam 2021. Safety and efficacy of anti-tau monoclonal antibody gosuranemab in progressive supranuclear palsy: phase 2 trial (Nat Med)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34385707/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S78",
+      "type": "nct",
+      "value": "NCT02880956",
+      "title": "tilavonemab 조기 알츠하이머병 2상 (완료)",
+      "url": "https://clinicaltrials.gov/study/NCT02880956",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S79",
+      "type": "nct",
+      "value": "NCT03289143",
+      "title": "Tauriel. semorinemab 전구기에서 경증 알츠하이머병 2상 (종료)",
+      "url": "https://clinicaltrials.gov/study/NCT03289143",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S80",
+      "type": "pmid",
+      "value": "37643887",
+      "title": "Monteiro 2023. Randomized phase II study of semorinemab in mild-to-moderate Alzheimer disease: Lauriet (Neurology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37643887/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S81",
+      "type": "nct",
+      "value": "NCT03828747",
+      "title": "Lauriet. semorinemab 중등도 알츠하이머병 2상",
+      "url": "https://clinicaltrials.gov/study/NCT03828747",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S82",
+      "type": "nct",
+      "value": "NCT03518073",
+      "title": "PERISCOPE-ALZ. zagotenemab 조기 증상성 알츠하이머병 2상 (완료)",
+      "url": "https://clinicaltrials.gov/study/NCT03518073",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S83",
+      "type": "nct",
+      "value": "NCT04619420",
+      "title": "AuTonomy. posdinemab(JNJ-63733657) 조기 알츠하이머병 2상 (종료)",
+      "url": "https://clinicaltrials.gov/study/NCT04619420",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S84",
+      "type": "nct",
+      "value": "NCT01689246",
+      "title": "TRx0237(LMTM) 경증에서 중등도 알츠하이머병 3상 (완료)",
+      "url": "https://clinicaltrials.gov/study/NCT01689246",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S85",
+      "type": "company_release",
+      "value": "Voyager 보도자료 2026-12-10 (GlobeNewswire)",
+      "title": "Voyager Reports Topline Data from VY7523 Multiple Ascending Dose Trial. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/B7FEF615AC4C4A8E558FA3CAAE1E24E0",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S86",
+      "type": "nct",
+      "value": "NCT06874621",
+      "title": "VY7523-102. 반복 상승 용량, 조기 알츠하이머병 1/2상 (Voyager)",
+      "url": "https://clinicaltrials.gov/study/NCT06874621",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S87",
+      "type": "press",
+      "value": "Europe Says, 아델의 추가 알츠하이머 항체 라이선스 추진 보도 (2026-11-18)",
+      "title": "ADEL-Y01 수익을 아델 53퍼센트, 오스코텍 47퍼센트로 나눈다고 보도. 2차 출처, 공시 원문은 확인하지 못함. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/EA34C8BBB0F576F2F0C1EAF7E3E15429",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S88",
+      "type": "press",
+      "value": "Korea Herald 2025-12-16, Adel clinches $1b Alzheimer's therapy license deal with Sanofi",
+      "title": "Oscotec이 코스닥 상장사이며 ADEL이 공동개발해 왔다는 보도. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/3AD69C68ECBBF4BC6CF5C21142B964E3",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S89",
+      "type": "company_release",
+      "value": "Oscotec와 ADEL 보도자료 2024-02-23 (PR Newswire)",
+      "title": "Oscotec/ADEL Initiates First-in-Human Dosing in Ph1 of Anti-MTBR Tau Antibody ADEL-Y01. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/2285CEB21F13144274143359A0BD4D82",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S90",
+      "type": "company_release",
+      "value": "Oscotec와 ADEL 보도자료 2023-09-14 (PR Newswire)",
+      "title": "Oscotec/ADEL Announce FDA Clearance of IND Application of ADEL-Y01. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/1EE37E5B66A1F536BA1749F75722B5F1",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S91",
+      "type": "other",
+      "value": "Biogen 2025 사업연도 Form 10-K (2026-02-06)",
+      "title": "Biogen FY2025 10-K. 2019-12 Ionis 옵션 행사와 BIIB080 지급 조건. SEC 공시의 Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/5CE2171BC1312CAC03F166B678D93864",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S92",
+      "type": "press",
+      "value": "The Fly 2019-12-19 Ionis 보도",
+      "title": "Ionis, Biogen의 IONIS-MAPTRx 라이선스 보도(라이선스 비용 4,500만 달러). 회사 보도자료 인용. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/85CC0041E9A37AAF028338BFFF0C080D",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S93",
+      "type": "other",
+      "value": "AC Immune 2024년 4분기 실적 보고서 (2025-03-21)",
+      "title": "Janssen 협약 수령액: 선급 CHF 25.9M, 2016년 4.9M, 2024-02 14.8M, 2024-10 24.6M. Bigdata.com 사본",
+      "url": "https://app.bigdata.com/documents/AFB1091B504D7A8E708643A5D9CCA73E",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. MAPT 변이 FTD에서 인과가 확립되어 있고 ASO와 siRNA가 사람에서 CSF tau를 크게 낮추지만, 알츠하이머병에서는 임상 이득이 1차 평가변수 미충족과 용량반응 역전으로 입증되지 않았고 세포외 항체 2상이 반복해서 음성이다. 2027년 상반기 MTBR 항체 결과, diranersen 3상, FTD 코호트가 판가름한다.",
+      "kind": "analysis",
+      "certainty": "unverified"
+    },
+    "key_risks": [
+      {
+        "text": "AD 임상 이득 미입증. 무작위 시험에서 1차 평가변수를 충족한 tau 표적 약물이 없다. diranersen은 용량반응이 역전되었고 일상 기능 평가에서 분리가 없었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "text": "바이오마커와 임상의 분리. CSF tau 50에서 90퍼센트 저감이 임상 이득으로 이어진다는 증거가 부족하다(VY7523, etalanetug).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "text": "FTD는 희귀하고 임상 지표와 시험 설계가 확립되지 않았으며 변이별 표현형이 다르다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "text": "만성 tau 저감의 장기 안전성은 미확인이다. 척수강 투여 부담이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S8"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "BMS moponetug TargetTau-1 2상 결과",
+        "expected_date": "2027년 상반기",
+        "basis": "Prothena 3분기 공시와 CT.gov",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "event": "Denali DNL628 1b상 초기 바이오마커 데이터",
+        "expected_date": "2027년 상반기",
+        "basis": "Denali 8-K (2026-11-03)",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "event": "UCB bepranemab 신호 확인 2상 시작",
+        "expected_date": "2027년 상반기",
+        "basis": "UCB 2026년 상반기 보고서",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "event": "Voyager VY1706 초기 급성 안전성 데이터",
+        "expected_date": "2027년 1분기",
+        "basis": "Voyager 8-K (2026-12-10)",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "event": "Biogen diranersen 확증 3상 시작 (Ionis 마일스톤 $25M 유발)",
+        "expected_date": "미확인",
+        "basis": "Biogen 2026년 3분기 실적 발표와 Ionis 10-K. 시작일 공시 없음",
+        "certainty": "unverified",
+        "source_ids": [
+          "S13",
+          "S14"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "무작위 시험에서 1차 평가변수를 충족한 tau 표적 약물이 없다. diranersen CELIA는 용량반응 1차 평가변수를 충족하지 못했고 항체 2상 6건 이상이 음성이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S3",
+              "S15",
+              "S16",
+              "S17"
+            ]
+          },
+          {
+            "text": "기준표는 대조군과 비교한 자료가 없는 경우를 하로 정의한다. tau 약물은 대조 시험 자료가 있으나 모두 1차 평가변수 미충족이어서 하에 가장 가깝다.",
+            "kind": "analysis",
+            "certainty": "estimate"
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "diranersen은 2차 평가변수와 tau PET에서 위약 대비 방향이 일관된다. 중 가능성이 있어 상위 모델 검토가 필요하다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 인간 유전학 기둥이 FTD에서 상이지만 대표 범위는 AD(하)이고 올림 규칙은 적용하지 않았다. 가장 앞선 임상 범위는 알츠하이머병 항체와 ASO이며 모두 하이다. 승인된 범위는 없다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "세포외 tau 항체",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "AD 2상 6건 이상이 1차 평가변수를 충족하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S15",
+                  "S16",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "대표 범위."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "mRNA 저감 ASO와 siRNA",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "CELIA 1차 평가변수 미충족. 건강 지원자와 CSF 바이오마커 자료는 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ],
+            "note": "경계 사례. 중 가능성이 있다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "능동 면역(백신)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "ACI-35.030은 1b/2a상에서 안전성과 항체 반응만 확인되었고 임상 효능 대조 자료는 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S19"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "분해제와 소분자(응집 억제, OGA 억제)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "LMTM 3상은 효과가 없었고 분해제는 전임상이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S20",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "MAPT 변이 FTD",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "FTD 환자 대조 자료는 아직 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "자료 없음 범위는 대표로 두지 않는다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "하",
+            "scope": "세포외 tau 항체"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "세포외 tau 항체"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 약물이 없다. 2상 이상 프로그램이 5개 이상(diranersen, etalanetug, moponetug, JNJ-64042056, NIO752)이고 bepranemab도 2상이다. 기준표의 중(2상 3개 이상)에 해당한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S23",
+              "S10",
+              "S24",
+              "S7",
+              "S25"
+            ]
+          },
+          {
+            "text": "대형 제약사가 다수 참여한다(Biogen, Novartis, Eisai, BMS, J&J, Lilly, Sanofi, UCB).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S7",
+              "S26",
+              "S27",
+              "S28",
+              "S29",
+              "S30",
+              "S12"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "3상 진행 중인 프로그램은 확인되지 않았다(Tau NexGen 2/3상은 연구자 주도). 등급은 경계의 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 대표 범위는 신규 진입자에게 더 불리한 세포외 tau 항체이다. 승인된 범위는 없다. 집계 기준은 competition.pipeline의 as_of와 note 참조.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "세포외 tau 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "2상 이상 프로그램이 etalanetug, moponetug, bepranemab 3개이다(중단된 posdinemab 제외).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S23",
+                  "S10",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "대표 범위."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "mRNA 저감 ASO와 siRNA",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "2상은 diranersen과 NIO752 2개이고 나머지는 1상이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S7",
+                  "S31"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "능동 면역(백신)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "2상 프로그램은 JNJ-64042056 1개이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S24"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "분해제",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "임상에 진입한 프로그램을 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ],
+            "note": "자료 없음 범위는 대표로 두지 않는다."
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "tau는 신경세포에서 발현하며 생명 유지에 필요한 조직(신경계)에 발현한다. 사람에서 tau 저감 약물의 중대 on-target 독성은 보고되지 않았으나 기간이 최대 약 2년이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "text": "diranersen의 흔한 이상반응은 투여 시술 관련(시술 통증, 요추천자 후 증후군)과 착란 상태이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "tau 결손 마우스에서 파킨슨양 표현형이 보고되어 만성 저감 안전성이 미확인이다. 기준표의 하(개발 중단을 부른 on-target 독성)에는 해당하지 않는다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 대표 범위는 가장 낮은 ASO와 siRNA(중). 항체는 이상반응이 위약과 유사해 상 가능성이 있으나 3상 자료가 없다. 승인 범위는 없다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "mRNA 저감 ASO와 siRNA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "착란 상태와 척수강 시술 부담이 보고되었고 장기 저감의 영향은 미확인이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ],
+            "note": "대표 범위."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "세포외 tau 항체",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "bepranemab 이상반응이 위약과 비슷했고 신경염증 MRI 신호가 없었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "3상 자료가 없어 기준표 상에는 못 미칠 수 있다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "능동 면역(백신)",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "ACI-35.030은 소규모 1b/2a상 자료만 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S19"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "자료 없음 범위는 대표로 두지 않는다."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "선도 자산 모두 임상 이득이 미입증이어서 미충족이 명확하다. 효능 입증 자체가 공백이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S2"
+            ]
+          },
+          {
+            "text": "주요 경쟁자가 이미 ASO, siRNA, MTBR 항체, 백신 축을 선점해 임상에 있어 기준표의 중에 해당한다. FTD와 전임상 AD는 비어 있으나 경쟁자가 진입 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S7",
+              "S31",
+              "S24"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "MTBR 항체가 양성이면 후발 주자의 여지는 급격히 준다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 세 범위가 중으로 같아 ASO와 siRNA를 대표로 두었다. 승인 범위는 없다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "mRNA 저감 ASO와 siRNA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "diranersen 효능은 미입증이고 투여 경로 개선과 FTD 적응증으로 차별화 가능하다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2",
+                  "S18",
+                  "S11"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ],
+            "note": "대표 범위."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "세포외 tau 항체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "MTBR 항체 외 에피토프는 반복 실패했다. 에피토프와 투여 방식으로 차별화 여지가 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "능동 면역(백신)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "전임상 AD 예방 시험이 진행 중이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S24"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "분해제",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "임상 진입 프로그램이 없어 비어 있는 모달리티이다. 전임상 단계 자료만 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ],
+            "note": "임상 진입이 없어 대표로 두지 않았다."
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "MAPT는 신경세포의 미세소관 결합 단백질 tau를 암호화한다. UniProt 정본(P10636, 758개 아미노산)에는 4개의 반복부(561에서 685번 잔기 범위)가 있고, 사람 아형은 9종이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S32"
+        ]
+      },
+      {
+        "text": "Open Targets는 tau의 세포 내 위치로 세포질, 세포골격, 축삭, 수상돌기를 기재하고 분비형도 포함한다. 병적 tau가 세포 밖으로 나가 이웃 세포로 전파된다는 가설이 세포외 항체 전략의 근거이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "text": "Open Targets 가능성 지표는 항체 모달리티가 임상 후기(Advanced Clinical)이고 소분자는 고품질 리간드가 있으나 임상 단계는 아니라고 표시한다. 승인 약물은 없다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "tau는 미세소관 조립과 안정화를 촉진하며 신경세포 극성 형성과 유지에 관여할 수 있다. C 말단은 축삭 미세소관에, N 말단은 신경세포막 성분에 결합해 두 구조를 잇는 연결 단백질로 작동하는 것으로 기재된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "tau 결손 마우스는 작은 지름 축삭의 미세소관 배열 변화를 보인다(Harada 1994). Open Targets는 마우스 표현형 61건을 집계하며 처음 조회한 10건에는 떨림, 운동신경세포 변성, 신경근 접합부 형태 이상, 체중 감소가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33",
+          "S32"
+        ],
+        "note": "Open Targets 마우스 표현형은 61건 중 10건만 조회했다. 어떤 대립유전자 조건의 표현형인지는 확인하지 않았다."
+      },
+      {
+        "text": "tau 결손 마우스에서 파킨슨양 증상과 치매양 표현형이 철 배출 장애를 통해 나타난다는 보고가 있다(Lei 2012). 다른 연구에서의 재현 여부는 이번 조회에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8"
+        ],
+        "note": "보고된 표현형은 제목과 초록 수준에서만 확인했다. 만성적 tau 저감 약물의 안전성 해석에서 쟁점이 된다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "병적 tau는 과인산화와 아세틸화 같은 번역 후 변형을 거쳐 미세소관에서 떨어지고 응집하여 신경섬유 변화로 쌓인다. 키나제가 MAPT를 인산화하는 관계는 SIGNOR에 다수 있고, 아세틸화가 tau 분해를 막고 응집을 촉진한다는 세포 수준 근거가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34",
+          "S35",
+          "S36"
+        ]
+      },
+      {
+        "text": "병적 tau는 신경세포 사이로 전파된다. 마우스에서 병적 tau 접종이 야생형 tau의 응집과 뇌 내 확산을 유도했다(Clavaguera 2009). tau 병리의 Braak 단계 진행은 임상 중증도와 연관되고, tau PET 결합은 인지와 연관되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S37",
+          "S38",
+          "S15",
+          "S39"
+        ],
+        "note": "전파 가설은 마우스 근거이다. 사람에서 세포외 tau 차단이 임상 이득을 주는지는 아래 임상 PoC에서 대부분 음성이다."
+      },
+      {
+        "text": "MAPT 병원성 변이는 FTD-tau를 직접 일으킨다. 미스센스 변이와 5' 스플라이스 부위 변이가 여러 가족에서 확인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S40",
+          "S41",
+          "S42"
+        ],
+        "note": "변이별 기전(미세소관 결합 감소, 4R/3R 스플라이싱 불균형 등)은 개별 확인하지 않았다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "MAPT 변이 전두측두엽 치매 (FTD-tau, FTDP-17)",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "MAPT 생식세포 변이가 FTD의 원인이라는 증거는 독립된 연구진의 가족 연구(Hutton, Poorkaj, Spillantini 1998)와 3,403명 국제 코호트(MAPT 변이 254 가족, 67종)로 반복 확인되었다. Open Targets에서도 frontotemporal dementia가 MAPT의 최고 점수 질환이다(0.79).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S41",
+            "S42",
+            "S6",
+            "S32"
+          ],
+          "note": "Open Targets 점수는 근거 축적 정도이며 임상 성공확률이 아니다."
+        }
+      },
+      {
+        "name": "진행성 핵상마비(PSP)와 피질기저변성의 MAPT 유전적 연관",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "MAPT 영역의 흔한 변이가 PSP 위험과 게놈 수준 유의 연관을 보였다(Höglinger 2011). Open Targets는 PSP 관련 질환 여러 개를 MAPT와 연결한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S32"
+          ],
+          "note": "흔한 변이의 효과 방향과 원인 유전자(MAPT 여부)는 이번에 개별 확인하지 않았다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "조기 알츠하이머병(MCI 또는 경증), tau 저감 또는 세포외 tau 차단",
+        "stage": "임상",
+        "variant_ids": [
+          "V1",
+          "V3"
+        ],
+        "basis": {
+          "text": "tau 표적 약물은 승인된 것이 없다. 가장 앞선 것은 diranersen(2상 CELIA 1차 평가변수 미충족, 3상 진행 계획), etalanetug(2/3상과 2상 병용), moponetug(2상, 2027년 상반기 결과)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S13",
+            "S23",
+            "S44",
+            "S10",
+            "S9"
+          ]
+        }
+      },
+      {
+        "name": "MAPT 변이 FTD (MAPT-FTLD)",
+        "stage": "임상",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "MAPT-FTLD 코호트를 포함한 임상이 시작되었다. NIO752(Novartis, 2상, 시작 2026-12-02)와 ARO-MAPT-SC 1/2a상(MAPT-FTD 포함 원발성 tau병증 코호트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S31"
+          ]
+        }
+      },
+      {
+        "name": "진행성 핵상마비(PSP)와 원발성 tau병증",
+        "stage": "임상",
+        "variant_ids": [
+          "V1",
+          "V3"
+        ],
+        "basis": {
+          "text": "세포외 N 말단 항체 gosuranemab과 tilavonemab의 PSP 2상은 중단되었다. NIO752가 PSP 비Richardson형을 포함한 2상을 시작했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S46",
+            "S47",
+            "S7"
+          ]
+        }
+      },
+      {
+        "name": "전임상 알츠하이머병(무증상, 병리 양성)",
+        "stage": "임상",
+        "variant_ids": [
+          "V3"
+        ],
+        "basis": {
+          "text": "ACI-35.030(JNJ-64042056) 능동 면역을 tau PET로 평가하는 전임상 알츠하이머병 2상이 진행 중이다(1차 평가 완료 예정 2026-12-22).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "mRNA 저감. ASO와 siRNA가 MAPT mRNA를 분해해 세포 안과 밖의 tau 산물 전체를 줄인다. 병적 형태와 정상 tau를 가리지 않는다. diranersen은 CSF 총 tau를 50에서 65퍼센트 낮추었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S48"
+        ]
+      },
+      {
+        "text": "세포외 seed 차단. 항체가 세포 밖의 병적 tau에 결합해 전파를 막는다는 가설이다. 에피토프(N 말단, 중간부, MTBR, C 말단, 아세틸화 K280)가 약물을 가른다. 지금까지 N 말단과 중간부 항체는 AD에서 임상 이득을 보이지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S16",
+          "S15",
+          "S49",
+          "S17"
+        ]
+      },
+      {
+        "text": "능동 면역. 병적 인산화 tau를 겨냥한 백신(ACI-35.030, AADvac1)이 항체를 유도한다. ACI-35.030은 1b/2a상에서 안전성과 항체 반응을 보였고 전임상 AD 2상으로 진행했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S24",
+          "S50"
+        ]
+      },
+      {
+        "text": "표적 분해와 응집 억제. 환자 유래 FTD 신경세포 모델에서 병적 tau를 선택 분해하는 분해제가 보고되었으나 전임상이다. 응집 억제제 LMTM은 3상에서 1차 평가변수를 충족하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21",
+          "S20"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(2026-12-24 조회)는 MAPT를 표적으로 하는 관계 136건을 보유하며 대부분 인산화이다. 점수 상위는 CDK5(0.775), GSK3B(0.751), MARK2(0.72), CAMK2A(0.613), MAPK1(0.583)이다. APOE가 MAPT에 결합해 활성을 높인다는 관계(0.555)도 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ],
+          "note": "괄호 수치는 SIGNOR 관계 점수이며 근거 수준 지표이지 효능 지표가 아니다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt P10636에 매핑하는 사람 경로는 3건이다. 세포골격 단백질의 caspase 매개 절단, NMDA 수용체 하류 AMPK 활성화, PKR 매개 신호이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S51"
+          ],
+          "note": "Reactome 경로 수가 적어 tau 생물학을 충분히 대표하지 못한다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets는 Mapt 마우스 표현형 61건을 집계한다. 조회한 10건은 세포 증식 증가, 떨림, 치상회와 체성감각 피질 형태 이상, 운동신경세포 변성, 운동신경 지배 패턴 이상, 신경근 접합부 이상, 체중 감소, 눈 표현형(유리체혈관 잔존, 백내장)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ],
+          "note": "61건 중 10건만 조회했다. 표현형별 대립유전자 조건은 확인하지 않았다."
+        },
+        {
+          "text": "tau 억제 마우스에서 이득이 보고되었다. 내인성 tau를 줄이면 아밀로이드 베타 유발 결함이 완화되었고(Roberson 2007), 성체 마우스에서 ASO로 tau를 줄이면 발작이 억제되었으며(DeVos 2013), tau 감소가 tau병증 마우스의 신경세포 소실을 막고 이미 쌓인 병적 tau와 seeding을 되돌렸다(DeVos 2017).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S52",
+            "S53",
+            "S54"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "DepMap 세포주 의존성은 조회하지 못했다. tau는 신경세포 특이 유전자이므로 암 세포주 의존성은 이 타깃의 근거 축이 아니다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "ASO와 siRNA는 정상 tau와 병적 tau를 함께 줄인다. 효과는 병적 tau 감소와 신경세포 보호이고, 위험은 정상 tau 기능 상실의 장기 영향이다. CELIA에서는 용량을 올려도 CSF tau는 50에서 65퍼센트 범위로 비슷했고 임상 효과는 용량이 낮은 군에서 가장 컸다(용량반응 역전).",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "역전의 원인은 규명되지 않았다. 우연, 비선형 용량반응, 최적 저감 수준 문제가 모두 가능하다."
+        },
+        {
+          "text": "세포외 항체는 병적 tau 전파 차단으로 tau PET 진행을 늦출 것으로 기대되었다. CSF MTBR-tau243은 etalanetug과 VY7523 모두 크게 낮추었으나, VY7523은 tau PET 축적을 늦추지 못했다. 표적 결합 지표가 임상 또는 영상 이득으로 번역되지 않는 것이 이 모달리티의 핵심 문제이다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S4"
+          ]
+        },
+        {
+          "text": "능동 면역은 병적 인산화 tau 항체를 지속 유도한다. 전임상 AD 2상에서 tau PET 1차 평가로 검증 중이다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "tau 인산화 조절 키나제(GSK3B, CDK5, MARK, CAMK2A)가 MAPT를 인산화해 미세소관 결합을 줄인다. SIGNOR에서 MAPT를 표적으로 한 관계의 다수는 인산화이며 효과 방향은 대체로 활성 또는 결합 저하이다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        {
+          "text": "병적 변형 경로. 아세틸화(K280)는 tau 분해를 막고 응집을 촉진한다. 이 변형이 ADEL-Y01의 에피토프이다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S36",
+            "S55"
+          ]
+        },
+        {
+          "text": "응집과 전파. tau seed가 세포 사이를 이동하며 정상 tau의 응집을 유도한다. MTBR 항체와 MTBR-tau243 바이오마커가 이 단계를 겨냥한다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S5"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "CSF 총 tau(ASO, siRNA의 표적 결합 지표), CSF와 혈장 MTBR-tau243(MTBR 항체), p-tau217, tau PET(병리 부담 변화). etalanetug Study 103에서 CSF p-tau217과 MTBR-tau243이 감소했고 CELIA 영상 하위시험(n=131)에서 tau PET이 감소했다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S2"
+          ],
+          "note": "표적 결합 지표가 임상 이득으로 이어지는지는 별개이다. 아래 검증 절 참조."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "tau 저감 시 보상 기전(다른 MAP 단백질, MAP1B 등)의 역할은 이번 조회에서 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        {
+          "text": "CELIA의 용량반응 역전은 과도한 tau 저감이 오히려 이득을 줄일 가능성을 시사하나 이는 가설이며 근거가 부족하다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "Ionis 보도자료는 높은 용량이 더 큰 둔화와 연결되지 않았다고 기술했다. 원인은 규명되지 않았다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 키나제 신호(GSK3B, CDK5, MARK, CAMK2A, MAPK 계열)가 MAPT의 Ser와 Thr 잔기를 인산화해 미세소관 결합을 약화시킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        {
+          "text": "2단계. 해리된 tau가 아세틸화와 과인산화를 거쳐 올리고머와 섬유로 응집하고, 병적 seed는 세포 사이로 전파되어 야생형 tau를 응집시킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S36",
+            "S37"
+          ]
+        },
+        {
+          "text": "3단계. 신경섬유 변화의 확산(Braak 단계)이 임상 중증도 및 tau PET 신호와 연관되고, 신경세포 기능 장애와 소실로 이어진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38",
+            "S39"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR MAPT 표적 관계 136건 중 점수 상위 대표 항목과 APOE 결합 항목만 옮겼다. 점수 0.7 이상을 상, 0.4 이상을 중, 미만을 하로 임의 변환했다(스키마에 변환 규칙 없음). Reactome은 경로 멤버십이라 효과 방향을 미확인으로 두었다. WikiPathways는 사용하지 않았다.",
+        "edges": [
+          {
+            "source": "CDK5",
+            "target": "MAPT",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-249327",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.775,
+            "note": "Ser516 인산화. SIGNOR 효과 표기는 down-regulates activity(미세소관 결합 활성 저하 방향)이며 점수 0.775. 모델 효과 방향의 근거는 SIGNOR 주석이다."
+          },
+          {
+            "source": "GSK3B",
+            "target": "MAPT",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-249348",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.751,
+            "note": "Thr529 인산화. SIGNOR 효과 표기는 down-regulates activity(미세소관 결합 활성 저하 방향)이며 점수 0.751. 모델 효과 방향의 근거는 SIGNOR 주석이다."
+          },
+          {
+            "source": "MARK2",
+            "target": "MAPT",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "db_id": "SIGNOR-275436",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.72,
+            "note": "Ser355 인산화. SIGNOR 효과 표기는 down-regulates activity(미세소관 결합 활성 저하 방향)이며 점수 0.72. 모델 효과 방향의 근거는 SIGNOR 주석이다."
+          },
+          {
+            "source": "CAMK2A",
+            "target": "MAPT",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-249316",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.613,
+            "note": "Ser552 인산화. SIGNOR 효과 표기는 down-regulates activity(미세소관 결합 활성 저하 방향)이며 점수 0.613. 모델 효과 방향의 근거는 SIGNOR 주석이다."
+          },
+          {
+            "source": "MAPK1",
+            "target": "MAPT",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-249416",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.583,
+            "note": "Ser519 인산화. SIGNOR 효과 표기는 down-regulates activity(미세소관 결합 활성 저하 방향)이며 점수 0.583. 모델 효과 방향의 근거는 SIGNOR 주석이다."
+          },
+          {
+            "source": "FYN",
+            "target": "MAPT",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-123099",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.523,
+            "note": "Tyr18 인산화. SIGNOR 효과 표기는 down-regulates activity(미세소관 결합 활성 저하 방향)이며 점수 0.523. 모델 효과 방향의 근거는 SIGNOR 주석이다."
+          },
+          {
+            "source": "TTBK1",
+            "target": "MAPT",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-148970",
+            "context_dependent": false,
+            "interaction_type": "phosphorylation",
+            "score": 0.444,
+            "note": "Ser516 인산화. SIGNOR 효과 표기는 down-regulates activity(미세소관 결합 활성 저하 방향)이며 점수 0.444. 모델 효과 방향의 근거는 SIGNOR 주석이다."
+          },
+          {
+            "source": "APOE",
+            "target": "MAPT",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "db_id": "SIGNOR-262588",
+            "context_dependent": false,
+            "interaction_type": "binding",
+            "score": 0.555,
+            "note": "SIGNOR 효과 표기는 up-regulates activity. 점수 0.555."
+          },
+          {
+            "source": "MAPT",
+            "target": "Caspase-mediated cleavage of cytoskeletal proteins",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-264870",
+            "context_dependent": false,
+            "note": "Reactome 경로 멤버십. 효과 방향은 기재되지 않음."
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 tau의 미세소관 결합과 병적 tau의 해리, 응집, 전파를 나란히 비교하는 그림. 병적 상태에서 mRNA 저감, 세포외 항체, 능동 면역이 개입하는 지점을 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "FTD(인과). MAPT 생식세포 변이는 독립된 가족 연구와 국제 코호트(254 가족, 67종)에서 FTD의 원인으로 재현되었다. 상 기준을 충족한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S41",
+            "S42",
+            "S6"
+          ]
+        },
+        {
+          "text": "PSP와 피질기저변성. MAPT 영역의 흔한 변이가 PSP 위험과 게놈 수준으로 유의하게 연관된다(중).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43"
+          ]
+        },
+        {
+          "text": "알츠하이머병(적응증 지지). MAPT 변이는 AD의 원인이 아니다. Open Targets의 AD 연관 점수는 0.39이고 GWAS 신용 집합 데이터소스 점수는 0.48로 약하다. AD 근거는 유전학이 아니라 병리 단계(Braak)와 tau PET의 임상 연관이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S38",
+            "S39"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "대표를 가장 낮은 범위(알츠하이머병)로 둔 것은 통일 규칙에 따른 것이다. 선도 임상 자산 다수가 AD를 겨냥하므로 AD에서 유전학이 약하다는 점은 사업 위험이다. 반면 FTD에서는 인과가 확립되어 치료 가설이 직접 지지된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S32"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "상 후보는 FTD(인과)이다. FTD 범위를 상, PSP와 CBD 범위를 중, AD 범위를 하로 구분했다. 3개 기둥 대표 범위는 가장 낮은 범위인 AD(하)이고, 가장 앞선 임상 범위인 AD의 유전학 등급도 하이다. 'AD에서 유전학 근거가 없다'가 아니라 'MAPT가 AD 인과 유전자가 아니다'라는 뜻이다. Open Targets 점수는 임상 성공확률이 아니다. 상위 모델이 AD 범위를 자료 없음으로 볼지 하로 볼지 검토 필요.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "MAPT 변이 FTD (인과, 생식세포 변이)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "독립 가족 연구 3건(1998)과 3,403명 국제 코호트의 MAPT 변이 254 가족으로 재현된 생식세포 인과.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S40",
+                "S41",
+                "S42",
+                "S6"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "인과 근거이며 치료 가설(tau 저감)을 직접 지지한다. 단 변이마다 표현형이 달라 약물 반응을 변이별로 예측하기 어렵다."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "PSP와 피질기저변성 (게놈 수준 연관)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "MAPT 영역 흔한 변이와 PSP의 게놈 수준 유의 연관.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S43",
+                "S32"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "방향성과 공동국재화 확인은 하지 않았다."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "알츠하이머병 (적응증 지지, 인과 아님)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "MAPT는 AD 위험 유전자로 확립되지 않았고 Open Targets AD 연관 점수는 0.39이다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S32"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "적응증 지지는 병리와 영상 연관에서 온다."
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "유전적 근거. 마우스에서 내인성 tau를 줄이면 아밀로이드 유발 결함이 완화되고(Roberson 2007), 성체에서의 tau 저감이 병적 tau 침착과 seeding을 되돌렸다(DeVos 2017).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S52",
+            "S54"
+          ]
+        },
+        {
+          "text": "약리 근거. 성체 마우스에서 tau ASO가 발작을 억제했고(DeVos 2013), 병적 tau 접종 모델에서 tau 항체가 전파를 줄인다는 전임상이 여러 약물에서 보고되었다(ADEL-Y01은 아세틸화 K280 tau 마우스 모델에서 tauopathy 진행 억제, Song 2023).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53",
+            "S55"
+          ]
+        },
+        {
+          "text": "환자 유래 모델. FTD 환자 유래 신경세포에서 병적 tau를 선택 분해하는 분해제가 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "전임상에서 입증된 이득이 사람에서 번역되지 않았다. 항체는 전임상에서 전파 차단을 보였으나 AD 2상 다수가 음성이다. 전임상 등급은 모델 신뢰도이지 임상 성공 예측이 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16",
+            "S15",
+            "S3"
+          ]
+        },
+        {
+          "text": "tau 결손 마우스에서 파킨슨양 표현형이 보고되어(Lei 2012) 만성 저감의 안전성은 전임상에서도 쟁점이다. Open Targets는 마우스 표현형 61건을 기재한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8",
+            "S32"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 제거(마우스)와 약리 억제(ASO, 항체) 모두에서 표현형 개선이 독립된 연구와 모델로 재현되어 상으로 제안한다. 모델 한계는 animal_model_limits 참조."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "ASO(diranersen) CELIA 2상은 1차 평가변수(CDR-SB 용량반응)를 충족하지 못했다. 60 mg 군이 18개월에 위약 대비 CDR-SB 0.54점(26퍼센트) 둔화를 보였으나 높은 용량에서는 효과가 줄어드는 역전이 나타났다. 2년 연장은 공개 라벨 비교이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S57",
+            "S13"
+          ]
+        },
+        {
+          "text": "세포외 항체는 AD 무작위 2상에서 1차 평가변수를 충족하지 못했다. gosuranemab, tilavonemab, semorinemab(Tauriel), zagotenemab, posdinemab, bepranemab 모두 음성이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S49",
+            "S16",
+            "S17",
+            "S28",
+            "S3"
+          ]
+        },
+        {
+          "text": "PSP에서도 gosuranemab과 tilavonemab 2상이 중단되었고 tilavonemab은 무용성으로 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S47"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "diranersen은 사전 지정한 다수의 2차 인지 평가변수에서 위약 대비 방향이 일관되고 일부는 명목상 유의하며 tau PET과 CSF tau도 감소했다. 'tau 저감과 임상 이득의 첫 동시 신호'로 해석될 수 있으나 1차 평가변수 미충족과 용량반응 역전, 일상 기능 평가(ADCS-ADL-MCI) 불일치가 해석을 막는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S58"
+          ]
+        },
+        {
+          "text": "Biogen은 2년 연장 공개 라벨 비교(60 mg q6m, CDR-SB 38퍼센트, 1.09점)에서 효과가 커졌다고 발표했으나 이는 위약 비교가 아니라 최초 위약군과의 비교로 시작 시점이 다르다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S57"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "무작위 2상에서 1차 평가변수를 충족한 tau 표적 약물이 없어 기준상 하이다. diranersen은 경계 사례(중 가능성)이나 판단이 갈려 낮은 쪽을 택했다. FTD에서는 임상 자료가 없다(자료 없음, 대표 아님). 상위 모델 검토 필요: 사전 지정 2차 평가변수와 바이오마커 일관성을 어느 정도 인정할지.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "세포외 tau 항체 (AD, PSP)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "AD 무작위 2상 6건 이상 모두 임상 1차 평가변수 미충족(예: bepranemab 90 mg/kg CDR-SB 차이 0.34, 95% CI -0.09 to 0.78, p=0.12).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S16",
+                "S15",
+                "S49",
+                "S17"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "대표 범위. 가장 많은 임상이 있고 일관되게 음성이다."
+        },
+        {
+          "scope_type": "modality",
+          "scope": "mRNA 저감 ASO (AD, diranersen)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "CELIA 1차 평가변수 미충족. 2차 평가변수와 바이오마커 신호는 있으나 용량반응이 역전되었다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S2",
+                "S13"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "경계 사례. 중 가능성이 있어 상위 모델 검토 필요."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "MAPT 변이 FTD",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "FTD 환자를 대상으로 한 무작위 자료는 아직 없다. NIO752 2상과 ARO-MAPT 1/2a상이 막 시작되었다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S7",
+                "S31"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "자료 없음 범위는 대표로 두지 않는다."
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "tau 병리 마우스 모델은 변이 사람 tau 과발현 모델이 많아 FTD 변이 병리에 가깝고 AD의 야생형 tau 병리와 다르다. 이 차이가 전임상 이득이 AD 임상에서 번역되지 않은 이유일 수 있으나 증명되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S54"
+        ],
+        "note": "모델 구성의 세부는 개별 확인하지 않았다."
+      },
+      {
+        "text": "tau 완전 결손 마우스와 약물에 의한 부분적 장기 저감은 다르다. 만성적 사람 투여 시 정상 tau 기능 손실의 영향은 마우스 자료로 예측하기 어렵다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S33",
+          "S8"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "약물별 종간 교차반응성(항체의 마우스 tau 교차 인식, ASO 서열의 영장류 일치)은 이번 조회에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "tau 약물 평가에 쓰이는 PD 지표는 CSF 총 tau(ASO, siRNA), CSF와 혈장 MTBR-tau243과 p-tau217(MTBR 항체), tau PET(병리 진행)이다. 승인된 임상 판단 지표로 검증된 대리 지표는 아직 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56",
+          "S2",
+          "S4"
+        ],
+        "note": "VY7523은 CSF MTBR-tau 70퍼센트 초과 저하에도 tau PET 진행을 늦추지 못했다."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "CELIA 용량반응 역전. CSF tau 저하는 모든 용량에서 50에서 65퍼센트로 비슷했고 CDR-SB 둔화는 60 mg q6m 26퍼센트, 115 mg q6m 14퍼센트, 115 mg q3m 9퍼센트로 높은 용량에서 줄었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "사전 지정한 1차 평가변수가 용량반응이어서 이 역전이 곧 1차 평가변수 실패이다."
+      },
+      {
+        "text": "표적 결합과 영상 이득의 불일치. etalanetug는 CSF eMTBR-tau243을 9개월에 89퍼센트 낮추고 혈장은 90퍼센트 초과 낮추었으나 임상 효과는 아직 없다. VY7523은 MTBR-tau를 70퍼센트 초과 낮추고도 tau PET 축적을 늦추지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S4"
+        ]
+      },
+      {
+        "text": "bepranemab은 1차 평가변수를 충족하지 못했으나 사전 정의한 저 tau 하위군에서 신호가 있었다고 UCB는 보고한다. UCB는 이를 확인하는 2상을 2027년 상반기에 계획한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S12"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "tau 저감의 적정 수준과 용량. 낮은 용량이 더 효과적이었던 CELIA 결과가 우연인지 생물학인지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "세포외 tau 차단이 임상 이득을 낼 수 있는 질병 단계. 저 tau 부담의 조기 환자에서만 효과가 있는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S12",
+          "S3"
+        ]
+      },
+      {
+        "text": "FTD(MAPT 변이)에서 tau 저감이 발병 또는 진행을 늦추는가. 변이 보유자는 예방 시험 가능성이 있다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S7",
+          "S31"
+        ]
+      },
+      {
+        "text": "MAPT 변이 FTD와 AD의 tau 병리가 같은 약물 반응을 보이는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "ASO 척수강 투여 (MAPT mRNA 저감: diranersen, NIO752)",
+        "binding_site": "MAPT mRNA. 모든 tau 아형의 생성을 줄여 세포 안과 밖 tau를 함께 낮춘다.",
+        "resistance": "해당 없음(전사체 표적). 내성 기전 미확인.",
+        "assessment": {
+          "text": "사람에서 표적 결합이 가장 분명하다. diranersen은 1b상에서 CSF 총 tau를 24주 시점 50퍼센트 넘게 낮추었고, 2상에서 모든 용량이 CSF tau를 50에서 65퍼센트 낮추고 tau PET을 감소시켰다. 투여는 척수강 주입이며 시술 관련 이상반응이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S2"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "siRNA와 뇌 전달 플랫폼 (ARO-MAPT-SC 피하 투여, DNL628 정맥 투여 OTV ASO, LY3954068 척수강, VY1706 유전자치료)",
+        "binding_site": "MAPT mRNA. 투여 경로 개선이 차별점이다.",
+        "resistance": "해당 없음. 미확인.",
+        "assessment": {
+          "text": "ARO-MAPT 피하 투여는 건강 지원자에서 CSF 총 tau를 Day 105에 평균 73퍼센트(개인 최대 85퍼센트) 낮추었다. 이는 건강 지원자 중간 결과이며 임상 이득이나 병리 개선을 입증하지 않는다. DNL628은 1b상이고 초기 바이오마커 데이터는 2027년 상반기이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S59",
+            "S11"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "세포외 tau 항체 (에피토프별: N 말단, 중간부, MTBR, C 말단)",
+        "binding_site": "N 말단(gosuranemab, tilavonemab, semorinemab), 중간부(bepranemab, posdinemab), MTBR(etalanetug, moponetug), C 말단(VY7523). 세포 밖 병적 tau만 접근 가능하다.",
+        "resistance": "미확인. 병적 tau 중 세포 안 seed에는 접근하지 못한다는 한계가 이론적으로 제기된다.",
+        "assessment": {
+          "text": "AD 무작위 2상에서 N 말단과 중간부 항체는 모두 임상 이득을 보이지 못했다. MTBR 항체(etalanetug, moponetug)가 현재의 주 가설이며 2027년 상반기 이후 결과로 가려진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S15",
+            "S16",
+            "S49",
+            "S17",
+            "S28",
+            "S4",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "아세틸화 K280 선택 항체 (ADEL-Y01)",
+        "binding_site": "tau MTBR 안의 아세틸화 리신 280(acK280). 정상 tau를 보존하고 병적 형태를 선택한다는 설계이다.",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "전임상에서 K280 아세틸화 tau 유도 마우스의 tauopathy 진행을 억제했다(Song 2023). 임상은 1상이며 CT.gov 등록 시험은 후원자 전환으로 종료되었다. 이후 Sanofi가 개발을 맡는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S60",
+            "S30"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "능동 면역 (인산화 tau 백신: ACI-35.030, AADvac1)",
+        "binding_site": "병적 인산화 tau 에피토프에 대한 항체 반응을 유도한다.",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "ACI-35 1b/2a상에서 안전하고 병적 tau에 향하는 항체 반응이 유도되었다. 전임상 AD 2상(Retain)이 진행 중이다. AADvac1은 1상에서 안전성과 면역원성이 보고되었으나 2상(ADAMANT)은 이번에 결과를 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S24",
+            "S50",
+            "S61"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "분해제와 소분자 (tau 표적 분해, 응집 억제, OGA 억제)",
+        "binding_site": "병적 tau 분해(PROTAC), tau 응집 억제(LMTM), O-GlcNAc 가수분해 효소 억제(ceperognastat).",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "분해제는 FTD 환자 유래 신경세포 모델에서 병적 tau 선택 분해가 보고된 전임상 단계이며 임상에 진입한 프로그램을 이번에 확인하지 못했다. 응집 억제제 LMTM은 3상에서 효과가 입증되지 않았고, OGA 억제제 ceperognastat은 2상이 완료되었으나 결과를 확인하지 못했다(BioSpace는 2상 실패로 서술).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S20",
+            "S62",
+            "S63",
+            "S58"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 tau가 신경세포에서 발현하고 PNS-tau는 말초신경계에서 발현한다고 기재한다. 비신경 조직의 발현은 이번 조회에서 확인하지 않았다(미확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "diranersen CELIA에서 가장 흔한 이상반응은 시술 통증, 요추천자 후 증후군, 착란 상태였고 가장 흔한 이상반응으로 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "착란이 on-target인지 투여 시술 관련인지는 구분되지 않았다."
+        },
+        {
+          "text": "diranersen 1b상(n=46, 활성군 34명, 위약군 12명)에서 활성군에 중대 이상반응은 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48"
+          ]
+        },
+        {
+          "text": "bepranemab은 이상반응 빈도가 위약과 비슷했고(45 mg/kg 91퍼센트, 90 mg/kg 91퍼센트, 위약 90퍼센트) 치료 관련 신경염증 안전성 신호는 임상과 MRI에서 보이지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "세포외 tau 항체 계열의 이상반응 세부(zagotenemab 포함)는 이번에 정리하지 않았다. 미확인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S16",
+            "S15"
+          ]
+        },
+        {
+          "text": "척수강 ASO는 투여 시술 부담(요추천자)이 계열 특성이다. 피하 siRNA ARO-MAPT의 이상반응은 주사 부위 반응, 멍, 상기도 감염, 요통, 두통이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S59"
+          ],
+          "note": "ARO-MAPT 수치와 빈도는 보도에서 확인하지 못했다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거는 확인하지 못했다. 미확인. CELIA의 용량반응 역전은 효과 면에서 용량이 높다고 이득이 커지지 않음을 시사하나 안전성 한계 용량은 보고되지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      "toxicity_items": [
+        {
+          "event": "착란 상태",
+          "rate": "빈도 상위 3개 이상반응 중 하나, 수치 미공개",
+          "drug": "diranersen (척수강 ASO)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "Ionis 보도자료가 가장 흔한 이상반응으로 시술 통증, 요추천자 후 증후군, 착란 상태를 기재했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "요추천자 후 증후군과 시술 통증",
+          "rate": "빈도 상위 이상반응, 수치 미공개",
+          "drug": "diranersen (척수강 ASO)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "투여 경로(척수강 주입) 관련 이상반응으로 추정되나 약물 기전 기인 여부는 구분되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "치료 관련 이상반응 3건과 중대 이상반응 5건(환자 3명)",
+          "rate": "n=8, 우성 유전 알츠하이머병",
+          "drug": "etalanetug (1상 Study 103)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "Study 103(n=8)에서 3000 mg에 치료 관련 이상반응 3건이 있었고 중대 이상반응은 3명에서 5건이었다. 약물과의 인과는 보고에서 구분되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "유전성 FTD 코호트에서 MAPT 변이 보유 가족 수",
+          "value": "254",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "unit": "가족",
+          "population": "3,403명 후향 국제 코호트(C9orf72, GRN, MAPT)",
+          "note": "일반 인구 빈도가 아니다.",
+          "effect_measure": "count",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "유전성 FTD 코호트에서 MAPT 변이 종류 수",
+          "value": "67",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "unit": "종",
+          "population": "MAPT 변이 보유 791명(254 가족)",
+          "effect_measure": "count",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "MAPT 변이군 평균 증상 시작 나이",
+          "value": "49.5",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "unit": "세",
+          "population": "MAPT 변이 보유 791명",
+          "effect_measure": "other",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "조기 알츠하이머병 인구 중 tau 병리 보유 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "이번 조회에서 출처를 확보하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "diranersen (CELIA)",
+          "criterion": "조기 알츠하이머병",
+          "assay": "등록 기준 상세(아밀로이드 확인법 등)는 미확인",
+          "source_ids": [
+            "S2",
+            "S22"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "etalanetug (Tau NexGen)",
+          "criterion": "우성 유전 알츠하이머병 가족 구성원",
+          "assay": "유전자 검사. 세부 기준은 미확인",
+          "source_ids": [
+            "S23",
+            "S26"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "etalanetug (Study 202)",
+          "criterion": "조기 알츠하이머병, lecanemab 병용",
+          "assay": "1차 평가 지표 CSF MTBR-tau243 6개월 변화",
+          "source_ids": [
+            "S44"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "bepranemab (TOGETHER)",
+          "criterion": "전구기에서 경증 알츠하이머병. 사후 분석에서 저 tau 하위군 신호",
+          "assay": "하위군 정의(tau 측정법)의 세부는 미확인",
+          "source_ids": [
+            "S3",
+            "S12"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "NIO752",
+          "criterion": "PSP 비Richardson형, 아밀로이드 음성 CBS, MAPT 변이 FTLD 코호트",
+          "assay": "MAPT 변이 유전자 검사(코호트 3)",
+          "source_ids": [
+            "S7"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "ARO-MAPT-SC",
+          "criterion": "건강 지원자, 조기 AD(MCI 또는 경증 AD), 원발성 tau병증(MAPT-FTD, PSP-Richardson 등)",
+          "assay": "미확인",
+          "source_ids": [
+            "S31"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "program": "JNJ-64042056 (Retain)",
+          "criterion": "전임상 알츠하이머병(무증상)",
+          "assay": "선별 기준 세부는 미확인",
+          "source_ids": [
+            "S24"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "tau 표적 약물로 승인된 것이 없어 승인 동반진단도 없다. 시험에서는 tau PET(CELIA 하위시험 n=131)와 CSF, 혈장 p-tau217, MTBR-tau243이 병리 확인과 효과 판정에 쓰인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S2",
+            "S56"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "AD 또는 MAPT-FTD 환자 수를 산출할 출처를 이번에 확보하지 못했다. 임의 수치를 만들지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준일 2026-12-24. ClinicalTrials.gov API v2에서 약물명(BIIB080, diranersen, E2814, etalanetug, bepranemab, UCB0107, posdinemab, BMS-986446, PRX005, ADEL-Y01, ARO-MAPT, NIO752, LY3954068, JNJ-64042056, AADvac1 등)으로 질의했고 회사 공시와 보도자료로 상태를 보강했다. 약물 단위로 센다. 2상 이상 활성 프로그램은 diranersen, etalanetug, moponetug, JNJ-64042056, NIO752 5개이고 승인 약물은 없다. 연구자 주도 임상(AADvac1 플랫폼)은 집계에서 제외했다. 실패한 프로그램은 failures에 둔다.",
+      "programs": [
+        {
+          "drug": "diranersen (BIIB080, IONIS-MAPTRx)",
+          "company": "Biogen (Ionis에서 라이선스)",
+          "modality": "척수강 ASO (MAPT mRNA 저감)",
+          "highest_phase": "2상",
+          "indication": "조기 알츠하이머병",
+          "status": "2상 CELIA가 1차 평가변수(용량반응)를 충족하지 못했으나 Biogen은 확증 3상 계획을 2026년 3분기 실적 발표에서 밝혔다. 2025년 FDA Fast Track.",
+          "source_ids": [
+            "S22",
+            "S64",
+            "S2",
+            "S13"
+          ],
+          "key_trials": [
+            "NCT05399888",
+            "NCT03186989"
+          ],
+          "note": "3상 시작은 확인되지 않아 2상으로 분류.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "NIO752",
+          "company": "Novartis",
+          "modality": "척수강 ASO (MAPT)",
+          "highest_phase": "2상",
+          "indication": "원발성 tau병증(PSP 비Richardson형, CBS, MAPT-FTLD)",
+          "status": "2상 basket 시험이 2026-12-02 시작(CT.gov 실제 시작일). MAPT-FTLD 코호트 포함.",
+          "source_ids": [
+            "S7"
+          ],
+          "key_trials": [
+            "NCT07868328"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "ARO-MAPT-SC",
+          "company": "Arrowhead Pharmaceuticals",
+          "modality": "피하 siRNA",
+          "highest_phase": "1상",
+          "indication": "조기 알츠하이머병, 원발성 tau병증(MAPT-FTD 포함)",
+          "status": "1/2a상 진행 중. 건강 지원자 CSF 총 tau 평균 73퍼센트 감소(Day 105). 환자 데이터는 2027년.",
+          "source_ids": [
+            "S31",
+            "S18",
+            "S59"
+          ],
+          "key_trials": [
+            "NCT07221344"
+          ],
+          "note": "highest_phase에 1/2상 값이 없어 가까운 1상으로 기재. 실제는 1/2a상.",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "DNL628 (OTV:MAPT)",
+          "company": "Denali Therapeutics",
+          "modality": "정맥 투여 뇌 전달 ASO (Oligonucleotide Transport Vehicle)",
+          "highest_phase": "1상",
+          "indication": "조기 알츠하이머병",
+          "status": "1b상 무작위 위약 대조 진행 중. 초기 바이오마커 데이터는 2027년 상반기 예상.",
+          "source_ids": [
+            "S11",
+            "S65"
+          ],
+          "note": "CT.gov 등록 번호는 이번에 확인하지 못했다(미확인).",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "LY3954068",
+          "company": "Eli Lilly and Company",
+          "modality": "척수강 투여(CT.gov는 기전을 명시하지 않음. BioSpace는 siRNA로 서술)",
+          "highest_phase": "1상",
+          "indication": "조기 증상성 알츠하이머병",
+          "status": "1상 시험 등록(CT.gov). 상태와 일정은 이번에 확인하지 못했다(미확인).",
+          "source_ids": [
+            "S29",
+            "S58"
+          ],
+          "key_trials": [
+            "NCT06297590"
+          ],
+          "note": "기전은 2차 출처 서술이며 미확인.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "VY1706",
+          "company": "Voyager Therapeutics",
+          "modality": "유전자치료 (tau 침묵)",
+          "highest_phase": "전임상",
+          "indication": "조기 알츠하이머병",
+          "status": "임상시험 환자 스크리닝 중이며 투여 시작은 모집 상황에 따라 2027년 초 예상. 초기 안전성 데이터 2027년 1분기.",
+          "source_ids": [
+            "S66",
+            "S4"
+          ],
+          "note": "환자 투여 전이므로 전임상으로 분류.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "etalanetug (E2814)",
+          "company": "Eisai",
+          "modality": "MTBR tau 항체 (세포외 seed 차단)",
+          "highest_phase": "2/3상",
+          "indication": "우성 유전 알츠하이머병(DIAN-TU Tau NexGen), 조기 알츠하이머병(Study 202, lecanemab 병용)",
+          "status": "Tau NexGen 2/3상 진행(예상 1차 완료 2028-04)과 Study 202 2상(1차 평가 CSF MTBR-tau243). 2025-09 FDA Fast Track.",
+          "source_ids": [
+            "S23",
+            "S44",
+            "S26",
+            "S5",
+            "S56",
+            "S67"
+          ],
+          "key_trials": [
+            "NCT05269394",
+            "NCT06602258",
+            "NCT04971733"
+          ],
+          "note": "2/3상은 DIAN-TU(워싱턴대 후원)가 이끈다. 약물 단위 집계로는 Eisai 후원 2상(Study 202)이 있어 집계에 포함.",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "moponetug (BMS-986446, PRX005)",
+          "company": "Bristol Myers Squibb (Prothena에서 라이선스)",
+          "modality": "MTBR tau 항체",
+          "highest_phase": "2상",
+          "indication": "조기 알츠하이머병",
+          "status": "TargetTau-1 2상(약 310명)이 진행 중이며 결과는 2027년 상반기 예상. FDA Fast Track.",
+          "source_ids": [
+            "S10",
+            "S9",
+            "S27"
+          ],
+          "key_trials": [
+            "NCT06268886",
+            "NCT07780383"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "bepranemab (UCB0107)",
+          "company": "UCB",
+          "modality": "중간 영역 tau 항체",
+          "highest_phase": "2상",
+          "indication": "전구기에서 경증 알츠하이머병",
+          "status": "TOGETHER 2상이 1차 평가변수를 충족하지 못했다. 저 tau 하위군 신호를 확인하는 2상을 2027년 상반기에 시작할 계획. 2026-02 FDA Fast Track.",
+          "source_ids": [
+            "S3",
+            "S12",
+            "S68",
+            "S25"
+          ],
+          "key_trials": [
+            "NCT04867616"
+          ],
+          "note": "BioSpace는 Roche가 2024-10 협력을 포기했다고 서술(2차 출처).",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "ADEL-Y01",
+          "company": "아델 (Sanofi에 라이선스, 오스코텍 공동개발)",
+          "modality": "아세틸화 K280 선택 tau 항체",
+          "highest_phase": "1상",
+          "indication": "조기 알츠하이머병(MCI와 경증 AD)",
+          "status": "1a/1b상 CT.gov 시험이 후원자 전환과 전략적 결정으로 2026-01-07 종료. Sanofi가 이후 개발을 맡는다. 1상 완료 범위는 보도마다 다르다(1a상 vs 1b상).",
+          "source_ids": [
+            "S60",
+            "S30",
+            "S69",
+            "S70"
+          ],
+          "key_trials": [
+            "NCT06247345"
+          ],
+          "note": "한국 기업 프로그램. 보도 간 불일치는 1a상 완료(조선일보)와 1b상 완료(오스코텍 대표 인터뷰).",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "JNJ-64042056 (ACI-35.030, JNJ-2056)",
+          "company": "Johnson & Johnson (AC Immune과 공동)",
+          "modality": "인산화 tau 능동 면역 (근육 주사)",
+          "highest_phase": "2상",
+          "indication": "전임상 알츠하이머병",
+          "status": "Retain 2상이 진행 중이며 1차 평가 완료 예정은 2026-12-22. 2024-07 FDA Fast Track.",
+          "source_ids": [
+            "S24",
+            "S71",
+            "S19",
+            "S72"
+          ],
+          "key_trials": [
+            "NCT06544616",
+            "NCT04445831"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "AADvac1",
+          "company": "Axon Neuroscience (플랫폼 시험은 연구자 주도)",
+          "modality": "tau 펩타이드 능동 면역",
+          "highest_phase": "2상",
+          "indication": "알츠하이머병, 진행성 핵상마비(플랫폼 시험)",
+          "status": "ADAMANT 2상 완료. 이후 알츠하이머병과 PSP 플랫폼 시험(연구자 주도)에서 평가 중.",
+          "source_ids": [
+            "S61",
+            "S73",
+            "S50"
+          ],
+          "key_trials": [
+            "NCT02579252",
+            "NCT06957418"
+          ],
+          "note": "연구자 주도 임상은 집계에서 제외하고 note에만 둔다.",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "DA-7503",
+          "company": "동아에스티",
+          "modality": "경구 소분자 (표적과 기전은 CT.gov에서 확인하지 못함)",
+          "highest_phase": "1상",
+          "indication": "tau 억제제로 분류되었다는 2차 보도. 적응증은 미확인",
+          "status": "건강 성인과 노인 대상 1상 완료(2026-01-12). DelveInsight 보도가 tau 억제제로 분류.",
+          "source_ids": [
+            "S74",
+            "S75"
+          ],
+          "key_trials": [
+            "NCT06391827"
+          ],
+          "note": "한국 기업 프로그램. tau 표적 여부는 2차 출처 서술이므로 미확인.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "diranersen (BIIB080), CELIA 2상 조기 알츠하이머병",
+        "trial_id": "NCT05399888",
+        "metrics": [
+          {
+            "name": "CDR-SB 18개월 위약 대비 차이 (60 mg q6m)",
+            "value": "-0.54",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "점",
+            "arm": "60 mg q6m 대 위약",
+            "population": "조기 알츠하이머병",
+            "trial_id": "NCT05399888",
+            "note": "26퍼센트 둔화에 해당. 60 mg군 n=60, 위약군 n=115. 1차 평가변수(용량반응)는 미충족.",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "CDR-SB 둔화율 (115 mg q6m)",
+            "value": "14",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "퍼센트",
+            "arm": "115 mg q6m 대 위약",
+            "population": "조기 알츠하이머병",
+            "trial_id": "NCT05399888",
+            "note": "0.28점",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "CDR-SB 둔화율 (115 mg q3m)",
+            "value": "9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "퍼센트",
+            "arm": "115 mg q3m 대 위약",
+            "population": "조기 알츠하이머병",
+            "trial_id": "NCT05399888",
+            "note": "0.18점",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "CSF 총 tau 평균 감소",
+            "value": "50에서 65",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "퍼센트",
+            "arm": "모든 용량",
+            "population": "조기 알츠하이머병",
+            "trial_id": "NCT05399888",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "가장 흔한 이상반응은 시술 통증, 요추천자 후 증후군, 착란 상태였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "bepranemab (UCB0107), TOGETHER 2상 전구기에서 경증 알츠하이머병",
+        "trial_id": "NCT04867616",
+        "metrics": [
+          {
+            "name": "CDR-SB 변화량 최소제곱평균 (90 mg/kg)",
+            "value": "2.15",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "arm": "bepranemab 90 mg/kg",
+            "trial_id": "NCT04867616",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "name": "CDR-SB 변화량 최소제곱평균 (45 mg/kg)",
+            "value": "1.85",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "arm": "bepranemab 45 mg/kg",
+            "trial_id": "NCT04867616",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "name": "CDR-SB 변화량 최소제곱평균 (위약)",
+            "value": "1.81",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "arm": "위약",
+            "trial_id": "NCT04867616",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "name": "CDR-SB 위약 대비 차이 (90 mg/kg)",
+            "value": "0.34",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "arm": "90 mg/kg 대 위약",
+            "trial_id": "NCT04867616",
+            "ci": "95% CI -0.09 to 0.78, p=0.12",
+            "note": "1차 평가변수 미충족.",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "name": "CDR-SB 위약 대비 차이 (45 mg/kg)",
+            "value": "0.04",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "arm": "45 mg/kg 대 위약",
+            "trial_id": "NCT04867616",
+            "ci": "95% CI -0.40 to 0.47, p=0.87",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 발생률은 90 mg/kg 91퍼센트, 45 mg/kg 91퍼센트, 위약 90퍼센트였고 신경염증 MRI 신호는 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "etalanetug (E2814), Study 103 1상 우성 유전 알츠하이머병",
+        "trial_id": "NCT04971733",
+        "metrics": [
+          {
+            "name": "CSF p-tau217 감소율 (12주)",
+            "value": "30.4",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ],
+            "unit": "퍼센트",
+            "population": "우성 유전 알츠하이머병 n=7",
+            "trial_id": "NCT04971733",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "name": "CSF p-tau217 감소율 (36주)",
+            "value": "48.6",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ],
+            "unit": "퍼센트",
+            "population": "n=5",
+            "trial_id": "NCT04971733",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "name": "CSF MTBR-tau243 감소율 (12주)",
+            "value": "50.6",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ],
+            "unit": "퍼센트",
+            "population": "우성 유전 알츠하이머병",
+            "trial_id": "NCT04971733",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "name": "CSF MTBR-tau243 감소율 (36주)",
+            "value": "71.6",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ],
+            "unit": "퍼센트",
+            "population": "n=4",
+            "trial_id": "NCT04971733",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3000 mg에서 치료 관련 이상반응 3건, 중대 이상반응 5건(환자 3명)이 보고되었다. tau PET은 안정적이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ARO-MAPT-SC (siRNA), 1/2a상 건강 지원자 중간 결과",
+        "trial_id": "NCT07221344",
+        "metrics": [
+          {
+            "name": "CSF 총 tau 평균 감소율 (Day 105)",
+            "value": "73",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "퍼센트",
+            "population": "건강 지원자",
+            "trial_id": "NCT07221344",
+            "note": "개인 최대 85퍼센트. 임상 이득은 평가되지 않음.",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주사 부위 반응, 멍, 상기도 감염, 요통, 두통이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S59"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "항아밀로이드 항체(lecanemab, donanemab). tau 표적 승인 약물은 없다.",
+        "metrics": [
+          {
+            "name": "CDR-SB 진행 둔화율(분석가 인용 교차 시험 추정)",
+            "value": "27에서 29",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "source_ids": [
+              "S58"
+            ],
+            "unit": "퍼센트",
+            "population": "조기 알츠하이머병",
+            "note": "BioSpace가 인용한 분석가 서술이며 시험 원문은 확인하지 않았다.",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "gosuranemab (BIIB092) TANGO, 조기 알츠하이머병",
+        "stage_stopped": "2상 1차 평가변수 미충족",
+        "reason": {
+          "text": "78주 CDR-SB 보정 변화량이 위약 1.85, 저용량 2.20, 중용량 2.24, 고용량 1.85로 위약 대비 이득이 없었다. CSF 비결합 N 말단 tau는 감소했다(p<0.0001).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S76"
+          ]
+        }
+      },
+      {
+        "program": "gosuranemab PASSPORT, 진행성 핵상마비",
+        "stage_stopped": "2상 종료",
+        "reason": {
+          "text": "PSP 2상 시험이 종료되었다. 중단 사유의 세부는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S77",
+            "S45"
+          ],
+          "note": "종료 사유는 미확인."
+        }
+      },
+      {
+        "program": "tilavonemab (ABBV-8E12) 진행성 핵상마비",
+        "stage_stopped": "2상 무용성 종료",
+        "reason": {
+          "text": "PSPRS 위약 대비 차이가 2000 mg 0.0(95% CI -2.6 to 2.6), 4000 mg 1.0(-1.6 to 3.6)이었고 무용성으로 종료되었다. 조기 알츠하이머병 2상도 효능이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S49",
+            "S46",
+            "S78"
+          ]
+        }
+      },
+      {
+        "program": "semorinemab Tauriel, 전구기에서 경증 알츠하이머병",
+        "stage_stopped": "2상 1차 평가변수 미충족",
+        "reason": {
+          "text": "CDR-SB 변화량이 위약 2.19, 1500 mg 2.36, 4500 mg 2.36, 8100 mg 2.41로 이득이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S79"
+          ]
+        }
+      },
+      {
+        "program": "semorinemab Lauriet, 중등도 알츠하이머병",
+        "stage_stopped": "2상 임상 효능 불일치",
+        "reason": {
+          "text": "ADAS-Cog11에서 42.2퍼센트 감소(p=0.0008, 변화량 -2.89)가 있었으나 ADCS-ADL에는 효과가 없었다. 본 문서는 음성으로 분류한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S80",
+            "S81"
+          ],
+          "note": "분류는 작성자 판단이다."
+        }
+      },
+      {
+        "program": "zagotenemab (LY3372993) PERISCOPE-ALZ, 조기 증상성 알츠하이머병",
+        "stage_stopped": "2상 실패",
+        "reason": {
+          "text": "iADRS 진행 비율이 저용량 1.10, 고용량 1.05로 위약 대비 둔화가 없었다(n=360).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S82"
+          ]
+        }
+      },
+      {
+        "program": "posdinemab (JNJ-63733657) AuTonomy, 조기 알츠하이머병",
+        "stage_stopped": "2b상 중단 (2025-11-21 J&J 성명)",
+        "reason": {
+          "text": "정기 검토에서 통계적 유의성이 없어 중단되었다. 등록은 523명, 1차 평가변수는 104주 iADRS였다. CT.gov 상태는 TERMINATED이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S83"
+          ]
+        }
+      },
+      {
+        "program": "bepranemab (UCB0107) TOGETHER, 전구기에서 경증 알츠하이머병",
+        "stage_stopped": "2상 1차 평가변수 미충족, 프로그램은 지속",
+        "reason": {
+          "text": "CDR-SB 위약 대비 차이 0.34(90 mg/kg, p=0.12)와 0.04(45 mg/kg, p=0.87)로 미충족했다. 사전 정의한 저 tau 하위군 신호를 확인하는 2상이 2027년 상반기로 계획되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S12"
+          ],
+          "note": "BioSpace(2차)는 Roche가 2024-10 협력을 포기했다고 서술한다."
+        }
+      },
+      {
+        "program": "TRx0237 (LMTM) 3상, 경증에서 중등도 알츠하이머병",
+        "stage_stopped": "3상 효과 없음",
+        "reason": {
+          "text": "n=891 3상에서 임상 이득이 입증되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S84"
+          ]
+        }
+      },
+      {
+        "program": "ceperognastat (LY3372689, OGA 억제제) 2상",
+        "stage_stopped": "2상 (BioSpace는 실패로 서술)",
+        "reason": {
+          "text": "2상(NCT05063539)은 완료되었고 BioSpace가 2상 실패로 서술한다. 1차 결과는 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S62",
+            "S58",
+            "S63"
+          ],
+          "note": "1차 출처 확인 필요."
+        }
+      },
+      {
+        "program": "VY7523 (Voyager, C 말단 tau 항체)",
+        "stage_stopped": "1/2상 MAD 중단 (2026-12-10 SEC 8-K)",
+        "reason": {
+          "text": "CSF MTBR-tau를 70퍼센트 넘게 낮췄으나 tau PET 축적을 늦추지 못해 개발을 중단했다. Voyager는 VY1706 유전자치료로 우선순위를 옮겼다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S85",
+            "S86"
+          ],
+          "note": "8-K 기준 등록 56명이며 CT.gov 예상 등록은 52명이다."
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "승인 약물이 없고 1차 평가변수를 충족한 tau 표적 2상이 없어 선점된 적응증은 없다. 선도 자산 대다수가 AD를 겨냥하고 있어 AD 외(MAPT 변이 FTD, PSP, 전임상 AD)에서 틈이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7",
+          "S31",
+          "S24"
+        ]
+      },
+      {
+        "text": "MAPT 변이 FTD는 NIO752 2상 코호트와 ARO-MAPT 1/2a상 일부 코호트가 막 열렸다. 후발 진입 시 임상 지표 입증 방식이 정해지지 않은 점이 진입 장벽이자 기회이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7",
+          "S31"
+        ]
+      },
+      {
+        "text": "MTBR 항체 가설은 etalanetug(2/3상, 2028년 1차 완료 예정)와 moponetug(2상, 2027년 상반기 결과)에서 판가름난다. 결과가 양성이면 후발 항체는 차별화가 어려워지고 음성이면 가설 전체가 흔들린다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S23",
+          "S10",
+          "S9"
+        ]
+      },
+      {
+        "text": "diranersen이 확증 3상을 시작하면 ASO와 siRNA 후발 주자는 투여 편의(피하 투여, 정맥 투여 뇌 전달)로 차별화해야 한다. 3상 시작일은 미확인이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S18",
+          "S11"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "etalanetug와 moponetug 등 MTBR 항체 임상 결과(TargetTau-1 2027년 상반기, Tau NexGen 2028년 4월 1차 완료)",
+        "why_it_matters": "MTBR 표적 항체 가설의 임상 효능 검증 시점이며 세포외 tau 계열의 존폐를 가른다.",
+        "expected_date": "2027-06",
+        "source_ids": [
+          "S10",
+          "S23",
+          "S9"
+        ]
+      },
+      {
+        "event": "Biogen diranersen 확증 3상 시작",
+        "why_it_matters": "시작 시 Ionis에 $25M 마일스톤이 발생하고 ASO 전략의 규제 경로가 확정된다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S14",
+          "S13"
+        ]
+      },
+      {
+        "event": "ARO-MAPT 환자 데이터와 DNL628 초기 바이오마커 데이터",
+        "why_it_matters": "피하 투여와 정맥 투여 뇌 전달 후발 모달리티의 환자 표적 결합과 안전성을 처음 보여준다.",
+        "expected_date": "2027",
+        "source_ids": [
+          "S18",
+          "S11"
+        ]
+      },
+      {
+        "event": "NIO752 basket 2상 (MAPT-FTLD 코호트 포함, 예상 완료 2029-04)",
+        "why_it_matters": "유전적 인과가 확립된 FTD에서 tau 저감의 임상 지표 개선을 처음 시험한다.",
+        "expected_date": "2029-04",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "event": "Sanofi의 ADEL-Y01 개발 일정 공개",
+        "why_it_matters": "한국 기업 자산의 임상 단계 이행(1상 이후)을 판가름하며 아델과 오스코텍의 마일스톤 수취 시점을 정한다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S30",
+          "S60"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "아델 (ADEL Inc.)",
+        "country": "대한민국",
+        "stage": "ADEL-Y01을 Sanofi에 라이선스(2025-12). CT.gov 1상은 후원자 전환으로 종료",
+        "funding": {
+          "text": "아델의 투자 조달 내역은 확인하지 못했다. 미확인.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S69"
+          ]
+        },
+        "source_ids": [
+          "S30",
+          "S69",
+          "S87",
+          "S88"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "오스코텍",
+        "country": "대한민국",
+        "stage": "2020년부터 ADEL-Y01 공동개발, 라이선스 수익 배분 참여(비율은 2차 출처)",
+        "funding": {
+          "text": "코스닥 상장사로 보도되었다. 공시 원문(DART)은 확인하지 않았다. 미확인.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S70"
+          ]
+        },
+        "source_ids": [
+          "S70",
+          "S89",
+          "S90"
+        ],
+        "listing": "상장"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-12-15",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "아델 (오스코텍과 공동개발)",
+        "licensee": "Sanofi",
+        "asset": "ADEL-Y01 (아세틸화 K280 tau 항체)와 백업 화합물",
+        "upfront": "$80M (비환불)",
+        "milestones": "개발, 허가, 상업 마일스톤과 두 자릿수 비율까지의 단계별 로열티",
+        "value_total": "최대 $1.04B",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S87"
+        ],
+        "note": "아델 보도자료(2025-12-15, 미국 시간 기준 추정) 기준이며 후보 파일과 금액과 선급금이 일치한다. 후보 파일의 날짜 2025-12-16은 한국 보도일로 추정. 총액은 백업 화합물을 포함한 패키지 값이다. 아델과 오스코텍의 수익 배분(53퍼센트 대 47퍼센트)은 2차 보도뿐이라 미확인."
+      },
+      {
+        "date": "2019-12",
+        "date_precision": "month",
+        "deal_type": "option",
+        "licensor": "Ionis Pharmaceuticals",
+        "licensee": "Biogen",
+        "asset": "BIIB080 (diranersen, IONIS-MAPTRx)",
+        "upfront": "라이선스 비용 $45M",
+        "milestones": "Ionis 10-K는 최대 $185M(라이선스 $45M, 개발 최대 $10M, 허가 최대 $130M)과 단계별 로열티(중간 십 퍼센트 대까지)로 서술. Ionis 2019 보도자료와 Biogen 10-K는 라이선스 후 추가 최대 $155M으로 서술",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S91",
+          "S92"
+        ],
+        "note": "옵션 행사 건이다. 문서 간 금액 합계가 달라(185 대 200) 원문 구분이 필요하다. 3상 시작 시 $25M이 다음 마일스톤. 협력 전체 수령액은 $230M 초과로 다른 프로그램을 포함한다."
+      },
+      {
+        "date": "2018",
+        "date_precision": "year",
+        "deal_type": "collaboration",
+        "licensor": "Prothena",
+        "licensee": "Bristol Myers Squibb",
+        "asset": "PRX005 (moponetug)",
+        "upfront": "미확인. 누적 라이선스 지급 $135M",
+        "milestones": "규제와 매출 마일스톤 최대 $562.5M과 단계별 로열티",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S27",
+          "S9"
+        ],
+        "note": "협약 체결은 2018년이나 월은 확인하지 못했다. 금액은 협력 전체 패키지 기준이며 PRX019(BMS가 2026-10 중단)를 포함해 moponetug 단독 가치와 같지 않다."
+      },
+      {
+        "date": "2014-12",
+        "date_precision": "month",
+        "deal_type": "license",
+        "licensor": "AC Immune",
+        "licensee": "Johnson & Johnson (Janssen)",
+        "asset": "ACI-35 계열 tau 백신 (JNJ-64042056)",
+        "upfront": "CHF 25.9M",
+        "milestones": "수령 마일스톤 CHF 4.9M(2016), CHF 14.8M(2024-02), CHF 24.6M(2024-10). 로열티 낮은 두 자릿수에서 중간 십 퍼센트 대",
+        "value_total": "최대 CHF 500M",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S72",
+          "S93"
+        ],
+        "note": "여러 차례 수정된 계약이며 총액은 개발 마일스톤을 포함한 최대치이다."
+      },
+      {
+        "date": "2020",
+        "date_precision": "year",
+        "deal_type": "collaboration",
+        "licensor": "오스코텍",
+        "licensee": "아델",
+        "asset": "ADEL-Y01 공동개발(수익 배분 비율은 2차 출처 53퍼센트 대 47퍼센트)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S30",
+          "S70"
+        ],
+        "note": "공동개발 시작은 아델 보도자료에 근거한다. 배분 비율은 2차 보도뿐이어서 조건 미공개로 처리했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass 특허 검색이 사용량 한도로 막혔다(2027-01-22 재설정). 다른 특허 출처는 이번 조회에서 열지 못해 특허 항목을 비웠다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "MTBR 항체(moponetug, etalanetug)가 AD 2상에서 임상 이득을 보이지 못하면 세포외 tau 항체 가설이 사실상 종료된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S44"
+        ]
+      },
+      {
+        "text": "diranersen 확증 3상이 용량반응 역전을 해소하지 못하거나 규제기관이 CELIA 자료로 3상 설계를 받아들이지 않으면 ASO 경로의 가치가 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S13"
+        ]
+      },
+      {
+        "text": "MAPT 변이 FTD 시험에서 tau 저감이 임상 지표를 개선하지 못하면 인과 유전학이 치료 가설을 보증하지 못한다는 뜻이 된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "장기 tau 저감에서 중대한 신경학적 이상이 나타나면 모든 저감 모달리티의 안전성 등급이 내려간다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "Voyager VY1706 초기 급성 안전성 데이터",
+        "expected_date": "2027년 1분기",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "event": "Denali DNL628 1b상 초기 바이오마커 데이터",
+        "expected_date": "2027년 상반기",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "event": "BMS moponetug TargetTau-1 2상 결과",
+        "expected_date": "2027년 상반기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S9"
+        ]
+      },
+      {
+        "event": "UCB bepranemab 신호 확인 2상 시작",
+        "expected_date": "2027년 상반기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "event": "Eisai Study 202 (etalanetug와 lecanemab) 1차 평가 완료 이후 결과 공개",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S44"
+        ]
+      },
+      {
+        "event": "J&J Retain 2상 1차 평가 완료 예정일 (결과 공개 시점 미확인)",
+        "expected_date": "2026-12-22",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "event": "Arrowhead ARO-MAPT-SC 추가 데이터",
+        "expected_date": "2027",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "event": "Biogen diranersen 확증 3상 시작",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S13",
+          "S14"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "CELIA의 용량반응 역전은 우연인가, 생물학인가. Biogen의 3상 설계(용량, 평가변수, 환자 단계)는 무엇인가.",
+      "tau 저감(CSF 총 tau 50에서 90퍼센트)과 임상 이득의 정량적 관계를 보여주는 자료가 있는가. 없다면 3상 가설은 무엇에 근거하는가.",
+      "ADEL-Y01 1상의 완료 범위와 종료 사유(후원자 전환)는 무엇이고 Sanofi의 개발 계획은 무엇인가. 아델과 오스코텍의 수익 배분 비율은 얼마인가.",
+      "MAPT 변이 FTD에서 승인 가능한 임상 평가변수와 규제기관 합의 경로는 무엇인가. 변이별 반응 차이를 어떻게 다루는가.",
+      "MTBR 항체와 N 말단과 중간부 항체가 갈리는 기전적 근거는 무엇이며, VY7523의 PET 비반응은 MTBR 가설과 어떻게 양립하는가.",
+      "tau 저감 모달리티의 장기 안전성(2년 이상) 자료와 척수강 투여의 실사용 가능성은 어떠한가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "MAPT 유전학이 AD 개발의 근거가 되는가.",
+        "answer_logic": {
+          "text": "MAPT 변이는 FTD의 원인이지 AD의 원인이 아니다. AD에서는 병리 단계와 tau PET의 임상 연관이 근거이며 유전학 등급은 FTD 상, AD 하로 나뉜다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6",
+            "S38",
+            "S32"
+          ]
+        },
+        "source_ids": [
+          "S6",
+          "S38",
+          "S32"
+        ]
+      },
+      {
+        "question": "diranersen CELIA는 성공인가 실패인가.",
+        "answer_logic": {
+          "text": "사전 지정 1차 평가변수(용량반응, CDR-SB 76주)는 미충족이다. 60 mg군이 위약 대비 CDR-SB 0.54점 둔화를 보였으나 고용량에서 효과가 줄었다. 확증 3상 계획이 있어 사업은 지속된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S13"
+          ]
+        },
+        "source_ids": [
+          "S2",
+          "S13"
+        ]
+      },
+      {
+        "question": "한국 기업은 tau에서 어디에 있는가.",
+        "answer_logic": {
+          "text": "아델이 ADEL-Y01을 Sanofi에 최대 $1.04B(선급금 $80M)로 라이선스했고 오스코텍이 공동개발자이다. 동아에스티 DA-7503은 1상 완료이나 tau 표적 여부는 2차 출처뿐이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S30",
+            "S70",
+            "S74",
+            "S75"
+          ]
+        },
+        "source_ids": [
+          "S30",
+          "S70",
+          "S74",
+          "S75"
+        ]
+      },
+      {
+        "question": "항체는 왜 반복해서 실패했는가.",
+        "answer_logic": {
+          "text": "원인은 증명되지 않았다. 에피토프 선택, 세포 안 seed 접근 불가, 개입 시점(병기)이 가설이며 UCB는 저 tau 하위군에서 신호를 보고했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S12",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S12",
+          "S4"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "타깃 연관과 tractability DB",
+        "vendor_or_source": "Open Targets",
+        "note": "MAPT 연관 질환 1,307건, tractability, 임상 후보 9건을 조회했다.",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "name": "UniProt P10636",
+        "type": "단백질 주석",
+        "vendor_or_source": "UniProt Consortium",
+        "note": "아형 9종, 반복부 위치를 확인했다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome",
+        "type": "경로 DB",
+        "vendor_or_source": "Reactome",
+        "note": "v99에서 MAPT 사람 경로 3건을 확인했다.",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "name": "SIGNOR",
+        "type": "신호 관계 DB",
+        "vendor_or_source": "SIGNOR",
+        "note": "MAPT를 표적으로 하는 관계 136건(GSK3B 24건, CDK5 15건 등).",
+        "source_ids": [
+          "S34"
+        ]
+      },
+      {
+        "name": "tau PET 추적자 (flortaucipir, florzolotau 18F)",
+        "type": "영상 바이오마커",
+        "vendor_or_source": "임상 도구",
+        "note": "flortaucipir는 Pontecorvo 2017에서 tau 결합과 임상 진단의 관계를 분석했다. florzolotau는 Open Targets에 임상 후보로 기재.",
+        "source_ids": [
+          "S39",
+          "S32"
+        ]
+      },
+      {
+        "name": "CSF와 혈장 MTBR-tau243, p-tau217",
+        "type": "바이오마커 분석",
+        "vendor_or_source": "시험별 분석법",
+        "note": "etalanetug 임상에서 PD 지표로 쓰였다. 분석법의 세부는 미확인.",
+        "source_ids": [
+          "S56",
+          "S5"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "9641683",
+        "title": "Association of missense and 5'-splice-site mutations in tau with the inherited dementia FTDP-17",
+        "why": "MAPT 변이가 FTDP-17의 원인임을 보인 인과 유전학 논문.",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "pmid": "31810826",
+        "title": "Age at symptom onset and death and disease duration in genetic frontotemporal dementia",
+        "why": "유전성 FTD 코호트의 MAPT 변이 가족 수, 발병 연령, 사망 연령.",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "37095250",
+        "title": "Tau-targeting antisense oligonucleotide MAPTRx in mild Alzheimer's disease: a phase 1b, randomized, placebo-controlled trial",
+        "why": "diranersen 1b상. CSF tau 저감과 안전성.",
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "pmid": "43008775",
+        "title": "Safety, tolerability, and efficacy of bepranemab in prodromal-to-mild Alzheimer's disease: randomised phase 2 trial",
+        "why": "bepranemab TOGETHER 2상 결과.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "41964075",
+        "title": "Etalanetug (E2814) in dominantly inherited Alzheimer's disease: open-label phase 1b/2 study",
+        "why": "etalanetug 1상. CSF MTBR-tau243 감소.",
+        "source_ids": [
+          "S56"
+        ]
+      },
+      {
+        "pmid": "36917188",
+        "title": "Monoclonal antibody Y01 prevents tauopathy progression induced by lysine 280-acetylated tau in cell and mouse models",
+        "why": "ADEL-Y01의 전임상 근거(아세틸화 K280).",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "pmid": "28123067",
+        "title": "Tau reduction prevents neuronal loss and reverses pathological tau deposition and seeding in mice with tauopathy",
+        "why": "성체 tau 저감이 병리와 seeding을 되돌린 전임상 근거.",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "pmid": "19503072",
+        "title": "Transmission and spreading of tauopathy in transgenic mouse brain",
+        "why": "병적 tau의 전파 가설의 전임상 근거.",
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "pmid": "28077397",
+        "title": "Relationships between flortaucipir PET tau binding and amyloid burden, clinical diagnosis, age and cognition",
+        "why": "tau PET 결합과 임상 진단과 인지의 연관.",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "pmid": "38012285",
+        "title": "TANGO: placebo-controlled randomized phase 2 study of gosuranemab in early Alzheimer's disease",
+        "why": "gosuranemab TANGO 음성 결과. 세포외 N 말단 항체 실패 사례.",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "전체 tau (알츠하이머병 tau 병리, 구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "변이 구분 없이 야생형 MAPT 산물 전체를 가리킨다. 알츠하이머병에서는 MAPT 변이 없이 야생형 tau가 과인산화되어 신경섬유 변화를 만들며, 이 병리의 진행 단계(Braak)가 임상 증상과 연관된다. mRNA 저감 약물(ASO, siRNA)이 겨냥하는 범위이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S38",
+          "S39"
+        ]
+      },
+      "biomarker": "tau PET, CSF 총 tau, CSF p-tau, 혈장 p-tau217. 약물별 사용은 pipeline 참조",
+      "modalities": [
+        "ASO와 siRNA(MAPT mRNA 저감)",
+        "유전자치료(tau 침묵)",
+        "분해제(전임상)",
+        "소분자(응집 억제, OGA 억제)"
+      ],
+      "source_ids": [
+        "S38",
+        "S39"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "MAPT 병원성 생식세포 변이 (FTD-tau, FTDP-17)",
+      "category": "변이",
+      "description": {
+        "text": "MAPT의 생식세포 병원성 변이는 전두측두엽 치매(FTD)와 tau 병리를 일으키는 원인이다. 1998년 여러 독립 가족에서 확인되었고, 국제 코호트에서 254개 가족, 67종의 서로 다른 MAPT 변이가 보고되었다. 평균 증상 시작 나이는 49.5세로 GRN, C9orf72 변이군보다 빠르다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S40",
+          "S41",
+          "S42",
+          "S6"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "유전성 FTD 코호트 중 MAPT 변이 보유 가족 수",
+          "value": "254",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "unit": "가족",
+          "population": "C9orf72, GRN, MAPT 변이 보유 3,403명(1,492 가족) 후향 국제 코호트",
+          "note": "후향 수집이며 일반 인구 빈도가 아니다. 유병률 환산 불가.",
+          "effect_measure": "count",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker": "MAPT 생식세포 변이 유전자 검사. NIO752 2상의 MAPT-FTLD 코호트와 ARO-MAPT 1/2a상의 MAPT-FTD가 이 범위에 해당",
+      "modalities": [
+        "ASO와 siRNA(MAPT mRNA 저감)",
+        "분해제(전임상, 환자 유래 신경세포 모델)"
+      ],
+      "source_ids": [
+        "S40",
+        "S41",
+        "S42",
+        "S6",
+        "S7",
+        "S31"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "병적 tau 종 (세포외 seed, MTBR 단편, 아세틸화 K280, 병적 인산화 tau)",
+      "category": "기타",
+      "description": {
+        "text": "항체와 백신은 tau 전체가 아니라 병적 종의 특정 에피토프를 겨냥한다. N 말단(gosuranemab, tilavonemab, semorinemab), 중간 영역(bepranemab, posdinemab), 미세소관 결합 영역(etalanetug, moponetug), C 말단(VY7523), 아세틸화 K280(ADEL-Y01), 인산화 tau 능동 면역(ACI-35.030, AADvac1)으로 갈린다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S55",
+          "S4",
+          "S5",
+          "S27",
+          "S19"
+        ]
+      },
+      "biomarker": "CSF와 혈장 MTBR-tau243, p-tau217, tau PET",
+      "modalities": [
+        "N 말단 항체",
+        "중간 영역 항체",
+        "MTBR 항체",
+        "C 말단 항체",
+        "아세틸화 K280 선택 항체",
+        "인산화 tau 능동 면역"
+      ],
+      "source_ids": [
+        "S3",
+        "S55",
+        "S4",
+        "S5",
+        "S27",
+        "S19"
+      ],
+      "note": "에피토프는 단백질 변이가 아니라 약물이 인식하는 형태 단위이다. 변이 목록에 넣은 것은 약물과 임상 성적이 에피토프로 갈리기 때문이다."
+    }
+  ]
+}

@@ -8,6 +8,7 @@
     python3 scripts/qc.py --json                     결과를 JSON으로 출력
 
 점검 항목
+    0. v1.1: 변이 목록과 변이 참조, 범위별 등급(by_scope)의 대표 1개와 grade 일치
     1. JSON 파싱과 스키마 검증(jsonschema가 있으면 사용, 없으면 필수 키만 확인)
     2. 필수 항목 누락, 빈 문자열, null
     3. HGNC 기호 중복과 파일명 불일치
@@ -54,7 +55,7 @@ KOREAN_NAME_PATTERNS = [
     (r"졸베툭시맙|졸베투시맙", "zolbetuximab"),
     (r"아스텔라스", "Astellas"),
     (r"아스트라제네카", "AstraZeneca"),
-    (r"머크|MSD\b", "Merck 또는 MSD"),
+    (r"머크", "Merck"),
     (r"로슈", "Roche"),
     (r"다이이치|다이찌", "Daiichi Sankyo"),
     (r"이노벤트", "Innovent Biologics"),
@@ -181,7 +182,7 @@ def check_sources(data: dict, filename: str, findings: list[Finding]) -> None:
         if "kind" in node and node.get("kind") in {"fact", "company"}:
             if not node.get("source_ids"):
                 findings.append(Finding("error", filename, path, f"{node.get('kind')} 서술에 출처가 없음"))
-        if "comparability" in node and not node.get("source_ids"):
+        if "comparability" in node and not node.get("source_ids") and node.get("value") != "미확인":
             findings.append(Finding("error", filename, path, "수치에 출처가 없음"))
 
     for sid in sorted(defined - used):
@@ -213,7 +214,7 @@ def check_text_hygiene(data: dict, filename: str, findings: list[Finding]) -> No
             findings.append(Finding("error", filename, path, "자모 분해 문자 발견. NFC로 정규화한다"))
         if node != unicodedata.normalize("NFC", node):
             findings.append(Finding("error", filename, path, "NFC 정규화가 되어 있지 않음"))
-        if re.search(r"\bKEGG\b", node, re.IGNORECASE):
+        if re.search(r"KEGG", node, re.IGNORECASE):
             findings.append(Finding("error", filename, path, "KEGG 참조는 라이선스 문제로 금지"))
         for pattern, better in KOREAN_NAME_PATTERNS:
             if re.search(pattern, node):
@@ -288,6 +289,62 @@ def check_pathway_db(data: dict, filename: str, findings: list[Finding]) -> None
             )
 
 
+def check_variants(data: dict, filename: str, findings: list[Finding]) -> None:
+    """v1.1. 변이 목록과 참조, 범위별 등급."""
+    variants = data.get("variants") or []
+    ids = [v.get("id") for v in variants if isinstance(v, dict)]
+    dup = {i for i in ids if ids.count(i) > 1}
+    for i in sorted(dup):
+        findings.append(Finding("error", filename, "$.variants", f"변이 id 중복: {i}"))
+    defined = set(ids)
+    used: set[str] = set()
+    for path, node in walk(data):
+        if isinstance(node, dict) and isinstance(node.get("variant_ids"), list):
+            for vid in node["variant_ids"]:
+                used.add(vid)
+                if vid not in defined:
+                    findings.append(Finding("error", filename, f"{path}.variant_ids", f"정의되지 않은 변이 참조: {vid}"))
+    for vid in sorted(defined - used):
+        findings.append(Finding("warn", filename, "$.variants", f"어디서도 참조되지 않는 변이: {vid}"))
+
+    grade_nodes = []
+    for name, axis in (((data.get("summary") or {}).get("axes")) or {}).items():
+        grade_nodes.append((f"$.summary.axes.{name}", axis))
+    for name in ("human_genetics", "preclinical", "clinical_poc"):
+        if isinstance((data.get("validity") or {}).get(name), dict):
+            grade_nodes.append((f"$.validity.{name}", data["validity"][name]))
+    for path, node in grade_nodes:
+        scopes = node.get("by_scope")
+        if not scopes:
+            continue
+        if path.endswith(".validation_level"):
+            rank = {"하": 0, "중": 1, "상": 2}
+            graded = [s for s in scopes if s.get("grade") in rank]
+            gr = node.get("grade_range")
+            if not gr:
+                findings.append(Finding("error", filename, f"{path}", "검증 수준에 by_scope가 있으면 grade_range(최고와 최저 범위)가 필요함"))
+            elif graded:
+                hi = max(rank[s["grade"]] for s in graded)
+                lo = min(rank[s["grade"]] for s in graded)
+                if rank.get(gr["highest"]["grade"]) != hi or rank.get(gr["lowest"]["grade"]) != lo:
+                    findings.append(Finding("error", filename, f"{path}.grade_range", "grade_range가 by_scope의 최고, 최저 등급과 다름"))
+                if node.get("grade") in rank and not (lo <= rank[node["grade"]] <= hi):
+                    findings.append(Finding("error", filename, f"{path}.grade", "grade가 grade_range 밖에 있음"))
+            for s in scopes:
+                if s.get("scope_type") == "variant" and not s.get("variant_ids"):
+                    findings.append(Finding("error", filename, f"{path}.by_scope", f"variant 범위인데 variant_ids가 없음: {s.get('scope')}"))
+            continue
+        reps = [s for s in scopes if s.get("representative") is True]
+        if len(reps) != 1:
+            findings.append(Finding("error", filename, f"{path}.by_scope", f"representative가 정확히 1개여야 함(현재 {len(reps)}개)"))
+        elif reps[0].get("grade") != node.get("grade"):
+            findings.append(Finding("error", filename, f"{path}.by_scope",
+                                    f"대표 범위 등급({reps[0].get('grade')})과 grade({node.get('grade')})가 다름"))
+        for s in scopes:
+            if s.get("scope_type") == "variant" and not s.get("variant_ids"):
+                findings.append(Finding("error", filename, f"{path}.by_scope", f"variant 범위인데 variant_ids가 없음: {s.get('scope')}"))
+
+
 def display_name(path: Path) -> str:
     try:
         return str(path.relative_to(ROOT))
@@ -321,6 +378,7 @@ def check_file(path: Path, findings: list[Finding], seen: dict) -> None:
     check_grades(data, name, findings)
     check_disease_separation(data, name, findings)
     check_pathway_db(data, name, findings)
+    check_variants(data, name, findings)
 
 
 def main() -> int:

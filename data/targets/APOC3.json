@@ -1,0 +1,3182 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "APOC3",
+    "hgnc_id": "HGNC:610",
+    "approved_name": "apolipoprotein C3",
+    "aliases": [
+      "Apolipoprotein C-III",
+      "apoC-III",
+      "ApoC-III",
+      "APOCIII",
+      "Apo-CIII"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증을 가르는 아형 구분은 없다. 구분은 아형이 아니라 환자 집단(FCS, sHTG, 중등도 HTG 고위험)과 모달리티(안티센스, siRNA, 유전자 편집)에서 생긴다. Open Targets는 단백질 이소형 목록만 주고 아형별 약물 반응 자료는 없다.",
+    "ensembl_gene_id": "ENSG00000110245",
+    "uniprot": [
+      "P02656"
+    ],
+    "locus": "11번 염색체 116,827,019-116,835,254, 정방향(Open Targets 26.12 기준)",
+    "protein_family": "apolipoprotein C 계열 분비 단백질(UniProt P02656). TG 풍부 지단백(VLDL, 킬로미크론)과 HDL의 구성 성분"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "TRYNGOLZA(olezarsen)": "2026-07-03",
+      "REDEMPLO(plozasiran)": "2026-08-25"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000110245",
+      "title": "Open Targets Platform APOC3 타깃 레코드. 데이터 릴리스 26.12 (조회 2026-12-24)",
+      "url": "https://platform.opentargets.org/target/ENSG00000110245",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-174660",
+      "title": "Reactome 사건 nascent chylomicron + spherical HDL:apoC-II:apoC-III:apoE => spherical HDL + chylomicron (Chylomicron assembly). 데이터베이스 버전 99",
+      "url": "https://reactome.org/content/detail/R-HSA-174660",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-174690",
+      "title": "Reactome 사건 TG-depleted chylomicron + spherical HDL => chylomicron remnant + spherical HDL:apoA-I:apoA-II:apoA-IV:apoC-II:apoC-III (Chylomicron remodeling). 데이터베이스 버전 99",
+      "url": "https://reactome.org/content/detail/R-HSA-174690",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "19074352",
+      "title": "A null mutation in human APOC3 confers a favorable plasma lipid profile and apparent cardioprotection. Science 2008 (Pollin)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19074352/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "24941081",
+      "title": "Loss-of-function mutations in APOC3, triglycerides, and coronary disease. N Engl J Med 2014 (TG and HDL Working Group of the Exome Sequencing Project)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24941081/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "24941082",
+      "title": "Loss-of-function mutations in APOC3 and risk of ischemic vascular disease. N Engl J Med 2014 (Jorgensen)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24941082/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "29348120",
+      "title": "APOC3 Loss-of-Function Mutations, Remnant Cholesterol, LDL Cholesterol, and Cardiovascular Risk: Mediation- and Meta-Analyses of 137 895 Individuals. Arterioscler Thromb Vasc Biol 2018 (Wulff)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29348120/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "25653838",
+      "title": "APOC3 may not be a predictor of risk of ischemic vascular disease in the Chinese population. F1000Res 2014 (Tang)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25653838/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "38547584",
+      "title": "Drug target Mendelian randomization supports apolipoprotein C3-lowering for lipoprotein-lipid levels reductions and cardiovascular diseases prevention. Atherosclerosis 2024 (Gagnon)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38547584/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "18201179",
+      "title": "An ABC of apolipoprotein C-III: a clinically useful new cardiovascular risk factor? Int J Clin Pract 2008 (Chan). UniProt P02656 기능 서술의 인용 문헌",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18201179/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "22510806",
+      "title": "Apolipoprotein C-III and hepatic triglyceride-rich lipoprotein production. Curr Opin Lipidol 2012 (Yao). UniProt P02656 기능 서술의 인용 문헌",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22510806/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "38587247",
+      "title": "Olezarsen, Acute Pancreatitis, and Familial Chylomicronemia Syndrome. N Engl J Med 2024 (BALANCE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38587247/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "39225259",
+      "title": "Plozasiran for Managing Persistent Chylomicronemia and Pancreatitis Risk. N Engl J Med 2025 (PALISADE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39225259/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "41211918",
+      "title": "Olezarsen for Managing Severe Hypertriglyceridemia and Pancreatitis Risk. N Engl J Med 2026 (CORE-TIMI 72a, CORE2-TIMI 72b)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41211918/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "40888739",
+      "title": "Targeting APOC3 with Olezarsen in Moderate Hypertriglyceridemia. N Engl J Med 2025 (ESSENCE-TIMI 73b)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40888739/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "41910513",
+      "title": "Effect of APOC3 Inhibition With Olezarsen on Coronary Atherosclerosis: Essence-TIMI 73b Imaging Study. Circulation 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41910513/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "42981569",
+      "title": "Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis. N Engl J Med 2026 (SHASTA-3, SHASTA-4)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42981569/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "38583092",
+      "title": "Plozasiran (ARO-APOC3) for Severe Hypertriglyceridemia: The SHASTA-2 Randomized Clinical Trial. JAMA Cardiol 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38583092/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "38804517",
+      "title": "Plozasiran, an RNA Interference Agent Targeting APOC3, for Mixed Hyperlipidemia. N Engl J Med 2024 (MUIR)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38804517/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "31390500",
+      "title": "Volanesorsen and Triglyceride Levels in Familial Chylomicronemia Syndrome. N Engl J Med 2019 (APPROACH)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31390500/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "33798466",
+      "title": "Efficacy and safety of volanesorsen in patients with multifactorial chylomicronaemia (COMPASS): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial. Lancet Diabetes Endocrinol 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33798466/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "43109871",
+      "title": "Novel triglyceride-lowering therapies to reduce the risk of acute pancreatitis in severe hypertriglyceridemia: a systematic review and meta-analysis. Dig Liver Dis 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109871/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT04568434",
+      "title": "BALANCE. olezarsen FCS 3상(무작위, 이중맹검, 위약 대조). COMPLETED, 66명, 주 평가 완료 2023-07-14(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT04568434",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT05079919",
+      "title": "CORE. olezarsen sHTG 3상. COMPLETED, 617명, 주 평가 완료 2024-10-22(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT05079919",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT05552326",
+      "title": "CORE2. olezarsen sHTG 3상. COMPLETED, 446명(CT.gov 등록값), 주 평가 완료 2024-12-17(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT05552326",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT05610280",
+      "title": "ESSENCE-TIMI 73b. olezarsen 고중성지방혈증과 죽상동맥경화성 심혈관 질환 3상. COMPLETED, 1478명, 주 평가 완료 2024-08-08(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT05610280",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT05681351",
+      "title": "CORE-OLE. olezarsen sHTG 3상 공개 연장. ACTIVE_NOT_RECRUITING, 885명, 주 평가 완료 2027-03(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT05681351",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT05130450",
+      "title": "olezarsen FCS 3상 공개 연장. ACTIVE_NOT_RECRUITING, 60명, 주 평가 완료 2028-02(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT05130450",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT07727538",
+      "title": "olezarsen 소아 FCS 3상 공개 연장 시험. RECRUITING, 12명(예정), 주 평가 완료 2030-08(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT07727538",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT05089084",
+      "title": "PALISADE. plozasiran FCS 3상. COMPLETED, 75명, 주 평가 완료 2024-04-29(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT05089084",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT06347003",
+      "title": "SHASTA-3. plozasiran sHTG 3상. COMPLETED, 446명, 주 평가 완료 2026-06-12(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT06347003",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT06347016",
+      "title": "SHASTA-4. plozasiran sHTG 3상. COMPLETED, 311명, 주 평가 완료 2026-06-17(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT06347016",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT06347133",
+      "title": "plozasiran 고중성지방혈증 3상(NCT06347133). COMPLETED, 1456명, 주 평가 완료 2026-06-01(실제). 약칭과 결과는 미확인",
+      "url": "https://clinicaltrials.gov/study/NCT06347133",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT06880770",
+      "title": "SHASTA-5. plozasiran, 급성췌장염 위험이 높은 sHTG 3상. RECRUITING, 288명(예정), 1차 평가변수 급성췌장염 첫 발생까지 시간, 주 평가 완료 2029-03(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT06880770",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT06822790",
+      "title": "SHASTA-10. plozasiran 고중성지방혈증 3상 공개 연장. ACTIVE_NOT_RECRUITING, 710명, 주 평가 완료 2028-07(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT06822790",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT05902598",
+      "title": "중국 FCS plozasiran(ARO-APOC3, VSA001, SAR449124) 3상, 후원자 Visirna Therapeutics HK. COMPLETED, 37명, 주 평가 완료 2024-11-26(실제)",
+      "url": "https://clinicaltrials.gov/study/NCT05902598",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT07990671",
+      "title": "Kylo-12 sHTG 2상(Kylonova). NOT_YET_RECRUITING, 160명(예정), 시작 2026-12, 주 평가 완료 2028-10(예정). 요약문이 apoC3 생성 감소 약물로 서술",
+      "url": "https://clinicaltrials.gov/study/NCT07990671",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT07799688",
+      "title": "HRS-7249(GalNAc 접합 APOC3 siRNA) 고중성지방혈증 2상 공개 연장. RECRUITING, 400명(예정), Fujian Shengdi Pharmaceutical, 주 평가 완료 2028-10-15(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT07799688",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT06797401",
+      "title": "RBD5044 혼합형 이상지질혈증 2상(Ribocure Pharmaceuticals AB). ACTIVE_NOT_RECRUITING, 98명, 주 평가 완료 2027-05-31(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT06797401",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT07587788",
+      "title": "RBD5044 중국 고중성지방혈증 2상(Ribotek Biopharmaceuticals). ACTIVE_NOT_RECRUITING, 40명, 주 평가 완료 2027-03(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT07587788",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT07176923",
+      "title": "CS-121 APOC3 염기편집 FCS 초기 1상(CorrectSequence Therapeutics). RECRUITING, 15명(예정), 주 평가 완료 2026-12(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT07176923",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT07657780",
+      "title": "CS-121 APOC3 염기편집 sHTG 초기 1상(CorrectSequence Therapeutics). NOT_YET_RECRUITING, 15명(예정), 주 평가 완료 2028-03-15(예정)",
+      "url": "https://clinicaltrials.gov/study/NCT07657780",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S43",
+      "type": "fda_label",
+      "value": "TRYNGOLZA NDA218614",
+      "title": "openFDA drug label, TRYNGOLZA(olezarsen) 라벨. 효력 2026-07-03, 버전 7. 적응증, 용량, 경고, 임상시험, 이상반응 확인",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRYNGOLZA%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S44",
+      "type": "fda_approval",
+      "value": "NDA218614",
+      "title": "Drugs@FDA(openFDA drugsfda) TRYNGOLZA NDA218614. ORIG-1 승인 2024-12-19(우선심사, 신규 분자 물질), SUPPL-4(효능 보충) 승인 2026-06-24(우선심사)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22TRYNGOLZA%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S45",
+      "type": "fda_label",
+      "value": "REDEMPLO NDA219947",
+      "title": "openFDA drug label, REDEMPLO(plozasiran) 라벨. 효력 2026-08-25, 버전 4. FCS 적응증, 용량, 임상시험, 이상반응 확인",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REDEMPLO%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S46",
+      "type": "fda_approval",
+      "value": "NDA219947",
+      "title": "Drugs@FDA(openFDA drugsfda) REDEMPLO NDA219947(Arrowhead). ORIG-1 승인 2025-11-18(표준심사, 신규 분자 물질)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22REDEMPLO%22",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S47",
+      "type": "regulatory",
+      "value": "openFDA drugsfda volanesorsen",
+      "title": "openFDA drugsfda 조회(2026-12-24). generic_name VOLANESORSEN 검색 결과 NOT_FOUND(FDA 승인 기록 없음)",
+      "url": "https://api.fda.gov/drug/drugsfda.json",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S48",
+      "type": "press",
+      "value": "plozasiran sNDA PDUFA 2027-05-02",
+      "title": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance of Plozasiran Supplemental New Drug Application with Priority Review and PDUFA Goal Date of May 2, 2027 (재게재본, WebSearch 결과 제목과 요약만 확인, 원문 미열람)",
+      "url": "https://lifestyle.capitolhilltimes.com/story/1076856/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S49",
+      "type": "press",
+      "value": "FDA Accepts Plozasiran sNDA for sHTG",
+      "title": "FDA Accepts Plozasiran sNDA for Severe Hypertriglyceridemia With Priority Review (HCPLive, 검색 결과 제목만 확인)",
+      "url": "https://www.hcplive.com/view/fda-accepts-plozasiran-snda-severe-hypertriglyceridemia-priority-review",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S50",
+      "type": "company_release",
+      "value": "TRYNGOLZA EU sHTG 2026-11-16",
+      "title": "TRYNGOLZA (olezarsen) approved in the EU for severe hypertriglyceridemia (sHTG). Business Wire, 주소 날짜 20261116(검색 결과 제목과 주소만 확인, 원문 미열람)",
+      "url": "https://www.businesswire.com/news/home/20261116620597/en/TRYNGOLZA-olezarsen-approved-in-the-EU-for-severe-hypertriglyceridemia-sHTG",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "type": "company_release",
+      "value": "TRYNGOLZA EU FCS",
+      "title": "TRYNGOLZA (olezarsen) approved in the European Union for familial chylomicronemia syndrome (FCS). Ionis 보도자료(검색 결과 제목만 확인, 날짜와 본문 미확인)",
+      "url": "https://ir.ionis.com/news-releases/news-release-details/tryngolzar-olezarsen-approved-european-union-familial",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S52",
+      "type": "company_release",
+      "value": "Sobi-Ribo 2026-12-09",
+      "title": "Sobi enters strategic partnership with Ribo with USD 100 million upfront to advance six siRNA programmes in haematology, nephrology and cardiometabolic diseases (Sobi 보도자료. 제목만 확인, 본문 미열람: WebFetch 한도 소진)",
+      "url": "https://www.sobi.com/en/press-releases/sobi-enters-strategic-partnership-ribo-usd-100-million-upfront-advance-six-sirna-programmes-haematology-nephrology-and-cardiometabolic",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S53",
+      "type": "press",
+      "value": "Sobi-Ribo 보도",
+      "title": "Sobi signs siRNA deal with Ribo worth up to USD 4.4 billion (Biostock). 검색 결과 제목만 확인. 2차 자료",
+      "url": "https://biostock.se/en/2026/12/sobi-signs-sirna-deal-with-ribo-worth-up-to-usd-4-4-billion/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S54",
+      "type": "other",
+      "value": "추가타깃-후보-2차 보고서",
+      "title": "추가 타깃 후보 2차 보고서(2026-12-24). 딜 금액 사용 시 주의 표에서 Sobi와 Ribo 거래를 총 44억이 아니라 확정 옵션 6개 프로그램 기준 27억으로 정정",
+      "url": "/mnt/project-files/target-kb/reports/2026-12-24-추가타깃-후보-2차.md",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 FCS(가족성 킬로미크론혈증 증후군)",
+      "category": "기타",
+      "description": {
+        "text": "FCS는 지단백 리파아제 활성 소실로 킬로미크론혈증과 재발성 췌장염이 생기는 희귀 유전 질환이다. 허가 시험의 선정 기준은 공복 TG 880 mg/dL 이상이며 olezarsen 시험은 유전 확인 환자, plozasiran 시험은 유전 확인 또는 임상 진단 환자를 포함했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S43",
+          "S45"
+        ],
+        "note": "APOC3는 FCS의 원인 유전자가 아니라 효과기다. 변이가 아니라 적응증 단위로 구분해 category를 기타로 둔다."
+      },
+      "source_ids": [
+        "S20",
+        "S12",
+        "S43",
+        "S45",
+        "S13"
+      ],
+      "prevalence": [
+        {
+          "name": "FCS 환자 중 최근 10년 내 급성췌장염 병력",
+          "value": "71",
+          "unit": "%",
+          "arm": "olezarsen과 위약 합산",
+          "population": "BALANCE 등록 환자(n=66)",
+          "trial_id": "NCT04568434",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "effect_measure": "proportion"
+        }
+      ],
+      "biomarker": "공복 TG 880 mg/dL 이상(허가 시험 선정 기준), 유전 확인 여부는 시험별로 다름",
+      "modalities": [
+        "안티센스 올리고뉴클레오타이드(GalNAc 접합)",
+        "siRNA(GalNAc 접합)",
+        "유전자 편집(염기편집)"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "V2 sHTG(중증 고중성지방혈증, FCS 제외)",
+      "category": "기타",
+      "description": {
+        "text": "sHTG는 공복 TG 500 mg/dL 이상이며 급성췌장염 위험이 높다. FDA는 olezarsen의 sHTG 적응증을 TG 감소와 급성췌장염 위험 감소로 라벨에 등재했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43",
+          "S14"
+        ],
+        "note": "TG 500 mg/dL 기준은 olezarsen 라벨 기준이다. plozasiran sHTG 시험의 선정 TG 기준은 확인하지 못했다."
+      },
+      "source_ids": [
+        "S43",
+        "S14",
+        "S17"
+      ],
+      "modalities": [
+        "안티센스 올리고뉴클레오타이드(GalNAc 접합)",
+        "siRNA(GalNAc 접합)",
+        "유전자 편집(염기편집)"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "V3 중등도 HTG 고심혈관위험(TG 150-499 mg/dL)",
+      "category": "기타",
+      "description": {
+        "text": "ESSENCE-TIMI 73b는 TG 150-499 mg/dL이며 심혈관 위험이 높은 환자와 TG 500 이상 환자를 함께 등록했다. 이 집단은 FDA 승인 적응증이 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S26"
+        ],
+        "note": "승인 적응증이 아닌 임상 단계 집단이다."
+      },
+      "source_ids": [
+        "S15",
+        "S26",
+        "S16"
+      ],
+      "modalities": [
+        "안티센스 올리고뉴클레오타이드(GalNAc 접합)",
+        "siRNA(GalNAc 접합)"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "V4 APOC3 기능상실 보인자(생식세포)",
+      "category": "변이",
+      "description": {
+        "text": "APOC3의 R19X 무의미 변이, 스플라이스 변이 2종(IVS2+1G>A, IVS3+1G>T), 미스센스 A43T는 낮은 TG와 낮은 관상동맥 질환 위험과 연관되었다. 약물 적응증이 아니라 타깃 가설의 인간 유전학 근거 집단이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S4"
+        ],
+        "note": "약물 선택 바이오마커로 쓰이지 않는다."
+      },
+      "source_ids": [
+        "S5",
+        "S6",
+        "S4"
+      ],
+      "prevalence": [
+        {
+          "name": "APOC3 희귀 변이 4종 중 하나의 이형접합 보인자 비율",
+          "value": "약 0.67",
+          "unit": "%",
+          "population": "Exome Sequencing Project 참여자(유럽 및 아프리카 조상, n=3,734)",
+          "comparability": "single_arm",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V4"
+          ],
+          "effect_measure": "proportion",
+          "note": "논문 서술 약 1/150에서 환산한 값이다(1/150=0.67%). 원문 수치 그대로가 아니라 환산이다."
+        }
+      ],
+      "biomarker": "APOC3 기능상실 유전자형(약물 선택에는 쓰이지 않음)"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "APOC3는 FCS(승인 약물 2건)와 sHTG(olezarsen 승인, plozasiran 심사 중)에서 TG 저하와 급성췌장염 감소가 무작위 3상으로 검증된 표적이며 인간 유전학 근거가 가장 강한 지질 표적 중 하나이나, 심혈관 사건 감소는 결과 시험이 없고(영상 하위연구는 중립) 두 선도 약물이 투여 간격과 적응증을 선점해 후발 진입 여지는 중국 siRNA, 유전자 편집, 병용 조합 같은 모달리티 쪽에 한정된다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S44",
+        "S46",
+        "S14",
+        "S17",
+        "S16",
+        "S5"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "APOC3 저하가 심혈관 사건을 줄이는지는 무작위 결과 시험이 없다. 가장 가까운 ESSENCE 영상 하위연구(n=468)는 TG 63.9% 감소에도 12개월 비석회화 플라크 용적이 위약과 다르지 않았다(차이 2.98%, P=0.36).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "APOC3 저하 계열 이상반응이 약물마다 다르다. olezarsen은 주사부위 반응, 간효소와 간 지방 증가, 혈소판 감소, 과민반응이고 plozasiran은 고혈당(FCS 시험 20% 대 8%)과 LDL-C 상승이다. 중단율은 FCS 7%(olezarsen)와 6%(plozasiran)다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43",
+          "S45"
+        ]
+      },
+      {
+        "text": "선도 두 약물이 투여 간격(olezarsen 월 1회, plozasiran 3개월 1회)과 적응증(FCS, sHTG)을 이미 나눠 가져 신규 진입자는 기존 약물 대비 효능이나 투여 편의성에서 구분되어야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S43",
+          "S45",
+          "S48"
+        ]
+      },
+      {
+        "text": "Sobi와 Ribo 거래 같은 패키지 계약은 APOC3 자산 가치와 분리되지 않고(옵션 6개 프로그램), 금액은 총액 기준이 달라 해석에 주의가 필요하다.",
+        "kind": "company",
+        "certainty": "unverified",
+        "source_ids": [
+          "S52",
+          "S54"
+        ],
+        "note": "원문 미열람. 주의 표를 따름."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "plozasiran sHTG sNDA FDA 결정(PDUFA 목표일)",
+        "expected_date": "2027-05-02",
+        "basis": "회사 보도(재게재본), 우선심사 접수. FDA 문서로는 확인하지 못함",
+        "source_ids": [
+          "S48",
+          "S49"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "CORE-OLE olezarsen sHTG 공개 연장 1차 평가 완료(예정)",
+        "expected_date": "2027-03",
+        "basis": "ClinicalTrials.gov 예정일",
+        "source_ids": [
+          "S27"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "RBD5044 중국 sHTG 2상과 혼합형 이상지질혈증 2상 1차 평가 완료(예정)",
+        "expected_date": "2027-03 및 2027-05-31",
+        "basis": "ClinicalTrials.gov 예정일(NCT07587788은 2027-03, NCT06797401은 2027-05-31)",
+        "source_ids": [
+          "S39",
+          "S40"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "SHASTA-5 plozasiran 급성췌장염 위험군 3상 1차 평가 완료(예정)",
+        "expected_date": "2029-03",
+        "basis": "ClinicalTrials.gov 예정일, 1차 평가변수가 급성췌장염 첫 발생까지 시간",
+        "source_ids": [
+          "S34"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "FCS에서 olezarsen BALANCE(80 mg, 공복 TG 6개월 -43.5%p, 95% CI -69.1 ~ -17.9)와 plozasiran PALISADE(중앙값 -80% 대 -17%)가 무작위 3상 1차 평가변수를 충족했고 FDA가 각각 2024-12-19, 2025-11-18 승인했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S13",
+              "S44",
+              "S46"
+            ]
+          },
+          {
+            "text": "sHTG에서 olezarsen CORE와 CORE2(1,061명)가 TG 1차 평가변수를 충족하고 급성췌장염 비율비 0.15(95% CI 0.05-0.40)를 보였으며 FDA가 2026-06-24 sHTG 적응증을 승인했다. plozasiran SHASTA-3와 SHASTA-4(757명)도 12개월 TG를 충족했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S17",
+              "S44",
+              "S43"
+            ]
+          },
+          {
+            "text": "급성췌장염 감소는 두 약물 모두 사전 지정 1차 평가변수가 아니라 이차 또는 합산 평가이고 사건 수가 적어, 이 범위를 대표로 두어 중으로 제안한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S12",
+              "S14",
+              "S17"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "심혈관 사건 감소를 1차 평가변수로 한 시험은 확인하지 못했고, 가장 가까운 ESSENCE 영상 하위연구는 플라크 용적 평가에서 위약과 차이가 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          {
+            "text": "체계적 문헌고찰과 메타분석(RCT 8건, 1,679명)에서 APOC3 및 ANGPTL3 억제제 전체의 급성췌장염 위험비 0.23(95% CI 0.10-0.51, I2 44.7%)이며 장기 확증이 필요하다고 결론했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 앞선 범위(FCS의 TG 저하, sHTG의 TG 저하)의 등급은 상이다. 인간 유전학 기둥이 상이나 승인 범위가 이미 상이라 보정은 쓰지 않았다. 심혈관 사건 감소는 자료 없음 범위로 대표에서 제외했다. 급성췌장염은 1차 평가변수가 아니어서 중으로 두고 대표로 지정했다(규칙 8, 낮은 쪽).",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "FCS의 TG 저하",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "BALANCE와 PALISADE가 무작위 3상 1차 충족, FDA 승인 2건.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S12",
+                  "S13",
+                  "S44",
+                  "S46"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "sHTG의 TG 저하",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "CORE, CORE2, SHASTA-3, SHASTA-4가 1차 충족, olezarsen FDA 승인 2026-06-24.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S17",
+                  "S44"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "급성췌장염 위험 감소(sHTG와 FCS)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "CORE 합산 비율비 0.15(95% CI 0.05-0.40), SHASTA-3와 SHASTA-4 합산 비율비 0.22(P=0.008). 모두 사전 지정 1차 평가변수가 아니다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ],
+            "note": "olezarsen 라벨은 sHTG에서 급성췌장염 위험 감소를 적응증 문구에 포함한다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "심혈관 사건 감소(결과 시험)",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "APOC3 저하 약물의 심혈관 결과 시험은 확인하지 못했다. 영상 하위연구는 플라크 용적이 중립이었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "자료 없음 범위는 대표로 두지 않는다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "FCS의 TG 저하"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "급성췌장염 위험 감소(sHTG와 FCS)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 미국에 2건이다. olezarsen(FCS 2024-12-19, sHTG 2026-06-24)과 plozasiran(FCS 2025-11-18).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S44",
+              "S46"
+            ]
+          },
+          {
+            "text": "3상 경쟁 프로그램이 plozasiran(sHTG sNDA 심사 중, SHASTA-5 3상 모집 중)과 olezarsen(공개 연장 3상 등)으로 2개 이상이다. 약물 단위로 센다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S48",
+              "S34",
+              "S27"
+            ]
+          },
+          {
+            "text": "2상 이하 경쟁이 중국 siRNA(RBD5044, HRS-7249, Kylo-12)와 염기편집(CS-121)으로 추가되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S39",
+              "S38",
+              "S37",
+              "S41"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "중국 siRNA와 편집 프로그램은 모두 2상 이하이며 sHTG 효능 자료가 공개되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S39",
+              "S38",
+              "S37",
+              "S41"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-24. 대표는 더 치열한 범위(sHTG)로 둔다. FCS도 상이다. 중등도 HTG 고위험 범위는 승인 약물이 없어 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "FCS",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2건(olezarsen, plozasiran). 3상 경쟁은 이미 승인 약물의 확장 시험.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S44",
+                  "S46"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "sHTG",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "olezarsen 승인 2026-06-24, plozasiran 우선심사 sNDA(PDUFA 2027-05-02, 회사 보도).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S44",
+                  "S48"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "중등도 HTG 고심혈관위험",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물 없음. olezarsen ESSENCE 3상과 plozasiran NCT06347133 3상이 완료되었으나 승인 신청은 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S33"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "olezarsen은 sHTG 시험에서 주사부위 반응 12%(50 mg)와 18%(80 mg) 대 위약 2%, 간효소 3배 이상 상승 7%(80 mg) 대 3%이며 라벨에 과민반응과 간효소 이상 경고가 있다. 이상반응으로 인한 중단은 5% 대 2%다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          },
+          {
+            "text": "plozasiran FCS 시험에서 고혈당 20% 대 8%, 두통 16% 대 8%, 구역 14% 대 8%이며 중단 6%(고혈당과 두드러기)다. 평균 LDL-C가 크게 증가하나 12개월 평균은 50 mg/dL 미만이었다. 금기는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S45"
+            ]
+          },
+          {
+            "text": "두 약물의 이상반응은 관리 가능한 수준이고 중단율이 10% 미만이어서 중으로 제안한다. 생명 유지 조직에 발현하는 표적이 아니다(간 발현, 분비 단백질).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S43",
+              "S45"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "같은 표적의 이전 안티센스 volanesorsen은 FCS 시험에서 혈소판 100,000/마이크로리터 미만이 33명 중 15명(위약 0명)이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "text": "마우스 Apoc3 결손에서 백색지방 증가, 인슐린 저항성, 에너지 소비 감소 표현형이 보고되어 장기 대사 영향 확인이 필요하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 낮은 범위 규칙을 따라 중을 대표로 둔다. olezarsen과 plozasiran 모두 중이다. 유전자 편집은 인체 자료가 없어 자료 없음이다. 장기 안전성은 공개 연장 시험(NCT05681351 등) 결과 전까지 3상 12개월 수준이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "안티센스(olezarsen, GalNAc 접합)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "sHTG 중단율 5%, 간효소와 혈소판 경고, 과민반응.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S43"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA(plozasiran)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "고혈당과 LDL-C 상승, FCS 중단율 6%.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S45"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "유전자 편집(CS-121 염기편집)",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "초기 1상 단계로 인체 안전성 자료를 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S41"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "자료 없음 범위는 대표로 두지 않는다."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "FCS에서 승인 약물 2건이 월 1회(olezarsen 80 mg)와 3개월 1회(plozasiran 25 mg) 투여를 이미 확보했고 효능 공백이 작다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43",
+              "S45"
+            ]
+          },
+          {
+            "text": "sHTG에서 olezarsen은 TG와 급성췌장염 위험 감소를 라벨로 확보했고 plozasiran도 3상 두 건과 PDUFA를 앞두었다. 남은 미충족은 심혈관 사건과 장기 안전성에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43",
+              "S17",
+              "S48"
+            ]
+          },
+          {
+            "text": "미진입 영역은 중등도 HTG 고위험 집단, 심혈관 결과, 유전자 편집(일회성 치료), 병용 조합(PCSK9 등)이나 모두 선도 약물이나 후발 프로그램이 시도 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S15",
+              "S41",
+              "S52"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "선도 약물에도 LDL-C 상승, 혈소판과 간효소, 혈당 이상반응이 남아 있어 안전성 공백은 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43",
+              "S45"
+            ]
+          },
+          {
+            "text": "중등도 HTG 고위험 집단의 심혈관 결과 시험은 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 낮은 범위(FCS)를 대표로 둔다. 가장 앞선 범위(sHTG, 미승인 plozasiran 포함)는 중, 중등도 HTG 고위험 범위는 중으로 제안한다. FCS 모집단이 작아(희귀 질환) 공백이 작다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "FCS",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "승인 2건이 두 투여 간격을 선점, 남은 공백이 적다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S43",
+                  "S45"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "sHTG(급성췌장염 위험 포함)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "olezarsen이 라벨로 선점했으나 plozasiran 승인 전이며 심혈관 결과와 장기 안전성 공백이 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S43",
+                  "S48"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "중등도 HTG 고심혈관위험",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물이 없고 심혈관 결과 시험이 없다. ESSENCE 영상은 중립.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "APOC3는 분비 단백질로 TG 풍부 지단백(VLDL)과 HDL의 구성 성분이다. 여러 곡선형 나선이 유연한 힌지로 연결되어 곡면 미셀 표면을 감싸는 구조다(UniProt 기능 서술).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S10"
+        ],
+        "note": "아미노산 수는 확인하지 않아 적지 않았다."
+      },
+      {
+        "text": "Open Targets 연관 질환 458건 중 상위는 고중성지방혈증(0.63), APOC3 결핍(0.61), 관상동맥 질환(0.59), 가족성 지단백 리파아제 결핍(0.55), 가족성 킬로미크론혈증 증후군(0.54)이다. 이 점수는 임상 성공확률이 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "간에서 VLDL1 조립과 분비를 촉진하고, 세포 밖에서는 지단백 리파아제를 억제하고 간의 잔류 지단백 수용체 흡수를 막아 TG 풍부 지단백 가수분해와 제거를 늦춘다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S10",
+          "S11"
+        ]
+      },
+      {
+        "text": "Reactome은 apoC-III가 HDL에서 킬로미크론으로 이동해 킬로미크론 성숙과 잔류 입자로의 변환에 참여하는 사건을 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "text": "결손은 TG 저하와 연관된다. 인간 기능상실 보인자의 TG는 비보인자보다 39%에서 44% 낮았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S6"
+        ],
+        "note": "인간 사례의 건강 영향은 아래 인간 유전학 기둥에 정리한다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "apoC-III 과다는 리파아제 억제와 잔류 입자 제거 지연으로 TG 풍부 지단백이 쌓이게 한다. FCS는 지단백 리파아제 활성 소실로 킬로미크론이 극단적으로 쌓이는 질환이며, APOC3 억제제는 FCS 원인이 아니라 TG 제거를 막는 효과기를 줄이는 약물 표적이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S12",
+          "S10"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "고중성지방혈증(TG 풍부 지단백 증가)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "APOC3 기능상실 이형접합 보인자는 TG가 39%(Exome Sequencing Project, 보인자 1/150)에서 44%(Copenhagen 일반인구 연구) 낮고 APOC3 수치도 낮다. 방향이 독립 코호트에서 일치한다. Open Targets 고중성지방혈증 연관 점수 0.63(유전 연관 0.78).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V4",
+          "V2"
+        ]
+      },
+      {
+        "name": "관상동맥 질환과 허혈성 심혈관 질환(유전 인과 근거)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "APOC3 희귀 변이 보인자의 관상동맥 질환 위험이 40% 낮고(OR 0.60, 95% CI 0.47-0.75, 보인자 498명 대 비보인자 110,472명) 일반인구 코호트에서 허혈성 혈관 질환 HR 0.59(95% CI 0.41-0.86), 허혈성 심장 질환 HR 0.64(0.41-0.99)였다. 약물 표적 멘델 무작위화는 APOC3 저하가 심혈관 질환 예방을 지지한다고 보고했다(초록 본문 미열람).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S9",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V4",
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "FCS의 TG 감소",
+        "stage": "승인",
+        "regions": [
+          "미국(FDA)",
+          "EU(olezarsen, 보도 제목 확인, 날짜 미확인)"
+        ],
+        "basis": {
+          "text": "olezarsen(TRYNGOLZA)은 FCS 성인의 TG 감소 적응증으로 2024-12-19 FDA 승인(80 mg 월 1회). plozasiran(REDEMPLO)은 FCS 성인의 TG 감소로 2025-11-18 FDA 승인(25 mg 3개월 1회). EU는 olezarsen FCS 승인 보도 제목만 확인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S43",
+            "S46",
+            "S45",
+            "S51"
+          ],
+          "note": "plozasiran의 미국 외 승인과 volanesorsen의 승인 지역은 확인하지 못했다. volanesorsen은 Open Targets에서 승인 단계이나 openFDA 승인 기록은 없다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "sHTG의 TG 감소",
+        "stage": "승인",
+        "regions": [
+          "미국(FDA, olezarsen)",
+          "EU(olezarsen, 보도 제목과 주소 날짜 2026-11-16)"
+        ],
+        "basis": {
+          "text": "olezarsen이 TG 500 mg/dL 이상 sHTG 성인의 TG 감소 적응증으로 효능 보충 신청이 2026-06-24 FDA 승인되었다(50 mg 월 1회, 필요 시 80 mg). plozasiran sHTG sNDA는 우선심사 접수, PDUFA 2027-05-02(회사 보도).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S43",
+            "S48",
+            "S50"
+          ],
+          "note": "plozasiran 항목은 회사 보도 재게재본의 제목과 요약만 확인했고 FDA 문서로는 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "sHTG의 급성췌장염 위험 감소",
+        "stage": "승인",
+        "regions": [
+          "미국(FDA, olezarsen)"
+        ],
+        "basis": {
+          "text": "olezarsen 라벨 적응증이 sHTG 성인에서 TG와 급성췌장염 위험 감소를 함께 적는다. CORE와 CORE2의 급성췌장염 비율비는 0.15(95% CI 0.05-0.40). plozasiran은 SHASTA-3와 SHASTA-4 합산에서 100 환자-년당 1건 대 5건(비율비 0.22, P=0.008).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S14",
+            "S17"
+          ],
+          "note": "급성췌장염은 사전 지정 1차 평가변수가 아니다. plozasiran 급성췌장염 라벨 문구는 승인 전이다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "name": "중등도 HTG 고심혈관위험의 TG 감소",
+        "stage": "임상",
+        "regions": [
+          "미국(FDA)"
+        ],
+        "basis": {
+          "text": "ESSENCE-TIMI 73b에서 olezarsen이 중등도 HTG에서 TG를 위약 대비 50 mg -58.4%p, 80 mg -60.6%p 낮췄다(3상). 승인 적응증으로는 등재되어 있지 않다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S43"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "심혈관 사건 감소(결과 시험)",
+        "stage": "미확인",
+        "regions": [
+          "미국(FDA)"
+        ],
+        "basis": {
+          "text": "APOC3 저하 약물의 심혈관 결과 시험은 ClinicalTrials.gov 조회에서 확인하지 못했다. ESSENCE 영상 하위연구는 비석회화 플라크 용적이 위약과 같았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S26"
+          ],
+          "note": "ClinicalTrials.gov 질의어 조합 조회로 확인한 범위이며 모든 시험을 보장하지 않는다."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "간세포에서 APOC3 mRNA를 줄여 apoC-III 생성을 낮추는 억제 방식이다. 안티센스(olezarsen, GalNAc 접합, 월 1회), siRNA(plozasiran, GalNAc 접합, 3개월 1회), 염기편집(CS-121, 초기 1상) 접근이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43",
+          "S45",
+          "S41"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Open Targets 약물 목록은 olezarsen(승인), volanesorsen(승인), volanesorsen sodium(2상) 3건으로 모두 올리고뉴클레오타이드다. plozasiran은 목록에 없다(지연 가능).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "직접 결합 단백질 상대 목록은 조회하지 않았다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 경로 4개: Chylomicron assembly(R-HSA-8963888), Chylomicron remodeling(R-HSA-8963901), HDL remodeling(R-HSA-8964058), Retinoid metabolism and transport(R-HSA-975634).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 16건. TG 감소, VLDL 콜레스테롤 감소, LDL과 HDL 콜레스테롤 감소, 지질 항상성 이상 외에 백색지방 증가, 인슐린 저항성, 에너지 소비 감소, 케톤체 증가가 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "표시 범위는 상위 10건이다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "APOC3는 간 분비 단백질이며 종양 세포주 의존성 자료를 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "안티센스와 siRNA는 간에서 APOC3 mRNA를 줄여 TG를 50-80% 낮춘다(olezarsen sHTG 6개월 위약 보정 -49%p에서 -72%p, plozasiran SHASTA-3와 SHASTA-4 12개월 -45%p, -47%p). 효과는 간 표적이라 전신 노출과 무관한 간세포 전달 효율에 좌우된다. 염기편집은 일회성 효과가 기대되나 안전성 자료가 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S17",
+            "S41"
+          ],
+          "note": "시험 간 직접 비교가 아님."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "지단백 리파아제 활성(억제 해제), TG 풍부 지단백 제거, apoB-48 감소(olezarsen 라벨 FCS -76%p), 잔류 콜레스테롤, 비HDL 콜레스테롤.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S43",
+            "S14"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈중 apoC-III(BALANCE 80 mg에서 위약 대비 -73.7%p), 공복 TG, apoB-48, 잔류 콜레스테롤, 비HDL 콜레스테롤이 시험에서 쓰였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S14",
+            "S43"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "LDL-C가 오르는 현상(olezarsen FCS +55%p, plozasiran FCS +92%p, 위약 보정)이 TG 풍부 입자가 LDL로 전환되는 보상 경로로 해석되나 LDL-C 기저값이 낮아 절대 수치는 낮게 유지된다. 기전은 본 조회에서 개별 문헌으로 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S43",
+            "S45"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "간 APOC3 발현 → apoC-III 분비 → 지단백 리파아제와 잔류 수용체 억제 → TG 풍부 지단백 축적 → 고중성지방혈증, 급성췌장염 위험, 잔류 콜레스테롤 증가. APOC3 mRNA 억제는 이 경로를 되돌린다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S10",
+            "S11"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome 사건 2건을 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다(미조회). 지단백 리파아제 억제는 UniProt 서술과 문헌에서 가져온 것이라 간선에 넣지 않았다. 간선에 점수는 없다.",
+        "edges": [
+          {
+            "source": "APOC3(HDL의 apoC-III)",
+            "target": "킬로미크론",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-174660",
+            "context_dependent": false,
+            "note": "nascent chylomicron + spherical HDL:apoC-II:apoC-III:apoE => spherical HDL + chylomicron",
+            "interaction_type": "complex formation"
+          },
+          {
+            "source": "APOC3(HDL의 apoC-III)",
+            "target": "킬로미크론 잔류 입자",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-174690",
+            "context_dependent": false,
+            "note": "TG-depleted chylomicron + spherical HDL => chylomicron remnant + spherical HDL 복합체(apoC-III 포함)",
+            "interaction_type": "complex formation"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상에서는 apoC-III가 TG 풍부 지단백 제거를 조절하고, 병적 상태에서는 과다한 apoC-III가 리파아제와 잔류 수용체를 억제해 TG가 쌓이며, 안티센스, siRNA, 염기편집이 간의 APOC3 mRNA나 유전자 단계에서 이를 막는 지점을 비교하는 그림",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "APOC3 희귀 기능상실 변이 보인자의 TG는 39% 낮고 관상동맥 질환 위험이 40% 낮았다(OR 0.60, 95% CI 0.47-0.75, 보인자 498명, 비보인자 110,472명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "독립된 일반인구 코호트(Copenhagen, 75,725명)에서 기능상실 이형접합이 비공복 TG 44% 낮고 허혈성 혈관 질환 HR 0.59(0.41-0.86), 허혈성 심장 질환 HR 0.64(0.41-0.99)였다. APOC3 null 변이 연구(Pollin, Science 2008)는 제목에서 유리한 지질 프로필과 심장 보호 시사를 보고한다(초록 본문 미열람).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S4"
+          ]
+        },
+        {
+          "text": "APOC3 기능상실, 잔류 콜레스테롤, LDL-C, 심혈관 위험을 다룬 매개 및 메타분석(137,895명)과 약물 표적 멘델 무작위화 연구가 같은 방향이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "중국인 인구 연구가 APOC3가 허혈성 혈관 질환 위험의 예측 인자가 아닐 수 있다고 보고했다(F1000Res 2014, 제목 수준 확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "본문과 표본 크기는 열람하지 않았다. 인구 간 일관성 확인이 후속 과제다."
+        },
+        {
+          "text": "유전적 저하는 평생 노출 효과이고 약물 투여 후 심혈관 사건 감소는 확인되지 않았다(ESSENCE 영상 하위연구 중립).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "이 기둥은 유전자와 질환의 인과(생식세포 기능상실과 관상동맥 질환 보호)를 지지하며 FCS와 sHTG 적응증 자체의 인과(APOC3는 FCS의 원인이 아님)를 뜻하지 않는다. 인간 유전학 상 후보로 PMID 24941081, 24941082, 19074352, 29348120을 제목으로 확인했고 초록 수치는 24941081, 24941082만 직접 읽었다. 사용자 확정이 필요하다."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Open Targets 마우스 Apoc3 결손 표현형에 TG, VLDL, 총 콜레스테롤 감소가 있다(16건).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "약물 억제 효과는 마우스가 아니라 사람 3상에서 직접 확인되었다(안티센스, siRNA).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S17"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "마우스 결손은 백색지방 증가, 인슐린 저항성, 에너지 소비 감소를 함께 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "마우스 결손 자료는 Open Targets 표현형 목록만 확인했고 원 논문과 약리학적 억제의 독립 동물 모델 재현은 확인하지 못했다. 사람 임상이 앞서 있어 전임상 의존도는 낮다."
+    },
+    "clinical_poc": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "무작위 3상 1차 평가변수 충족: BALANCE(FCS), PALISADE(FCS), CORE, CORE2, SHASTA-3, SHASTA-4(sHTG). FDA 승인 olezarsen(2건), plozasiran(1건).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13",
+            "S14",
+            "S17",
+            "S44",
+            "S46"
+          ]
+        },
+        {
+          "text": "급성췌장염은 olezarsen BALANCE에서 위약 11건 대 olezarsen 각 군 1건(비율비 0.12, 95% CI 0.02-0.66), CORE 합산 0.15, SHASTA-3와 SHASTA-4 합산 0.22였으나 사전 지정 1차 평가변수가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S14",
+            "S17"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "ESSENCE 영상 하위연구(n=468)에서 TG 63.9% 감소, 잔류 콜레스테롤 71.9% 감소에도 12개월 비석회화 플라크 용적이 위약과 같았다(2.98%, 95% CI -3.4 ~ 9.3, P=0.36).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대표 범위는 가장 낮은 범위인 급성췌장염 감소(중)다. 가장 앞선 범위(FCS와 sHTG의 TG 저하)는 상이다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "FCS와 sHTG의 TG 저하",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 6건에서 1차 충족, FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S12",
+                "S14",
+                "S17",
+                "S44",
+                "S46"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "급성췌장염 위험 감소",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "합산 비율비 0.15(olezarsen)와 0.22(plozasiran). 1차 평가변수 아님.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S14",
+                "S17"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "심혈관 사건 감소",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "결과 시험 없음. 영상 하위연구는 중립.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S16"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "자료 없음 범위는 대표로 두지 않는다."
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 모델의 지단백 구성이 사람과 다르다는 점과 apoC-III 약리 억제의 설치류 자료는 본 조회에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "미확인"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "olezarsen과 plozasiran의 종간 교차반응성 자료는 조회하지 않았다. 중국 연구에서 GalNAc siRNA의 종간 전환 모델(PMID 40317426)이 있으나 본 파일에서 인용하지 않았다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈중 apoC-III, 공복 TG, apoB-48, 잔류 콜레스테롤, 비HDL 콜레스테롤이 PD 지표로 쓰였다. BALANCE 80 mg에서 apoC-III는 위약 대비 -73.7%p였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12",
+          "S14",
+          "S43"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "TG를 크게 낮췄으나 LDL-C가 오른다. olezarsen 라벨 FCS LDL-C 위약 보정 +55%, sHTG(CORE와 CORE2) +37%에서 +62%. plozasiran FCS +92%. apoB 총량은 FCS에서 olezarsen +12%, plozasiran +15%로 오히려 증가하고 sHTG에서 olezarsen은 -1%에서 -9%였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43",
+          "S45"
+        ]
+      },
+      {
+        "text": "TG와 잔류 콜레스테롤이 크게 줄어도 관상동맥 플라크 용적이 줄지 않았다(ESSENCE 영상).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "olezarsen FCS 50 mg 용량은 6개월 TG 감소가 유의하지 않았다(-22.4%p, P=0.08). 80 mg만 유의했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "APOC3 저하가 사람에서 심혈관 사건을 줄이는지(유전적 평생 효과 대비 약물 투여 기간 효과)",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "미확인. 결과 시험이 없다."
+      },
+      {
+        "text": "TG 저하 정도와 급성췌장염 감소의 관계, FCS 외 sHTG에서 급성췌장염을 사전 지정 평가변수로 입증할 수 있는지(SHASTA-5가 1차 평가변수로 검증 중)",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "미확인"
+      },
+      {
+        "text": "SHASTA-5(plozasiran, 급성췌장염 위험군)는 급성췌장염 첫 발생까지 시간을 1차 평가변수로 하며 1차 평가 완료 예정은 2029-03이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "안티센스 올리고뉴클레오타이드(olezarsen, GalNAc 접합)",
+        "binding_site": "APOC3 mRNA(간세포) 분해 유도. 피하 월 1회(FCS 80 mg, sHTG 50 mg에서 80 mg)",
+        "resistance": "내성 근거 없음. 이상반응 관리가 주 한계",
+        "assessment": {
+          "text": "FDA 승인(FCS 2024-12-19, sHTG 2026-06-24). 라벨 기준 sHTG 6개월 위약 보정 TG -49%에서 -72%, FCS -43%(95% CI -74 ~ -11).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S43"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "modality": "siRNA(plozasiran, GalNAc 접합)",
+        "binding_site": "APOC3 mRNA(간세포) RNA 간섭. 피하 3개월 1회 25 mg",
+        "resistance": "내성 근거 없음. 고혈당과 LDL-C 상승이 주 한계",
+        "assessment": {
+          "text": "FCS FDA 승인(2025-11-18). sHTG 3상 두 건에서 12개월 TG 위약 보정 -45%p와 -47%p, 급성췌장염 100 환자-년당 1건 대 5건. sHTG는 sNDA 심사 중.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46",
+            "S45",
+            "S17",
+            "S48"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "modality": "유전자 편집(염기편집, CS-121)",
+        "binding_site": "APOC3 유전자(간)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "초기 1상(FCS 모집 중, sHTG 모집 전). 인체 효능과 안전성 자료는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S42"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "항체와 소분자(apoC-III 직접 결합)",
+        "binding_site": "미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "Open Targets 소분자 tractability에서 승인, 임상, 결합 리간드, 포켓 항목이 모두 거짓이다. 임상 단계 항체나 소분자는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "간 발현이 주이며 분비 단백질이다. 조직별 발현량(HPA, GTEx)은 본 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "GalNAc 접합 약물이 간세포를 겨냥한다는 점은 라벨 약물 설명에 근거하며 조직 분포는 별도 확인 필요."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "LDL-C 상승이 on-target 영향으로 보이는 소견이다. olezarsen FCS LDL-C 위약 보정 +55%(라벨은 74% 환자에서 LDL-C 70 mg/dL 미만 유지), plozasiran FCS +92%(12개월 평균 50 mg/dL 미만).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S45"
+          ],
+          "note": "on-target 귀속은 TG 풍부 입자의 LDL 전환 해석이며 본 조회에서 문헌 확인하지 않았다."
+        },
+        {
+          "text": "간 지방과 간효소 증가(olezarsen 라벨 경고, CORE 용량 의존 간 지방 분율 증가).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43",
+            "S14"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "안티센스 계열에서 혈소판 감소가 나타났다. volanesorsen FCS 시험에서 혈소판 100,000/마이크로리터 미만 15/33명(위약 0), olezarsen FCS 혈소판 감소 12% 대 4%, CORE에서 80 mg 용량에서 혈소판 100,000 미만이 더 흔했다. 모든 주사 제제에서 주사부위 반응이 흔했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S43",
+            "S14"
+          ]
+        },
+        {
+          "text": "plozasiran 라벨은 고혈당 위험을 명시한다. 당뇨 병력이 없는 환자에서 고혈당 발생 40% 대 위약 20%(25 mg, FCS). olezarsen도 FCS에서 당뇨 병력이 없는 환자의 고혈당 52% 대 35%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S43"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "치료역 산출 자료를 확보하지 못했다. olezarsen sHTG에서 80 mg은 50 mg보다 TG를 더 낮췄으나 간효소 3배 이상 상승이 7% 대 3%로 많았다(라벨). FCS에서는 50 mg이 유의하지 않아 80 mg만 승인되었다."
+      },
+      "toxicity_items": [
+        {
+          "event": "주사부위 반응",
+          "rate": "olezarsen sHTG 12%(50 mg), 18%(80 mg) 대 위약 2%. FCS 19% 대 9%",
+          "drug": "olezarsen",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 이상반응 표. 중단 사유 중 가장 흔한 것이 주사부위 반응.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "혈소판 감소",
+          "rate": "FCS 12% 대 위약 4%(olezarsen). 평균 혈소판 감소폭 6%에서 10%, 대출혈 없음",
+          "drug": "olezarsen",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 이상반응 표와 임상검사 항목.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "간효소 3배 이상 상승",
+          "rate": "sHTG 7%(80 mg), 3%(50 mg), 3%(위약)",
+          "drug": "olezarsen",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 및 주의사항 5.2.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "과민반응(기관지 경련, 홍반, 안면 부종, 두드러기)",
+          "rate": "빈도 미확인(FCS 중단 사유 중 가장 흔함, 중단율 7%)",
+          "drug": "olezarsen",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 5.1, 금기 4.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "고혈당",
+          "rate": "plozasiran FCS 20% 대 위약 8%. 당뇨 병력 없는 환자 40% 대 20%",
+          "drug": "plozasiran",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 이상반응 표. 중단 사유에 고혈당 포함.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S45"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "LDL-C 상승",
+          "rate": "위약 보정 olezarsen FCS +55%, sHTG(CORE와 CORE2) +37%에서 +62%. plozasiran FCS +92%",
+          "drug": "olezarsen, plozasiran",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TG 풍부 입자가 LDL로 전환되는 효과로 해석. 임상적 의미는 미확인.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S43",
+              "S45"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "혈소판 100,000/마이크로리터 미만",
+          "rate": "volanesorsen FCS 15/33명 대 위약 0",
+          "drug": "volanesorsen",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "APPROACH 3상.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "FCS 유병률",
+          "value": "미확인",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "본 파일에서 출처를 확인하지 못했다. 추정하지 않았다."
+        },
+        {
+          "name": "sHTG 유병률(TG 500 mg/dL 이상)",
+          "value": "미확인",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "본 파일에서 출처를 확인하지 못했다. 추정하지 않았다."
+        },
+        {
+          "name": "sHTG 시험 등록 환자 중 10년 내 췌장염 병력",
+          "value": "15",
+          "unit": "%",
+          "arm": "olezarsen과 위약 합산",
+          "population": "CORE와 CORE2 합산(n=1,061)",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S43"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "effect_measure": "proportion",
+          "note": "라벨 서술(Trial 2 19%, Trial 3 10%). 분자와 분모는 라벨에 없다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "olezarsen FCS(BALANCE)",
+          "criterion": "유전 확인 FCS, 공복 TG 880 mg/dL 이상",
+          "assay": "공복 TG, FCS 유전 검사",
+          "source_ids": [
+            "S43",
+            "S12"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "olezarsen sHTG(CORE, CORE2)",
+          "criterion": "공복 TG 500 mg/dL 이상, 최적 배경 지질강하 요법",
+          "assay": "공복 TG",
+          "source_ids": [
+            "S43"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "olezarsen ESSENCE",
+          "criterion": "TG 150-499 mg/dL이며 심혈관 위험이 높거나 TG 500 이상",
+          "assay": "공복 TG",
+          "source_ids": [
+            "S15"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "plozasiran FCS(PALISADE)",
+          "criterion": "유전 확인 또는 임상 진단 FCS, 스크리닝 공복 TG 880 mg/dL 이상(지질강하 요법 불응)",
+          "assay": "공복 TG, 유전 검사 또는 임상 기준",
+          "source_ids": [
+            "S45",
+            "S13"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "plozasiran sHTG(SHASTA-3, SHASTA-4)",
+          "criterion": "sHTG(TG 선정 기준 상세는 확인하지 못함)",
+          "assay": "공복 TG",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인된 동반진단은 없다. 선정은 공복 TG 컷오프(500, 880 mg/dL)와 FCS 유전 확인 여부이며 plozasiran FCS 시험은 임상 진단 환자도 포함해 시험 간 모집단이 같지 않다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S43",
+            "S45",
+            "S12",
+            "S13"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "note": "출처 확인 전이라 추정하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준 2026-12-24. 검색: ClinicalTrials.gov API v2 intr=olezarsen, plozasiran, ARO-APOC3, volanesorsen, APOC3(조건 hypertriglyceridemia), HRS-7249, Kylo-12, SR122 또는 RBD5044, 용어 APOC3 siRNA; openFDA drugsfda와 label(TRYNGOLZA, REDEMPLO, volanesorsen); Open Targets drugAndClinicalCandidates(3건: olezarsen, volanesorsen, volanesorsen sodium). 약물 단위로 세었고 연구자 주도 임상은 제외했다. 후보 파일의 Sobi와 Ribo 조합 SR122(APOC3와 PCSK9 siRNA 조합)는 ClinicalTrials.gov에서 SR122 검색으로 확인하지 못했다(PCSK9 파일과 교차 참조 필요). 비 APOC3 중성지방 약물(ANGPTL3 계열 evinacumab 등)은 집계에서 제외했다.",
+      "programs": [
+        {
+          "drug": "olezarsen (TRYNGOLZA, ISIS 678354, AKCEA-APOCIII-LRx)",
+          "company": "Ionis(EU 상업화는 Sobi 보도 제목 확인)",
+          "modality": "안티센스(GalNAc 접합)",
+          "highest_phase": "승인",
+          "indication": "FCS 성인 TG 감소, sHTG 성인 TG 감소와 급성췌장염 위험 감소",
+          "status": "FDA FCS 승인 2024-12-19, sHTG 보충 승인 2026-06-24. 라벨 효력 2026-07-03. EU 승인(FCS, sHTG)은 보도 제목 수준 확인. 소아 FCS 3상과 CORE-OLE 진행 중",
+          "source_ids": [
+            "S44",
+            "S43",
+            "S12",
+            "S14",
+            "S15",
+            "S23",
+            "S24",
+            "S25",
+            "S28",
+            "S27",
+            "S29",
+            "S51",
+            "S50"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "line": "만성 투여",
+          "key_trials": [
+            "NCT04568434",
+            "NCT05079919",
+            "NCT05552326",
+            "NCT05610280",
+            "NCT05681351"
+          ],
+          "note": "중등도 HTG 고위험(ESSENCE)은 3상 완료이나 승인 신청 미확인.",
+          "approved_regions": [
+            "미국",
+            "EU(보도 제목 확인)"
+          ]
+        },
+        {
+          "drug": "plozasiran (REDEMPLO, ARO-APOC3, VSA001, SAR449124)",
+          "company": "Arrowhead(중국 Visirna)",
+          "modality": "siRNA(GalNAc 접합)",
+          "highest_phase": "승인",
+          "indication": "FCS 성인 TG 감소(승인). sHTG는 sNDA 심사 중",
+          "status": "FDA FCS 승인 2025-11-18, 라벨 효력 2026-08-25. sHTG sNDA 우선심사 접수, PDUFA 2027-05-02(회사 보도). SHASTA-3, SHASTA-4 완료, SHASTA-5(급성췌장염 위험군)와 SHASTA-10(공개 연장) 진행 중. NCT06347133 3상 완료(결과 미확인)",
+          "source_ids": [
+            "S46",
+            "S45",
+            "S13",
+            "S17",
+            "S18",
+            "S19",
+            "S30",
+            "S31",
+            "S32",
+            "S48",
+            "S34",
+            "S35",
+            "S33",
+            "S36"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "line": "만성 투여",
+          "key_trials": [
+            "NCT05089084",
+            "NCT06347003",
+            "NCT06347016",
+            "NCT06880770",
+            "NCT06822790"
+          ],
+          "note": "중국 FCS 3상(NCT05902598, 후원자 Visirna)은 완료. 중국 승인 여부는 미확인.",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "volanesorsen (Waylivra, ISIS 304801, IONIS-APOCIIIRx)",
+          "company": "Ionis와 Akcea",
+          "modality": "안티센스(비접합)",
+          "highest_phase": "승인",
+          "indication": "FCS(승인 지역은 미확인. Open Targets 승인 단계)",
+          "status": "Open Targets에 승인 단계 표기. openFDA 승인 기록 없음(미국 미승인). APPROACH 3상(NCT02211209) 완료, 혈소판 감소로 모니터링 부담. 현재 상업 상태 미확인",
+          "source_ids": [
+            "S1",
+            "S47",
+            "S20",
+            "S21"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "line": "만성 투여",
+          "key_trials": [
+            "NCT02211209",
+            "NCT02300233"
+          ],
+          "note": "olezarsen 이전 세대로 GalNAc 비접합이다. 후속은 olezarsen으로 대체된 것으로 보이나 확인하지 못했다."
+        },
+        {
+          "drug": "RBD5044",
+          "company": "Ribo(Suzhou Ribo Life Science, Ribocure, Ribotek)",
+          "modality": "siRNA(APOC3)",
+          "highest_phase": "2상",
+          "indication": "혼합형 이상지질혈증과 중국 고중성지방혈증",
+          "status": "혼합형 이상지질혈증 2상(NCT06797401) 활성, 비모집, 1차 평가 완료 2027-05-31 예정. 중국 HTG 2상(NCT07587788) 활성, 1차 평가 완료 2027-03 예정. 1상 완료(NCT05539651)",
+          "source_ids": [
+            "S39",
+            "S40"
+          ],
+          "variant_ids": [
+            "V2",
+            "V3"
+          ],
+          "key_trials": [
+            "NCT06797401",
+            "NCT07587788"
+          ],
+          "note": "Sobi와 Ribo 옵션 거래에 포함된 프로그램인지(SR122와의 관계)는 원문 미열람이라 확인하지 못했다."
+        },
+        {
+          "drug": "HRS-7249",
+          "company": "Fujian Shengdi(Hengrui 계열 추정, 미확인)",
+          "modality": "siRNA(GalNAc 접합 APOC3)",
+          "highest_phase": "2상",
+          "indication": "고중성지방혈증과 혼합형 고지혈증",
+          "status": "공개 연장 2상(NCT07799688) 모집 중, 1차 평가 완료 2028-10-15 예정. 별도 2상(NCT07100418, NCT07308392) 진행",
+          "source_ids": [
+            "S38"
+          ],
+          "variant_ids": [
+            "V2",
+            "V3"
+          ],
+          "key_trials": [
+            "NCT07799688"
+          ],
+          "note": "Hengrui 계열이라는 점은 후원자 이름에서 추정한 것이며 확인하지 못했다."
+        },
+        {
+          "drug": "Kylo-12",
+          "company": "Kylonova(Xiamen) Biopharma",
+          "modality": "siRNA(APOC3)",
+          "highest_phase": "2상",
+          "indication": "sHTG",
+          "status": "2상(NCT07990671) 모집 전, 시작 2026-12, 1상 단일 용량 상승 시험 진행(NCT06783881)",
+          "source_ids": [
+            "S37"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "key_trials": [
+            "NCT07990671"
+          ]
+        },
+        {
+          "drug": "CS-121",
+          "company": "CorrectSequence Therapeutics",
+          "modality": "염기편집(APOC3)",
+          "highest_phase": "1상",
+          "indication": "FCS와 sHTG",
+          "status": "초기 1상 FCS(NCT07176923) 모집 중, sHTG(NCT07657780) 모집 전",
+          "source_ids": [
+            "S41",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "key_trials": [
+            "NCT07176923",
+            "NCT07657780"
+          ],
+          "note": "highest_phase는 초기 1상(early phase 1)을 1상으로 표기했다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "olezarsen",
+        "trial_id": "NCT05079919",
+        "metrics": [
+          {
+            "name": "CORE 6개월 공복 TG 위약 보정 변화",
+            "value": "-72.2",
+            "unit": "%p",
+            "arm": "olezarsen 80 mg 월 1회",
+            "population": "sHTG(CORE, n=617)",
+            "trial_id": "NCT05079919",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "ci": "50 mg -62.9%p. P<0.001",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "CORE2 6개월 공복 TG 위약 보정 변화",
+            "value": "-54.5",
+            "unit": "%p",
+            "arm": "olezarsen 80 mg 월 1회",
+            "population": "sHTG(CORE2, n=444 분석)",
+            "trial_id": "NCT05552326",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "ci": "50 mg -49.2%p. P<0.001",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "급성췌장염 비율비(CORE와 CORE2 합산)",
+            "value": "0.15",
+            "arm": "olezarsen 50 mg와 80 mg",
+            "population": "sHTG(n=1,061)",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "ci": "95% CI 0.05-0.40, P<0.001",
+            "effect_measure": "rate",
+            "comparator": "위약",
+            "note": "사전 지정 1차 평가변수 아님."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "sHTG 이상반응 중 주사부위 반응 12%와 18%(위약 2%), 간효소 상승 3%와 4%(위약 1%), 간효소 3배 이상 상승 80 mg 7%. 이상반응 중단 5% 대 2%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "olezarsen",
+        "trial_id": "NCT04568434",
+        "metrics": [
+          {
+            "name": "BALANCE 6개월 공복 TG 위약 보정 변화",
+            "value": "-43.5",
+            "unit": "%p",
+            "arm": "olezarsen 80 mg 월 1회",
+            "population": "유전 확인 FCS(n=66)",
+            "trial_id": "NCT04568434",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -69.1 ~ -17.9, P<0.001. 50 mg -22.4%p, P=0.08",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "note": "FDA 라벨은 -43%(95% CI -74 ~ -11, P=0.0084)로 신뢰구간 산출 방식이 다르다."
+          },
+          {
+            "name": "급성췌장염 발생 건수(53주)",
+            "value": "1",
+            "unit": "건",
+            "arm": "olezarsen 각 군",
+            "population": "FCS",
+            "trial_id": "NCT04568434",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "비율비 0.12, 95% CI 0.02-0.66",
+            "effect_measure": "count",
+            "comparator": "위약 11건"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "FCS 이상반응 주사부위 반응 19% 대 9%, 혈소판 감소 12% 대 4%, 관절통 9% 대 0%. 중단 7%(주로 과민반응).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "plozasiran",
+        "trial_id": "NCT05089084",
+        "metrics": [
+          {
+            "name": "PALISADE 10개월 공복 TG 중앙값 변화",
+            "value": "-80",
+            "unit": "%",
+            "arm": "plozasiran 25 mg 3개월 1회",
+            "population": "FCS(n=75, 25 mg 26명)",
+            "trial_id": "NCT05089084",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S45"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "위약 -17%. 라벨 중앙값 차이 -58.7%(95% CI -89.6 ~ -27.9)",
+            "effect_measure": "median",
+            "comparator": "위약"
+          },
+          {
+            "name": "PALISADE 급성췌장염 오즈비",
+            "value": "0.17",
+            "arm": "plozasiran 25 mg와 50 mg",
+            "population": "FCS",
+            "trial_id": "NCT05089084",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI 0.03-0.94, P=0.03",
+            "effect_measure": "odds_ratio",
+            "comparator": "위약",
+            "note": "사전 지정 핵심 이차 평가변수."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "FCS 이상반응 고혈당 20% 대 8%, 두통 16% 대 8%, 구역 14% 대 8%, 주사부위 반응 10% 대 4%. 중단 6%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S45"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "plozasiran",
+        "trial_id": "NCT06347003",
+        "metrics": [
+          {
+            "name": "SHASTA-3 12개월 TG 위약 보정 변화",
+            "value": "-45",
+            "unit": "%p",
+            "arm": "plozasiran 25 mg 3개월 1회",
+            "population": "sHTG(NCT06347003, 등록 446명)",
+            "trial_id": "NCT06347003",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "ci": "95% CI -51 ~ -38",
+            "effect_measure": "median",
+            "comparator": "위약"
+          },
+          {
+            "name": "SHASTA-4 12개월 TG 위약 보정 변화",
+            "value": "-47",
+            "unit": "%p",
+            "arm": "plozasiran 25 mg 3개월 1회",
+            "population": "sHTG(NCT06347016, 등록 311명)",
+            "trial_id": "NCT06347016",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "ci": "95% CI -54 ~ -39",
+            "effect_measure": "median",
+            "comparator": "위약"
+          },
+          {
+            "name": "급성췌장염 비율(SHASTA-3와 SHASTA-4 합산)",
+            "value": "1",
+            "unit": "건/100 환자-년",
+            "arm": "plozasiran 25 mg",
+            "population": "sHTG(n=757)",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "ci": "비율비 0.22, P=0.008",
+            "effect_measure": "rate",
+            "comparator": "위약 5건/100 환자-년",
+            "note": "합산 분석, 1차 평가변수 아님."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 발생 73%로 plozasiran과 위약이 같았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "저지방 식이(하루 지방 20 g 이하)와 배경 지질강하 요법(스타틴, 오메가-3, 피브레이트). FCS에 대한 표준 약물은 TG 감소 효과가 제한적",
+        "trial_id": "NCT04568434",
+        "metrics": [
+          {
+            "name": "BALANCE 위약군 6개월 TG 평균 변화",
+            "value": "+12",
+            "unit": "%",
+            "arm": "위약",
+            "population": "FCS, 최근 10년 내 췌장염 병력 71%(합산)",
+            "trial_id": "NCT04568434",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "note": "라벨 표 값(평균 변화). 위약군 배경 요법 비율은 피브레이트 49%, 오메가-3 42%, 스타틴 27%(80 mg군과 위약군 합산)."
+          }
+        ],
+        "source_ids": [
+          "S43",
+          "S12"
+        ]
+      },
+      {
+        "regimen": "sHTG의 배경 요법(피브레이트 63%, 오메가-3 32%, 고강도 스타틴 42%, 중강도 스타틴 27%)",
+        "trial_id": "NCT05079919",
+        "metrics": [
+          {
+            "name": "위약군 급성췌장염 비율(SHASTA-3와 SHASTA-4)",
+            "value": "5",
+            "unit": "건/100 환자-년",
+            "arm": "위약",
+            "population": "sHTG(n=757 중 위약군)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "rate",
+            "note": "olezarsen 시험의 배경 요법 비율은 NCT05079919와 NCT05552326 합산 라벨 수치이며 plozasiran 시험 값과 직접 비교가 아니다."
+          }
+        ],
+        "source_ids": [
+          "S43",
+          "S17"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "volanesorsen(비접합 안티센스, 미국)",
+        "stage_stopped": "미국 승인 기록 없음(openFDA). 개발은 FCS와 COMPASS 3상에서 진행",
+        "reason": {
+          "text": "APPROACH에서 혈소판 100,000/마이크로리터 미만이 33명 중 15명으로 안전성 모니터링 부담이 컸다. 미국 승인 기록은 openFDA에 없다. 거절 사유는 FDA 문서로 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S47"
+          ]
+        },
+        "source_ids": [
+          "S20",
+          "S21",
+          "S47"
+        ]
+      },
+      {
+        "program": "olezarsen ESSENCE 영상 하위연구(관상동맥 플라크)",
+        "stage_stopped": "3상 하위연구 완료, 영상 1차 평가변수 미충족(개발 중단 아님)",
+        "reason": {
+          "text": "TG 63.9%, 잔류 콜레스테롤 71.9%, apoB 16.0% 감소에도 12개월 비석회화 플라크 용적 변화가 위약과 같았다(2.98%, 95% CI -3.4 ~ 9.3, P=0.36).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        "source_ids": [
+          "S16",
+          "S26"
+        ]
+      },
+      {
+        "program": "olezarsen BALANCE 50 mg 용량(FCS)",
+        "stage_stopped": "3상 1차 평가변수 중 50 mg 비교는 유의하지 않음(승인은 80 mg만)",
+        "reason": {
+          "text": "50 mg의 6개월 TG 위약 보정 변화 -22.4%p, P=0.08.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S43"
+          ]
+        },
+        "source_ids": [
+          "S12",
+          "S43"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "FCS와 sHTG에서 승인 약물 2건이 월 1회와 3개월 1회를 선점했다. 후발은 효능이나 안전성 우위(혈소판, 간효소, 혈당, LDL-C)나 투여 간격(더 긴 간격, 일회성)으로 차별화해야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S43",
+          "S45"
+        ]
+      },
+      {
+        "text": "미진입 영역은 심혈관 결과 시험, 중등도 HTG 고위험 집단 승인, 병용 조합(APOC3 x PCSK9 siRNA 등, Sobi와 Ribo 옵션의 SR122가 후보이나 본 조회에서 임상 시험은 확인하지 못함), 염기편집 일회성 치료다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S52",
+          "S41"
+        ],
+        "note": "PCSK9 파일과 교차 참조 필요."
+      },
+      {
+        "text": "중국 siRNA 3개(RBD5044, HRS-7249, Kylo-12)가 2상으로 추격 중이어서 가격 경쟁이 가능성이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39",
+          "S38",
+          "S37"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "olezarsen sHTG FDA 승인(2026-06-24)과 EU 승인 보도(2026-11)",
+        "why_it_matters": "FCS보다 큰 sHTG 시장 진입, 급성췌장염 위험 감소 문구 확보. 후발 siRNA 기준선이 됨",
+        "expected_date": "2026-06-24",
+        "source_ids": [
+          "S44",
+          "S43",
+          "S50"
+        ]
+      },
+      {
+        "event": "SHASTA-3, SHASTA-4 NEJM 게재(2026-11-05)와 plozasiran sNDA 우선심사 접수",
+        "why_it_matters": "siRNA 3개월 1회 투여가 sHTG에서 olezarsen 대비 투여 간격 우위로 경쟁. PDUFA 2027-05-02",
+        "expected_date": "2026-11-05",
+        "source_ids": [
+          "S17",
+          "S48"
+        ]
+      },
+      {
+        "event": "Sobi와 Ribo 옵션 거래(2026-12-09)",
+        "why_it_matters": "APOC3 siRNA와 PCSK9 조합 프로그램에 대형 제약 옵션이 붙음. 금액은 총 기준이 다르므로 주의",
+        "expected_date": "2026-12-09",
+        "source_ids": [
+          "S52",
+          "S54"
+        ]
+      },
+      {
+        "event": "SHASTA-5 plozasiran 급성췌장염 첫 발생까지 시간 1차 평가 완료",
+        "why_it_matters": "급성췌장염을 1차 평가변수로 한 첫 대규모 시험이 되어 가치 근거를 확정",
+        "expected_date": "2029-03(예정)",
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Ribo(Suzhou Ribo Life Science)",
+        "country": "중국",
+        "stage": "RBD5044 2상(혼합형 이상지질혈증, 중국 HTG). Sobi와 6개 프로그램 옵션 계약",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다. 선급 1억 달러는 Sobi 보도 제목 기준.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "원문 미열람"
+        },
+        "source_ids": [
+          "S39",
+          "S40",
+          "S52"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Kylonova(Xiamen) Biopharma",
+        "country": "중국",
+        "stage": "Kylo-12 1상, 2상 개시 예정",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "미확인"
+        },
+        "source_ids": [
+          "S37"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "CorrectSequence Therapeutics",
+        "country": "미확인",
+        "stage": "CS-121 염기편집 초기 1상(FCS, sHTG)",
+        "funding": {
+          "text": "상장 여부, 국가, 자금을 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "미확인"
+        },
+        "source_ids": [
+          "S41",
+          "S42"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-09",
+        "licensor": "Suzhou Ribo Life Science",
+        "licensee": "Sobi",
+        "asset": "siRNA 6개 프로그램 옵션(혈액, 신장, 심혈관 대사). APOC3와 PCSK9 siRNA 조합 SR122 포함(후보 파일 서술)",
+        "terms_disclosed": true,
+        "certainty": "unverified",
+        "source_ids": [
+          "S52",
+          "S53",
+          "S54"
+        ],
+        "deal_type": "option",
+        "date_precision": "day",
+        "upfront": "1억 달러(Sobi 보도 제목)",
+        "milestones": "미확인(원문 미열람)",
+        "value_total": "약 27억 달러(확정 옵션 6개 프로그램 기준, 후보 파일 주의 표)",
+        "note": "원문 미열람(WebFetch 한도 소진, 제목과 요약만 확인)이라 unverified. 후보 파일 딜북의 총 44억 달러는 선택하지 않은 4개 프로그램을 포함한 값이라 사용하지 않고, 주의 표의 27억 달러를 따랐다(외부 보도 제목은 최대 44억을 표기). 패키지 거래(6개 프로그램)이며 총액이 APOC3 자산 가치가 아니다. SR122(APOC3와 PCSK9 조합)는 PCSK9 파일에 교차 참조하고 ClinicalTrials.gov SR122 검색으로는 시험을 확인하지 못했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 소진(2027-01-22 초기화)으로 조회하지 못했고 patents는 비웠다. 후속 조사 필요."
+    },
+    "thesis_breakers": [
+      {
+        "text": "APOC3 저하 약물의 심혈관 결과 시험이 음성이거나 시작되지 않으면 TG 저하 지표 약물에 머물러 시장이 FCS와 sHTG 급성췌장염 예방으로 제한된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S14"
+        ]
+      },
+      {
+        "text": "SHASTA-5처럼 급성췌장염을 1차로 한 시험이 음성이면 급성췌장염 감소 근거가 이차 분석 수준에 머문다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S34",
+          "S17"
+        ]
+      },
+      {
+        "text": "장기 안전성(혈당, LDL-C, 간 지방, 혈소판)에서 새로운 신호가 나오면 sHTG 광범위 처방이 제한된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S45",
+          "S43",
+          "S27"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "plozasiran sHTG sNDA PDUFA 목표일",
+        "expected_date": "2027-05-02",
+        "source_ids": [
+          "S48"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "CORE-OLE 1차 평가 완료(예정)",
+        "expected_date": "2027-03",
+        "source_ids": [
+          "S27"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "RBD5044 중국 HTG 2상 1차 평가 완료(예정)",
+        "expected_date": "2027-03",
+        "source_ids": [
+          "S40"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "RBD5044 혼합형 이상지질혈증 2상 1차 평가 완료(예정)",
+        "expected_date": "2027-05-31",
+        "source_ids": [
+          "S39"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "APOC3 저하의 심혈관 사건 감소 가능성을 결과 시험 없이 어떻게 입증할 계획인가(ESSENCE 영상 중립 이후).",
+      "plozasiran sHTG 승인(PDUFA 2027-05-02)에서 급성췌장염 문구가 olezarsen 수준으로 라벨에 들어가는가.",
+      "olezarsen과 plozasiran의 혈소판, 간효소, 혈당, LDL-C 안전성 차이가 장기 투여(CORE-OLE, SHASTA-10)에서 유지되는가.",
+      "투여 간격(월 1회 대 3개월 1회) 차이가 실제 처방과 순응도에 반영되는가.",
+      "Sobi와 Ribo 계약의 프로그램별 선급, 옵션 행사 조건, SR122(APOC3와 PCSK9)의 임상 단계와 ClinicalTrials.gov 등록은 무엇인가(원문 열람 필요).",
+      "중국 siRNA(RBD5044, HRS-7249, Kylo-12)의 sHTG 효능과 안전성 자료는 승인 약물 대비 어떤가.",
+      "특허 상황(APOC3 표적 서열, GalNAc 접합, 사용 방법)과 만료는 어떻게 되는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "유전학이 강한 표적인데 왜 심혈관 결과 시험이 없는가?",
+        "answer_logic": {
+          "text": "유전 근거는 평생 저하 효과이며, 승인 적응증은 TG와 급성췌장염 지표다. ESSENCE 영상 하위연구가 12개월 중립이어서 결과 시험은 설계와 규모의 부담이 크다. 다만 본 조회에서 결과 시험 부재를 완전히 확정하지는 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S16"
+          ]
+        },
+        "source_ids": [
+          "S5",
+          "S16"
+        ]
+      },
+      {
+        "question": "후발 진입자는 어디서 차별화하는가?",
+        "answer_logic": {
+          "text": "FCS와 sHTG에서 승인 약물 2건이 앞서 있어 효능, 안전성, 투여 간격 중 하나에서 분명히 앞서야 한다. 병용 조합(PCSK9)과 편집이 후보이나 모두 초기 단계다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S43",
+            "S45",
+            "S52",
+            "S41"
+          ]
+        },
+        "source_ids": [
+          "S43",
+          "S45",
+          "S52"
+        ]
+      },
+      {
+        "question": "Sobi와 Ribo 거래 금액은 얼마인가?",
+        "answer_logic": {
+          "text": "선급 1억 달러, 확정 옵션 6개 프로그램 기준 총 약 27억 달러(후보 파일 주의 표). 외부 보도 제목의 최대 44억 달러는 선택하지 않은 4개 프로그램을 포함한다. 패키지 거래라 APOC3 단독 가치가 아니다. 원문 미열람.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S52",
+            "S53",
+            "S54"
+          ]
+        },
+        "source_ids": [
+          "S52",
+          "S54"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "릴리스 26.12. 연관 점수는 임상 성공확률이 아니다. plozasiran이 약물 목록에 없다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome Chylomicron remodeling과 assembly",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "apoC-III의 HDL에서 킬로미크론으로의 이동과 잔류 입자 변환 사건을 포함한다.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "19074352",
+        "title": "A null mutation in human APOC3 confers a favorable plasma lipid profile and apparent cardioprotection.",
+        "why": "APOC3 null 변이가 유리한 지질 프로필과 심장 보호를 시사(제목 수준 확인, 초록 수치 미열람).",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "24941081",
+        "title": "Loss-of-function mutations in APOC3, triglycerides, and coronary disease.",
+        "why": "TG 39% 낮음, 관상동맥 질환 OR 0.60(0.47-0.75).",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "24941082",
+        "title": "Loss-of-function mutations in APOC3 and risk of ischemic vascular disease.",
+        "why": "일반인구 코호트에서 허혈성 혈관 질환 HR 0.59, TG 44% 낮음.",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "38587247",
+        "title": "Olezarsen, Acute Pancreatitis, and Familial Chylomicronemia Syndrome.",
+        "why": "BALANCE 3상. FCS TG -43.5%p, 급성췌장염 비율비 0.12.",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "39225259",
+        "title": "Plozasiran for Managing Persistent Chylomicronemia and Pancreatitis Risk.",
+        "why": "PALISADE 3상. TG 중앙값 -80% 대 -17%, 급성췌장염 OR 0.17.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "41211918",
+        "title": "Olezarsen for Managing Severe Hypertriglyceridemia and Pancreatitis Risk.",
+        "why": "CORE와 CORE2. sHTG TG 위약 보정 -49%p에서 -72%p, 급성췌장염 비율비 0.15.",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "42981569",
+        "title": "Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis.",
+        "why": "SHASTA-3와 SHASTA-4. 12개월 TG -45%p, -47%p, 급성췌장염 비율비 0.22.",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "40888739",
+        "title": "Targeting APOC3 with Olezarsen in Moderate Hypertriglyceridemia.",
+        "why": "ESSENCE. 중등도 HTG 고위험에서 TG -58.4%p와 -60.6%p.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "41910513",
+        "title": "Effect of APOC3 Inhibition With Olezarsen on Coronary Atherosclerosis: Essence-TIMI 73b Imaging Study.",
+        "why": "TG 감소에도 플라크 용적 중립. 심혈관 가설의 반례.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "31390500",
+        "title": "Volanesorsen and Triglyceride Levels in Familial Chylomicronemia Syndrome.",
+        "why": "1세대 안티센스. TG -77%, 혈소판 100,000 미만 15/33명.",
+        "source_ids": [
+          "S20"
+        ]
+      }
+    ]
+  }
+}

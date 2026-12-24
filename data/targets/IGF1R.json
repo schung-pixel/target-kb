@@ -1,0 +1,3424 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "IGF1R",
+    "hgnc_id": "HGNC:5465",
+    "approved_name": "insulin like growth factor 1 receptor",
+    "aliases": [
+      "CD221",
+      "IGFR",
+      "IGFIR",
+      "JTK13",
+      "IGF-I receptor"
+    ],
+    "isoform_focus": "해당 없음. 이 파일은 단백질 아형이 아니라 용도(치료 표적 대 혈뇌장벽 전달 수용체)로 범위를 나누며, 용도 구분은 등급의 by_scope(modality, indication)로 적었다",
+    "ensembl_gene_id": "ENSG00000140443",
+    "uniprot": [
+      "P08069"
+    ],
+    "locus": "15번 염색체 98,648,539-98,964,530 (GRCh38, 양성 가닥, Open Targets 26.12)",
+    "protein_family": "수용체 티로신 키나제. 인슐린 수용체(INSR)와 같은 계열이며 INSR과 이종이량체(hybrid receptor)를 이룬다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 두 용도(치료 표적, 전달 수용체)를 by_scope로 나눴으며 대표 범위 선택은 노트 3절 참조."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "TEPEZZA": "2026-09-28",
+      "LUMVOA": "2026-12-08"
+    },
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-24",
+      "signor": "getData(P08069, 사람) 조회일 2026-12-24. 관계 78행 반환",
+      "wikipathways": "WP3850(개정 2025-11-23) GPML에서 IGF1R 노드 확인, 조회일 2026-12-24"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000140443",
+      "title": "Open Targets Platform IGF1R 타깃 레코드. 데이터 릴리스 26.12",
+      "url": "https://platform.opentargets.org/target/ENSG00000140443",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "UniProt P08069",
+      "title": "UniProtKB IGF1R 엔트리. 기능, 세포 내 위치, 조직 특이성, 질환",
+      "url": "https://rest.uniprot.org/uniprotkb/P08069.json",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-2404192",
+      "title": "Signaling by Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R)",
+      "url": "https://reactome.org/content/detail/R-HSA-2404192",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "R-HSA-2428928",
+      "title": "IRS-related events triggered by IGF1R",
+      "url": "https://reactome.org/content/detail/R-HSA-2428928",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S5",
+      "type": "reactome",
+      "value": "R-HSA-2428933",
+      "title": "SHC-related events triggered by IGF1R",
+      "url": "https://reactome.org/content/detail/R-HSA-2428933",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S6",
+      "type": "signor",
+      "value": "P08069",
+      "title": "SIGNOR getData(P08069, 사람) 관계 조회",
+      "url": "https://signor.uniroma2.it/getData.php?id=P08069&organism=9606",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S7",
+      "type": "wikipathways",
+      "value": "WP3850",
+      "title": "Factors and pathways affecting insulin-like growth factor (IGF1)-Akt signaling (사람, 개정 2025-11-23)",
+      "url": "https://www.wikipathways.org/instance/WP3850",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S8",
+      "type": "fda_approval",
+      "value": "BLA761143",
+      "title": "Drugs@FDA BLA761143 TEPEZZA(teprotumumab) ORIG-1 승인 2020-01-21",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761143",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S9",
+      "type": "fda_label",
+      "value": "TEPEZZA",
+      "title": "TEPEZZA 라벨(openFDA, effective_time 2026-09-28)",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:teprotumumab",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S10",
+      "type": "fda_approval",
+      "value": "BLA761530",
+      "title": "Drugs@FDA BLA761530 LUMVOA(veligrotug) ORIG-1 승인 2026-06-26",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761530",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S11",
+      "type": "fda_label",
+      "value": "LUMVOA",
+      "title": "LUMVOA 라벨(openFDA, effective_time 2026-12-08)",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LUMVOA",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "28467880",
+      "title": "Teprotumumab for Thyroid-Associated Ophthalmopathy (N Engl J Med 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28467880/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "31971679",
+      "title": "Teprotumumab for the Treatment of Active Thyroid Eye Disease (N Engl J Med 2020, OPTIC)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31971679/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "34688699",
+      "title": "Teprotumumab Efficacy, Safety, and Durability in Longer-Duration Thyroid Eye Disease and Re-treatment: OPTIC-X Study (Ophthalmology 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34688699/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "37925673",
+      "title": "Efficacy and Safety of Teprotumumab in Patients With Thyroid Eye Disease of Long Duration and Low Disease Activity (J Clin Endocrinol Metab 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37925673/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "42223386",
+      "title": "THRIVE: A Phase 3 Study of Veligrotug for Active Thyroid Eye Disease (Ophthalmology 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42223386/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "24888810",
+      "title": "Randomized, phase III trial of first-line figitumumab with paclitaxel and carboplatin in nonadenocarcinoma NSCLC (J Clin Oncol 2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24888810/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "25395283",
+      "title": "Randomized, phase III trial of figitumumab with erlotinib versus erlotinib alone in nonadenocarcinoma NSCLC (Ann Oncol 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25395283/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "25609246",
+      "title": "Phase 3 trial of ganitumab or placebo with gemcitabine in metastatic pancreatic adenocarcinoma (Ann Oncol 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25609246/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "36669140",
+      "title": "Randomized Phase III Trial of Ganitumab With Interval-Compressed Chemotherapy for Metastatic Ewing Sarcoma (J Clin Oncol 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36669140/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "26405092",
+      "title": "Randomized Phase II/III Study of Dalotuzumab with Cetuximab and Irinotecan in KRAS Wild-Type Metastatic Colorectal Cancer (J Natl Cancer Inst 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26405092/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "27681944",
+      "title": "Dalotuzumab in chemorefractory KRAS exon 2 mutant colorectal cancer: randomised phase II/III trial (Int J Cancer 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27681944/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "25795408",
+      "title": "Linsitinib (OSI-906) versus placebo in adrenocortical carcinoma: phase 3 study (Lancet Oncol 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25795408/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "23477833",
+      "title": "Cixutumumab and temsirolimus for bone and soft-tissue sarcoma: phase 2 trial (Lancet Oncol 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23477833/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "36452865",
+      "title": "Grabody B, an IGF1 receptor-based shuttle, mediates efficient delivery of biologics across the blood-brain barrier (Cell Rep Methods 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36452865/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "32698806",
+      "title": "Differential expression of receptors mediating receptor-mediated transcytosis in brain microvessels, brain parenchyma and peripheral tissues of mouse and human (Fluids Barriers CNS 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32698806/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "42927339",
+      "title": "Systemic and local delivery of siRNA to the CNS and periphery via anti-IGF1R antibody conjugation (Mol Ther Nucleic Acids 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42927339/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "33608571",
+      "title": "Defining the epitope of a blood-brain barrier crossing single domain antibody specific for the type 1 insulin-like growth factor receptor (Sci Rep 2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33608571/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "31586944",
+      "title": "Increasing knowledge in IGF1R defects: lessons from 35 new patients (J Med Genet 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31586944/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "30053089",
+      "title": "IGF1R Variants in Patients With Growth Impairment: Four Novel Variants and Genotype-Phenotype Correlations (J Clin Endocrinol Metab 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30053089/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "19240156",
+      "title": "Familial short stature caused by haploinsufficiency of the IGF-I receptor due to nonsense-mediated mRNA decay (J Clin Endocrinol Metab 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19240156/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "8402901",
+      "title": "Mice carrying null mutations of the genes encoding Igf-1 and type 1 IGF receptor Igf1r (Cell 1993)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8402901/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "22337149",
+      "title": "The insulin and insulin-like growth factor receptor family in neoplasia: an update (Nat Rev Cancer 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22337149/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "18768899",
+      "title": "Evidence for an association between thyroid-stimulating hormone and insulin-like growth factor 1 receptors: a tale of two antigens implicated in Graves disease (J Immunol 2008)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18768899/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "32911689",
+      "title": "Is There Evidence for IGF1R-Stimulating Abs in Graves' Orbitopathy Pathogenesis? (Int J Mol Sci 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32911689/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT01868997",
+      "title": "Teprotumumab (RV 001) Treatment in Patients With Active Thyroid Eye Disease (2상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT01868997",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT03298867",
+      "title": "OPTIC. Teprotumumab in Randomized, Placebo-Controlled Study of Graves' Orbitopathy (3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT03298867",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT03461211",
+      "title": "OPTIC-X. Teprotumumab open-label extension (3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT03461211",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT04583735",
+      "title": "TEPEZZA Treatment in Patients With Chronic (Inactive) Thyroid Eye Disease (4상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT04583735",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT06248619",
+      "title": "Teprotumumab Subcutaneous Administration Compared With Placebo (3상, 완료, 1차 평가 완료 2025-12-23)",
+      "url": "https://clinicaltrials.gov/study/NCT06248619",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT05176639",
+      "title": "THRIVE. Veligrotug (VRDN-001) in Active TED (3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05176639",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT06021054",
+      "title": "THRIVE-2. Veligrotug in Chronic TED (3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT06021054",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06625411",
+      "title": "REVEAL-1. VRDN-003 in Active TED (3상, active not recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT06625411",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT06625398",
+      "title": "REVEAL-2. VRDN-003 in Chronic TED (3상, active not recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT06625398",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT07211776",
+      "title": "ZL-1109 (VRDN-003) in Chinese Participants With Active TED (3상, Zai Lab)",
+      "url": "https://clinicaltrials.gov/study/NCT07211776",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06989918",
+      "title": "MHB018A Treatment in Patients With Active TED (3상, active not recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT06989918",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT07622108",
+      "title": "MHB018A in Active TED, randomized placebo-controlled (3상, recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT07622108",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT05795621",
+      "title": "IBI311 in Subjects With Active TED (2/3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05795621",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT07113262",
+      "title": "IBI311 in Subjects With Inactive TED (3상, active not recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT07113262",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT05276063",
+      "title": "LIDS. Linsitinib in Active Moderate to Severe TED (2b/3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05276063",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT06112340",
+      "title": "Extension Study of Two Doses of Linsitinib in Active TED (2/3상, recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT06112340",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT07753603",
+      "title": "Linsitinib in Moderate to Severe Active TED (3상, recruiting)",
+      "url": "https://clinicaltrials.gov/study/NCT07753603",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT05683496",
+      "title": "Lonigutamab in Subjects With TED (1/2상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05683496",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT00596830",
+      "title": "Carboplatin and Paclitaxel With or Without CP-751,871 for Advanced NSCLC (3상, 종료)",
+      "url": "https://clinicaltrials.gov/study/NCT00596830",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S55",
+      "type": "nct",
+      "value": "NCT00673049",
+      "title": "CP-751,871 and Erlotinib in Refractory Lung Cancer (3상, 종료)",
+      "url": "https://clinicaltrials.gov/study/NCT00673049",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT01231347",
+      "title": "Gemcitabine and AMG 479 in Metastatic Adenocarcinoma of the Pancreas (3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT01231347",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT02306161",
+      "title": "Combination Chemotherapy With or Without Ganitumab in Metastatic Ewing Sarcoma (3상, AEWS1221)",
+      "url": "https://clinicaltrials.gov/study/NCT02306161",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT00614393",
+      "title": "Dalotuzumab (MK-0646) With Cetuximab and Irinotecan in Metastatic Colorectal Cancer (2/3상 설계, 등록 상 2상)",
+      "url": "https://clinicaltrials.gov/study/NCT00614393",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S59",
+      "type": "nct",
+      "value": "NCT00924989",
+      "title": "OSI-906 in Locally Advanced or Metastatic Adrenocortical Carcinoma (3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT00924989",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT01016015",
+      "title": "Temsirolimus and Cixutumumab in Sarcoma (2상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT01016015",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT05756920",
+      "title": "ABL301 IV in Healthy Adult Participants (1상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05756920",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S62",
+      "type": "company_release",
+      "value": "ABL Bio 2025-04-07",
+      "title": "ABL Bio Announces Grabody-B Brain Delivery Platform License Agreement with GSK (PR Newswire)",
+      "url": "https://www.prnewswire.com/il/news-releases/abl-bio-announces-grabody-b-brain-delivery-platform-license-agreement-with-gsk-to-develop-novel-medicines-for-neurodegenerative-diseases-302421547.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S63",
+      "type": "company_release",
+      "value": "ABL Bio Lilly 2025-11",
+      "title": "ABL Bio 보도자료 사본(PR Newswire 배포본). Lilly와 Grabody 플랫폼 라이선스, 연구, 협력 계약",
+      "url": "https://www.aap.com.au/aapreleases/cision20251225ae53765",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S64",
+      "type": "press",
+      "value": "PharmExec 2025-11-18",
+      "title": "PharmExec. ABL Bio 20억 달러 이상 다중 프로그램 협력 계약(Lilly). ABL Bio 2025-11-18 보도자료를 인용",
+      "url": "https://www.pharmexec.com/view/abl-bio-2-billion-multi-program-collaboration-agreement-eli-lilly",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S65",
+      "type": "company_release",
+      "value": "Viridian 2025-07-30",
+      "title": "Viridian Therapeutics Announces Collaboration and License Agreement with Kissei Pharmaceutical (veligrotug, VRDN-003, 일본)",
+      "url": "https://s203.q4cdn.com/807813999/files/doc_news/Viridian-Therapeutics-Announces-Collaboration-and-License-Agreement-with-Kissei-Pharmaceutical-to-Develop-and-Commercialize-Veligrotu-IP6N5.pdf",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S66",
+      "type": "company_release",
+      "value": "Minghui 2026-11-04",
+      "title": "Minghui Pharmaceutical와 ASKA Pharmaceutical의 MHB018A 일본 독점 라이선스 보도자료(PR Newswire, Minghui 발표)",
+      "url": "https://en.prnasia.com/story/554609-0.shtml",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S67",
+      "type": "press",
+      "value": "BioSpectrum Asia 2026-11-05",
+      "title": "BioSpectrum Asia. Minghui Pharma and ASKA Pharma enter into license agreement worth $330 M for IGF-1R Antibody in Japan",
+      "url": "https://www.biospectrumasia.com/news/25/28643/minghui-pharma-and-aska-pharma-enter-into-license-agreement-worth-330-m-for-igf-1r-antibody-in-japan.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S68",
+      "type": "press",
+      "value": "Ophthalmology Management 2026-03-30",
+      "title": "Ophthalmology Management. Viridian reports positive results for phase 3 trial in active TED (elegrobart, REVEAL-1)",
+      "url": "https://ophthalmologymanagement.com/news/2026/viridian-reports-positive-results-for-phase-3-trial-in-active-ted/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S69",
+      "type": "press",
+      "value": "Sling LIDS 2025-01",
+      "title": "Sling Therapeutics, LIDS 2b/3상 linsitinib 긍정적 톱라인 발표 보도(검색 결과 제목만 확인, 본문 열람 실패)",
+      "url": "https://ophthalmologymanagement.com/news/2025/sling-therapeutics-announces-positive-topline-results-from-phase-2b3-lids-trial-of-oral-small-molecule-linsitinib-in-patients-with-ted/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "S70",
+      "type": "press",
+      "value": "Viridian BLA 2025-12-22",
+      "title": "Viridian Therapeutics Announces BLA Acceptance and Priority Review for Veligrotug (Business Wire, 2025-12-22)",
+      "url": "https://www.businesswire.com/news/home/20251222159703/en",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "IGF1R는 TED에서 두 약물이 승인된 검증 끝난 치료 표적이지만 고형암에서는 무작위 3상이 모두 실패했고, 혈뇌장벽 전달 수용체로는 ABL Bio의 Grabody-B가 GSK와 Lilly에 이전된 초기 단계의 별개 용도이므로 두 용도를 한 등급으로 합치지 않고 따로 판단해야 한다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S8",
+        "S10",
+        "S17",
+        "S62",
+        "S63"
+      ],
+      "note": "제안, 사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "TED 약물 공통 청력 장애, 고혈당, 염증성 장질환 악화, 뇌병증 경고가 라벨에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      },
+      {
+        "text": "고형암에서 무작위 3상 음성이 반복되어 종양 재진입 근거가 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S19",
+          "S20",
+          "S23"
+        ]
+      },
+      {
+        "text": "셔틀 용도는 IGF1R이 말초에 광범위하게 발현하고 사람 뇌 미세혈관에서 INSR만 농축되었다는 보고가 있어 번역 위험이 있다. 마우스와 사람의 IGF1R 발현 차이도 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S2"
+        ],
+        "note": "마우스 RNA-seq 근거. 셔틀 효율의 사람 근거는 미확인."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "MHB018A(Minghui) 활동성 TED 3상 NCT06989918 1차 평가 완료",
+        "expected_date": "2026-12",
+        "basis": "ClinicalTrials.gov 등록 정보. 상태 active, not recruiting",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "event": "IBI311(Innovent) 비활동성 TED 3상 NCT07113262 1차 평가 완료",
+        "expected_date": "2026-12-31",
+        "basis": "ClinicalTrials.gov 등록 정보",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S49"
+        ]
+      },
+      {
+        "event": "REVEAL-2(elegrobart, 만성 TED) 결과 발표",
+        "expected_date": "미확인",
+        "basis": "NCT06625398의 1차 평가 완료일이 2026-03-04로 등록되어 있으나 결과 발표 일정은 확인하지 못했다",
+        "certainty": "unverified",
+        "source_ids": [
+          "S44"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "TED에서는 teprotumumab이 무작위 이중맹검 2상(NCT01868997)과 독립된 3상 OPTIC(NCT03298867)에서 연속 충족했고, 라벨의 근거 연구로 FDA 승인(2020-01-21)을 받았다. 라벨 기준 proptosis responder rate는 연구 1에서 71% 대 20%, 연구 2에서 83% 대 10%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S13",
+              "S9",
+              "S8",
+              "S36",
+              "S37"
+            ]
+          },
+          {
+            "text": "같은 표적의 다른 항체 veligrotug이 3상 THRIVE(NCT05176639)와 THRIVE-2(NCT06021054)에서 proptosis responder rate 70% 대 5%(활동성), 57% 대 8%(만성)로 충족해 FDA 승인(2026-06-26)을 받았다. 서로 다른 임상의 수치이므로 직접 비교가 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S10",
+              "S16",
+              "S41",
+              "S42"
+            ]
+          },
+          {
+            "text": "고형암에서는 무작위 3상 4건이 모두 1차 평가변수를 충족하지 못했다. figitumumab 두 건(NCT00596830, NCT00673049), ganitumab 두 건(NCT01231347 췌장암, NCT02306161 Ewing 육종), 부신피질암 linsitinib 3상(NCT00924989)이 모두 음성이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S18",
+              "S19",
+              "S20",
+              "S23",
+              "S54",
+              "S55",
+              "S56",
+              "S57",
+              "S59"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "TED 용도는 상이지만 이 파일의 대표 범위는 낮은 쪽인 종양(음성 무작위 3상 다수)으로 두었다. 등급표의 하는 대조군 비교 자료가 없는 경우로 정의되어 있어, 무작위 음성 결과를 가진 이 경우와 정의가 맞지 않는다(노트 4절).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S17",
+              "S19"
+            ],
+            "note": "등급 정의 공백. 사용자 판단 필요."
+          },
+          {
+            "text": "셔틀 용도는 사람 임상이 1상(ABL301 건강인, NCT05756920) 이하이고 효력 지표가 없다. 전달 수용체의 검증은 표적 조절과 질환 개선이 아니라 뇌 노출 증가라는 다른 기준이어서 같은 축에 놓기 어렵다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S61",
+              "S25"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 판단이 갈릴 때 낮은 쪽을 택한다는 규칙에 따라 종양 용도의 하로 두었다. TED 범위만 보면 상이다. 인간 유전학 기둥의 상향 보정은 쓰지 않았다(유전학 근거는 적응증 지지가 아니라 생식세포 인과다).",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "갑상선 안병증(TED, 활동성과 만성)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "teprotumumab 무작위 2상과 3상 충족 및 승인, veligrotug 3상 두 건 충족 및 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S11",
+                  "S13",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "고형암(NSCLC, 췌장암, 대장암, 육종, 부신피질암)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 3상 다수가 음성이며 개발이 중단되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S18",
+                  "S19",
+                  "S20",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "종양 용도의 대조군 비교 자료는 있으나 표적 가설은 지지되지 않았다. 등급 정의에 음성 무작위 결과 칸이 없어 하로 제안."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "혈뇌장벽 전달 수용체(Grabody-B 등)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "사람 임상은 ABL301 건강인 1상까지 확인했다. 효력 근거는 전임상(마우스 파킨슨병 모델)이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S61",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "전달 수용체의 검증 기준이 달라 하는 잠정 제안이다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "갑상선 안병증(TED, 활동성과 만성)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "고형암(NSCLC, 췌장암, 대장암, 육종, 부신피질암)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "TED에 승인 약물이 2개(TEPEZZA 2020-01-21, LUMVOA 2026-06-26)이고, 3상 이상 진행 중인 경쟁 프로그램이 elegrobart(VRDN-003), MHB018A, IBI311, linsitinib, teprotumumab 피하주사 등 다수다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S10",
+              "S43",
+              "S44",
+              "S46",
+              "S49",
+              "S52",
+              "S40"
+            ]
+          },
+          {
+            "text": "승인 약물 보유 기업이 Amgen과 Viridian이며 Viridian은 Kissei(일본)에, Minghui는 ASKA(일본)에 지역 권리를 이전해 대형사 및 지역 파트너 참여가 확인된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S65",
+              "S66"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "종양 용도는 현재 진행 중인 3상 경쟁이 없어 경쟁이 약하다. ganitumab과 figitumumab 등은 개발이 중단되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S18",
+              "S20"
+            ]
+          },
+          {
+            "text": "BBB 셔틀 용도의 IGF1R 경쟁은 확인된 범위에서 ABL Bio가 GSK와 Lilly에 플랫폼을 이전한 것이 중심이며, IGF1R 셔틀을 공개한 다른 회사 임상 프로그램은 이번 조회에서 확인하지 못했다(TfR 등 다른 수용체 셔틀은 별도 파일 범위).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S62"
+            ],
+            "note": "미확인 범위가 있어 하로 제안."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "경쟁 강도는 상이 사업에 불리한 쪽이다. 규칙의 낮은 쪽을 보수적(경쟁이 강한 쪽)으로 해석해 TED 범위를 대표로 두었다. 이 해석은 사용자 확정이 필요하다(노트 3절). 집계 기준일 2026-12-24, 쿼리는 ClinicalTrials.gov 조건 thyroid eye disease와 IGF-1R 계열 약물명. 연구자 주도 임상은 제외.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "갑상선 안병증(TED)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2건, 3상 이상 다수.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S10",
+                  "S46"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "indication",
+            "scope": "고형암",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "진행 중인 3상 없음, 주요 프로그램 중단.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "혈뇌장벽 전달 수용체",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "IGF1R 셔틀의 임상 프로그램은 ABL301 1상 외 확인되지 않음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S61"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ]
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "TED 승인 약물 라벨에 경고와 주의가 있다. TEPEZZA는 합산 연구에서 청력 장애 10% 대 0%, 고혈당 10% 대 1%, 근육 경련 25% 대 7%였고, LUMVOA는 청력 장애 15% 대 6%, 고혈당 13% 대 5%, 근육 경련 40% 대 7%였다. 두 라벨 모두 염증성 장질환 악화, 청력 손상(영구적일 수 있음), 뇌병증을 경고한다. 상자 경고는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11"
+            ]
+          },
+          {
+            "text": "만성 TED 무작위 시험에서 teprotumumab군 청력 장애가 22%, 위약군 10%였고 고혈당은 15% 대 10%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S39"
+            ]
+          },
+          {
+            "text": "종양 병용 3상에서는 figitumumab군에서 치료 관련 5등급 이상반응이 5% 대 1%, 전체 중대 이상반응이 66% 대 51%로 증가했고 독립 안전성 모니터링 위원회가 조기 종료했다. 다른 계열 약물(ganitumab, linsitinib)에서는 예상 외 독성이 보고되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S19",
+              "S23"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "IGF1R 결손 마우스가 출생 시 사망하고 인간 IGF1R 결함이 성장 장애를 일으켜, 만성 전신 억제의 on-target 독성 여지가 크다. TED는 5~8회 단기 투여여서 노출이 제한된다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S32",
+              "S29"
+            ],
+            "note": "TED 치료 기간 제한이 안전성 판정을 중으로 유지시킨다."
+          },
+          {
+            "text": "청력 장애는 시험 간 편차가 크다(10~22%). 약물 간 비교는 교차 시험 비교로 직접 비교가 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11",
+              "S15"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "독성에 따른 치료 중단율이 10% 미만인지는 이번 조회에서 라벨의 중단율로 확인하지 못해 기준 충족 여부가 갈린다. 규칙상 낮은 쪽은 하이나, 상자 경고가 없고 라벨상 관리 가능한 독성으로 서술되어 중으로 제안했다. 셔틀 용도는 안전성 자료가 없어 by_scope에 적었으며 대표는 TED(중)다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "갑상선 안병증(TED), 단기 정맥 투여",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "청력 장애, 고혈당, 근육 경련이 라벨에 있고 관리 가능한 독성으로 기재된다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S11"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "indication",
+            "scope": "고형암 병용, 장기 투여",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "figitumumab 병용에서 치료 관련 사망과 중대 이상반응이 증가했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "figitumumab만 보면 하 가능성이 있으나 계열 전반 근거는 아니다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "혈뇌장벽 전달 수용체",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "만성 전신 투여 자료가 없고 IGF1R이 광범위하게 발현해 안전성 근거가 부족하다. 비길항 결합체이므로 신호 간섭은 설계로 줄인다는 주장이 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S25",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "자료 없음에 가깝다. 축 등급에 자료 없음이 없어 하로 잠정 제안."
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "TED는 IV 2종이 승인되었고 피하주사(teprotumumab SC, elegrobart, MHB018A), 경구(linsitinib), 일본 지역 라이선스까지 3상에 들어와 투여 편의성 공백이 이미 선점되고 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40",
+              "S43",
+              "S46",
+              "S52",
+              "S65",
+              "S66"
+            ]
+          },
+          {
+            "text": "남은 TED 공백은 청력 장애와 고혈당 같은 안전성이다. elegrobart REVEAL-1은 4주 또는 8주 간격을 시험했고 청력 장애의 위약 보정 비율이 4주 11.3%, 8주 2.3%(모두 이명, 청력 저하 없음)로 보도되었다(회사 발표, 보도 기준).",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S68"
+            ]
+          },
+          {
+            "text": "종양 용도는 무작위 3상 음성으로 진입 여지가 사실상 닫혔다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S19",
+              "S20"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "BBB 셔틀 용도는 TfR 중심 경쟁 속에서 IGF1R이 안전성과 개발 부담 면에서 대안이라는 주장이 있고, GSK와 Lilly 계약이 시장의 관심을 보인다. 플랫폼 단위 차별성은 가설 단계다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S25",
+              "S62",
+              "S63"
+            ],
+            "note": "회사 논문과 보도자료 근거. 독립 검증 없음."
+          },
+          {
+            "text": "TED에서 IGF1R 외 기전(FcRn, IL-6R 등)과의 비교, 소분자 경구, 장기 내구성 같은 공백이 남는다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "note": "근거 출처는 이번 조사 범위에서 개별 확인하지 않았다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "대표 범위는 낮은 쪽인 종양 용도(하)다. TED만 보면 중, 셔틀은 중 이상일 수 있다. 판단이 갈려 사용자 확정이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "갑상선 안병증(TED)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(청력 장애, 투여 편의성)은 명확하나 경쟁자가 3상에서 선점 중.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S43",
+                  "S46",
+                  "S52"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "고형암",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 3상 음성으로 진입 근거가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S19",
+                  "S20",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "혈뇌장벽 전달 수용체",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "IGF1R 셔틀은 대형사 2곳이 계약했으나 임상 근거가 1상 이하다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S62",
+                  "S63",
+                  "S61"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "상 가능성이 있으나 임상 근거 부족으로 낮은 쪽 중."
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "IGF1R는 막관통 수용체 티로신 키나제로 IGF1에 높은 친화도로, IGF2와 인슐린에 낮은 친화도로 결합한다. 세포막 1회 관통 1형 막단백질이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "INSR과 이종이량체(hybrid receptor)를 이룬다. IGF1R와 INSR 긴 형 이종이량체는 IGF1에 고친화도로 활성화된다고 UniProt가 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "15번 염색체 98,648,539-98,964,530 구간(GRCh38)에 있고 UniProt P08069, Ensembl ENSG00000140443이다. 단백질 길이 1,367개 아미노산이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "text": "이 파일은 같은 단백질을 두 용도로 쓴다. (1) 치료 표적: 길항 항체와 소분자로 신호를 끈다. (2) 혈뇌장벽 전달 수용체: 신호를 건드리지 않는 결합체로 수용체 매개 세포이동을 이용한다. 두 용도는 결합체의 요건이 반대다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25",
+          "S9"
+        ],
+        "note": "작성자 정리."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "IGF1R는 세포 성장과 생존을 조절한다. 리간드 결합 후 자가인산화되어 IRS1과 IRS2, Shc 등을 인산화하고 PI3K-AKT와 MAPK 경로를 켠다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "text": "Igf1r를 제거한 마우스는 출생 시 사망한다. 사람에서는 IGF1R 결함이 태아 및 출생 후 성장 장애와 소두증을 일으킨다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S29"
+        ],
+        "note": "Liu 1993의 세부 표현형 문장은 초록 전문 미확인."
+      },
+      {
+        "text": "Open Targets의 마우스 표현형에 와우와 반고리관 형태 이상, 모발과 근육 이상, 골화 지연이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "37건 중 10건 조회."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "TED에서는 갑상선 자가항체와 TSHR, IGF1R 신호가 안와 섬유모세포를 자극해 염증, 지방 및 근육 부피 증가, 안구 돌출로 이어진다는 모델이 있다. TSHR와 IGF1R 연관이 보고되었으나 IGF1R를 자극하는 항체의 병인 역할은 논란이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S34",
+          "S35"
+        ],
+        "note": "제목 수준 확인. 기전 세부는 원문 확인 필요."
+      },
+      {
+        "text": "종양에서는 IGF1R가 형질전환과 악성 세포 생존에 중요하다고 UniProt가 기재하며 흑색종, 대장암, 췌장암, 전립선암, 신장암에서 과발현된다고 한다. 그러나 표적 항체 3상은 음성이었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S33",
+          "S17"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "IGF1 저항성에 의한 성장 장애 (IGF1R 생식세포 변이)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "IGF1R 이형접합 기능 상실 변이와 15q26 결실이 출생 시 저체중, 저신장, 소두증을 일으키며 독립 코호트에서 재현된다. Open Targets 연관 점수 0.81, UniProt는 질환 IGF1RES를 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S30",
+            "S31",
+            "S1",
+            "S2"
+          ],
+          "note": "기능 상실이라 치료 표적 논리와는 방향이 다르다. 안전성 근거로 쓰인다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "갑상선 안병증(Thyroid Eye Disease), 활동성과 만성",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "TEPEZZA(teprotumumab, 2020-01-21 최초 승인)와 LUMVOA(veligrotug, 2026-06-26 승인)는 활동성과 기간과 무관한 TED 치료로 FDA 라벨에 기재되어 있다. 다른 국가 승인은 이번 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S8",
+            "S10"
+          ],
+          "note": "일본, 중국 승인 여부는 미확인."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "고형암(NSCLC, 췌장암, 대장암, Ewing 육종, 부신피질암)",
+        "stage": "임상",
+        "basis": {
+          "text": "figitumumab, ganitumab, dalotuzumab, linsitinib, cixutumumab 무작위 임상이 음성이거나 중단되었다. 현재 3상 진행 정보는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S19",
+            "S20",
+            "S21",
+            "S23"
+          ],
+          "note": "stage는 임상으로 적었으나 사실상 개발이 중단된 상태다. 실패 목록은 competition.failures 참조."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "치료 표적 용도는 IGF1R 길항이다. 항체(teprotumumab, veligrotug)는 IGF1R 신호를 차단하고 소분자 linsitinib은 IGF1R와 INSR 키나제를 이중 저해한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S11",
+          "S23"
+        ]
+      },
+      {
+        "text": "전달 수용체 용도는 적응증이 아니다. Grabody-B는 IGF1R에 결합해 혈뇌장벽을 통과하는 수용체 매개 세포이동을 이용하며 IGF1R 신호를 방해하지 않는다고 저자가 보고했다. 카고는 항체, siRNA, ASO 등이다.",
+        "kind": "company",
+        "certainty": "unverified",
+        "source_ids": [
+          "S25",
+          "S62",
+          "S27"
+        ],
+        "note": "저자 보고와 회사 발표. 독립 재현은 확인하지 못했다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(2026-12-24 조회)는 IGF1R와 IGF1(점수 0.957), IGF2(0.831), INS(0.891)의 결합을 활성화로 기재한다. IGF1R는 IRS1(0.874), IRS2(0.811), IRS4(0.671), SHC1(0.747), PIK3R3(0.812), PIK3R1(0.729)을 활성화하고 PTPN1은 탈인산화로 억제한다(0.865). SRC가 인산화로 활성화한다(0.598).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "점수는 SIGNOR 근거 수준 지표이며 효능 지표가 아니다."
+        },
+        {
+          "text": "약물(길항제) 관계로 linsitinib, NVP-AEW541, BMS-754807 등이 IGF1R 억제로 SIGNOR에 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt P08069에 매핑하는 사람 경로는 5건이며 Signaling by Type 1 IGF1R(R-HSA-2404192), IRS-related events triggered by IGF1R(R-HSA-2428928), SHC-related events triggered by IGF1R(R-HSA-2428933)이 핵심이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5"
+          ]
+        },
+        {
+          "text": "WikiPathways WP3850(IGF1-Akt signaling 영향 요인, 사람)에 IGF1R 노드가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ],
+          "note": "경로도 내 개별 상호작용 방향은 확인하지 않았다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Igf1r 결손 마우스는 출생 시 사망한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ],
+          "note": "세부 표현형은 초록 전문 미확인."
+        },
+        {
+          "text": "Open Targets는 마우스 표현형 37건을 집계한다. 조회한 10건은 와우 형태 이상, 반고리관 이상, 골화 지연, 모발 형태와 수 감소, 간 형태 이상, 근육 저형성, 희소돌기아교세포 전구세포 감소, 척수 형태 이상이다. 대립유전자는 서로 다르다(tm1Arge, tm2.1Arge, hyft).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "27건은 조회하지 못했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets가 반환한 DepMap 자료(29개 조직군 항목)에서 geneEffect는 대부분 0에서 -0.5 사이였고, 말초 신경계와 장 조직군에서 -1 이하 세포주가 일부 있었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "직접 집계하지 않고 반환값을 눈으로 확인한 정성 서술이다. 수치 요약은 미확인."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "길항 항체는 IGF1R 신호를 끄고 TED에서 안와 조직 변화를 줄인다. 대신 INSR 및 전신 IGF1 신호 변화로 고혈당과 청력 장애가 생길 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9",
+            "S11"
+          ],
+          "note": "청력 장애의 기전 귀속은 확인되지 않았다."
+        },
+        {
+          "text": "소분자 이중 저해제는 IGF1R와 INSR을 함께 저해해 경구 투여가 가능하나 INSR 저해에 따른 고혈당 위험이 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S23"
+          ],
+          "note": "linsitinib LIDS의 안전성 수치는 확인하지 못했다."
+        },
+        {
+          "text": "셔틀은 신호를 켜거나 끄지 않는 결합체로 설계되어 뇌 노출 증가가 목적이다. 결합 에피토프와 친화도가 세포이동 효율을 정한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S25",
+            "S28"
+          ],
+          "note": "회사와 학계 보고 기반."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "IRS1과 IRS2를 거친 PI3K-AKT 축이 핵심이다. SIGNOR에서 IGF1R는 IRS1(0.874), IRS2(0.811), PIK3R3(0.812)를 활성화한다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S4"
+          ]
+        },
+        {
+          "text": "SHC1을 거친 MAPK 축이 병행한다. SIGNOR에서 IGF1R는 SHC1(0.747)을 활성화한다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S5"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "TED에서는 proptosis(mm)와 Clinical Activity Score가 임상 평가 지표이며 약력학 지표로는 IGF1R 인산화 감소가 후보다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "IGF1R 인산화를 임상 PD 지표로 쓴 근거는 확인하지 못했다."
+        },
+        {
+          "text": "혈청 IGF1 상승은 IGF1R 차단의 약력학 신호 후보다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "note": "이번 조회에서 근거를 확인하지 못한 작성자 추정이다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "IGF1R와 INSR의 이종이량체와 INSR 신호가 IGF1R 억제의 우회 경로일 수 있다. 이 때문에 이중 저해제가 시도되었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S23"
+          ],
+          "note": "종양 내성 기전은 이번 조회에서 개별 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. IGF1, IGF2, 인슐린이 IGF1R(또는 INSR과의 이종이량체)에 결합해 키나제를 켜고 자가인산화시킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S3"
+          ]
+        },
+        {
+          "text": "2단계. 인산화된 IGF1R가 IRS1, IRS2와 SHC1을 불러 인산화한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S4",
+            "S5"
+          ]
+        },
+        {
+          "text": "3단계. IRS와 PI3K를 거친 AKT 축과 SHC를 거친 MAPK 축이 켜져 성장과 생존 신호를 낸다. TED 약물은 이 입구를 막고, 셔틀은 입구에 신호 없이 결합해 세포이동을 이용한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S7",
+            "S25"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR(P08069 관계 78행 중 대표 항목), Reactome(UniProt 매핑 5개 경로), WikiPathways WP3850에서 생성했다. evidence_level은 SIGNOR 점수 0.7 이상이면 상, 0.4 이상 0.7 미만이면 중으로 작성자가 임의 변환했다(스키마에 변환 기준 없음). 마우스 근거 항목과 화합물 억제 항목은 제외했다.",
+        "edges": [
+          {
+            "source": "IGF1",
+            "target": "IGF1R",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. SIGNOR 점수 0.957",
+            "db_id": "SIGNOR-175662",
+            "score": 0.957,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "IGF2",
+            "target": "IGF1R",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. SIGNOR 점수 0.831",
+            "db_id": "SIGNOR-251495",
+            "score": 0.831,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "INS",
+            "target": "IGF1R",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "낮은 친화도 결합. SIGNOR 점수 0.891",
+            "db_id": "SIGNOR-22083",
+            "score": 0.891,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "IGF1R",
+            "target": "IRS1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "인산화. SIGNOR 점수 0.874",
+            "db_id": "SIGNOR-157750",
+            "score": 0.874,
+            "interaction_type": "phosphorylation"
+          },
+          {
+            "source": "IGF1R",
+            "target": "IRS2",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "SIGNOR 점수 0.811",
+            "db_id": "SIGNOR-70477",
+            "score": 0.811
+          },
+          {
+            "source": "IGF1R",
+            "target": "SHC1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. SIGNOR 점수 0.747",
+            "db_id": "SIGNOR-262587",
+            "score": 0.747,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "IGF1R",
+            "target": "PIK3R3",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. SIGNOR 점수 0.812",
+            "db_id": "SIGNOR-52683",
+            "score": 0.812,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "IGF1R",
+            "target": "PIK3R1",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. SIGNOR 점수 0.729",
+            "db_id": "SIGNOR-179386",
+            "score": 0.729,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "SRC",
+            "target": "IGF1R",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "인산화. SIGNOR 점수 0.598",
+            "db_id": "SIGNOR-246272",
+            "score": 0.598,
+            "interaction_type": "phosphorylation"
+          },
+          {
+            "source": "PTPN1",
+            "target": "IGF1R",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "탈인산화. SIGNOR 점수 0.865",
+            "db_id": "SIGNOR-115709",
+            "score": 0.865,
+            "interaction_type": "dephosphorylation"
+          },
+          {
+            "source": "GRB10",
+            "target": "IGF1R",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합. SIGNOR 점수 0.75",
+            "db_id": "SIGNOR-174062",
+            "score": 0.75,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "MDM2",
+            "target": "IGF1R",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "유비퀴틴화에 의한 분해. SIGNOR 점수 0.663",
+            "db_id": "SIGNOR-278571",
+            "score": 0.663,
+            "interaction_type": "ubiquitination"
+          },
+          {
+            "source": "Signaling by Type 1 IGF1R (Reactome)",
+            "target": "IRS와 SHC 사건",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome R-HSA-2404192와 하위 R-HSA-2428928, R-HSA-2428933. 경로 소속 확인이며 개별 반응 방향은 확인하지 않음",
+            "db_id": "R-HSA-2404192"
+          },
+          {
+            "source": "IGF1R",
+            "target": "AKT 축 (WikiPathways)",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "wikipathways",
+            "context_dependent": false,
+            "note": "WP3850에 IGF1R 노드가 있음. 상호작용 방향은 개별 확인하지 않음",
+            "db_id": "WP3850"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "IGF1R의 두 용도를 나란히 비교하는 그림. 치료 표적 용도에서는 항체나 소분자가 IGF1R 신호(IRS, PI3K-AKT, SHC-MAPK)를 막고, 전달 수용체 용도에서는 비길항 결합체가 신호를 건드리지 않고 혈뇌장벽 내피 세포이동으로 카고를 뇌로 옮긴다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "IGF1R의 생식세포 기능 상실 변이와 결실이 IGF1 저항성에 의한 태아와 출생 후 성장 장애, 소두증을 일으키며, 여러 독립 코호트에서 재현되었다. 35명 코호트에서 SGA 90.9%, 저신장 88.2%, 소두증 74.1%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S30",
+            "S31"
+          ]
+        },
+        {
+          "text": "Open Targets에서 IGF1R와 IGF1 저항성 성장 지연의 연관 점수는 0.81이고 유전 연관 점수 0.88, 유전 문헌 0.86이다. 점수는 임상 성공확률이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "TED(Graves ophthalmopathy)와 IGF1R의 Open Targets 연관 점수는 0.58이지만 근거 유형은 임상(0.95)과 문헌(0.29)뿐이고 유전 근거는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "TED와 종양의 적응증을 직접 지지하는 인간 유전학은 확인되지 않았다. 생식세포 기능 상실 인과는 억제 시 성장 영향이라는 안전성 근거에 가깝다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S29"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "이 기둥은 유전자와 질환의 인과(IGF1 저항성)와 적응증 지지(TED, 종양)가 갈린다. 인과는 상, 적응증 지지는 자료 없음이다. 대표 범위는 낮은 쪽인 적응증 지지(자료 없음)로 두었다. 노드 grade는 대표 범위와 같다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "IGF1 저항성 성장 지연(생식세포 기능 상실, 유전자와 질환의 인과)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "희귀변이와 결실이 독립 코호트에서 재현된 성장 장애 인과.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S29",
+                "S30",
+                "S31"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "indication",
+          "scope": "TED와 고형암(적응증 지지)",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "TED의 Open Targets 근거에 유전 유형이 없다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S1"
+              ]
+            }
+          ],
+          "representative": true
+        }
+      ]
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Igf1r 결손 마우스는 출생 시 사망한다. 약리 억제 모델은 이번 조회에서 개별 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ],
+          "note": "Liu 1993의 세부 표현형은 초록 전문을 확인하지 못했다. 제목은 Igf1r 영 변이 마우스 보고다."
+        },
+        {
+          "text": "Open Targets가 반환한 마우스 표현형 37건 중 10건에 청각 기관(내이 와우, 반고리관) 형태 이상, 모발, 근육, 골화 지연, 희소돌기아교세포 전구세포 감소가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "10건만 조회했다. 청각 기관 표현형은 teprotumumab 청력 장애와 연결될 수 있는 가설이다."
+        },
+        {
+          "text": "TED 전임상 기전으로 TSHR와 IGF1R의 연관이 보고되었고(Tsui 2008), IGF1R 자극 항체의 병인 역할은 논의 중이다(Krieger 2020).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35"
+          ],
+          "note": "두 논문은 제목과 서지만 확인했다. 기전 증거의 강도는 개별 평가하지 않았다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "IGF1R 자극 항체가 TED 병인인지 불확실하다는 논의가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35"
+          ],
+          "note": "제목 수준 확인."
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 제거와 약리 억제 모두 근거는 있으나 독립 모델 재현은 이번 조회에서 확인하지 못해 중으로 제안. 셔틀 용도의 전임상(Grabody-B 마우스 파킨슨병 모델)은 임상 PoC 절과 modality_fit에 적었다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "TED는 무작위 3상 충족과 승인으로 상이다(teprotumumab, veligrotug).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S16",
+            "S8",
+            "S10"
+          ]
+        },
+        {
+          "text": "고형암은 무작위 3상 다수가 음성이다(figitumumab, ganitumab, dalotuzumab, linsitinib).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S19",
+            "S20",
+            "S21",
+            "S23"
+          ]
+        },
+        {
+          "text": "셔틀 용도는 사람 임상 1상(ABL301)과 전임상뿐이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61",
+            "S25"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "대표 범위를 종양 또는 셔틀의 하로 둔 것이므로 TED 범위의 상이 가려진다. 용도를 합친 하나의 등급은 의미가 약하다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "범위별로 상, 하, 하다. 낮은 쪽을 대표로 둔다는 규칙에 따라 하.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "TED",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족, FDA 승인 2건.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S9",
+                "S11"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "indication",
+          "scope": "고형암",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 3상 음성 다수. 하의 정의와 다른 음성 사례.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S17",
+                "S18",
+                "S19",
+                "S20",
+                "S21",
+                "S23"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "modality",
+          "scope": "혈뇌장벽 전달 수용체",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "건강인 1상.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S61"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "Igf1r 완전 결손은 출생 시 치사여서 만성 억제의 정상 조직 영향 평가에 조건부 모델이 필요하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "text": "셔틀 용도의 마우스 모델은 마우스와 사람의 수용체 발현 차이가 크다. 마우스 뇌 미세혈관에서 IGF1R, INSR, LRP8이 농축되나 사람 뇌 미세혈관에서는 INSR만 농축되었고, IGF1R와 TFRC 발현은 마우스가 사람보다 유의하게 높았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "Grabody B는 종 교차 반응성이 넓다고 저자가 보고했다. 구체적 종 목록과 친화도는 확인하지 못했다.",
+        "kind": "company",
+        "certainty": "unverified",
+        "source_ids": [
+          "S25"
+        ],
+        "note": "원문 확인 필요."
+      },
+      {
+        "text": "치료 항체(teprotumumab, veligrotug)의 종간 교차 반응성과 비임상 독성 종 선택은 이번 조회에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "TED 승인 라벨은 proptosis 반응률을 효력 지표로 쓴다. IGF1R 인산화 같은 PD 지표는 라벨에 없다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      },
+      {
+        "text": "셔틀 용도의 PD는 뇌 대 혈청 농도비와 카고별 효력 지표다. 사람 자료는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S25"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "종양에서 전임상과 과발현 근거가 있었으나 무작위 3상이 모두 음성이었다. figitumumab 병용은 생존이 오히려 나빴다(전체생존 8.6개월 대 9.8개월, 위험비 1.18, 95% CI 0.99-1.40).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S18"
+        ],
+        "note": "figitumumab과 chemo 병용 연구."
+      },
+      {
+        "text": "TED에서 IGF1R를 자극하는 항체가 병인인지는 불확실하다는 논의가 있으나 IGF1R 억제 약물은 임상에서 효과가 확인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S35",
+          "S13",
+          "S16"
+        ],
+        "note": "치료 반응이 기전 가설을 증명하지는 않는다."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "TED 치료 항체의 청력 장애가 IGF1R 억제에 따른 on-target(와우 IGF1R)인지, 약물별 차이인지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1",
+          "S9",
+          "S11"
+        ]
+      },
+      {
+        "text": "IGF1R 셔틀이 사람에서 TfR 셔틀 대비 뇌 노출과 안전성이 우월한지. 사람 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S26",
+          "S25"
+        ]
+      },
+      {
+        "text": "셔틀 비길항 결합체를 만성 투여할 때 IGF1R와 INSR 신호가 실제로 방해받지 않는지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S25"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "길항 IgG 항체, 정맥 투여 (teprotumumab, veligrotug)",
+        "binding_site": "IGF1R 세포외 영역. 에피토프 세부는 미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "무작위 3상 충족과 FDA 승인으로 검증이 끝난 모달리티다. 청력 장애와 고혈당이 관리 대상이다. OPTIC-X에서는 위약군이었던 37명 중 33명(89.2%)이 teprotumumab 투여 후 proptosis 반응자가 되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S13",
+            "S16",
+            "S14",
+            "S38"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "피하주사 장기 지속 항체 (elegrobart, MHB018A, teprotumumab SC, lonigutamab)",
+        "binding_site": "IGF1R. elegrobart는 veligrotug와 같은 결합 도메인(Viridian 발표)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "elegrobart REVEAL-1이 긍정적 톱라인(보도)이며 MHB018A와 teprotumumab SC가 3상 단계다. 승인 약물은 아직 없다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S68",
+            "S46",
+            "S40",
+            "S65"
+          ],
+          "note": "회사 발표와 보도 기준. 독립 검증 전."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "경구 소분자 IGF1R와 INSR 이중 저해 (linsitinib)",
+        "binding_site": "키나제 ATP 결합 부위(소분자 일반). linsitinib 구조 세부는 미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "TED에서 2b/3상 LIDS가 긍정적 톱라인으로 보도되었고 3상이 진행 중이다. 종양 용도의 부신피질암 3상은 음성이었다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S69",
+            "S52",
+            "S23"
+          ],
+          "note": "LIDS 수치는 확인하지 못했다. 보도 제목 수준."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "종양용 IGF1R 항체와 소분자 (figitumumab, ganitumab, dalotuzumab, cixutumumab, linsitinib)",
+        "binding_site": "IGF1R 세포외 또는 키나제 영역",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "무작위 3상에서 생존 이득이 없어 개발이 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S19",
+            "S20",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "혈뇌장벽 전달 수용체 (Grabody-B 등 비길항 항체 셔틀)",
+        "binding_site": "IGF1R 세포외 영역. 단일 도메인 항체의 BBB 통과 에피토프는 시스테인 풍부 영역으로 보고되었으나 Grabody-B 에피토프는 미확인",
+        "resistance": "해당 없음. 전달 수용체는 내성 개념이 아니라 세포이동 효율과 카고 방출이 관건",
+        "assessment": {
+          "text": "적응증이 아니라 전달 수용체 용도다. Grabody B가 IGF1R 신호를 방해하지 않고 마우스 파킨슨병 모델에서 융합 항-알파시누클레인 항체의 뇌 노출과 효력을 높였다고 보고했다. ABL Bio가 GSK(2025-04-07)와 Lilly(2025-11)에 플랫폼을 이전했고 ABL301이 건강인 1상을 마쳤다. 이 용도의 안전성, 사람 번역, 카고별 효력은 확인되지 않았다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S25",
+            "S62",
+            "S63",
+            "S61",
+            "S27",
+            "S28"
+          ],
+          "note": "회사와 저자 보고. 독립 재현 미확인. 현 7개 절 구성이 맞지 않는 지점은 노트 4절."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 IGF1R가 다양한 조직에서 발현하고 INSR과 이종이량체로 근육, 심장, 신장, 지방, 비장, 태반에서 단백질 수준으로 확인된다고 기재한다. 종양에서 과발현된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "마우스 뇌 미세혈관에서 IGF1R, INSR, LRP8이 말초 조직 대비 농축되나 사람 뇌 미세혈관에서는 INSR만 농축되었다. 사람 뇌 미세혈관의 IGF1R 발현은 마우스보다 유의하게 낮았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "TEPEZZA 라벨 합산(연구 1, 2, 84명 대 86명): 근육 경련 25% 대 7%, 오심 17% 대 9%, 탈모 13% 대 8%, 고혈당 10% 대 1%, 청력 장애 10% 대 0%, 미각 이상 8% 대 0%. 라벨 경고: 주입 반응(약 4%), 염증성 장질환, 고혈당, 청력 장애(영구적일 수 있음), 뇌병증(시판 후).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "청력 장애, 고혈당 귀속은 라벨에 on-target으로 명시되지 않았다."
+        },
+        {
+          "text": "LUMVOA 라벨(200명 대 101명): 근육 경련 40% 대 7%, 두통 17% 대 14%, 청력 장애 15% 대 6%, 고혈당 13% 대 5%, 이관 불편 10% 대 3%, 주입 관련 반응 9% 대 2%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        },
+        {
+          "text": "만성 TED 시험(62명)에서 teprotumumab의 청력 장애 22% 대 위약 10%.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "두 라벨 모두 뇌병증이 IGF1R 억제제 시판 후 보고되었다고 기재한다(LUMVOA 라벨은 계열 문구).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S9"
+          ]
+        },
+        {
+          "text": "고형암 병용: dalotuzumab 3상에서 3등급 이상 쇠약과 고혈당이 위약보다 많았고, ganitumab 병용은 예상 외 독성이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S19"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거는 확인하지 못했다. 미확인. TED 라벨은 단기 정해진 용량(TEPEZZA 10 mg/kg에 이어 20 mg/kg 7회, LUMVOA 10 mg/kg 5회)을 사용한다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      },
+      "toxicity_items": [
+        {
+          "event": "청력 장애(난청, 이명 등)",
+          "rate": "TEPEZZA 10% 대 0%(합산 시험), LUMVOA 15% 대 6%, 만성 TED 시험 22% 대 10%",
+          "drug": "teprotumumab, veligrotug",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨에 중대 경고(영구적일 수 있음). Igf1r 변이 마우스에서 와우 형태 이상이 보고되어 on-target 가설이 있으나 귀속은 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11",
+              "S15",
+              "S1"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "고혈당",
+          "rate": "TEPEZZA 10% 대 1%, LUMVOA 13% 대 5%",
+          "drug": "teprotumumab, veligrotug",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고. INSR과의 신호 연관 가능성이 있으나 귀속은 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "근육 경련",
+          "rate": "TEPEZZA 25% 대 7%, LUMVOA 40% 대 7%",
+          "drug": "teprotumumab, veligrotug",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "가장 흔한 이상반응이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "치료 관련 5등급 이상반응",
+          "rate": "figitumumab 병용 5% 대 대조 1%",
+          "drug": "figitumumab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "NSCLC 1차 3상에서 독립 위원회가 무용성과 중대 이상반응 증가로 조기 종료했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "TED 환자 수와 IGF1R 발현 환자 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "TED 연간 환자 수 출처를 확보하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "teprotumumab와 veligrotug (TED)",
+          "criterion": "임상 진단 TED. TEPEZZA 연구는 활동성(CAS), LUMVOA 연구는 활동성(발병 15개월 이내, CAS 3 이상)과 만성(15개월 초과)",
+          "assay": "임상 평가(CAS, proptosis). 바이오마커 검사 없음",
+          "source_ids": [
+            "S9",
+            "S11"
+          ],
+          "note": "LUMVOA 연구는 비정상 기저 청력검사, 염증성 장질환 환자를 제외했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "Grabody-B 등 셔틀",
+          "criterion": "해당 없음. 환자 선별이 아니라 카고 표적에 따른다",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S62"
+          ],
+          "note": "카고 표적은 GSK 계약에서 비공개(신규 표적).",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "TED 약물에 동반진단은 없다. 환자 선별은 임상 평가다. 셔틀 용도는 해당 없음.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "산출 근거 출처를 확보하지 못해 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "ClinicalTrials.gov(조건 thyroid eye disease와 IGF-1R 계열 약물명, 2026-12-24 조회), Drugs@FDA와 openFDA 라벨, 보도자료로 집계. 프로그램은 약물 단위로 센다. 연구자 주도 임상은 제외. 전달 수용체 용도 3행은 적응증이 아니라 note로 구분했다. 중국 승인과 일본 승인 여부는 미확인.",
+      "programs": [
+        {
+          "drug": "teprotumumab (TEPEZZA)",
+          "company": "Amgen",
+          "modality": "IGF1R 길항 IgG 항체(IV)",
+          "highest_phase": "승인",
+          "indication": "TED",
+          "status": "FDA 승인 2020-01-21. 라벨은 활동성과 기간 무관. 피하주사 3상 완료",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT01868997",
+            "NCT03298867",
+            "NCT04583735",
+            "NCT06248619"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "teprotumumab 피하주사",
+          "company": "Amgen",
+          "modality": "IGF1R 길항 항체(SC)",
+          "highest_phase": "3상",
+          "indication": "TED",
+          "status": "NCT06248619 1차 평가 완료 2025-12-23. 결과 미확인",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06248619"
+          ]
+        },
+        {
+          "drug": "veligrotug (LUMVOA)",
+          "company": "Viridian Therapeutics",
+          "modality": "IGF1R 길항 IgG 항체(IV)",
+          "highest_phase": "승인",
+          "indication": "TED",
+          "status": "BLA 우선심사 수락(2025-12-22 발표) 후 FDA 승인 2026-06-26. Kissei가 일본 권리 보유",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S16",
+            "S65",
+            "S70"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05176639",
+            "NCT06021054"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "VRDN-003 (elegrobart)",
+          "company": "Viridian Therapeutics",
+          "modality": "IGF1R 길항 항체(SC, 반감기 연장)",
+          "highest_phase": "3상",
+          "indication": "TED",
+          "status": "REVEAL-1 긍정적 톱라인(2026-03-30 보도). REVEAL-2 진행. Zai Lab이 중국 3상(ZL-1109)",
+          "source_ids": [
+            "S43",
+            "S44",
+            "S68",
+            "S45"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06625411",
+            "NCT06625398",
+            "NCT07211776"
+          ],
+          "note": "elegrobart 명칭은 보도 제목 기준."
+        },
+        {
+          "drug": "MHB018A",
+          "company": "Minghui Pharmaceutical",
+          "modality": "IGF1R 길항 항체(SC)",
+          "highest_phase": "3상",
+          "indication": "TED",
+          "status": "3상 다수 진행. ASKA Pharmaceutical이 일본 권리 보유",
+          "source_ids": [
+            "S46",
+            "S47",
+            "S66"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06989918",
+            "NCT07622108"
+          ]
+        },
+        {
+          "drug": "IBI311",
+          "company": "Innovent Biologics",
+          "modality": "IGF1R 길항 항체",
+          "highest_phase": "3상",
+          "indication": "TED(활동성과 비활동성)",
+          "status": "3상 진행. 중국 승인 여부는 미확인",
+          "source_ids": [
+            "S48",
+            "S49"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05795621",
+            "NCT07113262"
+          ]
+        },
+        {
+          "drug": "linsitinib",
+          "company": "Sling Therapeutics",
+          "modality": "경구 소분자 IGF1R와 INSR 이중 저해",
+          "highest_phase": "3상",
+          "indication": "TED",
+          "status": "LIDS 2b/3상 긍정적 톱라인(보도), 3상 모집 중",
+          "source_ids": [
+            "S50",
+            "S52",
+            "S69"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05276063",
+            "NCT07753603"
+          ]
+        },
+        {
+          "drug": "lonigutamab",
+          "company": "ACELYRIN",
+          "modality": "IGF1R 길항 항체(SC)",
+          "highest_phase": "2상",
+          "indication": "TED",
+          "status": "1/2상 완료. 등록 단계가 1/2상이라 2상으로 적음. 이후 상황 미확인",
+          "source_ids": [
+            "S53"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05683496"
+          ]
+        },
+        {
+          "drug": "ABL301 (SAR446159)",
+          "company": "ABL Bio",
+          "modality": "Grabody-B 셔틀 융합 항체(전달 수용체 용도)",
+          "highest_phase": "1상",
+          "indication": "해당 없음(전달 수용체). 카고 표적 알파시누클레인은 미확인 추정",
+          "status": "건강인 1상 완료(NCT05756920). 카고와 적응증은 이번 조사에서 확인하지 못했다",
+          "source_ids": [
+            "S61",
+            "S63"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05756920"
+          ],
+          "note": "IGF1R는 적응증이 아니라 전달 수용체로 쓰인다."
+        },
+        {
+          "drug": "Grabody-B 플랫폼 (GSK 협력)",
+          "company": "ABL Bio와 GSK",
+          "modality": "IGF1R 기반 BBB 셔틀 플랫폼(항체, siRNA, ASO 카고)",
+          "highest_phase": "전임상",
+          "indication": "해당 없음(신규 표적, 비공개). 신경퇴행성 질환",
+          "status": "2025-04-07 라이선스. 프로그램별 표적 비공개",
+          "source_ids": [
+            "S62"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "플랫폼 단위 행. 프로그램 수와 표적은 미공개라 약물 단위 집계 규칙과 맞지 않는다."
+        },
+        {
+          "drug": "Grabody 플랫폼 (Lilly 협력)",
+          "company": "ABL Bio와 Lilly",
+          "modality": "Grabody 플랫폼(수용체 IGF1R 명시 없음)",
+          "highest_phase": "전임상",
+          "indication": "해당 없음. 비만과 근육 질환이 언급됨",
+          "status": "2025-11 계약. 카고와 수용체 세부 비공개",
+          "source_ids": [
+            "S63",
+            "S64"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Lilly 보도자료는 IGF1R를 명시하지 않았다. GSK 계약만 IGF1R 셔틀을 명시한다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "teprotumumab (OPTIC 연구 2, 라벨 연구 2)",
+        "trial_id": "NCT03298867",
+        "metrics": [
+          {
+            "name": "proptosis responder rate, 24주",
+            "value": "83",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S37"
+            ],
+            "arm": "teprotumumab",
+            "population": "활동성 TED (n=41)",
+            "trial_id": "NCT03298867",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "퍼센트",
+            "ci": "차이 73%p, 95% CI 59-88"
+          },
+          {
+            "name": "proptosis responder rate, 24주",
+            "value": "10",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S37"
+            ],
+            "arm": "위약",
+            "population": "같은 임상의 대조군 (n=42)",
+            "trial_id": "NCT03298867",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "청력 장애 10% 대 0%, 고혈당 10% 대 1%(연구 1, 2 합산).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "veligrotug (THRIVE, 활동성 TED)",
+        "trial_id": "NCT05176639",
+        "metrics": [
+          {
+            "name": "proptosis responder rate, 15주",
+            "value": "70",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S16"
+            ],
+            "arm": "veligrotug",
+            "population": "활동성 TED (n=75)",
+            "trial_id": "NCT05176639",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "퍼센트",
+            "ci": "차이 65%p, 95% CI 52-78"
+          },
+          {
+            "name": "proptosis responder rate, 15주",
+            "value": "5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S16"
+            ],
+            "arm": "위약",
+            "population": "같은 임상의 대조군 (n=38)",
+            "trial_id": "NCT05176639",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "두 임상 합산 청력 장애 15% 대 6%, 고혈당 13% 대 5%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "veligrotug (THRIVE-2, 만성 TED)",
+        "trial_id": "NCT06021054",
+        "metrics": [
+          {
+            "name": "proptosis responder rate, 15주",
+            "value": "57",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S42"
+            ],
+            "arm": "veligrotug",
+            "population": "만성 TED (n=125)",
+            "trial_id": "NCT06021054",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "퍼센트",
+            "ci": "차이 49%p, 95% CI 38-60"
+          },
+          {
+            "name": "proptosis responder rate, 15주",
+            "value": "8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S42"
+            ],
+            "arm": "위약",
+            "population": "같은 임상의 대조군 (n=63)",
+            "trial_id": "NCT06021054",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "라벨은 두 임상을 합산해 보고한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "teprotumumab (만성 TED, 4상)",
+        "trial_id": "NCT04583735",
+        "metrics": [
+          {
+            "name": "proptosis 개선, 24주 LS 평균",
+            "value": "-2.41",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S39"
+            ],
+            "arm": "teprotumumab",
+            "population": "TED 2~10년 비활동성 (n=42)",
+            "trial_id": "NCT04583735",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "mm",
+            "ci": "차이 -1.48 mm, 95% CI -2.28 ~ -0.69"
+          },
+          {
+            "name": "proptosis 개선, 24주 LS 평균",
+            "value": "-0.92",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S39"
+            ],
+            "arm": "위약",
+            "population": "같은 임상의 대조군 (n=20)",
+            "trial_id": "NCT04583735",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "mm"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "청력 장애 22% 대 10%, 고혈당 15% 대 10%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "위약 대조군(OPTIC 연구 2)",
+        "trial_id": "NCT03298867",
+        "metrics": [
+          {
+            "name": "proptosis responder rate, 24주",
+            "value": "10",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "arm": "위약",
+            "population": "활동성 TED",
+            "trial_id": "NCT03298867",
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "퍼센트"
+          }
+        ],
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "regimen": "고용량 정맥 글루코코르티코이드(TED 기존 치료)",
+        "metrics": [
+          {
+            "name": "대조군 수치",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified"
+          }
+        ],
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "figitumumab + paclitaxel + carboplatin, 1차 비선암 NSCLC (NCT00596830, PMID 24888810)",
+        "stage_stopped": "3상 조기 종료(무용성과 중대 이상반응 증가). 개발 중단",
+        "reason": {
+          "text": "681명 무작위. 전체생존 중앙값 8.6개월 대 9.8개월(위험비 1.18, 95% CI 0.99-1.40), 무진행생존 4.7개월 대 4.6개월, 반응률 33% 대 35%. 치료 관련 5등급 이상반응 5% 대 1%. 저자는 추가 개발을 하지 않는다고 기재했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S54"
+          ]
+        },
+        "source_ids": [
+          "S17",
+          "S54"
+        ]
+      },
+      {
+        "program": "figitumumab + erlotinib, 재발 비선암 NSCLC (NCT00673049, PMID 25395283)",
+        "stage_stopped": "3상 조기 종료(무용성). 개발 중단",
+        "reason": {
+          "text": "583명 무작위. 전체생존 중앙값 5.7개월 대 6.2개월(위험비 1.09, 95% CI 0.91-1.31). 치료 관련 비치명 중대 이상반응 18% 대 5%. 저자는 개발이 중단되었다고 기재했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S55"
+          ]
+        },
+        "source_ids": [
+          "S18",
+          "S55"
+        ]
+      },
+      {
+        "program": "ganitumab + gemcitabine, 1차 전이성 췌장암 (NCT01231347, PMID 25609246)",
+        "stage_stopped": "3상 무용성 분석으로 중단",
+        "reason": {
+          "text": "800명 무작위(위약 322, 12 mg/kg 318, 20 mg/kg 160). 전체생존 중앙값 7.2개월(위약), 7.0개월(12 mg/kg, 위험비 1.00), 7.1개월(20 mg/kg, 위험비 0.97). 예상 외 독성은 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S56"
+          ],
+          "note": "ClinicalTrials.gov 제목은 QUILT-2.014이며 스폰서 필드는 NantCell로 표기되어 있으나 논문은 Amgen 시험이다. 스폰서 표기는 확인하지 못했다."
+        },
+        "source_ids": [
+          "S19",
+          "S56"
+        ]
+      },
+      {
+        "program": "ganitumab + 간격 압축 항암화학요법, 신규 전이성 Ewing 육종 (NCT02306161, PMID 36669140)",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "298명 적격 등록. 3년 무사건생존 37.4%(표준) 대 39.1%(ganitumab), 위험비 1.00(95% CI 0.76-1.33). 3년 전체생존 59.5% 대 56.7%. 방사선 후 폐렴이 ganitumab군에서 더 많았다고 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S57"
+          ],
+          "note": "독립 안전성 수치는 초록 일부만 확인."
+        },
+        "source_ids": [
+          "S20",
+          "S57"
+        ]
+      },
+      {
+        "program": "dalotuzumab + cetuximab + irinotecan, KRAS 야생형 대장암 (NCT00614393, PMID 26405092)",
+        "stage_stopped": "2/3상 무용성으로 조기 중단",
+        "reason": {
+          "text": "344명 효능 집단. 무진행생존 중앙값 3.9개월(10 mg/kg 매주, 위험비 1.33), 5.4개월(7.5 mg/kg 격주, 위험비 1.13), 위약 5.6개월. 전체생존은 10.8개월, 11.6개월, 14.0개월.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S58"
+          ],
+          "note": "등록 단계는 CT.gov에서 2상이나 논문은 2/3상 설계로 기재."
+        },
+        "source_ids": [
+          "S21",
+          "S58"
+        ]
+      },
+      {
+        "program": "dalotuzumab, KRAS exon 2 변이 대장암 하위 분석 (PMID 27681944)",
+        "stage_stopped": "무작위 2/3상의 변이군 탐색 분석, 효과 없음",
+        "reason": {
+          "text": "69명. 객관적 반응률 5.6%, 3.1%, 4.8%, 무진행생존 2.7, 2.6, 1.4개월로 군 간 유의한 차이가 없었다. 저자는 KRAS 변이 대장암에서 IGF1R 항체의 역할을 지지하지 않는다고 결론했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ],
+          "note": "NCT 번호는 논문에서 확인하지 못했다."
+        },
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "program": "linsitinib, 국소 진행 또는 전이성 부신피질암 (NCT00924989, PMID 25795408)",
+        "stage_stopped": "3상 데이터 모니터링 위원회 권고로 눈가림 해제(무용성)",
+        "reason": {
+          "text": "139명(linsitinib 90, 위약 49). 전체생존 중앙값 323일 대 356일(위험비 0.94, 95% CI 0.61-1.44, p=0.77). 무진행생존도 개선되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S59"
+          ]
+        },
+        "source_ids": [
+          "S23",
+          "S59"
+        ]
+      },
+      {
+        "program": "cixutumumab + temsirolimus, 골 및 연부 육종 (NCT01016015, PMID 23477833)",
+        "stage_stopped": "2상 완료. 3상 진입 근거 없음",
+        "reason": {
+          "text": "12주 무진행 비율이 IGF1R 양성 연부 육종 31%, IGF1R 양성 골 육종 35%, IGF1R 음성 39%였다. IGF1R 면역조직화학 발현은 결과를 예측하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S60"
+          ],
+          "note": "2상 단일군 설계라 무작위 3상 실패 사례는 아니다. 개발 중단 사실은 이번 조회에서 별도 확인하지 못했다."
+        },
+        "source_ids": [
+          "S24",
+          "S60"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "TED 승인 시장은 IV 항체 2종이 선점했다. 후발은 피하주사, 경구, 장기 지속, 청력 장애 감소로 차별화해야 하며 이 축은 elegrobart, MHB018A, linsitinib이 3상에 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S43",
+          "S46",
+          "S52",
+          "S68"
+        ],
+        "note": "경쟁 사실은 확정이나 진입 판단은 작성자 의견."
+      },
+      {
+        "text": "종양은 무작위 음성이 반복되어 재진입 근거가 없다. 바이오마커 선택(IGF1 저수준 환자, IGF1R 발현 계층화)은 figitumumab 후속 분석 등에서 시도되었으나 3상 양성 근거가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S17",
+          "S19"
+        ],
+        "note": "바이오마커 분석은 제목 수준에서만 확인."
+      },
+      {
+        "text": "전달 수용체 용도는 비어 있는 진입 지점이 크지만 임상 근거가 없다. 카고별 적응증은 적응증 축에 넣지 않고 programs의 note로 구분했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62",
+          "S63"
+        ],
+        "note": "현 구성과 맞지 않는 지점은 노트 4절."
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "elegrobart REVEAL-1과 REVEAL-2 결과와 BLA 제출",
+        "why_it_matters": "피하주사 장기 지속 약물이 승인되면 IV 약물 대비 투여 편의성 공백이 닫혀 후발 약물의 차별화가 줄어든다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S68",
+          "S44"
+        ]
+      },
+      {
+        "event": "MHB018A와 IBI311 3상 결과(1차 평가 완료 2026-12 전후)",
+        "why_it_matters": "중국과 일본 시장 경쟁과 라이선스 가치를 정한다",
+        "expected_date": "2026-12",
+        "source_ids": [
+          "S46",
+          "S49"
+        ]
+      },
+      {
+        "event": "Grabody-B 첫 카고 프로그램의 사람 임상(GSK 또는 Lilly)과 ABL301 후속",
+        "why_it_matters": "IGF1R 셔틀의 사람 뇌 노출과 안전성이 처음 확인되어 플랫폼 가치가 검증되거나 무너진다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S62",
+          "S63",
+          "S61"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "ABL Bio",
+        "country": "대한민국",
+        "stage": "Grabody-B 플랫폼(GSK, Lilly 이전), ABL301 1상 완료",
+        "funding": {
+          "text": "KOSDAQ 상장(코드 298380). Lilly와의 계약에서 선급금 4천만 달러와 지분투자 1,500만 달러.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S62",
+            "S63"
+          ],
+          "note": "상장 여부는 GSK 보도자료의 코드 표기로 확인."
+        },
+        "source_ids": [
+          "S62",
+          "S63"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "Minghui Pharmaceutical",
+        "country": "중국",
+        "stage": "MHB018A 3상, 일본 권리 ASKA 이전",
+        "funding": {
+          "text": "상장 여부와 조달 내역은 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S66"
+          ]
+        },
+        "source_ids": [
+          "S66"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Sling Therapeutics",
+        "country": "미확인",
+        "stage": "linsitinib TED 3상",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S52"
+          ]
+        },
+        "source_ids": [
+          "S52"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-04-07",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "ABL Bio",
+        "licensee": "GSK",
+        "asset": "Grabody-B 뇌 전달 플랫폼(IGF1R 기반, 신경퇴행성 질환 신규 표적, 항체와 폴리뉴클레오티드와 올리고뉴클레오티드 카고). 전달 수용체 용도",
+        "upfront": "38.5백만 파운드",
+        "milestones": "연구, 개발, 허가, 상업화 마일스톤 최대 20.75억 파운드(여러 프로그램 합산). 선급금, 연구 마일스톤, 프로그램 확장을 포함한 단기 최대 77.1백만 파운드. 순매출 기준 단계별 로열티(비율 비공개)",
+        "value_total": "마일스톤 최대 20.75억 파운드 (통화는 파운드)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S62"
+        ],
+        "note": "ABL Bio 보도자료(PR Newswire) 원문 확인. IGF1R를 셔틀 표적으로 명시한 것은 이 계약이다. 후보 파일과 선급금과 마일스톤 수치가 일치한다."
+      },
+      {
+        "date": "2025-11 (서명 11-12와 11-14, 보도자료 2025-11-18 인용 기사, 정확한 발표일 미확인)",
+        "date_precision": "month",
+        "deal_type": "license",
+        "licensor": "ABL Bio",
+        "licensee": "Lilly",
+        "asset": "Grabody 플랫폼 라이선스, 연구, 협력 계약(다중 프로그램, 비만과 근육 질환 언급). IGF1R는 Lilly 보도자료에 명시되지 않음. 전달 수용체 용도 추정",
+        "upfront": "4천만 달러(HSR 절차 완료 후 지급) 및 Lilly의 지분투자 1,500만 달러",
+        "milestones": "개발, 허가, 상업화 마일스톤 최대 25.62억 달러(PharmExec 인용). 순매출 기준 단계별 로열티",
+        "value_total": "총 26.02억 달러(선급금 포함 보도자료 기준)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S63",
+          "S64"
+        ],
+        "note": "후보 파일은 마일스톤 최대 26억 달러, 발표일 11-17로 적었으나 보도자료 기준은 총액 26.02억 달러(마일스톤 25.62억 달러)이며 PharmExec는 11-18 보도자료를 인용한다. 원문 사본은 aap.com.au 배포본이다. Lilly 계약의 수용체가 IGF1R인지는 확인하지 못했다."
+      },
+      {
+        "date": "2025-07-30",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "Viridian Therapeutics",
+        "licensee": "Kissei Pharmaceutical",
+        "asset": "veligrotug와 VRDN-003의 일본 독점 개발과 상업화 권리(TED, 치료 표적 용도)",
+        "upfront": "7천만 달러",
+        "milestones": "개발, 허가, 상업화 마일스톤 최대 3.15억 달러. 일본 순매출 기준 단계별 로열티 20%대에서 30%대 중반",
+        "value_total": "미확인",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S65"
+        ],
+        "note": "Viridian 보도자료(PDF) 원문 확인. 후보 파일의 Viridian 거래는 구체 조건이 없었다. 총액은 발표문에 별도 합계가 없어 미확인으로 둔다."
+      },
+      {
+        "date": "2026-11-04",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "Minghui Pharmaceutical",
+        "licensee": "ASKA Pharmaceutical",
+        "asset": "MHB018A(피하주사 IGF1R 항체)의 일본 독점 개발과 상업화 권리(TED, 치료 표적 용도)",
+        "upfront": "1.1억 달러",
+        "milestones": "개발, 허가, 상업화 마일스톤 최대 3.3억 달러. 일본 순매출 기준 단계별 로열티 최대 30%대 중반",
+        "value_total": "미확인",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S66",
+          "S67"
+        ],
+        "note": "Minghui 보도자료(PR Newswire) 원문 확인, BioSpectrum Asia가 같은 수치를 보도. 기사 제목의 3.3억 달러는 마일스톤 상한이며 선급금을 포함한 총액이 아니다. 후보 파일은 Viridian과 Minghui 2건으로 묶었으나 거래 상대는 Kissei와 ASKA로 확인했다."
+      }
+    ],
+    "patents": [
+      {
+        "number_or_family": "미확인",
+        "holder": "미확인",
+        "subject": "IGF1R 항체(teprotumumab, veligrotug, elegrobart), Grabody-B 셔틀",
+        "expiry": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S9"
+        ],
+        "note": "특허 조사를 수행하지 못했다. Amass PatentCore가 구독 사용 한도 초과로 거부되었다."
+      }
+    ],
+    "thesis_breakers": [
+      {
+        "text": "TED에서 elegrobart나 MHB018A가 청력 장애 없이 피하주사로 승인되면 IV 약물의 가치와 후발 약물의 진입 여지가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S68",
+          "S46"
+        ]
+      },
+      {
+        "text": "IGF1R 셔틀의 사람 뇌 노출이 TfR 셔틀보다 낮거나 말초 독성이 확인되면 Grabody-B 플랫폼 계약의 가치가 낮아진다. 마우스와 사람 발현 차이가 이미 보고되어 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S25"
+        ]
+      },
+      {
+        "text": "TED 청력 장애가 on-target 영구 독성으로 확인되어 라벨이 강화되면 IGF1R 계열 전체 평가가 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "MHB018A 3상 NCT06989918 1차 평가 완료",
+        "expected_date": "2026-12",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "event": "IBI311 비활동성 TED 3상 NCT07113262 1차 평가 완료",
+        "expected_date": "2026-12-31",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S49"
+        ]
+      },
+      {
+        "event": "linsitinib 3상 연장 연구 NCT06112340 1차 평가 완료 (CT.gov 등록 2026-06, 상태 모집 중)",
+        "expected_date": "2026-06",
+        "certainty": "unverified",
+        "source_ids": [
+          "S51"
+        ]
+      }
+    ],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과로 조회하지 못했다(2027-01-22 초기화). Orange Book, Purple Book은 조회하지 않았다."
+    }
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 자산이 치료 표적 용도인지 전달 수용체 용도인지, 그리고 결합체가 IGF1R 신호를 막아야 하는지(길항) 막지 않아야 하는지(셔틀)를 구분했는가.",
+      "TED 자산이라면 청력 장애(라벨 경고)를 어떻게 관리하고, IV 약물 대비 투여 간격과 경로 이점을 입증하는 자료가 있는가.",
+      "셔틀 자산이라면 사람 뇌 미세혈관에서 IGF1R 발현이 마우스보다 낮다는 보고(PMID 32698806)를 어떻게 번역 위험으로 평가했는가. 사람 뇌 노출 자료가 있는가.",
+      "셔틀 플랫폼 계약의 마일스톤은 프로그램별로 몇 개 카고를 전제로 하며, IGF1R 사용이 계약상 명시되어 있는가(GSK는 명시, Lilly는 미명시).",
+      "종양 용도의 음성 3상(figitumumab, ganitumab, dalotuzumab, linsitinib)을 이 자산의 가설과 어떻게 구분하는가.",
+      "IGF1R와 INSR 이종이량체와 INSR 교차 활성이 고혈당과 안전성 프로파일에 어떻게 반영되는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "IGF1R 표적의 임상적 타당성이 입증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "TED에서는 teprotumumab 무작위 2상과 3상, veligrotug 3상 두 건이 충족해 FDA 승인 2건이 있다. 반면 고형암에서는 무작위 3상이 모두 음성이다. 따라서 TED 용도에서만 입증되었고 종양 가설은 지지되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S17",
+            "S19",
+            "S20"
+          ]
+        },
+        "source_ids": [
+          "S9",
+          "S11",
+          "S17"
+        ]
+      },
+      {
+        "question": "IGF1R가 혈뇌장벽 셔틀 수용체로 적합한가.",
+        "answer_logic": {
+          "text": "Grabody B가 신호를 방해하지 않고 마우스 파킨슨병 모델에서 융합 항체의 뇌 노출을 높였다고 보고했고, GSK와 Lilly가 플랫폼을 계약했다. 그러나 사람 뇌 미세혈관에서 IGF1R 발현은 마우스보다 낮다는 보고가 있고 사람 임상은 건강인 1상뿐이라 적합성은 가설 단계다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S25",
+            "S26",
+            "S62",
+            "S61"
+          ],
+          "note": "저자와 회사 근거. 독립 재현 미확인."
+        },
+        "source_ids": [
+          "S25",
+          "S26"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "IGF1R 저해제 화합물(linsitinib, NVP-AEW541, BMS-754807)",
+        "type": "소분자 도구 화합물",
+        "vendor_or_source": "SIGNOR 화학 억제 항목",
+        "note": "공급사는 확인하지 않았다",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "name": "DepMap 유전자 효과 (Open Targets 경유)",
+        "type": "CRISPR 필수성 스크린",
+        "vendor_or_source": "Broad Institute DepMap, Open Targets Platform 26.12",
+        "note": "29개 조직군 항목을 반환했으나 직접 집계하지 않았다",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "28467880",
+        "title": "Teprotumumab for Thyroid-Associated Ophthalmopathy (2상, NCT01868997)",
+        "why": "IGF1R 억제의 TED 첫 무작위 개념 증명이다.",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "31971679",
+        "title": "Teprotumumab for the Treatment of Active Thyroid Eye Disease (OPTIC)",
+        "why": "독립 3상 재현으로 승인 근거가 되었다.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "37925673",
+        "title": "Teprotumumab in TED of Long Duration and Low Disease Activity",
+        "why": "만성 TED 무작위 근거와 청력 장애 22% 대 10% 수치가 있다.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "42223386",
+        "title": "THRIVE: veligrotug for active TED",
+        "why": "후발 항체의 3상 근거다.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "24888810",
+        "title": "Figitumumab + paclitaxel/carboplatin phase III in NSCLC",
+        "why": "종양 3상 실패와 치료 관련 사망 증가를 보여 준다.",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "25609246",
+        "title": "Ganitumab + gemcitabine phase 3 in pancreatic cancer",
+        "why": "췌장암에서 생존 이득이 없었던 3상이다.",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "36669140",
+        "title": "Ganitumab in metastatic Ewing sarcoma (AEWS1221)",
+        "why": "표적이 맞다고 여겨진 Ewing 육종에서도 3상이 음성이었다.",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "36452865",
+        "title": "Grabody B, an IGF1 receptor-based shuttle",
+        "why": "IGF1R를 BBB 셔틀 수용체로 제시한 ABL Bio 근거 논문이다(회사 연계).",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "pmid": "32698806",
+        "title": "Differential expression of RMT receptors in mouse and human brain microvessels",
+        "why": "마우스와 사람의 IGF1R 발현 차이로 셔틀 번역 위험을 보여 준다.",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "31586944",
+        "title": "Increasing knowledge in IGF1R defects: 35 new patients",
+        "why": "인간 유전학 인과(성장 장애) 근거다.",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "변이나 발현 구간으로 약물이 갈리지 않는다. TED 약물은 변이 선택 없이 투여되고, 전달 수용체 용도도 변이와 무관하다. 용도 차이는 변이가 아니라 by_scope로 구분했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S11",
+          "S62"
+        ]
+      },
+      "source_ids": [
+        "S9",
+        "S11",
+        "S62"
+      ],
+      "modalities": [
+        "길항 항체 (TED)",
+        "경구 소분자 이중 저해 (TED)",
+        "비길항 결합체 (BBB 셔틀)"
+      ],
+      "note": "스키마의 variants는 유전적 변이 중심이어서 IGF1R의 용도 이원성을 담지 못한다. 노트 4절 참조."
+    }
+  ]
+}

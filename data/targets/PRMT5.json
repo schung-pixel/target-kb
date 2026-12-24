@@ -1,0 +1,3816 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "PRMT5",
+    "hgnc_id": "HGNC:10894",
+    "approved_name": "protein arginine methyltransferase 5",
+    "aliases": [
+      "HRMT1L5",
+      "IBP72",
+      "JBP1",
+      "SKB1",
+      "SKB1Hs",
+      "HSL7"
+    ],
+    "isoform_focus": "해당 없음. 이 문서는 단백질 아형이 아니라 종양의 MTAP 결손 여부(V1 결손, V2 비결손)로 약물과 등급을 나눈다",
+    "isoforms": [
+      {
+        "name": "PRMT5 (UniProt O14744, 637 아미노산)",
+        "expression": "UniProt 조직 특이성 항목은 '편재(ubiquitous)'로 기재",
+        "basis": {
+          "text": "UniProt는 PRMT5가 편재 발현이라고 기재한다. 아형별 발현 구분은 이번 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000100462",
+    "uniprot": [
+      "O14744"
+    ],
+    "locus": "14번 염색체 22,920,108-22,929,458 (GRCh38, 음성 가닥, Open Targets 26.12)",
+    "protein_family": "단백질 아르기닌 메틸전이효소(PRMT) 계열 중 type II. 대칭 이메틸아르기닌(sDMA)을 만들며 WDR77과 복합체를 이룬다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-24)",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, UniProt O14744 매핑 조회일 2026-12-24",
+      "signor": "getData(O14744, 사람) 조회일 2026-12-24. PRMT5 관련 관계 5행 반환(그중 PRMT5가 표적인 것 4건, 기질 1건)",
+      "wikipathways": "텍스트 검색 PRMT5(사람) 조회일 2026-12-24. 사람 경로 4건에서 데이터 노드에 PRMT5가 있으나 모두 MTAP 합성치사와 무관"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "other",
+      "value": "UniProt O14744",
+      "title": "UniProtKB PRMT5 엔트리(ANM5_HUMAN, 637 아미노산). 기능, 조직 특이성, HGNC 교차참조 HGNC:10894",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/O14744.json"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "39293516",
+      "title": "First-in-human study of AMG 193, an MTA-cooperative PRMT5 inhibitor, in patients with MTAP-deleted solid tumors: results from phase I dose exploration.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39293516/"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "37491846",
+      "title": "Phase 1 Study of JNJ-64619178, a Protein Arginine Methyltransferase 5 Inhibitor, in Advanced Solid Tumors.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37491846/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "38640748",
+      "title": "A phase I study to evaluate the safety, pharmacokinetics, and pharmacodynamics of PF-06939999 (PRMT5 inhibitor) in patients with selected advanced or metastatic tumors with high incidence of splicing factor gene mutations.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38640748/"
+    },
+    {
+      "id": "S5",
+      "type": "company_release",
+      "value": "Tango 2026-10-23 ESMO 보도",
+      "title": "Tango Therapeutics ESMO 2026 보도자료(2026-10-23). vopimetostat + daraxonrasib 82% ORR, 3상 계획. 사본 열람",
+      "accessed": "2026-12-24",
+      "url": "https://finviz.com/news/407142/tango-presents-promising-results-from-phase-12-study-of-vopimetostat-and-daraxonrasib-in-pancreatic-cancer-and-provides-updates-to-development-strategy"
+    },
+    {
+      "id": "S6",
+      "type": "nct",
+      "value": "NCT07076121",
+      "title": "MountainTAP-30. navlimetostat + nab-paclitaxel + gemcitabine 대 위약 + nab-paclitaxel + gemcitabine, 미치료 전이성 췌장암 2/3상(n=470, 2025-10-23 시작)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07076121"
+    },
+    {
+      "id": "S7",
+      "type": "company_release",
+      "value": "Tango 8-K 2026-11-09",
+      "title": "Tango Therapeutics 8-K(2026-11-09). 3상 계획(1차 MTAP 결손 PDAC, 2027 상반기 시작)과 FDA 협의 서술. EDGAR 사본 열람",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/2FCF987B65EA4DF1353F5C5F76B6B79A"
+    },
+    {
+      "id": "S8",
+      "type": "company_release",
+      "value": "Tango 2025-10-23",
+      "title": "Tango Therapeutics 8-K(2025-10-23)와 보도자료. vopimetostat 단독 1/2상 자료(데이터 추출 2025-09-01). EDGAR 사본을 Bigdata.com으로 열람",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/63BBE3D73DDB6C13C117B1A8825B867A"
+    },
+    {
+      "id": "S9",
+      "type": "company_release",
+      "value": "BMS 2026-06-09 컨퍼런스",
+      "title": "Bristol Myers Squibb 경영진 컨퍼런스 발언(2026-06-09). navlimetostat 단독 반응률 폐암 34%, 췌장암 18% 언급",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/3343214D5E541B6A58CDFDBF45410B5B"
+    },
+    {
+      "id": "S10",
+      "type": "press",
+      "value": "Fierce Biotech 2026-05-01",
+      "title": "Fierce Biotech. Amgen이 AMG 193 개발 중단을 1분기 실적 문서에서 공개. 효능이 추가 내부 투자 기준에 못 미침(대변인)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/amgen-abandons-candidates-cancer-and-sjogrens-syndrome-after-ph-2-data-not-par"
+    },
+    {
+      "id": "S11",
+      "type": "other",
+      "value": "Phaseline 2026-12-03",
+      "title": "Phaseline이 인용한 Amgen SEC 제출 문서(2026-04-30) 문구: 포트폴리오 검토와 AMG 193 임상 자료를 거쳐 AMG 193 추가 개발을 중단. sec.gov 원문은 직접 열람하지 못함",
+      "accessed": "2026-12-24",
+      "url": "https://phaseline.bio/event/amgn-anvumetostat-phase-2-2"
+    },
+    {
+      "id": "S12",
+      "type": "open_targets",
+      "value": "ENSG00000100462",
+      "title": "Open Targets Platform PRMT5 타깃 레코드. 데이터 릴리스 26.12 (DepMap 의존성, 마우스 표현형, 안전성, 약물, 연관 질환, 접근성 조회)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000100462"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "26258414",
+      "title": "Arginine methyltransferase PRMT5 is essential for sustaining normal adult hematopoiesis.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26258414/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "42650864",
+      "title": "Acquired Resistance to the PRMT5 Inhibitor Confers Collateral Sensitivity to MEK Inhibition in MTAP-Null Non-Small Cell Lung Cancer.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42650864/"
+    },
+    {
+      "id": "S15",
+      "type": "company_release",
+      "value": "Tango 2026-10-23 슬라이드",
+      "title": "Tango Therapeutics 2026-10-23 컨퍼런스콜 슬라이드. 3상 설계(N=484, 1:1, 이중 1차 평가변수 ORR과 PFS)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/DDAE1B29CDE44838631D326F6CB5F097"
+    },
+    {
+      "id": "S16",
+      "type": "company_release",
+      "value": "BMS Q3 2025 슬라이드",
+      "title": "Bristol Myers Squibb 2025-10-30 실적 슬라이드. BMS-986504 임상 계획 표(MountainTAP-29, -30, 2-3L NSCLC 2상)",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/FE1D31FA31BA997B7F6FB35958CFA942"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT06855771",
+      "title": "navlimetostat 단독 및 izalontamab brengitecan 병용, 전치료 MTAP 결손 NSCLC 2상(n=182, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06855771"
+    },
+    {
+      "id": "S18",
+      "type": "company_release",
+      "value": "Erasca 2026-12-14",
+      "title": "Erasca 보도자료(GlobeNewswire, 2026-12-14)와 8-K. ERAS-182 라이선스 조건. Benzinga 사본과 EDGAR 8-K 사본 열람",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/BD3C000B9E40FFCC4A6A151AB4E832BB"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT07063745",
+      "title": "MountainTAP-29. navlimetostat(BMS-986504) + pembrolizumab + 화학요법 대 위약 + pembrolizumab + 화학요법, MTAP 결손 1차 전이성 NSCLC 2/3상(n=590, 모집 중, 2026-01-02 시작)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07063745"
+    },
+    {
+      "id": "S20",
+      "type": "other",
+      "value": "Tango FY2025 10-K",
+      "title": "Tango Therapeutics 10-K(FY2025, 2026-03-05 제출). 경쟁 서술과 vopimetostat 2L PDAC 자료. EDGAR 사본을 Bigdata.com으로 열람",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/56A084CF41C7277588CC7FAFDFF14D16"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "26912360",
+      "title": "MTAP deletion confers enhanced dependency on the PRMT5 arginine methyltransferase in cancer cells.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26912360/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "37552839",
+      "title": "MRTX1719 Is an MTA-Cooperative PRMT5 Inhibitor That Exhibits Synthetic Lethality in Preclinical Models and Patients with MTAP-Deleted Cancer.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37552839/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "39282709",
+      "title": "AMG 193, a Clinical Stage MTA-Cooperative PRMT5 Inhibitor, Drives Antitumor Activity Preclinically and in Patients with MTAP-Deleted Cancers.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282709/"
+    },
+    {
+      "id": "S24",
+      "type": "company_release",
+      "value": "Tango 2025-10-23 슬라이드",
+      "title": "Tango Therapeutics 2025-10-23 컨퍼런스콜 슬라이드. 2L PDAC mPFS 7.2개월(n=25, 95% CI 2.9-NR), BMS504 ORR 23%(ASCO 2025)와 AMG193 ORR 21%(ESMO 2024) 인용",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/374E4E07531B5059F879848D697D87FE"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "40935292",
+      "title": "Phase Ib and dose-expansion study of GSK3326595, a PRMT5 inhibitor as monotherapy and in combination with pembrolizumab in patients with advanced cancers.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40935292/"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT05732831",
+      "title": "TNG462 단독과 병용, MTAP 결손 진행성 고형암 1/2상(n=225, 모집 중, 2023-05-26 시작)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05732831"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT06810544",
+      "title": "TNG456 단독과 abemaciclib 병용, MTAP 결손 고형암 1/2상(모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06810544"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT06130553",
+      "title": "PRIMROSE. AZD3470(MTA-cooperative PRMT5 억제제) 단독과 병용, MTAP 결손 진행성 고형암 1/2상(n=334, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06130553"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT06914128",
+      "title": "BAY 3713372(2세대 PRMT5 억제제), MTAP 결손 고형암 1/2상(n=450, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06914128"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT06589596",
+      "title": "BGB-58067(PRMT5 억제제) 단독과 병용, 진행성 고형암 1상(n=695, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06589596"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT07277413",
+      "title": "IDE892 단독과 병용(IDE397 등), MTAP 결손 고형암 1상(n=570, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07277413"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT07288957",
+      "title": "ABSK131, 진행성 고형암 1상(모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07288957"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT07128303",
+      "title": "GS-5319 단독과 병용, MTAP 결손 진행성 고형암 1상(Gilead, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07128303"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07601243",
+      "title": "GS-2426, MTAP 결손 진행성 고형암 1상(Gilead, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07601243"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT07579221",
+      "title": "navlimetostat + pumitamig, MTAP 결손 NSCLC 1/2상(M.D. Anderson, 모집 중, 연구자 주도)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07579221"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT05275478",
+      "title": "TNG908, MTAP 결손 고형암 1/2상(종료 상태 TERMINATED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05275478"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT06568614",
+      "title": "BG-89894 정제, 진행성 고형암 1상(TERMINATED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06568614"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT02783300",
+      "title": "METEOR-1. GSK3326595, 고형암과 NHL 1상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02783300"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT03573310",
+      "title": "JNJ-64619178, 진행성 고형암, NHL, 저위험 MDS 1상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03573310"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT03854227",
+      "title": "PF-06939999 용량 증량 1상(TERMINATED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03854227"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT04089449",
+      "title": "PRT811, 진행성 고형암, 중추신경계 림프종, 신경교종 1상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04089449"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT03886831",
+      "title": "PRT543, 진행성 고형암과 혈액 악성종양 1상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03886831"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "42921899",
+      "title": "Targeting the MTAP-PRMT5 axis: from synthetic lethality to emerging therapeutic opportunities.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42921899/"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT06883747",
+      "title": "BMS-986504, 재발 GBM 초기 1상(Nader Sanai, 연구자 주도)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06883747"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT07549022",
+      "title": "BMS-986504, 절제 불가 MPNST 1/2상(연구자 주도, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07549022"
+    },
+    {
+      "id": "S46",
+      "type": "other",
+      "value": "UniProt Q13126",
+      "title": "UniProtKB MTAP 엔트리(S-methyl-5'-thioadenosine phosphorylase). HGNC:7413",
+      "accessed": "2026-12-24",
+      "url": "https://rest.uniprot.org/uniprotkb/Q13126.json"
+    },
+    {
+      "id": "S47",
+      "type": "reactome",
+      "value": "R-HSA-191859",
+      "title": "snRNP Assembly",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-191859"
+    },
+    {
+      "id": "S48",
+      "type": "reactome",
+      "value": "R-HSA-3214858",
+      "title": "RMTs methylate histone arginines",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-3214858"
+    },
+    {
+      "id": "S49",
+      "type": "reactome",
+      "value": "R-HSA-6804760",
+      "title": "Regulation of TP53 Activity through Methylation",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-6804760"
+    },
+    {
+      "id": "S50",
+      "type": "pmid",
+      "value": "26912361",
+      "title": "Disordered methionine metabolism in MTAP/CDKN2A-deleted cancers leads to dependence on PRMT5.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26912361/"
+    },
+    {
+      "id": "S51",
+      "type": "pmid",
+      "value": "27068473",
+      "title": "MTAP Deletions in Cancer Create Vulnerability to Targeting of the MAT2A/PRMT5/RIOK1 Axis.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27068473/"
+    },
+    {
+      "id": "S52",
+      "type": "pmid",
+      "value": "39756156",
+      "title": "TNG908 is a brain-penetrant, MTA-cooperative PRMT5 inhibitor developed for the treatment of MTAP-deleted cancers.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39756156/"
+    },
+    {
+      "id": "S53",
+      "type": "pmid",
+      "value": "40729867",
+      "title": "A systematic literature review of MTAP deletions in solid and hematologic Cancers.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40729867/"
+    },
+    {
+      "id": "S54",
+      "type": "pmid",
+      "value": "40553452",
+      "title": "MTA-Cooperative PRMT5 Inhibitors Are Efficacious in MTAP-Deleted Malignant Peripheral Nerve Sheath Tumor Models.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40553452/"
+    },
+    {
+      "id": "S55",
+      "type": "pmid",
+      "value": "39762248",
+      "title": "MAT2A inhibitor AG-270/S095033 in patients with advanced malignancies: a phase I trial.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39762248/"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT07492680",
+      "title": "MountainTap-5. navlimetostat 단독과 병용(daraxonrasib, temozolomide 등), 동형접합 MTAP 결손 고형암 2상(2026-07-27 시작)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07492680"
+    },
+    {
+      "id": "S57",
+      "type": "signor",
+      "value": "O14744",
+      "title": "SIGNOR getData(O14744, 사람) PRMT5 관련 관계 조회",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/getData.php?id=O14744&organism=9606"
+    },
+    {
+      "id": "S58",
+      "type": "wikipathways",
+      "value": "WP3594",
+      "title": "WikiPathways 텍스트 검색(PRMT5, 사람). 데이터 노드에 PRMT5를 포함한 사람 경로는 WP3594, WP4533, WP4947, WP5366이며 MTAP와 PRMT5를 다루는 경로는 확인되지 않음",
+      "accessed": "2026-12-24",
+      "url": "https://www.wikipathways.org/pathways/WP3594.html"
+    },
+    {
+      "id": "S59",
+      "type": "pmid",
+      "value": "40035511",
+      "title": "Discovery of TNG462: A Highly Potent and Selective MTA-Cooperative PRMT5 Inhibitor to Target Cancers with MTAP Deletion.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40035511/"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT03435250",
+      "title": "AG-270(MAT2A 억제제), MTAP 소실 진행성 고형암 또는 림프종 1상(TERMINATED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT03435250"
+    },
+    {
+      "id": "S61",
+      "type": "nct",
+      "value": "NCT05975073",
+      "title": "anvumetostat + IDE397(MAT2A 억제제), MTAP 결손 고형암 1/2상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05975073"
+    },
+    {
+      "id": "S62",
+      "type": "nct",
+      "value": "NCT04794699",
+      "title": "IDE397(MAT2A 억제제), MTAP 결손 고형암 1상(ACTIVE_NOT_RECRUITING)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04794699"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT06922591",
+      "title": "TNG462(vopimetostat) 병용(daraxonrasib, zoldonrasib 등), MTAP 결손 PDAC와 NSCLC 1/2상(n=183, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06922591"
+    },
+    {
+      "id": "S64",
+      "type": "nct",
+      "value": "NCT07897734",
+      "title": "vopimetostat + ERAS-0015, MTAP 결손 PDAC와 NSCLC 1/2상(2026-11-23 시작)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07897734"
+    },
+    {
+      "id": "S65",
+      "type": "nct",
+      "value": "NCT05245500",
+      "title": "MRTX1719(BMS-986504) 1상, MTAP 결손 고형암(모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05245500"
+    },
+    {
+      "id": "S66",
+      "type": "nct",
+      "value": "NCT06137144",
+      "title": "AZD3470 단독과 병용, 혈액 악성종양 1/2상(n=161, 모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06137144"
+    },
+    {
+      "id": "S67",
+      "type": "company_release",
+      "value": "Bayer 2025-03-26",
+      "title": "Bayer 보도자료. Puhe BioPharma와 BAY 3713372(PH020) 글로벌 라이선스, 재무 조건 비공개",
+      "accessed": "2026-12-24",
+      "url": "https://www.bayer.com/media/en-us/bayer-and-puhe-biopharma-enter-into-global-license-agreement-for-clinical-phase-i-prmt5-inhibitor/"
+    },
+    {
+      "id": "S68",
+      "type": "nct",
+      "value": "NCT05094336",
+      "title": "MTAPESTRY 101. anvumetostat(AMG 193) 단독과 docetaxel 병용, MTAP 결손 고형암 1/1b/2상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05094336"
+    },
+    {
+      "id": "S69",
+      "type": "nct",
+      "value": "NCT06593522",
+      "title": "MTAPESTRY 102. anvumetostat, MTAP 결손 NSCLC 2상(ACTIVE_NOT_RECRUITING, n=61)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06593522"
+    },
+    {
+      "id": "S70",
+      "type": "pmid",
+      "value": "37776843",
+      "title": "Phase 1 study of JNJ-64619178, a protein arginine methyltransferase 5 inhibitor, in patients with lower-risk myelodysplastic syndromes.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37776843/"
+    },
+    {
+      "id": "S71",
+      "type": "pmid",
+      "value": "37708904",
+      "title": "NALIRIFOX versus nab-paclitaxel and gemcitabine in treatment-naive patients with metastatic pancreatic ductal adenocarcinoma (NAPOLI 3): a randomised, open-label, phase 3 trial.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37708904/"
+    },
+    {
+      "id": "S72",
+      "type": "nct",
+      "value": "NCT04083235",
+      "title": "NAPOLI-3. liposomal irinotecan + 5-FU/leucovorin + oxaliplatin 대 nab-paclitaxel + gemcitabine 3상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04083235"
+    },
+    {
+      "id": "S73",
+      "type": "nct",
+      "value": "NCT00844649",
+      "title": "ABI-007 + gemcitabine 대 gemcitabine, 전이성 췌장 선암 3상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT00844649"
+    },
+    {
+      "id": "S74",
+      "type": "pmid",
+      "value": "43172629",
+      "title": "First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172629/"
+    },
+    {
+      "id": "S75",
+      "type": "nct",
+      "value": "NCT02578680",
+      "title": "KEYNOTE-189. pemetrexed + 백금 +/- pembrolizumab, 1차 비편평 NSCLC 3상(COMPLETED)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT02578680"
+    },
+    {
+      "id": "S76",
+      "type": "pmid",
+      "value": "42223072",
+      "title": "Daraxonrasib or Chemotherapy in Previously Treated Metastatic Pancreatic Cancer.",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42223072/"
+    },
+    {
+      "id": "S77",
+      "type": "nct",
+      "value": "NCT06625320",
+      "title": "RASolute 302. daraxonrasib, 전치료 전이성 PDAC 3상",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06625320"
+    },
+    {
+      "id": "S78",
+      "type": "other",
+      "value": "BMS FY2023 10-K",
+      "title": "Bristol Myers Squibb 10-K(FY2023, 2024-02-13 제출). Mirati 인수 대가와 MRTX1719 연동 CVR 조건. EDGAR 사본 열람",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/D6B62CCE1A2900247998D8DFF9BD2DE2"
+    },
+    {
+      "id": "S79",
+      "type": "press",
+      "value": "Halper Sadeh 공지",
+      "title": "주주 조사 공지(2023-10-17). CVR이 MRTX1719의 NSCLC(전치료 2차 이하) NDA 접수 수락에 연동된다는 서술. 2차 자료",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/D03AA4899A1EBE93246700F97F17B38B"
+    },
+    {
+      "id": "S80",
+      "type": "press",
+      "value": "Innovent 2026-12-21",
+      "title": "Innovent의 Puhe Biopharma 인수 공시(2026-12-21, RMB 15억 및 조건부 지급). HKEX 공시 사본을 Bigdata.com으로 열람, 원문은 직접 열람하지 못함",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/50212270BD826E76307BB4A4EC3CF520"
+    },
+    {
+      "id": "S81",
+      "type": "company_release",
+      "value": "Erasca 8-K 2026-12-14",
+      "title": "Erasca 8-K(2026-12-14) 주요 라이선스 조건 표. 정의 계약 협상 중이라는 각주 포함",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/2C244192FCBCAAE5B8643EDFB99204FF"
+    },
+    {
+      "id": "S82",
+      "type": "press",
+      "value": "BMS 2023-10-09",
+      "title": "MT Newswires 보도(2023-10-09). BMS의 Mirati 인수 발표, 주당 58달러와 CVR 12달러",
+      "accessed": "2026-12-24",
+      "url": "https://app.bigdata.com/documents/69CE073535687841B7E6BB518793F2F9"
+    },
+    {
+      "id": "S83",
+      "type": "nct",
+      "value": "NCT07491445",
+      "title": "RASolute 303. daraxonrasib 및 daraxonrasib + GnP, 1차 전이성 췌장 선암 3상(모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07491445"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "PRMT5는 MTAP 결손 종양(전체 암의 약 10~15%)에서만 쓸 수 있는 합성치사 표적으로, 비선택 억제제는 조혈독성으로 실패했고 MTA-cooperative 억제제가 대체했으나, 이 계열의 효능은 아직 단일군 반응률 수준이며 BMS의 2/3상 2건과 Tango의 3상 계획이 무작위 입증의 분기점이다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "note": "제안, 사용자 확정 필요. 변이 구분(MTAP 결손 여부)과 모달리티(비선택 대 MTA-cooperative)에 따라 성숙도가 크게 달라 한 줄로 합치는 것이 적절한지 상위 모델 검토가 필요하다."
+    },
+    "key_risks": [
+      {
+        "text": "무작위 대조 자료가 없다. MTA-cooperative 억제제의 반응률은 단일군에서 약 20~34% 수준(AMG 193 21.4%, vopimetostat 전체 27%, BMS 회사 발언 폐 34%와 췌장 18%)이며 PFS 이점은 역사적 대조와의 비교뿐이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S8",
+          "S9"
+        ],
+        "note": "서로 다른 임상의 수치이며 직접 비교가 아니다. 회사 발표와 학회 발언은 독립 검증 전이다."
+      },
+      {
+        "text": "Amgen이 AMG 193을 임상 자료 검토 후 2026-04에 중단했다. 같은 기전의 효능 한계가 계열 전체에 해당하는지가 열린 질문이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S11"
+        ],
+        "note": "중단 사유는 회사 대변인 서술이며 세부 자료는 공개되지 않았다."
+      },
+      {
+        "text": "PRMT5는 거의 모든 세포주에서 필수(DepMap CRISPR 465개 스크린 중 98퍼센트가 geneEffect -0.5 이하)이며 마우스 조혈 조건부 결손은 골수 무형성으로 치명적이다. MTA 기반 선택성이 임상에서 얼마나 유지되는지가 안전성 핵심이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12",
+          "S13"
+        ],
+        "note": "MTA-cooperative 억제제에서 임상적으로 의미 있는 골수억제는 AMG 193 1상에서 관찰되지 않았다."
+      },
+      {
+        "text": "획득 내성이 보고되었고 PRMT5 억제제 사이 교차내성과 MAPK 재배선이 관찰되었다(시험관 NSCLC). 반응률이 낮은 원인이 내재 내성인지 아직 불분명하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14"
+        ],
+        "note": "세포주 수준 자료이며 환자 검체 확인은 아니다."
+      },
+      {
+        "text": "RAS(ON) 억제제 병용이 핵심 가치 논리인데, 병용 2상 자료는 소규모 단일군(82%, n=22)이며 상위 용량에서는 내약성이 나빴다(용량 수준 2에서 환자 2명에 DLT 3건). 병용의 독성 귀속(PRMT5 대 RAS 억제제)이 분리되지 않는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ],
+        "note": "회사 발표 자료이며 데이터 컷오프 2026-08-20, 중앙 추적 7.1개월로 짧다."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "Tango, vopimetostat + daraxonrasib 대 표준 화학요법 1차 MTAP 결손 PDAC 3상 시작(N=484 계획)",
+        "expected_date": "2027년 상반기(회사 계획)",
+        "basis": "Tango 8-K(2026-11-09)와 슬라이드의 회사 계획이며 CT.gov 등록은 이번 조회에서 확인하지 못함",
+        "source_ids": [
+          "S7",
+          "S15"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "BMS MountainTAP-30(navlimetostat + GnP, 1차 PDAC 2/3상) 결과",
+        "expected_date": "2029-05(CT.gov 1차 평가 완료 예정 2029-05-03, BMS 슬라이드는 2029 판독 예상)",
+        "basis": "CT.gov 등록 정보와 BMS 슬라이드",
+        "source_ids": [
+          "S6",
+          "S16"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "BMS navlimetostat 전치료 MTAP 결손 NSCLC 2상(NCT06855771) 판독",
+        "expected_date": "2028-12(CT.gov 1차 평가 완료 예정 2028-12-29)",
+        "basis": "CT.gov와 BMS 슬라이드(2028 판독 예상)",
+        "source_ids": [
+          "S17",
+          "S16"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "Erasca ERAS-182 PRISMATIC-1 1상 시작",
+        "expected_date": "2027년에서 2028년 상반기(회사 계획)",
+        "basis": "Erasca 보도자료. 기술이전 완료 후 시작",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "임상 근거가 모두 단일군 또는 용량 탐색이다. MTA-cooperative AMG 193의 1상 반응률은 21.4퍼센트(n=42, 95% CI 10.3-36.8)이고 비선택 억제제는 JNJ-64619178 5.6퍼센트(5/90), PF-06939999 확정 부분반응 6.8퍼센트였다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S2",
+              "S3",
+              "S4"
+            ],
+            "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+          },
+          {
+            "text": "무작위 대조 임상은 BMS 2/3상 2건(1차 PDAC, 1차 NSCLC)이 진행 중이며 결과는 2029년 이후로 예상된다. 승인된 PRMT5 억제제는 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S6",
+              "S19",
+              "S20"
+            ],
+            "note": "2/3상의 판독 시점은 CT.gov 등록 예정일과 회사 슬라이드 기준의 추정이다."
+          },
+          {
+            "text": "MTAP 결손에서의 합성치사는 세포주와 이종이식에서 재현되었고 임상 단일군 반응이 관찰되어 가설의 방향은 지지되나, 대조군 대비 효과는 입증되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S21",
+              "S22",
+              "S23"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "Tango는 2L MTAP 결손 췌장암에서 vopimetostat 단독 mPFS 7.2개월과 ORR 25퍼센트가 역사적 화학요법 대조(mPFS 2-3.5개월)의 2배 이상이라고 주장한다. 서로 다른 임상 간 비교이며 회사 주장이다.",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S24",
+              "S20"
+            ],
+            "note": "역사적 대조와의 비교이며 직접 비교가 아니다."
+          },
+          {
+            "text": "vopimetostat + daraxonrasib 병용은 22명 평가 대상에서 ORR 82퍼센트, 9개월 PFS 88퍼센트로 보고되었다(데이터 컷오프 2026-08-20, 단일군).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S7"
+            ],
+            "note": "6월 보고(92퍼센트, n=12)보다 확장 후 낮아졌고 추적 기간이 짧다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 앞선 범위(navlimetostat 2/3상)의 등급도 하다. 무작위 결과가 나오면 상향 가능하다. 판단이 갈리면 낮은 쪽을 택했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "단일군 1상과 2상 반응률만 있다(AMG 193 21.4%, vopimetostat 2L PDAC ORR 25%, 병용 82%).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S2",
+                  "S8",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비선택 PRMT5 억제제 (비선별 환자)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "단일군 1상에서 반응률 5.6~6.8퍼센트이고 예측 바이오마커는 확인되지 않았다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "하",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 약물은 없다. 3상 계열은 navlimetostat 2/3상 2건(같은 약물이므로 1개 프로그램)이며 vopimetostat 3상은 2027 상반기 시작 계획이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S6",
+              "S19",
+              "S7",
+              "S20"
+            ]
+          },
+          {
+            "text": "2상 이하 MTA-cooperative 프로그램이 vopimetostat, TNG456, AZD3470, BAY 3713372, BGB-58067, IDE892, ABSK131, GS-5319, GS-2426 등 다수이며 BMS, AstraZeneca, Bayer, Gilead 등 대형사가 포함된다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S26",
+              "S27",
+              "S28",
+              "S29",
+              "S30",
+              "S31",
+              "S32",
+              "S33",
+              "S34"
+            ],
+            "note": "Gilead 두 프로그램의 기전(PRMT5 여부)은 CT.gov 제목만으로 확정하지 못했다."
+          },
+          {
+            "text": "집계 기준일 2026-12-24, CT.gov 검색어 PRMT5, MTAP-deleted 등. 연구자 주도 임상(M.D. Anderson, Dana-Farber 등)은 집계에서 제외했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S35"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "Amgen이 AMG 193(1/2상)을 2026-04에 중단했고 Tango의 TNG908, BeOne의 BG-89894 임상은 종료 상태다. 활동 중인 프로그램 수는 줄었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S11",
+              "S36",
+              "S37"
+            ],
+            "note": "종료 사유는 TNG908과 BG-89894에 대해 확인하지 못했다."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "비선택 계열은 활동 중인 프로그램이 없어 하지만, 경쟁 강도는 더 치열한 범위(MTA-cooperative)를 대표로 둔다. 가장 앞선 범위(navlimetostat 2/3상)도 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 없음, 2/3상 1개 약물, 1/2상 다수. 판단 기준상 중.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S26",
+                  "S28",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비선택 PRMT5 억제제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "GSK3326595 이후 모든 프로그램이 1상 종료 또는 중단이며 활동 중인 개발이 확인되지 않았다. 과거 프로그램 수는 5개로 기준의 2개 이하를 넘지만 활동 프로그램은 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S38",
+                  "S39",
+                  "S40",
+                  "S41",
+                  "S42"
+                ],
+                "note": "기준 문구와 어긋나 판단이 갈리나 현재 활동 기준으로 하를 제안."
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ]
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "비선택 PRMT5 억제는 계열 독성으로 혈액 독성이 나타났다. JNJ-64619178은 혈소판감소가 유일한 용량 제한 독성이었고, PF-06939999는 3등급 이상 빈혈 28퍼센트와 혈소판감소 22퍼센트, GSK3326595는 독성 때문에 권장 2상 용량을 400에서 300 mg으로 낮췄다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S25"
+            ],
+            "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+          },
+          {
+            "text": "PRMT5는 편재 발현하는 필수 유전자다. DepMap 465개 스크린 중 98퍼센트가 geneEffect -0.5 이하였고, Prmt5 조건부 결손 마우스는 골수 무형성으로 치명적이었다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S12",
+              "S13"
+            ],
+            "note": "Open Targets 응답에서 세포주별 MTAP 상태는 제공되지 않아 MTAP 결손과 비결손의 의존성을 이 자료로 나눌 수 없다."
+          },
+          {
+            "text": "MTA-cooperative 억제제는 AMG 193 1상에서 임상적으로 의미 있는 골수억제가 없었고(구역 48.8%, 피로 31.3%, 구토 30.0%) vopimetostat은 약물 관련 투여 중단이 없었다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S2",
+              "S8"
+            ],
+            "note": "vopimetostat 자료는 회사 발표이며 병용(daraxonrasib)에서는 3등급 이상 이상반응 40퍼센트였다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "MTA-cooperative 억제제는 정상 세포 보존을 목표로 설계되었고 MRTX1719는 MTAP 야생형 이종이식과 조혈세포에서 SDMA와 생존에 미미한 영향을 보였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S23"
+            ],
+            "note": "전임상 자료이며 임상에서의 장기 독성은 미확인."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 앞선 모달리티(MTA-cooperative)는 중으로 제안하나 규칙에 따라 가장 낮은 범위(비선택 하)를 대표로 둔다. 승인 약물이 없어 승인 범위 등급은 없다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "골수억제가 두드러지지 않고 투여 중단율이 낮으나(vopimetostat 약물 관련 중단 0%, 회사 주장), 병용에서 3등급 이상 40퍼센트.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S2",
+                  "S8",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "중단율 10퍼센트 미만 조건을 단독 자료에서 충족하는 것으로 보이나 독립 검증은 없다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비선택 PRMT5 억제제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "계열 혈액 독성(혈소판감소, 빈혈, 호중구감소)이 용량을 제한했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ]
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "비선택 PRMT5 억제는 조혈 독성과 낮은 반응률(5.6~6.8%)로 새 진입자가 들어갈 여지가 작다. 남은 공백은 MTA-cooperative 계열로 이동했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S43"
+            ],
+            "note": "Genoud 리뷰도 1세대 비선택 억제제가 혈액 독성과 MTA가 많은 환경에서의 낮은 효력으로 한계가 있었다고 정리한다."
+          },
+          {
+            "text": "MTA-cooperative 계열에서는 반응률 20~34퍼센트와 내성이라는 미충족이 명확하나 BMS가 PDAC와 NSCLC 1차 2/3상을 선점했고 Tango가 PDAC 3상을 계획해 주요 경쟁자가 이미 그 축에 들어와 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S6",
+              "S19",
+              "S7"
+            ]
+          },
+          {
+            "text": "비어 있을 수 있는 축은 모달리티와 적응증의 일부다. CNS(TNG456, BMS-986504 GBM 연구자 주도), MPNST, 담도암, 방광암 등 비PDAC 조직 비특이 코호트와 RAS 비의존 병용이 있으나 이번에 모두 확인하지는 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S27",
+              "S44",
+              "S45"
+            ],
+            "note": "비어 있는 공간의 크기는 추정이다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "MTA-cooperative 계열에서도 RAS(ON) 억제제 병용(vopimetostat + daraxonrasib 82퍼센트, n=22)이 후발 단독요법의 차별화 여지를 줄일 수 있다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "note": "회사 발표이며 단일군."
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "MTA-cooperative 범위는 중으로 제안하나 규칙에 따라 가장 낮은 범위(비선택 하)를 대표로 둔다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 BMS와 Tango가 주요 적응증(PDAC, NSCLC 1차)을 선점했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S19",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비선택 PRMT5 억제제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "혈액 독성과 낮은 반응률로 후발 진입의 근거가 약하다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S3",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "PRMT5는 type II 단백질 아르기닌 메틸전이효소로 단백질 아르기닌의 모노메틸화와 대칭 이메틸화(sDMA)를 촉매하며 UniProt는 모노메틸화 선호라고 기재한다. 637 아미노산이며 편재 발현한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S12"
+        ]
+      },
+      {
+        "text": "Open Targets 분류는 후성유전 조절인자, writer, 단백질 아르기닌 메틸전이효소(l4)다. 구조는 PDB 4GQB 등 여러 X-ray 구조가 있고 소분자 접근성은 'Advanced Clinical', 'High-Quality Ligand', 'Structure with Ligand'가 참이다. 항체 접근성 항목은 모두 거짓이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12",
+          "S1"
+        ]
+      },
+      {
+        "text": "MTAP(S-methyl-5'-thioadenosine phosphorylase, HGNC:7413)는 MTA를 분해하는 효소이며 CDKN2A와 가까워 함께 결실되는 경우가 많다. PRMT5 억제제의 효과를 가르는 맥락 유전자다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S46",
+          "S21"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "PRMT5는 SNRPD1과 SNRPD3 등 Sm 단백질의 대칭 이메틸화로 snRNP 코어 입자 조립과 스플라이싱에 관여하고, 히스톤 H4R3, H3R8, H2A를 메틸화해 전사를 조절한다. Reactome은 snRNP Assembly, RMTs methylate histone arginines, Regulation of TP53 Activity through Methylation 세 경로를 PRMT5에 매핑한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S47",
+          "S48",
+          "S49"
+        ]
+      },
+      {
+        "text": "Prmt5를 조건부로 결손시킨 성체 마우스는 조혈줄기세포가 일시 증가한 뒤 조혈전구세포가 소실되어 치명적 골수 무형성에 이른다. 이 효과는 세포 내재적이고 메틸전이효소 활성에 의존하며 p53 상향과 사이토카인 신호 저하를 동반했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "MTAP 결손 세포에서는 MTA가 축적되고, MTA가 PRMT5 효소 활성을 선택적으로 억제한다. 이 부분 억제 상태에서 세포는 남은 PRMT5 활성(와 WDR77)에 의존하게 되어 PRMT5 억제에 더 민감해진다. PRMT5 자체의 변이가 병을 일으키는 것이 아니라 MTAP/CDKN2A 결실이라는 동반 변이가 의존성을 만든다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21",
+          "S50",
+          "S51"
+        ],
+        "note": "Kryukov 보고에서 비선택 억제제의 MTAP 결손 선호는 '완만한(modest)' 수준이었다."
+      },
+      {
+        "text": "MTA-cooperative 억제제는 PRMT5와 MTA의 복합체에 선택적으로 결합해 MTAP 결손 세포를 억제하고, MRTX1719는 HCT116 MTAP 결손 대 야생형에서 70배 넘는 선택성을 보였다. 억제는 DNA 손상, 세포주기 정지, 비정상 대체 스플라이싱을 유도한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S23",
+          "S52"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "해당 없음. PRMT5 자체의 변이나 기능 변화가 원인인 질환은 확인되지 않음",
+        "evidence_level": "자료 없음",
+        "basis": {
+          "text": "Open Targets 상위 연관 질환은 신경퇴행성 질환(점수 0.207, 주로 CRISPR 스크린 근거 0.338)과 암 문헌 근거이며 유전학 기반 인과 근거가 아니다. 게놈 수준 인간 유전학 근거는 이번 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ],
+          "note": "연관 점수는 근거의 양과 종류를 요약한 지표이며 임상 성공확률이 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "MTAP 결손 췌장 선암, 1차 전이성",
+        "stage": "임상",
+        "basis": {
+          "text": "navlimetostat + nab-paclitaxel + gemcitabine 2/3상(MountainTAP-30, n=470)이 진행 중이고 Tango는 vopimetostat + daraxonrasib 대 표준 화학요법 3상을 2027 상반기 시작 계획이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 췌장 선암, 2차 이후",
+        "stage": "임상",
+        "basis": {
+          "text": "vopimetostat 단독 2L 췌장암 ORR 25퍼센트, mPFS 7.2개월(회사 자료)과 daraxonrasib 병용 ORR 82퍼센트(n=22)가 보고되었다. Tango는 2L 승인 경로도 규제기관과 논의할 계획이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S5",
+            "S7"
+          ],
+          "note": "단일군 자료이며 회사 발표."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 비소세포폐암, 1차와 2~3차",
+        "stage": "임상",
+        "basis": {
+          "text": "navlimetostat + pembrolizumab + 화학요법 2/3상(MountainTAP-29, n=590)과 전치료 NSCLC 2상(NCT06855771, n=182), Amgen의 NSCLC 2상은 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S17",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 고형암, 조직 비특이(담도, 방광, 중피종 등)",
+        "stage": "임상",
+        "basis": {
+          "text": "AMG 193 1상에서 8개 암종에 걸쳐 반응이 관찰되었고 MRTX1719는 흑색종, 담낭 선암, 중피종, NSCLC, MPNST에서 객관적 반응이 보고되었다. vopimetostat 조직 비특이 코호트(육종, 췌장, 폐 제외) ORR 49퍼센트(n=37)는 회사 자료다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S22",
+            "S20"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 신경교종(교모세포종)과 CNS 종양",
+        "stage": "임상",
+        "basis": {
+          "text": "TNG456(뇌 투과 설계)은 abemaciclib 병용 1/2상이 진행 중이고 BMS-986504는 재발 GBM 초기 1상(연구자 주도)이 있다. 교모세포종의 MTAP 결손 빈도는 26~60퍼센트로 보고된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S44",
+            "S53"
+          ],
+          "note": "뇌 투과성과 효능 자료는 이번 조회에서 확인하지 못함."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 악성 말초신경초종(MPNST)",
+        "stage": "임상",
+        "basis": {
+          "text": "MTA-cooperative PRMT5 억제제가 MTAP 결손 MPNST 모델에서 효과를 보였고 BMS-986504 1/2상(연구자 주도)이 모집 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54",
+            "S45"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "아데노이드 낭성암종(ACC)과 림프종 등, 비선택 억제제",
+        "stage": "임상",
+        "basis": {
+          "text": "JNJ-64619178은 ACC에서 ORR 11.5퍼센트(3/26), mPFS 19.1개월이었고 GSK3326595는 NHL에서 완전관해 2건과 부분관해 1건, ACC 부분관해 1건이 보고되었다. 모두 1상이며 MTAP 상태와의 관계는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S25"
+          ],
+          "note": "소수 반응이며 개발은 이어지지 않은 것으로 보인다(종료 상태)."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "PRMT5 효소 활성의 억제다. 비선택 억제제는 정상과 종양 PRMT5를 모두 억제하고, MTA-cooperative 억제제는 MTAP 결손 종양에서 쌓인 MTA와의 복합체를 잡아 종양 선택성을 얻는다. 같은 합성치사 축을 MAT2A 억제(SAM 감소)로 공략하는 경로도 있다(AG-270, IDE397).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S43",
+          "S55"
+        ]
+      },
+      {
+        "text": "병용 논리는 PRMT5 억제와 RAS 경로 억제의 동반 효과(RAS(ON) 억제제), 화학요법과의 시너지, PD-1/VEGF 이중항체와 ADC 병용이다. 일부는 전임상 시너지가 근거이며 임상 우월성은 미입증이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S23",
+          "S5",
+          "S56",
+          "S35"
+        ],
+        "note": "비교 임상 결과가 없어 추정이다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(2026-12-24 조회)는 PRMT5가 직접 메틸화하는 기질로 HOXA9(Arg140)를 기재하고, PRMT5 활성을 조절하는 인산화 상류로 STK11(Thr139, Thr144, 활성 상향), JAK2(Tyr297)와 SRC(Tyr324)(활성 하향)를 기재한다. UniProt는 SNRPD1, SNRPD3, 히스톤 H4 등 광범위한 기질을 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57",
+            "S1"
+          ],
+          "note": "SIGNOR 관계 점수는 열람하지 않았다. 점수는 근거 수준이며 효능 지표가 아니다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt O14744에 매핑하는 사람 경로는 snRNP Assembly(R-HSA-191859), RMTs methylate histone arginines(R-HSA-3214858), Regulation of TP53 Activity through Methylation(R-HSA-6804760) 3건이다. WikiPathways에는 MTAP와 PRMT5를 잇는 경로가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S48",
+            "S49",
+            "S58"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets(IMPC)의 마우스 표현형 반환은 0건이다. 문헌상 Prmt5 조건부 결손 성체 마우스는 치명적 골수 무형성을 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13"
+          ],
+          "note": "IMPC에서 전신 결손 표현형이 없는 이유(배아 치사 가능성)는 확인하지 않았다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets가 반환한 DepMap 자료는 10개 조직군의 465개 스크린이며 geneEffect 중앙값은 -1.21이고 -0.5 이하가 456건(98퍼센트), -1 이하가 347건(75퍼센트)이다. PRMT5는 거의 범필수 유전자로 보인다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ],
+          "note": "python으로 반환 결과를 직접 집계했다. 임계값 -0.5와 -1은 작성자가 정했다. Open Targets 응답에서 세포주별 MTAP 상태는 제공되지 않아 MTAP 결손과 비결손의 의존성을 이 자료로 나눌 수 없다. 반환 응답의 건수 필드는 29였으나 실제 행은 10개 조직군이었다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "비선택 소분자는 PRMT5를 전신 억제해 종양과 조혈 세포를 함께 억제하므로 용량이 혈액 독성으로 제한된다(혈소판감소, 빈혈, 호중구감소). 표적 결합(plasma SDMA)은 충분했으나 반응률이 낮았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S25"
+          ],
+          "note": "서로 다른 임상의 비교는 아니다."
+        },
+        {
+          "text": "MTA-cooperative 소분자는 MTAP 결손 종양 PRMT5를 고용량으로 억제하면서 정상 세포를 보존하는 것이 목표이며, 1상에서 비선택 계열에 비해 혈액 독성이 가벼웠다. 종양 내 SDMA 완전 억제(480 mg 이상, AMG 193)와 ctDNA 감소가 관찰되었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S22"
+          ],
+          "note": "반응률 자체는 20~34퍼센트 수준."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "SmD3 등 Sm 단백질 메틸화와 snRNP 조립(스플라이싱), 히스톤 H4R3 대칭 이메틸화, p53 메틸화, 대체 스플라이싱 변화와 DNA 손상 반응이 핵심 하류다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S47",
+            "S48",
+            "S49",
+            "S23"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈장 SDMA는 JNJ-64619178과 PF-06939999에서 표적 결합 지표로 쓰였다(PF-06939999에서 정상 상태 58~88퍼센트 감소). MTA-cooperative 억제제는 종양 생검의 SDMA 감소(AMG 193 480 mg 이상에서 완전 억제)와 ctDNA 청소가 지표다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S3",
+            "S2"
+          ],
+          "note": "혈장 SDMA는 정상 조직 PRMT5 억제도 반영하므로 MTA-cooperative의 종양 선택성 지표로는 부적합할 수 있다(작성자 해석)."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "시험관 NSCLC에서 MRTX1719 획득 내성 세포는 구조가 다른 PRMT5 억제제에도 교차내성을 보였고 PRMT5 활성이나 MTA 수준 변화로 설명되지 않았다. MAPK 관련 전사 프로그램이 재배선되어 MEK 억제제에 민감해졌다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ],
+          "note": "세포주 수준이며 환자 검체 확인이 아니다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. MTAP 결손(CDKN2A 동반 결실)으로 MTA가 쌓이고 PRMT5와 결합해 PRMT5 활성을 부분 억제한다. 이 상태의 세포는 남은 PRMT5 활성에 의존한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S50"
+          ]
+        },
+        {
+          "text": "2단계. PRMT5 활성은 Sm 단백질 대칭 이메틸화와 snRNP 조립, 히스톤 대칭 메틸화를 통해 스플라이싱과 전사를 유지한다. 억제되면 대체 스플라이싱 이상, DNA 손상, 세포주기 정지가 일어난다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S47",
+            "S48",
+            "S23"
+          ]
+        },
+        {
+          "text": "3단계. MTA-cooperative 억제제는 PRMT5와 MTA의 복합체를 잡아 MTAP 결손 종양에서 이 의존성을 선택적으로 차단한다. 비선택 억제제는 MTAP 상태와 무관하게 PRMT5를 억제한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S43"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "SIGNOR(O14744 조회)와 Reactome 매핑 3경로로 만든 그물이다. MTA와 PRMT5의 억제 관계는 허용 DB(reactome, signor, wikipathways)에 관계 기록이 없어 edges에 넣지 못했고 core_axis에 문헌 근거로 적었다. WikiPathways에서는 관련 경로를 찾지 못했다.",
+        "edges": [
+          {
+            "source": "STK11",
+            "target": "PRMT5",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Thr139와 Thr144 인산화로 PRMT5 활성 상향. SIGNOR 관계 점수는 열람하지 않음"
+          },
+          {
+            "source": "JAK2",
+            "target": "PRMT5",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr297 인산화로 PRMT5 활성 하향. SIGNOR 기재"
+          },
+          {
+            "source": "SRC",
+            "target": "PRMT5",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "Tyr324 인산화로 PRMT5 활성 하향. 세포 맥락 BTO:0002181이 기재되어 맥락 의존으로 표시"
+          },
+          {
+            "source": "PRMT5",
+            "target": "HOXA9",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "HOXA9 Arg140 메틸화로 활성 상향. 세포 맥락 BTO:0000007 기재"
+          },
+          {
+            "source": "PRMT5",
+            "target": "snRNP 조립(R-HSA-191859)",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Sm 단백질 대칭 이메틸화로 snRNP 조립을 촉진"
+          },
+          {
+            "source": "PRMT5",
+            "target": "히스톤 아르기닌 메틸화(R-HSA-3214858)",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "RMTs methylate histone arginines 경로의 구성원"
+          },
+          {
+            "source": "PRMT5",
+            "target": "TP53 활성 조절(R-HSA-6804760)",
+            "effect": "미확인",
+            "evidence_level": "중",
+            "db": "reactome",
+            "context_dependent": true,
+            "note": "p53 메틸화가 표적 유전자 선택성에 영향을 줄 수 있으나 방향은 맥락에 따라 달라 미확인"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "MTAP 정상 세포와 MTAP 결손 세포를 나란히 비교하는 그림. 정상 세포는 MTAP가 MTA를 분해해 PRMT5가 온전하고, 결손 세포는 MTA가 쌓여 PRMT5가 부분 억제 상태이며 비선택 억제제와 MTA-cooperative 억제제의 작용 지점을 함께 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "Open Targets에서 PRMT5의 생식세포 인과 변이나 GWAS 공동국재화 근거를 확인하지 못했다. 상위 연관은 CRISPR 스크린과 문헌 기반이다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ],
+          "note": "Open Targets 연관 점수는 근거 요약이며 임상 성공확률이 아니다."
+        },
+        {
+          "text": "gnomAD 기반 구속 지표(Open Targets)는 기능 상실에 불내성(lof oeUpper 0.275)으로 PRMT5가 생존에 필수라는 해석과 맞다. 이는 독성 위험 지표이지 질환 인과가 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S12"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "MTAP/CDKN2A 동형접합 결실은 전체 암의 약 10~15퍼센트에서 흔하게 나타나 적응증의 체세포 맥락을 뒷받침한다. 이는 PRMT5 유전자의 인과가 아니라 적응증 지지다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S53"
+          ],
+          "note": "빈도 서술은 문헌 요약이며 암종별로 크게 다르다."
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "인간 유전학 기둥은 PRMT5 자체의 유전자-질환 인과 기준으로 자료 없음이다. MTAP 결손의 체세포 빈도는 적응증 지지로 variants와 prevalence에 적었다(규칙 7)."
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "MTAP 결손의 PRMT5 의존성은 독립 유전체 스크린 2건(Kryukov, Mavrakis)과 MAT2A/PRMT5/RIOK1 축 연구(Marjon)에서 재현되었고, MTA가 PRMT5를 억제함이 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S50",
+            "S51"
+          ]
+        },
+        {
+          "text": "MTA-cooperative 억제제(MRTX1719, AMG 193, TNG908, TNG462)는 세포주 이종이식과 환자 유래 이종이식(AMG 193)에서 MTAP 결손 선택적 항종양 효과를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S52",
+            "S59"
+          ]
+        },
+        {
+          "text": "비결손 세포에서도 PRMT5는 범필수이므로 선택성은 약리학적 MTA 기반에 의존한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S12",
+            "S21"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Kryukov 보고에서 MTA 또는 비선택 PRMT5 억제제는 MTAP 결손 세포를 완만하게(modest) 우선 억제했으며, 비선택 억제제로는 종양 선택적 치료역을 얻기 어려웠다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "범위별로 MTAP 결손은 상, 비결손(선택성 근거 약함)은 중. 규칙에 따라 낮은 쪽을 대표로 둔다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "MTAP 결손 종양",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "유전적 의존성(스크린)과 약리학적 억제(MTA-cooperative 억제제)가 모두 표현형을 보이고 여러 모델과 환자 유래 이종이식에서 재현되었다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S21",
+                "S50",
+                "S22",
+                "S23"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "MTAP 비결손 종양과 정상 조직",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "PRMT5 억제는 비결손에서도 증식을 억제하나 선택성이 약하고 조혈 독성을 동반한다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S12",
+                "S13",
+                "S21"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "MTA-cooperative 억제제의 1상과 2상은 단일군 반응률이다(AMG 193 21.4%, vopimetostat ORR 27%, 병용 82%).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S8",
+            "S5"
+          ],
+          "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+        },
+        {
+          "text": "비선택 억제제 1상은 반응률 5.6~6.8퍼센트이며 대조군 비교가 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "BMS 경영진은 navlimetostat 단독 반응률이 폐 34퍼센트, 췌장 18퍼센트로 지속된다고 언급했다(2026-06-09). 대조군 비교는 없다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "독립 검증과 자료 출처(학회 발표 여부)를 확인하지 못했다."
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "대조군 비교가 없어 하다. 무작위 2/3상(2029년 이후)으로 승격 가능성이 있다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "MTAP 결손(MTA-cooperative 억제제)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군 반응률과 PFS만 있다.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S2",
+                "S8",
+                "S5"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "MTAP 비결손(비선택 억제제)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군 1상, 반응률 5.6~6.8퍼센트.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S3",
+                "S4"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    },
+    "animal_model_limits": [
+      {
+        "text": "MTAP 결손 이종이식은 면역결핍 마우스에서 평가되어 면역 병용과 정상 조혈 독성을 완전히 반영하지 못한다. Prmt5 조건부 결손 마우스의 골수 무형성은 비선택 억제의 독성 위험을 보이나 MTA-cooperative 억제제의 용량 반응과는 다르다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22",
+          "S13"
+        ]
+      },
+      {
+        "text": "MTAP 결손 정도와 MTA 농도는 종양 내 이질적일 수 있어 동물 모델이 환자 종양의 MTA 분포를 대표하는지는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S43"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "소분자 억제제이므로 항체와 같은 종간 교차반응성 문제는 작다. 마우스와 인간 PRMT5 서열 차이와 결합 선택성은 이번에 확인하지 못했다(미확인). 이종이식 평가는 인간 세포주를 쓴다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "종양 조직과 혈장의 SDMA, MTAP 단백질(IHC)과 MTAP/CDKN2A 결실(NGS), ctDNA 청소가 후보 지표다. 혈장 SDMA는 JNJ-64619178과 PF-06939999에서, 종양 생검 SDMA는 AMG 193에서 쓰였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S2",
+          "S55"
+        ]
+      },
+      {
+        "text": "MTAP 결손 확인은 NGS(FoundationOne 등)가 가장 흔하며 IHC 소실도 사용된다. 두 방법의 일치도는 이번에 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S53",
+          "S55"
+        ],
+        "note": "일치도와 검사 표준화는 Genoud 리뷰가 과제로 지적한다."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "Tango는 vopimetostat이 다른 MTA-cooperative 억제제보다 반응률이 높다고 주장(ORR 27퍼센트 대 BMS504 23퍼센트, AMG193 21퍼센트)하나 직접 비교가 아니며 추적 기간과 분석 집단이 다르다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S8"
+        ],
+        "note": "연속 보고에서 ORR은 추적 기간에 따라 변하며(20퍼센트에서 6개월 초과 추적 27퍼센트) 병용 ORR도 92퍼센트(n=12)에서 82퍼센트(n=22)로 조정되었다."
+      },
+      {
+        "text": "Amgen은 AMG 193 임상 자료 검토 후 개발을 중단했으나(효능이 추가 내부 투자 기준에 미달) Tango와 BMS는 같은 기전으로 3상과 2/3상을 진행한다. 계열 효과와 약물별 차이가 구분되지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "text": "Open Targets 연관 점수는 암 문헌 근거가 높으나 임상 정밀 표적 근거(MTAP 결손)는 점수에 반영되지 않았다. DepMap은 범필수로 나타나 MTAP 선택성을 보여주지 못한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12"
+        ],
+        "note": "Open Targets 응답에서 세포주별 MTAP 상태는 제공되지 않아 MTAP 결손과 비결손의 의존성을 이 자료로 나눌 수 없다."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "MTA-cooperative 억제제 단독 또는 병용이 화학요법 대비 PFS와 OS를 개선하는가(2/3상 결과 대기).",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S6",
+          "S19"
+        ]
+      },
+      {
+        "text": "MTAP 결손의 정의(NGS 동형접합 결실 대 IHC 소실)와 CDKN2A 동반 결실이 반응을 예측하는가. 반응률이 20~34퍼센트에 머무는 이유는 내재 내성 때문인가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S43",
+          "S14"
+        ]
+      },
+      {
+        "text": "MTAP 결손 종양에서 RAS(ON) 억제제와의 병용 이득이 PRMT5 억제 때문인가, 또한 병용 독성의 귀속은 어디인가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "MTAP 결손 후 PRMT5 억제 내성의 임상 기전과 후속 치료(MEK 억제제 등)의 가능성.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "MTA-cooperative PRMT5 소분자 (navlimetostat/BMS-986504/MRTX1719, vopimetostat/TNG462, TNG456, AZD3470, BAY 3713372, BGB-58067, ERAS-182, IDE892, ABSK131 등)",
+        "binding_site": "PRMT5와 MTA의 복합체에 협동 결합(MTA가 쌓인 MTAP 결손 세포에서 우선 차단). 개별 약물의 결합 부위 세부는 이번에 확인하지 못함",
+        "resistance": "시험관 NSCLC 획득 내성에서 다른 PRMT5 억제제와 교차내성과 MAPK 재배선이 관찰됨. 환자 검체 내성 기전은 미확인",
+        "assessment": {
+          "text": "1상에서 MTAP 결손 종양에 대한 반응이 여러 암종에서 확인되었으며 선택성 덕에 비선택 계열의 혈액 독성이 가벼웠다. 승인 약물은 없고 무작위 근거는 2029년 이후다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S22",
+            "S20",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "비선택 PRMT5 소분자 (pemrametostat/GSK3326595, onametostat/JNJ-64619178, PF-06939999, PRT811, PRT543)",
+        "binding_site": "약물별 결합 부위(SAM 경쟁, 기질 경쟁 등)는 이번에 확인하지 못함(미확인). MTA가 많은 환경에서 효력이 떨어진다는 리뷰 서술이 있음",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "표적 결합은 충분했으나 반응률이 낮고 혈액 독성이 용량을 제한해 개발이 이어지지 않았다. 새로 시작하는 프로그램은 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S25",
+            "S43"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "MAT2A 억제제 (IDE397, AG-270)와 병용 전략",
+        "binding_site": "해당 없음. SAM 합성을 낮춰 PRMT5 활성을 줄이는 상류 경로",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "AG-270 1상은 혈소판감소, 빈혈, 간수치 상승과 2건의 부분관해를 보였고 임상은 종료되었다. Amgen의 anvumetostat + IDE397 병용 1/2상은 완료 상태다. PRMT5와 같은 합성치사 축의 보완 전략이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S60",
+            "S61",
+            "S62"
+          ],
+          "note": "병용 임상의 종료 이유(Amgen의 파트너 분리 보도 포함)는 이번에 직접 확인하지 못함."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "병용 파트너 (RAS(ON) 억제제, 화학요법, PD-1/VEGF 이중항체, ADC)",
+        "binding_site": "해당 없음",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "vopimetostat + daraxonrasib(NCT06922591), vopimetostat + zoldonrasib 및 ERAS-0015, navlimetostat + 화학요법 + pembrolizumab(NCT07063745), + izalontamab brengitecan(NCT06855771), + pumitamig(NCT07579221), + daraxonrasib(NCT07492680) 등이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S63",
+            "S64",
+            "S19",
+            "S17",
+            "S56",
+            "S35"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 PRMT5가 편재 발현이라고 기재하며 DepMap 의존성도 거의 모든 세포주에서 강하다. 정상 조직 발현을 비필수 조직으로 한정할 수 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S12"
+          ],
+          "note": "Open Targets 응답에서 세포주별 MTAP 상태는 제공되지 않아 MTAP 결손과 비결손의 의존성을 이 자료로 나눌 수 없다."
+        },
+        {
+          "text": "조혈 세포가 가장 민감한 정상 조직으로 보인다(Prmt5 조건부 결손 마우스의 골수 무형성, 비선택 억제제의 혈소판감소와 빈혈).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S13",
+            "S3",
+            "S4"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "비선택 억제제에서 혈소판감소(JNJ-64619178의 유일한 DLT), 빈혈, 호중구감소가 보고되었다. PF-06939999는 DLT가 24명 중 4명(17퍼센트)에서 혈소판감소 2, 빈혈 1, 호중구감소 1이었고 3등급 이상 빈혈 28퍼센트와 혈소판감소 22퍼센트였다. GSK3326595는 피로 57퍼센트, 구역 48퍼센트, 빈혈 48퍼센트였고 독성으로 RP2D를 하향했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S25"
+          ],
+          "note": "서로 다른 임상이며 직접 비교가 아니다."
+        },
+        {
+          "text": "AMG 193 1상(n=80)은 구역 48.8퍼센트, 피로 31.3퍼센트, 구토 30.0퍼센트를 보였고 DLT는 240 mg 이상 8명(구역, 구토, 피로, 과민반응, 저칼륨혈증), MTD 1200 mg이었다. 임상적으로 의미 있는 골수억제는 없었다고 서술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "비선택 PRMT5 억제는 계열 혈액 독성이다. MTA-cooperative 계열은 소화기 독성(구역과 구토)과 피로가 중심이며, 병용에서는 RAS(ON) 억제제와 겹치는 구내염, 발진, 설사가 나타난다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S2",
+            "S5"
+          ],
+          "note": "병용 독성의 귀속은 분리되지 않았다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역은 산출하지 못했다. 미확인. MRTX1719는 HCT116 MTAP 결손 대 야생형에서 70배 넘는 선택성(시험관)을 보였으나 임상 환자 기준 치료역은 산출 근거가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S22"
+        ],
+        "note": "시험관 선택성 수치만 확인했다."
+      },
+      "toxicity_items": [
+        {
+          "event": "혈소판감소",
+          "rate": "JNJ-64619178에서 DLT는 혈소판감소 단독. PF-06939999 3등급 이상 22퍼센트",
+          "drug": "비선택 PRMT5 억제제(JNJ-64619178, PF-06939999)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "PRMT5는 조혈 세포 유지에 필수이며 PRMT5 억제 후 같은 계열 약물 2종에서 반복되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "빈혈",
+          "rate": "PF-06939999 3등급 이상 28퍼센트, GSK3326595 모든 등급 48퍼센트",
+          "drug": "비선택 PRMT5 억제제(PF-06939999, GSK3326595)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "계열 전체에서 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S25"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "호중구감소",
+          "rate": "PF-06939999 3등급 이상 4퍼센트(DLT 1건)",
+          "drug": "PF-06939999",
+          "attribution": "on_target",
+          "basis": {
+            "text": "PF-06939999 1상에서 6 mg QD 용량에서 DLT로 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "구역, 구토, 피로",
+          "rate": "AMG 193 구역 48.8퍼센트, 피로 31.3퍼센트, 구토 30.0퍼센트(모든 등급 치료 관련)",
+          "drug": "anvumetostat(AMG 193)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "MTA-cooperative PRMT5 억제제의 비혈액 독성이다. PRMT5 억제의 표적 내 효과인지 약물 고유 효과인지 분리되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "구내염, 발진, 설사",
+          "rate": "vopimetostat 200 mg + daraxonrasib 100 mg(n=25) 구내염 48퍼센트, 발진 44퍼센트, 설사 28퍼센트(모두 1~2등급), 3등급 TRAE 40퍼센트",
+          "drug": "vopimetostat + daraxonrasib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "RAS(ON) 억제제의 알려진 피부와 점막 독성과 겹치며 PRMT5 억제제 기여분이 분리되지 않았다. 상위 용량(250 mg)은 환자 2명에서 DLT 3건으로 내약성이 나빴다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "MTAP 결손 빈도(전체 암, 문헌 서술)",
+          "value": "10-15",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S59",
+            "S2"
+          ],
+          "unit": "퍼센트",
+          "population": "전체 고형암에서 MTAP 동형접합 결실 또는 소실(문헌 서술)",
+          "note": "범위는 TNG462과 AMG 193 논문 서술이다. 암종별 수치는 크게 다르다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "MTAP 결손 빈도(위암)",
+          "value": "4-14",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53"
+          ],
+          "unit": "퍼센트",
+          "population": "위암(체계적 문헌고찰, 방법과 코호트가 이질적)",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "MTAP 결손 빈도(교모세포종)",
+          "value": "26-60",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53"
+          ],
+          "unit": "퍼센트",
+          "population": "교모세포종(체계적 문헌고찰)",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "MTAP 결손 빈도(췌장 선암, NSCLC)",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "두 암종의 정확한 빈도 수치를 이번에 확인하지 못했다. Erasca는 MTAP 결손 고형암과 확장 기회가 미국에서 약 10만 명에게 해당한다고 서술한다(회사 주장).",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "vopimetostat + daraxonrasib 3상(계획)",
+          "criterion": "NGS로 확인한 MTAP 소실, 전이성 치료 이전 0차, ECOG 0-1",
+          "assay": "NGS",
+          "source_ids": [
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "navlimetostat (NCT07492680)",
+          "criterion": "동형접합 MTAP 결손 고형암",
+          "assay": "검사 방법은 CT.gov 등록 제목에 없음(미확인)",
+          "source_ids": [
+            "S56"
+          ],
+          "note": "NCT07063745(1차 NSCLC)는 MTAP 결손 전이성 NSCLC.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "anvumetostat (AMG 193) 1상",
+          "criterion": "CDKN2A 결실 또는 MTAP 결실 진행성 고형암",
+          "assay": "기관 검사(NGS 등), 세부 미확인",
+          "source_ids": [
+            "S2"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "AG-270(MAT2A) 1상",
+          "criterion": "CDKN2A/MTAP 동형접합 결실 또는 MTAP 단백질 소실(IHC)",
+          "assay": "NGS 또는 IHC",
+          "source_ids": [
+            "S55"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "비선택 억제제(JNJ-64619178, PF-06939999, GSK3326595)",
+          "criterion": "선택 기준 없음(PF-06939999는 스플라이싱 인자 변이가 흔한 종양을 선택)",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S25"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인된 PRMT5 억제제가 없어 동반진단 승인도 없다. MTAP 결손 확인은 NGS(FoundationOne 등)와 IHC가 쓰이며 방법 간 일치도와 표준화는 아직 과제다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53",
+            "S43",
+            "S20"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "산출하려면 암종별 연간 신규 환자 수 x MTAP 결손 빈도 x 치료 차수 비율이 필요한데 신규 환자 수 출처와 암종별 빈도를 확보하지 못했다. 추정하지 않는다. Erasca의 미국 약 10만 명은 회사 주장이며 산출 근거가 없다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "집계 기준일 2026-12-24. CT.gov 검색식 'PRMT5 OR MTAP-deleted OR MTAP-null OR 약물명(vopimetostat, TNG462, BMS-986504, MRTX1719, AMG 193, AZD3470, IDE892, pemrametostat, onametostat, PRT811, PRT543)' 100건 반환분을 검토해 정리했다. 약물 단위로 센다. 연구자 주도 임상(M.D. Anderson, Dana-Farber, Northwestern, MSK, Southampton 등)은 집계에서 제외했다. Open Targets의 약물 목록은 pemrametostat(2상)과 onametostat(1상) 2건뿐이라 MTA-cooperative 약물은 반영하지 못한다. 중국 기업 다수 후보는 기전을 확인하지 못해 한 줄로 묶었다.",
+      "programs": [
+        {
+          "drug": "navlimetostat (BMS-986504, MRTX1719)",
+          "company": "Bristol Myers Squibb",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "2/3상",
+          "line": "1차 PDAC와 1차 NSCLC(2/3상), 전치료 NSCLC(2상)",
+          "indication": "MTAP 결손 PDAC, NSCLC, 고형암",
+          "key_trials": [
+            "NCT07076121",
+            "NCT07063745",
+            "NCT06855771",
+            "NCT07492680",
+            "NCT05245500"
+          ],
+          "status": "2/3상 2건 진행(PDAC는 활성, 비모집; NSCLC 모집 중). 승인 없음",
+          "source_ids": [
+            "S6",
+            "S19",
+            "S17",
+            "S56",
+            "S65",
+            "S16"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "CT.gov 제목의 INN은 navlimetostat이며 BMS-986504와 MRTX1719가 같은 약물임은 CT.gov 병기와 BMS 슬라이드로 확인(NCT07382544 제목)."
+        },
+        {
+          "drug": "vopimetostat (TNG462)",
+          "company": "Tango Therapeutics",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "2상",
+          "line": "2차 이후 PDAC(단독), 병용 1차 계획",
+          "indication": "MTAP 결손 PDAC, NSCLC, 조직 비특이",
+          "key_trials": [
+            "NCT05732831",
+            "NCT06922591",
+            "NCT07897734"
+          ],
+          "status": "1/2상 진행. 1차 PDAC 3상(vopimetostat + daraxonrasib, N=484)을 2027 상반기 시작 계획. 1/2상은 highest_phase 값이 없어 2상으로 표기",
+          "source_ids": [
+            "S26",
+            "S63",
+            "S64",
+            "S7",
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "CT.gov에 3상 등록은 이번 조회에서 확인하지 못함."
+        },
+        {
+          "drug": "TNG456",
+          "company": "Tango Therapeutics",
+          "modality": "MTA-cooperative PRMT5 소분자(뇌 투과 설계)",
+          "highest_phase": "2상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 고형암(GBM 포함)",
+          "key_trials": [
+            "NCT06810544"
+          ],
+          "status": "1/2상 진행(2상으로 표기)",
+          "source_ids": [
+            "S27"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "AZD3470",
+          "company": "AstraZeneca",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "2상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 고형암, 혈액 악성종양",
+          "key_trials": [
+            "NCT06130553",
+            "NCT06137144"
+          ],
+          "status": "1/2상 두 건 진행(고형암 n=334, 혈액 n=161). 1/2상은 2상으로 표기",
+          "source_ids": [
+            "S28",
+            "S66"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "NCT06137144 혈액 연구의 MTAP 요건은 이번에 확인하지 못함."
+        },
+        {
+          "drug": "BAY 3713372 (PH020)",
+          "company": "Bayer",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "2상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 고형암",
+          "key_trials": [
+            "NCT06914128"
+          ],
+          "status": "1/2상 진행(n=450). Puhe BioPharma에서 도입",
+          "source_ids": [
+            "S29",
+            "S67"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "BGB-58067",
+          "company": "BeOne Medicines",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "진행성 고형암(MTAP 결손 대상으로 보이나 제목에 명시 없음)",
+          "key_trials": [
+            "NCT06589596"
+          ],
+          "status": "1상 진행(n=695). BG-89894 1상(NCT06568614)은 종료 상태",
+          "source_ids": [
+            "S30",
+            "S37",
+            "S20"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Tango 10-K가 BeOne을 MTA-cooperative PRMT5 경쟁자로 서술."
+        },
+        {
+          "drug": "ERAS-182 (GTA182)",
+          "company": "Erasca (Apeiron에서 도입)",
+          "modality": "MTA-cooperative PRMT5 소분자(뇌 투과)",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 고형암",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "Erasca가 2026-12-14 라이선스 발표. 미국 PRISMATIC-1 1상은 2027에서 2028 상반기 시작 계획. Apeiron이 200명 넘게 투여했다고 회사가 서술(검증 전)",
+          "source_ids": [
+            "S18"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "IDE892",
+          "company": "IDEAYA Biosciences",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 고형암(중피종, NSCLC, 방광암 등)",
+          "key_trials": [
+            "NCT07277413"
+          ],
+          "status": "1상 진행(n=570), IDE397(MAT2A) 병용 포함",
+          "source_ids": [
+            "S31"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "ABSK131",
+          "company": "Abbisko Therapeutics",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "진행성 고형암",
+          "key_trials": [
+            "NCT07288957"
+          ],
+          "status": "1상 진행",
+          "source_ids": [
+            "S32",
+            "S20"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Tango 10-K가 Abbisko를 MTA-cooperative 경쟁자로 서술."
+        },
+        {
+          "drug": "GS-5319, GS-2426 (기타 MTAP 결손 대상 초기 후보 다수: Genhouse GH56, Haisco HSK41959, Simcere SCR-6920 등)",
+          "company": "Gilead Sciences 외",
+          "modality": "MTA-cooperative PRMT5 소분자로 추정(기전 확인 불가)",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 고형암",
+          "key_trials": [
+            "NCT07128303",
+            "NCT07601243"
+          ],
+          "status": "1상 진행. CT.gov 제목과 요약만으로는 PRMT5 억제제 여부를 확정하지 못함(미확인)",
+          "source_ids": [
+            "S33",
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "MTAP 결손 대상 중국 기업 후보가 다수 등록되어 있으나 기전을 개별 확인하지 않아 목록에서 뺐다."
+        },
+        {
+          "drug": "anvumetostat (AMG 193)",
+          "company": "Amgen",
+          "modality": "MTA-cooperative PRMT5 소분자",
+          "highest_phase": "2상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 NSCLC, 췌장암, 고형암",
+          "key_trials": [
+            "NCT05094336",
+            "NCT06593522",
+            "NCT06360354"
+          ],
+          "status": "개발 중단(Amgen 2026-04-30 SEC 제출 문서). 1/2상 임상 4건 종료 또는 중단",
+          "source_ids": [
+            "S68",
+            "S69",
+            "S10",
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "TNG908",
+          "company": "Tango Therapeutics",
+          "modality": "MTA-cooperative PRMT5 소분자(뇌 투과)",
+          "highest_phase": "2상",
+          "line": "해당 없음",
+          "indication": "MTAP 결손 고형암",
+          "key_trials": [
+            "NCT05275478"
+          ],
+          "status": "1/2상 종료(TERMINATED). 사유는 미확인",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "pemrametostat (GSK3326595)",
+          "company": "GlaxoSmithKline",
+          "modality": "비선택 PRMT5 소분자",
+          "highest_phase": "2상",
+          "line": "해당 없음",
+          "indication": "고형암, NHL, MDS, ACC 등",
+          "key_trials": [
+            "NCT02783300"
+          ],
+          "status": "Open Targets 최고 단계 2상. 등록된 1상(METEOR-1)은 완료. 현재 활동 여부는 미확인",
+          "source_ids": [
+            "S38",
+            "S12",
+            "S25"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "onametostat (JNJ-64619178)",
+          "company": "Janssen",
+          "modality": "비선택 PRMT5 소분자",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "고형암, NHL, 저위험 MDS",
+          "key_trials": [
+            "NCT03573310"
+          ],
+          "status": "1상 완료, 이후 개발 확인되지 않음",
+          "source_ids": [
+            "S39",
+            "S3",
+            "S70"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "PF-06939999",
+          "company": "Pfizer",
+          "modality": "비선택 PRMT5 소분자",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "스플라이싱 인자 변이가 흔한 종양",
+          "key_trials": [
+            "NCT03854227"
+          ],
+          "status": "1상 종료(TERMINATED)",
+          "source_ids": [
+            "S40",
+            "S4"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "PRT811, PRT543",
+          "company": "Prelude Therapeutics",
+          "modality": "비선택 PRMT5 소분자",
+          "highest_phase": "1상",
+          "line": "해당 없음",
+          "indication": "고형암, 혈액 악성종양, CNS",
+          "key_trials": [
+            "NCT04089449",
+            "NCT03886831"
+          ],
+          "status": "1상 완료. 결과 논문은 이번에 확인하지 못함",
+          "source_ids": [
+            "S41",
+            "S42"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "vopimetostat (TNG462) 단독, 1/2상",
+        "trial_id": "NCT05732831",
+        "metrics": [
+          {
+            "name": "객관적 반응률, 2차 MTAP 결손 췌장암",
+            "value": "25",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S20"
+            ],
+            "unit": "퍼센트",
+            "population": "2L MTAP 결손 췌장암(데이터 추출 2025-09-01)",
+            "trial_id": "NCT05732831",
+            "note": "회사 주장. 서로 다른 임상의 수치이며 직접 비교가 아니다.",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값, 2차 췌장암",
+            "value": "7.2",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24"
+            ],
+            "unit": "개월",
+            "ci": "95% CI 2.9-NR(슬라이드 n=25), 10-K 표는 n=24 CI 1.7-NR",
+            "population": "2L MTAP 결손 췌장암, 이벤트 12건",
+            "trial_id": "NCT05732831",
+            "note": "슬라이드와 10-K의 n과 신뢰구간이 달라 두 값을 병기. 역사적 화학요법 대조 2-3.5개월은 다른 임상.",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관적 반응률, 조직 선택 코호트(육종, 췌장, 폐 제외)",
+            "value": "49",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S8"
+            ],
+            "unit": "퍼센트",
+            "population": "n=37, 후기 치료 다암종",
+            "trial_id": "NCT05732831",
+            "note": "무진행생존 중앙값 9.1개월. 육종은 반응 없음(ORR 0퍼센트). 회사 주장.",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관적 반응률, 전체 암종(6개월 초과 추적 환자)",
+            "value": "27",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S20"
+            ],
+            "unit": "퍼센트",
+            "population": "활성 용량(200 mg 이상) 평가 가능 환자. 추적 기간 제한 없이 평가하면 20퍼센트",
+            "trial_id": "NCT05732831",
+            "note": "추적 6개월 초과 환자만 쓴 분석이며 보고 방식에 따라 변함.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "약물 관련 투여 중단이 없고 용량 감소가 약 8퍼센트라고 회사가 서술한다(250 mg QD가 FDA와 합의한 향후 용량).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "note": "독립 검증 전."
+          }
+        ]
+      },
+      {
+        "drug": "vopimetostat + daraxonrasib, 1/2상",
+        "trial_id": "NCT06922591",
+        "metrics": [
+          {
+            "name": "객관적 반응률, MTAP 결손 RAS 변이 PDAC(2차와 3차)",
+            "value": "82",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S7"
+            ],
+            "unit": "퍼센트",
+            "population": "효능 평가 가능 22명(확정 부분반응 11, 미확정 7). 데이터 컷오프 2026-08-20, 중앙 추적 7.1개월, 13명이 3차",
+            "trial_id": "NCT06922591",
+            "note": "이전 6월 보고는 92퍼센트(n=12, 회사 보도 제목). 서로 다른 임상의 수치이며 직접 비교가 아니다.",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "18",
+            "denominator": "22"
+          },
+          {
+            "name": "9개월 무진행생존율",
+            "value": "88",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "population": "같은 22명, 무진행생존 중앙값 미도달, 질병통제율 100퍼센트",
+            "trial_id": "NCT06922591",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관적 반응률, vopimetostat + zoldonrasib, KRAS G12D PDAC",
+            "value": "54",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "population": "효능 평가 가능 35명, 9개월 무진행생존율 61퍼센트",
+            "trial_id": "NCT06922591",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "19",
+            "denominator": "35"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "용량 수준 1(vopimetostat 200 mg + daraxonrasib 100 mg, n=25): DLT 없음, 치료 관련 중단 없음, 용량 감소 20퍼센트, 3등급 TRAE 40퍼센트, 4등급 이상 없음. 구내염 48퍼센트, 발진 44퍼센트, 설사 28퍼센트(모두 1~2등급). 용량 수준 2(n=4)는 DLT 3건으로 내약성이 나빴다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "note": "데이터 컷오프 2026-08-20. 회사 발표."
+          }
+        ]
+      },
+      {
+        "drug": "navlimetostat (BMS-986504/MRTX1719) 단독, 1/2상",
+        "trial_id": "NCT05245500",
+        "metrics": [
+          {
+            "name": "객관적 반응률, 폐암(회사 경영진 발언)",
+            "value": "34",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "source_ids": [
+              "S9"
+            ],
+            "unit": "퍼센트",
+            "population": "MTAP 결손 폐암, 단독요법. 발언 출처(학회 자료)와 분모는 미확인",
+            "trial_id": "NCT05245500",
+            "note": "2026-06-09 컨퍼런스 발언. 독립 검증 없음.",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관적 반응률, 췌장암(회사 경영진 발언)",
+            "value": "18",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "source_ids": [
+              "S9"
+            ],
+            "unit": "퍼센트",
+            "population": "MTAP 결손 췌장암, 단독요법. 분모 미확인",
+            "trial_id": "NCT05245500",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관적 반응률(ASCO 2025, Tango 슬라이드 인용)",
+            "value": "23",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "source_ids": [
+              "S24"
+            ],
+            "unit": "퍼센트",
+            "population": "BMS504 ASCO 2025 보고를 Tango가 인용. 분모 미확인",
+            "trial_id": "NCT05245500",
+            "note": "경쟁사 슬라이드의 인용이며 원자료를 열람하지 못함.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "BMS 경영진은 navlimetostat 안전성이 매우 경미하고 병용 가능성이 좋다고 언급했다.",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "독립 검증 전."
+          }
+        ]
+      },
+      {
+        "drug": "anvumetostat (AMG 193) 단독, 1상 용량 탐색",
+        "trial_id": "NCT05094336",
+        "metrics": [
+          {
+            "name": "객관적 반응률, 활성 용량(800 mg QD, 1200 mg QD, 600 mg BID)",
+            "value": "21.4",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "퍼센트",
+            "ci": "95% CI 10.3-36.8",
+            "population": "MTAP 결손 고형암 효능 평가 가능 42명, 8개 암종에서 반응",
+            "trial_id": "NCT05094336",
+            "note": "구역 48.8퍼센트, 피로 31.3퍼센트, 구토 30.0퍼센트. MTD 1200 mg QD. 개발 중단됨.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "임상적으로 의미 있는 골수억제 없이 DLT 8건(240 mg 이상, 구역, 구토, 피로, 과민반응, 저칼륨혈증).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "onametostat (JNJ-64619178) 단독, 1상(비선택)",
+        "trial_id": "NCT03573310",
+        "metrics": [
+          {
+            "name": "객관적 반응률, 전체",
+            "value": "5.6",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "unit": "퍼센트",
+            "population": "진행성 고형암과 NHL 90명",
+            "trial_id": "NCT03573310",
+            "note": "유일한 DLT는 혈소판감소. 권장 용량 1.5 mg 간헐 또는 1.0 mg 매일.",
+            "variant_ids": [
+              "V2"
+            ],
+            "numerator": "5",
+            "denominator": "90"
+          },
+          {
+            "name": "객관적 반응률, 아데노이드 낭성암종",
+            "value": "11.5",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "unit": "퍼센트",
+            "population": "ACC 26명, 무진행생존 중앙값 19.1개월",
+            "trial_id": "NCT03573310",
+            "variant_ids": [
+              "V2"
+            ],
+            "numerator": "3",
+            "denominator": "26"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "혈소판감소가 유일한 용량 제한 독성이었다. 용량 의존 독성이며 관리 가능하다고 서술한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "PF-06939999 (비선택), 1상",
+        "trial_id": "NCT03854227",
+        "metrics": [
+          {
+            "name": "확정 부분반응 비율",
+            "value": "6.8",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "unit": "퍼센트",
+            "population": "평가 가능 환자(두경부 편평세포암 1, NSCLC 2), 안정 병변 43.2퍼센트",
+            "trial_id": "NCT03854227",
+            "note": "예측 바이오마커는 확인되지 않음. RP2D 6 mg QD.",
+            "variant_ids": [
+              "V2"
+            ],
+            "numerator": "3",
+            "denominator": "44"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 TRAE: 빈혈 28퍼센트, 혈소판감소 22퍼센트, 피로 6퍼센트, 호중구감소 4퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "pemrametostat (GSK3326595, METEOR-1) 단독과 pembrolizumab 병용, 1상",
+        "trial_id": "NCT02783300",
+        "metrics": [
+          {
+            "name": "치료 환자 수와 부분반응(1부) 건수",
+            "value": "288",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "unit": "명",
+            "population": "고형암과 NHL. 1부 부분반응 4건, 2부 NHL 완전관해 2건과 부분관해 1건, ACC 1건, 유방암 1건. 3부(pembrolizumab 병용 10명)는 반응 없음",
+            "trial_id": "NCT02783300",
+            "note": "권장 2상 용량을 독성 때문에 400에서 300 mg QD로 하향.",
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "권장 용량에서 피로 57퍼센트, 구역 48퍼센트, 빈혈 48퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "1차 전이성 췌장암: nab-paclitaxel + gemcitabine 또는 NALIRIFOX (mFOLFIRINOX 포함 선택, Tango 3상 대조 기준)",
+        "trial_id": "NCT04083235",
+        "metrics": [
+          {
+            "name": "주요 결과 수치",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "note": "NAPOLI-3(PMID 37708904)와 MPACT(NCT00844649)의 수치는 이번에 열람하지 않았다. 표준요법은 Tango 3상 슬라이드의 대조 설계(mFOLFIRINOX, NALIRIFOX, GnP 중 연구자 선택)로 확인."
+          }
+        ],
+        "source_ids": [
+          "S71",
+          "S72",
+          "S73",
+          "S15"
+        ]
+      },
+      {
+        "regimen": "1차 비편평 NSCLC: pemetrexed + 백금 + pembrolizumab (BMS 2/3상의 대조군 골격)",
+        "trial_id": "NCT02578680",
+        "metrics": [
+          {
+            "name": "주요 결과 수치",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "note": "KEYNOTE-189 8년 장기 추적 논문(PMID 43172629)의 수치는 이번에 열람하지 않았다."
+          }
+        ],
+        "source_ids": [
+          "S74",
+          "S75",
+          "S19"
+        ]
+      },
+      {
+        "regimen": "2차 이후 췌장암: daraxonrasib (RAS 변이, KRAS 파일에 따르면 승인됨)",
+        "trial_id": "NCT06625320",
+        "metrics": [
+          {
+            "name": "주요 결과 수치",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "note": "RASolute 302 논문(PMID 42223072)이 확인되나 이 파일에서는 수치를 재확인하지 않았다. 승인 여부는 KRAS 파일의 서술을 참조하며 이번에 재확인하지 않았다."
+          }
+        ],
+        "source_ids": [
+          "S76",
+          "S77"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "pemrametostat (GSK3326595), 비선택, 1상 METEOR-1",
+        "stage_stopped": "1상 완료 후 개발 지속 확인되지 않음(Open Targets 최고 2상)",
+        "reason": {
+          "text": "권장 2상 용량을 독성으로 400에서 300 mg으로 낮췄고 빈혈이 48퍼센트에서 보고되었으며 단독요법 활성은 modest였다(NHL과 ACC에서 소수 반응, pembrolizumab 병용은 반응 없음).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ],
+          "note": "개발 중단 시점과 공식 사유는 확인하지 못했다."
+        },
+        "source_ids": [
+          "S25",
+          "S38",
+          "S12"
+        ]
+      },
+      {
+        "program": "onametostat (JNJ-64619178), 비선택, 1상",
+        "stage_stopped": "1상 완료, 개발 지속 확인되지 않음",
+        "reason": {
+          "text": "전체 ORR 5.6퍼센트, 혈소판감소가 DLT였고 ACC 외 임상 이득이 제한적이라 반응을 예측하는 바이오마커가 필요하다고 저자가 결론지었다. MDS 1상은 별도 논문이 있다(PMID 37776843).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S70"
+          ],
+          "note": "개발 중단의 공식 사유는 확인하지 못했다."
+        },
+        "source_ids": [
+          "S3",
+          "S70",
+          "S39"
+        ]
+      },
+      {
+        "program": "PF-06939999 (Pfizer), 비선택, 1상",
+        "stage_stopped": "1상 종료(TERMINATED)",
+        "reason": {
+          "text": "3등급 이상 빈혈 28퍼센트와 혈소판감소 22퍼센트, DLT 17퍼센트(혈소판감소, 빈혈, 호중구감소). 반응은 확정 부분반응 3건이었고 예측 바이오마커를 찾지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ],
+          "note": "종료 사유는 CT.gov와 논문 서술을 종합한 것이며 Pfizer의 공식 사유는 확인하지 못했다."
+        },
+        "source_ids": [
+          "S4",
+          "S40"
+        ]
+      },
+      {
+        "program": "PRT811와 PRT543 (Prelude), 비선택, 1상",
+        "stage_stopped": "1상 완료",
+        "reason": {
+          "text": "결과 논문과 중단 사유는 이번에 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "PubMed 검색에서 두 약물의 결과 논문이 검색되지 않았다."
+        },
+        "source_ids": [
+          "S41",
+          "S42"
+        ]
+      },
+      {
+        "program": "anvumetostat (AMG 193), MTA-cooperative, 1/2상",
+        "stage_stopped": "개발 중단(2026-04-30 SEC 제출)",
+        "reason": {
+          "text": "Amgen은 포트폴리오 검토와 AMG 193 임상 자료를 거쳐 추가 개발을 중단한다고 서술했다. 대변인은 효능이 추가 내부 투자 기준에 못 미쳤다고 밝혔다. 혈액 독성 때문이 아니었다는 점에 유의(1상에서 의미 있는 골수억제 없음).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S2"
+          ],
+          "note": "공개된 세부 자료는 없다. 중단 사유는 효능이며 안전성이 아니라는 해석은 대변인 발언과 1상 논문 결과를 조합한 작성자 해석."
+        },
+        "source_ids": [
+          "S10",
+          "S11"
+        ]
+      },
+      {
+        "program": "TNG908 (Tango)와 BG-89894 (BeOne), MTA-cooperative",
+        "stage_stopped": "1/2상과 1상 종료(TERMINATED)",
+        "reason": {
+          "text": "두 임상이 종료 상태이나 사유는 확인하지 못했다. 같은 회사가 후속 분자(TNG462, TNG456, BGB-58067)를 진행한다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36",
+            "S37"
+          ],
+          "note": "사유 미확인. 세대 교체로 보이나 추정이다."
+        },
+        "source_ids": [
+          "S36",
+          "S37"
+        ]
+      },
+      {
+        "program": "AG-270 (MAT2A 억제제, Servier)",
+        "stage_stopped": "1상 종료(TERMINATED)",
+        "reason": {
+          "text": "1상에서 간수치 상승, 혈소판감소, 빈혈이 흔했고 부분반응 2건이었다. 같은 합성치사 축의 상류 표적이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55",
+            "S60"
+          ],
+          "note": "MAT2A는 PRMT5와 다른 표적이며 참고용으로 적었다."
+        },
+        "source_ids": [
+          "S55",
+          "S60"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "MTA-cooperative 계열에서 PDAC와 NSCLC 1차 치료는 BMS 2/3상과 Tango 3상 계획으로 사실상 선점되고 있다. 후발 진입은 이미 늦었고 차별점은 2L 이후, 조직 비특이 코호트, CNS, 병용 파트너로 좁혀진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S19",
+          "S7"
+        ]
+      },
+      {
+        "text": "비선택 PRMT5 억제는 혈액 독성 때문에 신규 진입 근거가 약하다. 분해제(PROTAC), 기질 어댑터 억제 등 다른 모달리티의 임상 프로그램은 이번 조사에서 확인하지 못했다(미확인).",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S43"
+        ],
+        "note": "확인하지 못한 것이며 존재하지 않는다는 뜻은 아니다."
+      },
+      {
+        "text": "MTAP 결손 정의(NGS 대 IHC), 내성 후 후속 치료(MEK 억제제), RAS 비의존 병용이 미개척 공간이다. Amgen 철수로 경쟁자 1곳이 줄었으나 Erasca가 ERAS-182를 도입해 RAS 억제제 병용 전략으로 진입했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S43",
+          "S14",
+          "S18",
+          "S10"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "BMS MountainTAP-30(navlimetostat + GnP, 1차 PDAC 2/3상, n=470) 1차 평가변수(PFS, OS) 결과",
+        "why_it_matters": "MTA-cooperative PRMT5 억제의 첫 무작위 대조 결과이며 계열 전체의 검증 수준(하에서 중 이상)과 후발 진입 가치를 좌우한다",
+        "expected_date": "2029-05(CT.gov 1차 평가 완료 예정 2029-05-03)",
+        "source_ids": [
+          "S6",
+          "S16"
+        ]
+      },
+      {
+        "event": "Tango 1차 MTAP 결손 PDAC 3상(vopimetostat + daraxonrasib 대 표준 화학요법, N=484) 시작과 중간 자료",
+        "why_it_matters": "PRMT5 억제제와 RAS(ON) 억제제 병용이 화학요법 대비 ORR과 PFS를 개선하는지 확인하며 병용 전략의 가치 근거가 된다",
+        "expected_date": "시작 2027 상반기(회사 계획), 결과 시점은 미확인",
+        "source_ids": [
+          "S7",
+          "S15"
+        ]
+      },
+      {
+        "event": "BMS-Mirati CVR 지급 조건(MRTX1719 NDA의 FDA 접수 수락, 인수 종결 후 7년 이내)",
+        "why_it_matters": "CVR 주당 12달러(총 약 10억 달러)가 PRMT5 억제제의 규제 제출과 연동되어 있어 BMS의 자산 우선순위 지표가 된다",
+        "expected_date": "미확인(종결 후 7년 이내)",
+        "source_ids": [
+          "S78",
+          "S79"
+        ]
+      },
+      {
+        "event": "BMS 전치료 MTAP 결손 NSCLC 2상(NCT06855771) 판독",
+        "why_it_matters": "단독 및 izalontamab brengitecan 병용의 폐암 반응률이 무작위 2상으로 확인된다",
+        "expected_date": "2028-12(CT.gov 1차 평가 완료 예정 2028-12-29)",
+        "source_ids": [
+          "S17",
+          "S16"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Apeiron Therapeutics",
+        "country": "미확인",
+        "stage": "ERAS-182(GTA182) 1상(200명 넘게 투여했다고 Erasca 서술)을 Erasca에 전 세계 독점 라이선스",
+        "funding": {
+          "text": "2026-12-14 Erasca로부터 선급 현금 8,000만 달러와 Erasca 주식 1억 7,000만 달러를 받기로 했다. 그 외 조달 내역은 확인하지 못함.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        "source_ids": [
+          "S18"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Puhe BioPharma(Suzhou)",
+        "country": "중국",
+        "stage": "BAY 3713372(PH020)를 Bayer에 전 세계 독점 라이선스, 1상 단계. Innovent가 인수 발표(2026-12-21)",
+        "funding": {
+          "text": "Innovent가 지분 100퍼센트를 RMB 15억에 인수하고 조건부 지급이 있다고 공시 사본이 서술한다. 원문 공시는 직접 열람하지 못함.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S80"
+          ],
+          "note": "원문 미열람."
+        },
+        "source_ids": [
+          "S67",
+          "S80"
+        ],
+        "listing": "비상장"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-14",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "Apeiron Therapeutics와 계열사",
+        "licensee": "Erasca",
+        "asset": "ERAS-182(GTA182), CNS 투과 MTA-cooperative PRMT5 억제제와 특허가 포괄하는 다른 PRMT5 화합물, 전 세계 독점, 전 분야",
+        "upfront": "선급 2억 5,000만 달러(현금 8,000만 달러 + Erasca 보통주 1억 7,000만 달러)",
+        "milestones": "개발 마일스톤 현금 2,000만 달러, 규제 마일스톤 합계 최대 1억 5,000만 달러(미국, 유럽, 일본 각 2개 적응증, 현금 또는 지분은 Erasca 재량), 판매 마일스톤 현금 1억 달러(연 순매출 10억 달러 초과), 한 자릿수 중반 퍼센트 로열티",
+        "value_total": "최대 약 5억 2,000만 달러(선급 2.5억 + 마일스톤 합계 2.7억, 로열티 별도)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S81"
+        ],
+        "note": "Erasca 보도자료와 8-K 본문으로 확인했다(Bigdata.com 사본, sec.gov와 globenewswire 원문은 직접 열람하지 못함). 8-K 표 각주는 정의 계약을 협상 중이며 조건이 바뀔 수 있다고 적어 보도자료의 계약 체결 서술과 어긋난다. 후보 파일의 5.2억 달러와 총액이 일치한다. 엄밀히는 선급의 68퍼센트가 주식이다."
+      },
+      {
+        "date": "2025-03-26",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "Puhe BioPharma",
+        "licensee": "Bayer",
+        "asset": "BAY 3713372(PH020), 1상 MTA-cooperative PRMT5 억제제, 전 세계 라이선스",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S67"
+        ],
+        "note": "재무 조건은 Bayer 보도자료에서 공개되지 않았다고 명시되어 금액을 추정하지 않는다."
+      },
+      {
+        "date": "2023-10-08",
+        "date_precision": "day",
+        "deal_type": "acquisition",
+        "licensor": "해당 없음(인수 대상 Mirati Therapeutics 주주)",
+        "licensee": "Bristol Myers Squibb",
+        "asset": "Mirati Therapeutics 전체(adagrasib, MRTX1719 등 포함)",
+        "upfront": "주당 58달러 현금, 지분 가치 약 48억 달러",
+        "milestones": "CVR 주당 최대 12달러(총 약 10억 달러). 지급 조건은 MRTX1719의 지정 적응증 NDA에 대한 FDA 접수 수락(종결 후 7년 이내)",
+        "value_total": "최대 약 58억 달러(Mirati 전체)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S78",
+          "S82",
+          "S79"
+        ],
+        "note": "패키지 거래다. 총액은 PRMT5 자산의 가치가 아니다. CVR만 MRTX1719(PRMT5)에 연동된다. BMS 10-K 본문은 CVR을 지정 적응증의 NDA 접수 수락 조건으로 적고, NSCLC 전치료 2차 이하는 2차 자료(주주 조사 공지)에서만 확인했다. 종결은 2024-01 중으로 보이나 일자는 보도자료 URL 날짜로만 확인."
+      },
+      {
+        "date": "2026-12-21",
+        "date_precision": "day",
+        "deal_type": "acquisition",
+        "licensor": "해당 없음(Puhe BioPharma 주주)",
+        "licensee": "Innovent Biologics",
+        "asset": "Puhe BioPharma 지분 100퍼센트(BAY 3713372 라이선스 보유 회사, 소분자 연구팀 포함)",
+        "upfront": "RMB 15억(공시 서술)",
+        "milestones": "조건부 지급 있음(금액 미확인)",
+        "terms_disclosed": true,
+        "certainty": "unverified",
+        "source_ids": [
+          "S80"
+        ],
+        "note": "회사 전체 인수이며 PRMT5 자산의 가치가 아니다. 공시 사본으로 확인했고 원문(HKEX 공시)은 열람하지 못했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과로 조회하지 못했다(2027-01-22 초기화). Orange Book은 승인 약물이 없어 해당 없음. Erasca 8-K는 ERAS-182 특허가 2043년까지 조성물, 용도, 제조법을 포괄한다고 서술하나 개별 특허 번호는 확인하지 못했다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "BMS의 1차 PDAC 또는 NSCLC 2/3상이 화학요법 단독 대비 PFS와 OS 이득을 보이지 못하면 MTA-cooperative PRMT5 억제제의 효능이 단일군 반응률 이상으로 입증되지 않아 계열 가치가 무너진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S19"
+        ]
+      },
+      {
+        "text": "병용(특히 RAS(ON) 억제제)의 이득이 RAS 억제제 단독 또는 RAS 억제제 + 화학요법으로 대체되면 PRMT5 억제제의 존재 이유가 약해진다. RASolute 303(daraxonrasib 단독과 + GnP, 1차 PDAC)이 이 비교를 부분적으로 제공할 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S83",
+          "S5"
+        ]
+      },
+      {
+        "text": "용량 증량이나 병용에서 혈액 독성이 재현되어 MTA 기반 선택성이 임상에서 유지되지 않는다는 증거가 나오면 안전성 논리가 깨진다(병용 용량 수준 2에서 DLT 3건이 이미 관찰).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S2"
+        ]
+      },
+      {
+        "text": "Amgen의 중단이 계열 효과임이 후속 자료(내성, 반응 지속 기간)로 드러나면 MTAP 결손 가설 전체가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S14"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "Tango 1차 MTAP 결손 PDAC 3상 시작(회사 계획)",
+        "expected_date": "2027년 상반기",
+        "source_ids": [
+          "S7"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "vopimetostat 1/2상(NCT05732831, NCT06922591) 1차 평가 완료 예정",
+        "expected_date": "2027-06(CT.gov)",
+        "source_ids": [
+          "S26",
+          "S63"
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "event": "Erasca PRISMATIC-1(ERAS-182 단독 확장, ERAS-0015 병용) 시작",
+        "expected_date": "2027년에서 2028년 상반기(회사 계획, 기술이전 완료 후)",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "Erasca와 Apeiron의 정의 계약 체결 여부",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S81"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "MTAP 결손의 정의는 무엇인가. NGS 동형접합 결실과 IHC 단백질 소실 중 어느 기준으로 선택했고 두 방법의 일치도와 CDKN2A 동반 결실의 영향은 어떻게 분석했는가.",
+      "대상 자산의 반응률(단일군)을 비선택 억제제와 다른 MTA-cooperative 억제제와 어떻게 비교하는가. 추적 기간과 분석 집단이 다르다는 점을 어떻게 보정했는가.",
+      "AMG 193 중단 사유(효능)가 이 계열의 효능 한계를 뜻하는가, 약물 고유(노출, 선택성)의 문제인가. 대상 자산이 이와 어떻게 다른지 자료가 있는가.",
+      "병용(RAS(ON) 억제제, 화학요법, PD-1/VEGF, ADC)에서 PRMT5 억제제의 기여분과 독성 귀속은 어떻게 분리하는가. 용량 수준 2에서 DLT가 나온 이유는 무엇인가.",
+      "획득 내성 기전(MAPK 재배선, 교차내성)이 환자 검체에서 확인되었는가. 후속 치료 전략이 있는가.",
+      "혈액 독성과 치료 중단율의 장기 자료(6개월 이상 노출)가 있는가. 비선택 계열의 혈소판감소와 빈혈이 반복되는지 확인했는가.",
+      "대상 자산의 지식재산권 만료 시점(조성물 특허)과 MTAP 결손 환자 규모 산출 근거는 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "PRMT5가 합성치사 표적으로 입증되었는가.",
+        "answer_logic": {
+          "text": "전임상에서는 입증되었다(유전체 스크린 2건과 MTA-cooperative 억제제의 선택적 활성). 임상에서는 단일군 반응이 있으나(AMG 193 21.4%, vopimetostat 27%) 대조군 비교가 없고 승인 약물도 없다. 무작위 결과는 2029년 이후다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S50",
+            "S2",
+            "S8",
+            "S6"
+          ],
+          "note": "임상 검증 수준은 하로 제안한다."
+        }
+      },
+      {
+        "question": "비선택 억제제는 왜 실패했는가.",
+        "answer_logic": {
+          "text": "PRMT5는 정상 조혈에 필수이고 비선택 억제는 혈소판감소, 빈혈, 호중구감소로 용량을 제한했으며 반응률은 5.6~6.8퍼센트에 그쳤고 예측 바이오마커도 없었다. GSK3326595는 독성으로 용량을 낮췄다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S25",
+            "S13"
+          ]
+        }
+      },
+      {
+        "question": "Amgen이 AMG 193을 접은 것은 이 표적이 약하다는 신호인가.",
+        "answer_logic": {
+          "text": "Amgen은 효능이 내부 투자 기준에 미달했다고 설명했다. 같은 기전의 BMS와 Tango는 2/3상과 3상을 진행하므로 계열 효과로 단정할 수 없으나 약물 간 비교 자료가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S6",
+            "S7"
+          ],
+          "note": "세부 자료는 비공개."
+        }
+      },
+      {
+        "question": "국내 관련성은 있는가.",
+        "answer_logic": {
+          "text": "한국 기업의 PRMT5 프로그램은 이번 조사에서 확인하지 못했다(미확인).",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S29"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "혈장 SDMA (대칭 이메틸아르기닌)",
+        "type": "약력학 지표",
+        "vendor_or_source": "임상 1상에서 사용(Janssen, Pfizer 보고)",
+        "note": "비선택 억제제의 표적 결합 지표. MTA-cooperative 억제제의 종양 선택성 지표로는 부적합할 수 있음",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "name": "MTAP/CDKN2A 결실 NGS와 MTAP IHC",
+        "type": "환자 선택 검사",
+        "vendor_or_source": "FoundationOne 등 NGS(체계적 문헌고찰에서 가장 흔한 방법), IHC",
+        "note": "방법 간 일치도와 표준화가 과제",
+        "source_ids": [
+          "S53",
+          "S43",
+          "S55"
+        ]
+      },
+      {
+        "name": "DepMap CRISPR 의존성(Open Targets 경유)",
+        "type": "공개 데이터",
+        "vendor_or_source": "Open Targets Platform 26.12",
+        "note": "PRMT5는 범필수이며 세포주 MTAP 상태가 반환되지 않아 MTAP 선택성 확인에는 DepMap 원본에서 MTAP 상태와 결합해야 한다",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "name": "MAT2A 억제제(IDE397, AG-270)",
+        "type": "도구 화합물 및 병용 후보",
+        "vendor_or_source": "IDEAYA, Servier",
+        "note": "같은 합성치사 축의 상류 표적. AG-270은 1상 종료",
+        "source_ids": [
+          "S55",
+          "S62",
+          "S60"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "26912360",
+        "title": "MTAP deletion confers enhanced dependency on the PRMT5 arginine methyltransferase in cancer cells.",
+        "why": "MTAP 결손이 PRMT5 의존성을 만든다는 합성치사 가설의 기원이다. MTA가 PRMT5를 억제한다.",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "pmid": "26912361",
+        "title": "Disordered methionine metabolism in MTAP/CDKN2A-deleted cancers leads to dependence on PRMT5.",
+        "why": "같은 가설을 독립 스크린으로 재현하고 메티오닌 대사 교란과 연결했다.",
+        "source_ids": [
+          "S50"
+        ]
+      },
+      {
+        "pmid": "27068473",
+        "title": "MTAP Deletions in Cancer Create Vulnerability to Targeting of the MAT2A/PRMT5/RIOK1 Axis.",
+        "why": "MAT2A/PRMT5/RIOK1 축을 정리해 MAT2A 억제제 전략의 근거가 되었다.",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "pmid": "37552839",
+        "title": "MRTX1719 Is an MTA-Cooperative PRMT5 Inhibitor That Exhibits Synthetic Lethality in Preclinical Models and Patients with MTAP-Deleted Cancer.",
+        "why": "MRTX1719(BMS-986504)의 전임상과 초기 임상 개념 증명이다.",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "39282709",
+        "title": "AMG 193, a Clinical Stage MTA-Cooperative PRMT5 Inhibitor, Drives Antitumor Activity Preclinically and in Patients with MTAP-Deleted Cancers.",
+        "why": "AMG 193의 전임상 선택성과 조혈 세포 보존을 보여 주는 논문이다.",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "39293516",
+        "title": "First-in-human study of AMG 193, an MTA-cooperative PRMT5 inhibitor, in patients with MTAP-deleted solid tumors: results from phase I dose exploration.",
+        "why": "MTA-cooperative 억제제의 첫 대규모 1상(n=80)으로 ORR 21.4퍼센트와 골수억제 부재를 보고했다.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "37491846",
+        "title": "Phase 1 Study of JNJ-64619178, a Protein Arginine Methyltransferase 5 Inhibitor, in Advanced Solid Tumors.",
+        "why": "비선택 억제제의 대표 1상이며 혈소판감소 DLT와 낮은 반응률을 보여 준다.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "38640748",
+        "title": "A phase I study to evaluate the safety, pharmacokinetics, and pharmacodynamics of PF-06939999 (PRMT5 inhibitor) in patients with selected advanced or metastatic tumors with high incidence of splicing factor gene mutations.",
+        "why": "비선택 억제제의 혈액 독성(빈혈, 혈소판감소)과 바이오마커 부재를 보여 준다.",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "40935292",
+        "title": "Phase Ib and dose-expansion study of GSK3326595, a PRMT5 inhibitor as monotherapy and in combination with pembrolizumab in patients with advanced cancers.",
+        "why": "비선택 계열 최대 규모 임상(n=288)이다.",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "pmid": "42921899",
+        "title": "Targeting the MTAP-PRMT5 axis: from synthetic lethality to emerging therapeutic opportunities.",
+        "why": "MTAP-PRMT5 축의 임상 현황과 바이오마커 과제를 정리한 최신 리뷰다.",
+        "source_ids": [
+          "S43"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "MTAP 결손(대개 CDKN2A 동반 동형접합 결실)",
+      "category": "결실",
+      "description": {
+        "text": "MTAP는 CDKN2A와 인접해 CDKN2A 결실에 동반해 흔히 소실된다. 결손 세포에서는 MTAP가 분해하는 MTA가 쌓이고 MTA가 PRMT5를 부분 억제해 잔여 PRMT5 활성에 대한 의존성이 생긴다. MTA-cooperative PRMT5 억제제는 이 MTA 결합 상태를 선택적으로 잡는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21",
+          "S50",
+          "S22",
+          "S43"
+        ]
+      },
+      "biomarker": "NGS(FoundationOne 등)로 MTAP/CDKN2A 동형접합 결실 확인이 가장 흔하며, 일부 임상은 MTAP 단백질 소실(IHC)도 허용",
+      "modalities": [
+        "MTA-cooperative PRMT5 소분자(navlimetostat, vopimetostat, AZD3470, BAY 3713372 등)",
+        "MAT2A 억제제(IDE397, AG-270)",
+        "병용(RAS(ON) 억제제, 화학요법, PD-(L)1/VEGF)"
+      ],
+      "source_ids": [
+        "S21",
+        "S50",
+        "S53",
+        "S2",
+        "S59",
+        "S7"
+      ],
+      "note": "빈도: 전체 고형암의 약 10~15%(문헌 서술), 위암 4~14%, 교모세포종 26~60%(체계적 문헌고찰). 췌장암과 NSCLC의 개별 빈도는 이번에 확인하지 못함. MTAP 결손 자체는 PRMT5 유전자 변이가 아니라 약물 반응을 가르는 종양 맥락이다."
+    },
+    {
+      "id": "V2",
+      "name": "MTAP 비결손(야생형 종양과 정상 조직)",
+      "category": "기타",
+      "description": {
+        "text": "MTAP가 정상인 세포는 MTA가 낮아 PRMT5 활성이 온전하다. 비선택 PRMT5 억제제는 이 세포에서도 PRMT5를 억제해 조혈계 독성이 나타났고, MTA-cooperative 억제제는 이 세포를 대체로 보존하도록 설계되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S23",
+          "S3",
+          "S4",
+          "S25"
+        ]
+      },
+      "biomarker": "선택 기준 없음(비선택 억제제 1상은 비선별 환자를 받음). 반응 예측 바이오마커는 확인되지 않음(PF-06939999, JNJ-64619178 보고)",
+      "modalities": [
+        "비선택 PRMT5 소분자(pemrametostat, onametostat, PF-06939999, PRT811, PRT543)"
+      ],
+      "source_ids": [
+        "S22",
+        "S23",
+        "S3",
+        "S4",
+        "S25",
+        "S13"
+      ],
+      "note": "빈도: MTAP 결손을 제외한 나머지 종양 대부분과 모든 정상 조직이며 수치는 산출하지 않음. 아데노이드 낭성암종(ACC)과 림프종에서 소수 반응이 보고되었으나 MTAP 상태와의 관계는 이번에 확인하지 못했다."
+    }
+  ]
+}
