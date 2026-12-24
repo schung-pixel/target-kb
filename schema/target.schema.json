@@ -1,0 +1,621 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schung-pixel.github.io/target-kb/schema/target.schema.json",
+  "title": "Target KB target record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "target",
+    "review",
+    "data_versions",
+    "sources",
+    "summary",
+    "target_understanding",
+    "validity",
+    "druggability",
+    "competition",
+    "value_and_return",
+    "reference"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "target": { "$ref": "#/$defs/target" },
+    "review": { "$ref": "#/$defs/review" },
+    "data_versions": { "$ref": "#/$defs/dataVersions" },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "summary": { "$ref": "#/$defs/summary" },
+    "target_understanding": { "$ref": "#/$defs/targetUnderstanding" },
+    "validity": { "$ref": "#/$defs/validity" },
+    "druggability": { "$ref": "#/$defs/druggability" },
+    "competition": { "$ref": "#/$defs/competition" },
+    "value_and_return": { "$ref": "#/$defs/valueAndReturn" },
+    "reference": { "$ref": "#/$defs/reference" }
+  },
+  "$defs": {
+    "nonEmpty": { "type": "string", "minLength": 1 },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "grade": { "enum": ["상", "중", "하"] },
+    "gradeOrNone": { "enum": ["상", "중", "하", "자료 없음"] },
+
+    "statement": {
+      "type": "object",
+      "required": ["text", "kind", "certainty"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "$ref": "#/$defs/nonEmpty" },
+        "kind": { "enum": ["fact", "company", "analysis"] },
+        "certainty": { "enum": ["confirmed", "estimate", "unverified"] },
+        "source_ids": { "type": "array", "items": { "$ref": "#/$defs/nonEmpty" } },
+        "note": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "kind": { "enum": ["fact", "company"] } } },
+          "then": { "required": ["source_ids"], "properties": { "source_ids": { "minItems": 1 } } }
+        }
+      ]
+    },
+    "statements": { "type": "array", "items": { "$ref": "#/$defs/statement" } },
+
+    "metric": {
+      "type": "object",
+      "required": ["name", "value", "comparability", "certainty", "source_ids"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "$ref": "#/$defs/nonEmpty" },
+        "value": { "$ref": "#/$defs/nonEmpty" },
+        "unit": { "type": "string" },
+        "ci": { "type": "string" },
+        "arm": { "type": "string" },
+        "population": { "type": "string" },
+        "trial_id": { "type": "string" },
+        "comparability": { "enum": ["within_trial", "cross_trial_not_comparable"] },
+        "certainty": { "enum": ["confirmed", "estimate", "unverified"] },
+        "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } },
+        "note": { "type": "string" }
+      }
+    },
+    "metrics": { "type": "array", "items": { "$ref": "#/$defs/metric" } },
+
+    "source": {
+      "type": "object",
+      "required": ["id", "type", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^S[0-9]+$" },
+        "type": {
+          "enum": ["pmid", "doi", "nct", "fda_label", "fda_approval", "ema", "regulatory",
+                   "open_targets", "reactome", "signor", "wikipathways", "patent",
+                   "company_release", "press", "other"]
+        },
+        "value": { "$ref": "#/$defs/nonEmpty" },
+        "title": { "type": "string" },
+        "url": { "type": "string" },
+        "accessed": { "$ref": "#/$defs/date" }
+      }
+    },
+
+    "axisGrade": {
+      "type": "object",
+      "required": ["grade", "rationale", "counter_evidence", "assessed_on", "confirmed_by_user"],
+      "additionalProperties": false,
+      "properties": {
+        "grade": { "$ref": "#/$defs/grade" },
+        "rationale": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "$ref": "#/$defs/statement" } },
+        "counter_evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } },
+        "assessed_on": { "$ref": "#/$defs/date" },
+        "confirmed_by_user": { "type": "boolean" },
+        "note": { "type": "string" }
+      }
+    },
+    "pillarGrade": {
+      "type": "object",
+      "required": ["grade", "rationale", "counter_evidence", "assessed_on", "confirmed_by_user"],
+      "additionalProperties": false,
+      "properties": {
+        "grade": { "$ref": "#/$defs/gradeOrNone" },
+        "rationale": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "$ref": "#/$defs/statement" } },
+        "counter_evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } },
+        "assessed_on": { "$ref": "#/$defs/date" },
+        "confirmed_by_user": { "type": "boolean" },
+        "note": { "type": "string" }
+      }
+    },
+
+    "target": {
+      "type": "object",
+      "required": ["hgnc_symbol", "hgnc_id", "approved_name", "aliases", "isoform_focus",
+                   "ensembl_gene_id", "uniprot", "locus", "protein_family"],
+      "additionalProperties": false,
+      "properties": {
+        "hgnc_symbol": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9_.-]*$" },
+        "hgnc_id": { "type": "string", "pattern": "^HGNC:[0-9]+$" },
+        "approved_name": { "$ref": "#/$defs/nonEmpty" },
+        "aliases": { "type": "array", "items": { "$ref": "#/$defs/nonEmpty" } },
+        "isoform_focus": { "$ref": "#/$defs/nonEmpty" },
+        "isoforms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "expression", "basis"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "$ref": "#/$defs/nonEmpty" },
+              "transcript": { "type": "string" },
+              "expression": { "$ref": "#/$defs/nonEmpty" },
+              "basis": { "$ref": "#/$defs/statement" }
+            }
+          }
+        },
+        "ensembl_gene_id": { "type": "string", "pattern": "^ENSG[0-9]{11}$" },
+        "uniprot": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } },
+        "locus": { "$ref": "#/$defs/nonEmpty" },
+        "protein_family": { "$ref": "#/$defs/nonEmpty" }
+      }
+    },
+
+    "review": {
+      "type": "object",
+      "required": ["status", "last_reviewed", "grades_confirmed_by_user", "one_line_confirmed_by_user"],
+      "additionalProperties": false,
+      "properties": {
+        "status": { "enum": ["초안", "검토 완료"] },
+        "last_reviewed": { "$ref": "#/$defs/date" },
+        "grades_confirmed_by_user": { "type": "boolean" },
+        "one_line_confirmed_by_user": { "type": "boolean" },
+        "note": { "type": "string" }
+      }
+    },
+
+    "dataVersions": {
+      "type": "object",
+      "required": ["open_targets", "clinicaltrials_gov_accessed", "pubmed_searched"],
+      "additionalProperties": true,
+      "properties": {
+        "open_targets": { "$ref": "#/$defs/nonEmpty" },
+        "clinicaltrials_gov_accessed": { "$ref": "#/$defs/date" },
+        "fda_label_effective": { "type": "string" },
+        "pubmed_searched": { "$ref": "#/$defs/date" },
+        "pathway_db": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+
+    "summary": {
+      "type": "object",
+      "required": ["one_line_judgment", "key_risks", "next_catalysts", "axes"],
+      "additionalProperties": false,
+      "properties": {
+        "one_line_judgment": { "$ref": "#/$defs/statement" },
+        "key_risks": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } },
+        "next_catalysts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["event", "expected_date", "certainty", "source_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "event": { "$ref": "#/$defs/nonEmpty" },
+              "expected_date": { "$ref": "#/$defs/nonEmpty" },
+              "basis": { "type": "string" },
+              "certainty": { "enum": ["confirmed", "estimate", "unverified"] },
+              "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } }
+            }
+          }
+        },
+        "axes": {
+          "type": "object",
+          "required": ["validation_level", "competition", "safety", "differentiation"],
+          "additionalProperties": false,
+          "properties": {
+            "validation_level": { "$ref": "#/$defs/axisGrade" },
+            "competition": { "$ref": "#/$defs/axisGrade" },
+            "safety": { "$ref": "#/$defs/axisGrade" },
+            "differentiation": { "$ref": "#/$defs/axisGrade" }
+          }
+        }
+      }
+    },
+
+    "diseaseEntry": {
+      "type": "object",
+      "required": ["name", "evidence_level", "basis"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "$ref": "#/$defs/nonEmpty" },
+        "evidence_level": { "$ref": "#/$defs/gradeOrNone" },
+        "basis": { "$ref": "#/$defs/statement" }
+      }
+    },
+    "indicationEntry": {
+      "type": "object",
+      "required": ["name", "stage", "basis"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "$ref": "#/$defs/nonEmpty" },
+        "stage": { "enum": ["승인", "임상", "전임상"] },
+        "basis": { "$ref": "#/$defs/statement" }
+      }
+    },
+
+    "targetUnderstanding": {
+      "type": "object",
+      "required": ["identity", "physiological_role", "pathologic_mechanism",
+                   "causal_diseases", "therapeutic_indications", "therapeutic_principle",
+                   "modulation_effects", "downstream_signaling"],
+      "additionalProperties": false,
+      "properties": {
+        "identity": { "$ref": "#/$defs/statements" },
+        "physiological_role": { "$ref": "#/$defs/statements" },
+        "pathologic_mechanism": { "$ref": "#/$defs/statements" },
+        "causal_diseases": { "type": "array", "items": { "$ref": "#/$defs/diseaseEntry" } },
+        "therapeutic_indications": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/indicationEntry" } },
+        "therapeutic_principle": { "$ref": "#/$defs/statements" },
+        "modulation_effects": {
+          "type": "object",
+          "required": ["direct_binders", "pathways", "mouse_phenotypes", "cell_line_dependency",
+                       "expected_by_modality", "key_downstream", "pd_marker_candidates",
+                       "bypass_and_compensation"],
+          "additionalProperties": false,
+          "properties": {
+            "direct_binders": { "$ref": "#/$defs/statements" },
+            "pathways": { "$ref": "#/$defs/statements" },
+            "mouse_phenotypes": { "$ref": "#/$defs/statements" },
+            "cell_line_dependency": { "$ref": "#/$defs/statements" },
+            "expected_by_modality": { "$ref": "#/$defs/statements" },
+            "key_downstream": { "$ref": "#/$defs/statements" },
+            "pd_marker_candidates": { "$ref": "#/$defs/statements" },
+            "bypass_and_compensation": { "$ref": "#/$defs/statements" }
+          }
+        },
+        "downstream_signaling": {
+          "type": "object",
+          "required": ["core_axis", "auto_network", "figure"],
+          "additionalProperties": false,
+          "properties": {
+            "core_axis": { "$ref": "#/$defs/statements" },
+            "auto_network": {
+              "type": "object",
+              "required": ["generated_on", "edges"],
+              "additionalProperties": false,
+              "properties": {
+                "generated_on": { "$ref": "#/$defs/date" },
+                "note": { "type": "string" },
+                "edges": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["source", "target", "effect", "evidence_level", "db", "context_dependent"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "source": { "$ref": "#/$defs/nonEmpty" },
+                      "target": { "$ref": "#/$defs/nonEmpty" },
+                      "effect": { "enum": ["활성화", "억제", "결합", "미확인"] },
+                      "evidence_level": { "$ref": "#/$defs/gradeOrNone" },
+                      "db": { "enum": ["reactome", "signor", "wikipathways"] },
+                      "db_id": { "type": "string" },
+                      "context_dependent": { "type": "boolean" },
+                      "note": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            },
+            "figure": {
+              "type": "object",
+              "required": ["path", "caption", "status"],
+              "additionalProperties": false,
+              "properties": {
+                "path": { "type": "string" },
+                "caption": { "$ref": "#/$defs/nonEmpty" },
+                "status": { "enum": ["미작성", "작성", "검토 완료"] }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "validity": {
+      "type": "object",
+      "required": ["human_genetics", "preclinical", "clinical_poc", "animal_model_limits",
+                   "cross_species", "pd_markers", "conflicting_evidence", "open_questions"],
+      "additionalProperties": false,
+      "properties": {
+        "human_genetics": { "$ref": "#/$defs/pillarGrade" },
+        "preclinical": { "$ref": "#/$defs/pillarGrade" },
+        "clinical_poc": { "$ref": "#/$defs/pillarGrade" },
+        "animal_model_limits": { "$ref": "#/$defs/statements" },
+        "cross_species": { "$ref": "#/$defs/statements" },
+        "pd_markers": { "$ref": "#/$defs/statements" },
+        "conflicting_evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } },
+        "open_questions": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } }
+      }
+    },
+
+    "druggability": {
+      "type": "object",
+      "required": ["modality_fit", "safety", "indication_and_selection"],
+      "additionalProperties": false,
+      "properties": {
+        "modality_fit": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["modality", "binding_site", "resistance", "assessment"],
+            "additionalProperties": false,
+            "properties": {
+              "modality": { "$ref": "#/$defs/nonEmpty" },
+              "binding_site": { "$ref": "#/$defs/nonEmpty" },
+              "resistance": { "$ref": "#/$defs/nonEmpty" },
+              "assessment": { "$ref": "#/$defs/statement" }
+            }
+          }
+        },
+        "safety": {
+          "type": "object",
+          "required": ["normal_tissue_expression", "on_target_toxicity", "class_toxicity", "therapeutic_window"],
+          "additionalProperties": false,
+          "properties": {
+            "normal_tissue_expression": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } },
+            "on_target_toxicity": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } },
+            "class_toxicity": { "$ref": "#/$defs/statements" },
+            "therapeutic_window": { "$ref": "#/$defs/statement" }
+          }
+        },
+        "indication_and_selection": {
+          "type": "object",
+          "required": ["prevalence", "biomarker_criteria", "companion_diagnostics", "addressable_patients"],
+          "additionalProperties": false,
+          "properties": {
+            "prevalence": { "$ref": "#/$defs/metrics" },
+            "biomarker_criteria": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["program", "criterion", "assay", "source_ids"],
+                "additionalProperties": false,
+                "properties": {
+                  "program": { "$ref": "#/$defs/nonEmpty" },
+                  "criterion": { "$ref": "#/$defs/nonEmpty" },
+                  "assay": { "$ref": "#/$defs/nonEmpty" },
+                  "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } },
+                  "note": { "type": "string" }
+                }
+              }
+            },
+            "companion_diagnostics": { "$ref": "#/$defs/statements" },
+            "addressable_patients": { "$ref": "#/$defs/metrics" }
+          }
+        }
+      }
+    },
+
+    "competition": {
+      "type": "object",
+      "required": ["pipeline", "lead_assets", "standard_of_care", "failures", "entry_window"],
+      "additionalProperties": false,
+      "properties": {
+        "pipeline": {
+          "type": "object",
+          "required": ["as_of", "programs"],
+          "additionalProperties": false,
+          "properties": {
+            "as_of": { "$ref": "#/$defs/date" },
+            "note": { "type": "string" },
+            "programs": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["drug", "company", "modality", "highest_phase", "indication", "status", "source_ids"],
+                "additionalProperties": false,
+                "properties": {
+                  "drug": { "$ref": "#/$defs/nonEmpty" },
+                  "company": { "$ref": "#/$defs/nonEmpty" },
+                  "modality": { "$ref": "#/$defs/nonEmpty" },
+                  "highest_phase": { "enum": ["승인", "3상", "2상", "1상", "전임상", "미확인"] },
+                  "line": { "type": "string" },
+                  "indication": { "$ref": "#/$defs/nonEmpty" },
+                  "key_trials": { "type": "array", "items": { "type": "string" } },
+                  "status": { "$ref": "#/$defs/nonEmpty" },
+                  "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } },
+                  "note": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "lead_assets": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["drug", "trial_id", "metrics", "toxicity"],
+            "additionalProperties": false,
+            "properties": {
+              "drug": { "$ref": "#/$defs/nonEmpty" },
+              "trial_id": { "$ref": "#/$defs/nonEmpty" },
+              "metrics": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/metric" } },
+              "toxicity": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } }
+            }
+          }
+        },
+        "standard_of_care": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["regimen", "metrics"],
+            "additionalProperties": false,
+            "properties": {
+              "regimen": { "$ref": "#/$defs/nonEmpty" },
+              "trial_id": { "type": "string" },
+              "metrics": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/metric" } }
+            }
+          }
+        },
+        "failures": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["program", "stage_stopped", "reason"],
+            "additionalProperties": false,
+            "properties": {
+              "program": { "$ref": "#/$defs/nonEmpty" },
+              "stage_stopped": { "$ref": "#/$defs/nonEmpty" },
+              "reason": { "$ref": "#/$defs/statement" }
+            }
+          }
+        },
+        "entry_window": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } }
+      }
+    },
+
+    "valueAndReturn": {
+      "type": "object",
+      "required": ["value_inflections", "private_developers", "deals", "patents",
+                   "thesis_breakers", "calendar_12m"],
+      "additionalProperties": false,
+      "properties": {
+        "value_inflections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["event", "why_it_matters", "source_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "event": { "$ref": "#/$defs/nonEmpty" },
+              "why_it_matters": { "$ref": "#/$defs/nonEmpty" },
+              "expected_date": { "type": "string" },
+              "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } }
+            }
+          }
+        },
+        "private_developers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["company", "country", "stage", "source_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "company": { "$ref": "#/$defs/nonEmpty" },
+              "country": { "$ref": "#/$defs/nonEmpty" },
+              "stage": { "$ref": "#/$defs/nonEmpty" },
+              "funding": { "$ref": "#/$defs/statement" },
+              "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } }
+            }
+          }
+        },
+        "deals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["date", "licensor", "licensee", "asset", "terms_disclosed", "certainty", "source_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "date": { "$ref": "#/$defs/nonEmpty" },
+              "licensor": { "$ref": "#/$defs/nonEmpty" },
+              "licensee": { "$ref": "#/$defs/nonEmpty" },
+              "asset": { "$ref": "#/$defs/nonEmpty" },
+              "upfront": { "type": "string" },
+              "milestones": { "type": "string" },
+              "terms_disclosed": { "type": "boolean" },
+              "certainty": { "enum": ["confirmed", "estimate", "unverified"] },
+              "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "patents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["number_or_family", "holder", "subject", "expiry", "certainty", "source_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "number_or_family": { "$ref": "#/$defs/nonEmpty" },
+              "holder": { "$ref": "#/$defs/nonEmpty" },
+              "subject": { "$ref": "#/$defs/nonEmpty" },
+              "expiry": { "$ref": "#/$defs/nonEmpty" },
+              "certainty": { "enum": ["confirmed", "estimate", "unverified"] },
+              "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "thesis_breakers": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/statement" } },
+        "calendar_12m": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["event", "expected_date", "certainty", "source_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "event": { "$ref": "#/$defs/nonEmpty" },
+              "expected_date": { "$ref": "#/$defs/nonEmpty" },
+              "certainty": { "enum": ["confirmed", "estimate", "unverified"] },
+              "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } }
+            }
+          }
+        }
+      }
+    },
+
+    "reference": {
+      "type": "object",
+      "required": ["dd_questions", "exchange_qa", "research_tools", "key_papers"],
+      "additionalProperties": false,
+      "properties": {
+        "dd_questions": { "type": "array", "minItems": 5, "maxItems": 7, "items": { "$ref": "#/$defs/nonEmpty" } },
+        "exchange_qa": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["question", "answer_logic"],
+            "additionalProperties": false,
+            "properties": {
+              "question": { "$ref": "#/$defs/nonEmpty" },
+              "answer_logic": { "$ref": "#/$defs/statement" }
+            }
+          }
+        },
+        "research_tools": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "type", "source_ids"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "$ref": "#/$defs/nonEmpty" },
+              "type": { "$ref": "#/$defs/nonEmpty" },
+              "vendor_or_source": { "type": "string" },
+              "note": { "type": "string" },
+              "source_ids": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/nonEmpty" } }
+            }
+          }
+        },
+        "key_papers": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "required": ["pmid", "title", "why"],
+            "additionalProperties": false,
+            "properties": {
+              "pmid": { "type": "string", "pattern": "^[0-9]+$" },
+              "title": { "$ref": "#/$defs/nonEmpty" },
+              "why": { "$ref": "#/$defs/nonEmpty" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
