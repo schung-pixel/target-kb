@@ -1,0 +1,1686 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "IL2RB",
+    "hgnc_id": "HGNC:6009",
+    "approved_name": "interleukin 2 receptor subunit beta",
+    "aliases": [
+      "CD122",
+      "IL15RB"
+    ],
+    "isoform_focus": "해당 없음. IL2RB(CD122)는 IL-2 수용체와 IL-15 수용체가 공유하는 베타 사슬이다. 작용 범위는 이 한 단백질이나 IL-2와 IL-15 두 신호에 함께 작용한다. 약물은 CD122 길항 항체(자가면역)와 CD122 편향 IL-2 작용제(암)로 갈린다.",
+    "isoforms": [
+      {
+        "name": "UniProt P14784 정규 항목(Open Targets protein ID 기준)",
+        "transcript": "P14784",
+        "expression": "정상 조직별 정량 분포는 이번에 조회하지 못했다. T 세포와 NK 세포에서 IL-2와 IL-15 신호를 매개한다.",
+        "basis": {
+          "text": "동형별 차이와 조직 발현은 조회하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "확인 필요."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000100385",
+    "uniprot": [
+      "P14784"
+    ],
+    "locus": "22번 염색체 37,118,666-37,176,676 음성 가닥(Open Targets 좌표, 어셈블리 버전 미확인)",
+    "protein_family": "클래스 I 사이토카인 수용체 계열. IL-2 수용체와 IL-15 수용체의 베타 사슬."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. HGNC ID는 Ensembl REST 교차 참조로 확인했다(genenames.org 직접 열람은 하지 않음)."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": "해당 없음. IL2RB 표적 승인 약물이 없다.",
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 조회 2026-12-25 (UniProt P14784 매핑 경로 4건)",
+      "signor": "조회하지 않음",
+      "wikipathways": "조회하지 않음"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "치료 대상 환자를 IL2RB 유전자형으로 고르지 않는다. 약물은 방향으로 갈린다: 자가면역 질환에서 CD122를 차단하는 길항 항체(FB102)와 암에서 IL-2를 CD122 편향으로 작용시키는 약물(bempegaldesleukin, nemvaleukin). 이 파일의 4개 축은 길항 범위(자가면역)를 중심으로 판정하고 작용 약물은 by_scope로 구분했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S16",
+          "S22"
+        ]
+      },
+      "modalities": [
+        "길항 단클론 항체(항 CD122, FB102)",
+        "IL-2 편향 작용제(CD122 선택 작용, 암, 개발 중단)"
+      ],
+      "source_ids": [
+        "S3",
+        "S16",
+        "S22"
+      ],
+      "note": "IL2RB는 IL-2 수용체와 IL-15 수용체가 함께 쓰는 베타 사슬(CD122)이다. 약물이 IL-2 신호만 겨냥하지 않고 IL-15 신호에도 작용하므로 작용 범위는 유전자 하나(IL2RB)이나 수용체 복합체 수준에서 정해진다."
+    },
+    {
+      "id": "V2",
+      "name": "V2 IL2RB 기능 상실 동형접합 변이(IL-2Rβ 결핍)",
+      "category": "변이",
+      "description": {
+        "text": "동형접합 IL2RB 변이 3종이 4개 근친 가계 8명에서 항체 자가면역, 고감마글로불린혈증, 장 염증, 피부 이상, 림프절병증, 거대세포바이러스 질환을 일으켰고 T 세포는 IL-2에 반응하지 못했다. Open Targets는 자가면역 동반 면역결핍 증후군을 최고 점수(0.67)로 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S1"
+        ]
+      },
+      "modalities": [
+        "유전적 기능 상실(치료 모달리티 아님, 길항 억제의 안전성 상한 근거)"
+      ],
+      "source_ids": [
+        "S15",
+        "S1"
+      ],
+      "note": "질환 원인 변이이며 치료 대상 환자 선별 변이가 아니다. 길항 약물이 만들 수 있는 방향의 위험을 시사한다."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "IL2RB(CD122) 길항은 IL-2와 IL-15 신호를 함께 조절해 자가면역 질환을 겨냥하는 첫 임상 단계 가설로, FB102가 셀리악병 2상과 백반증 1b상에서 회사 발표상 위약보다 앞서 argenx가 약 22억 달러에 인수했으나 근거가 단일 스폰서의 초기 자료이며 인간 IL2RB 결핍이 자가면역을 일으키는 점은 안전성 가설을 요구한다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6",
+        "S15"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "효능 근거가 FB102 하나의 소규모 시험과 2차 보도(셀리악 2상)에 의존하며 독립 재현이 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "text": "IL2RB 결핍은 자가면역과 면역 조절 이상을 일으켜 CD122 차단의 Treg 영향이 장기 안전성의 핵심 위험이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "IL-2 편향 작용제의 암 3상 실패는 CD122 생물학의 임상 번역이 어렵다는 선례다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S22"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "FB102 셀리악병 2상 상세 결과와 3상 개시",
+        "expected_date": "미확인(argenx가 3상 진행 계획을 언급, 시점 없음)",
+        "basis": "Fierce 보도(2026-10-08)",
+        "source_ids": [
+          "S5"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "FB102 원형탈모증 1b상 자료",
+        "expected_date": "2026년 하반기(argenx 발표)",
+        "basis": "argenx 보도자료(2026-08-27)",
+        "source_ids": [
+          "S4",
+          "S11"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "FB102 셀리악병 무작위 위약대조 2상에서 villus height 대 crypt depth 비(Vh:Cd) 1차 평가가 Day 78에 위약보다 유의하게 개선되었다(p=0.0176, 보도). 126명(등록 기록은 100명).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S9"
+            ],
+            "note": "argenx 원문 미열람, Fierce 2차 자료. 효과 크기 없음."
+          },
+          {
+            "text": "백반증 무작위 위약대조 1b상(43명)에서 24주 F-VASI 개선 29.6퍼센트 대 위약 7.9퍼센트(효능 평가군, p=0.020).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S10"
+            ],
+            "note": "소규모 회사 발표. 등록 기록은 64명."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "CD122를 반대 방향으로 쓰는 IL-2 편향 작용제 두 종이 암 3상에서 실패했다(PIVOT-09 ORR 23.0 대 30.6퍼센트, OS 위험비 0.82 p=0.192, ARTISTRY-7 OS 위험비 0.98). 이는 표적 조절 방향이 다르므로 길항 가설의 반증은 아니지만 CD122 생물학의 임상 번역이 어렵다는 근거다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S22",
+              "S12",
+              "S13"
+            ]
+          },
+          {
+            "text": "길항 항체의 독립 재현과 3상이 없고 두 근거 모두 단일 스폰서 자료다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S5",
+              "S6"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(길항 항체 셀리악병 2상, 중)의 등급이다. 가장 낮은 범위(IL-2 편향 작용제 암 3상 음성, 하)는 grade_range에 있다. 음성 3상을 표현할 등급이 없어 하로 적었다. 인간 유전학 상향 1단계 보정은 적용하지 않았다(적응증 지지 없음).",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "셀리악병(길항 항체 FB102 무작위 2상)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "1차 평가 Vh:Cd가 위약 대비 유의(p=0.0176). 1b상에서도 글루텐 투여 후 VCIEL이 위약 -1.849 대 FB102 0.079(p=0.0099).",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S7"
+                ],
+                "note": "보도 수준."
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비분절형 백반증(FB102 무작위 1b상)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "1차 평가 F-VASI 개선이 위약보다 유의했다(효능 평가군 p=0.020, ITT p=0.005).",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6"
+                ],
+                "note": "위약군이 ITT에서 16.2퍼센트 악화해 효과 크기가 위약군 변동에 민감하다."
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "IL-2 편향 작용제(bempegaldesleukin, nemvaleukin, 암 3상)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "PIVOT-09 3상이 1차 평가변수 ORR에서 대조군보다 낮았고 OS도 유의하지 않았다. ARTISTRY-7은 OS 위험비 0.98로 개발이 중단되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "자가면역 길항 가설이 아닌 반대 방향 모달리티. 음성 결과는 대표 아님."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "셀리악병(길항 항체 FB102 무작위 2상)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "IL-2 편향 작용제(bempegaldesleukin, nemvaleukin, 암 3상 음성)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "IL2RB를 겨냥한 승인 약물이 없다. 길항 항체 중 현재 활발한 프로그램은 FB102 하나(2상, argenx)이며 백반증과 원형탈모증은 1상 단계다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S9",
+              "S10",
+              "S11"
+            ],
+            "note": "집계 기준일 2026-12-25. ClinicalTrials.gov 검색: FB102, CD122 antibody(CD122 항체 검색에서 FB102 외 활성 길항 항체 시험 없음)."
+          },
+          {
+            "text": "IL-2 편향 작용제 bempegaldesleukin(3상 2건 종료)과 nemvaleukin(3상 종료)은 개발이 중단되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S13",
+              "S22"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "NIH 연구자 주도 Mikβ1 항체 임상(T-LGL 1상, HTLV-1 척수병증, 셀리악병 1상)은 집계에서 제외했고 규모가 작다. 같은 질환에서 IL-15를 직접 막는 약물, JAK 억제제 등 다른 기전의 경쟁은 이번에 조사하지 않았다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S14",
+              "S19",
+              "S20"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "최고 단계 2상, 활동 프로그램 1개로 하 기준에 해당한다. 대형 제약사(argenx)가 인수해 보유한다. 다른 기전의 경쟁 약물은 이 축 집계에 넣지 않았다."
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "IL2RB 기능 상실 동형접합은 항체 자가면역, 장 염증, 거대세포바이러스 질환 등 생명을 위협하는 면역 조절 이상을 일으킨다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "note": "유전적 완전 결핍이며 항체 부분 차단과 같지 않다."
+          },
+          {
+            "text": "FB102 백반증 1b상에서 이상반응은 모두 경증에서 중등도였고 위약과 비슷하다고 회사가 밝혔다. 셀리악 1b상은 탈락이 없었고 대부분 1등급이었다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ],
+            "note": "상세 이상반응 수치 없음."
+          },
+          {
+            "text": "IL-2 편향 작용제 bempegaldesleukin은 PIVOT-09에서 발열 32.6퍼센트, 소양증 31.3퍼센트, 3등급 이상 치료 관련 이상반응 25.8퍼센트(대조 TKI 56.5퍼센트)였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "note": "작용제 모달리티의 값이며 길항제에 적용되지 않는다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "CD122 차단이 조절 T 세포(Treg)에 미치는 영향이 위험이다. 회사는 FB102가 Treg를 보존한다고 주장하나 근거를 열람하지 못했다. 장기 자료가 없다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S6",
+              "S15"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "가장 진도가 앞선 모달리티(길항 항체) 기준이며 투여 기간이 짧은 자료와 회사 발표뿐이라 중으로 적었다. 정상 조직 발현, 종간 교차반응성, 치료역은 조회하지 못했다."
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "FB102는 CD122 길항 항체로 IL-2와 IL-15 신호를 동시에 조절하며 IL-15 단독 차단과 달리 기전이 넓다고 회사가 설명한다. 같은 기전의 후발 프로그램이 확인되지 않아 선도 지위가 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S6",
+              "S3"
+            ]
+          },
+          {
+            "text": "셀리악병은 승인된 질환 조절 약물이 없고 백반증과 원형탈모증도 미충족이 크다(확인된 승인 약물 목록은 이번에 조사하지 않았다).",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "진입 적응증 3개를 이미 argenx가 선점했다. 같은 질환의 다른 기전(IL-15 직접 차단, JAK 억제)의 경쟁 구도는 조사하지 못했다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "근거가 단일 스폰서의 초기 자료뿐이고 경쟁 기전을 조사하지 못해 상이 아닌 중으로 적었다. 확인되면 상이 될 수 있다."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "IL2RB는 CD122로도 불리며 IL-2 수용체와 IL-15 수용체가 공유하는 베타 사슬이다. 이 사슬이 IL-2 신호와 IL-15 신호를 함께 매개한다. UniProt 정규 항목은 P14784다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S23",
+          "S3"
+        ]
+      },
+      {
+        "text": "Open Targets 기준 22번 염색체 37,118,666-37,176,676 음성 가닥의 단백질 코딩 유전자다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "Reactome은 IL2RB를 IL-2 신호와 IL-15 신호 경로에 매핑한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "T 세포의 IL-2Rβ 발현이 없는 환자는 IL-2에 반응하지 못하고 NK 세포는 부분 발현과 기능을 유지했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "IL-15 신호 항체 차단이 마우스 장 손상과 백반증 모델을 되돌린다고 보고되었다(제목 수준). 사람 IL-15 의존 T 세포와 NK 세포 기능은 CD122에 의존한다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S17",
+          "S21",
+          "S24"
+        ],
+        "note": "초록 미열람."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "백반증의 조직 상주 기억 T 세포(TRM)와 셀리악병의 장 상피 내 림프구는 IL-15에 의존한다는 가설이 있으며 CD122 차단이 이를 약화시킨다는 것이 FB102의 근거다. 회사 서술은 병원성 T 세포와 NK 세포 활성을 겨냥하고 Treg를 보존한다는 것이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3",
+          "S6",
+          "S18"
+        ],
+        "note": "초록과 회사 발표 수준. 독립 검증 없음."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "IL-2Rβ 결핍(자가면역 동반 면역결핍 증후군, 면역 조절 이상)",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "동형접합 변이 3종이 4개 가계 8명에서 질환을 일으켰고 T 세포 IL-2 반응이 소실되었으며 줄기세포 이식이 한 환자에서 증상을 개선했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ],
+          "note": "기능 상실이 질환을 일으키는 방향이며 CD122 길항의 안전성 상한 가설과 관련된다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "셀리악병(무글루텐 식이 중 장 조직 손상, FB102)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "무작위 2상에서 Vh:Cd 1차 평가 충족 보도(p=0.0176). argenx는 3상 진행 계획을 밝혔다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S9"
+          ],
+          "note": "2차 자료. 승인 없음."
+        }
+      },
+      {
+        "name": "비분절형 백반증(FB102)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "무작위 위약대조 1b상에서 24주 F-VASI 개선 29.6퍼센트 대 7.9퍼센트(효능 평가군).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S10"
+          ]
+        }
+      },
+      {
+        "name": "중증에서 매우 중증 원형탈모증(FB102)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "무작위 이중맹검 위약대조 1상이 모집 중이며 32명, SALT 16주 평가다. 자료는 2026년 하반기 예상.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S4"
+          ]
+        }
+      },
+      {
+        "name": "T 세포 대형 과립 림프구 백혈병과 진행성 셀리악병(Mikβ1 항체, NIH 연구자 주도)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "Mikβ1 항체 1상이 T-LGL 백혈병에서 수행되었고 NCI의 진행성 셀리악병 항체 1상(5명)이 완료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S20",
+            "S14"
+          ],
+          "note": "역사적 연구자 주도 자료. 결과 수치 미열람."
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "길항 항체 FB102는 CD122를 차단해 IL-2와 IL-15 의존 병원성 T 세포와 NK 세포 활성을 조절한다(회사 서술). 반대로 IL-2 편향 작용제는 CD122를 선택적으로 작동시켜 효과 T 세포와 NK 세포를 늘리려는 암 접근이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S6",
+          "S16"
+        ]
+      },
+      {
+        "text": "두 접근은 같은 수용체의 반대 방향이라 한 파일에서 방향을 구분해 읽어야 한다. IL15와 IL2 유전자 파일은 이 저장소에 없다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "FB102는 CD122를 겨냥한 단클론 항체다. Mikβ1은 IL-15 trans-presentation을 차단하는 인간화 항 CD122 항체다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S20"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt P14784에 매핑하는 사람 경로에는 Interleukin-2 signaling(R-HSA-9020558), Interleukin-15 signaling(R-HSA-8983432), RAF/MAP kinase cascade, Interleukin receptor SHC signaling이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형은 이번에 조회하지 않았다. 자가면역 동반 면역결핍 항목의 동물 모델 점수가 0.32로 있다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "해당 없음. 면역 수용체이며 세포주 의존성을 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "길항 항체는 IL-2와 IL-15 신호를 함께 낮추고 IL-2 의존 Treg에도 영향을 줄 수 있다는 점이 위험으로 지적된다. 편향 작용제는 CD122를 작동시켜 효과 세포를 늘리는 방향이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S15"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "IL-2와 IL-15 신호는 STAT5, STAT3와 RAF/MAP 키나아제 경로로 이어진다. 이 중 STAT 인산화는 환자 T 세포 기능 연구에서 확인되었다.",
+          "kind": "fact",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S15"
+          ],
+          "note": "STAT5와 STAT3 인산화는 PubMed MeSH 용어와 경로 제목 기준."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "회사의 PD 마커는 확인하지 못했다. 셀리악은 Vh:Cd, 상피 내 CD3 림프구 밀도, 백반증은 F-VASI가 효능 지표다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S7",
+            "S6"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "IL-7 같은 다른 공통 감마 사슬 사이토카인 신호가 일부 보상할 수 있다는 가설이 있으나 확인된 자료는 없다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. IL-2 또는 IL-15가 CD122와 공통 감마 사슬을 포함한 수용체 복합체에 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "text": "2단계. 수용체에 결합한 JAK 키나아제가 STAT와 MAP 키나아제 경로를 켠다.",
+          "kind": "fact",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "Reactome 경로 제목 기준."
+        },
+        {
+          "text": "3단계. 효과 T 세포와 NK 세포의 증식과 생존, Treg 유지 신호가 조절된다.",
+          "kind": "fact",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S15"
+          ],
+          "note": "회사 서술과 환자 연구 기준."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome 경로 R-HSA-9020558과 R-HSA-8983432의 제목에서 수동으로 옮긴 2개 관계다. 이벤트 상세, SIGNOR, WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "IL2",
+            "target": "IL2RB",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-9020558",
+            "context_dependent": false,
+            "note": "Interleukin-2 signaling 경로 제목 기준"
+          },
+          {
+            "source": "IL15",
+            "target": "IL2RB",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-8983432",
+            "context_dependent": false,
+            "note": "Interleukin-15 signaling 경로 제목 기준"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "IL-2와 IL-15가 공유하는 CD122 신호의 정상 상태와 길항 항체 차단 상태, 반대 방향의 편향 작용제 상태를 비교하는 그림(미작성).",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "동형접합 IL2RB 변이 3종이 4개 근친 가계 8명에서 생명 위협 면역 조절 이상을 일으켰고 재조합 계에서 기능 상실이 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        {
+          "text": "Open Targets 유전 연관은 자가면역 동반 면역결핍 증후군 0.77(전체 0.67), 천식 0.67, 비용종 만성 부비동염 0.58이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "기능 상실이 자가면역을 일으키므로 길항 약물의 적응증 방향과 반대다. 셀리악병, 백반증, 원형탈모증의 인구 유전 연관은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증 지지는 indication_support에 적었다. 인과는 기능 상실 결핍 질환이다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "IL2RB 기능 상실은 자가면역을 일으켜 길항 방향 치료와 방향이 반대이며 셀리악병, 백반증, 원형탈모증에 대한 인구 유전 지지를 찾지 못했다.",
+        "source_ids": [
+          "S15",
+          "S1"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "IL-15 신호의 항체 차단이 마우스 장 손상 모델과 백반증 모델을 되돌린다고 보고되었다(제목 수준).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S21"
+          ],
+          "note": "초록 미열람. CD122 항체 사용 여부는 확인하지 못함."
+        },
+        {
+          "text": "인간화 Mikβ1 항 CD122 항체가 사람 1상(T-LGL)에서 IL-15 신호를 차단했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S20"
+          ],
+          "note": "제목 수준."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "FB102 자체의 전임상 논문과 유전적 제거 마우스 표현형을 열람하지 못했다. IL2RB 완전 결손은 자가면역을 일으켜 길항과 방향이 다를 수 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "약리학적 차단 근거는 있으나 독립 2개 이상 모델 재현과 유전적 제거 근거를 원문으로 확인하지 못해 중으로 적었다."
+    },
+    "clinical_poc": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "셀리악병 무작위 2상 1차 평가 충족(p=0.0176, 2차 보도)과 백반증 무작위 1b상 1차 평가 충족(회사 발표).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6"
+          ],
+          "note": "독립 재현과 논문 없음."
+        },
+        {
+          "text": "반대 방향 모달리티(IL-2 편향 작용제)는 암 3상에서 실패했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S22"
+          ],
+          "note": "이 가설의 PoC 반증은 아니다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "길항 항체의 3상과 독립 재현이 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "무작위 2상 충족을 2차 자료와 회사 발표로만 확인했다. 사용자 판단이 필요하다."
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 IL-15 의존성과 사람 CD122 기능의 차이, FB102의 마우스 교차반응성은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "FB102의 종간 교차반응성은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "셀리악병 1b상에서 CD3 상피 내 림프구 밀도가 위약 +13.3 대 FB102 -1.5(p=0.0035) 변화했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7"
+        ],
+        "note": "회사 발표."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "IL2RB 완전 결핍은 자가면역을 일으키나 FB102는 자가면역을 치료한다는 주장이다. 부분 차단과 Treg 보존 설명이 필요하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15",
+          "S6"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "FB102가 Treg를 보존한다는 근거와 IL-15 단독 차단 대비 우위는 무엇인가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "text": "셀리악병 2상의 효과 크기와 임상 증상 개선, 백반증 재현 여부는 어떤가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5",
+          "S6"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "길항 단클론 항체(항 CD122, FB102)",
+        "binding_site": "CD122. 세부 에피토프 미확인",
+        "resistance": "조사하지 않음. 미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "셀리악병 2상과 백반증 1b상, 원형탈모증 1b상에서 안전성과 효능 신호가 보고되었다(회사 발표).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S11"
+          ],
+          "note": "항체 투여 간격과 경로는 확인하지 못했다."
+        }
+      },
+      {
+        "modality": "IL-2 편향 작용제(bempegaldesleukin, nemvaleukin)",
+        "binding_site": "IL-2 변이체가 CD122에 편향 결합(약물 설계)",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "두 약물 모두 암 3상에서 개발이 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13",
+            "S22"
+          ],
+          "note": "자가면역 길항 가설과 반대 방향."
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "정상 조직 발현 분포는 조회하지 못했다. T 세포와 NK 세포에 주로 발현한다고 알려져 있다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "IL2RB 기능 상실은 자가면역, 장 염증, 거대세포바이러스 질환과 연관된다. 길항 약물의 이상반응은 회사가 경증에서 중등도라고만 밝혔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S6"
+          ],
+          "note": "항체 부분 차단과 유전적 결핍은 다르다."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "IL-2 편향 작용제 계열은 발열과 소양증이 흔했다(bempegaldesleukin PIVOT-09).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ],
+          "note": "작용제 모달리티."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 용량 반응과 치료역 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      "toxicity_items": [
+        {
+          "event": "발열",
+          "rate": "32.6퍼센트(대조 TKI 2.0퍼센트)",
+          "drug": "bempegaldesleukin와 nivolumab",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "PIVOT-09 3상 초록. 작용제 모달리티의 값.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        },
+        {
+          "event": "소양증",
+          "rate": "31.3퍼센트(대조 TKI 8.8퍼센트)",
+          "drug": "bempegaldesleukin와 nivolumab",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "PIVOT-09 3상 초록. 작용제 모달리티의 값.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "셀리악병, 백반증, 원형탈모증 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "유병률 원자료를 확인하지 못함",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "FB102",
+          "criterion": "바이오마커 선택 기준 없음. 임상 진단과 중증도(백반증 기저 F-VASI 0.75 이상 하위군 분석 있음, 셀리악병은 무글루텐 식이 중 환자).",
+          "assay": "해당 없음(임상 평가)",
+          "source_ids": [
+            "S6",
+            "S9"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단 요건은 확인되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "추정하지 않음. 유병률 출처 미확보",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "programs": [
+        {
+          "drug": "FB102",
+          "company": "argenx(Forte Biosciences 인수)",
+          "modality": "항 CD122 길항 단클론 항체",
+          "highest_phase": "2상",
+          "indication": "셀리악병(2상 결과 보도), 비분절형 백반증(1b상 결과), 원형탈모증(1b상 진행)",
+          "status": "인수 완료 2026-08-27, 셀리악 2상 positive 보도 2026-10-08, 3상 진행 계획(시점 없음)",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S9",
+            "S10",
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06982963",
+            "NCT06905873",
+            "NCT07205159"
+          ],
+          "line": "미확인",
+          "note": "등록 기록 NCT06982963은 2상으로 정원 100명이며 1차 평가 완료 2027-02-28 기재로 보도(126명, 결과 발표)와 갱신 시점이 다르다. 백반증 시험은 1상으로 등록되었다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "FB102 (셀리악병 2상, Day 78)",
+        "trial_id": "NCT06982963",
+        "metrics": [
+          {
+            "name": "Vh:Cd(villus height 대 crypt depth) 1차 평가",
+            "value": "미확인",
+            "unit": "해당 없음",
+            "arm": "FB102",
+            "population": "글루텐 투여 성인 셀리악병(Fierce 기재 126명), 위약 대비 p=0.0176",
+            "trial_id": "NCT06982963",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S5"
+            ],
+            "note": "효과 크기는 보도에 없다. argenx 원문 미열람.",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안전성은 이전 시험과 일관되었다고만 보도되었다(수치 없음).",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S5"
+            ],
+            "note": "2차 자료."
+          }
+        ]
+      },
+      {
+        "drug": "FB102 (백반증 1b상, 24주)",
+        "trial_id": "NCT06905873",
+        "metrics": [
+          {
+            "name": "F-VASI 평균 변화율(24주, 효능 평가군)",
+            "value": "29.6",
+            "unit": "퍼센트 개선",
+            "arm": "FB102(n=32)",
+            "population": "비분절형 백반증 43명 3대1 무작위, 위약 7.9퍼센트 개선(n=10), 위약 보정 21.7퍼센트, p=0.020",
+            "trial_id": "NCT06905873",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "note": "ITT는 위약 16.2퍼센트 악화, 보정 45.8퍼센트(p=0.005). 회사 발표.",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응은 모두 경증에서 중등도라고 회사가 밝혔다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "FB102 (셀리악병 1b상, 글루텐 투여)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "VCIEL 변화",
+            "value": "0.079",
+            "unit": "해당 없음",
+            "arm": "FB102 10 mg/kg 4회(n=24)",
+            "population": "셀리악병 32명 3대1 무작위, 위약 -1.849(n=8), p=0.0099",
+            "trial_id": "미확인",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "note": "회사 발표. 등록 번호는 열람하지 못했다.",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "탈락 없음, 이상반응 대부분 1등급, FB102군에서 3등급 이상 중대 이상반응 없음.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "셀리악병은 무글루텐 식이가 표준이며 승인된 약물 치료는 확인하지 못했다. 백반증과 원형탈모증의 표준 치료는 이번에 조사하지 않았다.",
+        "trial_id": "해당 없음",
+        "metrics": [
+          {
+            "name": "해당 없음",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "note": "조사하지 않음",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "bempegaldesleukin와 nivolumab 신세포암 3상 PIVOT-09",
+        "stage_stopped": "3상, 스폰서 결정 종료",
+        "reason": {
+          "text": "1차 평가 ORR이 대조 TKI보다 낮았고(23.0 대 30.6퍼센트) OS 위험비 0.82(p=0.192)로 유의하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S12"
+          ]
+        },
+        "source_ids": [
+          "S16",
+          "S12"
+        ]
+      },
+      {
+        "program": "nemvaleukin alfa와 pembrolizumab 난소암 ARTISTRY-7",
+        "stage_stopped": "3상, 사업 및 전략 결정 종료",
+        "reason": {
+          "text": "중간 분석에서 OS 위험비 0.98로 유의한 이익이 없어 개발이 중단되었다(OncLive).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S13"
+          ],
+          "note": "2차 자료."
+        },
+        "source_ids": [
+          "S22",
+          "S13"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "길항 항체 진영은 argenx의 FB102가 단독으로 선점했고 후발 길항 프로그램을 확인하지 못했다. 같은 기전의 후발은 셀리악병 3상 개시 이전이 진입 시점이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S3"
+        ]
+      },
+      {
+        "text": "백반증과 원형탈모증은 FB102도 1b상이므로 비어 있는 적응증이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S11"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "FB102 셀리악병 상세 결과와 3상 설계",
+        "why_it_matters": "CD122 길항 가설의 규제 단계 검증으로 이어진다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "event": "FB102 원형탈모증 1b상 결과",
+        "why_it_matters": "세 번째 적응증에서 가설 일반성을 가른다.",
+        "expected_date": "2026년 하반기(argenx 발표)",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "private_developers": [],
+    "deals": [
+      {
+        "date": "2026-07-27",
+        "licensor": "Forte Biosciences(피인수)",
+        "licensee": "argenx",
+        "asset": "FB102(항 CD122 항체) 및 Forte Biosciences 전체 인수",
+        "upfront": "주당 77달러 현금(공개매수 후 합병), 지분 가치 약 22억 달러",
+        "milestones": "CVR 없음(보도자료에 언급 없음)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S8"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "지분 가치 약 22억 달러(주당 77달러, 금융 조건 없음, 자체 현금)",
+        "date_precision": "day",
+        "note": "당사자 공동 보도자료 원문 열람. BioPharma Dive가 쓴 최대 22억 달러는 지분 가치 약 22억 달러와 같은 규모이며 조건부 지급이 아니다. 프리미엄은 보도자료상 2026-07-09 백반증 결과 이후 거래량 가중 평균가 대비 약 86퍼센트, BioPharma Dive는 직전 종가 대비 약 41퍼센트로 기준이 다르다. 인수 완료 2026-08-27(argenx 보도자료, 응모 19,894,879주). 단일 자산 중심 회사 인수이나 다른 Forte 자산 가치는 확인하지 못했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass와 Orange Book 접근 제한으로 특허를 조회하지 못했다. 후속 조회가 필요하다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "셀리악병 3상에서 Vh:Cd 개선이 임상 증상 개선으로 이어지지 않거나 효과 크기가 작으면 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "장기 투여에서 자가면역, 감염(거대세포바이러스), Treg 감소 신호가 나타나면 안전성이 무너진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "FB102 원형탈모증 1b상 자료",
+        "expected_date": "2026년 하반기(argenx 발표)",
+        "source_ids": [
+          "S4",
+          "S11"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "FB102 셀리악병 3상 개시 여부",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "셀리악병 2상 Vh:Cd의 효과 크기, 용량, 임상 증상 개선과 등록 인원(100명 대 126명 기재)은 무엇인가.",
+      "FB102가 Treg를 보존한다는 근거는 무엇이며 IL-15 단독 차단 대비 우위는 무엇인가.",
+      "IL2RB 결핍에서 보이는 자가면역과 감염이 FB102 투여군에서 나타나는지 추적 자료는 무엇인가.",
+      "백반증 1b상의 위약군 악화(ITT 16.2퍼센트)가 효과 크기에 미치는 영향은 무엇이며 등록 정원(64명)과 분석 인원(43명)이 다른 이유는 무엇인가.",
+      "경구나 피하 투여 등 투여 경로와 간격은 무엇이며 면역원성은 어떤가.",
+      "IL-15를 직접 겨냥하는 경쟁 약물과 JAK 억제제 대비 이 기전의 위치는 무엇인가.",
+      "원형탈모증 1b상 자료는 언제 나오는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "argenx의 Forte 인수 금액은 FB102의 가치인가.",
+        "answer_logic": {
+          "text": "지분 가치 약 22억 달러는 Forte 회사 전체의 인수 가격이며 조건부 지급이 없다. FB102 외 자산 가치는 확인하지 못했다. 주당 77달러는 백반증 1b상 결과 이후 주가에 대한 프리미엄이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "question": "IL2RB 파일은 IL-2 파일이나 IL-15 파일과 어떻게 다른가.",
+        "answer_logic": {
+          "text": "IL2RB는 두 사이토카인의 공유 수용체이므로 하나를 겨냥하는 약물이 두 신호를 모두 바꾼다. 이 저장소에 IL2와 IL15 파일은 아직 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform IL2RB 레코드",
+        "type": "타깃-질환 연관 데이터베이스",
+        "vendor_or_source": "Open Targets 26.12",
+        "note": "연관 질환 474건. 발현과 마우스 표현형은 조회하지 않았다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome IL-2와 IL-15 신호",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome R-HSA-9020558, R-HSA-8983432",
+        "note": "경로 제목 수준만 열람.",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "31040185",
+        "title": "Human interleukin-2 receptor β mutations associated with defects in immunity and peripheral tolerance",
+        "why": "IL2RB 결핍의 인간 유전학과 안전성 상한 근거.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "38838287",
+        "title": "Bempegaldesleukin Plus Nivolumab Versus Sunitinib or Cabozantinib in Previously Untreated Advanced Clear Cell Renal Cell Carcinoma: A Phase III Randomized Study (PIVOT-09)",
+        "why": "CD122 편향 작용제의 3상 음성 결과.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "30021889",
+        "title": "Antibody blockade of IL-15 signaling has the potential to durably reverse vitiligo",
+        "why": "백반증에서 IL-15 신호 차단 전임상 근거(제목 수준).",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "40791580",
+        "title": "Targeting the IL-15/CD122 signaling pathway: reversing TRM cell-mediated immune memory in vitiligo",
+        "why": "백반증 TRM과 IL-15와 CD122 경로 종설(제목 수준).",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "23212516",
+        "title": "Phase 1 trial of IL-15 trans presentation blockade using humanized Mikβ1 mAb in patients with T-cell large granular lymphocytic leukemia",
+        "why": "항 CD122 항체의 사람 1상 선례.",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "16387851",
+        "title": "Preclinical and phase I clinical trial of blockade of IL-15 using Mikbeta1 monoclonal antibody in T cell large granular lymphocyte leukemia",
+        "why": "Mikβ1 전임상과 1상.",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "19805228",
+        "title": "Antibody-mediated blockade of IL-15 reverses the autoimmune intestinal damage in transgenic mice that overexpress IL-15 in enterocytes",
+        "why": "IL-15 차단의 장 자가면역 마우스 근거(제목 수준).",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "pmid": "24326545",
+        "title": "The biology of IL-15: implications for cancer therapy and the treatment of autoimmune disorders",
+        "why": "IL-15 생물학 종설(제목 수준).",
+        "source_ids": [
+          "S24"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000100385",
+      "title": "Open Targets Platform IL2RB 타깃 레코드, 릴리스 26.12. 연관 질환 474건. 항체 약물 임상 점수가 높은 암과 이식 질환 다수. 유전 연관은 자가면역 동반 면역결핍 증후군 0.67(유전 연관 0.77), 천식 0.43(유전 0.67), 비용종 만성 부비동염 0.36(유전 0.58). 백반증, 셀리악병, 원형탈모증은 상위 100개에 없거나 임상 점수만 있음(원형탈모증 0.28)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-9020558",
+      "title": "Reactome Interleukin-2 signaling(R-HSA-9020558), Interleukin-15 signaling(R-HSA-8983432), RAF/MAP kinase cascade, Interleukin receptor SHC signaling. UniProt P14784 매핑 경로 4건, 경로 제목만 열람",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-9020558"
+    },
+    {
+      "id": "S3",
+      "type": "company_release",
+      "value": "argenx-forte-2026-07-27",
+      "title": "argenx와 Forte Biosciences 공동 보도자료(Business Wire, 2026-07-27 발표). 주당 77달러 현금 공개매수, 지분 가치 약 22억 달러, FB102 pipeline. 원문 열람",
+      "accessed": "2026-12-25",
+      "url": "https://www.businesswire.com/news/home/20260726818072/en/"
+    },
+    {
+      "id": "S4",
+      "type": "company_release",
+      "value": "argenx-forte-completion-2026-08-27",
+      "title": "argenx 보도자료(2026-08-27). Forte Biosciences 인수 완료, 공개매수 응모 19,894,879주, 보유 지분 약 87.13퍼센트. 원문 열람",
+      "accessed": "2026-12-25",
+      "url": "https://argenx.com/news/2026/press-release-3352029"
+    },
+    {
+      "id": "S5",
+      "type": "press",
+      "value": "fiercebiotech-fb102-ph2-2026-10-08",
+      "title": "Fierce Biotech(2026-10-08). argenx의 FB102 셀리악병 2상 Vh:Cd 1차 평가 충족(p=0.0176, 126명 기재, 2차 자료). argenx 원문 미열람",
+      "accessed": "2026-12-25",
+      "url": "https://www.fiercebiotech.com/biotech/argenx-digests-phase-2-celiac-win-22b-drug-preps-pivotal-run"
+    },
+    {
+      "id": "S6",
+      "type": "company_release",
+      "value": "forte-fb102-vitiligo-2026-07-09",
+      "title": "Forte Biosciences 보도자료(2026-07-09). FB102 백반증 1b상 24주 F-VASI 개선. 투자 뉴스 게재본 열람",
+      "accessed": "2026-12-25",
+      "url": "https://investingnews.com/fb102-achieves-statistically-significant-improvement-in-vitiligo-at-week-24-after-completion-of-12-week-treatment-period/"
+    },
+    {
+      "id": "S7",
+      "type": "company_release",
+      "value": "forte-fb102-celiac-ph1b-2025-06-23",
+      "title": "Forte Biosciences 보도자료(2025-06-23). FB102 셀리악병 1b상 결과. Nasdaq 게재본 열람",
+      "accessed": "2026-12-25",
+      "url": "https://www.nasdaq.com/press-release/forte-biosciences-announces-positive-data-fb102-celiac-disease-phase-1b-study-2025-06"
+    },
+    {
+      "id": "S8",
+      "type": "press",
+      "value": "biopharmadive-argenx-forte-2026-07-27",
+      "title": "BioPharma Dive(2026-07-27). argenx가 Forte를 인수(2차 자료). 본문은 최대 22억 달러, 주당 77달러, 프리미엄 약 41퍼센트로 서술",
+      "accessed": "2026-12-25",
+      "url": "https://biopharmadive.com/news/argenx-acquire-forte-biosciences-immune-drug-CD122/826221"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT06982963",
+      "title": "FB102 성인 셀리악병 무글루텐 식이 무작위 이중맹검 위약대조 2상. RECRUITING, 등록 기록 100명(Fierce 126명 기재와 다름), 1차 평가 VCIEL 변화, 등록 기재 1차 평가 완료 2027-02-28",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "nct",
+      "value": "NCT06905873",
+      "title": "FB102 비분절형 백반증 무작위 위약대조 시험(1상으로 등록). ACTIVE_NOT_RECRUITING, 64명(회사 발표 43명과 다름), 1차 평가 F-VASI 변화",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "nct",
+      "value": "NCT07205159",
+      "title": "FB102 중증에서 매우 중증 원형탈모증 무작위 이중맹검 위약대조 1상. RECRUITING, 32명, 평가 SALT 16주",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT03729245",
+      "title": "PIVOT-09 bempegaldesleukin와 nivolumab 대 TKI 신세포암 3상. TERMINATED(스폰서 결정), 623명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "nct",
+      "value": "NCT05092360",
+      "title": "ARTISTRY-7 nemvaleukin alfa와 pembrolizumab 백금 저항성 난소암 3상. TERMINATED(사업 및 전략 결정), 456명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT01893775",
+      "title": "NCI 진행성 셀리악병 항체 치료 1상(CD122 항체 검색 결과로 확인, 약물 명칭 미열람). COMPLETED, 5명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "31040185",
+      "title": "Zhang Z 등. Human interleukin-2 receptor beta mutations associated with defects in immunity and peripheral tolerance. J Exp Med 2019",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "38838287",
+      "title": "Tannir NM 등. Bempegaldesleukin Plus Nivolumab Versus Sunitinib or Cabozantinib in Previously Untreated Advanced Clear Cell Renal Cell Carcinoma: A Phase III Randomized Study (PIVOT-09). J Clin Oncol 2024",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "30021889",
+      "title": "Richmond JM 등. Antibody blockade of IL-15 signaling has the potential to durably reverse vitiligo. Sci Transl Med 2018(제목만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "40791580",
+      "title": "Su X 등. Targeting the IL-15/CD122 signaling pathway: reversing TRM cell-mediated immune memory in vitiligo. Front Immunol 2025(제목만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "16387851",
+      "title": "Morris JC 등. Preclinical and phase I clinical trial of blockade of IL-15 using Mikbeta1 monoclonal antibody in T cell large granular lymphocyte leukemia. PNAS 2006(제목만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "23212516",
+      "title": "Waldmann TA 등. Phase 1 trial of IL-15 trans presentation blockade using humanized Mikbeta1 mAb in patients with T-cell large granular lymphocytic leukemia. Blood 2013(제목만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "19805228",
+      "title": "Yokoyama S 등. Antibody-mediated blockade of IL-15 reverses the autoimmune intestinal damage in transgenic mice that overexpress IL-15 in enterocytes. PNAS 2009(제목만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "press",
+      "value": "onclive-nemvaleukin-2025-03-25",
+      "title": "OncLive(2025-03-25). nemvaleukin 난소암 3상 OS 이익 없음, 개발 중단(2차 자료)",
+      "accessed": "2026-12-25",
+      "url": "https://www.onclive.com/view/nemvaleukin-fails-to-show-os-benefit-over-chemotherapy-in-platinum-resistant-ovarian-cancer"
+    },
+    {
+      "id": "S23",
+      "type": "other",
+      "value": "P14784",
+      "title": "UniProt P14784 IL2RB_HUMAN(Open Targets 단백질 ID 기준)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "24326545",
+      "title": "Waldmann TA. The biology of IL-15: implications for cancer therapy and the treatment of autoimmune disorders. J Investig Dermatol Symp Proc 2013(제목만 확인)",
+      "accessed": "2026-12-25"
+    }
+  ]
+}

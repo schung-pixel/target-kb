@@ -1,0 +1,1606 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "PROS1",
+    "hgnc_id": "HGNC:9456",
+    "approved_name": "protein S",
+    "aliases": [
+      "Protein S alpha",
+      "Vitamin K-dependent protein S",
+      "PS",
+      "PROS",
+      "THPH5",
+      "THPH6"
+    ],
+    "isoform_focus": "해당 없음. 혈장 단백질 하나이며 약물 선택을 가르는 아형 구분은 확인하지 못했다. 이 파일의 작용 범위는 PROS1 단백질(Protein S)을 억제하는 접근(항체 VGA039, siRNA)과 활성을 높이는 접근(전임상 나노바디)이다. APC나 TFPI, TAM 수용체 자체는 별도 타깃이며 이 파일의 대상이 아니다.",
+    "isoforms": [
+      {
+        "name": "Protein S 혈장 분비형",
+        "expression": "분비 단백질이다. UniProt P07225의 세포 위치는 분비(secreted)로 기술된다.",
+        "basis": {
+          "text": "UniProt P07225는 분비 단백질이며 응고인자 Va와 Xa에 직접 결합해 활성을 억제하고 APC와 독립적으로도 작용하며 AXL과 TYRO3의 리간드로도 기능한다고 기술된다. Open Targets에 Ensembl 단백질이 다수 나열되나 임상 구분과 무관하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ],
+          "note": "간세포 표적 siRNA 설계는 다른 세포(혈소판, 내피 등)의 Protein S를 남겨 혈전 위험을 줄이려는 것이다(PMID 40154791). 세포별 발현 분포는 본 조회에서 확인하지 않았다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000184500",
+    "uniprot": [
+      "P07225"
+    ],
+    "locus": "3번 염색체, 93,873,038-93,980,003 역방향(Open Targets 26.12 게놈 좌표)",
+    "protein_family": "비타민 K 의존성 혈장 당단백질(응고 억제 보조인자, TAM 수용체 리간드)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 세 기둥 등급, 한 줄 판단은 제안이며 사용자 확정이 필요하다. Vega 인수와 VIVID-6 등록 정보는 Incyte 보도자료 원문과 ClinicalTrials.gov로 확인했다. VGA039 임상 성적은 회사 보도자료이며 동료심사 논문은 확인하지 못했다. 특허는 조회하지 못했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "VONVENDI": "2026-07-28"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService UniProt P07225 경로 매핑, 조회일 2026-12-25",
+      "signor": "getData.php P07225 조회 시 빈 응답을 받아 연결을 만들지 않음",
+      "wikipathways": "조회하지 않음. 연결 생성에 쓰지 않음"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "PROS1 유전자 변이나 발현 구간에 따라 약물과 적응증이 갈리지 않는다. 억제 접근(출혈질환 치료)과 활성 증강 접근(항혈전, 전임상)은 방향이 반대이며 모달리티와 적응증 단위로 구분해 적는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      "modalities": [
+        "단클론항체",
+        "siRNA",
+        "나노바디"
+      ],
+      "source_ids": [
+        "S9",
+        "S7"
+      ],
+      "note": "원인 질환(Protein S 결핍, 기능 상실)과 치료 대상(폰빌레브란트병 등 출혈질환, 기능 억제)은 방향이 다르다. 두 항목을 섞지 않는다."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. PROS1(Protein S)은 응고 억제 보조인자를 막아 지혈을 회복시키는 기전으로, 항체 VGA039가 폰빌레브란트병 3상(단일군 VIVID-6)에 있고 Incyte가 Vega를 인수했다. 대조군 비교 자료가 없어 검증은 초기이며, 기능 상실이 정맥혈전을 부르는 유전학 때문에 장기 혈전 안전성이 핵심 쟁점이다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S14",
+        "S1",
+        "S3",
+        "S10"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "Protein S 기능을 낮추는 접근이므로 혈전 위험이 기전상 우려된다. 생식세포 PROS1 기능 상실 이형접합은 정맥혈전 위험이 크게 높고(OR 14.01), 중증 결핍은 파종혈관내응고와 전격성 자반을 일으킨다. 16명 자료에서 약물 관련 혈전은 보도자료에 기재되지 않았으나 장기 노출 자료는 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S9",
+          "S5"
+        ]
+      },
+      {
+        "text": "검증 자료가 회사 보도자료와 학회 발표이며 동료심사 논문이 없다. 3상 VIVID-6도 대조군 없는 단일군 교차 설계이고 효능 평가는 관찰 기간 대비 비교다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S1"
+        ]
+      },
+      {
+        "text": "VGA039 한 약물에 3상이 집중되어 있고 같은 PROS1 기전의 후발 임상 약물이 없다. 한 약물의 3상 결과와 안전성 신호가 이 타깃 가설 전체를 결정한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S8"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "VIVID-6(NCT07115004) 주 평가 완료",
+        "expected_date": "2028-10-31",
+        "basis": "ClinicalTrials.gov 주 평가 완료 예정일 2028-10(추정). 일자는 월 말로 둔 추정치",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "event": "VIVID(NCT05776069) 1/2상 모듈 주 평가 완료",
+        "expected_date": "2029-12-31",
+        "basis": "ClinicalTrials.gov 주 평가 완료 예정일 2029-12(추정). 일자는 월 말로 둔 추정치",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "event": "VGA039 다회 투여 자료의 동료심사 논문 게재",
+        "expected_date": "미확인",
+        "basis": "ISTH 2026 구두 발표 이후 논문 일정은 확인하지 못함",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "VGA039의 효능 자료는 1/2상 다회 투여 16명의 단일군 성적이다. 모든 폰빌레브란트병 유형과 출혈 범주에서 연간 출혈률(ABR) 감소 중앙값 81퍼센트로 회사가 보고했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "text": "3상 VIVID-6은 24주 관찰 기간 뒤 약물을 투여하는 단일군 교차 설계이며 무작위 대조군이 없다. 1차 평가변수는 출혈 사건 발생률이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "text": "PROS1을 조절한 약물의 무작위 대조 성적이 아직 없어 기준상 하다. 전임상 siRNA 자료는 가설을 뒷받침하나 사람의 대조 자료가 아니다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8",
+              "S1"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "1/2상 VIVID(NCT05776069)에 무작위 이중맹검 모듈이 있으나 그 모듈의 결과는 확인하지 못했다. 공개되면 등급이 달라질 수 있다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "판단이 갈리면 낮은 쪽을 택한다는 규칙에 따라 하로 적었다. 인간 유전학 기둥은 인과가 상이나 치료 방향(억제)의 사람 대조 근거가 아니어서 상향 보정을 쓰지 않았다. 적응증이 폰빌레브란트병 하나에 집중되어 by_scope는 쓰지 않았다. 사용자 판단 필요."
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "PROS1을 직접 겨냥한 승인 약물은 없다. 3상은 VGA039(latarcibart) 한 약물이다(VIVID-6).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S14"
+            ]
+          },
+          {
+            "text": "PROS1 전임상 프로그램은 간세포 표적 siRNA(Silence Therapeutics와 베른대 공동 논문)와 활성 증강 나노바디가 확인된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S9"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "타깃 단위 집계는 중이나 같은 적응증(폰빌레브란트병) 전체로 보면 승인 재조합 폰빌레브란트 인자(VONVENDI, 성인 정기 예방요법)가 있고 에미시주맙 3상, HMB-002 1/2상 등 다른 기전이 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S17",
+              "S18"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "등급은 PROS1 타깃 단위 기준이다(승인 없음, 3상 1개 약물). 질환 단위 경쟁은 competition 절과 differentiation 노드에 적었다. 집계 기준일 2026-12-25."
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "보도자료상 VGA039 다회 투여 16명에서 약물 관련 이상반응은 3건(2등급 두통 2건은 한 환자, 1등급 주사부위 반응 1건)이며 무관한 중대 이상반응 1건(중증 위장관 출혈)이 있었다. 혈전 사건은 기재되지 않았다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "text": "PROS1 기능 상실의 유전학은 정맥혈전 위험 증가(고위험 변이 이형접합 OR 14.01)를 보여 기전상 혈전이 우려된다. 동맥 혈전(심근경색, 말초동맥질환, 비심인성 허혈성 뇌졸중)과 코딩 변이의 연관은 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "실제 약물 투여에서 on-target 혈전 독성이 보고된 자료는 확인하지 못했다. 16명의 짧은 노출이라 부재가 안전성을 입증하지 않는다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "기준상 중은 예측되는 독성이 실제로 나타나 관리되는 경우이고 하는 중대 on-target 독성이 보고된 경우다. 이 타깃은 독성 예측은 강하나 실제 보고는 없고 노출이 짧아 판단이 갈린다. 낮은 쪽을 택하되 사망이나 개발 중단 사례가 없어 하로 내리지 않고 중으로 적었다. 사용자 판단 필요."
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "현재 폰빌레브란트병 예방요법은 인자 농축제의 주 2회에서 3회 정맥 주입이며, VGA039는 월 1회 피하 투여를 목표로 한다고 회사가 밝혔다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "미충족은 명확하나 같은 PROS1 기전의 선도 약물이 3상에서 모든 유형을 겨냥해 선점했고, 후발 모달리티는 siRNA 정도다. 폰빌레브란트병 외 출혈질환 확장은 회사가 가능성만 언급했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S5",
+              "S8"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "다른 기전의 후보(에미시주맙 제3형 3상, HMB-002 1/2상)가 같은 적응증에 진입해 있어 미충족을 PROS1 약물이 독점하지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S18"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "미충족은 명확하지만 선도 약물이 이미 3상에 있어 중으로 적었다. 사용자 판단 필요."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "PROS1은 3번 염색체에 있는 유전자이며 Protein S는 비타민 K 의존성 혈장 당단백질이다(UniProt P07225).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "text": "Protein S는 활성 단백질 C(APC)의 보조인자이고 조직인자 경로 억제제 TFPI의 보조인자이기도 하다. 또 TYRO3, AXL, MERTK(TAM 수용체)의 리간드다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S13",
+          "S9"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "APC가 응고인자 Va와 VIIIa를 분해하는 반응과 TFPI가 FXa를 억제하는 반응을 보조해 트롬빈 생성을 낮춘다. 시험관 동역학에서 Protein S는 TFPI의 FXa 억제 상수를 약 4 nM에서 약 0.5 nM로 낮춘다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ],
+        "note": "동역학 수치는 정제 단백질 모델 기준이다."
+      },
+      {
+        "text": "결핍은 정맥혈전을 일으키고 중증(동형접합 또는 복합 이형접합) 결핍은 파종혈관내응고와 전격성 자반을 일으킨다. TAM 수용체를 통해 관절과 뼈 조직 보호에도 관여한다는 보고가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "출혈질환(폰빌레브란트병, 혈우병)에서는 트롬빈 생성이 부족한데 Protein S가 이를 추가로 억제한다. Protein S를 줄이거나 막으면 혈우병 환자 혈장의 트롬빈 생성이 3배에서 9배 늘어난다(폴리클로날 항체, 70퍼센트 PS 감소).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8"
+        ],
+        "note": "혈우병 A 혈장 3배에서 5배, 혈우병 B 혈장 4배에서 9배. 시험관 혈장 자료이며 임상 효과 크기가 아니다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "Protein S 결핍증(유전성 혈전성향증)",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "PROS1 기능 상실이 상염색체 우성 및 열성 Protein S 결핍과 정맥혈전의 원인이다. Open Targets 26.12 연관 점수는 thrombophilia due to protein S deficiency, autosomal dominant 0.82, venous thromboembolism 0.75이며, UK Biobank 코호트에서 고위험 변이(무의미, 틀이동, 필수 스플라이스) 이형접합의 정맥혈전 OR이 14.01(95% CI 6.98-27.14)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S10"
+          ],
+          "note": "Open Targets 점수는 연관 근거의 강도이며 임상 성공확률이 아니다. 유럽 일반 인구 이형접합 결핍 유병률은 0.5퍼센트 미만으로 추정된다(PMID 23986205)."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "폰빌레브란트병(예방요법, 모든 유형)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국",
+          "전 세계 다국가 시험"
+        ],
+        "basis": {
+          "text": "VGA039(latarcibart)의 3상 VIVID-6(NCT07115004, 단일군 교차, 모집 중)과 1/2상 VIVID(NCT05776069)가 진행 중이다. FDA 돌파구 치료, 패스트트랙, 희귀의약품, 희귀 소아질환 지정을 회사가 밝혔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        }
+      },
+      {
+        "name": "혈우병 A와 B(PROS1 siRNA, 전임상)",
+        "stage": "전임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "간세포 표적 PS siRNA가 혈우병 A 마우스와 비인간 영장류에서 PS를 낮추고 응고 형성을 개선했으며 마우스 두 출혈 모델에서 출혈을 막았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      },
+      {
+        "name": "기타 출혈질환(회사가 가능성만 언급)",
+        "stage": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "회사는 VGA039가 여러 출혈질환의 보편적 지혈 치료가 될 수 있다고 서술하나 폰빌레브란트병 외 적응증의 임상 시험은 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "Protein S 기능을 억제해 APC와 TFPI 경로의 항응고를 줄이고 트롬빈 생성과 지혈을 회복시키는 재균형(rebalancing) 접근이다. 반대 방향으로 Protein S 활성을 높이는 나노바디가 마우스에서 항혈전 효과를 보였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S9"
+        ],
+        "note": "VGA039의 정확한 결합 부위는 확인하지 못했다. 회사는 혈소판 부착 촉진과 피브린 침착 증강의 이중 작용이라고 서술한다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "UniProt는 Protein S가 응고인자 Va와 Xa에 직접 결합해 억제하고 AXL과 TYRO3의 리간드라고 기술한다. Protein S는 FV와 함께 TFPIα와 복합체를 이룬다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 경로: Regulation of clotting cascade, Platelet degranulation, Gamma-carboxylation of protein precursors 등.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "자료 없음. 본 조회에서 Open Targets 마우스 표현형 상세는 열람하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음. 세포주 의존성은 해당 없음(분비 혈장 단백질).",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "항체와 siRNA는 모두 Protein S 기능을 낮춘다. siRNA는 간세포 합성을 줄이되 다른 세포의 Protein S는 남겨 혈전 위험을 줄이는 것이 설계 의도다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "전임상 설계 의도이며 사람 검증은 없다."
+        },
+        {
+          "text": "활성 증강 접근(나노바디)은 항혈전 방향이며 출혈 적응증과 반대다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "트롬빈 생성 증가, 피브린 침착 증가, 혈소판 부착 증가(회사 서술).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S8"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈장 Protein S 농도와 트롬빈 생성 시험이 후보다. siRNA 연구에서 PS 감소와 트롬빈 생성 증가가 측정되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "VGA039의 임상 PD 마커는 확인하지 못했다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "관련 재균형 접근으로 TFPI 항체(concizumab, marstacimab), 항트롬빈 siRNA(fitusiran), APC 억제(SerpinPC)가 있다. Protein S는 APC와 TFPI 두 경로의 보조인자라서 두 항응고 경로를 함께 줄이는 것이 차이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ],
+          "note": "관련 약물의 상세 성적은 본 파일에서 조사하지 않았다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. Protein S가 APC와 TFPI의 보조인자로 작용해 FVa, FVIIIa 분해와 FXa 억제를 높인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S9"
+          ]
+        },
+        {
+          "text": "2단계. Protein S 억제 시 이 두 항응고 반응이 약해져 트롬빈 생성이 늘어난다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "text": "3단계. 트롬빈 생성 증가가 피브린 형성과 지혈을 회복시킨다는 것이 가설이다. 혈전 방향 과잉이 안전성 한계다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S7"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome UniProt P07225 경로 매핑만 사용했다. 경로 소속 관계라 작용 방향은 정해지지 않아 effect를 미확인으로 적었다. SIGNOR는 빈 응답이어서 연결을 만들지 않았고 WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "PROS1",
+            "target": "Regulation of clotting cascade",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9769739"
+          },
+          {
+            "source": "PROS1",
+            "target": "Platelet degranulation",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-114608"
+          },
+          {
+            "source": "PROS1",
+            "target": "Gamma-carboxylation of protein precursors",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-159740"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상에서는 Protein S가 APC와 TFPI를 보조해 트롬빈 생성을 억제하고, 출혈질환에서는 이 억제가 부족한 지혈을 더 약하게 만드는 모습을 나란히 비교한다. 항체와 siRNA가 Protein S를 낮추는 지점과 혈전 방향 위험 지점을 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "PROS1 기능 상실은 Protein S 결핍과 정맥혈전의 원인이며 UK Biobank(n=426,436)와 All of Us(n=204,006)에서 재현되었다. 고위험 변이 이형접합 정맥혈전 OR 14.01(95% CI 6.98-27.14), 보유자 총 Protein S 수준은 정상의 48.0퍼센트다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        },
+        {
+          "text": "Open Targets 26.12에서 thrombophilia due to protein S deficiency 0.82, venous thromboembolism 0.75이며 유전 연관 점수가 높다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ],
+          "note": "점수는 연관 근거의 강도이며 임상 성공확률이 아니다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "혈장 Protein S 저하는 PROS1 코딩 변이와 잘 일치하지 않고 후천 요인이나 trans 작용 요인이 더 흔한 원인으로 보인다. 동맥 혈전과 코딩 변이의 연관은 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과(PROS1 기능 상실과 Protein S 결핍, 정맥혈전)를 가리킨다. 치료 적응증(출혈질환)의 지지는 indication_support에 따로 적었다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "기능 상실이 혈전 방향이라는 유전학은 Protein S 억제가 응고를 높인다는 방향과 일치한다. 폰빌레브란트병이나 혈우병에서 Protein S 수준이 출혈 표현형을 바꾼다는 사람 유전 근거는 찾지 못했다(Open Targets 폰빌레브란트병 연관 점수 0.009).",
+        "source_ids": [
+          "S10",
+          "S14"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Protein S 폴리클로날 항체는 혈우병 A 혈장의 트롬빈 생성을 3배에서 5배, 혈우병 B 혈장에서 4배에서 9배 높였다. 간세포 표적 PS siRNA는 혈우병 A 마우스와 비인간 영장류에서 PS를 낮추고 응고 형성을 개선했으며 마우스 두 출혈 모델(복재정맥 천자, 무릎 손상)에서 출혈을 막았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "text": "Protein S를 겨냥한 단클론항체와 siRNA가 전임상 모델에서 안전성과 효능을 보였다고 리뷰가 정리한다. 폰빌레브란트병 모델 자료는 본 조회에서 원문을 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "유전적 제거(Pros1 결손 마우스)와 폰빌레브란트병 모델의 자료를 본 조회에서 확인하지 못했다. 효능 자료는 혈우병 A 마우스와 사람 혈장에 치우쳐 있다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "RNA 간섭과 항체라는 두 방식이 있으나 폰빌레브란트병 모델과 독립 유전 모델을 확인하지 못해 중으로 적었다. 사용자 판단 필요."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "1/2상 다회 투여 16명에서 ABR 감소 중앙값 81퍼센트, 이전 VWF 함유 정맥 예방요법 환자에서 75퍼센트에서 100퍼센트 감소, 이전 정맥 예방요법이 없던 ABR 12 초과 7명에서 46퍼센트에서 100퍼센트(6명이 73퍼센트 초과) 감소를 회사가 보고했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "3상은 대조군 없는 단일군 교차 설계(VIVID-6)다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "자료는 학회 발표와 보도자료이며 동료심사 논문이 확인되지 않았다. 환자 수가 작고 절대 ABR 수치와 신뢰구간이 보도자료에 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "단일군 반응만 있고 대조군 비교가 없어 하로 적었다. 사용자 판단 필요."
+    },
+    "animal_model_limits": [
+      {
+        "text": "혈우병 A 마우스 모델의 출혈 평가는 사람의 폰빌레브란트병 출혈(위장관, 월경, 관절)을 대표하지 않는다. 비인간 영장류는 PS 감소와 응고 형성 개선을 보았으나 출혈 효능을 직접 평가하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8"
+        ],
+        "note": "원문 초록 기준 정리이며 모델 상세는 확인하지 못했다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "VGA039의 종간 교차반응성은 확인하지 못했다. siRNA 연구는 마우스와 비인간 영장류를 모두 썼다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S8"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈장 Protein S 수준과 트롬빈 생성 시험이 PD 후보다. 임상 PD 보고는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S8"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "유전학은 Protein S 저하가 혈전 위험을 높임을 보여주는데, 치료는 Protein S를 낮추는 것이다. 출혈 환자의 지혈 회복과 혈전 위험의 균형이 핵심 상충이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S8"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "무작위 대조 또는 장기 노출에서 정맥혈전 위험이 늘지 않는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "text": "폰빌레브란트병 외 혈우병과 기타 출혈질환으로 확장되는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "text": "항체 결합 부위가 APC 보조 기능과 TFPI 보조 기능 중 어느 쪽을 얼마나 막는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S11"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "단클론항체(피하, 월 1회 목표)",
+        "binding_site": "Protein S 단백질(결합 부위 미공개)",
+        "resistance": "해당 없음(내인성 단백질 표적). 항약물항체는 VIVID-6 2차 평가변수로 평가한다.",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "VGA039가 3상에 있고 월 1회 피하 투여를 목표로 한다. 분비 단백질이라 항체 접근이 용이하다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3"
+          ]
+        }
+      },
+      {
+        "modality": "siRNA(간세포 표적, GalNAc 접합)",
+        "binding_site": "PROS1 mRNA",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "전임상에서 PS를 낮추고 지혈을 개선했다. 임상 단계는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "Silence Therapeutics 연구자가 공저자다. 개발 단계 공시는 조회하지 않았다."
+        }
+      },
+      {
+        "modality": "나노바디(활성 증강)",
+        "binding_site": "Protein S",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "활성 증강 나노바디가 마우스에서 항혈전 효과를 보였다는 리뷰가 있으며 방향이 출혈 적응증과 반대다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "Protein S는 혈장에 순환하는 분비 단백질이며 TAM 수용체를 통해 관절, 뼈 등 조직 보호에 관여한다는 보고가 있다. 조직별 발현 상세는 본 조회에서 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S9",
+            "S14"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "기전상 혈전이 가장 큰 우려다. 중증 Protein S 결핍은 파종혈관내응고와 전격성 자반을 일으키고 이형접합 결핍은 정맥혈전 위험을 높인다. 약물 투여에서 혈전 사건은 16명 자료(보도자료)에 기재되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10",
+            "S5"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "재균형 계열(TFPI 항체, 항트롬빈 siRNA, APC 억제제) 전반에 혈전 위험이 불확실성으로 지적된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "용량과 PS 감소율, 혈전 위험의 관계를 확인하지 못했다."
+      },
+      "toxicity_items": [
+        {
+          "event": "두통(2등급)",
+          "rate": "1명(약물 관련 2건)",
+          "drug": "VGA039(latarcibart)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "1/2상 다회 투여 16명 중 약물 관련 이상반응 3건에 포함됐다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        },
+        {
+          "event": "주사부위 반응(1등급)",
+          "rate": "1건",
+          "drug": "VGA039(latarcibart)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "약물 관련 이상반응 3건 중 1건.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        },
+        {
+          "event": "중증 위장관 출혈(약물과 무관한 중대 이상반응)",
+          "rate": "1명",
+          "drug": "VGA039(latarcibart)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "위장관 출혈 병력이 잦았던 환자의 사건으로 회사가 약물과 무관하다고 보고했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "note": "독립 검증은 없다."
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "미국 진단된 폰빌레브란트병 환자 수",
+          "value": "약 135,000",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "unit": "명",
+          "variant_ids": [
+            "V1"
+          ],
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "VIVID-6(VGA039)",
+          "criterion": "청소년과 성인(12세에서 75세) 폰빌레브란트병. 회사 서술상 ABR 12 이상 고출혈 환자가 3상 대상(1/2상 요약 기준)",
+          "assay": "임상 진단과 출혈 이력(바이오마커 선별 기준은 확인하지 못함)",
+          "source_ids": [
+            "S1",
+            "S6"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "조회 쿼리: ClinicalTrials.gov intr=VGA039 OR latarcibart, 폰빌레브란트병 2상과 3상 모집 중 시험, Open Targets 26.12 PROS1 약물 근거(Phase 3 항목은 prothrombin complex concentrate로 PROS1 표적 약물이 아님). PROS1 직접 표적만 programs에 넣었고 같은 적응증의 다른 기전 후보는 entry_window와 note에 적었다. 연구자 주도 임상은 제외했다.",
+      "programs": [
+        {
+          "drug": "VGA039(latarcibart)",
+          "company": "Incyte(Vega Therapeutics 인수)",
+          "modality": "단클론항체, Protein S 억제",
+          "highest_phase": "3상",
+          "line": "예방요법",
+          "indication": "폰빌레브란트병 모든 유형(청소년과 성인)",
+          "key_trials": [
+            "NCT07115004",
+            "NCT05776069"
+          ],
+          "status": "VIVID-6 3상 모집 중(주 평가 완료 예정 2028-10), 1/2상 VIVID 모집 중. FDA 돌파구 치료, 패스트트랙, 희귀의약품, 희귀 소아질환 지정(회사 발표)",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Vega Therapeutics는 Star Therapeutics의 전액 출자 자회사였고 2026년 7월 인수가 완료되었다."
+        },
+        {
+          "drug": "PS siRNA(GalNAc 접합)",
+          "company": "Silence Therapeutics와 베른대 연구진(공동 논문)",
+          "modality": "siRNA, Protein S 억제",
+          "highest_phase": "전임상",
+          "line": "예방요법",
+          "indication": "혈우병 A와 B",
+          "key_trials": [
+            "해당 없음"
+          ],
+          "status": "혈우병 A 마우스와 비인간 영장류 전임상. 임상 진입은 확인하지 못함",
+          "source_ids": [
+            "S8"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "Protein S 활성 증강 나노바디",
+          "company": "미확인",
+          "modality": "나노바디, Protein S 활성 증강",
+          "highest_phase": "전임상",
+          "line": "해당 없음",
+          "indication": "항혈전 접근(출혈 적응증과 반대 방향)",
+          "key_trials": [
+            "해당 없음"
+          ],
+          "status": "마우스 항혈전 효과 보고(리뷰 기술)",
+          "source_ids": [
+            "S9"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "VGA039(latarcibart)",
+        "trial_id": "NCT05776069",
+        "metrics": [
+          {
+            "name": "ABR 감소율 중앙값(모든 유형과 출혈 범주, 다회 투여 16명)",
+            "value": "81",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "VGA039 피하 4주 간격",
+            "population": "폰빌레브란트병 유형 1, 2, 3, n=16, 자료 기준일 2026-05-05",
+            "trial_id": "NCT05776069",
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "name": "ABR 감소율 범위(이전 VWF 함유 정맥 예방요법 환자)",
+            "value": "75-100",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "population": "이전 VWF 함유 정맥 예방요법에서 전환한 환자",
+            "trial_id": "NCT05776069",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "name": "ABR 감소율 범위(이전 정맥 예방요법 없음, 과거 ABR 12 초과)",
+            "value": "46-100",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "population": "n=7, 6명이 73퍼센트 초과 감소",
+            "trial_id": "NCT05776069",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "name": "VWF 치료 돌파 출혈 감소율",
+            "value": "약 86",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "population": "VWF 치료 돌파 출혈, 과거 해당 출혈이 있던 환자의 70퍼센트는 투여 중 발생하지 않음",
+            "trial_id": "NCT05776069",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "약물 관련 이상반응 3건(2등급 두통 2건은 한 환자, 1등급 주사부위 반응 1건), 무관한 중대 이상반응 1건(중증 위장관 출혈).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "VWF 함유 인자 농축제 정맥 예방요법(예: VONVENDI 성인 정기 예방요법)",
+        "metrics": [
+          {
+            "name": "정맥 주입 빈도",
+            "value": "주 2회에서 3회",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "unit": "회/주",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S16",
+          "S3"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "PROS1 표적 프로그램의 중단 또는 실패 사례",
+        "stage_stopped": "해당 없음",
+        "reason": {
+          "text": "확인된 중단 사례 없음. 본 조회 범위(ClinicalTrials.gov, PubMed, 보도자료)에서 PROS1 표적 임상 중단은 발견되지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "같은 적응증에 다른 기전이 진입했다: 에미시주맙 3형 폰빌레브란트병 3상(NCT06998524), HMB-002(Hemab) 1/2상(NCT06754852), ALN-6400(Alnylam, 플라스미노겐 RNAi) 월경과다 2상(NCT07575308). PROS1 기전의 후발 임상 약물은 siRNA 전임상뿐이어서 임상 진입 시점이 열려 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S8"
+        ],
+        "note": "타 기전 후보의 성적은 이 파일에서 조사하지 않았다."
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "VIVID-6 단일군 3상 결과와 허가 신청",
+        "why_it_matters": "대조군 없는 설계이므로 규제 판단 방식과 혈전 안전성이 가치 전환점이다.",
+        "expected_date": "2028-10(주 평가 완료 예정, 추정)",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "event": "폰빌레브란트병 외 출혈질환 임상 확장",
+        "why_it_matters": "회사가 보편적 지혈 치료 가능성을 언급했으나 확장 시험은 미확인이다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Star Therapeutics(Vega Therapeutics의 모회사, 매각 후 존속)",
+        "country": "미국(보도자료 소재지 기준)",
+        "stage": "VGA039를 Vega와 함께 Incyte에 매각. 보도자료상 다른 항체 3상 자산 3개 보유",
+        "funding": {
+          "text": "회사 설명상 첫 승인 약물 Enjaymo를 포함해 항체 4종을 발명했다고 서술한다. 자금 조달 내역은 확인하지 않았다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S3"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "Silence Therapeutics",
+        "country": "영국과 독일(논문 소속 기준)",
+        "stage": "PS siRNA 전임상 공동 연구",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        "source_ids": [
+          "S8"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-06-08",
+        "licensor": "Star Therapeutics(Vega Therapeutics 주주)",
+        "licensee": "Incyte",
+        "asset": "Vega Therapeutics 전사 인수(VGA039, Protein S 항체)",
+        "upfront": "USD 1.25 billion(주식 인수가, 종결 조정 대상)",
+        "milestones": "매출 마일스톤 최대 USD 750 million",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S4"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "최대 USD 2.0 billion(선급 12.5억 + 매출 마일스톤 최대 7.5억)",
+        "date_precision": "day",
+        "note": "Incyte 보도자료 원문(2026-06-08)과 인수 완료 보도자료(URL 일자 2026-07-05, 본문에 완료 일자 없음)를 열람했다. 후보 보고서의 선급 12.5억과 총 20억은 원문과 일치했다. 회사 전체 인수이며 VGA039가 핵심 자산으로 소개되나 이 금액을 PROS1 타깃의 가치로 쓰지 않는다. 마일스톤은 매출 달성 조건이다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "특허 검색 도구(Amass PatentCore)의 사용 한도가 소진되어 조회하지 못했다. 다른 도구로 대체 조회하지 않았다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "VIVID-6 또는 장기 연장 시험에서 약물 관련 정맥혈전이 보고되면 안전성 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S1"
+        ]
+      },
+      {
+        "text": "단일군 3상의 효능이 규제기관에서 충분한 근거로 받아들여지지 않으면 승인 경로가 길어진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "VIVID-6 모집 진행과 추가 학회 자료(일정 미확인)",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S1"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "VIVID-6 단일군 교차 설계의 1차 평가변수 분석 방식(관찰 기간 대비)을 규제기관이 어떻게 받아들였는지, 사전 협의 자료가 있는가.",
+      "다회 투여 16명 이후 장기 노출에서 혈전 사건(정맥, 동맥)과 항약물항체 발생이 있는가.",
+      "항체의 결합 부위가 APC 보조 기능과 TFPI 보조 기능 중 어느 쪽에 작용하는지, 그 차이가 혈전 위험에 어떤 영향을 주는가.",
+      "폰빌레브란트병 유형 3과 같이 에미시주맙 등 다른 기전이 경쟁하는 하위군에서 우위가 있는가.",
+      "폰빌레브란트병 외 출혈질환 확장의 임상 계획과 근거가 있는가.",
+      "인수 금액에서 VGA039 가치와 Vega의 다른 자산을 구분할 수 있는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "PROS1은 임상적으로 검증된 타깃인가.",
+        "answer_logic": {
+          "text": "아니다. 기전의 사람 유전학(기능 상실이 정맥혈전)은 강하지만 억제 약물의 무작위 대조 성적은 없다. 3상 VIVID-6은 단일군이며 효능 자료는 회사 발표다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S1",
+            "S5"
+          ]
+        },
+        "source_ids": [
+          "S10",
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "question": "Incyte의 Vega 인수 금액은 PROS1 타깃의 가치인가.",
+        "answer_logic": {
+          "text": "아니다. 선급 12.5억 달러와 매출 마일스톤 최대 7.5억 달러(총 최대 20억 달러)는 Vega 전사 인수 조건이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "question": "Protein S 결핍증과 폰빌레브란트병은 같은 방향의 질환인가.",
+        "answer_logic": {
+          "text": "아니다. Protein S 결핍은 PROS1 기능 상실이 혈전을 일으키는 원인 질환이고, 폰빌레브란트병은 Protein S를 억제해 치료하려는 출혈 적응증이다. 파일에서 원인 질환과 치료 대상을 구분했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S10",
+          "S3"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "ClinicalTrials.gov NCT07115004, NCT05776069",
+        "type": "임상 등록",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "vendor_or_source": "NIH",
+        "note": "VGA039 임상 등록 정보."
+      },
+      {
+        "name": "Open Targets Platform 26.12 PROS1",
+        "type": "표적 통합 데이터베이스",
+        "source_ids": [
+          "S14"
+        ],
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환 1,618건. 승인 여부는 FDA와 임상 등록으로 확인했다."
+      },
+      {
+        "name": "Reactome R-HSA-9769739",
+        "type": "경로 데이터베이스",
+        "source_ids": [
+          "S15"
+        ],
+        "vendor_or_source": "Reactome",
+        "note": "응고 경로 소속."
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "40154791",
+        "title": "Enhancing hemostasis potency in hemophilia with a small interfering ribonucleic acid targeting protein S",
+        "why": "PS 억제의 혈우병 전임상 근거와 siRNA 접근",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "41197807",
+        "title": "Protein S as a therapeutic target",
+        "why": "PS 억제와 증강 양방향 접근, VGA039 1/2상 개요",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "40820726",
+        "title": "Rebalancing agents in hemophilia: knowns, unknowns, and uncertainties",
+        "why": "재균형 계열 약물과 혈전 위험 정리",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "40029645",
+        "title": "Population-Scale Studies of Protein S Abnormalities and Thrombosis",
+        "why": "PROS1 기능 상실의 정맥혈전 위험(OR 14.01)",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "19661488",
+        "title": "Protein S as cofactor for TFPI",
+        "why": "TFPI 보조인자 기전",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "23986205",
+        "title": "Protein C and protein S deficiency - practical diagnostic issues",
+        "why": "Protein S 결핍 유병률과 진단",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "28621419",
+        "title": "TAM receptor signaling in development",
+        "why": "PROS1의 TAM 수용체 리간드 기능",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "nct",
+      "value": "NCT07115004",
+      "title": "VIVID-6: VGA039 피하 투여 폰빌레브란트병 예방요법 3상, 단일군 교차, 모집 중, 추정 60명, 1차 평가변수 출혈 사건 발생률, 주 평가 완료 예정 2028-10",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07115004"
+    },
+    {
+      "id": "S2",
+      "type": "nct",
+      "value": "NCT05776069",
+      "title": "VIVID: VGA039 1/2상 다중 모듈 시험(건강인과 폰빌레브란트병), 무작위 이중맹검 모듈 포함, 모집 중, 추정 116명, 주 평가 완료 예정 2029-12",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05776069"
+    },
+    {
+      "id": "S3",
+      "type": "company_release",
+      "value": "BW-20260608789389",
+      "title": "Incyte 보도자료 2026-06-08, Vega Therapeutics 인수 계약 발표(선급 12.5억 달러, 매출 마일스톤 최대 7.5억 달러), VGA039 설명",
+      "accessed": "2026-12-25",
+      "url": "https://www.businesswire.com/news/home/20260608789389/en/"
+    },
+    {
+      "id": "S4",
+      "type": "company_release",
+      "value": "BW-20260705825179",
+      "title": "Incyte 보도자료, Vega Therapeutics 인수 완료 발표(URL 일자 2026-07-05, 본문에 일자 미기재)",
+      "accessed": "2026-12-25",
+      "url": "https://www.businesswire.com/news/home/20260705825179/en/Incyte-Completes-Acquisition-of-Vega-Therapeutics-a-Wholly-Owned-Subsidiary-of-Star-Therapeutics-Expanding-its-Hematology-Portfolio"
+    },
+    {
+      "id": "S5",
+      "type": "company_release",
+      "value": "BW-20260713735007",
+      "title": "Incyte 보도자료 2026-07-13, VGA039 1/2상 다회 투여 전체 환자(n=16) 자료, ISTH 2026 구두 발표 OC 32.3",
+      "accessed": "2026-12-25",
+      "url": "https://www.businesswire.com/news/home/20260713735007/en/"
+    },
+    {
+      "id": "S6",
+      "type": "company_release",
+      "value": "BW-20251205981362",
+      "title": "Star Therapeutics 보도자료 2025-12, VGA039 1/2상 다회 투여 중간 자료, ASH 2025",
+      "accessed": "2026-12-25",
+      "url": "https://businesswire.com/news/home/20251205981362/en/Star-Therapeutics-Presents-Interim-Data-from-Phase-12-Multidose-Study-of-VGA039-in-Von-Willebrand-Disease-Demonstrating-Substantial-Bleed-Reductions-in-All-Patients-at-ASH-Annual-Meeting"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "40820726",
+      "title": "Rebalancing agents in hemophilia: knowns, unknowns, and uncertainties (Haematologica 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40820726/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "40154791",
+      "title": "Enhancing hemostasis potency in hemophilia with a small interfering ribonucleic acid targeting protein S (J Thromb Haemost 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40154791/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "41197807",
+      "title": "Protein S as a therapeutic target (J Thromb Haemost 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41197807/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "40029645",
+      "title": "Population-Scale Studies of Protein S Abnormalities and Thrombosis (JAMA 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40029645/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "19661488",
+      "title": "Protein S as cofactor for TFPI (Arterioscler Thromb Vasc Biol 2009)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19661488/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "23986205",
+      "title": "Protein C and protein S deficiency - practical diagnostic issues (Adv Clin Exp Med 2013)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23986205/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "28621419",
+      "title": "TAM receptor signaling in development (Int J Dev Biol 2017), PROS1과 GAS6가 TYRO3, AXL, MERTK의 리간드",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28621419/"
+    },
+    {
+      "id": "S14",
+      "type": "open_targets",
+      "value": "ENSG00000184500",
+      "title": "Open Targets Platform 26.12 PROS1(ENSG00000184500) 연관 질환, tractability, 약물 근거, UniProt 기능 서술, 조회 2026-12-25",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000184500"
+    },
+    {
+      "id": "S15",
+      "type": "reactome",
+      "value": "R-HSA-9769739",
+      "title": "Reactome UniProt P07225 경로 매핑: Regulation of clotting cascade(R-HSA-9769739), Platelet degranulation(R-HSA-114608), Gamma-carboxylation of protein precursors(R-HSA-159740)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-9769739"
+    },
+    {
+      "id": "S16",
+      "type": "fda_label",
+      "value": "BLA125577",
+      "title": "VONVENDI 처방정보 라벨(openFDA 효력일 2026-07-28), 성인 정기 예방요법 적응 포함",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VONVENDI"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT06998524",
+      "title": "에미시주맙 제3형 폰빌레브란트병 예방요법 3상(Roche), 모집 중, 75명, 주 평가 완료 예정 2027-10",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06998524"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT06754852",
+      "title": "HMB-002(Hemab) 폰빌레브란트병 1/2상, 모집 중, 108명",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06754852"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT07575308",
+      "title": "ALN-6400(Alnylam) 폰빌레브란트병 월경과다 2상 HMBeacon, 모집 중, 24명, 시작 2026-07-30",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07575308"
+    },
+    {
+      "id": "S20",
+      "type": "company_release",
+      "value": "BW-ALN6400-2026-12-14",
+      "title": "Alnylam 보도자료 2026-12-14, ALN-6400(pexamsiran)은 간 플라스미노겐을 줄이는 RNAi, 건강인 1상 결과(ASH 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://finviz.com/news/433330/alnylam-reports-positive-phase-1-results-for-pexamsiran-aln-6400-supporting-development-in-bleeding-disorders"
+    }
+  ]
+}

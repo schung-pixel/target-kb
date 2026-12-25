@@ -1,0 +1,2421 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "GPC3",
+    "hgnc_id": "HGNC:4451",
+    "approved_name": "glypican 3",
+    "aliases": [
+      "Glypican-3",
+      "OCI-5",
+      "SGBS",
+      "SGBS1",
+      "DGSX",
+      "MXR7",
+      "GTR2-2",
+      "SDYS"
+    ],
+    "isoform_focus": "해당 없음. GPI 고정 세포막 프로테오글리칸이며 분비형(secreted glypican-3)도 보고되나 약물 선택을 가르는 아형 구분은 확인하지 못했다. 이 파일은 종양 세포막 GPC3를 겨냥하는 항체, T세포 관여 항체, ADC, CAR-T, 방사성의약품을 모달리티 단위로 다룬다.",
+    "isoforms": [
+      {
+        "name": "세포막 GPI 고정형(알파와 베타 소단위)",
+        "expression": "세포 표면 GPI 고정 단백질이다. UniProt는 세포막(GPI-anchor, 세포외 쪽)으로 기술하고 Human Protein Atlas는 원형질막으로 분류한다.",
+        "basis": {
+          "text": "UniProt P51654 기술: GPI 고정 세포 표면 프로테오글리칸으로 hedgehog 신호를 음성 조절하고 Wnt 신호를 양성 조절한다. 알파와 베타 소단위 이름이 별도로 나열된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ],
+          "note": "분비형 GPC3의 임상 의미는 이 조회에서 확인하지 못했다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000147257",
+    "uniprot": [
+      "P51654"
+    ],
+    "locus": "X 염색체, 133,535,745-133,987,100 역방향(Open Targets 26.12 게놈 좌표)",
+    "protein_family": "글리피칸 계열 헤파란 황산 프로테오글리칸(GPI 고정 세포 표면 단백질)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 세 기둥 등급, 한 줄 판단은 제안이며 사용자 확정이 필요하다. 후보 보고서가 조사하지 않았다고 밝힌 최신 성적은 ClinicalTrials.gov와 보도, 학회 초록 요약으로 직접 확인했으나 C-CAR031 ESMO 2026 수치는 2차 보도만 열람했고 초록 원문은 열람하지 못했다. AstraZeneca와 AbelZeta 딜은 AbelZeta 보도자료 원문으로 확인했다. 특허는 조회하지 못했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": "해당 없음(GPC3 표적 승인 약물 없음)",
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService UniProt P51654 경로 매핑, 조회일 2026-12-25",
+      "signor": "조회하지 않음. 연결 생성에 쓰지 않음",
+      "wikipathways": "조회하지 않음. 연결 생성에 쓰지 않음"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 GPC3 양성 간세포암(과발현)",
+      "category": "증폭 또는 과발현",
+      "description": {
+        "text": "간세포암에서 GPC3가 과발현되며 HCC 약 70에서 80퍼센트가 발현한다고 임상 시험 초록이 서술한다. 메타분석(14개 연구, 2,364명)에서 과발현은 불량한 전체생존(HR 1.40)과 연관되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S35",
+          "S26"
+        ],
+        "note": "발현율은 ASCO 진행 중 시험 초록의 서술이며 1차 조직학 자료가 아니다."
+      },
+      "prevalence": [
+        {
+          "name": "GPC3 발현 간세포암 비율",
+          "value": "약 70-80",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "unit": "퍼센트",
+          "source_ids": [
+            "S35"
+          ]
+        }
+      ],
+      "biomarker": "GPC3 면역조직화학(시험마다 기준 상이)",
+      "modalities": [
+        "단클론항체",
+        "T세포 관여 항체",
+        "ADC",
+        "CAR-T",
+        "방사성의약품"
+      ],
+      "source_ids": [
+        "S35",
+        "S26",
+        "S19"
+      ],
+      "note": "모달리티별 등급은 by_scope에 적는다. 발현 양성 기준이 시험마다 달라 반응률을 직접 비교하지 않는다."
+    },
+    {
+      "id": "V2",
+      "name": "V2 GPC3 양성 비간세포암 고형 종양",
+      "category": "기타",
+      "description": {
+        "text": "간모세포종, 윌름스 종양, 횡문근육종 등 소아 고형암과 편평 폐암, 난소암 등에서 GPC3 표적 CAR-T와 항체의 초기 임상이 진행 중이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S18"
+        ],
+        "note": "발현율과 임상 성적은 이 조회에서 확인하지 못했다."
+      },
+      "modalities": [
+        "CAR-T",
+        "단클론항체"
+      ],
+      "source_ids": [
+        "S14",
+        "S18"
+      ],
+      "note": "전부 1상 이하의 탐색 단계다. 치료 적응증 표에서 별도 변이 번호로 구분한다."
+    },
+    {
+      "id": "V3",
+      "name": "V3 GPC3 생식세포 기능 상실(Simpson-Golabi-Behmel 증후군)",
+      "category": "변이",
+      "description": {
+        "text": "X 연관 GPC3 기능 상실이 Simpson-Golabi-Behmel 증후군(과성장, 기형, 배아 종양 소인)의 원인이다. 치료 표적이 아니라 원인 질환 근거 범위다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S25",
+          "S30"
+        ]
+      },
+      "source_ids": [
+        "S24",
+        "S25",
+        "S30"
+      ],
+      "note": "약물이 겨냥하는 변이가 아니다. 인간 유전학 기둥의 인과 범위로만 쓴다."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. GPC3는 간세포암의 표면 항원으로 모달리티는 다양하게 진입했으나 승인과 3상이 없고, 항체 단독은 무작위 2상에서 실패했으며 CAR-T 단일군 반응률(ORR 44.4퍼센트, n=36)이 가장 앞선 신호다. 신규 진입은 안전성(CRS, 간질성 폐질환)과 AstraZeneca, Bayer, RayzeBio 등 대형사가 선점한 모달리티 경쟁이 쟁점이다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S2",
+        "S19",
+        "S36",
+        "S1",
+        "S6",
+        "S5"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "최신 CAR-T 성적(C-CAR031 ORR 44.4퍼센트, n=36)은 단일군 1상이며 ESMO 2026 초록 요약을 2차 보도로만 열람했다. 반응 지속기간 중앙값 4.4개월, PFS 중앙값 4.2개월로 짧다고 보도되었다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S36",
+          "S37"
+        ]
+      },
+      {
+        "text": "항체 단독(codrituzumab)은 무작위 2상에서 PFS HR 0.97, OS HR 0.96으로 위약과 차이가 없었다. 이 모달리티의 단독 효능 가설은 검증되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S13"
+        ]
+      },
+      {
+        "text": "C-CAR031은 CRS가 94퍼센트(3등급 5.6퍼센트), 간질성 폐질환 5.6퍼센트, 종양 용해 증후군 후 신부전 사망 1건이 보도되었고, 다른 GPC3 CAR-T 1상에서 5등급 CRS 1건이 보고되었다. 약물이 일반 안전성 한계에 영향을 줄 수 있다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S36",
+          "S20"
+        ]
+      },
+      {
+        "text": "AstraZeneca(CAR-T, T세포 관여 항체), Bayer와 RayzeBio(방사성의약품)가 각각 1/2상 이하를 선점해 대형사 경쟁이 있다. 단, 어느 모달리티도 3상에 진입하지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S6",
+          "S5",
+          "S2"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "AZD9793 RHEA-1(NCT06795022) 주 평가 완료",
+        "expected_date": "2027-06-30",
+        "basis": "ClinicalTrials.gov 주 평가 완료 예정일(추정). 초기 자료 공개 일정은 확인하지 못함",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "event": "ZW251 1상(NCT07164313) 주 평가 완료",
+        "expected_date": "2027-09-30",
+        "basis": "ClinicalTrials.gov 주 평가 완료 예정일 2027-09(추정). 일자는 월 말로 둔 추정치",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "event": "BAY 3547926 BANTAM-01(NCT06764316) 주 평가 완료",
+        "expected_date": "2029-07-31",
+        "basis": "ClinicalTrials.gov 주 평가 완료 예정일(추정)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "GPC3를 겨냥한 항체 codrituzumab은 무작위 위약 대조 2상에서 1차 평가변수 PFS를 충족하지 못했다(중앙값 2.6개월 대 1.5개월, HR 0.97, P=0.87; OS 8.7개월 대 10개월, HR 0.96).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S13"
+            ]
+          },
+          {
+            "text": "CAR-T와 다른 모달리티의 효능은 단일군 성적뿐이다. C-CAR031 ORR 44.4퍼센트(n=36)는 2차 보도 기준이고 대조군이 없다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36",
+              "S2"
+            ]
+          },
+          {
+            "text": "무작위 대조에서 1차 평가변수를 충족한 GPC3 표적 약물이 없어 기준상 하다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S19",
+              "S36"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "codrituzumab 사후 분석에서 GPC3 발현이 높고 CD16 면역세포가 많은 환자에서 PFS와 OS가 길었다. 종양 GPC3 발현이 높은 집단에서 효과가 있을 가능성이 남는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "무작위 대조에서 성공한 약물이 없고 가장 앞선 CAR-T는 단일군이어서 하로 적었다. 모달리티별로 등급이 갈리지 않아 by_scope는 쓰지 않았다. 인간 유전학 상향 보정은 쓰지 않았다(인과 근거는 HCC 적응증과 별개). 사용자 판단 필요."
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "GPC3 표적 승인 약물은 없고 3상도 없다. 1/2상 이하 프로그램이 여럿이다: C-CAR031과 AZD5851(CAR-T), AZD9793(T세포 관여 항체), RYZ801(방사성의약품), BOXR1030(CAR-T).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S4",
+              "S1",
+              "S5",
+              "S10"
+            ]
+          },
+          {
+            "text": "ADC(ZW251, ACE723)와 225Ac 방사성의약품(BAY 3547926)이 2025년 이후 1상에 진입했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S8",
+              "S6"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "1/2상 시험은 2상 요소를 포함하나 단계 구분이 기준 3상 또는 2상 3개에 정확히 대응하는지 불확실하다. 대부분 1상 용량 증가 단계이고 용량 확장 규모는 시험마다 다르다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S1",
+              "S2",
+              "S5"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "하(2상 이하 프로그램 2개 이하)에는 해당하지 않고 중(2상 3개 이상)에 가까워 중으로 적었다. 1/2상을 2상으로 센 판단이며 3상이 없다. 연구자 주도 임상(저장대학교 C-CAR031, Baylor College of Medicine의 IL-15, IL-21 CAR-T, 중국 소규모 연구자 주도 CAR-T 시험)은 집계에서 제외했다. 집계 기준일 2026-12-25."
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "GPC3 CAR-T 중국 1상(CARsgen, n=13)에서 CRS 9명, 5등급 CRS 1명이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "text": "C-CAR031 1/2상(n=36, 2차 보도 기준)에서 CRS 94퍼센트(3등급 2명), 약물 관련 간질성 폐질환 2명(5.6퍼센트, 최고 용량), 종양 용해 증후군 후 신부전 사망 1명이 보도되었다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36"
+            ]
+          },
+          {
+            "text": "항체 codrituzumab은 위약군과 이상반응 양상이 같았다(투여 노출 98.4퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "종양 외 정상 조직 발현에 따른 on-target off-tumor 독성은 명확히 보고되지 않았다. CRS는 CAR-T 모달리티 공통 독성이며 GPC3 고유 독성으로 분리되지 않았다. 간질성 폐질환의 원인도 미분리다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S20",
+              "S36"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 CAR-T 범위 기준이다. 기준 중(전처치와 용량조절로 관리)에도 해당할 수 있어 판단이 갈린다. 5등급 CRS 1건, 간질성 폐질환, 사망 1건이 있어 낮은 쪽인 하로 적었다. 항체 범위는 상이다. T세포 관여 항체, ADC, 방사성의약품은 임상 자료가 없어 등급을 적지 않았다. 사용자 판단 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "단클론항체(codrituzumab, ADCC)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "상",
+            "representative": false,
+            "basis": [
+              {
+                "text": "무작위 2상에서 이상반응 양상이 위약군과 같았다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S19"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T(C-CAR031, CT011 등)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "하",
+            "representative": true,
+            "basis": [
+              {
+                "text": "CRS 90퍼센트 이상, 5등급 CRS 1건, 간질성 폐질환, 종양 용해 증후군 후 사망 보도.",
+                "kind": "fact",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S20",
+                  "S36"
+                ]
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "단클론항체(codrituzumab, ADCC)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "CAR-T(C-CAR031, CT011 등)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "간세포암 후속 치료의 미충족이 명확하다. 1차 표준(아테졸리주맙과 베바시주맙)의 중앙 PFS는 6.8개월이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27",
+              "S16"
+            ]
+          },
+          {
+            "text": "GPC3 표적은 모달리티 5종(CAR-T, T세포 관여 항체, ADC, 방사성의약품, 항체)에 이미 진입자가 있고 주요 대형사가 선점했다. 남은 공백은 3상 진입과 간세포암 외 적응증이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S1",
+              "S7",
+              "S6",
+              "S5",
+              "S2"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "가장 앞선 CAR-T의 반응 지속이 짧고(중앙 DOR 4.4개월) CRS 부담이 있어 효능과 안전성 공백이 크다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "미충족은 명확하나 주요 경쟁자가 이미 임상에 들어와 있어 중으로 적었다. 모달리티별 편차가 커서 노드 등급이 갈릴 수 있다. 사용자 판단 필요."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "GPC3는 X 염색체의 유전자이며 GPI로 세포막에 고정된 헤파란 황산 프로테오글리칸이다(UniProt P51654, 글리피칸 계열).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "text": "UniProt 기술: hedgehog 신호를 음성 조절하고 Wnt 신호를 양성 조절하며 사지 패턴 형성, 골격 발달, 관상동맥 발달에 관여한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "발생기 과성장 조절에 관여한다. 기능 상실은 Simpson-Golabi-Behmel 증후군(과성장, 얼굴 기형, 장기 비대, 배아 종양 소인)을 일으킨다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S25",
+          "S30"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "간세포암에서 GPC3 과발현이 관찰되고 과발현은 불량한 전체생존(HR 1.40, 95% CI 1.07-1.85), 낮은 분화도, 혈관 침범, B형 간염과 연관된다. 과발현이 종양 성장의 원인인지는 이 조회에서 확인하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26"
+        ],
+        "note": "메타분석 상관 자료이며 인과가 아니다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "Simpson-Golabi-Behmel 증후군 1형",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V3"
+        ],
+        "basis": {
+          "text": "GPC3 생식세포 기능 상실 변이가 X 연관 과성장 증후군의 원인이다. Open Targets 26.12 연관 점수 0.76.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S30"
+          ],
+          "note": "Open Targets 점수는 연관 근거의 강도이며 임상 성공확률이 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "간세포암(GPC3 양성, 면역관문억제제 치료 후 포함)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "중국",
+          "미국",
+          "유럽",
+          "한국"
+        ],
+        "basis": {
+          "text": "C-CAR031, AZD9793, RYZ801, BAY 3547926, ZW251, ACE723 등이 간세포암 1상에서 1/2상에 있다. 승인 약물은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1",
+            "S5",
+            "S6",
+            "S7",
+            "S8"
+          ],
+          "note": "국가 표기는 시험 등록 정보 기준이며 상세 지역은 시험마다 다르다."
+        }
+      },
+      {
+        "name": "소아 고형 종양(간모세포종, 윌름스 종양, 횡문근육종 등)",
+        "stage": "임상",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "codrituzumab 소아 1상(MSKCC)과 Baylor의 IL-15, IL-21 CAR-T 1상이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S9"
+          ],
+          "note": "Baylor 시험(NCT06198296, NCT05103631 등)은 연구자 주도 시험이며 본 파일 출처 목록에는 NCT 번호를 따로 등록하지 않았다."
+        }
+      },
+      {
+        "name": "GPC3 양성 편평 폐암",
+        "stage": "임상",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "C-CAR031 연구자 주도 1상이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "종양 세포 표면 GPC3를 항원으로 삼아 면역 세포(T세포 관여 항체, CAR-T), 독성 페이로드(ADC), 방사성 핵종(225Ac 등)을 종양에 전달해 죽이는 표적 전달형 접근이다. GPC3 자체의 신호 억제는 임상 근거가 약하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S1",
+          "S7",
+          "S6"
+        ],
+        "note": "codrituzumab은 ADCC를 노린 단독 항체였으며 무작위 2상에서 실패했다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "UniProt는 GPC3가 Frizzled, hedgehog 단백질 SHH, CD81, DPP4와 상호작용한다고 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 경로: HS-GAG biosynthesis, HS-GAG degradation, Regulation of IGF transport and uptake by IGFBPs 등.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "UniProt 기술상 동물에서 GPC3는 사지 패턴, 골격, 관상동맥 발달에 필요하다. 마우스 표현형 상세는 이 조회에서 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S30"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음. 표면 항원 표적이라 세포주 의존성은 해당하지 않는다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "항체 ADCC는 단독 투여에서 무효였고, T세포 관여 항체와 CAR-T는 T세포 세포독성을 직접 유도한다. 발현량이 낮은 종양에서 반응이 약할 수 있다.",
+          "kind": "fact",
+          "certainty": "estimate",
+          "source_ids": [
+            "S19",
+            "S1"
+          ]
+        },
+        {
+          "text": "ADC와 방사성의약품은 페이로드 또는 핵종을 전달하며 정상 조직 노출 안전성이 다르다.",
+          "kind": "fact",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S6"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "GPC3 자체의 하류 신호보다 표적 세포 사멸(T세포 활성화, 페이로드 방출, 방사선 DNA 손상)이 약효의 핵심이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "GPC3 면역조직화학 발현 수준, 혈중 사이토카인(CRS 감시), CD8 T세포 침윤(RHEA-1 2차 평가변수).",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S35"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "항원 발현 소실이나 낮은 발현이 우회 기전이 될 수 있다. 이 조회에서 확인한 임상 근거는 없다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 종양 표면 GPC3에 항체, T세포 관여 분자, CAR 또는 ADC가 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S7"
+          ]
+        },
+        {
+          "text": "2단계. 면역 세포 활성화 또는 페이로드와 핵종의 내재화로 종양 세포가 죽는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S7",
+            "S6"
+          ]
+        },
+        {
+          "text": "3단계. 대규모 사이토카인 방출(CRS)과 정상 조직 노출 독성이 용량을 제한한다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36",
+            "S20"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome UniProt P51654 경로 매핑만 사용했다. 경로 소속 관계라 작용 방향은 정해지지 않아 effect를 미확인으로 적었다. SIGNOR와 WikiPathways는 조회하지 않았다. GPC3의 Wnt, hedgehog 조절은 UniProt 서술이며 경로 DB 연결로 생성하지 않았다.",
+        "edges": [
+          {
+            "source": "GPC3",
+            "target": "HS-GAG biosynthesis",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-2022928"
+          },
+          {
+            "source": "GPC3",
+            "target": "HS-GAG degradation",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-2024096"
+          },
+          {
+            "source": "GPC3",
+            "target": "Regulation of IGF transport and uptake by IGFBPs",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-381426"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 성인 조직에서는 GPC3 발현이 낮고 간세포암에서 세포 표면 발현이 높은 모습과, 항체, T세포 관여 항체, CAR-T, ADC, 방사성의약품이 같은 표면 항원을 겨냥하는 지점을 비교한다. 독성 한계(CRS, 정상 조직 노출)를 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "GPC3 생식세포 기능 상실이 X 연관 Simpson-Golabi-Behmel 증후군의 원인이며 다수 가계에서 보고된다. Open Targets 26.12 연관 점수 0.76(SGBS 1형).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S30"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "간세포암에서 GPC3는 체세포 드라이버로 확립되지 않았고, 생식세포 기능 상실이 오히려 배아 종양 소인과 연관된다. Open Targets 간세포암 연관 점수 0.37은 문헌과 발현 근거에 기대며 유전 근거 항목이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S24"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과(GPC3 기능 상실과 Simpson-Golabi-Behmel 증후군)를 가리킨다. 치료 적응증(간세포암) 지지는 indication_support에 따로 적었다. 생식세포 인과와 체세포 드라이버를 by_scope로 나누지 않았다(체세포 드라이버 근거가 없음).",
+      "indication_support": {
+        "value": "없음",
+        "note": "치료 대상인 간세포암에서 GPC3를 억제하거나 표적 제거하면 이득이라는 유전 근거를 찾지 못했다. 생식세포 기능 상실은 증후군과 배아 종양 소인으로 이어져 방향도 맞지 않는다.",
+        "source_ids": [
+          "S24",
+          "S30"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "ZW251(ADC)은 GPC3 발현이 낮은 곳에서 높은 곳까지 마우스 이종이식과 환자 유래 이종이식 간암 모델에서 넓은 항종양 활성을 보였다고 회사 포스터가 서술한다. 비인간 영장류에서 50 mg/kg에서 혈액독성이 없었다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        {
+          "text": "ERY974의 첫 사람 시험 시작 용량 설정 논문이 있다. GPC3 ADC 개발 논문도 2026년에 게재되었다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S21",
+            "S23"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "GPC3 유전적 제거가 종양 의존성을 낮추는지 확인한 근거를 이 조회에서 찾지 못했다. 표면 항원이라 약리 작용은 표적 전달에 의존한다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "약리학적(표적 전달) 근거는 여러 모델에서 있으나 유전적 근거가 없어 중으로 적었다. 사용자 판단 필요."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "C-CAR031은 단일군 1/2상에서 ORR 44.4퍼센트(16/36), DCR 91.7퍼센트, 중앙 PFS 4.2개월, 중앙 OS 18.0개월을 보였다고 보도되었다(2차 보도 기준).",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36"
+          ]
+        },
+        {
+          "text": "항체 codrituzumab은 무작위 2상에서 PFS를 개선하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "단일군 반응률은 대조군이 없고 반응 지속이 짧으며(중앙 DOR 4.4개월), 소규모 환자 군에서 용량별 변동이 크다(용량 수준 2에서 4까지 ORR 38.9퍼센트에서 54.5퍼센트).",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "단일군 반응과 무작위 음성 결과만 있어 하로 적었다. 사용자 판단 필요."
+    },
+    "animal_model_limits": [
+      {
+        "text": "GPC3 CAR-T와 T세포 관여 항체의 마우스 모델은 사람 면역계와 정상 조직 발현 분포 차이로 CRS와 정상 조직 독성을 예측하지 못한다는 한계가 있다. 이 조회에서 상세 자료는 열람하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "ZW251은 비인간 영장류에서 독성을 평가했다고 회사가 밝혔다. 다른 모달리티의 교차반응성은 확인하지 못했다.",
+        "kind": "company",
+        "certainty": "unverified",
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "CD8 T세포 침윤 변화(RHEA-1 탐색 평가변수)와 CAR-T 확장이 반응과 연관된다는 보고가 있다(CAR-GPC3 1상에서 확장과 반응이 양의 경향).",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S35",
+          "S20"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "종양 GPC3 발현이 높을수록 codrituzumab 효과가 컸다는 사후 분석이 있으나 위약 대비 1차 평가변수는 충족하지 못했다. 발현은 예후 불량 인자이기도 하다(HR 1.40).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S26"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "CAR-T의 반응 지속을 늘릴 수 있는가(armoring, 병용).",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "text": "T세포 관여 항체와 ADC가 CAR-T보다 안전하고 투여가 쉬운 대안이 되는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1",
+          "S7"
+        ]
+      },
+      {
+        "text": "GPC3 양성 기준(면역조직화학 컷오프)을 통일할 수 있는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S19",
+          "S6"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "단클론항체(ADCC, 단독)",
+        "binding_site": "GPC3 세포 표면",
+        "resistance": "발현 소실, 낮은 CD16 수준",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "codrituzumab 무작위 2상에서 효과가 없었다. 소아 1상이 남아 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S14"
+          ]
+        }
+      },
+      {
+        "modality": "T세포 관여 항체(이중특이, 삼중특이)",
+        "binding_site": "GPC3와 CD3 또는 CD8 T세포",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "ERY974(GPC3/CD3)는 1상을 마쳤고 AZD9793(삼중특이 CD8 T세포 관여)이 1/2상에 있다. 성적은 공개 자료를 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S11",
+            "S12",
+            "S1"
+          ]
+        }
+      },
+      {
+        "modality": "ADC",
+        "binding_site": "GPC3 세포 표면",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "ZW251(캄프토테신 유도체 topoisomerase I 억제제 페이로드, 단백질 분해 가능 링커, DAR 4)과 ACE723(이중 페이로드)이 1상에 있다. 임상 성적은 없다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S8"
+          ]
+        }
+      },
+      {
+        "modality": "CAR-T",
+        "binding_site": "GPC3 세포 표면",
+        "resistance": "TGF-β 신호에 의한 T세포 억제(armoring으로 대응)",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "C-CAR031(dominant-negative TGFβRII 무장), CT011, BOXR1030 등이 임상 중이고 IL-15, IL-21 무장 CAR-T가 소아 시험 중이다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2",
+            "S9",
+            "S10",
+            "S37"
+          ]
+        }
+      },
+      {
+        "modality": "방사성의약품(225Ac)",
+        "binding_site": "GPC3 세포 표면",
+        "resistance": "해당 없음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "BAY 3547926(225Ac-GPC3)과 RYZ801(진단 짝 RYZ811)이 간세포암 1상과 1/2상에 있다. 성적은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S5",
+            "S22"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "GPC3는 종양 외 정상 성인 조직 발현이 낮은 오세포성 단백질이라고 시험 초록이 서술한다. 정상 조직 분포의 1차 자료는 이 조회에서 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S35"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "정상 조직의 명확한 on-target 독성은 보고되지 않았다. 다만 C-CAR031 간질성 폐질환 2건의 원인은 분리되지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S19",
+            "S36"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "CAR-T와 T세포 관여 항체 공통으로 CRS가 있다. C-CAR031 CRS 94퍼센트(3등급 5.6퍼센트), CAR-GPC3 1상 CRS 13명 중 9명, 5등급 1명.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36",
+            "S20"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "CAR-T는 용량이 올라갈수록 3등급 CRS와 간질성 폐질환이 최고 용량에서 나왔다. 기타 모달리티의 치료역 산출 근거 없음."
+      },
+      "toxicity_items": [
+        {
+          "event": "CRS(모든 등급)",
+          "rate": "94퍼센트(n=36)",
+          "drug": "C-CAR031",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "ESMO 2026 초록 2차 보도 요약.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        },
+        {
+          "event": "3등급 CRS",
+          "rate": "5.6퍼센트(2명, 4.0x10^6 cells/kg)",
+          "drug": "C-CAR031",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "ESMO 2026 초록 2차 보도 요약.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        },
+        {
+          "event": "약물 관련 간질성 폐질환",
+          "rate": "5.6퍼센트(2명, 최고 용량)",
+          "drug": "C-CAR031",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "ESMO 2026 초록 2차 보도 요약.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        },
+        {
+          "event": "3등급 이상 전이효소 상승",
+          "rate": "14퍼센트",
+          "drug": "C-CAR031",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "약물 관련 3등급 이상으로 보도됨.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        },
+        {
+          "event": "5등급 CRS",
+          "rate": "1명(n=13)",
+          "drug": "CAR-GPC3 T세포(CARsgen 1상)",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "1상 두 시험 합산 13명에서 5등급 CRS 1명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "GPC3 발현 간세포암 비율",
+          "value": "약 70-80",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "unit": "퍼센트",
+          "variant_ids": [
+            "V1"
+          ],
+          "source_ids": [
+            "S35"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "codrituzumab 2상(NCT01507168)",
+          "criterion": "GPC3 면역조직화학 0, 1+, 2+/3+ 층화(양성 필수 아님)",
+          "assay": "면역조직화학",
+          "source_ids": [
+            "S19"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "AZD9793 RHEA-1(NCT06795022)",
+          "criterion": "중앙 검사로 확인된 GPC3 양성 진행성 HCC",
+          "assay": "중앙 검사(방법 미확인)",
+          "source_ids": [
+            "S35"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "BAY 3547926 BANTAM-01(NCT06764316)",
+          "criterion": "종양 조직에서 GPC3 세포막 발현 확인",
+          "assay": "조직 검사(방법과 컷오프 미확인)",
+          "source_ids": [
+            "S22"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "RYZ811(진단 방사성의약품) 같은 GPC3 영상 진단 짝이 임상에 있다(RYZ801과 짝). 승인된 동반진단은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "조회 쿼리: ClinicalTrials.gov 중재 GPC3, glypican-3, C-CAR031, ERY974, codrituzumab, BAY 3547926, AZD9793, GPC3 ADC 검색(상위 60건과 추가 6건). 1/2상 시험은 highest_phase에 1/2상 값이 없어 2상으로 적고 note에 밝혔다. 연구자 주도 임상(저장대학교, Baylor College of Medicine, 중국 소규모 연구자 주도 CAR-T, 영상 진단 시험)은 집계에서 제외했다.",
+      "programs": [
+        {
+          "drug": "C-CAR031(AZD7003)",
+          "company": "AstraZeneca와 AbelZeta",
+          "modality": "무장형 자가 CAR-T(dominant-negative TGFβRII)",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "GPC3 양성 간세포암",
+          "key_trials": [
+            "NCT06590246",
+            "NCT05155189"
+          ],
+          "status": "1/2상(NCT06590246) 활성 비모집, 중국 연구자 주도 1상(NCT05155189) 모집 중. ESMO 2026 갱신 결과 ORR 44.4퍼센트(n=36, 2차 보도)",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S36",
+            "S37"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "highest_phase 1/2상은 2상으로 적었다. 이름 AZD7003은 OncLive 기사 표기를 따랐다."
+        },
+        {
+          "drug": "AZD5851",
+          "company": "AstraZeneca",
+          "modality": "무장형 자가 CAR-T",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "GPC3 양성 간세포암",
+          "key_trials": [
+            "NCT06084884"
+          ],
+          "status": "1/2상 ATHENA 모집 중(AZD5851 또는 AZD7003). Fierce Biotech 보도는 AstraZeneca가 이 CAR-T 개발을 종료했다고 서술하나 등록 상태와 어긋남",
+          "source_ids": [
+            "S4",
+            "S38"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "등록상 모집 중이므로 집계에 포함했다. 종료 여부는 미확인."
+        },
+        {
+          "drug": "AZD9793",
+          "company": "AstraZeneca",
+          "modality": "삼중특이 IgG1, CD8 T세포 관여 항체(정맥과 피하)",
+          "highest_phase": "2상",
+          "line": "2차 이상",
+          "indication": "GPC3 양성 진행성 또는 전이성 간세포암(1차 치료 후)",
+          "key_trials": [
+            "NCT06795022"
+          ],
+          "status": "1/2상 RHEA-1 모집 중, 304명(추정), 주 평가 완료 예정 2027-06-30",
+          "source_ids": [
+            "S1",
+            "S35"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "highest_phase 1/2상은 2상으로 적었다."
+        },
+        {
+          "drug": "RYZ801(진단 짝 RYZ811)",
+          "company": "RayzeBio",
+          "modality": "방사성 리간드 치료제",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "GPC3 양성 절제 불가 간세포암",
+          "key_trials": [
+            "NCT06726161"
+          ],
+          "status": "1/2상 무작위 대조 모집 중, 590명(추정), 주 평가 완료 예정 2030-06",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "highest_phase 1/2상은 2상으로 적었다."
+        },
+        {
+          "drug": "BAY 3547926(225Ac-GPC3)",
+          "company": "Bayer",
+          "modality": "알파 방사성의약품(225Ac 접합 항체)",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "진행성 간세포암(단독, 아테졸리주맙 또는 베바시주맙 병용 포함)",
+          "key_trials": [
+            "NCT06764316"
+          ],
+          "status": "1상 BANTAM-01 모집 중, 148명(추정), 주 평가 완료 예정 2029-07-31",
+          "source_ids": [
+            "S6",
+            "S22"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "ZW251",
+          "company": "Zymeworks",
+          "modality": "ADC(IgG1, topoisomerase I 억제제 페이로드, DAR 4)",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "GPC3 발현 진행성 고형암, 간세포암 포함",
+          "key_trials": [
+            "NCT07164313"
+          ],
+          "status": "1상 모집 중, 140명(추정), 2025-10-21 시작. 임상 결과 없음",
+          "source_ids": [
+            "S7",
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "ACE723",
+          "company": "Acepodia",
+          "modality": "이중 페이로드 ADC",
+          "highest_phase": "1상",
+          "line": "2차 이상",
+          "indication": "면역관문억제제 치료 실패 절제 불가 또는 전이성 간세포암",
+          "key_trials": [
+            "NCT07861425"
+          ],
+          "status": "1상 모집 중, 70명(추정), 2026-11 시작",
+          "source_ids": [
+            "S8"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "CT011",
+          "company": "CARsgen",
+          "modality": "자가 CAR-T",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "수술 후 재발 위험 간세포암(보조요법)",
+          "key_trials": [
+            "NCT06560827"
+          ],
+          "status": "1b상 모집 중, 30명(추정). 이전 1상 13명 자료는 논문으로 게재(PMID 32371538)",
+          "source_ids": [
+            "S9",
+            "S20"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "BOXR1030",
+          "company": "Sotio",
+          "modality": "무장형 CAR-T",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "GPC3 양성 고형암(간세포암 포함)",
+          "key_trials": [
+            "NCT05120271"
+          ],
+          "status": "1/2상 활성 비모집, 7명 등록",
+          "source_ids": [
+            "S10"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "highest_phase 1/2상은 2상으로 적었다."
+        },
+        {
+          "drug": "ERY974",
+          "company": "Chugai",
+          "modality": "GPC3/CD3 이중특이 항체",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "간세포암 등 고형암",
+          "key_trials": [
+            "NCT02748837",
+            "NCT05022927"
+          ],
+          "status": "1상 두 건 완료. 이후 시험은 확인하지 못함",
+          "source_ids": [
+            "S11",
+            "S12",
+            "S21"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "codrituzumab(GC33)",
+          "company": "Roche와 Chugai",
+          "modality": "인간화 단클론항체(ADCC)",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "진행성 간세포암(2차), 소아 고형암",
+          "key_trials": [
+            "NCT01507168",
+            "NCT04928677"
+          ],
+          "status": "간세포암 무작위 2상 음성(2016 보고). 소아 1상(MSKCC) 모집 중",
+          "source_ids": [
+            "S13",
+            "S19",
+            "S14"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "AST-201",
+          "company": "압타머사이언스(Aptamer Sciences)",
+          "modality": "미확인",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "GPC3 양성 진행성 고형암(간세포암, 비소세포폐암 포함)",
+          "key_trials": [
+            "NCT06687941"
+          ],
+          "status": "1상 모집 중, 70명(추정), 한국 병원 참여",
+          "source_ids": [
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "모달리티는 등록 정보에서 확인하지 못했다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "C-CAR031(ESMO 2026, 1/2상)",
+        "trial_id": "NCT06590246",
+        "metrics": [
+          {
+            "name": "확정 객관 반응률(ORR)",
+            "value": "44.4",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "unit": "퍼센트",
+            "population": "GPC3 양성 진행성 간세포암, n=36, 중앙 추적 14.9개월, 자료 기준일 2026-08-15",
+            "trial_id": "NCT06590246",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S36"
+            ]
+          },
+          {
+            "name": "질병 통제율(DCR)",
+            "value": "91.7",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "unit": "퍼센트",
+            "trial_id": "NCT06590246",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S36"
+            ]
+          },
+          {
+            "name": "무진행생존기간 중앙값",
+            "value": "4.2",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "unit": "개월",
+            "trial_id": "NCT06590246",
+            "effect_measure": "median",
+            "ci": "95% CI 2.9-4.8",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S36"
+            ]
+          },
+          {
+            "name": "전체생존기간 중앙값",
+            "value": "18.0",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "unit": "개월",
+            "trial_id": "NCT06590246",
+            "effect_measure": "median",
+            "ci": "95% CI 11.1-31.4",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S36"
+            ]
+          },
+          {
+            "name": "반응 지속기간 중앙값",
+            "value": "4.4",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "unit": "개월",
+            "trial_id": "NCT06590246",
+            "effect_measure": "median",
+            "ci": "95% CI 2.9-7.4",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S36"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "CRS 94퍼센트(3등급 2명), 간질성 폐질환 2명, 종양 용해 증후군 후 신부전 사망 1명. 용량 제한 독성과 ICANS는 보도되지 않음.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "C-CAR031(중국 1상)",
+        "trial_id": "NCT05155189",
+        "metrics": [
+          {
+            "name": "확정 객관 반응률(ORR)",
+            "value": "56.5",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "unit": "퍼센트",
+            "population": "평가 가능 23명, 최고 용량(4단계)에서 75.0퍼센트",
+            "trial_id": "NCT05155189",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S37"
+            ]
+          },
+          {
+            "name": "질병 통제율(DCR)",
+            "value": "91.3",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "unit": "퍼센트",
+            "trial_id": "NCT05155189",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S37"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 37.5퍼센트, 5등급 없음, CRS 91.7퍼센트(대부분 1등급과 2등급).",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S37"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "CAR-GPC3 T세포(CARsgen, 1상 2건)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "확정 부분 반응",
+            "value": "2",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "명",
+            "population": "13명, 자료 기준일 2019-07-24",
+            "effect_measure": "count",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "name": "1년 전체생존율",
+            "value": "42.0",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "population": "13명",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S20"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "CRS 9명, 5등급 CRS 1명, 3등급 또는 4등급 신경독성 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "codrituzumab(GC33)",
+        "trial_id": "NCT01507168",
+        "metrics": [
+          {
+            "name": "무진행생존기간 중앙값(codrituzumab 대 위약)",
+            "value": "2.6 대 1.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "population": "185명, 2차 이상 진행성 간세포암",
+            "trial_id": "NCT01507168",
+            "effect_measure": "median",
+            "ci": "HR 0.97, P=0.87",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S19"
+            ]
+          },
+          {
+            "name": "전체생존기간 중앙값(codrituzumab 대 위약)",
+            "value": "8.7 대 10",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "trial_id": "NCT01507168",
+            "effect_measure": "median",
+            "ci": "HR 0.96, P=0.82",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 양상이 두 군에서 동일했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "아테졸리주맙과 베바시주맙(1차)",
+        "metrics": [
+          {
+            "name": "OS HR(대 소라페닙)",
+            "value": "0.58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT03434379",
+            "effect_measure": "hazard_ratio",
+            "ci": "95% CI 0.42-0.79",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S27"
+            ]
+          },
+          {
+            "name": "PFS 중앙값(대 소라페닙 4.3개월)",
+            "value": "6.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "trial_id": "NCT03434379",
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S27"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S27",
+          "S16"
+        ]
+      },
+      {
+        "regimen": "tremelimumab과 durvalumab(STRIDE, 1차)",
+        "metrics": [
+          {
+            "name": "OS 중앙값(대 소라페닙 13.77개월)",
+            "value": "16.43",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "trial_id": "NCT03298451",
+            "effect_measure": "median",
+            "ci": "HR 0.78, 96.02% CI 0.65-0.93",
+            "variant_ids": [
+              "V1"
+            ],
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S28",
+          "S17"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "codrituzumab(GC33) 간세포암 2상",
+        "stage_stopped": "2상(1차 평가변수 미충족)",
+        "reason": {
+          "text": "위약 대비 PFS와 OS 개선이 없었다(PFS HR 0.97, OS HR 0.96). 후속 3상은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S13"
+          ]
+        },
+        "source_ids": [
+          "S19",
+          "S13"
+        ]
+      },
+      {
+        "program": "AZD5851 개발 종료 여부",
+        "stage_stopped": "미확인",
+        "reason": {
+          "text": "Fierce Biotech가 AstraZeneca가 이 CAR-T 작업을 종료했다고 서술하나 ClinicalTrials.gov는 모집 중으로 표시한다. 확인되지 않은 서술이다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S38",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S38",
+          "S4"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "3상 진입 프로그램이 없고 어느 모달리티도 무작위 대조 근거가 없다. 항체 단독은 실패했으나 T세포 관여 항체, ADC, 방사성의약품의 임상 성적은 아직 없어 임상 성적이 공개되는 2027년 전후가 시장 방향을 정한다. 소아 고형암과 편평 폐암 등 간세포암 외 적응증은 1상 이하로 비어 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S7",
+          "S6",
+          "S5",
+          "S18",
+          "S14"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "AZD9793 RHEA-1 초기 자료와 용량 확정",
+        "why_it_matters": "T세포 관여 항체가 CAR-T 대비 투여 편의와 안전성을 보이면 모달리티 선호가 바뀔 수 있다.",
+        "expected_date": "2027-06(주 평가 완료 예정, 추정)",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "event": "ADC(ZW251, ACE723)와 225Ac 방사성의약품 첫 임상 성적",
+        "why_it_matters": "표적 전달형 모달리티의 정상 조직 독성과 반응률이 처음으로 확인된다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S7",
+          "S8",
+          "S6"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "AbelZeta Pharma(Shanghai AbelZeta)",
+        "country": "중국과 미국(보도자료 소재지 기준)",
+        "stage": "C-CAR031 중국 1/2상 진행, AstraZeneca가 중국 권리 50퍼센트 인수",
+        "funding": {
+          "text": "AstraZeneca로부터 최대 6.3억 달러를 받을 자격이 있다고 밝혔다(선급 포함, 내역 미공개).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        "source_ids": [
+          "S32",
+          "S33"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Acepodia Biotech",
+        "country": "미확인",
+        "stage": "ACE723 이중 페이로드 ADC 1상 시작(2026-11)",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        "source_ids": [
+          "S8"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "압타머사이언스(Aptamer Sciences)",
+        "country": "한국(시험 등록 기준 한국 병원 참여)",
+        "stage": "AST-201 1상(모집 중)",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        "source_ids": [
+          "S15"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-01-18",
+        "licensor": "AbelZeta Pharma",
+        "licensee": "AstraZeneca",
+        "asset": "C-CAR031(GPC3 무장형 CAR-T) 중국 개발과 상업화 권리의 AbelZeta 지분 50퍼센트",
+        "upfront": "미공개(총액에 선급 포함, 내역 없음)",
+        "milestones": "개발, 허가, 매출 마일스톤을 포함해 총액 최대 USD 630 million",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ],
+        "deal_type": "other",
+        "value_total": "최대 USD 630 million(선급과 마일스톤 합산, 내역 미공개)",
+        "date_precision": "day",
+        "note": "AbelZeta 보도자료 원문(PR Newswire, 2026-01-18)을 열람했다. 후보 보고서의 총 6.3억 달러는 원문 서술과 일치했다. 이미 공동 소유하던 권리의 잔여 지분 인수이며 그 금액이 GPC3 타깃 전체 가치는 아니다. 종결 조건과 시점은 원문에 없다. 이전 계약 조건은 별도 항목에 적었다."
+      },
+      {
+        "date": "2023-12-07",
+        "licensor": "AbelZeta Pharma",
+        "licensee": "AstraZeneca",
+        "asset": "C-CAR031 중국 공동 개발과 AZD5851 중국 외 권리",
+        "upfront": "미공개",
+        "milestones": "마일스톤과 로열티를 받을 자격이 있다고 서술하나 금액 미공개",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S33"
+        ],
+        "deal_type": "collaboration",
+        "date_precision": "day",
+        "note": "AbelZeta 보도자료 원문을 열람했다. 금액이 공개되지 않아 추정하지 않았다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "특허 검색 도구(Amass PatentCore)의 사용 한도가 소진되어 조회하지 못했다. 다른 도구로 대체 조회하지 않았다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "CAR-T 이외 모달리티(T세포 관여 항체, ADC, 방사성의약품)의 첫 임상에서 ORR이 낮거나 정상 조직 독성이 나오면 GPC3 표적 전달 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S7",
+          "S6"
+        ]
+      },
+      {
+        "text": "C-CAR031 반응 지속이 짧고(중앙 4.4개월) 3상으로 진전하지 못하면 가장 앞선 모달리티도 한계에 닿는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "AZD9793 RHEA-1 초기 자료 또는 주 평가 완료(일정 추정)",
+        "expected_date": "2027-06-30",
+        "source_ids": [
+          "S1"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "C-CAR031 ESMO 2026 초록 원문의 반응 평가 기준과 용량별 ORR이 2차 보도와 일치하는가.",
+      "AZD5851 개발 종료 여부가 사실인지, C-CAR031과 AZD7003의 관계는 무엇인가.",
+      "T세포 관여 항체 AZD9793과 ERY974 1상의 안전성(CRS)과 반응률은 무엇인가.",
+      "GPC3 양성 기준(면역조직화학 컷오프)이 시험마다 달라 반응률이 같은 모집단인지.",
+      "CAR-T 간질성 폐질환 2건이 on-target인지 약물 일반 독성인지.",
+      "방사성의약품과 ADC의 정상 조직(간, 폐) 노출과 독성은 어떠한가.",
+      "간세포암 외 적응증(소아 고형암, 편평 폐암)에서 발현율과 초기 성적은 어떠한가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "GPC3는 임상적으로 검증된 타깃인가.",
+        "answer_logic": {
+          "text": "아니다. 항체 단독은 무작위 2상에서 실패했고 CAR-T는 단일군 1상 반응률만 있다. 승인 약물과 3상이 없다. 시험 간 수치는 직접 비교가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S36"
+          ]
+        },
+        "source_ids": [
+          "S19",
+          "S36"
+        ]
+      },
+      {
+        "question": "AstraZeneca의 AbelZeta 인수 금액 6.3억 달러는 GPC3 가치인가.",
+        "answer_logic": {
+          "text": "아니다. C-CAR031 중국 권리 잔여 50퍼센트 지분의 선급과 마일스톤 합산 최대액이며 내역이 공개되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "question": "GPC3의 인간 유전학은 간세포암 치료를 지지하는가.",
+        "answer_logic": {
+          "text": "지지하지 않는다. GPC3 생식세포 기능 상실은 Simpson-Golabi-Behmel 증후군의 원인이지만 간세포암 치료 방향과 맞지 않는다. Open Targets 간세포암 연관 점수 0.37에는 유전 근거 항목이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S30"
+          ]
+        },
+        "source_ids": [
+          "S24",
+          "S30"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "ClinicalTrials.gov GPC3 시험 목록",
+        "type": "임상 등록",
+        "source_ids": [
+          "S1",
+          "S7",
+          "S6",
+          "S5"
+        ],
+        "vendor_or_source": "NIH",
+        "note": "모달리티별 시험은 competition 절 참조."
+      },
+      {
+        "name": "Open Targets Platform 26.12 GPC3",
+        "type": "표적 통합 데이터베이스",
+        "source_ids": [
+          "S30"
+        ],
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환 746건. 약물 근거는 codrituzumab과 ERY-974만 반영."
+      },
+      {
+        "name": "Reactome R-HSA-2022928",
+        "type": "경로 데이터베이스",
+        "source_ids": [
+          "S31"
+        ],
+        "vendor_or_source": "Reactome",
+        "note": "HS-GAG 대사 경로 소속."
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "27085251",
+        "title": "Randomized phase II placebo controlled study of codrituzumab in previously treated patients with advanced hepatocellular carcinoma",
+        "why": "GPC3 항체 단독 무작위 2상 실패",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "32371538",
+        "title": "Chimeric Antigen Receptor-Glypican-3 T-Cell Therapy for Advanced Hepatocellular Carcinoma: Results of Phase I Trials",
+        "why": "GPC3 CAR-T 초기 임상과 5등급 CRS",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "35853994",
+        "title": "Determination of starting dose of the T cell-redirecting bispecific antibody ERY974 targeting glypican-3 in first-in-human clinical trial",
+        "why": "T세포 관여 항체 용량 설정",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "pmid": "41469158",
+        "title": "BANTAM-01: A Multicenter, Open-Label, First-in-Human Phase 1 Dose Escalation and Expansion Study of 225Ac-GPC3 (BAY 3547926) in Patients with Advanced Hepatocellular Carcinoma",
+        "why": "방사성의약품 임상 설계",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "42302184",
+        "title": "Development of Glypican 3-Targeting Antibody-Drug Conjugates for Hepatocellular Carcinoma Therapy",
+        "why": "GPC3 ADC 개발 문헌(제목 수준 확인)",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "38766979",
+        "title": "Simpson-Golabi-Behmel syndrome",
+        "why": "생식세포 인과 근거",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "pmid": "29901640",
+        "title": "Overexpression of glypican-3 is a predictor of poor prognosis in hepatocellular carcinoma: An updated meta-analysis",
+        "why": "발현과 예후",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "34325726",
+        "title": "IL-7 and CCL19-secreting CAR-T cell therapy for tumors with positive glypican-3 or mesothelin",
+        "why": "GPC3 CAR-T 무장 전략(제목 수준 확인)",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "nct",
+      "value": "NCT06795022",
+      "title": "RHEA-1: AZD9793(GPC3 표적 T세포 관여 삼중특이 항체) 1/2상, 모집 중, 304명(추정), 주 평가 완료 예정 2027-06-30",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06795022"
+    },
+    {
+      "id": "S2",
+      "type": "nct",
+      "value": "NCT06590246",
+      "title": "C-CAR031(무장형 GPC3 CAR-T) 간세포암 1/2상, 진행 중 모집 종료, 121명(추정), 주 평가 완료 예정 2030-04-30",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06590246"
+    },
+    {
+      "id": "S3",
+      "type": "nct",
+      "value": "NCT05155189",
+      "title": "C-CAR031 간세포암 1상(저장대학교 연구자 주도), 모집 중, 72명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05155189"
+    },
+    {
+      "id": "S4",
+      "type": "nct",
+      "value": "NCT06084884",
+      "title": "AZD5851 또는 AZD7003 GPC3 양성 간세포암 1/2상(AstraZeneca), 모집 중, 100명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06084884"
+    },
+    {
+      "id": "S5",
+      "type": "nct",
+      "value": "NCT06726161",
+      "title": "RYZ811(진단)과 RYZ801(치료) GPC3 양성 간세포암 이론 이중 방사성의약품 1/2상 무작위 대조, RayzeBio, 모집 중, 590명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06726161"
+    },
+    {
+      "id": "S6",
+      "type": "nct",
+      "value": "NCT06764316",
+      "title": "BAY 3547926(225Ac-GPC3) 간세포암 1상, Bayer, 모집 중, 148명(추정), 주 평가 완료 예정 2029-07-31",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06764316"
+    },
+    {
+      "id": "S7",
+      "type": "nct",
+      "value": "NCT07164313",
+      "title": "ZW251(GPC3 표적 ADC) 1상 첫 사람 대상 시험, Zymeworks, 모집 중, 140명(추정), 시작 2025-10-21",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07164313"
+    },
+    {
+      "id": "S8",
+      "type": "nct",
+      "value": "NCT07861425",
+      "title": "ACE723(이중 페이로드 GPC3 ADC) 면역관문억제제 치료 실패 간세포암 1상, Acepodia, 시작 2026-11, 70명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07861425"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT06560827",
+      "title": "CT011(GPC3 CAR-T) 수술 후 재발 위험 간세포암 1b상, CARsgen, 30명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06560827"
+    },
+    {
+      "id": "S10",
+      "type": "nct",
+      "value": "NCT05120271",
+      "title": "BOXR1030(GPC3 CAR-T) 1/2상, Sotio, 활성 비모집, 7명",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05120271"
+    },
+    {
+      "id": "S11",
+      "type": "nct",
+      "value": "NCT02748837",
+      "title": "ERY974(항GPC3/CD3 이중특이 항체) 고형암 1상, Chugai, 완료, 29명",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT02748837"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT05022927",
+      "title": "ERY974 간세포암 1상(아테졸리주맙, 베바시주맙 병용 포함), Chugai, 완료(상태 확인 2026-12), 28명",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05022927"
+    },
+    {
+      "id": "S13",
+      "type": "nct",
+      "value": "NCT01507168",
+      "title": "GC33(codrituzumab) 진행성 간세포암 무작위 2상 위약 대조, Roche, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT01507168"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT04928677",
+      "title": "codrituzumab 소아 GPC3 발현 두개외 고형암 1상, MSKCC, 모집 중, 50명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04928677"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT06687941",
+      "title": "AST-201(Aptamer Sciences) GPC3 양성 진행성 고형암 1상, 한국 병원 참여, 모집 중, 70명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06687941"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT03434379",
+      "title": "IMbrave150: 아테졸리주맙과 베바시주맙 대 소라페닙 3상, Roche, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03434379"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT03298451",
+      "title": "HIMALAYA: durvalumab과 tremelimumab 1차 간세포암 3상, AstraZeneca, 활성 비모집",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03298451"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT07444281",
+      "title": "C-CAR031 GPC3 양성 편평 폐암 1상(연구자 주도, 상하이), 모집 중, 24명(추정)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07444281"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "27085251",
+      "title": "Randomized phase II placebo controlled study of codrituzumab in previously treated patients with advanced hepatocellular carcinoma (J Hepatol 2016)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27085251/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "32371538",
+      "title": "Chimeric Antigen Receptor-Glypican-3 T-Cell Therapy for Advanced Hepatocellular Carcinoma: Results of Phase I Trials (Clin Cancer Res 2020)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32371538/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "35853994",
+      "title": "Determination of starting dose of the T cell-redirecting bispecific antibody ERY974 targeting glypican-3 in first-in-human clinical trial (Sci Rep 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35853994/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "41469158",
+      "title": "BANTAM-01: A Multicenter, Open-Label, First-in-Human Phase 1 Dose Escalation and Expansion Study of 225Ac-GPC3 (BAY 3547926) in Patients with Advanced Hepatocellular Carcinoma (J Nucl Med 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41469158/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "42302184",
+      "title": "Development of Glypican 3-Targeting Antibody-Drug Conjugates for Hepatocellular Carcinoma Therapy (Cancer Res Commun 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42302184/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "38766979",
+      "title": "Simpson-Golabi-Behmel syndrome (Am J Med Genet C Semin Med Genet 2024)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38766979/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "30683921",
+      "title": "CUGC for Simpson-Golabi-Behmel syndrome (SGBS) (Eur J Hum Genet 2019)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30683921/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "29901640",
+      "title": "Overexpression of glypican-3 is a predictor of poor prognosis in hepatocellular carcinoma: An updated meta-analysis (Medicine 2018)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29901640/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "32402160",
+      "title": "Atezolizumab plus Bevacizumab in Unresectable Hepatocellular Carcinoma (N Engl J Med 2020)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32402160/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "38319892",
+      "title": "Tremelimumab plus Durvalumab in Unresectable Hepatocellular Carcinoma (NEJM Evidence 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38319892/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "34325726",
+      "title": "IL-7 and CCL19-secreting CAR-T cell therapy for tumors with positive glypican-3 or mesothelin (J Hematol Oncol 2021)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34325726/"
+    },
+    {
+      "id": "S30",
+      "type": "open_targets",
+      "value": "ENSG00000147257",
+      "title": "Open Targets Platform 26.12 GPC3(ENSG00000147257) 연관 질환, tractability, 약물 근거, UniProt 기능 서술, 조회 2026-12-25",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000147257"
+    },
+    {
+      "id": "S31",
+      "type": "reactome",
+      "value": "R-HSA-2022928",
+      "title": "Reactome UniProt P51654 경로 매핑: HS-GAG biosynthesis(R-HSA-2022928), HS-GAG degradation(R-HSA-2024096), Regulation of IGF transport and uptake by IGFBPs(R-HSA-381426)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-2022928"
+    },
+    {
+      "id": "S32",
+      "type": "company_release",
+      "value": "PRN-302664054",
+      "title": "AbelZeta 보도자료 2026-01-18, AstraZeneca가 C-CAR031 중국 개발과 상업화 권리의 AbelZeta 지분 50퍼센트 인수, 최대 6.3억 달러(선급 포함, 내역 미공개)",
+      "accessed": "2026-12-25",
+      "url": "https://www.prnewswire.com/news-releases/abelzeta-announces-remaining-china-rights-to-gpc3-armored-car-t-therapy-to-be-acquired-by-astrazeneca-302664054.html"
+    },
+    {
+      "id": "S33",
+      "type": "company_release",
+      "value": "PRN-302008822",
+      "title": "AbelZeta 보도자료 2023-12-07, AstraZeneca와 C-CAR031 중국 공동 개발과 AZD5851 중국 외 권리 계약, 금액 미공개",
+      "accessed": "2026-12-25",
+      "url": "https://www.prnewswire.com/news-releases/abelzeta-pharma-announces-agreement-with-astrazeneca-to-co-develop-a-novel-glypican-3-gpc3-armored-car-t-therapy-in-china-302008822.html"
+    },
+    {
+      "id": "S34",
+      "type": "other",
+      "value": "ASCO-GI-2026-ZW251",
+      "title": "Zymeworks ASCO GI 2026 ZW251 시험 진행 중 포스터(임상 결과 없음, 설계와 전임상 요약)",
+      "accessed": "2026-12-25",
+      "url": "https://www.zymeworks.com/wp-content/uploads/2026/01/Chandana_Zymeworks_ASCO_GI_2026_ZW251_Poster.pdf"
+    },
+    {
+      "id": "S35",
+      "type": "other",
+      "value": "ASCO-TPS4215",
+      "title": "RHEA-1 AZD9793 시험 진행 중 초록(ASCO TPS4215) 사본, GPC3 오세포성 단백질, HCC 70에서 80퍼센트 발현 서술",
+      "accessed": "2026-12-25",
+      "url": "https://inventcures.github.io/tps_abstracts/TPS4215.pdf"
+    },
+    {
+      "id": "S36",
+      "type": "press",
+      "value": "OncoDaily-C-CAR031",
+      "title": "OncoDaily 보도, C-CAR031 ESMO 2026 초록 1680RO(NCT06590246) 갱신 결과. 학회 초록 원문은 열람하지 못함",
+      "accessed": "2026-12-25",
+      "url": "https://oncodaily.com/gastrointestinal-oncology/c-car031"
+    },
+    {
+      "id": "S37",
+      "type": "press",
+      "value": "OncLive-2026-12-03",
+      "title": "OncLive 2026-12-03 GPC3 CAR-T 종설 기사, C-CAR031 중국 1상(NCT05155189)과 갱신 자료 요약. 원문 초록은 열람하지 못함",
+      "accessed": "2026-12-25",
+      "url": "https://www.onclive.com/view/gpc3-targeting-signals-a-new-era-for-car-t-cell-therapy-in-hcc-and-other-solid-tumors"
+    },
+    {
+      "id": "S38",
+      "type": "press",
+      "value": "Fierce-2026-01-19",
+      "title": "Fierce Biotech 2026-01-19 보도, AstraZeneca의 AbelZeta C-CAR031 중국 잔여 권리 인수와 AZD5851 개발 종료 서술",
+      "accessed": "2026-12-25",
+      "url": "https://fiercebiotech.com/biotech/astrazeneca-pens-630m-pact-secure-remaining-rights-armored-car-t"
+    }
+  ]
+}

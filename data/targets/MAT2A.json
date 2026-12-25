@@ -1,0 +1,1924 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "MAT2A",
+    "hgnc_id": "HGNC:6904",
+    "approved_name": "methionine adenosyltransferase 2A",
+    "aliases": [
+      "AMS2",
+      "MATA2",
+      "MAT II 알파 소단위"
+    ],
+    "isoform_focus": "해당 없음. 이 문서는 MAT2A 효소 하나를 다루되 효과가 MTAP 결손 맥락의 PRMT5 의존성으로 매개되므로 PRMT5.json(MTAP 결손 합성치사, MTA-cooperative PRMT5 억제제)과 같은 합성치사 축의 상류 표적으로 읽어야 한다. 작용 범위는 MAT2A 소분자 억제이고 변이 구분은 MAT2A의 변이가 아니라 환자의 MTAP 상태(V1 결손, V2 비결손)다",
+    "isoforms": [
+      {
+        "name": "MAT2A (UniProt P31153, 395 아미노산)",
+        "expression": "UniProt 조직 특이성은 신장에서 검출로 기재한다. 조직 분포 전반은 이번에 확인하지 못했다",
+        "basis": {
+          "text": "UniProt는 MAT2A를 methionine과 ATP로 S-adenosylmethionine(SAM)을 만드는 효소로 기재한다. 아형별 구분은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000168906",
+    "uniprot": [
+      "P31153"
+    ],
+    "locus": "2번 염색체 85,539,163-85,545,281 (GRCh38, 정방향, Open Targets 26.12)",
+    "protein_family": "S-adenosylmethionine 합성효소(methionine adenosyltransferase, MAT) 계열. MAT2A는 MAT II의 촉매 소단위이며 Open Targets 분류는 효소, 전이효소다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": "해당 없음. MAT2A 억제제 승인 약물이 없다",
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService, UniProt P31153 사람 경로 매핑 1건(R-HSA-156581 Methylation), 조회일 2026-12-25",
+      "signor": "getData(P31153, 사람) 조회일 2026-12-25. 결과 없음(No result found)",
+      "wikipathways": "웹서비스 호출이 응답하지 않아 이번에 조회하지 못함"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000168906",
+      "title": "Open Targets Platform 26.12, MAT2A 타깃 페이지(연관 질환, 유전 제약, 마우스 표현형, 필수성, 조작성)",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000168906"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "UniProt P31153",
+      "title": "UniProtKB METK2_HUMAN(S-adenosylmethionine synthase isoform type-2, 395 아미노산). 기능, 조직 특이성(신장에서 검출), HGNC:6904 교차참조",
+      "accessed": "2026-12-25",
+      "url": "https://rest.uniprot.org/uniprotkb/P31153.json"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "UniProt P31153",
+      "title": "Reactome ContentService, UniProt P31153 사람 경로 매핑 1건(R-HSA-156581 Methylation)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P31153/pathways?species=9606"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "27068473",
+      "title": "MTAP Deletions in Cancer Create Vulnerability to Targeting of the MAT2A/PRMT5/RIOK1 Axis. (Cell Rep 2016)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27068473/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "26912360",
+      "title": "MTAP deletion confers enhanced dependency on the PRMT5 arginine methyltransferase in cancer cells. (Science 2016)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26912360/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "26912361",
+      "title": "Disordered methionine metabolism in MTAP/CDKN2A-deleted cancers leads to dependence on PRMT5. (Science 2016)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26912361/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "33450196",
+      "title": "MAT2A Inhibition Blocks the Growth of MTAP-Deleted Cancer Cells by Reducing PRMT5-Dependent mRNA Splicing and Inducing DNA Damage. (Cancer Cell 2021)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33450196/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "33829783",
+      "title": "Discovery of AG-270, a First-in-Class Oral MAT2A Inhibitor for the Treatment of Tumors with Homozygous MTAP Deletion. (J Med Chem 2021)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33829783/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "39762248",
+      "title": "MAT2A inhibitor AG-270/S095033 in patients with advanced malignancies: a phase I trial. (Nat Commun 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39762248/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "25557781",
+      "title": "MAT2A mutations predispose individuals to thoracic aortic aneurysms. (Am J Hum Genet 2015)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25557781/"
+    },
+    {
+      "id": "S11",
+      "type": "nct",
+      "value": "NCT03435250",
+      "title": "AG-270(S095033) 1상, MTAP 소실 진행성 고형암 또는 림프종(TERMINATED, n=123, 후원 Institut de Recherches Internationales Servier)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03435250"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT06188702",
+      "title": "S095035(MAT2A 억제제) 단독과 TNG462 병용 1/2상, MTAP 동형접합 결실 고형암(ACTIVE_NOT_RECRUITING, n=61, 1차 평가 완료 예정 2027-05-01)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06188702"
+    },
+    {
+      "id": "S13",
+      "type": "nct",
+      "value": "NCT04794699",
+      "title": "IDE397(MAT2A 억제제) 1상, MTAP 결실 고형암, 단독과 sacituzumab govitecan 병용(ACTIVE_NOT_RECRUITING, n=169, 1차 평가 완료 예정 2027-01-07)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04794699"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT05975073",
+      "title": "anvumetostat(AMG 193) + IDE397 1/2상, MTAP 결손 고형암(COMPLETED, n=53, Amgen)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05975073"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT07277413",
+      "title": "IDE892(PRMT5 억제제) 단독과 IDE397 또는 RO7673396 병용 1상, MTAP 결손 고형암(RECRUITING, n=570, 시작 2026-03-04)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07277413"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT06414460",
+      "title": "ISM3412 1/2상, 동형접합 MTAP 결실 고형암(RECRUITING, n=146, 시작 2025-04-25, 후원 InSilico Medicine Hong Kong)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06414460"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT05312372",
+      "title": "S095033(AG-270) + paclitaxel 1/2상, 2차 또는 3차 치료(WITHDRAWN, n=0)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05312372"
+    },
+    {
+      "id": "S18",
+      "type": "company_release",
+      "value": "Genhouse 2026-02-13",
+      "title": "Genhouse Bio 보도자료: Genhouse Announces Global Partnership on its MAT2A Inhibitor Synthetic Lethality Therapy GH31 with Gilead. 선급 8,000만 달러, 마일스톤 최대 14.5억 달러, 로열티 up to low double digits, 미국과 중국 IND 승인",
+      "accessed": "2026-12-25",
+      "url": "https://www.genhousebio.com/en/html/news/144.html"
+    },
+    {
+      "id": "S19",
+      "type": "press",
+      "value": "Cooley 2026-02-13",
+      "title": "Cooley 게재 사본: Genhouse Bio Announces Exclusive Worldwide License Agreement with Gilead Sciences(선급 8,000만 달러, 마일스톤 최대 14.5억 달러, 로열티 tiered double-digit percentages)",
+      "accessed": "2026-12-25",
+      "url": "https://www.cooley.com/news/coverage/2026/2026-02-13-genhouse-bio-announces-exclusive-worldwide-license-agreement-with-gilead-sciences"
+    },
+    {
+      "id": "S20",
+      "type": "press",
+      "value": "Fierce Biotech 2026-02-16",
+      "title": "Fierce Biotech: Gilead의 합성치사 후보 도입, Genhouse GH31 약 15억 달러 거래(미국과 중국 IND 승인, 임상 개시 전으로 서술)",
+      "accessed": "2026-12-25",
+      "url": "https://www.fiercebiotech.com/biotech/gileads-latest-synthetic-lethal-therapy-comes-15b-deal-chinas-genhouse"
+    },
+    {
+      "id": "S21",
+      "type": "company_release",
+      "value": "IDEAYA 2025-09-08",
+      "title": "IDEAYA 보도자료: IDE397(MAT2A 억제제)과 Trodelvy 병용 1/2상, MTAP 결실 요로상피암 자료(데이터 컷오프 2025-08-29)",
+      "accessed": "2026-12-25",
+      "url": "https://media.ideayabio.com/2025-09-08-IDEAYA-Biosciences-Announces-Positive-Data-From-Phase-1-2-Combination-Trial-of-IDE397,-a-potential-first-in-class-MAT2A-inhibitor,-and-Trodelvy-R-in-MTAP-Deletion-Urothelial-Cancer"
+    },
+    {
+      "id": "S22",
+      "type": "company_release",
+      "value": "IDEAYA 2026-02-17",
+      "title": "IDEAYA 2025년 4분기 실적과 사업 업데이트: IDE397 + Trodelvy 갱신 자료를 2026년 의학회에서 제공할 계획, IDE892 1상 시작과 IDE397 병용 시험 계획",
+      "accessed": "2026-12-25",
+      "url": "https://media.ideayabio.com/2026-02-17-IDEAYA-Biosciences-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-and-Provides-a-Business-Update"
+    },
+    {
+      "id": "S23",
+      "type": "press",
+      "value": "News-Medical 2025-06-27",
+      "title": "News-Medical: Insilico Medicine, AI 설계 ISM3412(MAT2A 억제제) 임상 시작, 첫 환자 투여(2025-06-27 발표), 1상 용량 증량과 용량 선택 최적화",
+      "accessed": "2026-12-25",
+      "url": "https://www.news-medical.net/news/20250627/Insilico-Medicine-begins-clinical-trial-for-AI-designed-cancer-drug-ISM3412.aspx"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "MAT2A는 MTAP 결손 종양에서 SAM을 낮춰 PRMT5를 억제하는 합성치사의 상류 표적이며, 임상은 AG-270 종료 후 단일군 1상과 병용 1/2상에 머물고 단독 활성이 낮아 PRMT5 억제제와 항체약물접합체의 병용 상대로 읽힌다. Gilead의 GH31 도입(선급 8,000만 달러)은 아직 임상 자료가 없는 거래다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S7",
+        "S9",
+        "S21",
+        "S18"
+      ],
+      "note": "제안, 사용자 확정 필요."
+    },
+    "key_risks": [
+      {
+        "text": "무작위 대조 자료와 승인이 없고 단독 활성이 낮다(AG-270에서 부분 반응 2건/40명). 병용 효과에서 MAT2A의 기여가 분리되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S21"
+        ]
+      },
+      {
+        "text": "MAT2A는 범필수 유전자이고 마우스 결손에 이유기 이전 치사가 있어 치료창이 MTAP 결손 선택성에 의존한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "가장 앞선 후발 약물이 AG-270 종료 후에도 1상 또는 1/2상이다. 후발 도입 거래(GH31)는 임상 개시 전이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S12",
+          "S16",
+          "S18"
+        ]
+      },
+      {
+        "text": "합성치사 축의 같은 환자군에서 MTA-cooperative PRMT5 억제제가 먼저 진행하고 있어 시장이 PRMT5 쪽에 먼저 형성될 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ],
+        "note": "PRMT5.json 참조."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "IDEAYA IDE397 + Trodelvy 갱신 자료 공개",
+        "expected_date": "2026년 중(2026-02-17 회사 계획, 실제 공개 여부는 이번에 확인하지 못함)",
+        "basis": "IDEAYA 2025년 4분기 보고가 2026년 의학회에서 갱신 자료를 제공할 계획이라고 적었다.",
+        "source_ids": [
+          "S22"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "S095035 1/2상(NCT06188702) 1차 평가 완료",
+        "expected_date": "2027-05-01(CT.gov 예정)",
+        "basis": "CT.gov 예정일.",
+        "source_ids": [
+          "S12"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "IDE397 1상(NCT04794699) 1차 평가 완료",
+        "expected_date": "2027-01-07(CT.gov 예정)",
+        "basis": "CT.gov 예정일.",
+        "source_ids": [
+          "S13"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "MAT2A 억제제의 임상 자료는 단일군이다. AG-270 1상(40명)에서 부분 반응 2건과 16주 이상 안정병변 5건이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11"
+            ]
+          },
+          {
+            "text": "IDE397 + sacituzumab govitecan 1/2상에서 요로상피암 확정 객관 반응이 용량군 1에서 3/9, 용량군 2에서 3/7이었다(회사 발표, 미확정 부분반응 1건 추가).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S13"
+            ],
+            "note": "단일군이며 대조가 없고 환자 수가 작다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "무작위 대조 자료와 승인 약물이 없다. 병용에서 MAT2A 억제의 기여를 분리하지 못했다(sacituzumab govitecan 단독 대조가 없다).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S13"
+            ],
+            "note": "MTAP 결손 요로상피암에서 sacituzumab govitecan 단독의 반응률은 이번에 확인하지 못했다."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "범위별로 갈리지 않아 by_scope를 쓰지 않았다. 인간 유전학 보정은 쓰지 않았다."
+      },
+      "competition": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "승인 약물이 없고 3상도 없다. 최고 단계는 1/2상이다(S095035, ISM3412 1/2상, IDE397 1상, GH31은 IND 승인 단계).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S16",
+              "S13",
+              "S18"
+            ]
+          },
+          {
+            "text": "AG-270(S095033)은 1상이 종료(TERMINATED)되었고 병용 1/2상(paclitaxel)은 철회되었다(n=0).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S17"
+            ]
+          },
+          {
+            "text": "같은 환자군에서 MTA-cooperative PRMT5 억제제가 2/3상까지 진행해 선행한다. 단계 서술의 근거는 PRMT5.json을 따른다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S15"
+            ],
+            "note": "이 파일에서는 PRMT5 억제제의 단계를 직접 확인하지 않았다. IDE892 1상 등록(NCT07277413)만 확인했다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "MAT2A 후발이 빠르게 늘고 있다. Gilead가 GH31을 도입했고(선급 8,000만 달러) IDEAYA와 Servier가 병용 임상을, Insilico가 단독 1/2상을 진행한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S15",
+              "S12",
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "기준 일(2026-12-25)의 CT.gov 검색 기준이다. 기준표의 하는 프로그램 2개 이하인데 활동 프로그램이 4개 이상이고 중은 2상 3개 이상이어서 어느 쪽도 정확히 맞지 않는다. 판단이 갈려 낮은 쪽(하)으로 두었다. 1/2상은 2상으로 셌을 때도 2상 프로그램이 2개(S095035, ISM3412)다."
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "Open Targets는 MAT2A를 범필수 유전자로 분류하고(isEssential true) 마우스 표현형에 이유기 이전 치사(완전 침투)가 있다. DepMap 반환 스크린의 다수에서 유전자 효과가 -1 안팎 이하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "DepMap 스크린을 직접 집계하지는 않았다. 일부 스크린은 0 이상이다."
+          },
+          {
+            "text": "AG-270 1상(40명)의 흔한 치료 관련 독성은 가역적 간 기능 검사 상승, 혈소판감소, 빈혈, 피로였으며 안전성은 관리 가능하다고 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          },
+          {
+            "text": "IDE397 + sacituzumab govitecan에서 3등급 이상 치료 관련 이상반응은 빈혈, 호중구감소, 무력증, 설사였다. 병용 독성의 귀속은 분리되지 않았다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "MTAP 결손 맥락의 선택성이 있어 종양 대 정상 선택성이 일부 있다. AG-270은 관리 가능하다고 보고되었고 IDE397 + sacituzumab govitecan 확장 용량에서 치료 관련 중대 이상반응이 없었다는 회사 서술이 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S9",
+              "S21"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위(V2, 하)의 등급이다. 종양 치료 범위(V1)는 관리 가능하다는 1상 보고에 따라 중으로 제안한다. 같은 합성치사 축의 PRMT5 파일(PRMT5.json)도 범필수 때문에 같은 방식으로 안전성을 낮게 두었다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "V1 MTAP 결손 종양 치료",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "AG-270 1상에서 독성이 가역적이고 관리 가능하다고 보고되었다. 중단율은 이번에 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "중단율 10퍼센트 미만 조건을 확인하지 못했다."
+          },
+          {
+            "scope_type": "variant",
+            "scope": "V2 MTAP 비결손 정상 조직",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "범필수 유전자이며 마우스 결손에 이유기 이전 치사가 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "V1 MTAP 결손 종양 치료"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "V2 MTAP 비결손 정상 조직"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "MAT2A 단독 반응은 낮다(AG-270 40명 중 부분 반응 2건). MTA-cooperative PRMT5 억제제가 같은 환자군에서 더 높은 단일군 반응률을 보고했다(PRMT5.json).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+          },
+          {
+            "text": "병용은 MAT2A의 남는 역할이다. IDE397 + sacituzumab govitecan, IDE397 + IDE892, S095035 + TNG462가 진행 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S13",
+              "S15",
+              "S12"
+            ]
+          },
+          {
+            "text": "Gilead가 선급 8,000만 달러로 GH31을 도입했으나 임상 자료는 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "IDE397 + sacituzumab govitecan의 요로상피암 확정 객관 반응 3/7(용량군 2)은 작은 단일군이다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위(MAT2A 단독, 하)의 등급이다. 병용 범위는 중으로 제안한다. 단독과 병용을 같은 모집단의 다른 모달리티로 본 판단이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "MAT2A 억제제 단독",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "단독 활성이 낮고 PRMT5 억제제가 선행한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9"
+                ],
+                "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "MAT2A 억제제 병용(sacituzumab govitecan, MTA-cooperative PRMT5 억제제)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 병용 파트너 쪽(PRMT5 억제제, 항체약물접합체)이 이미 임상에 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S21",
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "MAT2A 억제제 병용(sacituzumab govitecan, MTA-cooperative PRMT5 억제제)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "MAT2A 억제제 단독"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "MAT2A는 methionine과 ATP로 S-adenosylmethionine(SAM)을 만드는 효소의 이소형 2이며 UniProt 기준 395 아미노산이다. MAT II의 촉매 소단위다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S10"
+        ]
+      },
+      {
+        "text": "Open Targets 조작성: 소분자는 고품질 리간드, 고품질 포켓, 리간드 결합 구조가 있다. 항체 조작성은 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "SAM은 단백질과 핵산 메틸화의 공여체이며 Reactome는 MAT2A를 Methylation 경로(R-HSA-156581)에 매핑한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "text": "Open Targets 마우스 표현형은 7건이며 이유기 이전 치사(완전 침투), 과립구 수 감소, 평균 적혈구 용적 감소 등이 있다. Open Targets는 범필수 유전자로 분류한다(isEssential true).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "MAT2A 결손의 상세 마우스 모델 문헌은 이번에 확인하지 못했다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "MTAP 결손 세포는 MTA가 쌓여 PRMT5를 부분 억제하고 PRMT5 활성이 SAM에 더 의존한다. MAT2A 억제는 SAM을 낮춰 PRMT5 활성을 줄이고 mRNA 스플라이싱 교란, DNA 손상, 유사분열 결함을 일으켜 MTAP 결손 세포의 증식을 막는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S4",
+          "S6",
+          "S5"
+        ]
+      },
+      {
+        "text": "생식세포 MAT2A 희귀 변이가 가족성 흉부 대동맥류와 박리와 연관되며 효소 기능을 해친다고 구조 분석에서 시사되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "가족성 흉부 대동맥류와 박리(생식세포 MAT2A 희귀 변이)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "대가계에서 MAT2A p.Glu344Ala가 분리되었고 다른 가계에서 p.Arg356His가 확인되었으며 두 아미노산이 보존되어 있고 효소 기능을 해친다고 서술되었다. Open Targets 연관 점수 0.42(유전 연관 0.68).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S1"
+          ],
+          "note": "치료 적응증과 무관한 생식세포 질환이다. 연관 점수는 근거량 요약이며 임상 성공확률이 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "MTAP 결손 요로상피암(IDE397 + sacituzumab govitecan)",
+        "stage": "임상",
+        "basis": {
+          "text": "1/2상에서 용량군 2의 객관 반응 4/7(확정 3건)이었다(회사 발표, 컷오프 2025-08-29).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 비소세포폐암",
+        "stage": "임상",
+        "basis": {
+          "text": "IDE397 단독 확장 코호트와 S095035 단일제 확장(NSCLC 코호트)이 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S12"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 담도암과 췌장암",
+        "stage": "임상",
+        "basis": {
+          "text": "S095035 1/2상에 담도암(BTC)과 췌장 선암(PDAC) 단일제 확장 코호트가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "MTAP 결손 고형암(기타, 병용 포함)",
+        "stage": "임상",
+        "basis": {
+          "text": "ISM3412 1/2상, IDE892 병용 시험(NCT07277413)이 고형암 전반을 등록한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S15"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "MAT2A 효소 억제로 세포 내 SAM을 낮춘다. AG-270 1상에서 혈장 SAM이 54퍼센트에서 70퍼센트까지 감소했고 종양 생검에서 대칭 이메틸아르기닌(SDMA) 잔기가 감소했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "text": "병용 논리는 세 가지다. 같은 축의 PRMT5 억제제(IDE397 + IDE892, S095035 + TNG462), 항체약물접합체(IDE397 + sacituzumab govitecan), taxane(Kalev의 전임상 근거)이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S12",
+          "S21",
+          "S7"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(P31153 조회)는 결과가 없었다. 직접 결합 상대 자료는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome가 UniProt P31153에 매핑하는 사람 경로는 Methylation(R-HSA-156581) 1건이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 7건에 이유기 이전 치사(완전 침투), 과립구 수 감소, 평균 적혈구 용적 감소, 높은 순환 중성지방, 놀람 반사 증가 등이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets는 MAT2A를 범필수 유전자로 분류한다. DepMap 반환 스크린(10개 조직군)에서 유전자 효과가 대체로 -1 안팎 이하이고 소수 스크린은 0 이상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "직접 집계하지 않았고 세포주별 MTAP 상태가 응답에 없어 MTAP 결손 대 비결손의 선택성은 확인하지 못했다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "소분자 MAT2A 억제는 SAM 감소를 통해 PRMT5 활성과 메틸화 전반을 낮추므로 MTAP 결손 선택성은 PRMT5 의존성에서 오고 MAT2A 자체는 범필수라 치료창은 용량과 선택성에 달려 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S1"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "SAM, PRMT5 활성(SDMA), mRNA 스플라이싱, DNA 손상과 유사분열 결함.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈장 SAM 감소(AG-270 1상 54-70퍼센트)와 종양 SDMA 감소가 PD 지표로 쓰였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "MAT2B 등 조절 소단위, 간 이소형 MAT1A와의 보상 가능성은 이번에 확인하지 못했다. 병용 시 PRMT5 억제와의 중복 독성이 우려된다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. MTAP 결손으로 MTA가 쌓여 PRMT5를 부분 억제한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S4"
+          ]
+        },
+        {
+          "text": "2단계. MAT2A 억제로 SAM이 줄면 PRMT5 활성이 더 낮아진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        },
+        {
+          "text": "3단계. 스플라이싱 교란, DNA 손상, 유사분열 결함으로 MTAP 결손 세포가 억제된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome 1경로 매핑(Methylation)만 확인되었고 SIGNOR는 결과가 없으며 WikiPathways는 조회에 실패했다. 아래 관계는 문헌 근거의 요약이며 자동 수집 그물이 아니다. MTA와 PRMT5의 관계는 PRMT5.json을 본다.",
+        "edges": [
+          {
+            "source": "MAT2A",
+            "target": "Methylation(R-HSA-156581)",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome가 MAT2A를 Methylation 경로에 매핑. 하위 단계 세부는 열람하지 않음"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "MTAP 결손 세포에서 MTA 축적, MAT2A에 의한 SAM 공급, PRMT5 활성을 나란히 보이고 MAT2A 억제제와 MTA-cooperative PRMT5 억제제가 같은 축의 서로 다른 지점임을 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "MAT2A 희귀 변이 2종이 가족성 흉부 대동맥류와 연관되었으나 가계 수가 적다. Open Targets 연관 점수 0.42는 유전 연관 0.68에 근거한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "보고는 가족 단위 사례이고 독립 재현은 이번에 확인하지 못했다. 이 근거는 치료 적응증(MTAP 결손 암)과 무관하다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적었다. Open Targets lof 구속 지표(oeUpper 0.177)는 기능 상실 불내성을 시사하며 독성 위험 지표다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "MAT2A 자체의 적응증 지지 유전 근거는 없다. MTAP/CDKN2A 공결실은 환자 선별 맥락(variants의 V1)으로만 쓰인다.",
+        "source_ids": [
+          "S7",
+          "S1"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "MTAP 결손 세포의 MAT2A 의존성이 유전체 스크린 기반 MAT2A/PRMT5/RIOK1 축 연구(Marjon)와 PRMT5 의존성 스크린 2건(Kryukov, Mavrakis)으로 뒷받침된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "강력한 MAT2A 억제제가 MTAP 결손 세포와 종양에서 SAM을 낮추고 증식을 막으며 PRMT5 활성 감소와 스플라이싱 교란, DNA 손상과 연결되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "text": "AG-270이 MTAP 동형접합 결실 종양 치료용 첫 경구 MAT2A 억제제로 발굴되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "MAT2A는 범필수 유전자로 정상 세포 의존성도 강하다(Open Targets).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "MTAP 결손 대 비결손 선택성은 이번 응답에서 분리되지 않았다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 의존성과 약리학적 억제가 모두 확인되었다. 환자 유래 모델 재현 여부는 이번에 확인하지 못해 상 후보로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "AG-270 1상(40명): 부분 반응 2건, 안정병변 16주 이상 5건. 혈장 SAM 54-70퍼센트 감소로 작용 기전은 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        },
+        {
+          "text": "IDE397 + sacituzumab govitecan: 요로상피암 용량군 2에서 4/7(확정 3건). 단일군.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "대조군 비교 자료가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S13"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "단일군의 객관 반응만 있어 하다."
+    },
+    "animal_model_limits": [
+      {
+        "text": "MTAP 결손 이종이식은 면역결핍 마우스에서 평가되어 면역 병용과 정상 조직 독성을 완전히 반영하지 못한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "소분자 억제제이므로 항체와 같은 교차반응성 문제는 작다. 인간과 마우스 MAT2A의 약물 결합 차이는 이번에 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈장 SAM과 종양 SDMA가 AG-270 1상에서 약력학 지표로 쓰였고 MTAP 상태(NGS 또는 IHC)가 선별 지표다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "전임상에서 MAT2A 억제는 MTAP 결손에 선택적이지만 임상 단독 활성은 낮았다(부분 반응 2건/40명). 전임상 선택성이 임상 효능으로 이어지는 정도가 불확실하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S9"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "MAT2A 억제가 PRMT5 억제제와 병용에서 중복 독성 없이 효능을 더하는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S15",
+          "S12"
+        ]
+      },
+      {
+        "text": "MAT2A 억제의 효능이 병용 파트너(sacituzumab govitecan 등)에서 어느 정도가 MAT2A 몫인가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "소분자 MAT2A 억제제 단독(AG-270/S095033, IDE397, S095035, ISM3412, GH31)",
+        "binding_site": "미확인. AG-270은 경구 가역 억제제로 기술되며 약물별 결합 부위(알로스테릭 또는 활성부위)는 이번에 확인하지 못했다",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "AG-270은 1상에서 혈장 SAM을 54-70퍼센트 낮췄으나 반응은 부분 반응 2건이었다. 소분자 조작성은 Open Targets에서 확인된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S8",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "MAT2A 억제제 병용(MTA-cooperative PRMT5 억제제, sacituzumab govitecan)",
+        "binding_site": "해당 없음(병용 설계)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "IDE397 + IDE892, S095035 + TNG462, IDE397 + sacituzumab govitecan 시험이 등록되어 있고 요로상피암에서 단일군 반응이 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S12",
+            "S21"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 MAT2A가 신장에서 검출된다고만 기재하며 조직 분포 전반은 확인하지 못했다. Open Targets는 범필수 유전자로 분류하고 DepMap 반환 스크린에서 전반적 의존성이 강하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ],
+          "note": "MAT2A 단백질의 조직 발현 분포 출처를 이번에 확보하지 못했다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "AG-270 1상 흔한 독성: 가역적 간 기능 검사 상승, 혈소판감소, 빈혈, 피로. 이 독성의 on-target 귀속은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "빈도 수치는 요약에서 확인하지 못했다."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "같은 합성치사 축의 PRMT5 억제는 혈액 독성이 계열 독성이다. MAT2A 억제와 PRMT5 억제 병용 시 중복 독성이 우려되나 이번에 확인하지 못했다(PRMT5.json 참조).",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역은 산출하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      "toxicity_items": [
+        {
+          "event": "간 기능 검사 상승(가역적)",
+          "rate": "미확인",
+          "drug": "AG-270/S095033",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "1상에서 흔한 치료 관련 독성으로 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "혈소판감소, 빈혈",
+          "rate": "미확인",
+          "drug": "AG-270/S095033",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "1상에서 흔한 치료 관련 독성으로 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "빈혈, 호중구감소, 무력증, 설사(3등급 이상, 병용)",
+          "rate": "용량군별 가장 흔한 3등급 이상 이상반응으로 서술됨, 빈도 미확인",
+          "drug": "IDE397 + sacituzumab govitecan",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "회사 발표이며 병용 독성의 귀속이 분리되지 않았다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "MTAP/CDKN2A 공결실 빈도(전체 암)",
+          "value": "15",
+          "unit": "퍼센트(약)",
+          "arm": "해당 없음",
+          "population": "전체 암, 문헌 서술",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9"
+          ],
+          "note": "암종별 수치는 크게 다르다. 암종별 빈도는 이번에 확인하지 못했다. PRMT5.json은 10-15퍼센트로 적는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "MTAP 결실 빈도, 요로상피암(회사 서술)",
+          "value": "25-30",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "요로상피암",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S21"
+          ],
+          "note": "IDEAYA 보도자료 서술이며 판정 방법과 출처는 이번에 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "AG-270 1상(NCT03435250)",
+          "criterion": "CDKN2A/MTAP 동형접합 결실 또는 MTAP 단백질 소실(IHC)",
+          "assay": "NGS 또는 IHC",
+          "source_ids": [
+            "S9"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "IDE397 1상(NCT04794699)",
+          "criterion": "MTAP 동형접합 소실 또는 MTAP 결실의 증거, 전후 생검 허용 필요",
+          "assay": "미확인",
+          "source_ids": [
+            "S13"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "ISM3412 1/2상(NCT06414460)",
+          "criterion": "확인된 동형접합 MTAP 결실",
+          "assay": "미확인",
+          "source_ids": [
+            "S16"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "S095035 1/2상(NCT06188702)",
+          "criterion": "MTAP 동형접합 결실 고형암",
+          "assay": "미확인",
+          "source_ids": [
+            "S12"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인된 MAT2A 억제제가 없어 동반진단 승인도 없다. 임상시험은 NGS 또는 IHC로 MTAP 상태를 확인하나 판정 기준이 시험마다 다르다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9",
+            "S13",
+            "S16"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "연간 신규 환자 수 x MTAP 결손 빈도 x 치료 차수 비율이 필요하나 암종별 값을 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "2026-12-25 기준. CT.gov 검색어 MAT2A, IDE397, AG-270, ISM3412, SCR-7952, MAT2A inhibitor MTAP로 집계했다. SCR-7952 등 중국 후발 프로그램은 CT.gov에서 확인되지 않았다. 연구자 주도 임상은 제외했다. GH31과 AG-270까지 프로그램은 5개다.",
+      "programs": [
+        {
+          "drug": "IDE397",
+          "company": "IDEAYA Biosciences",
+          "modality": "MAT2A 소분자 억제제",
+          "highest_phase": "1상",
+          "line": "2차 이후(요로상피암 단독과 sacituzumab govitecan 병용, NSCLC)",
+          "indication": "MTAP 결손 고형암",
+          "key_trials": [
+            "NCT04794699",
+            "NCT07277413",
+            "NCT05975073"
+          ],
+          "status": "1상 진행(n=169, 1차 평가 완료 예정 2027-01-07). 요로상피암 병용 1/2상 자료 공개(회사). IDE892 병용 시험 등록",
+          "source_ids": [
+            "S13",
+            "S21",
+            "S22",
+            "S15",
+            "S14"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "S095035",
+          "company": "Servier",
+          "modality": "MAT2A 소분자 억제제",
+          "highest_phase": "2상",
+          "line": "2차 이후",
+          "indication": "MTAP 결손 NSCLC, 담도암, 췌장암, 위식도암(TNG462 병용), 기타",
+          "key_trials": [
+            "NCT06188702"
+          ],
+          "status": "1/2상 진행(n=61, ACTIVE_NOT_RECRUITING), TNG462 병용 포함",
+          "source_ids": [
+            "S12"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "highest_phase에 1/2상이 없어 2상으로 표기했다. 후원 법인명은 CT.gov의 Servier Bio-Innovation LLC다."
+        },
+        {
+          "drug": "ISM3412",
+          "company": "Insilico Medicine",
+          "modality": "MAT2A 소분자 억제제",
+          "highest_phase": "2상",
+          "line": "2차 이후",
+          "indication": "MTAP 동형접합 결실 고형암",
+          "key_trials": [
+            "NCT06414460"
+          ],
+          "status": "1/2상 진행(n=146, 시작 2025-04-25), 첫 환자 투여 2025-06-27 발표",
+          "source_ids": [
+            "S16",
+            "S23"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "highest_phase에 1/2상이 없어 2상으로 표기했다."
+        },
+        {
+          "drug": "GH31",
+          "company": "Genhouse Bio, Gilead(전 세계 권리)",
+          "modality": "MAT2A 소분자 억제제",
+          "highest_phase": "전임상",
+          "line": "미확인",
+          "indication": "MTAP 결손 암(다양한 종양, 회사)",
+          "key_trials": [],
+          "status": "미국과 중국 IND 승인. 임상 개시 여부는 미확인. Gilead가 2026-02 전 세계 권리 도입",
+          "source_ids": [
+            "S18",
+            "S20"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "IND 승인 단계여서 전임상으로 표기했다."
+        },
+        {
+          "drug": "AG-270 (S095033)",
+          "company": "Servier(원 개발 Agios)",
+          "modality": "MAT2A 소분자 억제제",
+          "highest_phase": "1상",
+          "line": "2차 이후",
+          "indication": "MTAP 소실 진행성 고형암",
+          "key_trials": [
+            "NCT03435250",
+            "NCT05312372"
+          ],
+          "status": "1상 종료(TERMINATED, n=123). paclitaxel 병용 1/2상 철회(n=0)",
+          "source_ids": [
+            "S11",
+            "S17",
+            "S9"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "활성 프로그램이 아니다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "AG-270/S095033 단독, 1상",
+        "trial_id": "NCT03435250",
+        "metrics": [
+          {
+            "name": "객관 반응(부분 반응)",
+            "value": "2",
+            "unit": "건(40명 치료)",
+            "arm": "AG-270 단독",
+            "population": "MTAP 소실 진행성 고형암",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT03435250",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "추가로 방사선학적 확정 안정병변 16주 이상 5건. 단일군이며 대조가 없다.",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "혈장 SAM 최대 감소",
+            "value": "54-70",
+            "unit": "퍼센트",
+            "arm": "AG-270 단독",
+            "population": "1상 용량군",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT03435250",
+            "source_ids": [
+              "S9"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "가역적 간 기능 검사 상승, 혈소판감소, 빈혈, 피로가 흔했고 안전성은 관리 가능하다고 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "IDE397 + sacituzumab govitecan, 요로상피암 1/2상",
+        "trial_id": "NCT04794699",
+        "metrics": [
+          {
+            "name": "객관 반응률, 용량군 1(IDE397 15 mg + 10 mg/kg)",
+            "value": "33",
+            "unit": "퍼센트(3/9, 모두 확정 부분반응)",
+            "arm": "IDE397 + sacituzumab govitecan",
+            "population": "MTAP 결실 요로상피암, 컷오프 2025-08-29",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT04794699",
+            "source_ids": [
+              "S21"
+            ],
+            "note": "회사 발표. 단일군이며 병용 파트너 단독 대조가 없다.",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "3",
+            "denominator": "9"
+          },
+          {
+            "name": "객관 반응률, 용량군 2(IDE397 30 mg + 7.5 mg/kg)",
+            "value": "57",
+            "unit": "퍼센트(4/7, 확정 3건과 미확정 1건)",
+            "arm": "IDE397 + sacituzumab govitecan",
+            "population": "MTAP 결실 요로상피암, 컷오프 2025-08-29",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT04794699",
+            "source_ids": [
+              "S21"
+            ],
+            "note": "회사 발표. 확정 반응만 보면 3/7이다(산술). 환자 수가 매우 작다.",
+            "variant_ids": [
+              "V1"
+            ],
+            "numerator": "4",
+            "denominator": "7"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "용량군 2에서 가장 흔한 3등급 이상 치료 관련 이상반응은 빈혈, 무력증, 설사였고 확장 용량에서 치료 관련 중대 이상반응은 없었다고 서술한다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "note": "독립 검증 전."
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "2차 이후 MTAP 결손 고형암(요로상피암, NSCLC, 췌장암 등): 암종별 표준치료",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "주요 결과 수치",
+            "value": "미확인",
+            "unit": "해당 없음",
+            "arm": "해당 없음",
+            "population": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "note": "암종별 표준치료의 수치는 이번에 열람하지 않았다. PRMT5.json이 췌장암과 NSCLC 표준요법의 한계를 적었다."
+          }
+        ],
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "AG-270/S095033 단독 1상",
+        "stage_stopped": "1상 종료(TERMINATED)",
+        "reason": {
+          "text": "1상에서 부분 반응 2건과 관리 가능한 독성이 보고되었으나 종료 사유는 확인하지 못했다. 후속 병용 시험(paclitaxel)은 철회되었다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S11",
+            "S17",
+            "S9"
+          ]
+        },
+        "source_ids": [
+          "S11",
+          "S17",
+          "S9"
+        ]
+      },
+      {
+        "program": "anvumetostat(AMG 193) + IDE397 1/2상",
+        "stage_stopped": "완료(COMPLETED, n=53)",
+        "reason": {
+          "text": "CT.gov 상태는 완료이나 결과와 후속 계획은 이번에 확인하지 못했다. Amgen AMG 193 중단은 PRMT5.json의 서술을 따르며 이번에 원문을 다시 열람하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S14"
+          ]
+        },
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "MAT2A 단독으로는 반응이 낮아 병용(PRMT5 억제제, 항체약물접합체)과 MTAP 결손 요로상피암, NSCLC가 진입 구간이다. PRMT5 억제제가 같은 환자군에서 먼저 진행한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S21",
+          "S15"
+        ]
+      },
+      {
+        "text": "GH31 도입으로 대형사 후발이 생겼다. 임상 개시 시점이 가시화되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18",
+          "S20"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "GH31 첫 임상 개시와 초기 자료",
+        "why_it_matters": "Gilead가 선급 8,000만 달러로 도입한 MAT2A 후발이 AG-270 이후 임상에서 활성을 보이는지 가른다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S18",
+          "S20"
+        ]
+      },
+      {
+        "event": "IDE397 + sacituzumab govitecan 갱신 자료와 IDE892 병용 시험 결과",
+        "why_it_matters": "MAT2A의 병용 역할(요로상피암, NSCLC)이 단독 약효 부족을 보완하는지 판단한다.",
+        "expected_date": "2026년 의학회(회사 계획, 확인 필요)",
+        "source_ids": [
+          "S22",
+          "S15"
+        ]
+      },
+      {
+        "event": "S095035 + TNG462 병용 1/2상 성적",
+        "why_it_matters": "MAT2A 억제제와 PRMT5 억제제 병용의 용량 제한 독성과 활성을 처음으로 보인다.",
+        "expected_date": "2027-05-01(1차 평가 완료 예정)",
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Genhouse Bio",
+        "country": "중국",
+        "stage": "GH31 미국과 중국 IND 승인, Gilead에 전 세계 권리 라이선스",
+        "funding": {
+          "text": "2026-02-13 선급 8,000만 달러와 마일스톤 최대 14.5억 달러, 로열티는 up to low double digits(Genhouse 보도자료).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        "source_ids": [
+          "S18",
+          "S20"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Insilico Medicine",
+        "country": "미확인",
+        "stage": "ISM3412 1/2상 진행",
+        "funding": {
+          "text": "자금 조달 내역은 이번에 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S23"
+          ]
+        },
+        "source_ids": [
+          "S23",
+          "S16"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-02-13",
+        "date_precision": "day",
+        "deal_type": "license",
+        "licensor": "Genhouse Bio",
+        "licensee": "Gilead Sciences",
+        "asset": "GH31(MAT2A 억제제), 미국과 중국 IND 승인 단계. 전 세계 개발, 허가, 상업화 권리",
+        "upfront": "선급 8,000만 달러",
+        "milestones": "개발, 허가, 상업화 마일스톤 합계 최대 14.5억 달러(회사 발표)",
+        "value_total": "선급과 마일스톤 합계 최대 약 15.3억 달러(보도자료에 합계 표기 없음, 산술), 로열티 별도",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S19",
+          "S20"
+        ],
+        "note": "Genhouse 보도자료 원문을 직접 열람했다. Gilead 자체 보도자료는 열람하지 못했다. 로열티 표현이 출처마다 다르다(Genhouse 'up to low double digits', Cooley 사본 'tiered double-digit percentages'). 후보 보고서의 총 15.3억 달러는 선급과 마일스톤 합계 산술과 일치하나 단일 자산 거래이며 GH31의 임상 자료는 없다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과로 조회하지 못했다(한도 초기화 2027-01-22). 다른 대체 조회는 이번에 하지 않았다. IDE397, GH31, ISM3412, S095035의 특허 만료와 청구항은 미확인이다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "병용(IDE397 + sacituzumab govitecan 등)에서 MAT2A 억제의 기여가 확인되지 않거나 MTAP 결손 요로상피암 등에서 대조 비교가 반응 이득을 보이지 못하면 병용 상대 역할도 사라진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "text": "MTA-cooperative PRMT5 억제제가 단독으로 MTAP 결손 시장을 충족하면 MAT2A는 불필요해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "범필수 독성이 병용에서 용량 제한을 만들면 치료창이 닫힌다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S9"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "IDE397 1상(NCT04794699) 1차 평가 완료",
+        "expected_date": "2027-01-07",
+        "source_ids": [
+          "S13"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "S095035 1/2상(NCT06188702) 1차 평가 완료",
+        "expected_date": "2027-05-01",
+        "source_ids": [
+          "S12"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "MAT2A 억제의 임상 활성이 단독인지 병용인지, 병용에서 MAT2A의 몫은 어떻게 분리했는가.",
+      "MTAP 결손의 정의(NGS, IHC)와 암종별 빈도를 PRMT5.json과 어떻게 맞추었는가.",
+      "범필수 유전자 MAT2A의 치료창은 MTAP 결손 선택성만으로 충분한가, AG-270 종료 사유는 무엇인가.",
+      "GH31의 임상 개시 계획과 Gilead의 PRMT5 계열 또는 다른 합성치사 후보와의 관계는 확인되었는가.",
+      "MTA-cooperative PRMT5 억제제와의 병용에서 중복 독성이 관찰되었는가.",
+      "MAT2A 후발 프로그램(IDE397, S095035, ISM3412, GH31)의 특허 만료와 청구항 범위는 조회되었는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "MAT2A는 합성치사 표적으로 입증되었는가.",
+        "answer_logic": {
+          "text": "전임상은 입증되었다(유전체 스크린과 MAT2A 억제제의 선택적 활성). 임상은 AG-270 단일군에서 부분 반응 2건에 그쳐 검증 수준은 하로 제안한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S7",
+            "S9"
+          ]
+        }
+      },
+      {
+        "question": "Gilead와 Genhouse 거래 금액을 어떻게 읽어야 하는가.",
+        "answer_logic": {
+          "text": "선급 8,000만 달러와 마일스톤 최대 14.5억 달러의 합이 약 15.3억 달러이며 보도자료에 합계 표기는 없다. 단일 자산(GH31, IND 승인 단계) 거래이고 마일스톤은 모두 달성 시의 상한이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      },
+      {
+        "question": "PRMT5 파일과의 관계는.",
+        "answer_logic": {
+          "text": "같은 MTAP 결손 합성치사 축의 상류와 하류 표적이다. 환자군과 병용 임상을 공유하므로 PRMT5.json을 함께 읽어야 한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S12",
+            "S7"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "AG-270(S095033)",
+        "type": "임상 도구 화합물",
+        "vendor_or_source": "Servier, 발굴 논문(J Med Chem)",
+        "note": "1상은 종료되었으나 약리 비교 기준 화합물로 쓰인다.",
+        "source_ids": [
+          "S8",
+          "S9"
+        ]
+      },
+      {
+        "name": "혈장 SAM, 종양 SDMA",
+        "type": "약력학 지표",
+        "vendor_or_source": "AG-270 1상",
+        "note": "MAT2A 표적 결합과 하류 PRMT5 억제의 지표.",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "27068473",
+        "title": "MTAP Deletions in Cancer Create Vulnerability to Targeting of the MAT2A/PRMT5/RIOK1 Axis.",
+        "why": "MAT2A 억제 전략의 근거를 정리했다.",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "26912360",
+        "title": "MTAP deletion confers enhanced dependency on the PRMT5 arginine methyltransferase in cancer cells.",
+        "why": "MTAP 결손의 PRMT5 의존성(합성치사 축 하류)을 보인 스크린.",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "26912361",
+        "title": "Disordered methionine metabolism in MTAP/CDKN2A-deleted cancers leads to dependence on PRMT5.",
+        "why": "독립된 두 번째 스크린으로 같은 결론을 재현했다.",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "33450196",
+        "title": "MAT2A Inhibition Blocks the Growth of MTAP-Deleted Cancer Cells by Reducing PRMT5-Dependent mRNA Splicing and Inducing DNA Damage.",
+        "why": "MAT2A 억제의 기전과 taxane 병용 근거.",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "33829783",
+        "title": "Discovery of AG-270, a First-in-Class Oral MAT2A Inhibitor for the Treatment of Tumors with Homozygous MTAP Deletion.",
+        "why": "첫 임상 MAT2A 억제제의 발굴 논문.",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "39762248",
+        "title": "MAT2A inhibitor AG-270/S095033 in patients with advanced malignancies: a phase I trial.",
+        "why": "MAT2A 억제의 첫 임상 근거와 독성.",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "25557781",
+        "title": "MAT2A mutations predispose individuals to thoracic aortic aneurysms.",
+        "why": "생식세포 MAT2A 변이와 질환 연관(인간 유전학).",
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "MTAP 결손(대개 CDKN2A 동반 동형접합 결실)",
+      "category": "결실",
+      "description": {
+        "text": "MTAP는 CDKN2A와 인접해 함께 결실되는 경우가 많고 전체 암의 약 15퍼센트에서 CDKN2A와 공결실된다고 보고된다. MTAP 결손 종양은 MAT2A 억제에 합성치사로 취약하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S9",
+          "S4"
+        ],
+        "note": "이 변이 구분은 MAT2A 유전자의 변이가 아니라 환자 선별용 체세포 맥락이다. PRMT5.json의 V1(MTAP 결손)과 같은 모집단이며 빈도와 PRMT5 쪽 근거는 그 파일을 본다."
+      },
+      "biomarker": "CDKN2A/MTAP 동형접합 결실 또는 MTAP 단백질 소실(IHC). 임상시험마다 정의가 조금 다르다(AG-270 1상은 둘 중 하나를 허용).",
+      "modalities": [
+        "MAT2A 소분자 억제제(AG-270, IDE397, S095035, ISM3412, GH31)",
+        "MAT2A 억제제 + MTA-cooperative PRMT5 억제제 병용(IDE397 + IDE892, S095035 + TNG462)",
+        "MAT2A 억제제 + sacituzumab govitecan(IDE397)"
+      ],
+      "source_ids": [
+        "S7",
+        "S9",
+        "S4",
+        "S13",
+        "S16"
+      ],
+      "note": "MTAP 결손 암종별 빈도는 이번에 확인하지 못했다(요로상피암 25-30퍼센트는 회사 서술)."
+    },
+    {
+      "id": "V2",
+      "name": "MTAP 비결손(야생형) 종양과 정상 조직",
+      "category": "기타",
+      "description": {
+        "text": "MTAP가 보존된 세포에서는 MTA가 분해되어 MAT2A 억제의 합성치사 맥락이 없다. MAT2A는 Open Targets에서 범필수 유전자로 분류되고 마우스 결손 표현형에 이유기 이전 치사가 포함된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S7"
+        ]
+      },
+      "biomarker": "MTAP 보존(IHC 또는 NGS 비결실)",
+      "modalities": [
+        "MAT2A 소분자 억제제(선택성은 MTAP 결손 맥락에 의존)"
+      ],
+      "source_ids": [
+        "S1",
+        "S7"
+      ],
+      "note": "치료 대상이 아니라 안전성 판단의 범위다."
+    }
+  ]
+}

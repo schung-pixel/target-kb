@@ -1,0 +1,1883 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "STAT6",
+    "hgnc_id": "HGNC:11368",
+    "approved_name": "signal transducer and activator of transcription 6",
+    "aliases": [
+      "IL-4-STAT",
+      "D12S1644"
+    ],
+    "isoform_focus": "해당 없음. 작용 범위는 STAT6 단백질 하나이며 IL-4와 IL-13 신호의 공통 하류 전사인자다. 약물은 분해제와 비분해 억제제로 갈린다.",
+    "isoforms": [
+      {
+        "name": "UniProt P42226 정규 항목(Open Targets protein ID 기준)",
+        "transcript": "P42226",
+        "expression": "정상 조직별 정량 분포는 이번에 조회하지 못했다. 면역세포와 상피 등에서 IL-4와 IL-13 신호를 전달하는 것으로 알려져 있다.",
+        "basis": {
+          "text": "동형별 차이와 조직 발현은 조회하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "확인 필요."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000166888",
+    "uniprot": [
+      "P42226"
+    ],
+    "locus": "12번 염색체 57,095,403-57,132,139 음성 가닥(Open Targets 좌표, 어셈블리 버전 미확인)",
+    "protein_family": "STAT(signal transducer and activator of transcription) 전사인자 계열. SH2 도메인으로 인산화된 수용체에 결합한다."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. HGNC ID는 Ensembl REST 교차 참조로 확인했다(genenames.org 직접 열람은 하지 않음)."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": "해당 없음. STAT6 표적 승인 약물이 없다.",
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 조회 2026-12-25 (UniProt P42226 매핑 경로 6건)",
+      "signor": "조회하지 않음",
+      "wikipathways": "조회하지 않음"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "치료 대상 환자를 STAT6 유전자형으로 고르지 않는다. 아토피 피부염과 천식은 임상 진단으로 선별한다. 약물은 모달리티로 갈린다: 경구 분해제(KT-621, SAR448272), 경구 비분해 억제제(SAR448755), 국소 제형(LEO의 피부과 국소 권리).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S5",
+          "S6",
+          "S4"
+        ]
+      },
+      "modalities": [
+        "경구 저분자 STAT6 분해제(KT-621, SAR448272/NX-3911)",
+        "경구 저분자 STAT6 억제제, 분해하지 않음(REX-8756/SAR448755)",
+        "경구와 국소 STAT6 억제제 및 분해제(Gilead와 LEO 프로그램)"
+      ],
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6",
+        "S4"
+      ],
+      "note": "모달리티별 등급은 competition과 각 by_scope에 적었다."
+    },
+    {
+      "id": "V2",
+      "name": "V2 STAT6 생식세포 기능 획득 변이(상염색체 우성 고IgE 증후군 6)",
+      "category": "변이",
+      "description": {
+        "text": "STAT6 생식세포 기능 획득 변이는 중증 아토피와 연관되며 림프종 위험과 함께 보고되었다. Open Targets는 상염색체 우성 고IgE 증후군 6을 최고 점수(0.73)로 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S1"
+        ]
+      },
+      "modalities": [
+        "유전적 기능 획득(치료 모달리티 아님, STAT6 억제의 인간 유전학 근거)"
+      ],
+      "source_ids": [
+        "S14",
+        "S15",
+        "S1"
+      ],
+      "note": "질환 원인 변이이며 치료 대상 환자 선별 변이가 아니다. 가계 수와 환자 수는 원문을 열람하지 못해 적지 않았다."
+    },
+    {
+      "id": "V3",
+      "name": "V3 NAB2::STAT6 융합(고형 섬유성 종양)",
+      "category": "융합",
+      "description": {
+        "text": "NAB2와 STAT6의 재발성 유전자 융합이 고형 섬유성 종양에서 보고되었다(통합 시퀀싱). Open Targets의 STAT6 체세포 돌연변이 점수는 고형 섬유성 종양과 혈관주위세포종에서 높다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S1"
+        ]
+      },
+      "modalities": [
+        "해당 없음(이 융합을 겨냥한 약물을 이번에 확인하지 못했다)"
+      ],
+      "source_ids": [
+        "S16",
+        "S1"
+      ],
+      "note": "STAT6 분해제가 융합 단백질을 분해하는지는 확인하지 못했다. 이 파일의 4개 축은 V1(알레르기와 천식) 기준이며 V3는 별도 종양 가설이다."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "STAT6는 IL-4와 IL-13 신호의 공통 하류 전사인자로 주사제 IL-4Rα 항체의 경구 대체 가설이며, 분해제 KT-621이 아토피 피부염 무작위 2b상에서 회사 발표상 위약을 크게 앞섰으나 3상과 승인이 없고 장기 안전성 자료가 없으며 Sanofi와 Gilead가 같은 축에서 뒤따른다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S5",
+        "S4"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "BROADEN2는 회사 보도자료 단계이며 논문과 독립 검증이 없다. 등록 기록(200명)과 발표 인원(244명)이 다르다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S8"
+        ]
+      },
+      {
+        "text": "STAT6 장기 분해의 안전성이 불명확하다. 결막염이 11에서 20퍼센트 보고되었고 기생충 방어와 림프종 관련 영향은 조사되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S14"
+        ]
+      },
+      {
+        "text": "경구 STAT6 진영이 Sanofi 2개와 Gilead로 붐비며 주사제 IL-4Rα와 IL-13 항체 대비 반응률 우위가 입증되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S4",
+          "S17"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "KT-621 아토피 피부염 첫 3상 개시",
+        "expected_date": "2027년 중반까지(회사 계획, 규제 협의 조건)",
+        "basis": "Kymera 보도자료(2026-11-23)",
+        "source_ids": [
+          "S3"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "BREADTH 호산구성 천식 2b상 탑라인",
+        "expected_date": "2027년 후반(회사 발표)",
+        "basis": "Kymera 보도자료. 등록 기록은 1차 평가 완료 2027-12",
+        "source_ids": [
+          "S3",
+          "S11"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "SAR448272와 SAR448755 1상 결과",
+        "expected_date": "미확인",
+        "basis": "Sanofi 단독 책임 개발이며 일정 공개 정보 없음",
+        "source_ids": [
+          "S5",
+          "S6"
+        ],
+        "certainty": "unverified"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "BROADEN2 무작위 이중맹검 2b상(244명)에서 KT-621 중간 용량이 16주 EASI 감소율 72퍼센트 대 위약 27퍼센트(p<0.0001)였다고 회사가 발표했다(2026-11-23). 1차 평가변수는 EASI 변화이며 낮은, 중간, 높은 용량 모두 p<0.0001이다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S8"
+            ],
+            "note": "회사 보도자료이며 독립 검증과 논문이 없다. 등록 기록의 정원(200명)과 발표 인원(244명)이 다르다."
+          },
+          {
+            "text": "같은 경로를 IL-4Rα 차단으로 조절하는 dupilumab이 아토피 피부염 무작위 3상 2건에서 1차 평가변수를 충족했다(SOLO 1 IGA 0/1 38퍼센트 대 위약 10퍼센트). 이는 STAT6 직접 조절이 아니라 상위 수용체 차단의 경로 수준 근거다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S21",
+              "S22"
+            ],
+            "note": "IL4R 파일 소관. 직접 비교가 아니다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "STAT6 조절 약물의 3상이 아직 없고(첫 3상은 2027년 중반까지 개시 계획, 회사 주장) 승인 약물도 없다. 천식과 다른 적응증은 무작위 대조 자료가 없다. 2b상 1건은 재현되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S11"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(아토피 피부염 분해제 2b상, 중)의 등급이다. 가장 낮은 범위(천식 등 무작위 자료 없는 범위, 하)는 grade_range에 있다. 인간 유전학 기둥이 상이나 이미 승인 이전 단계의 단일 2b상이라 상향 1단계 보정은 쓰지 않았다. 규칙의 2b상 충족을 회사 주장으로만 확인했으므로 사용자 판단이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "아토피 피부염(분해제 KT-621 무작위 2b상)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "BROADEN2 무작위 2b상에서 1차 평가변수 충족(회사 주장). 중간 용량 EASI-75 62퍼센트 대 22퍼센트, vIGA-AD 0/1 38퍼센트 대 11퍼센트(p=0.0008).",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S8"
+                ],
+                "note": "독립 검증과 재현 없음."
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "호산구성 천식(KT-621 2b상 BREADTH 진행 중)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 2b상이 모집 중이며 1차 평가 FEV1 완료 예정은 2027-12다. 대조군 비교 결과가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "회사는 1b상에서 호흡기 초기 신호를 언급했으나 원문을 열람하지 못했다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비분해 STAT6 억제제(SAR448755)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상 건강 성인 대상 위약 대조 시험이 시작되었다(2026-01). 환자 대상 대조군 효능 자료가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "아토피 피부염(분해제 KT-621 무작위 2b상)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "호산구성 천식과 비분해 억제제(무작위 효능 자료 없음)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "STAT6를 직접 겨냥하는 승인 약물이 없고 최고 단계는 KT-621의 2b상이다. 나머지는 SAR448272(1상), SAR448755(1상), Gilead와 LEO의 경구 STAT6 프로그램(2025-01 시점 전임상)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S5",
+              "S6",
+              "S4"
+            ],
+            "note": "집계 기준일 2026-12-25. ClinicalTrials.gov 약물명 KT-621, REX-8756, SAR448755, NX-3911, STAT6 검색에서 KT-621 외 STAT6 임상은 확인되지 않았다(SAR 약물 코드 시험은 미등재 가능)."
+          },
+          {
+            "text": "대형 제약사 3곳(Sanofi 2개 프로그램, Gilead)이 STAT6 프로그램을 보유한다. Kymera가 가장 앞서 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S4"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "같은 질환의 대체 치료는 매우 치열하다. IL-4Rα 항체 dupilumab 등 승인 약물과 IL-13 항체가 아토피 피부염과 천식에서 확립되어 있다. IL4R 파일과 IL13 파일을 참조한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S17"
+            ],
+            "note": "이 축은 STAT6 직접 표적 프로그램만 센다."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "판정 기준의 공백이 있다. 하 기준(최고 2상 이하, 프로그램 2개 이하)에는 프로그램이 4개라 해당하지 않고 중 기준(3상 1개 이상 또는 2상 3개 이상)에도 해당하지 않는다. 규칙 4에 따라 낮은 쪽인 하로 적었다. KT-621이 천식 2b상과 아토피 피부염 2b상을 함께 진행하나 같은 약물은 1개로 센다. 연구자 주도 임상은 확인되지 않았다."
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "BROADEN2에서 결막염이 낮은, 중간, 높은 용량에서 19.7, 13.1, 11.1퍼센트였고 모두 경증에서 중등도이며 중단은 없었다(회사 발표). 중대 이상반응은 4명이었고 모두 시험약과 무관하다고 판단되었다(아토피 피부염 2, 손 골절 1, 분열정동장애 1).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "16주 단기 자료이며 독립 검증이 없다. 결막염은 dupilumab에서도 보고되어 경로 수준 효과일 수 있다."
+          },
+          {
+            "text": "STAT6 완전 결손 마우스는 생존하며 IL-4 의존 Th2 반응과 IgE 클래스 전환이 소실된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "note": "사람 전신 결핍 표현형은 확인하지 못했다."
+          },
+          {
+            "text": "STAT6 기능 획득은 중증 아토피와 림프종 위험과 연관되어 과활성이 병적이다. 분해로 정상 신호까지 지우는 것의 장기 영향은 알려져 있지 않다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S14",
+              "S15"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "사람에서 STAT6 장기 억제의 안전성 자료가 없다. 기생충 방어 같은 Th2 기능 약화, 분해제의 장기 노출, 상피와 면역세포 외 조직 영향은 확인되지 않았다. 최장 투약 자료는 16주(2b상)와 52주 공개 연장(진행 중)이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "자료가 단기이고 회사 발표뿐이라 상이 아닌 중으로 적었다. 가장 진도가 앞선 모달리티(경구 분해제) 기준이며 비분해 억제제와 국소 제형의 차이는 자료가 없다. 정상 조직 발현 분포와 종간 교차반응성은 조회하지 못했다."
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "주사제 IL-4Rα 항체와 IL-13 항체가 확립된 아토피 피부염에서 경구 투여는 명확한 편의성 차별점이다. 그러나 이미 Kymera, Sanofi 2곳, Gilead와 LEO가 선점해 경구 STAT6 진영 안에서는 후발 여지가 좁다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S5",
+              "S6",
+              "S4"
+            ]
+          },
+          {
+            "text": "비어 있는 적응증은 있으나 아직 입증되지 않았다(천식 2b상은 진행 중, 만성 두드러기는 Recludix가 언급, 호산구성 식도염 등은 확인하지 못함).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S11",
+              "S6"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "KT-621 결막염(11에서 20퍼센트)이 dupilumab 계열의 결막염 신호와 겹쳐 안전성 차별점이 불분명하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S17"
+            ],
+            "note": "직접 비교가 아니다."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "미충족은 명확하나(주사 부담, 일부 환자의 불충분한 반응) 주요 경쟁자가 같은 경구 STAT6 축을 선점해 중으로 적었다. 모달리티 2개(분해, 비분해 억제)가 모두 임상 단계에 들어와 상 기준(비어 있는 모달리티 2개 이상)에 해당하지 않는다."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "STAT6는 STAT 계열 전사인자로 IL-4와 IL-13 수용체 신호의 공통 하류 분자다. 인산화되어 이량체를 이루고 핵으로 이동한다. UniProt 정규 항목은 P42226이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S23"
+        ]
+      },
+      {
+        "text": "Open Targets 기준 12번 염색체 57,095,403-57,132,139 음성 가닥의 단백질 코딩 유전자다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "STAT6 결손 마우스는 IL-4 유도 Th2 반응과 IgE 클래스 전환을 잃는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "text": "Reactome은 STAT6를 IL-4와 IL-13 신호, STAT6 매개 케모카인 유도, 보조 T 세포 2형(Th2) 분화 경로에 매핑한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "IL-4와 IL-13이 IL-4Rα 수용체 복합체에 결합하면 JAK 키나아제를 거쳐 STAT6가 활성화되어 2형 염증 전사 프로그램이 켜진다. 생식세포 기능 획득 변이는 중증 아토피와 림프종을 동반한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S14",
+          "S15"
+        ],
+        "note": "JAK 단계 상세는 Reactome 이벤트 원문을 열람하지 않고 경로 제목과 IL4R 파일 근거로 적었다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "상염색체 우성 고IgE 증후군 6(STAT6 기능 획득, 중증 아토피와 림프종 위험)",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "STAT6 생식세포 기능 획득 변이가 중증 알레르기 질환을 일으키고 림프종과 연관된다고 보고되었다. Open Targets 유전 연관 점수 0.86.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S1"
+          ],
+          "note": "원문 가계 수 미열람. 억제 방향 치료 가설과 일치하는 방향."
+        }
+      },
+      {
+        "name": "고형 섬유성 종양(NAB2::STAT6 융합)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V3"
+        ],
+        "basis": {
+          "text": "NAB2::STAT6 융합이 재발성으로 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S1"
+          ],
+          "note": "치료 적응증이 아니며 이 파일의 4개 축 판정 범위가 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "중등도에서 중증 아토피 피부염(성인과 청소년, 경구 분해제 KT-621)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "BROADEN2 무작위 2b상에서 16주 EASI 감소율 중간 용량 72퍼센트 대 위약 27퍼센트(p<0.0001). 3상은 2027년 중반까지 개시 계획.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S8"
+          ],
+          "note": "승인 없음. 회사 발표."
+        }
+      },
+      {
+        "name": "호산구성 천식(KT-621)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "BREADTH 2b상 모집 중, 264명, 1차 평가 FEV1.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S12"
+          ]
+        }
+      },
+      {
+        "name": "2형 염증 질환 전반(아토피 피부염 등, SAR448272와 SAR448755)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "Sanofi 단독 책임으로 두 프로그램이 1상에 들어갔다. 적응증은 아토피 피부염과 천식 등으로 기재되었으나 구체 시험은 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6"
+          ],
+          "note": "등록 임상 미확인."
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "STAT6를 분해(KT-621, SAR448272)하거나 분해 없이 신호를 억제(SAR448755)해 IL-4와 IL-13 신호를 수용체 아래에서 함께 차단한다. 항체는 수용체나 리간드를 막지만 STAT6 약물은 세포 내 전사인자를 겨냥한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "text": "IL-4Rα 항체와 달리 경구 투여가 가능하다는 점이 핵심 가설이다. 한편 IL-4와 IL-13 신호를 모두 차단하는 점에서 dupilumab과 기전이 겹쳐 IL4R과 IL13 파일과 비교해 읽어야 한다. IL-33과 TSLP는 상위 알라민 신호이며 STAT6 경로와 일부 중첩한다(IL33, TSLP 파일 참조).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "KT-621은 STAT6를 표적으로 분해하는 이종이작용 분해제이며 1b상에서 혈중 중앙값 98퍼센트, 병변 피부 94퍼센트의 STAT6 분해가 보고되었다(회사 발표).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ],
+          "note": "2차 자료."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome은 UniProt P42226를 IL-4와 IL-13 신호, STAT6 매개 케모카인 유도, Th2 분화, 면역글로불린 체세포 과돌연변이와 친화도 선택 경로에 매핑한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Stat6 결손 마우스는 IL-4 유도 Th2 반응과 IgE 클래스 전환이 소실된다. Open Targets 마우스 표현형 질의는 하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "해당 없음. 면역 신호 전달 인자이며 세포주 의존성을 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "분해제는 STAT6 단백질 자체를 제거하므로 인산화 억제보다 신호가 더 깊게 차단되고 비신호 기능도 사라질 수 있다. 비분해 억제제는 단백질을 남기고 신호를 막는다고 서술된다. 두 접근의 임상 차이는 확인되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6",
+            "S7"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "Th2 분화, STAT6 매개 케모카인 유도(R-HSA-3249367), IgE 클래스 전환이 하류 표현형이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S13"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈중과 병변 피부의 STAT6 단백질 분해율, 순환 2형 사이토카인, 병변 2형 유전자 서명이 1b상에서 변했다고 보고되었다(정량 수치 미공개).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ],
+          "note": "2차 자료."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "IL-33와 TSLP 같은 상위 알라민, IL-5 경로, STAT6 비의존 2형 신호가 우회로가 될 수 있다. 확인된 자료는 없다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. IL-4 또는 IL-13이 IL-4Rα를 포함한 수용체 복합체에 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "2단계. 수용체에 결합한 JAK 키나아제가 STAT6를 인산화한다.",
+          "kind": "fact",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "Reactome 경로 제목과 IL4R 파일 기준."
+        },
+        {
+          "text": "3단계. STAT6 이량체가 핵으로 이동해 Th2 분화와 케모카인 유도 등 2형 유전자를 켠다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome 경로 R-HSA-6785807, R-HSA-3249367, R-HSA-9976102의 제목에서 수동으로 옮긴 3개 관계다. 이벤트 상세, SIGNOR, WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "IL4R",
+            "target": "STAT6",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-6785807",
+            "context_dependent": false,
+            "note": "IL-4와 IL-13 신호 경로 제목 기준"
+          },
+          {
+            "source": "STAT6",
+            "target": "CCL26",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-3249367",
+            "context_dependent": true,
+            "note": "STAT6 매개 케모카인 유도 경로. 구체 케모카인 대상은 원문 미열람이라 대표 예시이며 확인 필요"
+          },
+          {
+            "source": "STAT6",
+            "target": "GATA3",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-9976102",
+            "context_dependent": true,
+            "note": "Th2 분화 경로 제목 기준 대표 예시. 이벤트 원문 미열람, 확인 필요"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "IL-4와 IL-13 수용체에서 STAT6 활성화와 Th2 프로그램이 켜지는 정상 상태, 분해제와 비분해 억제제로 신호가 끊긴 상태를 비교하는 그림(미작성).",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "STAT6 생식세포 기능 획득 변이가 중증 알레르기 질환과 림프종과 연관된다는 보고가 복수 있다(사례 보고와 국제 컨소시엄 종설).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15"
+          ]
+        },
+        {
+          "text": "Open Targets 유전 연관 점수는 상염색체 우성 고IgE 증후군 6에서 0.86, 천식 0.51, 아토피 습진 0.37이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "인구 수준 GWAS 신호의 공동국재화와 방향성은 확인하지 못했다. 사람 STAT6 기능 상실 표현형은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 대표 범위는 생식세포 기능 획득이며 치료 적응증 지지는 indication_support에 따로 적었다. 인구 GWAS 범위는 낮은 쪽(하)으로 두었다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "생식세포 기능 획득 변이(고IgE 증후군 6, 중증 아토피)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "기능 획득이 중증 알레르기를 일으키는 인과이며 복수 보고가 있다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S14",
+                "S15"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "기능 획득이 병적이므로 억제 방향과 일치."
+        },
+        {
+          "scope_type": "variant",
+          "scope": "NAB2::STAT6 융합(고형 섬유성 종양)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "재발성 융합이 통합 시퀀싱에서 보고되었다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S16"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "체세포 드라이버이나 이 파일의 치료 적응증이 아니다."
+        },
+        {
+          "scope_type": "variant",
+          "scope": "인구 수준 천식과 아토피 연관(Open Targets 점수만 확인)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "유전 연관 점수 천식 0.51, 아토피 습진 0.37이나 연관 원문과 공동국재화를 열람하지 못했다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S1"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "생식세포 기능 획득 변이(고IgE 증후군 6, 중증 아토피)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "인구 수준 천식과 아토피 연관(Open Targets 점수만 확인)"
+        }
+      },
+      "indication_support": {
+        "value": "부분",
+        "note": "기능 획득이 중증 아토피를 일으켜 아토피 피부염과 천식에서 억제 방향이 일치하나 인구 GWAS의 공동국재화와 방향성을 확인하지 못했다.",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S1"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Stat6 결손 마우스에서 IL-4 의존 Th2 반응과 IgE 클래스 전환이 소실되어 유전적 제거 근거가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        },
+        {
+          "text": "분해제와 억제제의 사람 PD 근거(혈중 98퍼센트와 병변 피부 94퍼센트 분해, 2형 서명 감소)가 1b상에서 보고되었다(회사).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "약리 억제의 독립 2개 이상 동물 모델 재현 논문을 열람하지 못했다. 분해제 전임상 논문은 이번에 확인하지 못했다. Recludix가 AD 모델 전임상 자료를 발표했다는 보도 제목만 확인했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 제거는 있으나 약리 억제의 독립 모델 재현을 원문으로 확인하지 못해 중으로 적었다. 확인되면 상으로 올릴 수 있다."
+    },
+    "clinical_poc": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "BROADEN2 무작위 2b상에서 1차 평가변수 충족(중간 용량 EASI 72퍼센트 대 27퍼센트, p<0.0001, 회사 발표).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S8"
+          ],
+          "note": "독립 검증과 논문 없음."
+        },
+        {
+          "text": "1b상 22명에서 STAT6 분해와 2형 서명 감소가 보고되었으나 EASI 수치는 비공개였다. 건강 성인 1상(118명)은 결과를 열람하지 못했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9",
+            "S10"
+          ],
+          "note": "단일군."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "무작위 3상이나 독립 재현이 없다. 천식 등 다른 적응증은 대조 자료가 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S11"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "회사 보도자료로 확인된 무작위 2b상 충족이다. 사용자 판단이 필요하다."
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 Stat6 결손 자료와 사람 STAT6 약리 억제의 차이는 확인하지 못했다. 분해제의 종간 단백질 서열 차이와 교차반응성은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "KT-621의 마우스와 영장류 교차반응성은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈중과 병변 피부 STAT6 분해율(중앙값 98퍼센트, 94퍼센트), 순환 2형 사이토카인, 병변 2형 유전자 서명, IL-31과 FeNO 변화 신호가 보고되었다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7"
+        ],
+        "note": "2차 자료이며 정량 수치 미공개."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "BROADEN2는 중간 용량이 낮은 용량(64퍼센트)과 높은 용량(61퍼센트)보다 EASI 감소율이 높아 용량 반응이 단조롭지 않다(회사 발표 수치).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3"
+        ],
+        "note": "설명은 확인하지 못함."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "분해제의 EASI 72퍼센트가 dupilumab 계열과 동등하거나 우월한지는 직접 비교가 없고 임상이 다르다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S17"
+        ],
+        "note": "cross_trial_not_comparable."
+      },
+      {
+        "text": "STAT6 분해제의 장기 안전성, 기생충과 감염 방어, 결막염 기전은 불명이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "비분해 억제제가 분해제와 효능과 안전성에서 어떻게 다른지 사람 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "경구 저분자 STAT6 분해제(KT-621, SAR448272/NX-3911)",
+        "binding_site": "미확인. 회사는 STAT6 단백질을 표적으로 분해한다고만 서술.",
+        "resistance": "조사하지 않음. 미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "KT-621이 사람에서 혈중 98퍼센트와 병변 피부 94퍼센트의 STAT6 분해를 보였고(1b상) 2b상 16주 EASI 감소를 보고했다. 전사인자 분해가 사람에서 구현 가능함을 보여주는 근거다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S7"
+          ],
+          "note": "회사 발표."
+        }
+      },
+      {
+        "modality": "경구 저분자 STAT6 억제제, 비분해(REX-8756/SAR448755)",
+        "binding_site": "미확인",
+        "resistance": "조사하지 않음. 미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "STAT6 신호를 분해 없이 억제하는 경구 소분자로 서술되며 건강 성인 1상이 시작되었다(IND 2025-12).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "환자 효능 자료 없음."
+        }
+      },
+      {
+        "modality": "STAT6 경구 억제제와 분해제, 국소 제형(Gilead와 LEO)",
+        "binding_site": "미확인",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "LEO의 전임상 경구 STAT6 억제제와 분해제를 Gilead가 경구 권리로 가져가고 LEO는 피부과 국소 제형 권리를 보유한다(2025-01).",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S4"
+          ],
+          "note": "현재 개발 단계는 확인하지 못했다."
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "정상 조직별 발현 분포는 조회하지 못했다. 면역세포와 여러 조직에서 IL-4와 IL-13 신호를 전달하는 것으로 알려져 있다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "Open Targets 발현 질의를 하지 않았다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "결막염이 BROADEN2에서 낮은, 중간, 높은 용량 19.7, 13.1, 11.1퍼센트로 보고되었다. 중대 이상반응은 4명이었고 모두 시험약과 무관으로 판단되었다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "회사 발표. 중단 없음."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "IL-4Rα 차단 dupilumab은 SOLO 1과 SOLO 2에서 주사 부위 반응과 결막염이 위약보다 많았다. 같은 경로의 신호 차단 효과로 해석될 수 있으나 STAT6 약물에서의 기전은 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 용량 반응이 단조롭지 않고 치료역 산출 근거가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      "toxicity_items": [
+        {
+          "event": "결막염(모든 용어 통합)",
+          "rate": "19.7퍼센트(낮은 용량), 13.1퍼센트(중간), 11.1퍼센트(높은 용량), 위약 수치 미공개",
+          "drug": "KT-621",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "BROADEN2 회사 보도자료. 모두 경증에서 중등도였고 중단 없음.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "아토피 피부염과 천식 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "유병률 원자료를 확인하지 못함",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "KT-621, SAR448272, SAR448755",
+          "criterion": "바이오마커 선택 기준 없음. 임상 진단과 중증도(BROADEN2 평균 기저 EASI 약 28, vIGA-AD 4 비율 38퍼센트, 이전 생물학제제 경험 33퍼센트).",
+          "assay": "해당 없음(임상 평가)",
+          "source_ids": [
+            "S3"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단 요건은 확인되지 않았다. 호산구성 천식은 호산구 표현형 기준을 쓴다(등록 기록 제목 기준).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "추정하지 않음. 유병률 출처 미확보",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "programs": [
+        {
+          "drug": "KT-621",
+          "company": "Kymera Therapeutics",
+          "modality": "경구 STAT6 분해제",
+          "highest_phase": "2상",
+          "indication": "중등도에서 중증 아토피 피부염(2b상 결과 발표), 호산구성 천식(2b상 진행)",
+          "status": "BROADEN2 결과 발표 2026-11-23(회사), 3상 개시 계획 2027년 중반까지, BREADTH 천식 2b상 탑라인 2027년 후반",
+          "source_ids": [
+            "S3",
+            "S8",
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07217015",
+            "NCT07323654",
+            "NCT06945458",
+            "NCT06673667",
+            "NCT07677059"
+          ],
+          "line": "전신 치료 대상 또는 생물학제제 경험 포함(BROADEN2 33퍼센트)",
+          "note": "등록 기록의 BROADEN2 정원 200명, 상태 ACTIVE_NOT_RECRUITING, 1차 평가 완료 2027-06은 회사 발표(244명, 결과 공개)와 시점이 달라 갱신 전으로 보인다."
+        },
+        {
+          "drug": "SAR448272 (NX-3911)",
+          "company": "Sanofi (Nurix Therapeutics 제휴)",
+          "modality": "경구 STAT6 분해제",
+          "highest_phase": "1상",
+          "indication": "2형 염증 질환(아토피 피부염, 천식 등으로 기재)",
+          "status": "1상 개시 2026-08-04 발표, Sanofi 단독 책임",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "미확인"
+          ],
+          "line": "미확인",
+          "note": "등록 임상 번호를 ClinicalTrials.gov에서 찾지 못했다."
+        },
+        {
+          "drug": "SAR448755 (REX-8756)",
+          "company": "Sanofi (Recludix Pharma 제휴)",
+          "modality": "경구 STAT6 억제제(비분해)",
+          "highest_phase": "1상",
+          "indication": "2형 염증 질환(아토피 피부염과 만성 두드러기는 예시로 언급)",
+          "status": "건강 성인 1상 첫 투약 2026-01-12 발표, IND 2025-12",
+          "source_ids": [
+            "S6"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "미확인"
+          ],
+          "line": "미확인",
+          "note": "등록 임상 번호를 찾지 못했다. 약 100명 규모로 보도되었다."
+        },
+        {
+          "drug": "미공개 경구 STAT6 억제제와 분해제",
+          "company": "Gilead Sciences와 LEO Pharma",
+          "modality": "경구 STAT6 억제제와 분해제, LEO는 국소 권리",
+          "highest_phase": "전임상",
+          "indication": "여러 염증 질환(구체 적응증 미공개)",
+          "status": "2025-01 제휴 시점 전임상. 현재 단계 미확인",
+          "source_ids": [
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "미확인"
+          ],
+          "line": "미확인",
+          "note": "약물명 미공개."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "KT-621 (BROADEN2, 중간 용량, 16주)",
+        "trial_id": "NCT07217015",
+        "metrics": [
+          {
+            "name": "EASI 평균 감소율(16주)",
+            "value": "72",
+            "unit": "퍼센트",
+            "arm": "KT-621 중간 용량(n=61)",
+            "population": "중등도에서 중증 아토피 피부염 성인과 청소년(전체 n=244, 위약 27퍼센트, 위약 보정 차이 45퍼센트, p<0.0001)",
+            "trial_id": "NCT07217015",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S8"
+            ],
+            "note": "회사 보도자료 수치이며 독립 검증 없음. 낮은 용량 64퍼센트와 높은 용량 61퍼센트(각 p<0.0001).",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "EASI-75 비율(16주)",
+            "value": "62",
+            "unit": "퍼센트",
+            "arm": "KT-621 중간 용량",
+            "population": "위약 22퍼센트, p<0.0001",
+            "trial_id": "NCT07217015",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "회사 발표",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "vIGA-AD 0/1과 2점 이상 감소(16주)",
+            "value": "38",
+            "unit": "퍼센트",
+            "arm": "KT-621 중간 용량",
+            "population": "위약 11퍼센트, p=0.0008",
+            "trial_id": "NCT07217015",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "회사 발표",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "결막염 낮은 용량 19.7퍼센트, 중간 13.1퍼센트, 높은 용량 11.1퍼센트. 중대 이상반응 4명 모두 무관. 중단 없음(결막염).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "회사 발표."
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "IL-4Rα 항체 dupilumab 300 mg(SOLO 1, 단독, 16주). IL4R 파일의 FDA 라벨 근거와 IL13 파일의 tralokinumab과 lebrikizumab도 참조한다.",
+        "trial_id": "NCT02277743",
+        "metrics": [
+          {
+            "name": "IGA 0/1과 2점 이상 감소(16주, 1차)",
+            "value": "38",
+            "unit": "퍼센트",
+            "arm": "dupilumab 격주(SOLO 1)",
+            "population": "중등도에서 중증 아토피 피부염 성인, 위약 10퍼센트(전체 SOLO 1 n=671)",
+            "trial_id": "NCT02277743",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S21"
+            ],
+            "note": "STAT6 시험과 직접 비교가 아니다. SOLO 2는 36퍼센트 대 8퍼센트(NCT02277769).",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S17",
+          "S21",
+          "S22"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "해당 없음. STAT6 프로그램의 중단 사례를 확인하지 못했다.",
+        "stage_stopped": "해당 없음",
+        "reason": {
+          "text": "조사 범위에서 중단된 STAT6 임상 프로그램을 찾지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "경구 STAT6 진영은 Kymera(2b상), Sanofi 2개(1상), Gilead와 LEO(전임상)로 이미 형성되었다. 후발 진입은 KT-621 3상 개시(2027년 중반)보다 늦어질수록 불리하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S5",
+          "S6",
+          "S4"
+        ]
+      },
+      {
+        "text": "비어 있는 범위는 호산구성 식도염, 만성 두드러기 등 dupilumab 승인 적응증의 경구 대체와 천식이다. 확인된 STAT6 임상은 천식(KT-621)뿐이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S6"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "KT-621 아토피 피부염 3상 개시와 규제 협의 결과",
+        "why_it_matters": "STAT6 가설의 첫 3상이며 경구 대체 가설과 분해 모달리티의 상업화 경로를 가른다.",
+        "expected_date": "2027년 중반까지(회사 계획)",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "event": "BREADTH 호산구성 천식 2b상 탑라인",
+        "why_it_matters": "피부 외 적응증 확장 여부를 정한다.",
+        "expected_date": "2027년 후반(회사 발표)",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Recludix Pharma",
+        "country": "미확인",
+        "stage": "REX-8756(SAR448755) 1상, Sanofi 제휴",
+        "funding": {
+          "text": "Sanofi로부터 첫 투약 시 2,000만 달러 마일스톤, 누적 수령 마일스톤 1.45억 달러, 추가 개발과 상업 마일스톤 12억 달러 초과와 두 자릿수 로열티 가능으로 보도되었다. 선급금은 보도에 없다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "2차 자료."
+        },
+        "source_ids": [
+          "S6"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Nurix Therapeutics",
+        "country": "미국(Brisbane, California, 보도자료 발신지)",
+        "stage": "SAR448272(NX-3911) 1상, Sanofi 단독 책임",
+        "funding": {
+          "text": "2019년 협력에서 선급 5,500만 달러와 확장 2,200만 달러, 2025-06 옵션 행사로 1,500만 달러 2건, 누적 약 1.39억 달러 수령, STAT6 프로그램에 대해 약 4.53억 달러 마일스톤 가능.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ],
+          "note": "회사 발표."
+        },
+        "source_ids": [
+          "S5"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-01",
+        "licensor": "LEO Pharma",
+        "licensee": "Gilead Sciences",
+        "asset": "LEO의 전임상 경구 STAT6 프로그램(억제제와 표적 단백질 분해제). Gilead는 경구 권리 전 세계, LEO는 피부과 국소 제형 권리와 미국 외 경구 피부과 공동 상업화 옵션 보유",
+        "upfront": "2.5억 달러",
+        "milestones": "선급금 포함 총 최대 17억 달러. 마일스톤 내역은 분리 공개되지 않음. 경구 매출 로열티는 LEO가 한 자릿수 후반에서 십대 중반 단계별로 받음",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ],
+        "deal_type": "license",
+        "value_total": "최대 17억 달러(선급금 2.5억 달러 포함)",
+        "date_precision": "month",
+        "note": "당사자 보도자료 원문 열람. 발표일은 URL 날짜 2025-01-11이며 후보 보고서의 2025-01-13과 달라 월 단위로 적었다. 본문은 날짜 대신 오늘이라고 쓴다. 단일 STAT6 프로그램 거래이므로 패키지 주의는 해당 없음."
+      },
+      {
+        "date": "2019",
+        "licensor": "Nurix Therapeutics",
+        "licensee": "Sanofi",
+        "asset": "STAT6를 포함한 분해제 협력(2025-06 옵션 행사로 STAT6 라이선스 연장), SAR448272 1상 개시 2026-08",
+        "upfront": "5,500만 달러(2019 협력), 확장 2,200만 달러",
+        "milestones": "STAT6 프로그램 약 4.53억 달러 가능, 로열티 가능. 2025-06 옵션 행사 1,500만 달러 2건. 1상 개시 1,000만 달러. 미국 공동 개발과 공동 판촉 옵션",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ],
+        "deal_type": "collaboration",
+        "value_total": "STAT6 프로그램 마일스톤 약 4.53억 달러(그 외 수령액 누적 약 1.39억 달러)",
+        "date_precision": "year",
+        "note": "2019 협력은 STAT6 외 표적을 포함할 수 있다. 협력 전체 총액은 이 보도자료에서 확인하지 못했다."
+      },
+      {
+        "date": "2026-01",
+        "licensor": "Recludix Pharma",
+        "licensee": "Sanofi",
+        "asset": "REX-8756(SAR448755) 경구 STAT6 억제제",
+        "upfront": "미확인",
+        "milestones": "누적 수령 1.45억 달러, 추가 12억 달러 초과 가능, 두 자릿수 로열티(보도 기준)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S6"
+        ],
+        "deal_type": "license",
+        "value_total": "미확인",
+        "date_precision": "month",
+        "note": "계약 체결일과 선급금은 2차 자료에서도 확인하지 못했다. 위 날짜는 1상 첫 투약 보도 월이다. 원문 미열람."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass와 Orange Book 접근 제한으로 특허를 조회하지 못했다. 후속 조회가 필요하다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "3상에서 KT-621의 EASI 개선이 dupilumab 계열을 앞서지 못하거나 장기 안전성 신호(감염, 림프종, 결막염 증가)가 나타나면 경구 STAT6 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S17"
+        ]
+      },
+      {
+        "text": "BROADEN2가 독립 논문에서 재현되지 않거나 효능 수치가 달라지면 현재 검증 수준(중)이 무너진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "KT-621 첫 3상 개시",
+        "expected_date": "2027년 중반까지(회사 계획)",
+        "source_ids": [
+          "S3"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "BREADTH 천식 2b상 탑라인",
+        "expected_date": "2027년 후반(회사 발표)",
+        "source_ids": [
+          "S3",
+          "S11"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "BROADEN2의 용량 반응이 단조롭지 않은 이유(중간 용량이 최고 용량보다 EASI 감소율이 높다)는 무엇이며 3상 용량은 어떻게 정해지는가.",
+      "등록 기록의 정원(200명)과 발표 인원(244명)이 다른 이유와 1차 평가변수 정의, 청소년 포함 비율은 무엇인가.",
+      "결막염 11에서 20퍼센트는 STAT6 분해의 on-target 효과인가, 경로 수준 효과인가, 위약 대비 증가폭은 얼마인가.",
+      "STAT6 분해의 장기 안전성(감염, 기생충 방어, 림프종, 생식과 발달)에 대한 동물 독성 자료는 무엇인가.",
+      "분해제와 비분해 억제제의 효능과 안전성 차이는 사람에서 어떻게 확인되는가.",
+      "천식과 다른 적응증에서 STAT6 약물의 효능 가설은 어떤 근거(1b상 호흡기 신호)로 뒷받침되는가.",
+      "Sanofi의 STAT6 프로그램 2개(SAR448272와 SAR448755)의 개발 일정과 적응증은 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "STAT6 억제는 dupilumab과 무엇이 다른가.",
+        "answer_logic": {
+          "text": "두 접근 모두 IL-4와 IL-13 신호를 함께 막는다. dupilumab은 세포 밖 수용체를 항체로, STAT6 약물은 세포 내 전사인자를 소분자로 차단한다. 경구 투여가 핵심 차별점이며 효능 동등성은 3상 이전에는 입증되지 않았다. IL4R 파일과 IL13 파일을 참조한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S17",
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S17",
+          "S3"
+        ]
+      },
+      {
+        "question": "기존 IL-33, TSLP 파일과 STAT6의 관계는 무엇인가.",
+        "answer_logic": {
+          "text": "IL-33와 TSLP는 2형 염증을 상위에서 여는 알라민이고 IL-4와 IL-13은 중간, STAT6는 IL-4와 IL-13 수용체 아래 전사인자다. 상위 차단제(tezepelumab 등)는 STAT6 약물과 경로 일부만 겹친다. IL33과 TSLP 파일을 참조한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "question": "Gilead와 LEO 거래의 금액은 STAT6의 가치인가.",
+        "answer_logic": {
+          "text": "단일 STAT6 전임상 프로그램 거래이며 선급 2.5억 달러와 총 최대 17억 달러는 선급금을 포함한다. 조건부 지급이 대부분이라 총액을 기대 가치로 읽으면 안 된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform STAT6 레코드",
+        "type": "타깃-질환 연관 데이터베이스",
+        "vendor_or_source": "Open Targets 26.12",
+        "note": "연관 질환 814건. 발현과 마우스 표현형은 조회하지 않았다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome IL-4와 IL-13 신호",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome R-HSA-6785807",
+        "note": "경로 제목 수준만 열람.",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "8602264",
+        "title": "Lack of IL-4-induced Th2 response and IgE class switching in mice with disrupted Stat6 gene",
+        "why": "STAT6 결손 마우스의 Th2 반응과 IgE 전환 소실. 전임상 유전적 제거 근거.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "37316763",
+        "title": "Autosomal Dominant STAT6 Gain of Function Causes Severe Atopy Associated with Lymphoma",
+        "why": "기능 획득 변이가 중증 아토피를 일으키는 인간 유전학 근거.",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "38238227",
+        "title": "Human germline gain-of-function in STAT6: from severe allergic disease to lymphoma and beyond",
+        "why": "STAT6 기능 획득 환자 집단 종합.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "23313952",
+        "title": "Identification of recurrent NAB2-STAT6 gene fusions in solitary fibrous tumor by integrative sequencing",
+        "why": "NAB2::STAT6 융합. 종양 맥락의 별도 변이(V3).",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "27690741",
+        "title": "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis",
+        "why": "같은 경로를 IL-4Rα로 차단한 표준 치료 비교 기준.",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "42246396",
+        "title": "Selective Targeting of STAT6: Recent Advances and Future Perspectives",
+        "why": "STAT6 표적 약물 종설(초록 수준 확인).",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "42801147",
+        "title": "The Multifaceted Roles of STAT6: Implications for Precision Immunotherapeutics",
+        "why": "STAT6 생물학 종설(제목만 확인).",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "39188021",
+        "title": "STAT4 and STAT6, their role in cellular and humoral immunity and in diverse human diseases",
+        "why": "STAT6 면역 역할 종설(제목만 확인).",
+        "source_ids": [
+          "S20"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000166888",
+      "title": "Open Targets Platform STAT6 타깃 레코드, 릴리스 26.12. 연관 질환 814건. 상염색체 우성 고IgE 증후군 6(점수 0.73, 유전 연관 0.86), 천식(전체 0.33, 유전 0.51), 알레르성 비염 0.27, 아토피 습진(전체 0.24, 유전 0.37). 체세포 돌연변이 점수는 고형 섬유성 종양과 림프종에서 높음",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-6785807",
+      "title": "Reactome Interleukin-4 and Interleukin-13 signaling(R-HSA-6785807), STAT6-mediated induction of chemokines(R-HSA-3249367), Differentiation of naive CD4+ T cells to T helper 2 cells(R-HSA-9976102). UniProt P42226 매핑 경로 제목만 열람",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-6785807"
+    },
+    {
+      "id": "S3",
+      "type": "company_release",
+      "value": "kymera-broaden2-2026-11-23",
+      "title": "Kymera Therapeutics 보도자료(2026-11-23). BROADEN2 2b상 KT-621 아토피 피부염 결과. 원문 열람",
+      "accessed": "2026-12-25",
+      "url": "https://investors.kymeratx.com/news-releases/news-release-details/kymera-therapeutics-announces-positive-results-broaden2-phase-2b"
+    },
+    {
+      "id": "S4",
+      "type": "company_release",
+      "value": "gilead-leo-stat6-2025-01",
+      "title": "Gilead와 LEO Pharma 보도자료(Business Wire, URL 날짜 2025-01-11, 후보 보고서 기재 2025-01-13). 경구 STAT6 프로그램 제휴. 원문 열람",
+      "accessed": "2026-12-25",
+      "url": "https://www.businesswire.com/news/home/20250111983856/en/Gilead-and-LEO-Pharma-Enter-Into-Strategic-Partnership-to-Accelerate-Development-of-Oral-STAT6-Program-With-Potential-in-Multiple-Inflammatory-Diseases"
+    },
+    {
+      "id": "S5",
+      "type": "company_release",
+      "value": "nurix-sanofi-stat6-2026-08-04",
+      "title": "Nurix Therapeutics 보도자료(2026-08-04, GlobeNewswire, BioSpace 게재본 열람). Sanofi의 STAT6 분해제 SAR448272(NX-3911) 1상 개시와 1,000만 달러 마일스톤",
+      "accessed": "2026-12-25",
+      "url": "https://www.biospace.com/press-releases/nurix-announces-10-million-milestone-payment-associated-with-initiation-of-a-phase-1-clinical-trial-of-a-stat6-degrader"
+    },
+    {
+      "id": "S6",
+      "type": "press",
+      "value": "dermatologytimes-recludix-2026-01-13",
+      "title": "Dermatology Times(2026-01-13). Recludix의 REX-8756(SAR448755) 1상 첫 투약과 Sanofi 마일스톤 보도(2차 자료)",
+      "accessed": "2026-12-25",
+      "url": "https://www.dermatologytimes.com/view/recludix-pharma-s-rex-8756-for-type-2-inflammatory-diseases-enters-first-human-trials"
+    },
+    {
+      "id": "S7",
+      "type": "press",
+      "value": "dermatologytimes-kt621-ph1b-2025-12-08",
+      "title": "Dermatology Times(2025-12-08). KT-621 BroADen 1b상(22명) STAT6 분해 보도(2차 자료, 회사 보고 수치)",
+      "accessed": "2026-12-25",
+      "url": "https://www.dermatologytimes.com/view/kt-621-produces-98-stat6-degradation-in-ad-patients"
+    },
+    {
+      "id": "S8",
+      "type": "nct",
+      "value": "NCT07217015",
+      "title": "BROADEN2 KT-621 중등도에서 중증 아토피 피부염 2b상. ClinicalTrials.gov 기재 ACTIVE_NOT_RECRUITING, 200명(회사 발표 244명과 다름), 1차 평가 EASI 변화",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT06945458",
+      "title": "KT-621 BroADen 1b상 단일군 공개, 아토피 피부염 22명. COMPLETED",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "nct",
+      "value": "NCT06673667",
+      "title": "KT-621 건강 성인 첫 사람 투여 1상. COMPLETED, 118명. 결과는 미열람",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "nct",
+      "value": "NCT07323654",
+      "title": "BREADTH KT-621 호산구성 천식 2b상. RECRUITING, 264명, 1차 평가 기관지확장제 투여 전 FEV1 변화, 1차 평가 완료 예정 2027-12",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT07677059",
+      "title": "KT-621 천식 장기 연장 시험. RECRUITING, 264명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "8602264",
+      "title": "Shimoda K 등. Lack of IL-4-induced Th2 response and IgE class switching in mice with disrupted Stat6 gene. Nature 1996",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "37316763",
+      "title": "Minskaia E 등. Autosomal Dominant STAT6 Gain of Function Causes Severe Atopy Associated with Lymphoma. J Clin Immunol 2023",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "38238227",
+      "title": "STAT6 Gain-of-Function International Consortium. Human germline gain-of-function in STAT6: from severe allergic disease to lymphoma and beyond. Trends Immunol 2024",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "23313952",
+      "title": "Robinson DR 등. Identification of recurrent NAB2-STAT6 gene fusions in solitary fibrous tumor by integrative sequencing. Nat Genet 2013",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "27690741",
+      "title": "Simpson EL 등. Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis. N Engl J Med 2016(SOLO 1, SOLO 2)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "42246396",
+      "title": "Liu H. Selective Targeting of STAT6: Recent Advances and Future Perspectives. Med Res Rev 2026(초록 수준만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "42801147",
+      "title": "Narvel H. The Multifaceted Roles of STAT6: Implications for Precision Immunotherapeutics. Immunotargets Ther 2026(제목만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "39188021",
+      "title": "Tolomeo M. STAT4 and STAT6, their role in cellular and humoral immunity and in diverse human diseases. Int Rev Immunol 2024(제목만 확인)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT02277743",
+      "title": "SOLO 1 dupilumab 단독 아토피 피부염 3상. COMPLETED, 671명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT02277769",
+      "title": "SOLO 2 dupilumab 단독 아토피 피부염 3상. COMPLETED, 708명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "other",
+      "value": "P42226",
+      "title": "UniProt P42226 STAT6_HUMAN(Open Targets 단백질 ID 기준)",
+      "accessed": "2026-12-25"
+    }
+  ]
+}

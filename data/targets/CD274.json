@@ -1,0 +1,3471 @@
+{
+ "schema_version": "1.1",
+ "target": {
+  "hgnc_symbol": "CD274",
+  "hgnc_id": "HGNC:17635",
+  "approved_name": "CD274 molecule",
+  "aliases": [
+   "PD-L1",
+   "PDL1",
+   "B7-H1",
+   "B7H1",
+   "PDCD1LG1",
+   "PDCD1L1",
+   "Programmed cell death 1 ligand 1",
+   "ADMIO5"
+  ],
+  "isoform_focus": "작용 범위: 이 파일은 PD-L1 단백질(CD274) 자체를 겨냥하는 항체와 이중특이를 다룬다. PD-1 쪽 항체는 PDCD1 파일, PD-L1 x VEGF-A 이중특이(pumitamig)의 주 항목은 VEGFA 파일이며 이 파일은 PD-L1 쪽 교차 참조다. PD-L1 항체는 PD-1과 B7-1(CD80) 결합을 막고 PD-L2 결합은 막지 않는다. 별칭 ADMIO5가 가리키는 희귀 유전 질환 근거는 확인하지 못했다. 이소형별 약물 구분은 이번에 확인하지 않았다.",
+  "ensembl_gene_id": "ENSG00000120217",
+  "uniprot": [
+   "Q9NZQ7"
+  ],
+  "locus": "9번 염색체 5,450,503-5,470,566 (Open Targets 좌표, 양성 가닥)",
+  "protein_family": "B7 계열 면역글로불린 상과 제1형 막통과 단백질. PD-1(PDCD1)과 B7-1(CD80)의 리간드이며 세포막과 일부 엔도솜 막, 분비 형태가 보고된다(Open Targets 세포 위치 항목)."
+ },
+ "review": {
+  "status": "초안",
+  "last_reviewed": "2026-12-25",
+  "grades_confirmed_by_user": false,
+  "one_line_confirmed_by_user": false,
+  "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 이 파일은 PD-L1 항체와 그 밖의 조합을 중심으로 쓰고 PD-1 항체는 PDCD1 파일, PD-L1 x VEGF의 주 항목은 VEGFA 파일을 가리킨다. 공통 증거(소세포폐암과 폐암 3상)가 PD-1 축 파일과 겹치지 않도록 PD-L1 약물에 한정해 서술했다."
+ },
+ "data_versions": {
+  "open_targets": "26.12 (조회 2026-12-25)",
+  "clinicaltrials_gov_accessed": "2026-12-25",
+  "fda_label_effective": {
+   "TECENTRIQ": "2026-11-13",
+   "TECENTRIQ HYBREZA": "2026-11-13",
+   "BAVENCIO": "2026-09-22",
+   "IMFINZI": "2026-11-13",
+   "UNLOXCYT": "2026-09-21"
+  },
+  "pubmed_searched": "2026-12-25",
+  "pathway_db": {
+   "reactome": "ContentService 데이터베이스 버전 99, Open Targets 교차 참조 경로 6개의 이름 확인, 조회일 2026-12-25",
+   "signor": "getData(Q9NZQ7) 조회일 2026-12-25. 관계 30건 반환",
+   "wikipathways": "미조회"
+  }
+ },
+ "summary": {
+  "one_line_judgment": {
+   "text": "제안, 사용자 확정 필요. PD-L1은 PD-1과 짝인 리간드이며 PD-L1 차단 항체 4개가 미국 승인이고 소세포폐암, 간세포암, 요로상피암, 폐암 병용에서 무작위 3상 생존 이점으로 검증이 끝났다. 신규 항체는 PD-1 항체 8개와 PD-L1 항체 4개에 막혀 차별화가 어렵고 기회는 이중특이(PD-L1 x VEGF)와 PD-L1 유전자 증폭 림프종 같은 좁은 범위에 있으나 이중특이의 3상 결과는 아직 없다. PD-1 항체는 PDCD1 파일, PD-L1 x VEGF는 VEGFA 파일이 주 항목이다.",
+   "kind": "analysis",
+   "certainty": "unverified",
+   "source_ids": [
+    "S1",
+    "S12",
+    "S13",
+    "S14",
+    "S10"
+   ],
+   "note": "에이전트 제안이며 사용자가 확정하기 전까지 unverified로 둔다."
+  },
+  "key_risks": [
+   {
+    "text": "PD-L1 항체의 면역 매개 이상반응(폐렴, 대장염, 간염, 내분비, 신염, 피부, 이식 거부)은 중증 또는 치명적일 수 있다. 4개 약물 모두 같은 경고와 주의를 둔다. 라벨에 상자 경고 필드는 없다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S1",
+     "S3",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "text": "PACIFIC에서 이상반응으로 인한 약물 중단이 durvalumab 15.4퍼센트 대 위약 9.8퍼센트로 10퍼센트를 넘었다. JAVELIN Bladder 100에서 3등급 이상 이상반응이 avelumab 47.4퍼센트 대 대조 25.2퍼센트였다. 서로 다른 임상의 수치이며 직접 비교할 수 없다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S15",
+     "S16"
+    ]
+   },
+   {
+    "text": "IMvigor211은 IC2/3 군에서 전체생존이 유의하지 않아(위험비 0.87, p=0.41) 위계 검정이 중단되었다. PD-L1 발현이 반응을 일관되게 예측하지 않는다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S17"
+    ]
+   },
+   {
+    "text": "PD-L1 x VEGF 이중특이의 가치는 3상 결과가 나오기 전까지 기대에 기반하며 PD-1 x VEGF의 미국 완전 회신 서한(VEGFA, PDCD1 파일)과 같은 규제 위험을 공유할 수 있다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S9",
+     "S10"
+    ]
+   },
+   {
+    "text": "PD-L1 항체는 PD-L2 결합을 막지 않고 항체 Fc 기능(cosibelimab은 ADCC와 CDC 가능한 IgG1)이 약물마다 달라 PD-1 항체와 안전성 양상이 같다고 가정할 수 없다. 약물별 직접 비교는 확인하지 못했다.",
+    "kind": "analysis",
+    "certainty": "unverified",
+    "source_ids": [
+     "S18"
+    ]
+   }
+  ],
+  "next_catalysts": [
+   {
+    "event": "pumitamig(BNT327)의 SCLC 1차 3상(NCT06712355)과 III기 NSCLC durvalumab 대조 3상(NCT07361497) 첫 결과",
+    "expected_date": "미확인",
+    "basis": "결과 공개 시점은 확인하지 못했다",
+    "certainty": "unverified",
+    "source_ids": [
+     "S10",
+     "S19"
+    ]
+   },
+   {
+    "event": "cosibelimab EU 승인 여부(Sun Pharma CVR 조건)",
+    "expected_date": "미확인",
+    "basis": "CVR 지급 조건은 cosibelimab의 EU 또는 유럽 5개국 승인이다. 기한은 확인하지 못했다",
+    "certainty": "unverified",
+    "source_ids": [
+     "S20"
+    ]
+   }
+  ],
+  "axes": {
+   "validation_level": {
+    "grade": "상",
+    "rationale": [
+     {
+      "text": "PD-L1 항체가 소세포폐암(IMpower133 사망 위험비 0.70, CASPIAN 0.73), 간세포암(IMbrave150 0.58), 요로상피암 유지(JAVELIN Bladder 100 0.69)에서 무작위 3상 전체생존 이점을 보였다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S12",
+       "S13",
+       "S14",
+       "S16"
+      ]
+     },
+     {
+      "text": "III기 NSCLC(PACIFIC)에서 무진행생존 16.8개월 대 5.6개월(위험비 0.52), 절제 NSCLC 보조요법(IMpower010)에서 무질병생존 이점이 있고 모두 FDA 승인 라벨에 있다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15",
+       "S6",
+       "S2",
+       "S1"
+      ]
+     },
+     {
+      "text": "PD-L1 선별 NSCLC에서 최고 발현군 전체생존 20.2개월 대 13.1개월(IMpower110).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S5"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "IMvigor211은 IC2/3 군에서 전체생존이 유의하지 않았다(위험비 0.87, p=0.41).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S17"
+      ]
+     },
+     {
+      "text": "검증은 PD-L1 차단 일반의 가설이며 PD-L1 발현이 선별 지표로 일관되게 작동하지 않는다. 유전자 변이로 선별한 아형(V4)과 이중특이(V5)는 대조군 자료가 없다.",
+      "kind": "analysis",
+      "certainty": "estimate"
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "노드 등급은 범위 중 가장 앞선 범위(V1, V2, V3가 상)의 등급이다. 가설 입증의 상당 부분이 PD-1 축과 겹쳐 PDCD1 파일과 같은 증거를 공유한다. 사용자 확정 필요.",
+    "by_scope": [
+     {
+      "scope_type": "variant",
+      "scope": "V1 전체(구분 없음)",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "IMpower133(사망 위험비 0.70), CASPIAN(0.73), IMbrave150(0.58), JAVELIN Bladder 100(0.69) 등 무작위 3상 전체생존 이점과 FDA 승인 4개.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S12",
+         "S13",
+         "S14",
+         "S16",
+         "S1"
+        ]
+       }
+      ],
+      "representative": true,
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V2 PD-L1 고발현 NSCLC",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "IMpower110 최고 발현군 중앙 전체생존 20.2개월 대 13.1개월(위험비 0.59)이며 라벨이 단독요법을 인정한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S5",
+         "S1"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V3 PD-L1 1퍼센트 이상 보조요법",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "IMpower010 PD-L1 1퍼센트 이상 II-IIIA기 무질병생존 위험비 0.66, 이 시험은 3상 1차 평가변수 위계 충족이며 승인되었다. 전체생존 성숙은 별도(제목만 확인).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S6",
+         "S1"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종",
+      "grade": "하",
+      "basis": [
+       {
+        "text": "PD-L1 항체의 이 아형 대조군 자료를 찾지 못했다. 변이와 PD-L1 발현의 연관만 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S7",
+         "S8"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V4"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V5 이중특이와 융합",
+      "grade": "하",
+      "basis": [
+       {
+        "text": "PD-L1 x VEGF 이중특이는 3상 진행 중이며 결과가 없고 PD-L1 x 4-1BB는 중단되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S10",
+         "S11"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V5"
+      ]
+     }
+    ],
+    "grade_range": {
+     "highest": {
+      "grade": "상",
+      "scope": "V1 전체(구분 없음)"
+     },
+     "lowest": {
+      "grade": "하",
+      "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종"
+     }
+    }
+   },
+   "competition": {
+    "grade": "상",
+    "rationale": [
+     {
+      "text": "미국 승인 PD-L1 항체 4개(atezolizumab 2016-05-18, avelumab 2017-03-23, durvalumab 2017-05-01, cosibelimab 2024-12-13)와 atezolizumab 피하 제형(2024-09-12), EU 승인 sugemalimab(2024-07-24).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S1",
+       "S3",
+       "S2",
+       "S4",
+       "S25",
+       "S21"
+      ]
+     },
+     {
+      "text": "3상 경쟁은 pumitamig(SCLC 1차, III기 NSCLC 등), adebrelimab, envafolimab, sugemalimab 등이다. PD-1 쪽 경쟁(승인 8개)은 PDCD1 파일을 따른다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S10",
+       "S19",
+       "S22",
+       "S23",
+       "S26"
+      ]
+     },
+     {
+      "text": "대형 제약사가 참여한다(Roche의 Genentech, AstraZeneca, EMD Serono와 Pfizer, Bristol Myers Squibb, BioNTech, Sun Pharma).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S1",
+       "S2",
+       "S3",
+       "S19",
+       "S20"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "중국 개발 PD-L1 항체의 승인 지역과 프로그램 전수는 집계하지 않았다. 일부 프로그램은 PD-1 파일과 중복 집계된다.",
+      "kind": "analysis",
+      "certainty": "estimate"
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "집계 기준일 2026-12-25. 연구자 주도 임상은 제외했다. 노드 등급은 가장 치열한 범위(V1, V2가 상)다. 사용자 확정 필요.",
+    "by_scope": [
+     {
+      "scope_type": "variant",
+      "scope": "V1 전체(구분 없음)",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "PD-L1 항체 승인 4개(atezolizumab 2016, avelumab 2017, durvalumab 2017, cosibelimab 2024)와 sugemalimab(EU) 외에 3상 경쟁이 adebrelimab, envafolimab, sugemalimab, pumitamig 등이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S1",
+         "S3",
+         "S2",
+         "S4",
+         "S21",
+         "S22",
+         "S23",
+         "S10"
+        ]
+       }
+      ],
+      "representative": true,
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V2 PD-L1 고발현 NSCLC",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "atezolizumab 단독이 승인이고 PD-1 항체(pembrolizumab 등, PDCD1 파일)와 pumitamig 대 pembrolizumab 3상이 경쟁한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S1",
+         "S19"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V3 PD-L1 1퍼센트 이상 보조요법",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "승인은 atezolizumab 1개이며 같은 설정의 PD-1 항체 보조요법은 PDCD1 파일을 따른다. PD-L1 쪽 후발 3상은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S1"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종",
+      "grade": "하",
+      "basis": [
+       {
+        "text": "승인 약물과 3상이 확인되지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V4"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V5 이중특이와 융합",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "pumitamig는 3상이 다수이나 약물 단위로는 1개다. HLX37은 2/3상 모집 전이며 표적 구성은 등록 기록에 없다. 승인된 PD-L1 x VEGF는 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S10",
+         "S19",
+         "S24"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V5"
+      ]
+     }
+    ],
+    "grade_range": {
+     "highest": {
+      "grade": "상",
+      "scope": "V1 전체(구분 없음)"
+     },
+     "lowest": {
+      "grade": "하",
+      "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종"
+     }
+    }
+   },
+   "safety": {
+    "grade": "중",
+    "rationale": [
+     {
+      "text": "4개 약물 라벨 모두 면역 매개 이상반응을 경고와 주의에 두며 상자 경고 필드는 없다. IMpower010에서 atezolizumab 관련 3, 4등급 11퍼센트, 5등급 1퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S1",
+       "S3",
+       "S2",
+       "S4",
+       "S6"
+      ]
+     },
+     {
+      "text": "IMpower110에서 3, 4등급 이상반응이 atezolizumab 30.1퍼센트 대 화학요법 52.5퍼센트였다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S5"
+      ]
+     },
+     {
+      "text": "PD-L1은 항원 제시 세포, 활성 T 세포, 심장과 폐 등 비림프 조직에서도 발현이 보고된다. 반면 정상 인간 조직에서 B7-H1이 대식세포 계열 외에는 없다는 보고도 있다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S27",
+       "S28",
+       "S29"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "PACIFIC에서 이상반응 약물 중단이 durvalumab 15.4퍼센트로 위약 9.8퍼센트보다 높고 JAVELIN Bladder 100에서 3등급 이상 이상반응이 47.4퍼센트 대 25.2퍼센트였다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15",
+       "S16"
+      ]
+     },
+     {
+      "text": "PD-L1 결손 마우스는 자가면역 뇌척수염 감수성이 높아 PD-L1이 말초 관용에 기여함을 보인다. 계열 면역 매개 독성은 이와 같은 기전에서 나온다.",
+      "kind": "analysis",
+      "certainty": "estimate",
+      "source_ids": [
+       "S28"
+      ]
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "범위가 모두 중이어서 by_scope를 쓰지 않았다. 독성 중단율 10퍼센트 미만 요건이 PACIFIC에서 충족되지 않아 판단이 갈린다(상위 모델 검토 필요). 병용(화학요법, bevacizumab)과 이중특이는 별도 독성 가능성이 있다. 사용자 확정 필요."
+   },
+   "differentiation": {
+    "grade": "하",
+    "rationale": [
+     {
+      "text": "PD-L1 항체 4개와 PD-1 항체 8개, 피하 제형이 이미 있어 단독 항체의 효능, 안전성, 투여 편의 공백이 작다.",
+      "kind": "analysis",
+      "certainty": "estimate",
+      "source_ids": [
+       "S1",
+       "S25"
+      ]
+     },
+     {
+      "text": "남은 공백은 PD-L1 x VEGF 등 이중특이와 PD-L1 유전자 변이 선별이다. 이중특이는 선행 프로그램이 3상에 먼저 있다.",
+      "kind": "analysis",
+      "certainty": "estimate",
+      "source_ids": [
+       "S10",
+       "S24"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "PD-L1 차단이 PD-L2 결합을 막지 않고 B7-1(CD80) 상호작용을 막는 차이가 PD-1 항체와의 기전 차이다. 이 차이가 임상 결과 차이로 이어진다는 직접 비교는 확인하지 못했다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+       "S30"
+      ]
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "노드 등급은 범위 중 가장 낮은 범위(V1, V2, V3가 하)의 등급이며 가장 앞선 범위(V4, V5, 중)는 grade_range에 병기한다. 사용자 확정 필요.",
+    "by_scope": [
+     {
+      "scope_type": "variant",
+      "scope": "V1 전체(구분 없음)",
+      "grade": "하",
+      "basis": [
+       {
+        "text": "PD-1 항체 8개와 PD-L1 항체 4개, 피하 제형(TECENTRIQ HYBREZA)이 갖춰져 있고 이상반응 프로파일이 같은 계열이다. 신규 PD-L1 단독 항체의 공백은 작다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S1",
+         "S25",
+         "S2"
+        ]
+       }
+      ],
+      "representative": true,
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V2 PD-L1 고발현 NSCLC",
+      "grade": "하",
+      "basis": [
+       {
+        "text": "PD-1 항체 단독(PDCD1 파일)과 atezolizumab 단독이 이 군을 선점했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S1"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V3 PD-L1 1퍼센트 이상 보조요법",
+      "grade": "하",
+      "basis": [
+       {
+        "text": "승인 보조요법이 PD-1과 PD-L1 양쪽에 있어 남은 공백이 적다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S1"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "PD-L1 유전자 변이로 선별한 시험이 없어 비어 있다. 다만 호지킨 림프종 등은 PD-1 항체가 이미 쓰인다(PDCD1 파일).",
+        "kind": "analysis",
+        "certainty": "estimate"
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V4"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V5 이중특이와 융합",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "PD-L1 x VEGF는 BNT327, HLX37 등이 선행해 주요 경쟁자가 선점했으나 미국 승인 약물이 없고 PD-1 x VEGF의 규제 지연이 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S10",
+         "S24"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V5"
+      ]
+     }
+    ],
+    "grade_range": {
+     "highest": {
+      "grade": "중",
+      "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종"
+     },
+     "lowest": {
+      "grade": "하",
+      "scope": "V1 전체(구분 없음)"
+     }
+    }
+   }
+  }
+ },
+ "target_understanding": {
+  "identity": [
+   {
+    "text": "CD274는 9번 염색체 9p24.1 위치(5.45 Mb)의 단백질 암호 유전자이며 PD-L1(B7-H1)을 만든다. 세포막 제1형 막통과 단백질이며 PD-1의 리간드다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S31",
+     "S27"
+    ]
+   },
+   {
+    "text": "작용 범위: 약물은 PD-L1 세포외 도메인에 결합해 PD-1과 B7-1(CD80)과의 결합을 막는다. PD-L2 결합은 막지 않는다. PD-1 쪽 약물은 PDCD1 파일, PD-L1 x VEGF는 VEGFA 파일이 주 항목이다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S30",
+     "S18"
+    ]
+   }
+  ],
+  "physiological_role": [
+   {
+    "text": "PD-L1은 항원 제시 세포와 활성 T 세포 등에 발현되며 PD-1 결합으로 T 세포 수용체 신호와 증식, 사이토카인 분비를 억제해 말초 관용을 유지한다. 심장과 폐 같은 비림프 조직 발현도 보고되었다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S27"
+    ]
+   },
+   {
+    "text": "PD-L1은 B7-1과도 특이적으로 결합해 T 세포 활성화를 억제한다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S30"
+    ]
+   },
+   {
+    "text": "PD-L1 결손 마우스는 CD4와 CD8 T 세포 반응이 높고 실험적 자가면역 뇌척수염 감수성으로 바뀐다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S28"
+    ]
+   }
+  ],
+  "pathologic_mechanism": [
+   {
+    "text": "종양세포의 PD-L1 발현은 항원 특이 T 세포의 세포사멸을 늘리고 종양 성장을 촉진한다. 마우스 골수종 성장은 항-PD-L1 항체로 억제되었다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S29",
+     "S32"
+    ]
+   },
+   {
+    "text": "PD-L1 발현은 유전자 증폭(9p24.1)과 3' UTR 파괴 구조 변이로 높아질 수 있고 JAK2 증폭이 유도를 더한다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S7",
+     "S8"
+    ]
+   }
+  ],
+  "causal_diseases": [
+   {
+    "name": "갑상선 기능 저하증(CD274 유전 연관, 방향성 미확인)",
+    "evidence_level": "하",
+    "basis": {
+     "text": "Open Targets 유전 연관 점수가 hypothyroidism 0.64, ulcerative colitis 0.54, myxedema 0.40이다. 공동국재화와 방향성은 이번에 확인하지 않았다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S31"
+     ]
+    },
+    "variant_ids": [
+     "V1"
+    ]
+   }
+  ],
+  "therapeutic_indications": [
+   {
+    "name": "비소세포폐암(PD-L1 선별 단독, 보조, 병용, III기 공고)",
+    "stage": "승인",
+    "basis": {
+     "text": "TECENTRIQ와 IMFINZI 라벨에 NSCLC 적응증이 여럿 있다(보조 PD-L1 1퍼센트 이상, 1차 고발현 단독, bevacizumab과 화학요법 병용, III기 공고 등).",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S2"
+     ]
+    },
+    "variant_ids": [
+     "V1",
+     "V2",
+     "V3"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "소세포폐암(확장기 1차 병용, 제한기 공고, lurbinectedin 유지)",
+    "stage": "승인",
+    "basis": {
+     "text": "TECENTRIQ와 IMFINZI 라벨 적응증. IMpower133, CASPIAN 3상.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S2",
+      "S12",
+      "S13"
+     ]
+    },
+    "variant_ids": [
+     "V1"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "간세포암, 담도암, 요로상피암, 신세포암, Merkel 세포암, 피부 편평세포암 등",
+    "stage": "승인",
+    "basis": {
+     "text": "TECENTRIQ(HCC + bevacizumab 등), IMFINZI(HCC + tremelimumab, 담도암, 방광암 등), BAVENCIO(Merkel 세포암, 요로상피 유지, 신세포암 + axitinib), UNLOXCYT(피부 편평세포암) 라벨에 적응증이 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    "variant_ids": [
+     "V1"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "호지킨 림프종, 종격동 거대 B세포 림프종 등 CD274 증폭 림프종",
+    "stage": "임상",
+    "basis": {
+     "text": "PD-L1 유전자 변이 선별 시험은 확인하지 못했다. 변이와 PD-L1 발현의 연관 근거만 있다.",
+     "kind": "fact",
+     "certainty": "unverified",
+     "source_ids": [
+      "S7"
+     ]
+    },
+    "variant_ids": [
+     "V4"
+    ]
+   },
+   {
+    "name": "PD-L1 x VEGF 이중특이 적응증(소세포폐암 1차, NSCLC, 삼중음성 유방암 등)",
+    "stage": "임상",
+    "basis": {
+     "text": "pumitamig 3상이 SCLC 1차와 III기 NSCLC 등으로 등록되어 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S10",
+      "S19"
+     ]
+    },
+    "variant_ids": [
+     "V5"
+    ]
+   }
+  ],
+  "therapeutic_principle": [
+   {
+    "text": "항체가 PD-L1에 결합해 PD-1과 B7-1과의 결합을 막아 T 세포의 억제 신호를 풀고 항종양 T 세포 반응을 회복시킨다. 단 PD-L2 결합은 막지 않는다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S27",
+     "S30",
+     "S32"
+    ]
+   },
+   {
+    "text": "cosibelimab은 기능이 있는 Fc를 가진 IgG1 항체로 ADCC와 CDC를 유도할 수 있다고 기술된다. 다른 PD-L1 항체의 Fc 기능은 약물별로 확인하지 않았다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S18"
+    ]
+   }
+  ],
+  "modulation_effects": {
+   "direct_binders": [
+    {
+     "text": "미국 승인 PD-L1 결합 약물은 atezolizumab(피하 제형 포함), avelumab, durvalumab, cosibelimab이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S3",
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "pathways": [
+    {
+     "text": "Reactome 경로 Co-inhibition by PD-1(R-HSA-389948)과 PD-L1 번역 조절, GSK3B와 SPOP 매개 분해, AMPK 유도 ERAD와 리소좀 분해, 당화와 세포막 이동(R-HSA-9909620, 9929356, 9929491, 9931269, 9931295)이 CD274에 매핑된다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S33"
+     ]
+    }
+   ],
+   "mouse_phenotypes": [
+    {
+     "text": "Open Targets는 마우스 표현형 42건을 기록한다. Cd274 결손 마우스는 T 세포 반응이 높고 자가면역 뇌척수염에 취약하다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S31",
+      "S28"
+     ]
+    }
+   ],
+   "cell_line_dependency": [
+    {
+     "text": "PD-L1은 T 세포와 상호작용하는 면역 조절 리간드이며 암세포주 의존성(DepMap) 지표가 적용되지 않는다. 이번에 조회하지 않았다.",
+     "kind": "analysis",
+     "certainty": "unverified"
+    }
+   ],
+   "expected_by_modality": [
+    {
+     "text": "항-PD-L1 단독 항체는 PD-1 신호를 막아 여러 암에서 생존을 개선했다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S12",
+      "S16",
+      "S14"
+     ]
+    },
+    {
+     "text": "PD-L1 x VEGF 이중특이는 PD-1 신호 차단과 VEGF 차단을 함께 노린다. 3상 결과는 아직 없다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S10"
+     ]
+    }
+   ],
+   "key_downstream": [
+    {
+     "text": "PD-1 결합 후 PTPN11(SHP-2) 동원, 공동 자극(CD28) 신호 억제로 이어진다(PDCD1 파일 참조). PD-L1 쪽에서는 CMTM6와 CMTM4가 안정화하고 GSK3B, SPOP, ARIH1이 분해를 촉진한다(SIGNOR).",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S34",
+      "S33"
+     ]
+    }
+   ],
+   "pd_marker_candidates": [
+    {
+     "text": "후보로 종양 PD-L1 발현(TC, IC 점수), 순환 PD-L1, 면역 침윤이다. 약물별 PD 마커는 이번에 확인하지 않았다.",
+     "kind": "analysis",
+     "certainty": "unverified",
+     "source_ids": [
+      "S35"
+     ]
+    }
+   ],
+   "bypass_and_compensation": [
+    {
+     "text": "PD-1 다른 리간드 PD-L2, 다른 억제 수용체(LAG-3, TIGIT, CTLA-4)와의 신호 중첩이 보상 가설이다. TIGIT 병용 SKYSCRAPER-01(NCT04294810)은 CT.gov에 완료로 등록되어 있으며 결과는 이번에 확인하지 않았다.",
+     "kind": "analysis",
+     "certainty": "unverified"
+    }
+   ]
+  },
+  "downstream_signaling": {
+   "core_axis": [
+    {
+     "text": "PD-L1이 PD-1에 결합하면 PD-1의 ITSM이 인산화되고 PTPN11이 동원되어 TCR과 CD28 신호가 약해진다. 이 축의 PD-1 쪽 상세는 PDCD1 파일이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S33",
+      "S27"
+     ]
+    },
+    {
+     "text": "PD-L1 단백질은 CMTM6와 CMTM4로 안정화되고 GSK3B, SPOP, ARIH1, ITCH, STUB1이 분해를 유도하며 당화(STT3, B3GNT3)가 안정성에 관여한다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S34"
+     ]
+    }
+   ],
+   "auto_network": {
+    "generated_on": "2026-12-25",
+    "note": "SIGNOR getData(Q9NZQ7) 30건을 그대로 옮겼다. 점수 0.7 이상 상, 0.4 이상 중, 그 미만 하로 나눴다. Reactome은 경로 단위만 확인했고 반응 단위 간선은 만들지 않았다. WikiPathways는 미조회.",
+    "edges": [
+     {
+      "source": "CMTM6",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "중",
+      "db": "signor",
+      "db_id": "SIGNOR-274980",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.461. 효과 up-regulates quantity by stabilization. 기전 stabilization. 근거 PMID 28813410.",
+      "interaction_type": "stabilization",
+      "score": 0.461
+     },
+     {
+      "source": "GSK3B",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-277276",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.3. 효과 down-regulates quantity by destabilization. 기전 phosphorylation. 근거 PMID 27572267.",
+      "interaction_type": "phosphorylation",
+      "score": 0.3
+     },
+     {
+      "source": "SPOP",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274978",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.323. 효과 down-regulates quantity. 기전 ubiquitination. 근거 PMID 29160310.",
+      "interaction_type": "ubiquitination",
+      "score": 0.323
+     },
+     {
+      "source": "STT3A",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274975",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by stabilization. 기전 glycosylation. 근거 PMID 29765039.",
+      "interaction_type": "glycosylation",
+      "score": 0.2
+     },
+     {
+      "source": "B3GNT3",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-275390",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates activity. 기전 glycosylation. 근거 PMID 29438695.",
+      "interaction_type": "glycosylation",
+      "score": 0.2
+     },
+     {
+      "source": "GSK3B",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-279047",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.3. 효과 down-regulates quantity. 기전 phosphorylation. 근거 PMID 27572267.",
+      "interaction_type": "phosphorylation",
+      "score": 0.3
+     },
+     {
+      "source": "FOXP3",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "중",
+      "db": "signor",
+      "db_id": "SIGNOR-277728",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.462. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 38339310.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.462
+     },
+     {
+      "source": "NEK2",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-277314",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by stabilization. 기전 phosphorylation. 근거 PMID 34315872.",
+      "interaction_type": "phosphorylation",
+      "score": 0.2
+     },
+     {
+      "source": "COPS5",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274977",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by stabilization. 기전 deubiquitination. 근거 PMID 27866850.",
+      "interaction_type": "deubiquitination",
+      "score": 0.2
+     },
+     {
+      "source": "ITCH",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-278815",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 down-regulates quantity by destabilization. 기전 ubiquitination. 근거 PMID 35638972.",
+      "interaction_type": "ubiquitination",
+      "score": 0.2
+     },
+     {
+      "source": "B3GNT3",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-275389",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates activity. 기전 glycosylation. 근거 PMID 29438695.",
+      "interaction_type": "glycosylation",
+      "score": 0.2
+     },
+     {
+      "source": "STUB1",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274979",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 down-regulates quantity by destabilization. 기전 destabilization. 근거 PMID 28813410.",
+      "interaction_type": "destabilization",
+      "score": 0.2
+     },
+     {
+      "source": "GSK3B",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-277275",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.3. 효과 down-regulates quantity by destabilization. 기전 phosphorylation. 근거 PMID 27572267.",
+      "interaction_type": "phosphorylation",
+      "score": 0.3
+     },
+     {
+      "source": "CD274",
+      "target": "PDCD1",
+      "effect": "결합",
+      "evidence_level": "상",
+      "db": "signor",
+      "db_id": "SIGNOR-82604",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.939. 효과 up-regulates. 기전 binding. 근거 PMID 11015443.",
+      "interaction_type": "binding",
+      "score": 0.939
+     },
+     {
+      "source": "STAT3",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "중",
+      "db": "signor",
+      "db_id": "SIGNOR-259188",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.458. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 27141364.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.458
+     },
+     {
+      "source": "ARIH1",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-278582",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 down-regulates quantity by destabilization. 기전 ubiquitination. 근거 PMID 33879767.",
+      "interaction_type": "ubiquitination",
+      "score": 0.2
+     },
+     {
+      "source": "GSK3A",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-277552",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 down-regulates quantity by destabilization. 기전 phosphorylation. 근거 PMID 33879767.",
+      "interaction_type": "phosphorylation",
+      "score": 0.2
+     },
+     {
+      "source": "CTNNB1",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-282835",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.285. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 37658376.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.285
+     },
+     {
+      "source": "TCF7",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-282836",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 37658376.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.2
+     },
+     {
+      "source": "LEF1",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-282837",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 37658376.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.2
+     },
+     {
+      "source": "TCF7L2",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-282840",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 37658376.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.2
+     },
+     {
+      "source": "HIF1A",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-259092",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.279. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 27141364.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.279
+     },
+     {
+      "source": "CMTM4",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274981",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.346. 효과 up-regulates quantity by stabilization. 기전 stabilization. 근거 PMID 28813410.",
+      "interaction_type": "stabilization",
+      "score": 0.346
+     },
+     {
+      "source": "NEK2",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-277315",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by stabilization. 기전 phosphorylation. 근거 PMID 34315872.",
+      "interaction_type": "phosphorylation",
+      "score": 0.2
+     },
+     {
+      "source": "STT3B",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274976",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by stabilization. 기전 glycosylation. 근거 PMID 29765039.",
+      "interaction_type": "glycosylation",
+      "score": 0.2
+     },
+     {
+      "source": "KMT2C",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-260040",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 30385408.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.2
+     },
+     {
+      "source": "FKBP5",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274973",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by expression. 기전 catalytic activity. 근거 PMID 28978117.",
+      "interaction_type": "catalytic activity",
+      "score": 0.2
+     },
+     {
+      "source": "SCF-betaTRCP",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-277277",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 down-regulates quantity by destabilization. 기전 polyubiquitination. 근거 PMID 27572267.",
+      "interaction_type": "polyubiquitination",
+      "score": 0.2
+     },
+     {
+      "source": "ARIH1",
+      "target": "CD274",
+      "effect": "억제",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-277553",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 down-regulates quantity by destabilization. 기전 polyubiquitination. 근거 PMID 33879767.",
+      "interaction_type": "polyubiquitination",
+      "score": 0.2
+     },
+     {
+      "source": "SIGMAR1",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-274974",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by stabilization. 기전 stabilization. 근거 PMID 29117944.",
+      "interaction_type": "stabilization",
+      "score": 0.2
+     },
+     {
+      "source": "YBX1",
+      "target": "CD274",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-282632",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 효과 up-regulates quantity by expression. 기전 transcriptional regulation. 근거 PMID 40083936.",
+      "interaction_type": "transcriptional regulation",
+      "score": 0.2
+     }
+    ]
+   },
+   "figure": {
+    "path": "미확인",
+    "caption": "PD-L1 신호와 차단 지점 그림. PD-L1이 PD-1과 B7-1에 결합해 T 세포를 억제하는 경로, PD-L1 안정화(CMTM6)와 분해(GSK3B, SPOP) 조절, 항-PD-L1 항체와 PD-L1 x VEGF 이중특이의 차단 지점을 함께 표시",
+    "status": "미작성"
+   }
+  }
+ },
+ "validity": {
+  "human_genetics": {
+   "grade": "하",
+   "rationale": [
+    {
+     "text": "Open Targets 유전 연관 점수는 hypothyroidism 0.64, ulcerative colitis 0.54, myxedema 0.40, neoplasm 0.19이며 점수는 데이터 유형별 근거의 강도를 보이는 것이지 인과의 증명이 아니다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S31"
+     ]
+    },
+    {
+     "text": "종양 쪽 유전 근거는 9p24.1 증폭(호지킨, 종격동 거대 B세포 림프종)과 3' UTR 파괴 구조 변이(성인 T 세포 백혈병과 림프종 27퍼센트, DLBCL 8퍼센트, 위 선암 2퍼센트)이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S7",
+      "S8"
+     ]
+    }
+   ],
+   "counter_evidence": [
+    {
+     "text": "GWAS 연관의 공동국재화와 방향성은 확인하지 못했다. 별칭 ADMIO5가 가리키는 희귀 유전 질환 근거는 확인하지 못했다. 자가면역 연관은 PD-L1 차단의 치료 방향(면역 활성화)과 반대 방향일 수 있다.",
+     "kind": "analysis",
+     "certainty": "unverified"
+    }
+   ],
+   "assessed_on": "2026-12-25",
+   "confirmed_by_user": false,
+   "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 체세포 증폭과 구조 변이는 특정 림프종과 암의 드라이버 근거이나 Cancer Gene Census 등급은 이번에 확인하지 않아 하로 낮게 제안했다. 사용자 확정 필요.",
+   "indication_support": {
+    "value": "부분",
+    "note": "9p24.1 증폭과 3' UTR 변이가 호지킨 림프종 등 일부 림프종의 PD-L1 과발현 원인이지만 승인 PD-L1 항체의 주 적응증(폐암, 간세포암, 요로상피암)에서는 드라이버 근거가 아니며 변이 선별 시험도 없다.",
+    "source_ids": [
+     "S7",
+     "S8"
+    ]
+   }
+  },
+  "preclinical": {
+   "grade": "중",
+   "rationale": [
+    {
+     "text": "유전적 제거: Cd274 결손 마우스는 CD4와 CD8 T 세포 반응이 커지고 자가면역 뇌척수염에 취약해져 PD-L1의 면역 억제 기능을 보였다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S28"
+     ]
+    },
+    {
+     "text": "약리적 억제: 항-PD-L1 항체가 P815와 골수종 종양 모델의 성장을 억제했고, 3' UTR 파괴 마우스 종양의 면역 회피도 PD-1과 PD-L1 차단이 억제했다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S32",
+      "S8"
+     ]
+    }
+   ],
+   "counter_evidence": [
+    {
+     "text": "종양 표현형에 대한 유전적 제거(숙주 Cd274 결손 후 종양 성장) 근거는 이번에 확인하지 않았다. 마우스 모델의 반응성과 환자 반응의 차이는 예측력이 제한적이며 반응이 일시적이었다는 보고(Iwai 2002 항체 단독의 일시적 억제)가 있다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S32"
+     ]
+    }
+   ],
+   "assessed_on": "2026-12-25",
+   "confirmed_by_user": false,
+   "note": "유전적 제거와 약리적 억제 근거가 모두 있으나 종양 표현형의 유전적 제거를 확인하지 못해 낮은 쪽(중)으로 제안한다. 상 가능성이 있어 상위 모델 검토 필요. 사용자 확정 필요."
+  },
+  "clinical_poc": {
+   "grade": "상",
+   "rationale": [
+    {
+     "text": "PD-L1 항체가 무작위 3상에서 사전 설정 평가변수를 충족하고 FDA 승인과 복수 적응증 재현이 있다(IMpower133, CASPIAN, IMbrave150, JAVELIN Bladder 100, PACIFIC, IMpower110, IMpower010).",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S12",
+      "S13",
+      "S14",
+      "S16",
+      "S15"
+     ]
+    },
+    {
+     "text": "JAVELIN Merkel 200(단일군 객관 반응률 31.8퍼센트)과 cosibelimab 피부 편평세포암(37/78, 47.4퍼센트)은 단일군 승인 근거다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S36",
+      "S18"
+     ]
+    }
+   ],
+   "counter_evidence": [
+    {
+     "text": "IMvigor211에서 IC2/3 군 전체생존이 대조 대비 유의하지 않았다. 병용 3상 실패 사례가 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S17"
+     ]
+    }
+   ],
+   "assessed_on": "2026-12-25",
+   "confirmed_by_user": false,
+   "note": "노드 등급은 범위 중 가장 앞선 범위(V1, V2, V3가 상)의 등급이다. 범위별 등급은 검증 수준과 같게 두었다. 사용자 확정 필요.",
+   "by_scope": [
+    {
+     "scope_type": "variant",
+     "scope": "V1 전체(구분 없음)",
+     "grade": "상",
+     "basis": [
+      {
+       "text": "복수 3상 전체생존 개선과 승인 4개.",
+       "kind": "fact",
+       "certainty": "confirmed",
+       "source_ids": [
+        "S12",
+        "S13",
+        "S14",
+        "S16"
+       ]
+      }
+     ],
+     "representative": true,
+     "variant_ids": [
+      "V1"
+     ]
+    },
+    {
+     "scope_type": "variant",
+     "scope": "V2 PD-L1 고발현 NSCLC",
+     "grade": "상",
+     "basis": [
+      {
+       "text": "IMpower110 3상 전체생존 개선과 단독 승인.",
+       "kind": "fact",
+       "certainty": "confirmed",
+       "source_ids": [
+        "S5",
+        "S1"
+       ]
+      }
+     ],
+     "representative": false,
+     "variant_ids": [
+      "V2"
+     ]
+    },
+    {
+     "scope_type": "variant",
+     "scope": "V3 PD-L1 1퍼센트 이상 보조요법",
+     "grade": "상",
+     "basis": [
+      {
+       "text": "IMpower010 3상 무질병생존 위계 충족과 승인.",
+       "kind": "fact",
+       "certainty": "confirmed",
+       "source_ids": [
+        "S6",
+        "S1"
+       ]
+      }
+     ],
+     "representative": false,
+     "variant_ids": [
+      "V3"
+     ]
+    },
+    {
+     "scope_type": "variant",
+     "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종",
+     "grade": "하",
+     "basis": [
+      {
+       "text": "대조군 임상 자료가 없다.",
+       "kind": "analysis",
+       "certainty": "unverified"
+      }
+     ],
+     "representative": false,
+     "variant_ids": [
+      "V4"
+     ]
+    },
+    {
+     "scope_type": "variant",
+     "scope": "V5 이중특이와 융합",
+     "grade": "하",
+     "basis": [
+      {
+       "text": "PD-L1 x VEGF 3상은 진행 중이며 결과가 없다.",
+       "kind": "fact",
+       "certainty": "confirmed",
+       "source_ids": [
+        "S10"
+       ]
+      }
+     ],
+     "representative": false,
+     "variant_ids": [
+      "V5"
+     ]
+    }
+   ],
+   "grade_range": {
+    "highest": {
+     "grade": "상",
+     "scope": "V1 전체(구분 없음)"
+    },
+    "lowest": {
+     "grade": "하",
+     "scope": "V4 CD274 증폭 또는 3' UTR 변이 림프종"
+    }
+   }
+  },
+  "animal_model_limits": [
+   {
+    "text": "Cd274 결손은 마우스 계통에 따라 자가면역 표현형이 다를 수 있다(129S4/SvJae 계통에서 뇌척수염 감수성으로 변환). 마우스 항-PD-L1 항체와 인간 항체의 종간 교차반응성은 약물별로 확인하지 않았다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S28"
+    ]
+   }
+  ],
+  "cross_species": [
+   {
+    "text": "약물 항체는 인간 PD-L1 특이적이며 마우스 연구에는 대체 항체가 쓰였다. 약물별 교차반응성(시노몰구스 등)은 이번에 확인하지 않았다.",
+    "kind": "analysis",
+    "certainty": "unverified"
+   }
+  ],
+  "pd_markers": [
+   {
+    "text": "종양 PD-L1 면역조직화학이 FDA 승인 검사로 있다(VENTANA SP142, SP263, 22C3, 28-8). 검사마다 컷오프, 세포 유형(TC, IC), 약물 지정이 달라 서로 대체할 수 없다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S35",
+     "S1"
+    ]
+   }
+  ],
+  "conflicting_evidence": [
+   {
+    "text": "PD-L1 발현이 반응 예측에 일관되지 않다. IMpower110은 고발현군에서 이점이 컸으나 IMvigor211은 IC2/3 군에서 이점이 유의하지 않았고 JAVELIN Bladder 100은 전체 집단에서도 이점이 있었다(PD-L1 양성에서 위험비 0.56, 전체 0.69). 서로 다른 임상이며 직접 비교할 수 없다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S5",
+     "S17",
+     "S16"
+    ]
+   },
+   {
+    "text": "정상 조직의 PD-L1 발현이 보고마다 다르다. Dong 2002는 대식세포 계열 외 정상 인간 조직에는 B7-H1이 없다고 했고 Freeman 2000은 심장과 폐 등 비림프 조직에서 발현을 보고했다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S29",
+     "S27"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "PD-L1 x VEGF 이중특이가 PD-L1 또는 PD-1 단독 항체 대비 전체생존을 개선하는가. 대조군이 durvalumab(III기)이나 atezolizumab(SCLC)인 3상이 진행 중이다.",
+    "kind": "analysis",
+    "certainty": "unverified",
+    "source_ids": [
+     "S10",
+     "S19"
+    ]
+   },
+   {
+    "text": "PD-L2 결합을 막지 않는 PD-L1 항체와 PD-1 항체가 같은 적응증에서 임상적으로 다른가. 직접 비교 자료를 확인하지 못했다.",
+    "kind": "analysis",
+    "certainty": "unverified"
+   },
+   {
+    "text": "CD274 증폭 또는 3' UTR 변이로 선별한 환자에서 PD-L1 또는 PD-1 차단이 더 효과적인가.",
+    "kind": "analysis",
+    "certainty": "unverified",
+    "source_ids": [
+     "S7",
+     "S8"
+    ]
+   }
+  ]
+ },
+ "druggability": {
+  "modality_fit": [
+   {
+    "modality": "단일특이 항-PD-L1 IgG 항체(정맥, atezolizumab 피하 포함)",
+    "binding_site": "PD-L1 세포외 도메인에 결합해 PD-1과 B7-1과의 결합을 막는다. 개별 항체의 에피토프는 이번에 비교하지 않았다",
+    "resistance": "미확인. 반응이 종양 쪽 요인에 의존하며 환자 수준 내성 기전은 이번에 조사하지 않았다",
+    "assessment": {
+     "text": "검증이 끝난 모달리티다. 승인 4개와 피하 제형이 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S25",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    "variant_ids": [
+     "V1",
+     "V2",
+     "V3"
+    ]
+   },
+   {
+    "modality": "PD-L1 x VEGF-A 이중특이 항체",
+    "binding_site": "PD-L1과 VEGF-A 동시 결합. 작용 범위의 주 항목은 VEGFA 파일",
+    "resistance": "미확인",
+    "assessment": {
+     "text": "3상이 진행 중이며 결과가 없다. BioNTech과 Bristol Myers Squibb의 대형 계약으로 가치가 평가되었으나 임상 근거는 아직 없다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S10",
+      "S9"
+     ]
+    },
+    "variant_ids": [
+     "V5"
+    ]
+   },
+   {
+    "modality": "PD-L1 x 4-1BB 이중특이와 기타 융합",
+    "binding_site": "PD-L1 의존적 4-1BB 활성화(acasunlimab 설계)",
+    "resistance": "미확인",
+    "assessment": {
+     "text": "acasunlimab은 3상(NCT06635824)이 등록되어 있었으나 Genmab이 2025-12-29 개발 중단을 공시했다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S11",
+      "S37"
+     ]
+    },
+    "variant_ids": [
+     "V5"
+    ]
+   }
+  ],
+  "safety": {
+   "normal_tissue_expression": [
+    {
+     "text": "PD-L1은 대식세포 계열과 활성 T 세포 등에 발현되며 심장과 폐 등 비림프 조직 발현이 보고된다. 정상 조직 발현 분포(단일세포, 면역조직화학)는 이번에 확인하지 않았다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S27",
+      "S29"
+     ]
+    }
+   ],
+   "on_target_toxicity": [
+    {
+     "text": "면역 매개 이상반응(폐렴, 대장염, 간염, 내분비, 신염, 피부)이 PD-L1 차단의 on-target 독성이다. 중증 또는 치명적일 수 있고 전 장기에서 발생한다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "class_toxicity": [
+    {
+     "text": "PD-1과 PD-L1 차단 계열 전반에서 면역 매개 이상반응과 동종 조혈모세포 이식 합병증이 경고와 주의에 있다. 4개 PD-L1 약물이 같은 경고를 가진다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S3",
+      "S2",
+      "S4"
+     ]
+    }
+   ],
+   "therapeutic_window": {
+    "text": "치료역 산출 근거는 확인하지 못했다. 미확인.",
+    "kind": "analysis",
+    "certainty": "unverified"
+   },
+   "toxicity_items": [
+    {
+     "event": "면역 매개 이상반응(폐렴, 대장염, 간염, 내분비, 신염, 피부)",
+     "rate": "미확인",
+     "drug": "atezolizumab(TECENTRIQ 라벨)",
+     "attribution": "on_target",
+     "basis": {
+      "text": "라벨 경고와 주의 5.1. 중증 또는 치명적일 수 있다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "variant_ids": [
+      "V1"
+     ]
+    },
+    {
+     "event": "이상반응으로 인한 약물 중단",
+     "rate": "15.4퍼센트 대 9.8퍼센트(위약)",
+     "drug": "durvalumab(PACIFIC)",
+     "attribution": "unresolved",
+     "basis": {
+      "text": "PACIFIC 초록. 3, 4등급 이상반응은 29.9퍼센트 대 26.1퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ]
+     },
+     "variant_ids": [
+      "V1"
+     ]
+    },
+    {
+     "event": "3등급 이상 이상반응",
+     "rate": "47.4퍼센트 대 25.2퍼센트(최선 지지요법)",
+     "drug": "avelumab(JAVELIN Bladder 100)",
+     "attribution": "unresolved",
+     "basis": {
+      "text": "JAVELIN Bladder 100 초록. 모든 원인 이상반응 98.0퍼센트 대 77.7퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S16"
+      ]
+     },
+     "variant_ids": [
+      "V1"
+     ]
+    },
+    {
+     "event": "3, 4등급 atezolizumab 관련 이상반응 11퍼센트와 5등급 1퍼센트",
+     "rate": "11퍼센트와 1퍼센트",
+     "drug": "atezolizumab(IMpower010 보조)",
+     "attribution": "on_target",
+     "basis": {
+      "text": "IMpower010 초록(495명).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6"
+      ]
+     },
+     "variant_ids": [
+      "V3"
+     ]
+    }
+   ]
+  },
+  "indication_and_selection": {
+   "prevalence": [
+    {
+     "name": "PD-L1 TC 50퍼센트 이상 또는 IC 10퍼센트 이상 NSCLC 비율",
+     "value": "미확인",
+     "comparability": "cross_trial_not_comparable",
+     "certainty": "unverified",
+     "note": "이번에 확인하지 않았다. 추정하지 않는다.",
+     "variant_ids": [
+      "V2"
+     ]
+    },
+    {
+     "name": "CD274 3' UTR 구조 변이 빈도",
+     "value": "27",
+     "comparability": "cross_trial_not_comparable",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S8"
+     ],
+     "unit": "퍼센트",
+     "population": "성인 T 세포 백혈병과 림프종",
+     "note": "DLBCL 8퍼센트, 위 선암 2퍼센트는 같은 논문. 코호트 기준이 다르다",
+     "variant_ids": [
+      "V4"
+     ]
+    }
+   ],
+   "biomarker_criteria": [
+    {
+     "program": "atezolizumab 단독 1차 NSCLC(IMpower110, 라벨)",
+     "criterion": "PD-L1 TC 50퍼센트 이상 또는 IC 10퍼센트 이상, EGFR와 ALK 변이 없음",
+     "assay": "VENTANA PD-L1 SP142(IMpower110은 TC 또는 IC 1퍼센트 이상 등록, 라벨 컷오프는 고발현)",
+     "source_ids": [
+      "S5",
+      "S1"
+     ],
+     "variant_ids": [
+      "V2"
+     ]
+    },
+    {
+     "program": "atezolizumab 보조 NSCLC(IMpower010, 라벨)",
+     "criterion": "PD-L1 TC 1퍼센트 이상 II-IIIA기",
+     "assay": "VENTANA PD-L1 SP263",
+     "source_ids": [
+      "S6",
+      "S1"
+     ],
+     "variant_ids": [
+      "V3"
+     ],
+     "note": "SP142와 SP263의 컷오프와 세포 유형이 달라 두 시험의 양성 모집단은 같지 않다."
+    }
+   ],
+   "companion_diagnostics": [
+    {
+     "text": "FDA에 PD-L1 면역조직화학 PMA가 등록되어 있다(VENTANA SP142 P160006, P160002, VENTANA SP263 P160046, PD-L1 IHC 22C3 pharmDx P150013, PD-L1 IHC 28-8 pharmDx P150025). 제품별 약물 지정 범위는 이번에 확인하지 않았다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S35"
+     ]
+    }
+   ],
+   "addressable_patients": [
+    {
+     "name": "연간 대상 환자 수",
+     "value": "미확인",
+     "comparability": "cross_trial_not_comparable",
+     "certainty": "unverified",
+     "note": "암종별 연간 신규 환자 수 출처를 확보하지 못했다. 추정하지 않는다.",
+     "variant_ids": [
+      "V1"
+     ]
+    }
+   ]
+  }
+ },
+ "competition": {
+  "pipeline": {
+   "as_of": "2026-12-25",
+   "note": "집계 기준일 2026-12-25. 검색: openFDA drugsfda와 label(승인, 라벨 효력일), openFDA device PMA(PD-L1 검사), EMA EPAR(sugemalimab), ClinicalTrials.gov API v2(3상 PD-L1 이중특이, 융합, 중국 개발 항체 검색). 연구자 주도 임상은 집계에서 제외했다. 중국 개발 PD-L1 항체의 전수 집계와 승인 지역은 하지 않았다. PD-1 항체는 PDCD1 파일, PD-L1 x VEGF의 주 항목은 VEGFA 파일이며 이 파일의 pumitamig 항목은 교차 참조다.",
+   "programs": [
+    {
+     "drug": "atezolizumab(TECENTRIQ, TECENTRIQ HYBREZA 피하)",
+     "company": "Genentech(Roche)",
+     "modality": "항-PD-L1 IgG 항체",
+     "highest_phase": "승인",
+     "indication": "NSCLC(보조, 1차, 병용), SCLC, HCC, 흑색종(병용), ASPS, MIBC ctDNA 양성 보조, dMMR 대장암 보조 등",
+     "status": "승인(2016-05-18, 피하 2024-09-12, 라벨 2026-11-13)",
+     "source_ids": [
+      "S1",
+      "S25"
+     ],
+     "variant_ids": [
+      "V1",
+      "V2",
+      "V3"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT02763579",
+      "NCT02409342",
+      "NCT02486718",
+      "NCT03434379"
+     ]
+    },
+    {
+     "drug": "durvalumab(IMFINZI)",
+     "company": "AstraZeneca",
+     "modality": "항-PD-L1 IgG 항체",
+     "highest_phase": "승인",
+     "indication": "NSCLC(III기 공고, 병용, 수술 전후), SCLC, 담도암, HCC, 자궁내막암, 방광암, 위암 수술 전후 등",
+     "status": "승인(2017-05-01, 라벨 2026-11-13)",
+     "source_ids": [
+      "S2"
+     ],
+     "variant_ids": [
+      "V1"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT02125461",
+      "NCT03043872"
+     ]
+    },
+    {
+     "drug": "avelumab(BAVENCIO)",
+     "company": "EMD Serono(Merck KGaA 계열), Pfizer 공동",
+     "modality": "항-PD-L1 IgG 항체",
+     "highest_phase": "승인",
+     "indication": "Merkel 세포암, 요로상피암 유지, 신세포암(+ axitinib)",
+     "status": "승인(2017-03-23, 라벨 2026-09-22)",
+     "source_ids": [
+      "S3"
+     ],
+     "variant_ids": [
+      "V1"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT02603432",
+      "NCT02155647"
+     ]
+    },
+    {
+     "drug": "cosibelimab(UNLOXCYT)",
+     "company": "Checkpoint Therapeutics(Sun Pharma 인수 발표 2025-03-09)",
+     "modality": "항-PD-L1 IgG1 항체(기능 Fc)",
+     "highest_phase": "승인",
+     "indication": "전이성 또는 국소 진행 피부 편평세포암(수술과 방사선 비적격)",
+     "status": "승인(2024-12-13, 라벨 2026-09-21)",
+     "source_ids": [
+      "S4",
+      "S20"
+     ],
+     "variant_ids": [
+      "V1"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT03212404"
+     ]
+    },
+    {
+     "drug": "sugemalimab(CEJEMLY)",
+     "company": "CStone Pharmaceuticals",
+     "modality": "항-PD-L1 항체",
+     "highest_phase": "승인",
+     "indication": "NSCLC 1차 화학요법 병용, 절제 불가 III기 단독",
+     "status": "EU 승인(2024-07-24). openFDA drugsfda 승인 기록은 조회되지 않음. 제한기 SCLC 공고 2/3상 등록",
+     "source_ids": [
+      "S21",
+      "S26"
+     ],
+     "variant_ids": [
+      "V1"
+     ],
+     "approved_regions": [
+      "EU"
+     ],
+     "key_trials": [
+      "NCT05623267"
+     ]
+    },
+    {
+     "drug": "adebrelimab, envafolimab 등 중국 개발 항-PD-L1 항체",
+     "company": "Suzhou Suncadia(adebrelimab 시험 등록 스폰서), 3D Medicines(envafolimab) 등",
+     "modality": "항-PD-L1 항체",
+     "highest_phase": "3상",
+     "indication": "폐암, 대장암 등 다수(등록 기록 기준)",
+     "status": "3상 다수 모집 중. 중국 승인 지역과 라벨은 이번에 확인하지 않았다",
+     "source_ids": [
+      "S22",
+      "S23"
+     ],
+     "variant_ids": [
+      "V1"
+     ],
+     "note": "adebrelimab의 개발사는 등록 스폰서만 확인했다. 약물별 승인 지역은 미확인",
+     "key_trials": [
+      "NCT07118527",
+      "NCT06123754"
+     ]
+    },
+    {
+     "drug": "pumitamig(BNT327)",
+     "company": "BioNTech, Bristol Myers Squibb",
+     "modality": "PD-L1 x VEGF-A 이중특이 항체",
+     "highest_phase": "3상",
+     "indication": "SCLC 1차, NSCLC, 삼중음성 유방암, III기 NSCLC(durvalumab 대조) 등",
+     "status": "3상 다수 모집 중. 주 항목은 VEGFA 파일, 이 파일은 PD-L1 쪽 교차 참조",
+     "source_ids": [
+      "S10",
+      "S19",
+      "S9"
+     ],
+     "variant_ids": [
+      "V5"
+     ],
+     "key_trials": [
+      "NCT06712355",
+      "NCT07361497"
+     ]
+    },
+    {
+     "drug": "HLX37",
+     "company": "Shanghai Henlius Biotech",
+     "modality": "표적 미확인(등록 기록의 약물 설명에 미기재)",
+     "highest_phase": "2/3상",
+     "indication": "1차 요법(적응증 상세 미확인)",
+     "status": "모집 전",
+     "source_ids": [
+      "S24"
+     ],
+     "variant_ids": [
+      "V5"
+     ],
+     "note": "highest_phase에 2/3상 표기가 있어 2/3상으로 적었다. 표적은 등록 기록에서 확인되지 않아 이 파일의 PD-L1 약물인지 미확인이다",
+     "key_trials": [
+      "NCT07865910"
+     ]
+    }
+   ]
+  },
+  "lead_assets": [
+   {
+    "drug": "atezolizumab + carboplatin + etoposide(IMpower133, 확장기 SCLC 1차)",
+    "trial_id": "NCT02763579",
+    "metrics": [
+     {
+      "name": "중앙 전체생존",
+      "value": "12.3",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S12"
+      ],
+      "unit": "개월",
+      "arm": "atezolizumab 병용",
+      "trial_id": "NCT02763579",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "중앙 전체생존",
+      "value": "10.3",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S12"
+      ],
+      "unit": "개월",
+      "arm": "위약 병용",
+      "trial_id": "NCT02763579",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "사망 위험비",
+      "value": "0.70",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S12"
+      ],
+      "ci": "0.54 내지 0.91",
+      "arm": "atezolizumab 대 위약",
+      "trial_id": "NCT02763579",
+      "effect_measure": "hazard_ratio",
+      "note": "공동 1차 평가변수",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "안전성 프로파일이 각 약제의 기존 프로파일과 일치하며 새 소견이 없었다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S12"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "durvalumab + platinum etoposide(CASPIAN, 확장기 SCLC 1차)",
+    "trial_id": "NCT03043872",
+    "metrics": [
+     {
+      "name": "중앙 전체생존",
+      "value": "13.0",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S13"
+      ],
+      "unit": "개월",
+      "ci": "11.5 내지 14.8",
+      "arm": "durvalumab 병용",
+      "trial_id": "NCT03043872",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "중앙 전체생존",
+      "value": "10.3",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S13"
+      ],
+      "unit": "개월",
+      "ci": "9.3 내지 11.2",
+      "arm": "platinum etoposide",
+      "trial_id": "NCT03043872",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "사망 위험비",
+      "value": "0.73",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S13"
+      ],
+      "ci": "0.59 내지 0.91",
+      "arm": "durvalumab 병용 대 platinum etoposide",
+      "trial_id": "NCT03043872",
+      "effect_measure": "hazard_ratio",
+      "note": "1차 평가변수. 중간 분석",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "3, 4등급 이상반응 62퍼센트 대 62퍼센트, 이상반응으로 인한 사망 5퍼센트 대 6퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S13"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "atezolizumab + bevacizumab(IMbrave150, 절제 불가 간세포암 1차)",
+    "trial_id": "NCT03434379",
+    "metrics": [
+     {
+      "name": "사망 위험비",
+      "value": "0.58",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S14"
+      ],
+      "ci": "0.42 내지 0.79",
+      "arm": "atezolizumab + bevacizumab 대 sorafenib",
+      "trial_id": "NCT03434379",
+      "effect_measure": "hazard_ratio",
+      "note": "공동 1차 평가변수. 1차 분석",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "12개월 전체생존",
+      "value": "67.2",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S14"
+      ],
+      "unit": "퍼센트",
+      "arm": "atezolizumab + bevacizumab",
+      "trial_id": "NCT03434379",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "12개월 전체생존",
+      "value": "54.6",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S14"
+      ],
+      "unit": "퍼센트",
+      "arm": "sorafenib",
+      "trial_id": "NCT03434379",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "3, 4등급 이상반응 56.5퍼센트(329명) 대 sorafenib 55.1퍼센트(156명). 3, 4등급 고혈압 15.2퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S14"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "avelumab 유지요법(JAVELIN Bladder 100, 요로상피암)",
+    "trial_id": "NCT02603432",
+    "metrics": [
+     {
+      "name": "중앙 전체생존",
+      "value": "21.4",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S16"
+      ],
+      "unit": "개월",
+      "arm": "avelumab + 최선 지지요법",
+      "trial_id": "NCT02603432",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "중앙 전체생존",
+      "value": "14.3",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S16"
+      ],
+      "unit": "개월",
+      "arm": "최선 지지요법",
+      "trial_id": "NCT02603432",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "사망 위험비",
+      "value": "0.69",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S16"
+      ],
+      "ci": "0.56 내지 0.86",
+      "arm": "avelumab 대 대조군(전체)",
+      "trial_id": "NCT02603432",
+      "effect_measure": "hazard_ratio",
+      "note": "1차 평가변수. PD-L1 양성에서는 0.56(0.40 내지 0.79)",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "3등급 이상 이상반응 47.4퍼센트 대 25.2퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S16"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "durvalumab 공고(PACIFIC, III기 NSCLC 화학방사선 후)",
+    "trial_id": "NCT02125461",
+    "metrics": [
+     {
+      "name": "중앙 무진행생존",
+      "value": "16.8",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ],
+      "unit": "개월",
+      "ci": "13.0 내지 18.1",
+      "arm": "durvalumab",
+      "trial_id": "NCT02125461",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "중앙 무진행생존",
+      "value": "5.6",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ],
+      "unit": "개월",
+      "ci": "4.6 내지 7.8",
+      "arm": "위약",
+      "trial_id": "NCT02125461",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     },
+     {
+      "name": "진행 또는 사망 위험비",
+      "value": "0.52",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ],
+      "ci": "0.42 내지 0.65",
+      "arm": "durvalumab 대 위약",
+      "trial_id": "NCT02125461",
+      "effect_measure": "hazard_ratio",
+      "note": "공동 1차 평가변수",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "3, 4등급 이상반응 29.9퍼센트 대 26.1퍼센트, 이상반응으로 인한 중단 15.4퍼센트 대 9.8퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "atezolizumab 단독(IMpower110, PD-L1 고발현 NSCLC 1차)",
+    "trial_id": "NCT02409342",
+    "metrics": [
+     {
+      "name": "중앙 전체생존(최고 발현 EGFR와 ALK 야생형 205명)",
+      "value": "20.2",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S5"
+      ],
+      "unit": "개월",
+      "arm": "atezolizumab",
+      "trial_id": "NCT02409342",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "name": "중앙 전체생존(같은 하위군)",
+      "value": "13.1",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S5"
+      ],
+      "unit": "개월",
+      "arm": "백금 화학요법",
+      "trial_id": "NCT02409342",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "name": "사망 위험비(같은 하위군)",
+      "value": "0.59",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S5"
+      ],
+      "arm": "atezolizumab 대 화학요법",
+      "trial_id": "NCT02409342",
+      "effect_measure": "hazard_ratio",
+      "note": "1차 평가변수 위계 검정의 최고 발현군. SP142 기준 TC 또는 IC 1퍼센트 이상 등록",
+      "variant_ids": [
+       "V2"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "3 또는 4등급 이상반응 30.1퍼센트 대 52.5퍼센트(화학요법).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S5"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "atezolizumab 보조(IMpower010, 절제 NSCLC)",
+    "trial_id": "NCT02486718",
+    "metrics": [
+     {
+      "name": "무질병생존 위험비(PD-L1 1퍼센트 이상 II-IIIA기)",
+      "value": "0.66",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6"
+      ],
+      "ci": "0.50 내지 0.88",
+      "arm": "atezolizumab 대 최선 지지요법",
+      "trial_id": "NCT02486718",
+      "effect_measure": "hazard_ratio",
+      "note": "1차 평가변수 위계 첫 단계. SP263 기준",
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "name": "무질병생존 위험비(ITT, IB-IIIA기)",
+      "value": "0.81",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6"
+      ],
+      "ci": "0.67 내지 0.99",
+      "arm": "atezolizumab 대 최선 지지요법",
+      "trial_id": "NCT02486718",
+      "effect_measure": "hazard_ratio",
+      "variant_ids": [
+       "V3"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "atezolizumab 관련 3, 4등급 11퍼센트(53/495), 5등급 1퍼센트(4명).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "cosibelimab 단독(피부 편평세포암 1상 코호트)",
+    "trial_id": "NCT03212404",
+    "metrics": [
+     {
+      "name": "객관 반응률",
+      "value": "47.4",
+      "comparability": "single_arm",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18"
+      ],
+      "unit": "퍼센트",
+      "ci": "36.0 내지 59.1",
+      "arm": "cosibelimab",
+      "trial_id": "NCT03212404",
+      "effect_measure": "proportion",
+      "population": "전이성 피부 편평세포암 78명",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "면역 관련 이상반응 23.1퍼센트(3등급 2.6퍼센트), 치료 관련 사망 없음.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "avelumab 단독(JAVELIN Merkel 200, 화학요법 불응 Merkel 세포암)",
+    "trial_id": "NCT02155647",
+    "metrics": [
+     {
+      "name": "객관 반응률",
+      "value": "31.8",
+      "comparability": "single_arm",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S36"
+      ],
+      "unit": "퍼센트",
+      "ci": "21.9 내지 43.1",
+      "arm": "avelumab",
+      "trial_id": "NCT02155647",
+      "effect_measure": "proportion",
+      "population": "88명",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "치료 관련 3등급 이상반응 5퍼센트(4명), 치료 관련 사망 없음.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S36"
+      ]
+     }
+    ]
+   }
+  ],
+  "standard_of_care": [
+   {
+    "regimen": "platinum etoposide(CASPIAN 대조군, 확장기 SCLC 1차)",
+    "trial_id": "NCT03043872",
+    "source_ids": [
+     "S13"
+    ],
+    "metrics": [
+     {
+      "name": "중앙 전체생존",
+      "value": "10.3",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S13"
+      ],
+      "unit": "개월",
+      "arm": "platinum etoposide",
+      "trial_id": "NCT03043872",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ]
+   },
+   {
+    "regimen": "sorafenib(IMbrave150 대조군, 간세포암 1차)",
+    "trial_id": "NCT03434379",
+    "source_ids": [
+     "S14"
+    ],
+    "metrics": [
+     {
+      "name": "12개월 전체생존",
+      "value": "54.6",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S14"
+      ],
+      "unit": "퍼센트",
+      "arm": "sorafenib",
+      "trial_id": "NCT03434379",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V1"
+      ]
+     }
+    ]
+   },
+   {
+    "regimen": "백금 화학요법(IMpower110 대조군, 최고 PD-L1 발현군)",
+    "trial_id": "NCT02409342",
+    "source_ids": [
+     "S5"
+    ],
+    "metrics": [
+     {
+      "name": "중앙 전체생존",
+      "value": "13.1",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S5"
+      ],
+      "unit": "개월",
+      "arm": "백금 화학요법",
+      "trial_id": "NCT02409342",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V2"
+      ]
+     }
+    ]
+   }
+  ],
+  "failures": [
+   {
+    "program": "atezolizumab 백금 치료 후 요로상피암(IMvigor211)",
+    "stage_stopped": "3상 1차 평가변수 미충족",
+    "reason": {
+     "text": "IC2/3 군 중앙 전체생존 11.1개월 대 10.6개월(위험비 0.87, 95퍼센트 CI 0.63 내지 1.21, p=0.41)로 유의하지 않아 위계 검정이 중단되었다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S17",
+      "S38"
+     ]
+    },
+    "source_ids": [
+     "S17",
+     "S38"
+    ]
+   },
+   {
+    "program": "acasunlimab(PD-L1 x 4-1BB) 단독 또는 pembrolizumab 병용, 3상 NCT06635824",
+    "stage_stopped": "3상 도중 개발 중단(공시 2025-12-29)",
+    "reason": {
+     "text": "Genmab은 후기 파이프라인의 가치 창출 기회 집중과 경쟁 환경 평가를 이유로 들었고 임상 프로파일은 고무적이라고 기술했다. 안전성이나 효능 부진이 사유로 명시되지 않았다.",
+     "kind": "company",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S11",
+      "S37"
+     ],
+     "note": "회사 공시 원문 열람. 사유는 회사 주장이다. CT.gov 상태는 ACTIVE_NOT_RECRUITING(2026-12 갱신)으로 중단이 반영되지 않았다."
+    },
+    "source_ids": [
+     "S11",
+     "S37"
+    ]
+   }
+  ],
+  "entry_window": [
+   {
+    "text": "단독 PD-L1 항체 신규 진입은 PD-1 8개, PD-L1 4개, 피하 제형 때문에 어렵다. 가격과 바이오시밀러 환경도 불리하다(특허 미조회).",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S1",
+     "S25",
+     "S2"
+    ]
+   },
+   {
+    "text": "이중특이(PD-L1 x VEGF)는 BioNTech과 Bristol Myers Squibb가 3상을 앞서 진행하고 있어 후발 진입은 다른 표적 조합(PD-L1 x 4-1BB는 중단), 투여 편의, CD274 변이 선별에서 찾아야 한다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S10",
+     "S19",
+     "S11"
+    ]
+   },
+   {
+    "text": "CD274 증폭 또는 3' UTR 변이 선별 시험이 없어 이 선별을 쓰는 임상은 비어 있으나 대상 환자가 좁다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S7",
+     "S8"
+    ]
+   }
+  ]
+ },
+ "value_and_return": {
+  "value_inflections": [
+   {
+    "event": "pumitamig의 SCLC 1차와 III기 NSCLC(durvalumab 대조) 3상 결과",
+    "why_it_matters": "PD-L1 x VEGF가 PD-L1 단독 항체를 이기면 단독 항체와 후발 자산의 가치가 달라진다. 교차 참조: VEGFA 파일.",
+    "expected_date": "미확인",
+    "source_ids": [
+     "S10",
+     "S19"
+    ]
+   },
+   {
+    "event": "PD-L1 항체 바이오시밀러와 특허 만료",
+    "why_it_matters": "승인 PD-L1 항체의 독점 기간 종료는 가격 경쟁을 만든다. 특허를 조회하지 못해 시점은 미확인이다.",
+    "expected_date": "미확인",
+    "source_ids": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "event": "cosibelimab의 EU 승인(Sun Pharma CVR 조건)",
+    "why_it_matters": "CVR 지급 여부와 ex-US 상업화 가치를 정한다.",
+    "expected_date": "미확인",
+    "source_ids": [
+     "S20"
+    ]
+   }
+  ],
+  "private_developers": [
+   {
+    "company": "Shanghai Henlius Biotech(HLX37 개발사)",
+    "country": "중국(등록 스폰서 기준)",
+    "stage": "HLX37 2/3상 모집 전",
+    "source_ids": [
+     "S24"
+    ],
+    "listing": "미확인"
+   }
+  ],
+  "deals": [
+   {
+    "date": "2025-06-02",
+    "licensor": "BioNTech",
+    "licensee": "Bristol Myers Squibb",
+    "asset": "BNT327(pumitamig, PD-L1 x VEGF-A 이중특이) 글로벌 공동 개발과 공동 상업화",
+    "upfront": "15억 달러 선급, 2028년까지 비조건부 기념일 지급 총 20억 달러",
+    "milestones": "최대 76억 달러 개발, 허가, 상업 마일스톤. 개발과 제조 비용 50대 50, 글로벌 손익 균등",
+    "terms_disclosed": true,
+    "certainty": "confirmed",
+    "source_ids": [
+     "S9"
+    ],
+    "deal_type": "collaboration",
+    "value_total": "발표문에 합계 미기재. 선급 15억과 기념일 지급 20억과 마일스톤 최대 76억의 합 111억 달러는 작성자 산술",
+    "date_precision": "day",
+    "note": "BioNTech 보도자료 원문 열람. 주 항목은 VEGFA 파일이며 이 파일은 PD-L1 쪽 교차 참조다. 단일 자산 거래이나 총액은 마일스톤 전액을 합한 상한이다."
+   },
+   {
+    "date": "2025-03-09",
+    "licensor": "Checkpoint Therapeutics 주주",
+    "licensee": "Sun Pharma",
+    "asset": "Checkpoint Therapeutics 인수(cosibelimab, PD-L1 항체, 2024-12-13 FDA 승인)",
+    "upfront": "주당 현금 4.10달러, 총 현금 가치 최대 3억 5,500만 달러",
+    "milestones": "CVR 주당 최대 0.70달러(cosibelimab의 EU 또는 유럽 5개국 승인 조건, 세부 기한은 원문 재확인 필요)",
+    "terms_disclosed": true,
+    "certainty": "confirmed",
+    "source_ids": [
+     "S20"
+    ],
+    "deal_type": "acquisition",
+    "value_total": "발표문에 CVR 포함 총액 미기재. 언론이 보도한 총액(4.16억 달러 수준)은 원문에 없는 2차 산술이며 적지 않는다",
+    "date_precision": "day",
+    "note": "Fortress Biotech 게재 보도자료 원문 열람. 언론 보도 총액은 원문에서 확인되지 않아 적지 않았다. 인수 완료 여부는 열람하지 않았다."
+   }
+  ],
+  "patents": [],
+  "patents_status": {
+   "status": "접근 불가",
+   "note": "Amass PatentCore가 이용 한도 초과(2027-01-22 재개)로 거절되어 조회하지 못했다. 승인 PD-L1 항체의 특허 만료와 바이오시밀러 일정은 미확인이다."
+  },
+  "thesis_breakers": [
+   {
+    "text": "PD-L1 x VEGF가 PD-L1 또는 PD-1 단독 항체 대비 전체생존 우월성을 입증하지 못하거나 미국 승인이 지연되면 이중특이 모달리티 가치가 낮아진다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S10",
+     "S19"
+    ]
+   },
+   {
+    "text": "PD-1 차단이 PD-L1 차단보다 일관되게 우월하다는 근거가 쌓이면 PD-L1 단독 항체 신규 자산의 가치가 낮아진다. 직접 비교 자료는 확인하지 못했다.",
+    "kind": "analysis",
+    "certainty": "unverified",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "text": "단독 PD-L1 항체 시장이 바이오시밀러와 피하 제형 경쟁으로 가격 압박을 받는다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S25"
+    ]
+   }
+  ],
+  "calendar_12m": [
+   {
+    "event": "Sun Pharma의 cosibelimab EU 승인 조건 충족 여부(CVR)",
+    "expected_date": "미확인",
+    "certainty": "unverified",
+    "source_ids": [
+     "S20"
+    ]
+   },
+   {
+    "event": "pumitamig 3상(NCT06712355 등) 중간 결과 가능성",
+    "expected_date": "미확인",
+    "certainty": "unverified",
+    "source_ids": [
+     "S10"
+    ]
+   }
+  ]
+ },
+ "reference": {
+  "dd_questions": [
+   "대상 자산은 단독 항-PD-L1 항체, PD-L1 x VEGF 이중특이, PD-L1 융합 중 어느 범주인가. 주 항목은 어느 파일인가(PDCD1, VEGFA 파일과의 중복 집계).",
+   "PD-1 항체(승인 8개) 대비 PD-L1 항체의 차별점(PD-L2 비차단, B7-1 차단, Fc 기능)이 임상 결과 차이로 이어지는 직접 비교가 있는가.",
+   "PD-L1 컷오프와 검사 시약(SP142, SP263, 22C3, 28-8)이 시험마다 다르다. 어느 기준으로 선별했는가. 동반진단 승인이 있는가.",
+   "PD-L1 x VEGF에서 PD-L1 단독 또는 PD-1 단독 항체와 직접 비교하는 3상이 있는가. 대조군이 무엇인가.",
+   "독성 중단율이 10퍼센트 미만인가(PACIFIC 15.4퍼센트처럼 시험마다 다르다). 병용 상대(화학요법, bevacizumab)의 독성 기여는 분리되는가.",
+   "승인 PD-L1 항체의 특허 만료와 바이오시밀러 일정은 무엇인가. 조회하지 못했다."
+  ],
+  "exchange_qa": [
+   {
+    "question": "PD-L1 차단의 타당성은 입증되었는가.",
+    "answer_logic": {
+     "text": "IMpower133, CASPIAN, IMbrave150, JAVELIN Bladder 100 등 무작위 3상 전체생존 이점과 승인 4개가 있다. IMvigor211 같은 미충족 사례도 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S12",
+      "S13",
+      "S14",
+      "S16",
+      "S17"
+     ]
+    },
+    "source_ids": [
+     "S12",
+     "S13"
+    ]
+   },
+   {
+    "question": "신규 진입 여지는 어디에 있는가.",
+    "answer_logic": {
+     "text": "단독 PD-L1 항체는 포화되어 여지가 작고, PD-L1 x VEGF 이중특이와 CD274 변이 선별이 좁은 후보다. 이중특이는 선행 3상이 진행 중이다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S10",
+      "S7"
+     ]
+    },
+    "source_ids": [
+     "S10"
+    ]
+   },
+   {
+    "question": "PD-1 파일과 무엇이 다른가.",
+    "answer_logic": {
+     "text": "PD-L1은 리간드이고 PD-L2 결합을 막지 않으며 B7-1 상호작용을 막는다. 승인 PD-1 항체는 PDCD1 파일, PD-L1 x VEGF의 주 항목은 VEGFA 파일이다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S30",
+      "S27"
+     ]
+    },
+    "source_ids": [
+     "S30"
+    ]
+   }
+  ],
+  "research_tools": [
+   {
+    "name": "openFDA drugsfda, label, device PMA",
+    "type": "승인일, 라벨 효력일, PD-L1 검사",
+    "vendor_or_source": "U.S. FDA",
+    "note": "승인 4개와 피하 제형, 검사 PMA 확인",
+    "source_ids": [
+     "S1",
+     "S35"
+    ]
+   },
+   {
+    "name": "ClinicalTrials.gov API v2",
+    "type": "3상 경쟁과 NCT 확인",
+    "vendor_or_source": "NIH NLM",
+    "note": "PD-L1 이중특이와 중국 개발 항체 3상 목록",
+    "source_ids": [
+     "S10",
+     "S22"
+    ]
+   },
+   {
+    "name": "SIGNOR getData와 Reactome ContentService",
+    "type": "PD-L1 조절 관계와 경로",
+    "vendor_or_source": "SIGNOR, Reactome",
+    "note": "30건 관계와 경로 6개",
+    "source_ids": [
+     "S34",
+     "S33"
+    ]
+   }
+  ],
+  "key_papers": [
+   {
+    "pmid": "11015443",
+    "title": "PD-1 면역 억제 수용체와 새 B7 계열 리간드의 결합(Freeman 2000)",
+    "why": "PD-L1의 최초 보고와 PD-1 결합.",
+    "source_ids": [
+     "S27"
+    ]
+   },
+   {
+    "pmid": "12091876",
+    "title": "종양 관련 B7-H1이 T 세포 세포사멸을 촉진한다(Dong 2002)",
+    "why": "종양 면역 회피 기전.",
+    "source_ids": [
+     "S29"
+    ]
+   },
+   {
+    "pmid": "12218188",
+    "title": "종양세포 PD-L1과 PD-L1 차단 면역요법(Iwai 2002)",
+    "why": "항-PD-L1 항체의 종양 모델 효과.",
+    "source_ids": [
+     "S32"
+    ]
+   },
+   {
+    "pmid": "15249675",
+    "title": "PD-L1 결손 마우스(Latchman 2004)",
+    "why": "유전적 제거의 표현형.",
+    "source_ids": [
+     "S28"
+    ]
+   },
+   {
+    "pmid": "17629517",
+    "title": "PD-L1과 B7-1의 특이 상호작용(Butte 2007)",
+    "why": "PD-1 외 PD-L1 결합 상대.",
+    "source_ids": [
+     "S30"
+    ]
+   },
+   {
+    "pmid": "20628145",
+    "title": "9p24.1 증폭과 PD-1 리간드 발현(Green 2010)",
+    "why": "CD274 유전자 증폭 근거.",
+    "source_ids": [
+     "S7"
+    ]
+   },
+   {
+    "pmid": "27281199",
+    "title": "3'-UTR 파괴를 통한 PD-L1 비정상 발현(Kataoka 2016)",
+    "why": "구조 변이 근거와 마우스 검증.",
+    "source_ids": [
+     "S8"
+    ]
+   },
+   {
+    "pmid": "28885881",
+    "title": "III기 NSCLC 화학방사선 후 durvalumab(Antonia 2017)",
+    "why": "PD-L1 항체의 3상 무진행생존 개선.",
+    "source_ids": [
+     "S15"
+    ]
+   },
+   {
+    "pmid": "30280641",
+    "title": "확장기 SCLC 1차 atezolizumab + 화학요법(Horn 2018)",
+    "why": "소세포폐암 3상 전체생존 개선.",
+    "source_ids": [
+     "S12"
+    ]
+   },
+   {
+    "pmid": "32945632",
+    "title": "요로상피암 avelumab 유지요법(Powles 2020)",
+    "why": "전체생존 개선과 PD-L1 양성 하위군.",
+    "source_ids": [
+     "S16"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "V1",
+   "name": "전체(구분 없음): PD-L1 선별이 없는 적응증",
+   "category": "전체(구분 없음)",
+   "description": {
+    "text": "CD274 자체는 유전자 변이로 약물이 갈리지 않는다. PD-L1 차단 항체 4개(atezolizumab, durvalumab, avelumab, cosibelimab)가 미국 승인이며 소세포폐암, 간세포암, 요로상피암, Merkel 세포암 등 많은 적응증은 PD-L1 발현 선별 없이 쓰인다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   "modalities": [
+    "단일특이 항-PD-L1 IgG 항체(정맥, 피하)"
+   ],
+   "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "id": "V2",
+   "name": "PD-L1 고발현 NSCLC(종양세포 50퍼센트 이상 또는 면역세포 10퍼센트 이상)",
+   "category": "발현 수준 구간",
+   "description": {
+    "text": "atezolizumab 라벨은 전이성 NSCLC 1차 단독요법을 PD-L1 종양세포 50퍼센트 이상 또는 종양 침윤 면역세포가 종양 면적의 10퍼센트 이상인 경우로 한정한다(FDA 허가 검사). IMpower110에서 가장 높은 발현군(205명)의 중앙 전체생존이 20.2개월 대 13.1개월이었다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S1",
+     "S5"
+    ]
+   },
+   "biomarker": "PD-L1 TC 50퍼센트 이상 또는 IC 10퍼센트 이상(SP142 면역조직화학)",
+   "modalities": [
+    "단일특이 항-PD-L1 항체 단독"
+   ],
+   "source_ids": [
+    "S1",
+    "S5"
+   ]
+  },
+  {
+   "id": "V3",
+   "name": "PD-L1 종양세포 1퍼센트 이상(절제 NSCLC 보조요법)",
+   "category": "발현 수준 구간",
+   "description": {
+    "text": "atezolizumab 보조요법 라벨은 II기에서 IIIA기 NSCLC에서 PD-L1 종양세포 1퍼센트 이상 환자로 한정한다. IMpower010의 SP263 기준 PD-L1 1퍼센트 이상 II-IIIA기 군에서 무질병생존 위험비 0.66이었다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S1",
+     "S6"
+    ]
+   },
+   "biomarker": "PD-L1 TC 1퍼센트 이상(SP263 면역조직화학, IMpower010 기준)",
+   "modalities": [
+    "단일특이 항-PD-L1 항체 단독(보조)"
+   ],
+   "source_ids": [
+    "S1",
+    "S6"
+   ]
+  },
+  {
+   "id": "V4",
+   "name": "CD274 유전자 증폭 또는 3' UTR 구조 변이를 가진 림프종과 암",
+   "category": "증폭 또는 과발현",
+   "description": {
+    "text": "9p24.1 증폭은 결절 경화형 호지킨 림프종과 종격동 거대 B세포 림프종에서 PD-1 리간드 유전자량을 늘린다. 3' UTR 파괴 구조 변이는 성인 T 세포 백혈병과 림프종 27퍼센트, 미만성 거대 B세포 림프종 8퍼센트, 위 선암 2퍼센트에서 PD-L1 발현을 높인다. PD-L1 항체의 이 아형 대상 승인은 확인하지 못했다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S7",
+     "S8"
+    ]
+   },
+   "biomarker": "9p24.1 증폭 또는 CD274 3' UTR 구조 변이",
+   "modalities": [
+    "PD-L1 차단은 이 변이 기준 선별 승인 없음"
+   ],
+   "source_ids": [
+    "S7",
+    "S8"
+   ]
+  },
+  {
+   "id": "V5",
+   "name": "이중특이와 융합 모달리티(PD-L1 x VEGF, PD-L1 x 4-1BB 등)",
+   "category": "기타",
+   "description": {
+    "text": "PD-L1 x VEGF-A 이중특이 pumitamig(BNT327)가 3상이다. 이 약물의 주 항목은 VEGFA 파일이며 이 파일은 PD-L1 쪽 관점의 교차 참조다. PD-L1 x 4-1BB acasunlimab은 2025-12-29 개발 중단이 공시되었다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S9",
+     "S10",
+     "S11"
+    ]
+   },
+   "modalities": [
+    "PD-L1 x VEGF-A 이중특이",
+    "PD-L1 x 4-1BB 이중특이(중단)"
+   ],
+   "source_ids": [
+    "S9",
+    "S10",
+    "S11"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "type": "fda_label",
+   "value": "BLA761034",
+   "title": "openFDA drugsfda TECENTRIQ 원 신청 BLA761034 승인 2016-05-18(별도 BLA761041 승인 2016-10-18), 라벨 효력일 2026-11-13. 상자 경고 필드 없음, 면역 매개 이상반응 경고와 주의",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:atezolizumab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S2",
+   "type": "fda_label",
+   "value": "BLA761069",
+   "title": "openFDA drugsfda IMFINZI 원 신청 승인 2017-05-01, 라벨 효력일 2026-11-13",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:durvalumab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S3",
+   "type": "fda_label",
+   "value": "BLA761049",
+   "title": "openFDA drugsfda BAVENCIO 원 신청 BLA761049 승인 2017-03-23(BLA761078 2017-05-09), 라벨 효력일 2026-09-22",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:avelumab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S4",
+   "type": "fda_label",
+   "value": "BLA761297",
+   "title": "openFDA drugsfda UNLOXCYT(cosibelimab) 승인 2024-12-13, 라벨 효력일 2026-09-21",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cosibelimab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S5",
+   "type": "pmid",
+   "value": "32997907",
+   "title": "Herbst RS 외. PD-L1 선별 NSCLC 1차 atezolizumab(IMpower110). N Engl J Med 2020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32997907/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S6",
+   "type": "pmid",
+   "value": "34555333",
+   "title": "Felip E 외. 절제 NSCLC에서 보조 atezolizumab(IMpower010). Lancet 2021",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34555333/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S7",
+   "type": "pmid",
+   "value": "20628145",
+   "title": "Green MR 외. 결절 경화형 호지킨 림프종과 종격동 거대 B세포 림프종의 9p24.1 증폭과 PD-1 리간드 발현. Blood 2010",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20628145/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S8",
+   "type": "pmid",
+   "value": "27281199",
+   "title": "Kataoka K 외. 여러 암에서 3'-UTR 파괴를 통한 PD-L1 비정상 발현. Nature 2016",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27281199/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S9",
+   "type": "company_release",
+   "value": "BioNTech 2025-06-02",
+   "title": "BioNTech과 Bristol Myers Squibb의 BNT327(PD-L1 x VEGF-A) 글로벌 파트너십 발표. 선급 15억 달러, 2028년까지 비조건부 기념일 지급 20억 달러, 마일스톤 최대 76억 달러. BioNTech 원문",
+   "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2025/06/biontech-and-bristol-myers-squibb-announce-global-strategic.html",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S10",
+   "type": "nct",
+   "value": "NCT06712355",
+   "title": "BNT327 + 화학요법, 확장기 소세포폐암 1차, 3상, BioNTech, 621명",
+   "url": "https://clinicaltrials.gov/study/NCT06712355",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S11",
+   "type": "regulatory",
+   "value": "Genmab Company Announcement 55 (2025-12-29)",
+   "title": "Genmab의 acasunlimab 임상 개발 중단 공시(Form 6-K 첨부 보도자료). 사유는 후기 파이프라인 집중과 경쟁 환경 평가, 임상 프로파일은 고무적이라고 기술",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426525000112/gmab_20251229xex99d1.htm",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S12",
+   "type": "pmid",
+   "value": "30280641",
+   "title": "Horn L 외. 확장기 소세포폐암 1차 atezolizumab + 화학요법(IMpower133). N Engl J Med 2018",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S13",
+   "type": "pmid",
+   "value": "31590988",
+   "title": "Paz-Ares L 외. 확장기 소세포폐암 1차 durvalumab + 백금 etoposide(CASPIAN). Lancet 2019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31590988/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S14",
+   "type": "pmid",
+   "value": "32402160",
+   "title": "Finn RS 외. 절제 불가 간세포암에서 atezolizumab + bevacizumab(IMbrave150). N Engl J Med 2020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S15",
+   "type": "pmid",
+   "value": "28885881",
+   "title": "Antonia SJ 외. III기 NSCLC 화학방사선 후 durvalumab(PACIFIC). N Engl J Med 2017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28885881/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S16",
+   "type": "pmid",
+   "value": "32945632",
+   "title": "Powles T 외. 요로상피암 avelumab 유지요법(JAVELIN Bladder 100). N Engl J Med 2020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32945632/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S17",
+   "type": "pmid",
+   "value": "29268948",
+   "title": "Powles T 외. 백금 치료 후 요로상피암 atezolizumab 대 화학요법(IMvigor211). Lancet 2018",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29268948/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S18",
+   "type": "pmid",
+   "value": "37848259",
+   "title": "Clingan P 외. 전이성 피부 편평세포암에서 cosibelimab. J Immunother Cancer 2023",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37848259/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S19",
+   "type": "nct",
+   "value": "NCT07361497",
+   "title": "pumitamig 대 durvalumab, 절제 불가 III기 NSCLC 화학방사선 후, 3상, Bristol-Myers Squibb, 850명",
+   "url": "https://clinicaltrials.gov/study/NCT07361497",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S20",
+   "type": "company_release",
+   "value": "Fortress Biotech 2025-03-09",
+   "title": "Sun Pharma의 Checkpoint Therapeutics 인수 발표(Fortress Biotech 게재 보도자료). 주당 현금 4.10달러, 총 현금 가치 최대 3억 5,500만 달러, CVR 주당 최대 0.70달러(cosibelimab EU 승인 조건)",
+   "url": "https://www.fortressbiotech.com/news-media/press-releases/detail/692/sun-pharma-to-acquire-checkpoint-therapeutics",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S21",
+   "type": "ema",
+   "value": "Cejemly(sugemalimab) EPAR",
+   "title": "EMA Cejemly(sugemalimab) EPAR. 2024-07-24 EU 허가, 허가권자 Cstone Pharmaceuticals Ireland. NSCLC 1차 화학요법 병용, 절제 불가 III기 PD-L1 1퍼센트 이상 단독",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cejemly",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S22",
+   "type": "nct",
+   "value": "NCT07118527",
+   "title": "SHR-A1811 + 화학요법 + adebrelimab, 3상, Suzhou Suncadia, 600명",
+   "url": "https://clinicaltrials.gov/study/NCT07118527",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S23",
+   "type": "nct",
+   "value": "NCT06123754",
+   "title": "envafolimab 대 위약 + 화학요법, 절제 가능 III기 NSCLC, 3상, 3D Medicines, 390명",
+   "url": "https://clinicaltrials.gov/study/NCT06123754",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S24",
+   "type": "nct",
+   "value": "NCT07865910",
+   "title": "HLX37 + 화학요법 1차, 2/3상, Shanghai Henlius, 모집 전, 1,438명. 약물 설명에 표적 미기재",
+   "url": "https://clinicaltrials.gov/study/NCT07865910",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S25",
+   "type": "fda_approval",
+   "value": "BLA761347",
+   "title": "openFDA drugsfda TECENTRIQ HYBREZA(피하 atezolizumab + hyaluronidase) 승인 2024-09-12",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:atezolizumab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S26",
+   "type": "nct",
+   "value": "NCT05623267",
+   "title": "SURPASS. 제한기 SCLC 화학방사선 후 sugemalimab 공고, 2/3상, Sun Yat-sen University",
+   "url": "https://clinicaltrials.gov/study/NCT05623267",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S27",
+   "type": "pmid",
+   "value": "11015443",
+   "title": "Freeman GJ 외. 새 B7 계열 구성원에 의한 PD-1 면역 억제 수용체 결합과 림프구 활성화의 음성 조절(PD-L1 최초 보고). J Exp Med 2000",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11015443/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S28",
+   "type": "pmid",
+   "value": "15249675",
+   "title": "Latchman YE 외. PD-L1 결손 마우스. PNAS 2004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15249675/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S29",
+   "type": "pmid",
+   "value": "12091876",
+   "title": "Dong H 외. 종양 관련 B7-H1이 T 세포 세포사멸을 촉진한다. Nat Med 2002",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12091876/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S30",
+   "type": "pmid",
+   "value": "17629517",
+   "title": "Butte MJ 외. PD-L1과 B7-1의 특이 상호작용. Immunity 2007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17629517/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S31",
+   "type": "open_targets",
+   "value": "ENSG00000120217",
+   "title": "Open Targets Platform CD274 타깃 레코드. 릴리스 26.12. 위치, 단백질 ID, 별칭, 연관 질환 1,812건과 데이터 유형별 점수, 마우스 표현형 건수",
+   "url": "https://platform.opentargets.org/target/ENSG00000120217",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S32",
+   "type": "pmid",
+   "value": "12218188",
+   "title": "Iwai Y 외. 종양세포 PD-L1과 PD-L1 차단 면역요법. PNAS 2002",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12218188/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S33",
+   "type": "reactome",
+   "value": "R-HSA-389948",
+   "title": "Reactome Co-inhibition by PD-1(R-HSA-389948), Regulation of PD-L1(CD274) translation(R-HSA-9909620), GSK3B-mediated proteasomal degradation(R-HSA-9929356), SPOP-mediated degradation(R-HSA-9929491), AMPK-induced ERAD and lysosome degradation(R-HSA-9931269), PD-L1 glycosylation and translocation to plasma membrane(R-HSA-9931295). Open Targets 교차 참조 경유, displayName 조회 확인",
+   "url": "https://reactome.org/content/detail/R-HSA-389948",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S34",
+   "type": "signor",
+   "value": "Q9NZQ7",
+   "title": "SIGNOR getData(Q9NZQ7) 관계 30건(안정화, 분해, 전사 조절, PD-1 결합)",
+   "url": "https://signor.uniroma2.it/getData.php?id=Q9NZQ7",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S35",
+   "type": "fda_approval",
+   "value": "P160002, P160006, P160046, P150013, P150025",
+   "title": "openFDA device PMA PD-L1 면역조직화학 검사: VENTANA PD-L1 SP142(P160006, P160002), VENTANA PD-L1 SP263(P160046), PD-L1 IHC 22C3 pharmDx(P150013), PD-L1 IHC 28-8 pharmDx(P150025)",
+   "url": "https://api.fda.gov/device/pma.json?search=trade_name:%22PD-L1%22",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S36",
+   "type": "pmid",
+   "value": "27592805",
+   "title": "Kaufman HL 외. 화학요법 불응 Merkel 세포암 avelumab 2상(JAVELIN Merkel 200). Lancet Oncol 2016",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27592805/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S37",
+   "type": "nct",
+   "value": "NCT06635824",
+   "title": "acasunlimab + pembrolizumab 대 docetaxel, 면역항암 후 NSCLC, 3상, Genmab, 191명",
+   "url": "https://clinicaltrials.gov/study/NCT06635824",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S38",
+   "type": "nct",
+   "value": "NCT02302807",
+   "title": "IMvigor211. 백금 치료 후 요로상피암 atezolizumab 대 화학요법, 3상, 931명, 완료",
+   "url": "https://clinicaltrials.gov/study/NCT02302807",
+   "accessed": "2026-12-25"
+  }
+ ]
+}

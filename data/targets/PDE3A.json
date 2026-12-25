@@ -1,0 +1,2465 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "PDE3A",
+    "hgnc_id": "HGNC:8778",
+    "approved_name": "phosphodiesterase 3A",
+    "aliases": [
+      "CGI-PDE"
+    ],
+    "isoform_focus": "PDE3 유전자는 PDE3A와 PDE3B 둘이다. 이 파일의 기준 키는 PDE3A이나 약물 대부분(milrinone, cilostazol, ensifentrine 등)은 PDE3A와 PDE3B를 구분하지 않으며 ensifentrine 계열은 PDE4도 함께 억제한다. 작용 범위가 유전자 하나로 떨어지지 않는다.",
+    "isoforms": [
+      {
+        "name": "PDE3A(이 파일의 기준 유전자, 12번 염색체)",
+        "transcript": "Q14432",
+        "expression": "심근, 혈소판, 혈관 평활근, 난모세포에서 기능한다. 조직별 정량 발현은 이번에 조회하지 못했다.",
+        "basis": {
+          "text": "마우스 Pde3a 결손은 난모세포 cAMP 가수분해 소실과 암컷 불임을 일으키고, 사람 PDE3A 기능획득 변이는 혈관 평활근 세포의 cAMP 가수분해와 증식을 높인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S2"
+          ],
+          "note": "PDE3B와 아형 간 조직 분포 차이는 이번에 조회하지 못했다."
+        }
+      },
+      {
+        "name": "PDE3B(같은 계열 다른 유전자, 별도 파일 없음)",
+        "transcript": "미확인",
+        "expression": "미확인",
+        "basis": {
+          "text": "PDE3B의 조직 분포와 억제제 선택성은 이번에 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "약물이 PDE3A 선택인지 PDE3B 구분이 없는지는 약물별로 미확인이다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000172572",
+    "uniprot": [
+      "Q14432"
+    ],
+    "locus": "12번 염색체 20,368,322-20,688,583 (GRCh38, Open Targets), 12p12.2",
+    "protein_family": "PDE3 cAMP와 cGMP 이중 기질 포스포디에스테라아제(cGMP로 억제되는 cAMP 가수분해). PDE3A와 PDE3B."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4차 작성. 구조 검증 깊이. 등급과 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 이 파일은 PDE3 유전자 하나가 아니라 PDE3 억제를 포함하는 약물군(전신 PDE3, 흡입 PDE3/4 이중, PDE3A-SLFN12 분자접착)을 다룬다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "OHTUVAYRE": "2026-10-13",
+      "cilostazol(ANDA077030)": "2024-04-04",
+      "anagrelide(ANDA076811)": "2026-07-10"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "Reactome ContentService UniProt Q14432 매핑 조회(2026-12-25)",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "PDE3 촉매 억제, 전신 투여 비선택형(milrinone, cilostazol, anagrelide)",
+      "category": "기타",
+      "description": {
+        "text": "PDE3A와 PDE3B를 구분하지 않고 촉매 부위를 억제하는 전신 약물이다. milrinone 주사제는 심부전 급성기, cilostazol은 간헐 파행, anagrelide는 골수증식종양 이차성 혈소판증가증에 쓰인다. anagrelide의 표적은 라벨 서술이 아니라 약리 분류에 기반한 것이며 이번 조회에서 라벨의 기전 절은 열람하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S27",
+          "S29"
+        ],
+        "note": "milrinone 라벨 본문은 열람하지 않았고 ANDA 등재만 확인했다."
+      },
+      "modalities": [
+        "경구 또는 주사 소분자 PDE3 억제제"
+      ],
+      "source_ids": [
+        "S7",
+        "S27",
+        "S29",
+        "S28"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "PDE3/PDE4 이중 억제 흡입제(ensifentrine, TQC3721, HRS-9821, HSK39004)",
+      "category": "기타",
+      "description": {
+        "text": "흡입 소분자 하나가 PDE3와 PDE4를 함께 억제한다. 이 파일의 PDE3A 평가는 이 약물들의 효과 중 PDE3 몫을 분리하지 못한다. PDE3A와 PDE3B 중 어느 쪽이 기관지 평활근 이완에 기여하는지도 이번 조회에서 확인하지 못했다. PDE4 쪽 서술과 경구 PDE4B 선호 억제제는 PDE4B.json을 본다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S10"
+        ],
+        "note": "이 변이의 임상 결과는 PDE3 단독 효과로 해석할 수 없다."
+      },
+      "modalities": [
+        "흡입 소분자 PDE3/PDE4 이중 억제제"
+      ],
+      "source_ids": [
+        "S9",
+        "S10",
+        "S8",
+        "S14",
+        "S16",
+        "S18"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "PDE3A-SLFN12 복합체 유도(분자접착형, velcrin: DNMDP, BAY 2666605)",
+      "category": "기타",
+      "description": {
+        "text": "DNMDP와 유사 화합물(velcrin)은 PDE3A 효소 활성을 막는 것이 아니라 PDE3A와 SLFN12의 복합체 형성을 유도해 두 단백질을 모두 높게 발현하는 암세포를 죽인다. 억제가 아니라 신규 기능(neomorphic) 유도이며 PDE3 억제제 중 일부만 이 작용을 가진다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S5"
+        ],
+        "note": "BAY 2666605가 이 기전의 임상 자산으로 알려져 있으나 등록 정보에서 기전 서술은 확인하지 못했다. 약물 귀속은 미확인이다."
+      },
+      "modalities": [
+        "PDE3A-SLFN12 분자접착 소분자"
+      ],
+      "source_ids": [
+        "S4",
+        "S5",
+        "S19"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "PDE3A 기능획득 변이(고혈압 손가락기형 증후군, HTNB)",
+      "category": "변이",
+      "description": {
+        "text": "PDE3A의 missense 변이 6종이 6개 비혈연 가계에서 상염색체 우성 고혈압과 제5형 단지증(HTNB)을 일으킨다. 변이는 PKA 매개 PDE3A 인산화를 높이고 cAMP 가수분해와 세포 증식이 증가하는 기능획득이다. 치료 대상 변이가 아니라 표적 생물학의 인과 근거다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      "source_ids": [
+        "S2",
+        "S30"
+      ]
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. PDE3A는 억제 약물이 승인된 오래된 표적이나 전신 억제는 심부전 사망 증가로 막혔고, 최근 가치는 PDE3와 PDE4를 함께 막는 흡입제(ensifentrine 승인, 3상 후발 3개)에 모여 있어 PDE3A 단독 가치와 PDE4 기여를 분리하지 못한다는 점이 핵심 불확실성이다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "note": "S8, S9, S6, S20 근거. 작용 범위는 PDE3 유전자 하나로 떨어지지 않는다. 기준 키를 PDE3A로 둔 것은 후보 보고서의 제안이다."
+    },
+    "key_risks": [
+      {
+        "text": "약물 작용 범위: 가치가 큰 흡입제는 PDE3와 PDE4를 함께 억제하며 PDE3A 아형(PDE3A 대 PDE3B)의 기여는 분리되지 않았다. 이 파일의 임상 성적은 PDE3A 단독 효과가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "text": "전신 PDE3 억제의 심장 독성: 경구 milrinone 3상 PROMISE에서 전체 사망이 28퍼센트 증가했고 cilostazol 라벨은 모든 중증도의 심부전에서 금기이며 같은 계열의 생존 저하를 박스 경고로 적는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "text": "흡입 이중 억제 후발 약물의 경쟁: ensifentrine이 승인되었고 TQC3721과 HSK39004가 3상, HRS-9821이 2상이며 대형 제약사 3곳이 보유하거나 계약했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S14",
+          "S16",
+          "S18",
+          "S20",
+          "S21"
+        ]
+      },
+      {
+        "text": "분자접착형 PDE3A-SLFN12 유도 접근은 사람 임상 근거가 없다. 확인되는 임상은 1상 1건(종료, 5명)뿐이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19"
+        ],
+        "note": "종료 사유는 확인하지 못했다."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "TQC3721 중국 COPD 3상 진행(NCT07464587, NCT07147946)",
+        "expected_date": "미확인(등록 정보는 3상 모집 중과 모집 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 1차 평가 완료일은 이번에 확인하지 못했다.",
+        "source_ids": [
+          "S14",
+          "S15"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "HSK39004 COPD 3상 3건 진행(NCT07658339, NCT07583849, NCT07634367)",
+        "expected_date": "미확인",
+        "basis": "ClinicalTrials.gov 등록 정보(모집 중 2건, 모집 예정 1건)",
+        "source_ids": [
+          "S16",
+          "S17"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "HRS-9821 COPD 2상 진행(NCT07640451, 90명 계획)",
+        "expected_date": "미확인",
+        "basis": "ClinicalTrials.gov 등록 정보(모집 중)",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "unverified"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "PDE3/4 이중 억제 흡입제 ensifentrine이 무작위 3상 2건(ENHANCE-1, ENHANCE-2)에서 FEV1 AUC 0-12시간 1차 평가변수를 충족했고(87 ml, 94 ml, 모두 P<0.001) FDA 승인(NDA 217389, 2024-06-26)을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S8",
+              "S11",
+              "S12"
+            ]
+          },
+          {
+            "text": "PDE3 억제제가 간헐 파행(cilostazol)과 혈소판증가증(anagrelide)에 승인되어 있다. 3상 원문은 이번에 열람하지 않아 승인 사실만 근거로 쓴다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S27",
+              "S28"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "ensifentrine의 효과는 PDE4 억제와 분리되지 않는다. PDE3 단독 억제로 COPD를 개선한다는 가설의 입증은 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S10"
+            ]
+          },
+          {
+            "text": "경구 PDE3 억제 milrinone은 3상 PROMISE에서 심부전 사망을 늘렸다(전체 사망 +28퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          {
+            "text": "PDE3A-SLFN12 분자접착 접근은 사람 대조군 자료가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드는 가장 앞선 범위(V2 흡입 이중 억제, 상)다. 그러나 PDE3 몫을 분리할 수 없어 PDE3A 표적 가설의 입증으로 읽을 수 있는지는 사용자 판단이 필요하다. 인간 유전학 상향 보정은 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "PDE3/4 이중 억제 흡입(V2, COPD)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 2건 1차 충족과 FDA 승인. PDE4 기여 분리 불가.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S8"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "전신 PDE3 억제(V1, 간헐 파행, 혈소판증가증, 심부전 급성기)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 사실은 확인되나 3상 원문 미열람이고 경구 장기 투여는 심부전에서 사망 증가.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S7",
+                  "S27",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "판단이 갈려 낮은 쪽(중)으로 적었다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3A-SLFN12 분자접착(V3, 암)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "사람 대조군 자료 없음. 1상 1건 종료.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S19",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "PDE3/4 이중 억제 흡입(V2, COPD)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "PDE3A-SLFN12 분자접착(V3, 암)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물 ensifentrine(2024-06-26) 외에 3상 진행 경쟁 프로그램이 2개 이상이다. TQC3721(NCT07464587, NCT07147946)과 HSK39004(NCT07658339, NCT07583849, NCT07634367)이 3상이고 HRS-9821은 2상이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S14",
+              "S15",
+              "S16",
+              "S17",
+              "S18"
+            ]
+          },
+          {
+            "text": "대형 제약사 보유 또는 계약이 이어진다. Merck의 Verona Pharma 인수(약 100억 달러), AstraZeneca의 TQC3721 라이선스, GSK의 Hengrui 계약.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S21",
+              "S22"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "3상 후발 약물 2개가 모두 중국 스폰서 시험이며 미국 3상은 등록 정보에서 확인하지 못했다. 집계는 약물 단위이며 연구자 주도 시험은 제외했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드는 가장 치열한 범위(V2, 상)다. V1은 승인 약물이 있고 개발 중 3상 경쟁은 확인하지 못해 기준표 공백이다(승인 있음과 3상 2개 미만). 낮은 쪽인 중으로 적었다. 집계 기준일 2026-12-25, 쿼리는 competition.pipeline.note에 적었다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "PDE3/4 이중 억제 흡입(V2)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 1개와 3상 약물 2개 이상.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S8",
+                  "S14",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "전신 PDE3 억제(V1)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물은 있으나 개발 중 3상 경쟁은 확인하지 못함(기준표 공백).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S7",
+                  "S27"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "기준표 공백이라 낮은 쪽으로 둔다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3A-SLFN12 분자접착(V3)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "최고 단계 1상(종료), 프로그램 1개.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S19"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "PDE3/4 이중 억제 흡입(V2)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "PDE3A-SLFN12 분자접착(V3)"
+          }
+        }
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "경구 장기 PDE3 억제는 생존을 낮춘다. milrinone 3상 PROMISE에서 전체 사망 +28퍼센트(NYHA IV에서 +53퍼센트)이고 cilostazol 라벨은 모든 중증도의 심부전에서 금기라는 박스 경고를 적는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ]
+          },
+          {
+            "text": "anagrelide 라벨은 QT 연장과 심실 빈맥 보고, 폐고혈압 평가, 출혈 위험을 경고한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ]
+          },
+          {
+            "text": "흡입 ensifentrine의 라벨 경고는 급성 기관지연축 치료 금지, 이상 기관지연축, 자살 경향을 포함한 정신과 이상반응이다. 가장 흔한 이상반응(1퍼센트 이상이고 위약보다 많음)은 요통, 고혈압, 요로 감염, 설사다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "note": "정신과 이상반응은 PDE4 억제 기여가 있을 수 있다. 분리되지 않았다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "흡입 투여는 전신 노출이 낮아 ensifentrine은 박스 경고 없이 승인되었다. 전신 PDE3 독성이 흡입에서도 같은지는 장기 심혈관 안전성 자료로만 확인된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S10"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드는 가장 낮은 범위(V1 전신 PDE3 억제, 하)다. 가장 앞선 모달리티인 흡입 이중 억제는 중으로 적었다. 전신 PDE3 억제의 심부전 독성이 계열 독성인지 PDE3A 아형 특이인지는 확인하지 못했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "전신 PDE3 억제(V1)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "경구 milrinone 사망 증가, cilostazol 심부전 박스 경고. 생명에 영향을 주는 계열 독성.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "흡입 PDE3/4 이중 억제(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "박스 경고 없는 승인. 정신과 이상반응과 기관지연축 경고를 라벨이 관리한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "흡입 PDE3/4 이중 억제(V2)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "전신 PDE3 억제(V1)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "흡입 이중 억제 분야는 승인 약물과 3상 후발 약물이 선점했고 미충족은 ENHANCE-2에서 증상과 삶의 질 평가가 유의하지 않았던 점, 악화 감소가 경계선 유의성(ENHANCE-1 P=0.050)이었던 점이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S8"
+            ]
+          },
+          {
+            "text": "전신 PDE3 억제는 오래된 저가 약물이고 심부전 금기가 확장 여지를 막는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "PDE3A-SLFN12 접근과 PDE3 단독 선택(PDE3A 선택 대 PDE3B)은 비어 있으나 임상 근거가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S19"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드는 가장 낮은 범위(V1, 하)다. V1을 신규 개발 기회로 보지는 않으나 규칙대로 낮은 쪽을 노드에 두었다. 신규 진입 관점의 의미 있는 범위는 V2(중)와 V3(중)이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "전신 PDE3 억제(V1)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "저가 일반의약품, 심부전 금기로 확장 여지 없음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S7",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3/4 이중 억제 흡입(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(증상 평가 일관성, 악화 감소 경계선)은 있으나 경쟁자가 선점.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S14",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PDE3A-SLFN12 분자접착(V3)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미진입 모달리티와 바이오마커(PDE3A와 SLFN12 동시 고발현)가 명확하나 임상 근거 없음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S4",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "PDE3A 효소 억제와 다른 기전이다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "PDE3/4 이중 억제 흡입(V2)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "전신 PDE3 억제(V1)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "PDE3A는 cAMP를 AMP로 가수분해하는 포스포디에스테라아제다. Reactome은 PDE3A의 cAMP 가수분해 반응과 PDE3A 억제제 결합 반응을 기록한다. UniProt Q14432.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S26",
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "심혈관계에서 PDE3A는 혈관 평활근 세포의 cAMP를 낮춰 증식과 혈관 긴장을 조절한다. 마우스에서는 난모세포 cAMP를 낮춰 감수분열 재개를 허용한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S32"
+        ]
+      },
+      {
+        "text": "Pde3a 결손 암컷은 정상 수의 난자를 배란하나 난모세포가 생식소 소포 단계에서 멈춰 완전 불임이다. 결손 수컷의 표현형은 이번 초록에서 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "PDE3A 기능획득 변이는 PKA 매개 PDE3A 인산화를 높여 cAMP 가수분해와 세포 증식을 증가시키고, 사람에서 연령 의존 고혈압과 제5형 단지증(HTNB)을 일으킨다. 치료하지 않으면 50세 전 뇌졸중 사망이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "변이 가계 6개 규모이며 질환 자체가 드물다."
+      },
+      {
+        "text": "COPD에서의 PDE3 역할(기관지 평활근 이완 기여)은 이번 조회에서 1차 근거를 열람하지 못했다. 이 서술은 ensifentrine이 PDE3와 PDE4를 함께 억제하는 기관지 확장과 항염증 약물로 개발되었다는 논문 초록에 근거한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10"
+        ],
+        "note": "PDE3 몫 분리는 불가능하다."
+      },
+      {
+        "text": "일부 암세포에서는 PDE3A가 효소가 아니라 SLFN12와 복합체를 이루는 발판으로 작용한다. DNMDP 감수성은 766개 암세포주에서 PDE3A 발현과 상관하고, 복합체는 이형사량체이며 SLFN12 RNase 활성이 DNMDP 반응에 필요하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S5"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "고혈압 손가락기형 증후군(HTNB, 제5형 단지증 동반)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "PDE3A missense 변이 6종이 비혈연 6개 가계에서 기능획득으로 확인되었다. Open Targets는 이 질환과 PDE3A 연관(전체 점수 0.78)을 UniProt 변이, ClinVar(eva), Genomics England 근거로 둔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ],
+          "note": "점수는 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "COPD 유지치료(성인), 흡입 PDE3/4 이중 억제",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "OHTUVAYRE(ensifentrine)는 성인 COPD 유지치료에 승인되었다(ORIG 2024-06-26). 3상 ENHANCE-1과 ENHANCE-2가 FEV1 AUC를 각각 87 ml, 94 ml 개선했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S10"
+          ],
+          "note": "다른 지역 승인은 이번에 확인하지 않았다. 중국 3상 NCT05743075는 완료로 등록되어 있으나 결과는 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "간헐 파행 증상 감소, 경구 PDE3 억제(cilostazol)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "cilostazol 라벨은 간헐 파행 증상 감소와 보행 거리 증가를 적응증으로 적는다. 심부전은 금기다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "골수증식종양 이차성 혈소판증가증(anagrelide)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "anagrelide 라벨은 골수증식종양에 이차인 혈소판증가증에서 혈소판 수치와 혈전 위험 감소를 적응증으로 적는다. NDA 020333(AGRYLIN, 1997-03-14).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S28"
+          ],
+          "note": "anagrelide의 PDE3 억제가 치료 효과의 주된 기전인지는 이번에 확인하지 않았다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "급성 심부전 단기 정맥 투여(milrinone)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "milrinone lactate 주사제는 ANDA로 다수 등재되어 있다. 적응증 문구는 라벨 본문을 열람하지 않아 확인하지 않았다. 경구 장기 투여는 PROMISE에서 사망을 늘렸다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S29",
+            "S6"
+          ],
+          "note": "적응증 서술은 라벨을 열람하지 못해 약리 분류에 근거한 요약이다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "PDE3A와 SLFN12 동시 고발현 암(분자접착 접근)",
+        "stage": "전임상",
+        "basis": {
+          "text": "DNMDP 감수성이 PDE3A와 SLFN12 발현과 상관한다. 임상은 1상 1건(NCT04809805, 종료)뿐이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "V1과 V2는 PDE3의 cAMP 가수분해를 막아 심근 수축 증가, 혈관 이완, 혈소판 응집 억제, 기관지 평활근 이완을 얻는다. V2는 PDE4 억제로 항염증 효과를 더한다. V3은 효소 억제가 아니라 PDE3A-SLFN12 복합체를 유도해 SLFN12 RNase로 암세포를 죽이는 기능 유도다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S5",
+          "S10"
+        ],
+        "note": "PDE3 억제 효과의 조직별 서술은 약리 일반 지식을 포함하며 이번 근거 출처는 위 논문 초록으로 한정된다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Reactome에 PDE3A 억제제 결합 반응(R-HSA-9629679)이 있다. 이번에 SIGNOR는 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ],
+          "note": "SIGNOR와 WikiPathways 미조회."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 반응 PDE3A hydrolyses cAMP to AMP(R-HSA-9629675)와 PDE3A inhibitors bind PDE3A(R-HSA-9629679)가 UniProt Q14432에 매핑된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S26"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Pde3a 결손 마우스는 암컷이 완전 불임이며 난모세포 cAMP가 높고 생식소 소포 단계에서 감수분열이 멈춘다. PKA 억제로 감수분열이 회복된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "Open Targets mousePhenotypes는 질의하지 않았다. 혈압과 심장 표현형은 이번에 확인하지 못했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "DNMDP 감수성은 766개 암세포주에서 PDE3A 발현과 상관하고 PDE3A 결손은 DNMDP 내성을 만든다. 이는 유전적 의존성(필수성)이 아니라 약물 감수성 자료다. Open Targets가 신경퇴행성 질환에 crispr_screen 점수를 주었으나 해석하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S1"
+          ],
+          "note": "DepMap 필수성은 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "V1 전신 억제: 심근 수축 증가와 혈관 이완을 얻으나 장기 경구 투여는 사망을 늘린다(PROMISE). V2 흡입 이중 억제: 기관지 확장과 항염증으로 FEV1 AUC를 약 87에서 94 ml 개선한다(PDE3와 PDE4 기여 분리 불가). V3 분자접착: 복합체 유도는 효소 억제와 달리 PDE3A와 SLFN12 발현이 있는 암세포에서만 세포 독성을 낼 것으로 예상된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S6",
+            "S10",
+            "S4"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "cAMP 증가, PKA 활성화, VASP 인산화(HTNB에서는 인산화 VASP 감소가 보고됨), 평활근 이완과 혈소판 억제, V3에서는 SLFN12 RNase 활성화.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S5"
+          ],
+          "note": "V3 하류는 구조와 생화학 자료 기준이다."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "FEV1(V2 임상 평가변수), 혈소판 수(anagrelide 적응증), cAMP 신호의 하류 인산화 VASP(전임상 지표). SLFN12 RNase 활성 또는 PDE3A와 SLFN12 발현(V3 선별).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S10",
+            "S27",
+            "S2",
+            "S5"
+          ],
+          "note": "임상에서 검증된 PDE3A 특이 PD 마커는 확인하지 못했다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "PDE3B와 PDE4가 cAMP 가수분해를 보상할 가능성은 이중 억제제의 설계 이유이나 이번에 1차 근거를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "미확인."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. PKA와 cAMP 신호가 PDE3A를 활성화(PKA 매개 인산화)하고 PDE3A는 cAMP를 AMP로 분해한다. 2단계. PDE3A 억제로 cAMP가 올라 PKA 하류(VASP 인산화 등)가 켜진다. 3단계. 혈관 평활근 이완, 혈소판 응집 억제, 기관지 확장이 일어난다. V3는 이 축 밖에서 PDE3A-SLFN12 복합체와 SLFN12 RNase가 작동한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S25",
+            "S5"
+          ],
+          "note": "3단계의 조직별 효과는 약리 일반 지식과 논문 초록에 근거한다."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome ContentService(UniProt Q14432 반응 2건)와 논문 초록에서 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "PDE3A",
+            "target": "cAMP",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9629675",
+            "note": "PDE3A가 cAMP를 AMP로 가수분해"
+          },
+          {
+            "source": "PDE3A 억제제",
+            "target": "PDE3A",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9629679",
+            "note": "억제제가 PDE3A에 결합"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "cAMP 생성, PDE3A에 의한 분해, PDE3A 억제 시 cAMP 증가와 하류 반응, 별도로 PDE3A-SLFN12 복합체 경로",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "PDE3A missense 변이 6종이 비혈연 6개 가계의 상염색체 우성 고혈압과 제5형 단지증을 일으키고, 기능 분석에서 cAMP 가수분해와 세포 증식이 증가한다(기능획득).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "Open Targets에서 이 증후군과 PDE3A의 연관은 UniProt 변이(0.91), ClinVar(0.85), Genomics England(0.83)이며 고혈압 관련 GWAS 신호도 있다(고혈압성 질환 0.85, 본태성 고혈압 0.67).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "GWAS 공동국재화나 멘델 무작위화는 확인하지 않았다. 점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "기능획득 변이가 고혈압을 일으키므로 PDE3A 억제는 방향상 혈압을 낮출 수 있으나, 승인된 PDE3 억제제의 적응증(COPD, 간헐 파행, 혈소판증가증)은 이 유전 표현형과 다르다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증 지지는 indication_support에 적었다. 노드 등급은 인과 범위(V4, 상)다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "승인 적응증(COPD, 간헐 파행, 혈소판증가증)을 지지하는 PDE3A 유전 근거를 확인하지 못했다. 고혈압 표현형은 가능한 미탐색 적응증의 방향 근거일 뿐이다.",
+        "source_ids": [
+          "S2",
+          "S1"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "유전적 제거: Pde3a 결손 마우스가 난모세포 cAMP 상승과 감수분열 정지, 암컷 불임이라는 뚜렷한 표현형을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "약리 억제: DNMDP 계열은 PDE3A와 SLFN12를 높게 발현하는 암세포를 죽이며, 일부 PDE3A 억제제만 이 효과가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "유전적 제거 자료는 생식 표현형이고 약리 자료는 암 세포주다. COPD 또는 심혈관 질환 모델에서 PDE3A 선택 억제의 독립 재현 모델은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      ],
+      "note": "두 근거가 서로 다른 질환 맥락이라 상이 아닌 중으로 적었다. 같은 모델에서 유전적 제거와 약리 억제가 모두 확인된 자료는 아니다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "ensifentrine이 무작위 3상 2건에서 FEV1 AUC 0-12시간 1차 평가변수를 충족하고 FDA 승인을 받았다(ENHANCE-1 87 ml, ENHANCE-2 94 ml).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S8"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "PDE3 억제 몫이 분리되지 않는다. 경구 장기 PDE3 억제는 심부전 사망을 늘렸다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S6"
+          ]
+        },
+        {
+          "text": "분자접착형 PDE3A-SLFN12 접근은 1상 1건(종료)뿐이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드는 가장 앞선 범위(V2, 상)다. PDE3 단독 기여는 입증되지 않았다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "PDE3/4 이중 억제 흡입(V2, COPD)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "3상 2건 1차 충족과 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S10",
+                "S8"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "전신 PDE3 억제(V1)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "승인 사실은 확인되나 3상 원문 미열람.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S7",
+                "S27"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "PDE3A-SLFN12 분자접착(V3)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "1상 1건 종료, 대조군 자료 없음.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S19"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "PDE3/4 이중 억제 흡입(V2, COPD)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "PDE3A-SLFN12 분자접착(V3)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "PDE3A 억제의 COPD와 심부전 동물 모델 자료는 이번에 조회하지 않았다. 마우스 Pde3a 결손의 암컷 불임은 사람 PDE3 억제제의 생식 영향 예측에 한계가 있다(사람 PDE3A 결손 표현형은 확인하지 못함).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ],
+        "note": "사람 PDE3A 결손 표현형은 확인하지 못했다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "종간 교차반응성과 억제제 효력 차이는 이번에 조회하지 않았다. 분자접착 화합물의 PDE3A와 SLFN12는 사람 단백질 구조(S5)와 사람 암세포주(S4) 기준이다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "FEV1과 악화 빈도가 COPD 임상 평가변수이고 혈소판 수가 anagrelide 적응증의 효과 지표다. PDE3A 특이 PD 마커는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S10",
+          "S27"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "PDE3 억제는 급성 단기 투여에서 혈역학을 개선하나 경구 장기 투여(milrinone)는 사망을 늘렸다. 같은 약리가 단기와 장기에서 다른 방향의 결과를 냈다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6"
+        ],
+        "note": "기전은 PROMISE 논문에서 미상으로 서술되어 있다."
+      },
+      {
+        "text": "PDE3A 기능획득이 고혈압을 일으키지만(HTNB), 심부전에서는 PDE3 억제가 해롭다. 혈관과 심근에서 효과 방향이 다르다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S6",
+          "S30"
+        ],
+        "note": "Ercu 2022는 변이 PDE3A가 고혈압 유발 심장 손상을 줄인다고 보고했다. 초록 전문은 이번에 열람하지 않았다."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "흡입 이중 억제제 효과에서 PDE3A와 PDE3B 각각의 기여와 PDE4와의 상승은 얼마인가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "PDE3A 선택 억제는 PDE3B 동시 억제보다 심혈관 안전성이 나은가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "PDE3A-SLFN12 분자접착제가 사람에서 효과를 내며 PDE3A와 SLFN12 발현이 선별 바이오마커로 쓰일 수 있는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "경구 또는 주사 소분자 PDE3 억제(V1)",
+        "binding_site": "촉매 도메인 cAMP 결합 부위. 구조 정보는 이번에 열람하지 않음",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "개발이 완료되어 승인 약물이 있으나 심부전 독성이 계열 제약이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "흡입 소분자 PDE3/4 이중 억제(V2)",
+        "binding_site": "PDE3 촉매 부위와 PDE4 촉매 부위를 함께 점유하는 단일 화합물",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "ensifentrine이 흡입 투여로 승인되어 구현 가능성이 입증되었고 후발 약물 3개가 따른다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S14",
+            "S16",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "PDE3A-SLFN12 분자접착 소분자(V3)",
+        "binding_site": "PDE3A 촉매 부위 근처에 결합해 SLFN12 C말단 나선과의 접촉면을 형성(DNMDP)",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "DNMDP는 PDE3A와 SLFN12의 이형사량체를 안정화하고 SLFN12 RNase 활성이 필요하다. 임상 화합물은 1상 1건이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S19"
+          ],
+          "note": "화합물 구조의 임상 자산 대응은 미확인."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "조직별 정량 발현(Human Protein Atlas, GTEx)은 이번에 조회하지 못했다. 마우스와 사람 자료상 심근, 혈소판, 혈관 평활근, 난모세포가 기능 조직이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "S2, S3 기반의 기능 서술."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "경구 장기 PDE3 억제에서 전체 사망이 28퍼센트 증가했고 입원, 투여 중단, 저혈압과 실신도 더 많았다(PROMISE).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        },
+        {
+          "text": "cilostazol 라벨은 심부전을 모든 중증도에서 금기로 하고 계열 약물이 NYHA III에서 IV 심부전에서 생존을 낮췄다고 적는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "anagrelide 라벨은 QT 연장과 심실 빈맥, 폐고혈압, 출혈 위험을 경고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        },
+        {
+          "text": "ensifentrine 라벨 경고는 이상 기관지연축과 정신과 이상반응(자살 경향 포함)이다. PDE4 억제 기여 가능성이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "toxicity_items": [
+        {
+          "event": "전체 사망(경구 milrinone, 중증 심부전)",
+          "rate": "위약 대비 28퍼센트 증가(95% CI 1 to 61)",
+          "drug": "milrinone(경구, 40 mg 하루)",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "PROMISE 3상. 기전은 논문이 미상이라 서술했다. PDE3 억제 계열 효과로 라벨이 해석한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ]
+          }
+        },
+        {
+          "event": "기관지연축, 정신과 사건(자살 경향 포함)",
+          "rate": "미확인(라벨 경고 항목)",
+          "drug": "ensifentrine",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V2"
+          ],
+          "basis": {
+            "text": "OHTUVAYRE 라벨 경고 5.2와 5.3. 빈도 수치는 라벨 본문에서 이번에 추출하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        },
+        {
+          "event": "QT 연장, 심실 빈맥",
+          "rate": "미확인(라벨 경고 항목)",
+          "drug": "anagrelide",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "anagrelide 라벨 5.1.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ]
+          }
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "치료역 산출 근거(노출 대비 독성 용량)를 확인하지 못했다. 흡입 투여는 전신 노출이 낮을 것으로 예상되나 노출 자료는 열람하지 않았다."
+      }
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "COPD 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "1차 출처를 확인하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "HTNB 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "논문은 6개 가계를 보고했다. 인구 유병률은 확인하지 못했다.",
+          "variant_ids": [
+            "V4"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "ensifentrine (OHTUVAYRE)",
+          "criterion": "성인 COPD 유지치료. 바이오마커 선별 기준 없음(ENHANCE는 기관지확장 후 FEV1 예측치 약 51에서 52퍼센트)",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S9",
+            "S10"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "PDE3A-SLFN12 분자접착(DNMDP 계열)",
+          "criterion": "PDE3A와 SLFN12 동시 고발현 암세포(전임상 상관)",
+          "assay": "발현 측정(임상 사용 가능한 시험은 미확인)",
+          "source_ids": [
+            "S4",
+            "S5"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 약물 중 동반진단이 필요한 바이오마커 기준은 없다. V3은 전임상 단계로 동반진단 개발 정보가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S4"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "유병률 1차 출처가 없어 산출하지 않았다.",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "ClinicalTrials.gov API v2를 2026-12-25에 약물명(TQC3721, HRS-9821, HSK39004, ensifentrine, BAY 2666605)과 NCT 직접 조회로 확인했다. 파일 범위는 PDE3를 포함해 억제하는 약물(PDE3 단독 억제 V1, PDE3/4 이중 억제 V2, PDE3A-SLFN12 유도 V3)이다. PDE4 단독 억제제(roflumilast, nerandomilast 등)는 PDE4B.json을 본다. 연구자 주도 임상은 집계하지 않았다.",
+      "programs": [
+        {
+          "drug": "ensifentrine (OHTUVAYRE, RPL554)",
+          "company": "Merck(Verona Pharma 인수), 중국 Nuance Pharma",
+          "modality": "흡입 PDE3/4 이중 억제",
+          "highest_phase": "승인",
+          "line": "성인 COPD 유지치료",
+          "indication": "COPD",
+          "key_trials": [
+            "NCT04535986",
+            "NCT04542057",
+            "NCT05743075"
+          ],
+          "status": "FDA 승인 2024-06-26(NDA 217389), 현 NDA 스폰서 MSD, 라벨 시행일 2026-10-13. 중국 3상은 완료로 등록(결과 미확인).",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S10",
+            "S11",
+            "S12",
+            "S13"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "TQC3721",
+          "company": "Chia Tai Tianqing(Sino Biopharmaceutical), 중국 외 AstraZeneca",
+          "modality": "흡입 PDE3/4 이중 억제",
+          "highest_phase": "3상",
+          "line": "중등도에서 중증 COPD",
+          "indication": "COPD",
+          "key_trials": [
+            "NCT07464587",
+            "NCT07147946"
+          ],
+          "status": "3상 2건 등록(모집 중과 모집 예정). 2상 완료 다수. 결과 미확인.",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S21"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "HSK39004",
+          "company": "Haisco, 중국 외 AirNexis Therapeutics(회사 발표 기준)",
+          "modality": "흡입 PDE3/4 이중 억제",
+          "highest_phase": "3상",
+          "line": "COPD",
+          "indication": "COPD",
+          "key_trials": [
+            "NCT07658339",
+            "NCT07583849",
+            "NCT07634367"
+          ],
+          "status": "3상 3건 등록(현탁액 2건, 건조분말 1건). 모집 중 2건, 모집 예정 1건.",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S24"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "HRS-9821",
+          "company": "Hengrui, 중국 외 GSK",
+          "modality": "흡입 PDE3/4 이중 억제",
+          "highest_phase": "2상",
+          "line": "중등도에서 중증 COPD",
+          "indication": "COPD",
+          "key_trials": [
+            "NCT07640451"
+          ],
+          "status": "2상 모집 중(90명 계획).",
+          "source_ids": [
+            "S18",
+            "S22",
+            "S23"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "drug": "cilostazol, milrinone(주사), anagrelide",
+          "company": "다수(일반의약품, anagrelide 원개발 NDA는 Takeda)",
+          "modality": "전신 PDE3 억제 소분자",
+          "highest_phase": "승인",
+          "line": "간헐 파행, 급성 심부전, 이차성 혈소판증가증",
+          "indication": "각 적응증",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "승인 약물. 신규 개발 경쟁은 이번에 확인하지 않았다.",
+          "source_ids": [
+            "S7",
+            "S27",
+            "S28",
+            "S29"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "BAY 2666605",
+          "company": "Bayer",
+          "modality": "PDE3A-SLFN12 분자접착(기전은 등록 정보에서 확인하지 못함)",
+          "highest_phase": "1상",
+          "line": "고형암(조건 미확인)",
+          "indication": "미확인",
+          "key_trials": [
+            "NCT04809805"
+          ],
+          "status": "1상 종료, 실제 등록 5명.",
+          "source_ids": [
+            "S19"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "ensifentrine",
+        "trial_id": "NCT04535986",
+        "metrics": [
+          {
+            "name": "평균 FEV1 AUC 0-12시간, 위약 대비 차이(ENHANCE-1)",
+            "value": "87",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S10",
+              "S11"
+            ],
+            "trial_id": "NCT04535986",
+            "ci": "95% CI 55 to 119",
+            "arm": "ensifentrine 3 mg 하루 2회 흡입",
+            "population": "중등도에서 중증 COPD 760명(치료)",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "other"
+          },
+          {
+            "name": "중등도 이상 악화 비율비, 24주(ENHANCE-1)",
+            "value": "0.64",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "비율비",
+            "source_ids": [
+              "S10",
+              "S11"
+            ],
+            "trial_id": "NCT04535986",
+            "ci": "95% CI 0.40 to 1.00, P=0.050",
+            "arm": "ensifentrine 대 위약",
+            "population": "ENHANCE-1",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "rate",
+            "note": "사전 평가변수가 아닌 탐색 또는 이차 평가변수 여부는 논문 초록에서 구분되지 않는다."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ENHANCE 논문 초록은 이상반응 발생률이 위약과 비슷했다고 적는다. 라벨 가장 흔한 이상반응은 요통, 고혈압, 요로 감염, 설사다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ensifentrine",
+        "trial_id": "NCT04542057",
+        "metrics": [
+          {
+            "name": "평균 FEV1 AUC 0-12시간, 위약 대비 차이(ENHANCE-2)",
+            "value": "94",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "ml",
+            "source_ids": [
+              "S10",
+              "S12"
+            ],
+            "trial_id": "NCT04542057",
+            "ci": "95% CI 65 to 124",
+            "arm": "ensifentrine 3 mg 하루 2회 흡입",
+            "population": "중등도에서 중증 COPD 789명(치료)",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "other"
+          },
+          {
+            "name": "중등도 이상 악화 비율비, 24주(ENHANCE-2)",
+            "value": "0.57",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "비율비",
+            "source_ids": [
+              "S10",
+              "S12"
+            ],
+            "trial_id": "NCT04542057",
+            "ci": "95% CI 0.38 to 0.87, P=0.009",
+            "arm": "ensifentrine 대 위약",
+            "population": "ENHANCE-2",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "rate"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ENHANCE-2에서 증상과 삶의 질은 유의하지 않았다. 다른 안전성 수치는 논문 초록에 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "milrinone(경구)",
+        "trial_id": "PROMISE(NCT 미확인)",
+        "metrics": [
+          {
+            "name": "전체 사망 증가율(경구 milrinone 40 mg 하루, 위약 대비)",
+            "value": "28",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "source_ids": [
+              "S6"
+            ],
+            "ci": "95% CI 1 to 61, P=0.038",
+            "arm": "경구 milrinone 561명 대 위약 527명",
+            "population": "NYHA III에서 IV 중증 만성 심부전 1,088명",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "note": "추적 중앙값 6.1개월. NYHA IV에서는 53퍼센트 증가(P=0.006)."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "저혈압(P=0.006)과 실신(P=0.002)이 위약보다 많았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "COPD 위약군과 시험군 모두 장기 작용 기관지 확장제 병용 허용(ENHANCE-1)",
+        "trial_id": "NCT04535986",
+        "metrics": [
+          {
+            "name": "장기 작용 항무스카린제 또는 베타2 작용제 병용 비율",
+            "value": "69",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "source_ids": [
+              "S10"
+            ],
+            "trial_id": "NCT04535986",
+            "population": "ENHANCE-1 무작위 치료 760명",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "regimen": "COPD 위약군과 시험군 모두 장기 작용 기관지 확장제 병용 허용(ENHANCE-2)",
+        "trial_id": "NCT04542057",
+        "metrics": [
+          {
+            "name": "장기 작용 항무스카린제 또는 베타2 작용제 병용 비율",
+            "value": "55",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "source_ids": [
+              "S10"
+            ],
+            "trial_id": "NCT04542057",
+            "population": "ENHANCE-2 무작위 치료 789명",
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "proportion"
+          }
+        ],
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "경구 milrinone 장기 투여(PROMISE)",
+        "stage_stopped": "3상, 사망 증가",
+        "reason": {
+          "text": "1,088명 NYHA III에서 IV 심부전에서 전체 사망 28퍼센트 증가와 심혈관 사망 34퍼센트 증가로 장기 경구 PDE3 억제의 심부전 적응이 막혔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        },
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "program": "ENHANCE-2 증상과 삶의 질 평가변수",
+        "stage_stopped": "3상 2차 평가변수 미충족",
+        "reason": {
+          "text": "증상(Evaluating Respiratory Symptoms)과 삶의 질(SGRQ)이 ENHANCE-1에서는 유의했으나 ENHANCE-2에서는 유의하지 않았다. 1차 평가변수(FEV1)는 두 시험 모두 충족했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        },
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "흡입 이중 억제 분야는 승인 1개와 3상 후발 2개로 닫혀가고 있다. 비어 있는 축은 미국 3상, PDE3A 대 PDE3B 선택성 입증, COPD 외 적응증(ensifentrine은 낭포성 섬유증과 천식 2상 등록이 있으나 결과는 확인하지 않음)이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S14",
+          "S16"
+        ],
+        "note": "적응증 확장 등록은 ClinicalTrials.gov 약물명 조회 목록 기반이며 결과를 열람하지 않았다."
+      },
+      {
+        "text": "PDE3A-SLFN12 분자접착은 승인과 3상이 없는 미진입 모달리티이나 유일한 임상 자산이 1상에서 종료되어 사람 근거가 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S4"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "TQC3721, HSK39004 COPD 3상 결과",
+        "why_it_matters": "ensifentrine 이후 후발 이중 억제 흡입제의 첫 3상 자료이며 AstraZeneca 권리 가치와 모달리티 재현성을 보여준다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S14",
+          "S16"
+        ]
+      },
+      {
+        "event": "HRS-9821 COPD 2상 결과",
+        "why_it_matters": "GSK 계약의 첫 이중 억제 자산 자료. 계약 총액은 12개 프로그램 합계다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S18",
+          "S22"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "AirNexis Therapeutics",
+        "country": "미국",
+        "stage": "HSK39004(AN01) 중국 외 권리, 회사 발표는 2상 단계로 서술",
+        "funding": {
+          "text": "시리즈 A 2억 달러를 마감했다고 회사가 발표했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ],
+          "note": "PDE4B.json이 인용한 보도자료이며 이번에 재열람하지 않았다. 등록 정보에는 3상이 있다."
+        },
+        "source_ids": [
+          "S24"
+        ],
+        "listing": "비상장"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-07-09",
+        "licensor": "Verona Pharma(피인수사)",
+        "licensee": "Merck",
+        "asset": "ensifentrine(OHTUVAYRE, PDE3/4 이중 억제 흡입제)와 Verona Pharma 전체",
+        "upfront": "해당 없음(인수)",
+        "milestones": "해당 없음",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "deal_type": "acquisition",
+        "date_precision": "day",
+        "value_total": "약 100억 달러(Merck가 total transaction value로 서술, ADS당 107달러)",
+        "source_ids": [
+          "S20"
+        ],
+        "note": "Merck 보도자료 원문을 WebFetch로 열람했다. 지분가치와 총 거래 가치의 차이는 원문이 구분하지 않았다. 종결(2025년 4분기 예정)은 별도로 확인하지 않았고 현재 NDA 스폰서가 MSD인 점(openFDA)으로만 정황을 확인했다."
+      },
+      {
+        "date": "2026-07-08",
+        "licensor": "Chia Tai Tianqing(Sino Biopharmaceutical)",
+        "licensee": "AstraZeneca",
+        "asset": "TQC3721(흡입 PDE3/4 이중 억제), 중국 외 권리",
+        "upfront": "2억 달러",
+        "milestones": "개발, 허가, 판매 마일스톤 합계 최대 19억 달러, 차등 로열티(최대 두 자릿수 퍼센트)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "최대 약 21억 달러(선급 2억 달러와 마일스톤 19억 달러의 합, 합산은 계산값)",
+        "source_ids": [
+          "S21"
+        ],
+        "note": "발행사 보도자료 페이지는 마일스톤 최대 19억 달러를 적고 총합은 적지 않았다. 후보 보고서의 21억 달러는 선급과 마일스톤의 합과 일치한다. 일부 2차 매체는 19억 달러와 21억 달러를 혼용한다. 발효는 통상 종결 조건과 규제 승인에 달려 있다. 서구 매체 원문은 열람하지 않았다."
+      },
+      {
+        "date": "2025-07-28",
+        "licensor": "Jiangsu Hengrui Pharmaceuticals",
+        "licensee": "GSK",
+        "asset": "HRS-9821(PDE3/4 이중 억제 흡입제)와 최대 11개 옵션 프로그램(합계 최대 12개)",
+        "upfront": "5억 달러(HRS-9821을 포함한 전체 계약 합계)",
+        "milestones": "옵션 행사비와 마일스톤 합계 약 120억 달러(12개 프로그램 합계)",
+        "terms_disclosed": true,
+        "certainty": "unverified",
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "최대 약 125억 달러(5억 달러 선급 포함, 12개 프로그램 합계)",
+        "source_ids": [
+          "S22",
+          "S23"
+        ],
+        "note": "125억 달러는 PDE3/4 단일 자산 가치가 아니다. HRS-9821 몫은 비공개다. 수치는 PDE4B.json이 열람한 1차 출처를 인용했고 이번 작성에서 원문을 다시 열람하지 못해 certainty를 unverified로 둔다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "미조회",
+      "note": "FDA Orange Book과 특허 DB를 이번 작성에서 조회하지 않았다. ensifentrine 물질 특허와 후발 약물 특허, PDE3A-SLFN12 분자접착 특허는 미확인이다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "흡입 이중 억제제의 효과가 PDE4 억제 몫으로만 설명되고 PDE3는 기여하지 않는 것으로 드러나는 경우(PDE3A 표적 가설 약화).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "text": "후발 3상(TQC3721, HSK39004)이 FEV1 또는 악화 감소에서 ensifentrine 대비 차이를 보이지 못하거나 안전성 신호(심혈관, 정신과)가 나오는 경우.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S16",
+          "S9"
+        ]
+      },
+      {
+        "text": "분자접착 접근이 사람에서 PDE3A와 SLFN12 발현 선별에도 효과를 보이지 못하는 경우.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S4"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "TQC3721 3상 진행(NCT07464587, NCT07147946)",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S14",
+          "S15"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "HSK39004 3상 진행(NCT07658339, NCT07583849)",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S16",
+          "S17"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "HRS-9821 2상 진행(NCT07640451)",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S18"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "작용 범위를 PDE3 억제, PDE3/4 이중 억제, PDE3A-SLFN12 분자접착 중 무엇으로 정의했는가. 이중 억제 성적을 PDE3A 가치로 읽지 않았는가.",
+      "ensifentrine의 FEV1 개선(87에서 94 ml)에서 PDE3와 PDE4 각각의 기여는 무엇이며 PDE3A와 PDE3B 아형 기여는 분리되었는가.",
+      "PROMISE의 사망 증가와 cilostazol 박스 경고를 흡입 투여 장기 안전성에 어떻게 외삽하는가.",
+      "Merck, AstraZeneca, GSK가 이미 보유한 상황에서 후발 약물의 차별점(미국 3상, 적응증 확장, 제형)은 무엇인가.",
+      "PDE3A-SLFN12 분자접착은 BAY 2666605 종료 이후 사람 근거를 가질 수 있는가. 종료 사유는 무엇인가.",
+      "GSK-Hengrui 125억 달러 계약에서 HRS-9821에 배정된 금액과 옵션 조건은 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "PDE3A 표적 가설은 임상에서 입증되었는가.",
+        "answer_logic": {
+          "text": "PDE3 억제제가 승인된 적응증이 여러 개이고 PDE3/4 이중 억제제 ensifentrine이 무작위 3상 2건에서 1차 평가변수를 충족했다. 그러나 이중 억제라 PDE3 몫이 분리되지 않았고 전신 PDE3 억제는 심부전에서 사망을 늘렸다. 따라서 PDE3A 단독 입증이 아니라 PDE3/4 이중 억제의 입증이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S6",
+            "S7"
+          ]
+        }
+      },
+      {
+        "question": "후발 이중 억제 흡입제에 사업 여지가 있는가.",
+        "answer_logic": {
+          "text": "거래는 활발하다(Merck 약 100억 달러 인수, AstraZeneca 선급 2억 달러). 그러나 경쟁은 3상 2개와 2상 1개가 따르고 선도 약물의 미충족(증상 일관성, 악화 감소 경계선)이 크지 않아 차별화는 낮게 제안된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S21",
+            "S10"
+          ],
+          "note": "제안이며 사용자 판단 필요."
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12 PDE3A 페이지",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환과 데이터소스 점수 확인",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome PDE3A 반응(R-HSA-9629675, R-HSA-9629679)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "cAMP 가수분해와 억제제 결합",
+        "source_ids": [
+          "S25",
+          "S26"
+        ]
+      },
+      {
+        "name": "OHTUVAYRE 라벨과 Drugs@FDA NDA 217389",
+        "type": "규제 문서",
+        "vendor_or_source": "FDA, DailyMed",
+        "note": "적응증과 경고",
+        "source_ids": [
+          "S8",
+          "S9"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "25961942",
+        "title": "PDE3A mutations cause autosomal dominant hypertension with brachydactyly",
+        "why": "PDE3A 기능획득 변이의 인간 유전학 인과",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "37364283",
+        "title": "Ensifentrine, a Novel Phosphodiesterase 3 and 4 Inhibitor for the Treatment of COPD: the ENHANCE Trials",
+        "why": "PDE3/4 이중 억제 3상 2건",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "1944425",
+        "title": "Effect of oral milrinone on mortality in severe chronic heart failure",
+        "why": "전신 PDE3 억제의 사망 증가",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "26656089",
+        "title": "Identification of cancer-cytotoxic modulators of PDE3A by predictive chemogenomics",
+        "why": "PDE3A-SLFN12 분자접착 발견",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "34272366",
+        "title": "Structure of PDE3A-SLFN12 complex reveals requirements for activation of SLFN12 RNase",
+        "why": "복합체 구조와 RNase 기전",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "15254586",
+        "title": "Cyclic nucleotide phosphodiesterase 3A-deficient mice as a model of female infertility",
+        "why": "유전적 제거 표현형(생식)",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "39197510",
+        "title": "Effect of Dual PDE3 and PDE4 Inhibitor Ensifentrine on Exacerbation Rate and Risk in Patients With Moderate to Severe COPD",
+        "why": "ensifentrine 악화 감소 통합 분석",
+        "source_ids": [
+          "S31"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000172572",
+      "title": "Open Targets Platform release 26.12: PDE3A (ENSG00000172572) 연관 질환과 데이터소스 점수",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000172572"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "25961942",
+      "title": "PDE3A mutations cause autosomal dominant hypertension with brachydactyly (Maass, Nat Genet 2015)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25961942/"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "15254586",
+      "title": "Cyclic nucleotide phosphodiesterase 3A-deficient mice as a model of female infertility (Masciarelli, J Clin Invest 2004)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15254586/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "26656089",
+      "title": "Identification of cancer-cytotoxic modulators of PDE3A by predictive chemogenomics (de Waal, Nat Chem Biol 2016)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26656089/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "34272366",
+      "title": "Structure of PDE3A-SLFN12 complex reveals requirements for activation of SLFN12 RNase (Garvie, Nat Commun 2021)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34272366/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "1944425",
+      "title": "Effect of oral milrinone on mortality in severe chronic heart failure (PROMISE, Packer, N Engl J Med 1991)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1944425/"
+    },
+    {
+      "id": "S7",
+      "type": "fda_label",
+      "value": "15478d90-312f-014e-e063-6294a90ae838",
+      "title": "cilostazol tablets US prescribing information (openFDA label, ANDA077030, effective 2024-04-04): boxed warning, 간헐 파행 적응증",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cilostazol%22"
+    },
+    {
+      "id": "S8",
+      "type": "fda_approval",
+      "value": "NDA217389",
+      "title": "Drugs@FDA NDA 217389 OHTUVAYRE (ensifentrine): ORIG-1 승인 2024-06-26, 현 스폰서 MSD (openFDA drugsfda 조회)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ensifentrine%22"
+    },
+    {
+      "id": "S9",
+      "type": "fda_label",
+      "value": "e6433c98-41a0-4f99-8f7f-d0e9db6e3f40",
+      "title": "OHTUVAYRE (ensifentrine) US prescribing information, DailyMed (Merck Sharp & Dohme LLC), 라벨 시행일 2026-10-13",
+      "accessed": "2026-12-25",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6433c98-41a0-4f99-8f7f-d0e9db6e3f40"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "37364283",
+      "title": "Ensifentrine, a Novel Phosphodiesterase 3 and 4 Inhibitor for the Treatment of COPD: the ENHANCE Trials (Anzueto, AJRCCM 2023)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37364283/"
+    },
+    {
+      "id": "S11",
+      "type": "nct",
+      "value": "NCT04535986",
+      "title": "A Phase 3 Clinical Trial to Evaluate the Safety and Efficacy of Ensifentrine in Patients With COPD (ENHANCE-1)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04535986"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT04542057",
+      "title": "A Phase 3 Trial to Evaluate the Safety and Efficacy of Ensifentrine in Patients With COPD (ENHANCE-2)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04542057"
+    },
+    {
+      "id": "S13",
+      "type": "nct",
+      "value": "NCT05743075",
+      "title": "Phase III study of ensifentrine over 24 weeks in Chinese patients with moderate to severe COPD (Nuance Pharma)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05743075"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT07464587",
+      "title": "Evaluation of the Inhaled TQC3721 Suspension in Patients With Moderate-to-Severe COPD (Chia Tai Tianqing, 3상 코호트 안전성 연구)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07464587"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT07147946",
+      "title": "Evaluation of the Clinical Trial of Inhaled TQC3721 Suspension in Patients With Moderate-to-Severe COPD (Chia Tai Tianqing, 3상)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07147946"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT07658339",
+      "title": "A Phase 3 Clinical Trial to Evaluate the Safety and Efficacy of HSK39004 Inhalation Suspension in Patients With COPD (Haisco)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07658339"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT07583849",
+      "title": "A Phase III Clinical Study to Evaluate the Efficacy and Safety of HSK39004 Inhalation Powder in COPD (Haisco)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07583849"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT07640451",
+      "title": "Phase II trial of HRS-9821 Inhalation Suspension in Patients With Moderate to Severe COPD (Hengrui)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07640451"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT04809805",
+      "title": "A Study to Learn How Safe BAY2666605 Is (Bayer, 1상, 종료)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04809805"
+    },
+    {
+      "id": "S20",
+      "type": "company_release",
+      "value": "Merck 2025-07-09",
+      "title": "Merck to Acquire Verona Pharma (Merck press release, 2025-07-09): $107 per ADS, total transaction value approximately $10 billion",
+      "accessed": "2026-12-25",
+      "url": "https://www.merck.com/news/merck-to-acquire-verona-pharma-expanding-its-portfolio-to-include-ohtuvayre-ensifentrine-a-first-in-class-copd-maintenance-treatment-for-adults-and-expected-to-drive-growth-into-the-next-dec/"
+    },
+    {
+      "id": "S21",
+      "type": "company_release",
+      "value": "SBP Group 2026-07-08",
+      "title": "Sino Biopharmaceutical (SBP Group) 보도자료 2026-07-08: AstraZeneca와 TQC3721 독점 라이선스, 선급 2억 달러, 마일스톤 최대 19억 달러",
+      "accessed": "2026-12-25",
+      "url": "https://www.en.sbpgroup.com/news-center/dynamic/25016.html"
+    },
+    {
+      "id": "S22",
+      "type": "company_release",
+      "value": "GSK 6-K 2025-07-30",
+      "title": "GSK plc Form 6-K (SEC filing, 2025-07-30): Hengrui 계약 선급 5억 달러(PDE3/4 프로그램 포함), 로열티, HSR 조건 (PDE4B.json이 Bigdata.com 색인으로 열람한 출처를 인용, 이번에 재열람하지 않음)",
+      "accessed": "2026-12-25",
+      "url": "https://app.bigdata.com/documents/4AC5D2FE07F8E11ADC5EE2ECBC9CC2D7?cnum=115"
+    },
+    {
+      "id": "S23",
+      "type": "company_release",
+      "value": "Hengrui PR Newswire 2025-07-27",
+      "title": "Hengrui Pharma and GSK enter agreements to develop up to 12 innovative medicines (Hengrui press release, 2025-07-27; PDE4B.json 인용, 이번에 재열람하지 않음)",
+      "accessed": "2026-12-25",
+      "url": "https://app.bigdata.com/documents/E90AB19EBF11051CE17B8B9FCD2723E2?cnum=1"
+    },
+    {
+      "id": "S24",
+      "type": "company_release",
+      "value": "AirNexis BusinessWire 2026-01-09",
+      "title": "AirNexis Therapeutics Launches with $200M Series A to Advance Phase 2 Dual PDE3/4 Inhibitor AN01 (HSK39004) for COPD (Business Wire, 2026-01-09; PDE4B.json 인용, 이번에 재열람하지 않음)",
+      "accessed": "2026-12-25",
+      "url": "https://www.businesswire.com/news/home/20260109716906/en/AirNexis-Therapeutics-Launches-with-%24200M-Series-A-to-Advance-Phase-2-Dual-PDE34-Inhibitor-AN01-for-Chronic-Obstructive-Pulmonary-Disease-COPD"
+    },
+    {
+      "id": "S25",
+      "type": "reactome",
+      "value": "R-HSA-9629675",
+      "title": "Reactome: PDE3A hydrolyses cAMP to AMP (R-HSA-9629675)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-9629675"
+    },
+    {
+      "id": "S26",
+      "type": "reactome",
+      "value": "R-HSA-9629679",
+      "title": "Reactome: PDE3A inhibitors bind PDE3A (R-HSA-9629679)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-9629679"
+    },
+    {
+      "id": "S27",
+      "type": "fda_label",
+      "value": "56b3959d-4b6b-413f-b753-9d4c20c07466",
+      "title": "anagrelide capsules US prescribing information (openFDA label, ANDA076811, effective 2026-07-10): 골수증식종양 이차성 혈소판증가증, QT 연장 경고",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22anagrelide%22"
+    },
+    {
+      "id": "S28",
+      "type": "fda_approval",
+      "value": "NDA020333",
+      "title": "Drugs@FDA NDA 020333 AGRYLIN (anagrelide): ORIG 1997-03-14, 스폰서 Takeda (openFDA drugsfda 조회)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22anagrelide%22"
+    },
+    {
+      "id": "S29",
+      "type": "fda_approval",
+      "value": "ANDA075936",
+      "title": "Drugs@FDA milrinone lactate 주사제 ANDA 다수 등재(예: ANDA075936 Fresenius Kabi 2002-05-28) (openFDA drugsfda 조회). 라벨 본문은 열람하지 않음",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22milrinone%22"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "36259389",
+      "title": "Mutant Phosphodiesterase 3A Protects From Hypertension-Induced Cardiac Damage (Ercu, Circulation 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36259389/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "39197510",
+      "title": "Effect of Dual PDE3 and PDE4 Inhibitor Ensifentrine on Exacerbation Rate and Risk in Patients With Moderate to Severe COPD (Sciurba, Chest 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39197510/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "22051884",
+      "title": "Role of PDE3A in regulation of cell cycle progression in mouse vascular smooth muscle cells and oocytes (Begum, Curr Opin Pharmacol 2011)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22051884/"
+    }
+  ]
+}
