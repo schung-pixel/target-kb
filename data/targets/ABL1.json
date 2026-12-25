@@ -1,0 +1,3302 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "ABL1",
+    "hgnc_id": "HGNC:76",
+    "approved_name": "ABL proto-oncogene 1, non-receptor tyrosine kinase",
+    "aliases": [
+      "ABL",
+      "JTK7",
+      "c-ABL",
+      "c-ABL1",
+      "p150",
+      "v-abl",
+      "BCR::ABL1(융합 단백질 표기, 기준 키가 아님)"
+    ],
+    "isoform_focus": "해당 없음. 이 문서의 치료 표적은 정상 c-ABL1 단백질이 아니라 t(9;22) 전좌가 만드는 BCR::ABL1 융합 단백질과 그 키나아제 도메인 변이다. 작용 범위는 유전자 하나(ABL1)의 키나아제 도메인이며 BCR 쪽 서열은 약물 표적이 아니다. 정상 ABL1도 같은 약물이 억제할 수 있다. V1은 변이 없음, V2는 T315I, V3은 그 외 변이와 복합변이다",
+    "isoforms": [
+      {
+        "name": "ABL1 (UniProt P00519, 1130 아미노산) 아형 1a와 1b",
+        "expression": "UniProt 조직 특이성은 '널리 발현(Widely expressed)'이다. 아형 1b는 N말단 미리스토일화 단백질로 기재된다",
+        "basis": {
+          "text": "UniProt는 ABL1을 널리 발현하는 비수용체 티로신 키나아제로 기재하고 핵과 세포질을 오가며 14-3-3 결합으로 세포질에 고정된다고 적는다. 아형별 발현 구분은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000097007",
+    "uniprot": [
+      "P00519"
+    ],
+    "locus": "9번 염색체 130,713,043-130,887,675 (GRCh38, 정방향, Open Targets 26.12)",
+    "protein_family": "비수용체 티로신 키나아제, Abl 계열(Open Targets 분류 TK 키나아제 군 하위 Abl family). N말단 SH3-SH2 조절부와 키나아제 도메인을 가진다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "asciminib": "2026-09-22",
+      "ponatinib": "2026-08-14",
+      "nilotinib": "2026-12-03",
+      "dasatinib": "2026-10-16",
+      "bosutinib": "2026-03-10",
+      "imatinib": "2026-12-08"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService, UniProt P00519 사람 경로 매핑 13건, 조회일 2026-12-25",
+      "signor": "getData(P00519, 사람) 조회일 2026-12-25. 약 240행 중 BCR::ABL1 전용 항목은 확인하지 못함",
+      "wikipathways": "웹서비스 호출이 응답하지 않아 이번에 조회하지 못함"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000097007",
+      "title": "Open Targets Platform 26.12, ABL1 타깃 페이지(연관 질환, 유전 제약, 마우스 표현형, 필수성)",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000097007"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "UniProt P00519",
+      "title": "UniProtKB ABL1_HUMAN(1130 아미노산). 기능, 조직 특이성, 질환 항목(CML, ALL 전좌, CHDSKM), HGNC:76 교차참조",
+      "accessed": "2026-12-25",
+      "url": "https://rest.uniprot.org/uniprotkb/P00519.json"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "UniProt P00519",
+      "title": "Reactome ContentService, UniProt P00519 사람 경로 매핑 13건(ROBO-SLIT, WASP/WAVE, DSB 반응, Cyclin D 등)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P00519/pathways?species=9606"
+    },
+    {
+      "id": "S4",
+      "type": "signor",
+      "value": "P00519",
+      "title": "SIGNOR getData(P00519, 사람) 조회, ABL1 관련 관계 약 240행(기질 인산화 위주)",
+      "accessed": "2026-12-25",
+      "url": "https://signor.uniroma2.it/getData.php?id=P00519&species=9606"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "12637609",
+      "title": "Imatinib compared with interferon and low-dose cytarabine for newly diagnosed chronic-phase chronic myeloid leukemia. (N Engl J Med 2003)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12637609/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "28273028",
+      "title": "Long-Term Outcomes of Imatinib Treatment for Chronic Myeloid Leukemia. (N Engl J Med 2017)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28273028/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "33414482",
+      "title": "Long-term outcomes with frontline nilotinib versus imatinib in newly diagnosed chronic myeloid leukemia in chronic phase: ENESTnd 10-year analysis. (Leukemia 2021)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33414482/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "27217448",
+      "title": "Final 5-Year Study Results of DASISION: The Dasatinib Versus Imatinib Study in Treatment-Naive Chronic Myeloid Leukemia Patients Trial. (J Clin Oncol 2016)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27217448/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "35643868",
+      "title": "Bosutinib versus imatinib for newly diagnosed chronic phase chronic myeloid leukemia: final results from the BFORE trial. (Leukemia 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35643868/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "38820078",
+      "title": "Asciminib in Newly Diagnosed Chronic Myeloid Leukemia. (N Engl J Med 2024)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38820078/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "41397287",
+      "title": "Asciminib demonstrates superior efficacy and safety in newly diagnosed chronic myeloid leukemia in the ASC4FIRST trial. (Blood 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41397287/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "36717654",
+      "title": "Asciminib vs bosutinib in chronic-phase chronic myeloid leukemia previously treated with at least two tyrosine kinase inhibitors: longer-term follow-up of ASCEMBL. (Leukemia 2023)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36717654/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "40334072",
+      "title": "Asciminib remained superior vs bosutinib in late-line CML-CP after nearly 4 years of follow-up in ASCEMBL. (Blood Adv 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40334072/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "31826340",
+      "title": "Asciminib in Chronic Myeloid Leukemia after ABL Kinase Inhibitor Failure. (N Engl J Med 2019)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31826340/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "42463944",
+      "title": "Asciminib monotherapy in patients with BCR::ABL1 T315I-mutated chronic-phase chronic myeloid leukemia: phase 1 trial final results. (Leukemia 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42463944/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "24180494",
+      "title": "A phase 2 trial of ponatinib in Philadelphia chromosome-positive leukemias. (N Engl J Med 2013)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24180494/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "38722621",
+      "title": "Ponatinib vs Imatinib in Frontline Philadelphia Chromosome-Positive Acute Lymphoblastic Leukemia: A Randomized Clinical Trial. (JAMA 2024)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38722621/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "11423618",
+      "title": "Clinical resistance to STI-571 cancer therapy caused by BCR-ABL gene mutation or amplification. (Science 2001)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11423618/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "2406902",
+      "title": "Induction of chronic myelogenous leukemia in mice by the P210bcr/abl gene of the Philadelphia chromosome. (Science 1990)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2406902/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "28329763",
+      "title": "The allosteric inhibitor ABL001 enables dual targeting of BCR-ABL1. (Nature 2017)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28329763/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "30137981",
+      "title": "Discovery of Asciminib (ABL001), an Allosteric Inhibitor of the Tyrosine Kinase Activity of BCR-ABL1. (J Med Chem 2018)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30137981/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "25132497",
+      "title": "BCR-ABL1 compound mutations combining key kinase domain positions confer clinical resistance to ponatinib in Ph chromosome-positive leukemia. (Cancer Cell 2014)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25132497/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "42970187",
+      "title": "Emerging BCR::ABL1 inhibitors in chronic myeloid leukemia: current advances and future directions. (Int J Hematol 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970187/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "42875330",
+      "title": "The evolving landscape of tyrosine kinase inhibitors in chronic-phase chronic myeloid leukemia: A 25-year journey. (Blood Rev 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42875330/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "33223528",
+      "title": "Pathogenic variants causing ABL1 malformation syndrome cluster in a myristoyl-binding pocket and increase tyrosine kinase activity. (Eur J Hum Genet 2021)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33223528/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "38743093",
+      "title": "Human ABL1 deficiency syndrome (HADS) is a recognizable syndrome distinct from ABL1-related congenital heart defects and skeletal malformations syndrome. (Hum Genet 2024)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38743093/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "32643838",
+      "title": "The expanding clinical phenotype of germline ABL1-associated congenital heart defects and skeletal malformations syndrome. (Hum Mutat 2020)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32643838/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "39088257",
+      "title": "FDA Approval Summary: Asciminib for Ph+ CML in Chronic Phase Treated with Two or More Tyrosine Kinase Inhibitors and for the T315I Mutation. (Clin Cancer Res 2024)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39088257/"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT00006343",
+      "title": "IRIS: STI571 대 interferon alfa + cytarabine, 신규 진단 CML(COMPLETED, 3상)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT00006343"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT00471497",
+      "title": "ENESTnd: imatinib 대 nilotinib, 신규 진단 Ph+ CML-CP(COMPLETED, 3상, n=846)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT00471497"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT00481247",
+      "title": "DASISION: dasatinib 대 imatinib, 신규 진단 CML-CP(COMPLETED, 3상, n=547)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT00481247"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT02130557",
+      "title": "BFORE: bosutinib 대 imatinib, 신규 진단 CML-CP(COMPLETED, 3상, n=536)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT02130557"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT03106779",
+      "title": "ASCEMBL: asciminib 대 bosutinib, 2개 이상 TKI 치료 후 CML-CP(COMPLETED, 3상, n=233)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03106779"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT04971226",
+      "title": "ASC4FIRST: asciminib 대 연구자 선택 TKI, 신규 진단 Ph+ CML-CP(ACTIVE_NOT_RECRUITING, 3상, n=405)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04971226"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT02081378",
+      "title": "asciminib 1상(CML 또는 Ph+ ALL, COMPLETED, n=326)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT02081378"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT01207440",
+      "title": "PACE: ponatinib 2상(COMPLETED, n=449)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT01207440"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT02467270",
+      "title": "OPTIC: ponatinib 용량 탐색 2상, 저항성 CP-CML(COMPLETED, n=283)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT02467270"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT03589326",
+      "title": "PhALLCON: ponatinib 대 imatinib, 신규 진단 Ph+ ALL(ACTIVE_NOT_RECRUITING, 3상, n=245)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03589326"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT06163430",
+      "title": "CARDINAL: MK-4208(TERN-701) 1/2상, CML(RECRUITING, n=330, 1차 평가 완료 예정 2029-11-30)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06163430"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT05304377",
+      "title": "ELVN-001 1a/1b상, CML(RECRUITING, n=250)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05304377"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT07905183",
+      "title": "ENABLE-2: ELVN-001 대 연구자 선택 TKI(dasatinib, nilotinib, bosutinib), 1개 이상 TKI 치료 후 CP-CML 3상(RECRUITING, n=450, 시작 예정 2026-12-31)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07905183"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT06423911",
+      "title": "POLARIS-2: olverembatinib 대 bosutinib, CML-CP 글로벌 등록 3상(RECRUITING, n=333, 1차 평가 완료 예정 2027-06-30)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06423911"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06051409",
+      "title": "POLARIS-1: olverembatinib, 신규 진단 Ph+ ALL 3상(RECRUITING, n=350)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06051409"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT04126681",
+      "title": "HQP1351 CML-CP 등록용 2상, 1/2세대 TKI 저항 또는 불내성(COMPLETED, n=144, 평가변수 EFS, 대조 best available therapy)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04126681"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT02629692",
+      "title": "vodobatinib(K0706) 1/2상, Ph+ CML(TERMINATED, n=124)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT02629692"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT05413915",
+      "title": "asciminib 병용 consolidation 대 imatinib, TFR 3상(TERMINATED, n=8)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05413915"
+    },
+    {
+      "id": "S47",
+      "type": "fda_approval",
+      "value": "NDA215358",
+      "title": "Drugs@FDA와 openFDA 라벨: SCEMBLIX(asciminib) NDA215358, 최초 승인 2021-10-29, 신규 진단 CP 적응증 보충 승인 2024-10-29(가속 승인), 라벨 효력 2026-09-22",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:scemblix&limit=1"
+    },
+    {
+      "id": "S48",
+      "type": "fda_approval",
+      "value": "NDA203469",
+      "title": "Drugs@FDA와 openFDA 라벨: ICLUSIG(ponatinib) NDA203469, 최초 승인 2012-12-14, 라벨 효력 2026-08-14, 동맥 폐색 사건, 정맥 혈전색전, 심부전, 간독성 boxed warning",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:iclusig&limit=1"
+    },
+    {
+      "id": "S49",
+      "type": "fda_approval",
+      "value": "NDA022068",
+      "title": "Drugs@FDA와 openFDA 라벨: TASIGNA(nilotinib) NDA022068, 최초 승인 2007-10-29, 라벨 효력 2026-12-03, QT 연장과 돌연사 boxed warning",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:tasigna&limit=1"
+    },
+    {
+      "id": "S50",
+      "type": "fda_approval",
+      "value": "NDA021986",
+      "title": "Drugs@FDA와 openFDA 라벨: SPRYCEL(dasatinib) NDA021986, 최초 승인 2006-06-28, 라벨 효력 2026-10-16, boxed warning 없음",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:sprycel&limit=1"
+    },
+    {
+      "id": "S51",
+      "type": "fda_approval",
+      "value": "NDA203341",
+      "title": "Drugs@FDA와 openFDA 라벨: BOSULIF(bosutinib) NDA203341, 최초 승인 2012-09-04, 라벨 효력 2026-03-10, boxed warning 없음",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:bosulif&limit=1"
+    },
+    {
+      "id": "S52",
+      "type": "fda_approval",
+      "value": "NDA021588",
+      "title": "Drugs@FDA와 openFDA 라벨: GLEEVEC(imatinib) NDA021588(정제) 원승인 2003-04-18, 라벨 효력 2026-12-08, boxed warning 없음. 최초 캡슐 승인일은 이번 조회에서 확인하지 못함",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:gleevec&limit=1"
+    },
+    {
+      "id": "S53",
+      "type": "company_release",
+      "value": "Merck 2026-03-25",
+      "title": "Merck 보도자료: Merck to Acquire Terns Pharmaceuticals, Inc.(TERN-701, CML). 주당 현금 53.00달러, 지분가치 약 67억 달러, 인수 현금 차감 약 57억 달러, 2026년 2분기 종결 예상",
+      "accessed": "2026-12-25",
+      "url": "https://www.merck.com/news/merck-to-acquire-terns-pharmaceuticals-inc-expanding-its-hematology-pipeline-with-tern-701-a-novel-candidate-for-chronic-myeloid-leukemia-cml/"
+    },
+    {
+      "id": "S54",
+      "type": "company_release",
+      "value": "Merck 2026-05-05",
+      "title": "Merck 보도자료: Merck Completes Acquisition of Terns Pharmaceuticals, Inc.(공개매수 2026-05-04 만료, 약 86.36% 응모, 약 58억 달러 R&D 비용 인식 예상)",
+      "accessed": "2026-12-25",
+      "url": "https://www.merck.com/news/merck-completes-acquisition-of-terns-pharmaceuticals-inc/"
+    },
+    {
+      "id": "S55",
+      "type": "press",
+      "value": "OncLive 2025-12-12",
+      "title": "OncLive: TERN-701 Elicits Deep Responses in Heavily Pretreated CP-CML(ASH 2025, 데이터 컷오프 2025-09-13, 회사 발표 자료 기반)",
+      "accessed": "2026-12-25",
+      "url": "https://www.onclive.com/view/tern-701-elicits-deep-responses-in-heavily-pretreated-cp-cml"
+    },
+    {
+      "id": "S56",
+      "type": "press",
+      "value": "OncoDaily ASH 2026",
+      "title": "OncoDaily: CARDINAL, Embibatinib(MK-4208, 구 TERN-701), ASH 2026 초록 802, 데이터 컷오프 2026-06-30",
+      "accessed": "2026-12-25",
+      "url": "https://oncodaily.com/hematology/embibatinib-cardinal-ash26-653461"
+    },
+    {
+      "id": "S57",
+      "type": "company_release",
+      "value": "Enliven 2026-06-11",
+      "title": "Enliven Therapeutics 보도자료 사본(finviz): 업데이트 1상 자료와 3상 설계 FDA 정렬(데이터 컷오프 2026-03-10)",
+      "accessed": "2026-12-25",
+      "url": "https://finviz.com/news/361126/enliven-therapeutics-announces-updated-positive-phase-1-clinical-data-and-alignment-with-fda-on-key-phase-3-trial-design-components"
+    },
+    {
+      "id": "S58",
+      "type": "company_release",
+      "value": "Ascentage 2023-11-17",
+      "title": "Ascentage Pharma 보도 사본(MarketScreener): 중국 NMPA가 olverembatinib을 1/2세대 TKI 저항 또는 불내성 성인 CML-CP에 승인",
+      "accessed": "2026-12-25",
+      "url": "https://ca.marketscreener.com/quote/stock/ASCENTAGE-PHARMA-GROUP-IN-103501689/news/China-National-Medical-Products-Administration-Approves-Olverembatinib-for-Treatment-of-Cml-Cp-Patie-45391352/"
+    },
+    {
+      "id": "S59",
+      "type": "press",
+      "value": "Ascentage ASH 2025 헤드라인",
+      "title": "Ascentage ASH 2025 보도 헤드라인(검색 결과 제목): 등록용 2상 4년 추적, 중앙 EFS 21.2개월 대 2.9개월(본문은 열람하지 못함)",
+      "accessed": "2026-12-25",
+      "url": "https://www.barchart.com/story/news/36517864/ash-2025-ascentage-pharma-presents-four-year-follow-up-data-from-registrational-phase-ii-study-of-olverembatinib-reaffirming-differentiated-long-term-efficacy-and-safety-in-tki-resistant-intolerant-cml-cp"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "ABL1(BCR::ABL1)은 임상 검증이 가장 완성된 키나아제 표적이나, 만성기 치료는 승인 약물 6종과 imatinib 제네릭으로 차별화 여지가 작고, 남은 공백은 T315I, 복합변이, 알로스테릭 내성과 장기 내약성이다. 최근 거래 가치는 차세대 알로스테릭(TERN-701)에 몰려 있으나 이 자산의 성적은 아직 1/2상이다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S10",
+        "S53",
+        "S55",
+        "S39"
+      ],
+      "note": "제안, 사용자 확정 필요."
+    },
+    "key_risks": [
+      {
+        "text": "차세대 약물(TERN-701, ELVN-001, olverembatinib)의 우위가 무작위 비교로 입증되지 않았다. TERN-701은 단일군 1/2상이고 ELVN-001 3상은 시작 예정이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39",
+          "S41",
+          "S42"
+        ]
+      },
+      {
+        "text": "만성기 환자의 생존이 이미 길어 효능 개선의 추가 가치가 작고 치료중단(TFR) 전략이 장기 투약 수요를 줄일 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S24"
+        ]
+      },
+      {
+        "text": "ponatinib과 nilotinib에 boxed warning이 있어 T315I 대응 약물의 심혈관 독성이 선택 압력이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S48",
+          "S49"
+        ]
+      },
+      {
+        "text": "복합변이와 알로스테릭 내성 변이의 빈도와 효과가 이번에 확인되지 않아 V3의 시장 규모를 추정하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S22",
+          "S23"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "olverembatinib POLARIS-2(NCT06423911, CML-CP, bosutinib 대조) 1차 평가 완료",
+        "expected_date": "2027-06-30(CT.gov 예정)",
+        "basis": "CT.gov 예정일이며 결과 공개 시점은 아니다.",
+        "source_ids": [
+          "S42"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "ELVN-001 ENABLE-2(NCT07905183) 3상 시작",
+        "expected_date": "2026-12-31(CT.gov 예정)",
+        "basis": "Enliven 보도자료는 2026년 하반기 개시를 예고했고 상세 설계는 2상 종료 후 회의 이후라고 적었다.",
+        "source_ids": [
+          "S41",
+          "S57"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "CARDINAL(TERN-701/MK-4208) 1차 평가 완료",
+        "expected_date": "2029-11-30(CT.gov 예정)",
+        "basis": "CT.gov 예정일. Merck 보도자료는 3상 계획을 밝히지 않았다.",
+        "source_ids": [
+          "S39",
+          "S54"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "신규 진단 CML-CP에서 imatinib이 무작위 3상(IRIS)에서 interferon alfa + cytarabine보다 우수했고 10.9년 추적 시 imatinib군 추정 10년 전체생존율이 83.3퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S29"
+            ]
+          },
+          {
+            "text": "독립된 무작위 3상이 같은 방향으로 재현되었다. ENESTnd(nilotinib), DASISION(dasatinib), BFORE(bosutinib), ASCEMBL(asciminib 대 bosutinib), ASC4FIRST(asciminib 대 연구자 선택 TKI)가 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S8",
+              "S9",
+              "S12",
+              "S10",
+              "S30",
+              "S31",
+              "S32",
+              "S33",
+              "S34"
+            ]
+          },
+          {
+            "text": "FDA 승인 약물이 6종이다(imatinib, dasatinib, nilotinib, bosutinib, ponatinib, asciminib).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S52",
+              "S50",
+              "S49",
+              "S51",
+              "S48",
+              "S47"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "T315I와 복합변이 범위는 무작위 대조 자료가 없고 단일군 1상과 2상이 근거다(ponatinib PACE, asciminib 1상). 이 범위의 검증 수준은 하로 제안한다.",
+            "kind": "analysis",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S15"
+            ],
+            "note": "PACE는 449명 단일군 2상이며 asciminib T315I는 48명 1상이다."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(V1, 상)의 등급이다(규범 8항). 인간 유전학 보정은 쓰지 않았다. 아형이 나뉘는 타깃은 임상에서 실제로 조절된 범위 기준으로 판정한다는 규칙에 따라 V2와 V3은 하로 별도 표시했다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "BCR::ABL1, 변이 없음(1차와 후기 치료)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 다수가 1차 평가변수를 충족했고 승인이 있다. ASC4FIRST는 48주 MMR 67.7퍼센트 대 49.0퍼센트(1차 평가변수 충족).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S10",
+                  "S5",
+                  "S34"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "BCR::ABL1 T315I",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 대조 자료가 없다. ponatinib(PACE 2상)과 asciminib(1상 48명, MMR 53.3퍼센트)는 단일군 근거로 승인되거나 라벨에 올랐다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S15",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "BCR::ABL1 그 외 변이와 복합변이",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "복합변이 저항은 전임상과 증례 수준이며 알로스테릭 억제제 내성 변이에 대한 무작위 근거도 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "BCR::ABL1, 변이 없음(1차와 후기 치료)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "BCR::ABL1 T315I, 그 외 변이와 복합변이"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 6종이고(imatinib, dasatinib, nilotinib, bosutinib, ponatinib, asciminib) 이 중 imatinib은 제네릭으로 쓰인다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S52",
+              "S50",
+              "S49",
+              "S51",
+              "S48",
+              "S47",
+              "S24"
+            ]
+          },
+          {
+            "text": "3상 진행 또는 예정 프로그램이 복수다. asciminib ASC4FIRST(추적 중), olverembatinib POLARIS-2와 POLARIS-1, ELVN-001 ENABLE-2(시작 예정 2026-12-31).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34",
+              "S42",
+              "S43",
+              "S41"
+            ]
+          },
+          {
+            "text": "Merck가 TERN-701(MK-4208, 구 embibatinib)을 지분가치 약 67억 달러 규모로 인수했고 1/2상 CARDINAL(n=330)이 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S53",
+              "S54",
+              "S39"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "약물은 모두 같은 병(CML와 Ph+ ALL)을 겨냥하는 BCR::ABL1 억제제이며 대체 기전의 3상 경쟁은 확인하지 못했다. 신규 진입자가 노릴 수 있는 환자군은 T315I, 복합변이, 내성과 불내성으로 좁다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S23",
+              "S24"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "기준 일(2026-12-25)의 CT.gov 검색과 FDA 라벨 기준이다. 연구자 주도 임상은 집계에서 제외했다. 모달리티별로 나누지 않아도 두 범위(ATP 경쟁, 알로스테릭) 모두 상이어서 by_scope를 쓰지 않았다."
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "ATP 경쟁 TKI 계열에 boxed warning이 2종 있다. ponatinib은 동맥 폐색 사건, 정맥 혈전색전, 심부전, 간독성이고 nilotinib은 QT 연장과 돌연사다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S48",
+              "S49"
+            ]
+          },
+          {
+            "text": "ENESTnd 10년에서 심혈관 사건 누적률이 nilotinib 16.5퍼센트(300 mg 하루 2회)와 23.5퍼센트(400 mg 하루 2회) 대 imatinib 3.6퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "text": "asciminib은 ASC4FIRST에서 이상반응으로 인한 투여 중단이 4.5퍼센트(imatinib 11.1퍼센트, 2세대 TKI 9.8퍼센트)였다. 용량 제한 독성은 무증상 lipase 상승과 췌장염이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S14"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "imatinib, dasatinib, bosutinib에는 boxed warning이 없고 imatinib은 10년 이상 추적에서 누적 독성이 허용 가능하다고 보고되었다. asciminib의 T315I 1상 최종에서 동맥 폐색 사건 발생률은 100환자년당 4.4건이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S52",
+              "S50",
+              "S51",
+              "S6",
+              "S15"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위(ATP 경쟁 TKI, 하)의 등급이다. 가장 진도가 앞선 알로스테릭 범위(asciminib)는 중으로 제안한다. ABL1은 널리 발현하나 Open Targets는 범필수 유전자로 분류하지 않으며(isEssential false) 독성은 주로 약물별 off-target으로 서술되어 계열 on-target 독성과 분리되지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "ATP 경쟁 TKI(imatinib, dasatinib, nilotinib, bosutinib, ponatinib)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "5종 중 2종(ponatinib, nilotinib)에 사망 위험을 명시한 boxed warning이 있고 ponatinib PACE에서 이상반응으로 인한 중단이 12퍼센트였다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S48",
+                  "S49",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "STAMP 알로스테릭 억제제(asciminib)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "라벨에 boxed warning이 없고 ASC4FIRST 중단율 4.5퍼센트로 관리 가능하나 췌장 독성과 심혈관 사건 모니터링이 필요하다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S47",
+                  "S10",
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "중단율 10퍼센트 미만 조건을 충족한다. 라벨의 경고 항목 전체는 이번에 열람하지 않았다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "STAMP 알로스테릭 억제제(asciminib)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ATP 경쟁 TKI(imatinib, dasatinib, nilotinib, bosutinib, ponatinib)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "만성기 1차 치료(V1)는 승인 약물이 많고 imatinib 제네릭이 있으며 asciminib이 1차에서 48주 MMR 우위를 보여 남은 공백이 작다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S10",
+              "S24"
+            ]
+          },
+          {
+            "text": "T315I(V2)는 ponatinib의 심혈관 독성과 asciminib 고용량 단일군 반응률(MMR 53.3퍼센트) 때문에 미충족이 명확하나 olverembatinib, ELVN-001, TERN-701이 이미 임상에 들어와 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S16",
+              "S15",
+              "S23"
+            ]
+          },
+          {
+            "text": "V3(복합변이, 알로스테릭 내성)는 미충족이 가장 크나 ELVN-001과 차세대 알로스테릭이 선점을 시도 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S22",
+              "S57",
+              "S23"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "치료중단 완화(TFR)와 장기 내약성이 새 차별화 축으로 거론되며 ASC4FIRST 2년 자료에서 asciminib이 imatinib 계층 MMR 76.2퍼센트 대 47.1퍼센트를 보였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S23"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위(V1, 하)의 등급이다. V2와 V3은 중으로 제안한다. 어느 범위를 논거로 삼는지에 따라 등급이 달라진다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "V1 변이 없음, 1차와 2차 치료",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "승인 약물 6종과 asciminib의 1차 우위로 공백이 작다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S47"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "V2 T315I",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 주요 경쟁자가 임상에 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S15",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "V3 복합변이와 알로스테릭 내성",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족이 크나 ELVN-001 등이 선점을 시도한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S57",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "V2 T315I, V3 복합변이와 알로스테릭 내성"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "V1 변이 없음, 1차와 2차 치료"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "ABL1은 N말단 SH3와 SH2 조절부와 키나아제 도메인을 가진 비수용체 티로신 키나아제이며 Abl 계열에 속한다. UniProt 기준 1130 아미노산이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S1"
+        ]
+      },
+      {
+        "text": "asciminib은 ABL1의 myristoyl 포켓에 결합해 비활성 구조를 유도하는 알로스테릭 억제제이고 촉매 부위 억제제와 다른 저항 변이 양상을 보인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S21"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "ABL1은 세포골격 재구성, 세포 운동과 접착, 수용체 내포, 자가포식, DNA 손상 반응과 세포사멸에 관여한다고 UniProt에 기재되어 있다. Reactome 경로 매핑에는 ROBO-SLIT, WASP와 WAVE, 이중가닥 절단 반응, Cyclin D, RUNX1 조혈 분화가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "text": "Open Targets(IMPC 포함)의 마우스 표현형은 67건이며 심장 형태 이상, 비대 심장, 골수 세포 수 감소, 비장 저형성, 흉선 형태 이상 등이 상위 10건에 있다. Open Targets는 ABL1을 범필수 유전자로 분류하지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "표현형 67건 중 상위 10건만 열람했다. 전신 결손의 치사 여부는 이번에 확인하지 못했다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "t(9;22) 전좌가 BCR와 ABL1을 융합해 구성적으로 활성인 BCR::ABL1 키나아제를 만들고, p210 bcr/abl 유전자가 마우스에서 만성골수성백혈병을 유도했다고 보고되었다(논문 제목).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S19"
+        ]
+      },
+      {
+        "text": "생식세포 ABL1 변이도 병을 일으킨다. 선천성 심장 결손과 골격 기형 증후군(CHDSKM)의 변이는 myristoyl 포켓에 모여 있고 키나아제 활성을 높이며 imatinib이 이를 억제했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S27",
+          "S2"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "만성골수성백혈병(BCR::ABL1 체세포 융합)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "t(9;22) BCR::ABL1 융합이 CML의 정의 드라이버다. Open Targets 연관 점수 0.82(임상 0.99, 유전 연관 0.86, 체세포 0.60)이며 UniProt가 질환 항목으로 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ],
+          "note": "연관 점수는 근거량 요약이며 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "Ph+ 급성림프모구백혈병과 ABL1 융합(NUP214 등 전좌)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "UniProt는 ABL1 관련 염색체 이상이 급성림프모구백혈병에서 발견되며 NUP214와의 t(9;9) 전좌를 예로 든다고 기재한다. Open Targets 연관 점수 0.73.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "선천성 심장 결손과 골격 기형 증후군(생식세포 ABL1 기능 획득)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "독립 보고가 반복되었다(Chen 2020, Blakes 2021, AlAbdi 2024는 CHDSKM과 구별되는 ABL1 결핍 증후군 HADS를 보고). Open Targets 연관 점수 0.80.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S25",
+            "S26",
+            "S1"
+          ],
+          "note": "CHDSKM은 치료 적응증이 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "Ph+ CML 만성기, 신규 진단(1차)",
+        "stage": "승인",
+        "basis": {
+          "text": "imatinib, dasatinib, nilotinib, bosutinib 라벨에 신규 진단 CP 적응증이 있고 asciminib은 2024-10-29 가속 승인(MMR 기반)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S52",
+            "S50",
+            "S49",
+            "S51",
+            "S47",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "Ph+ CML 만성기, 이전 치료 저항 또는 불내성",
+        "stage": "승인",
+        "basis": {
+          "text": "dasatinib, nilotinib, bosutinib, ponatinib, asciminib(2개 이상 TKI 후, ASCEMBL)이 승인되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S50",
+            "S49",
+            "S51",
+            "S48",
+            "S47",
+            "S33"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "Ph+ CML 만성기, T315I 변이",
+        "stage": "승인",
+        "basis": {
+          "text": "asciminib 라벨(2024-10-29 보충)과 ponatinib 라벨에 T315I 적응증이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S47",
+            "S48",
+            "S28"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "Ph+ ALL, 신규 진단(화학요법 병용)",
+        "stage": "승인",
+        "basis": {
+          "text": "ponatinib이 가속 승인(end of induction MRD 음성 CR)을 받았고 PhALLCON에서 MRD 음성 완전관해 34.4퍼센트 대 16.7퍼센트(imatinib)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S17",
+            "S38"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "Ph+ CML 만성기, 중국 1/2세대 TKI 저항 또는 불내성(olverembatinib)",
+        "stage": "승인",
+        "basis": {
+          "text": "중국 NMPA가 olverembatinib을 성인 CML-CP에 승인했다는 회사 발표가 있다(2023-11-17 보도).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S58"
+          ]
+        },
+        "variant_ids": [
+          "V2",
+          "V3"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "Ph+ CML 만성기, 이전 치료 후 차세대 약물(TERN-701, ELVN-001)",
+        "stage": "임상",
+        "basis": {
+          "text": "TERN-701은 1/2상 CARDINAL, ELVN-001은 1b상이며 ENABLE-2 3상이 시작 예정이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S40",
+            "S41"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "두 가지다. 촉매 부위(ATP 결합 부위)를 막는 TKI와 myristoyl 포켓에 결합해 비활성 구조를 만드는 STAMP 알로스테릭 억제제(asciminib, TERN-701)다. 두 계열은 저항 변이가 달라 순차 또는 병용 논의가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S23",
+          "S24"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR는 ABL1이 직접 인산화하는 기질로 CRK(Tyr221, 활성 억제), WASL(Tyr175와 Tyr256, 활성 상승), PLCG1(Tyr771과 Tyr1003, 활성 억제), ATR(Tyr291과 Tyr310), RAD9A(Tyr28)를 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ],
+          "note": "SIGNOR 관계 점수는 0.47에서 0.76 사이이며 이는 근거 수준이고 효능 지표가 아니다. BCR::ABL1 융합 기질은 이번에 분리하지 못했다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt P00519에 매핑하는 사람 경로는 13건이며 ROBO-SLIT 신호에서 ABL의 역할, RHO GTPases의 WASP와 WAVE 활성, 이중가닥 절단 상동 재조합, Cyclin D 관련 사건, RUNX1 조혈줄기세포 분화 등이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 67건(심장 형태 이상, 골수 세포 수 감소, 비장과 흉선 이상 등).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "상위 10건만 열람했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets는 ABL1을 범필수 유전자로 분류하지 않는다(isEssential false). CML 세포주 의존성은 DepMap 원본에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "DepMap 응답은 ABL1에 대해 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "ATP 경쟁 TKI는 야생형과 일부 변이 BCR::ABL1을 억제하나 T315I는 imatinib과 2세대 TKI에 저항이다. ponatinib과 asciminib은 T315I에 활성을 보였다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S24",
+            "S16",
+            "S14"
+          ],
+          "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+        },
+        {
+          "text": "알로스테릭 억제제는 촉매 부위 억제제와 다른 저항 패턴을 가져 조합 가능성이 있으며 asciminib 단독은 복합변이 내성에서 한계가 거론된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S20",
+            "S23"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "CRK, WASL, PLCG1 등 SIGNOR 기재 ABL1 기질 인산화와 BCR::ABL1 전사체 수준(MMR 평가). STAT5와 RAS 경로 등 하류는 이번에 원문으로 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S10"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "BCR::ABL1 전사체의 국제 표준 정량(IS)이 반응 지표이며 MMR은 IS 0.1퍼센트 이하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "키나아제 도메인 점돌연변이와 BCR-ABL 증폭이 imatinib 임상 저항의 원인이었고, 같은 대립유전자의 복합변이는 ponatinib 저항을 만든다(T315I를 포함한 복합변이가 가장 높은 저항).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S22"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. t(9;22) 전좌가 BCR::ABL1을 만든다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S19"
+          ]
+        },
+        {
+          "text": "2단계. 구성적 키나아제 활성이 기질을 인산화한다(SIGNOR에는 CRK, WASL, PLCG1, ATR, RAD9A 등).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        },
+        {
+          "text": "3단계. 억제제가 활성을 끄면 BCR::ABL1 전사체가 줄어 분자 반응(MMR)으로 측정된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "SIGNOR(P00519 조회)와 Reactome 매핑으로 만든 그물이다. 정상 c-ABL1 기준이며 BCR::ABL1 융합 하류(STAT5, RAS 경로)는 포함하지 못했다. WikiPathways는 조회에 실패했다.",
+        "edges": [
+          {
+            "source": "ABL1",
+            "target": "CRK",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr221 인산화로 CRK 활성 하향. SIGNOR 점수 0.763"
+          },
+          {
+            "source": "ABL1",
+            "target": "WASL",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr175와 Tyr256 인산화로 활성 상향. 점수 0.535"
+          },
+          {
+            "source": "ABL1",
+            "target": "PLCG1",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr771과 Tyr1003 인산화로 활성 하향. 점수 0.605"
+          },
+          {
+            "source": "ABL1",
+            "target": "ATR",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr291과 Tyr310 인산화. 점수 0.615"
+          },
+          {
+            "source": "ABL1",
+            "target": "RAD9A",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr28 인산화. 점수 0.467"
+          },
+          {
+            "source": "PTPN1",
+            "target": "ABL1",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "탈인산화로 ABL1 활성 하향. 점수 0.627"
+          },
+          {
+            "source": "BRAF",
+            "target": "ABL1",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "인산화로 활성 상향. 점수 0.273"
+          },
+          {
+            "source": "ABL1",
+            "target": "ROBO-SLIT 신호",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome R-HSA-428890 Role of ABL in ROBO-SLIT signaling 경로 소속"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 c-ABL1(myristoyl 포켓이 자가억제)과 BCR::ABL1(구성적 활성), 촉매 부위 억제제와 STAMP 알로스테릭 억제제의 결합 지점과 T315I 위치를 한 그림에 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "생식세포 ABL1 기능 획득 변이가 CHDSKM을 일으키며 myristoyl 포켓에 변이가 모이고 키나아제 활성이 증가한다. 독립 보고가 반복되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S27"
+          ]
+        },
+        {
+          "text": "체세포 BCR::ABL1 융합이 CML의 정의 드라이버이며 Open Targets 연관 점수 0.82(체세포 0.60).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "체세포 드라이버는 기준표에서 중으로 분류되는 유형이며 생식세포 CHDSKM은 치료 적응증이 아니다. 인과 상과 적응증 지지를 구분해야 한다. Cancer Gene Census 등재는 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 생식세포 기능 획득의 CHDSKM 인과를 대표로 삼았고 치료 적응증 지지는 indication_support에 따로 적었다. 인과의 대표 범위를 체세포 중으로 볼지는 사용자 검토가 필요하다.",
+      "indication_support": {
+        "value": "지지",
+        "note": "BCR::ABL1 체세포 융합이 치료 대상 CML와 Ph+ ALL의 드라이버이며 방향(억제)이 치료 모달리티와 일치한다.",
+        "source_ids": [
+          "S2",
+          "S19",
+          "S1"
+        ]
+      },
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "생식세포 기능 획득(CHDSKM)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "독립 가계 보고가 반복되고 변이가 myristoyl 포켓에 모여 활성을 높인다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S25",
+                "S27"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "variant",
+          "scope": "체세포 BCR::ABL1 융합(CML, Ph+ ALL)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "체세포 드라이버 유형으로 기준표상 중이다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S2",
+                "S1"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "생식세포 기능 획득(CHDSKM)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "체세포 BCR::ABL1 융합(CML, Ph+ ALL)"
+        }
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "p210 bcr/abl 유전자가 마우스에서 만성골수성백혈병을 유도했다고 보고되었다(논문 제목, 유전적 인과).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        {
+          "text": "약리학적 억제로 임상 저항 기전이 재현되었다. 점돌연변이 또는 증폭이 STI-571 저항을 설명했고 asciminib(ABL001)은 촉매 억제제와 구별되는 저항 변이 양상을 보였고 이중 표적화가 가능함이 제시되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S20"
+          ]
+        },
+        {
+          "text": "asciminib 발굴 연구는 myristoyl 포켓 알로스테릭 억제제의 구조와 약리를 제시했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "복합변이는 T315I 포함 시 ponatinib 포함 모든 TKI에 높은 저항을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "범위별로 갈리지 않아 by_scope를 쓰지 않았다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "무작위 3상에서 1차 평가변수 충족과 승인이 있다. IRIS와 ASC4FIRST가 대표다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S10",
+            "S29",
+            "S34"
+          ]
+        },
+        {
+          "text": "독립 재현이 있다(ENESTnd, DASISION, BFORE, ASCEMBL).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S8",
+            "S9",
+            "S13"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "T315I와 복합변이 범위는 단일군(PACE 449명 2상, asciminib T315I 48명 1상) 근거다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S15"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(V1, 상)의 등급이다(규범 8항).",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "V1 변이 없음",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 다수, 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S5",
+                "S10"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "V2 T315I",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "단일군 반응률(PACE T315I 하위군 MMR 56퍼센트, asciminib 53.3퍼센트).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S16",
+                "S15"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "V3 그 외 변이와 복합변이",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 대조 자료 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S22",
+                "S23"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "V1 변이 없음"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "V2 T315I, V3 그 외 변이와 복합변이"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 CML 모델은 p210 과발현 조혈줄기세포 이식 모델이며 환자의 다단계 진행(급성기 전환)과 인간 키나아제 도메인 변이 선택 압력을 완전히 반영하지 못한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "소분자 억제제이므로 항체와 같은 종간 교차반응성 문제는 작다. 마우스와 인간 ABL1 결합 부위 차이는 이번에 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "BCR::ABL1 전사체 IS 정량(MMR, 심부 분자 반응)이 임상 반응과 전환 기준에 쓰인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S11"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "2세대 TKI는 더 깊은 분자 반응과 TFR 도달 가능성을 보였으나 전체생존 개선으로 이어지지 않았다는 평가가 있다. ENESTnd 10년 전체생존율은 nilotinib 87.6퍼센트와 90.3퍼센트, imatinib 88.3퍼센트였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S7"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "T315I와 복합변이, asciminib 내성에서 어떤 약물이 우위인지 무작위 비교가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "text": "TERN-701과 ELVN-001의 장기 안전성과 내성 양상.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S55",
+          "S57"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "ATP 경쟁 TKI, 1세대와 2세대(imatinib, dasatinib, nilotinib, bosutinib)",
+        "binding_site": "키나아제 도메인의 ATP 결합 부위(촉매 부위)",
+        "resistance": "키나아제 도메인 점돌연변이(T315I 게이트키퍼 포함)와 BCR-ABL 증폭이 임상 저항을 만든다. T315I는 이 계열 전체에 저항이다.",
+        "assessment": {
+          "text": "신규 진단 CP-CML에서 무작위 3상(IRIS, ENESTnd, DASISION, BFORE)으로 입증되었고 FDA 승인 약물이 4종이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S8",
+            "S9",
+            "S18",
+            "S24"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "modality": "ATP 경쟁 TKI, T315I 대응(ponatinib, olverembatinib, ELVN-001)",
+        "binding_site": "키나아제 ATP 부위(ponatinib은 T315I를 포함한 단일변이를 억제)",
+        "resistance": "T315I를 포함한 복합변이가 ponatinib을 포함한 모든 TKI에 높은 저항을 만든다.",
+        "assessment": {
+          "text": "ponatinib은 PACE(449명 2상)에서 T315I 만성기의 MMR이 56퍼센트였으나 boxed warning(동맥 폐색 사건 등)이 있다. olverembatinib은 중국에서 승인되었고 3상 POLARIS-2가 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S48",
+            "S58",
+            "S42",
+            "S22"
+          ]
+        },
+        "variant_ids": [
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "modality": "STAMP 알로스테릭 억제제(asciminib, TERN-701/MK-4208/embibatinib, TGRX-678)",
+        "binding_site": "ABL1 myristoyl 포켓(촉매 부위와 다른 위치)",
+        "resistance": "촉매 억제제와 다른 저항 변이 양상. 알로스테릭 억제제 내성 변이와 복합변이는 이번에 원문으로 확인하지 못했다.",
+        "assessment": {
+          "text": "asciminib은 ASCEMBL과 ASC4FIRST 무작위 3상에서 우위를 보였고 T315I 1상에서 MMR 53.3퍼센트였다. TERN-701은 1/2상 단계다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S13",
+            "S15",
+            "S55",
+            "S20",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 ABL1이 널리 발현된다고 기재한다. Open Targets는 ABL1을 범필수 유전자로 분류하지 않으며 마우스 표현형 67건에 심장 형태 이상과 골수 세포 수 감소가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ],
+          "note": "종양 대 정상 선택성은 BCR::ABL1 융합에 한정되며 정상 c-ABL1도 약물이 억제할 수 있다. 조직 발현 분포 출처는 UniProt 서술 한 줄이다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "약물별 독성이 서로 달라 계열 on-target 독성과 off-target이 분리되지 않았다. ponatinib은 동맥 폐색 사건 boxed warning이 있고 nilotinib은 QT 연장과 돌연사 boxed warning이 있다. imatinib, dasatinib, bosutinib에는 boxed warning이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S49",
+            "S52",
+            "S50",
+            "S51"
+          ],
+          "note": "귀속(on-target 대 off-target)은 unresolved로 분류했다."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "ENESTnd 10년 누적 심혈관 사건률은 nilotinib 16.5퍼센트와 23.5퍼센트 대 imatinib 3.6퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "text": "asciminib 1상의 용량 제한 독성은 무증상 lipase 상승과 임상 췌장염이었고 흔한 이상반응은 피로, 두통, 관절통, 고혈압, 혈소판감소였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역은 산출하지 못했다. 미확인. asciminib 1상에서 최대 내약 용량에 도달하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      "toxicity_items": [
+        {
+          "event": "동맥 폐색 사건(ponatinib)",
+          "rate": "PACE 중대 동맥 혈전 사건 9퍼센트(치료 관련 3퍼센트). PhALLCON 2.5퍼센트(ponatinib) 대 1.2퍼센트(imatinib)",
+          "drug": "ponatinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "PACE와 PhALLCON에서 보고되었고 라벨 boxed warning에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S17",
+              "S48"
+            ]
+          },
+          "variant_ids": [
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "event": "심혈관 사건과 QT 연장",
+          "rate": "ENESTnd 10년 누적 16.5퍼센트(300 mg 하루 2회) 및 23.5퍼센트(400 mg 하루 2회) 대 imatinib 3.6퍼센트",
+          "drug": "nilotinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "ENESTnd 10년 분석과 라벨 boxed warning.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S49"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "lipase 상승과 췌장염",
+          "rate": "용량 제한 독성이었음. 빈도 미확인",
+          "drug": "asciminib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "1상에서 용량 제한 독성으로 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "event": "이상반응으로 인한 투여 중단",
+          "rate": "ASC4FIRST asciminib 4.5퍼센트, imatinib 11.1퍼센트, 2세대 TKI 9.8퍼센트. ASCEMBL(156주) asciminib 8.3퍼센트 대 bosutinib 27.6퍼센트",
+          "drug": "asciminib, imatinib, 2세대 TKI, bosutinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "ASC4FIRST와 ASCEMBL의 비교 지표다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "CARDINAL 등록 환자 중 기저 T315I 보유",
+          "value": "12",
+          "unit": "명(전체 153명 중)",
+          "arm": "TERN-701/MK-4208(embibatinib)",
+          "population": "1/2상 CARDINAL 등록 환자, 데이터 컷오프 2026-06-30",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "trial_id": "NCT06163430",
+          "source_ids": [
+            "S56"
+          ],
+          "note": "일반 CML 인구의 T315I 빈도가 아니라 이 임상 등록 환자의 수다. T315I는 효능 분석에서 제외되었다.",
+          "variant_ids": [
+            "V2"
+          ],
+          "numerator": "12",
+          "denominator": "153"
+        },
+        {
+          "name": "ELVN-001 1b상 등록 환자 중 알로스테릭 억제제 내성과 연관된 변이 보유",
+          "value": "11",
+          "unit": "퍼센트(1a상은 4퍼센트, 전체 8퍼센트)",
+          "arm": "ELVN-001",
+          "population": "1/1b상 등록 환자",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "trial_id": "NCT05304377",
+          "source_ids": [
+            "S57"
+          ],
+          "note": "회사 발표이며 일반 인구 빈도가 아니다.",
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "name": "CML 연간 신규 환자 수와 진단 시 키나아제 도메인 변이 보유 비율",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "이번 조회에서 역학 자료를 확인하지 못했다.",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "asciminib 신규 진단 적응증(ASC4FIRST)",
+          "criterion": "신규 진단 Ph+ CML 만성기. 반응 평가는 BCR::ABL1 IS 정량 PCR(MMR는 0.1퍼센트 이하)",
+          "assay": "BCR::ABL1 IS 정량 PCR",
+          "source_ids": [
+            "S10",
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "asciminib, ponatinib T315I 적응증",
+          "criterion": "Ph+ CML 만성기에서 T315I 변이 확인",
+          "assay": "키나아제 도메인 변이 검사(세부 방법 미확인)",
+          "source_ids": [
+            "S47",
+            "S48"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "TERN-701(CARDINAL)",
+          "criterion": "Ph+ CML 만성기에서 1개 이상 TKI에 실패, 최적 미달 반응 또는 불내성",
+          "assay": "해당 없음(선별 세부 미확인)",
+          "source_ids": [
+            "S53"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "program": "ELVN-001(ENABLE-2)",
+          "criterion": "1개 이상 TKI 치료 후 CP-CML, 대조는 dasatinib, nilotinib, bosutinib 중 연구자 선택",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S41"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "T315I 적응증과 복합변이 판정은 키나아제 도메인 변이 검사에 의존하나 승인된 동반진단 제품 여부는 이번에 확인하지 못했다. 반응 모니터링은 BCR::ABL1 IS 정량 PCR이다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S47",
+            "S10"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "산출하려면 연간 신규와 유병 환자 수, 치료 차수별 비율, 변이 빈도가 필요하다. 이번에 확인하지 못했다.",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "2026-12-25 기준. CT.gov 검색어 TERN-701, ELVN-001, olverembatinib, HQP1351, asciminib, vodobatinib와 openFDA 라벨로 집계했다. 연구자 주도 임상은 제외했다. 프로그램은 약물 단위로 집계했다.",
+      "programs": [
+        {
+          "drug": "imatinib (GLEEVEC)",
+          "company": "Novartis",
+          "modality": "ATP 경쟁 TKI(1세대)",
+          "highest_phase": "승인",
+          "line": "1차 CML-CP, Ph+ ALL",
+          "indication": "Ph+ CML, Ph+ ALL",
+          "key_trials": [
+            "NCT00006343",
+            "NCT00333840"
+          ],
+          "status": "FDA 승인(NDA021588 원승인 2003-04-18, 정제). 제네릭 사용",
+          "source_ids": [
+            "S52",
+            "S5",
+            "S24"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "dasatinib (SPRYCEL)",
+          "company": "Bristol Myers Squibb",
+          "modality": "ATP 경쟁 TKI(2세대)",
+          "highest_phase": "승인",
+          "line": "1차와 후속",
+          "indication": "Ph+ CML, Ph+ ALL",
+          "key_trials": [
+            "NCT00481247"
+          ],
+          "status": "FDA 승인 2006-06-28",
+          "source_ids": [
+            "S50",
+            "S8"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "nilotinib (TASIGNA)",
+          "company": "Novartis",
+          "modality": "ATP 경쟁 TKI(2세대)",
+          "highest_phase": "승인",
+          "line": "1차와 후속",
+          "indication": "Ph+ CML",
+          "key_trials": [
+            "NCT00471497"
+          ],
+          "status": "FDA 승인 2007-10-29, boxed warning(QT 연장)",
+          "source_ids": [
+            "S49",
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "bosutinib (BOSULIF)",
+          "company": "Pfizer",
+          "modality": "ATP 경쟁 TKI(2세대)",
+          "highest_phase": "승인",
+          "line": "1차와 후속",
+          "indication": "Ph+ CML",
+          "key_trials": [
+            "NCT02130557"
+          ],
+          "status": "FDA 승인 2012-09-04",
+          "source_ids": [
+            "S51",
+            "S9"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "ponatinib (ICLUSIG)",
+          "company": "Takeda",
+          "modality": "ATP 경쟁 TKI(3세대, T315I 대응)",
+          "highest_phase": "승인",
+          "line": "T315I와 후속, 신규 Ph+ ALL",
+          "indication": "Ph+ CML, Ph+ ALL",
+          "key_trials": [
+            "NCT01207440",
+            "NCT02467270",
+            "NCT03589326"
+          ],
+          "status": "FDA 승인 2012-12-14, boxed warning. Ph+ ALL 1차 가속 승인",
+          "source_ids": [
+            "S48",
+            "S16",
+            "S17",
+            "S36",
+            "S37"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "asciminib (SCEMBLIX)",
+          "company": "Novartis",
+          "modality": "STAMP 알로스테릭",
+          "highest_phase": "승인",
+          "line": "1차(가속 승인)와 2개 이상 TKI 후, T315I",
+          "indication": "Ph+ CML 만성기",
+          "key_trials": [
+            "NCT04971226",
+            "NCT03106779",
+            "NCT02081378"
+          ],
+          "status": "FDA 승인 2021-10-29, 신규 진단 CP 가속 승인 2024-10-29(MMR 기반), 라벨 2026-09-22",
+          "source_ids": [
+            "S47",
+            "S10",
+            "S13"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "olverembatinib (HQP1351)",
+          "company": "Ascentage Pharma",
+          "modality": "ATP 경쟁 TKI(3세대, T315I 대응)",
+          "highest_phase": "3상",
+          "line": "후속과 신규 Ph+ ALL",
+          "indication": "Ph+ CML, Ph+ ALL",
+          "key_trials": [
+            "NCT06423911",
+            "NCT06051409",
+            "NCT04126681"
+          ],
+          "status": "중국 승인(CML-CP, 2023-11-17 보도). 글로벌 3상 POLARIS-2(CML-CP)와 POLARIS-1(Ph+ ALL) 진행. 미국 승인 없음",
+          "source_ids": [
+            "S58",
+            "S42",
+            "S43",
+            "S44"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "approved_regions": [
+            "중국"
+          ]
+        },
+        {
+          "drug": "ELVN-001",
+          "company": "Enliven Therapeutics",
+          "modality": "ATP 경쟁 TKI(고선택성 활성부위 억제제)",
+          "highest_phase": "1상",
+          "line": "1개 이상 TKI 치료 후",
+          "indication": "CP-CML",
+          "key_trials": [
+            "NCT05304377",
+            "NCT07905183"
+          ],
+          "status": "1b상 진행. 3상 ENABLE-2(NCT07905183) 등록, 시작 예정 2026-12-31. 80 mg 하루 1회가 권장 용량(회사)",
+          "source_ids": [
+            "S57",
+            "S40",
+            "S41"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "note": "3상 개시 전이므로 highest_phase는 1상으로 두었다."
+        },
+        {
+          "drug": "TERN-701 (MK-4208, embibatinib)",
+          "company": "Merck(Terns 인수)",
+          "modality": "STAMP 알로스테릭",
+          "highest_phase": "2상",
+          "line": "1개 이상 TKI 치료 후",
+          "indication": "Ph+ CML 만성기",
+          "key_trials": [
+            "NCT06163430"
+          ],
+          "status": "1/2상 CARDINAL 진행(n=330, 1차 평가 완료 예정 2029-11-30). 3상 계획은 확인하지 못함",
+          "source_ids": [
+            "S39",
+            "S53",
+            "S54",
+            "S56"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "note": "highest_phase에 1/2상이 없어 2상으로 표기했다."
+        },
+        {
+          "drug": "TGRX-678",
+          "company": "미확인",
+          "modality": "STAMP 알로스테릭",
+          "highest_phase": "미확인",
+          "line": "미확인",
+          "indication": "CML",
+          "key_trials": [],
+          "status": "문헌 리뷰가 pivotal 연구 예정으로만 언급. 원문 미열람",
+          "source_ids": [
+            "S23"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "asciminib 80 mg 하루 1회, 신규 진단 CP-CML (ASC4FIRST)",
+        "trial_id": "NCT04971226",
+        "metrics": [
+          {
+            "name": "MMR 48주",
+            "value": "67.7 대 49.0",
+            "unit": "퍼센트",
+            "arm": "asciminib 대 연구자 선택 TKI",
+            "population": "신규 진단 CP-CML(n=405)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT04971226",
+            "source_ids": [
+              "S10"
+            ],
+            "note": "1차 평가변수 충족. 차이 18.9퍼센트포인트(95% CI 9.6-28.2).",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "MMR 48주, imatinib 계층",
+            "value": "69.3 대 40.2",
+            "unit": "퍼센트",
+            "arm": "asciminib 대 imatinib",
+            "population": "사전 선택 imatinib 계층",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT04971226",
+            "source_ids": [
+              "S10"
+            ],
+            "note": "2세대 TKI 계층은 66.0 대 57.8퍼센트로 유의하지 않았고 1차 목표가 아니었다.",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "MMR 96주",
+            "value": "74.1 대 52.0",
+            "unit": "퍼센트",
+            "arm": "asciminib 대 연구자 선택 TKI",
+            "population": "중앙 추적 2.2년",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT04971226",
+            "source_ids": [
+              "S11"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "이상반응으로 인한 투여 중단",
+            "value": "4.5 대 11.1 대 9.8",
+            "unit": "퍼센트",
+            "arm": "asciminib 대 imatinib 대 2세대 TKI",
+            "population": "1차 분석",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT04971226",
+            "source_ids": [
+              "S10"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응은 asciminib 38.0퍼센트, imatinib 44.4퍼센트, 2세대 TKI 54.9퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "asciminib 40 mg 하루 2회, 2개 이상 TKI 후 (ASCEMBL)",
+        "trial_id": "NCT03106779",
+        "metrics": [
+          {
+            "name": "MMR 96주",
+            "value": "37.6 대 15.8",
+            "unit": "퍼센트",
+            "arm": "asciminib 대 bosutinib",
+            "population": "2개 이상 TKI 치료 후 CML-CP",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT03106779",
+            "source_ids": [
+              "S12"
+            ],
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          },
+          {
+            "name": "MMR 156주",
+            "value": "33.8 대 10.5",
+            "unit": "퍼센트",
+            "arm": "asciminib 대 bosutinib",
+            "population": "추적 약 4년",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT03106779",
+            "source_ids": [
+              "S13"
+            ],
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          },
+          {
+            "name": "이상반응으로 인한 중단(156주)",
+            "value": "8.3 대 27.6",
+            "unit": "퍼센트",
+            "arm": "asciminib 대 bosutinib",
+            "population": "추적 약 4년",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT03106779",
+            "source_ids": [
+              "S13"
+            ],
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응이 asciminib 59.6퍼센트, bosutinib 68.4퍼센트였다(156주).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "asciminib 200 mg 하루 2회, T315I 만성기 (1상)",
+        "trial_id": "NCT02081378",
+        "metrics": [
+          {
+            "name": "MMR 도달",
+            "value": "53.3",
+            "unit": "퍼센트(24/45 평가 가능)",
+            "arm": "asciminib",
+            "population": "T315I 변이 CML-CP, 최종 분석",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT02081378",
+            "source_ids": [
+              "S15",
+              "S35"
+            ],
+            "note": "중앙 노출 3.5년. 첫 MMR 유지 144주 추정 86퍼센트. 단일군이며 대조가 없다.",
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 60.4퍼센트, 이상반응 중단 8.3퍼센트, 동맥 폐색 사건 100환자년당 4.4건.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ponatinib 45 mg 하루 1회 시작 (PACE)",
+        "trial_id": "NCT01207440",
+        "metrics": [
+          {
+            "name": "MMR, 만성기 CML 전체",
+            "value": "34",
+            "unit": "퍼센트",
+            "arm": "ponatinib",
+            "population": "만성기 CML 267명",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT01207440",
+            "source_ids": [
+              "S16",
+              "S36"
+            ],
+            "note": "내성 또는 불내성 하위군 27퍼센트, T315I 하위군 56퍼센트. 단일군이다.",
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "name": "이상반응으로 인한 중단",
+            "value": "12",
+            "unit": "퍼센트",
+            "arm": "ponatinib",
+            "population": "449명",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT01207440",
+            "source_ids": [
+              "S16"
+            ],
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 동맥 혈전 사건이 9퍼센트에서 관찰되었고 치료 관련으로 판단된 것은 3퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ponatinib + 감량 화학요법, 신규 진단 Ph+ ALL (PhALLCON)",
+        "trial_id": "NCT03589326",
+        "metrics": [
+          {
+            "name": "MRD 음성 완전관해(유도 종료)",
+            "value": "34.4 대 16.7",
+            "unit": "퍼센트",
+            "arm": "ponatinib 대 imatinib",
+            "population": "중앙에서 확인된 p190 또는 p210 232명",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT03589326",
+            "source_ids": [
+              "S17"
+            ],
+            "note": "1차 평가변수 충족(P=0.002). 사건 없는 생존은 사전 지정 사건 수에 못 미쳐 미성숙했다.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "동맥 폐색 사건 2.5퍼센트 대 1.2퍼센트(imatinib).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "TERN-701/MK-4208 (embibatinib), CARDINAL",
+        "trial_id": "NCT06163430",
+        "metrics": [
+          {
+            "name": "MMR 24주(권장 용량 이상, ASH 2025)",
+            "value": "80",
+            "unit": "퍼센트(n=30, 95% CI 61.4-92.3)",
+            "arm": "TERN-701 320 mg 이상",
+            "population": "추적 24주 이상 효능 평가 가능, 컷오프 2025-09-13",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT06163430",
+            "source_ids": [
+              "S55"
+            ],
+            "note": "회사 발표 기반 보도다. 단일군이며 기존 약물과 직접 비교가 아니다.",
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "name": "MMR 24주(ASH 2026)",
+            "value": "63",
+            "unit": "퍼센트(52/82)",
+            "arm": "TERN-701 320 mg 이상",
+            "population": "효능 평가 가능 82명, 컷오프 2026-06-30",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT06163430",
+            "source_ids": [
+              "S56"
+            ],
+            "note": "T315I 환자는 효능 분석에서 제외되었다. 분석 집단과 컷오프가 달라 ASH 2025 수치와 직접 비교가 아니다.",
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "153명에서 3, 4등급 이상반응 27퍼센트, 이상반응 중단 4명(3퍼센트), 치명적 이상반응 3명.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56"
+            ],
+            "note": "독립 검증 전."
+          }
+        ]
+      },
+      {
+        "drug": "ELVN-001 1b상",
+        "trial_id": "NCT05304377",
+        "metrics": [
+          {
+            "name": "MMR 24주, 1b상 전체",
+            "value": "54",
+            "unit": "퍼센트(n=69)",
+            "arm": "ELVN-001 10-240 mg",
+            "population": "1b상 평가 가능, 컷오프 2026-03-10",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT05304377",
+            "source_ids": [
+              "S57"
+            ],
+            "note": "회사 발표. 80 mg 하루 1회 코호트는 61퍼센트(n=28). 등록 환자의 62퍼센트가 이전 asciminib 치료를 받았다.",
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 34퍼센트(53/158), 이상반응 중단 6퍼센트.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S57"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "olverembatinib, 등록용 2상 (HQP1351)",
+        "trial_id": "NCT04126681",
+        "metrics": [
+          {
+            "name": "중앙 사건 없는 생존(EFS), 4년 추적",
+            "value": "21.2 대 2.9",
+            "unit": "개월",
+            "arm": "olverembatinib 대 best available therapy",
+            "population": "1/2세대 TKI 저항 또는 불내성 CML-CP",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "trial_id": "NCT04126681",
+            "source_ids": [
+              "S59"
+            ],
+            "note": "검색 결과 제목에서만 확인했고 본문을 열람하지 못했다. 회사 주장이며 독립 검증 전이다.",
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "olverembatinib의 심혈관 사건은 더 긴 추적이 필요하다는 리뷰 서술이 있다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "1차 만성기 CML: imatinib 400 mg 하루 1회 또는 2세대 TKI(dasatinib, nilotinib, bosutinib), 최근 asciminib(가속 승인)",
+        "trial_id": "NCT00006343",
+        "metrics": [
+          {
+            "name": "추정 10년 전체생존율, imatinib군",
+            "value": "83.3",
+            "unit": "퍼센트",
+            "arm": "imatinib",
+            "population": "IRIS 신규 진단 CML-CP, 중앙 추적 10.9년",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "trial_id": "NCT00006343",
+            "source_ids": [
+              "S6"
+            ],
+            "note": "무작위 시험 안의 한 군 수치이며 교차 이행이 65.6퍼센트여서 대조군은 해석하지 않았다.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S6",
+          "S7",
+          "S8",
+          "S9",
+          "S10",
+          "S24"
+        ]
+      },
+      {
+        "regimen": "신규 진단 Ph+ ALL: ponatinib 또는 imatinib + 감량 화학요법",
+        "trial_id": "NCT03589326",
+        "metrics": [
+          {
+            "name": "MRD 음성 완전관해",
+            "value": "34.4 대 16.7",
+            "unit": "퍼센트",
+            "arm": "ponatinib 대 imatinib",
+            "population": "신규 진단 Ph+ ALL",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "trial_id": "NCT03589326",
+            "source_ids": [
+              "S17"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S17",
+          "S48"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "vodobatinib (K0706), 1/2상",
+        "stage_stopped": "1/2상 종료(TERMINATED)",
+        "reason": {
+          "text": "CT.gov 상태가 TERMINATED이고 124명이 등록되었다. 종료 사유는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "program": "asciminib + imatinib consolidation, TFR 3상 (NCT05413915)",
+        "stage_stopped": "3상 조기 종료(TERMINATED, 등록 8명)",
+        "reason": {
+          "text": "목표 TFR 도달 연구였고 8명 등록 후 종료되었다. 종료 사유는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S46"
+          ]
+        },
+        "source_ids": [
+          "S46"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "만성기 1차는 승인 약물과 제네릭이 많아 후발 진입 여지가 작다. 진입 창은 T315I, 복합변이, 알로스테릭 내성과 장기 내약성이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S23",
+          "S10"
+        ]
+      },
+      {
+        "text": "후발 알로스테릭(TERN-701, TGRX-678)과 후발 ATP 경쟁(ELVN-001, olverembatinib)이 각각 알로스테릭 내성과 T315I를 겨냥해 이미 임상 단계다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S23",
+          "S57",
+          "S55"
+        ]
+      },
+      {
+        "text": "무작위 비교 자료가 처음 나오는 시점은 POLARIS-2(1차 평가 완료 예정 2027-06-30)다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S42"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "POLARIS-2(olverembatinib 대 bosutinib, CML-CP 글로벌 3상) 1차 평가 완료",
+        "why_it_matters": "T315I 대응 ATP 경쟁 TKI의 첫 글로벌 무작위 비교이며 3세대 ATP 경쟁 계열의 미국과 유럽 승인 경로를 가른다.",
+        "expected_date": "2027-06-30(CT.gov 예정)",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      {
+        "event": "ELVN-001 ENABLE-2 3상 시작과 설계 확정",
+        "why_it_matters": "후발 ATP 경쟁 약물이 asciminib 이후 환자(알로스테릭 내성 포함)에서 무작위 근거를 만들 수 있는지 결정한다.",
+        "expected_date": "2026-12-31(CT.gov 시작 예정)",
+        "source_ids": [
+          "S41",
+          "S57"
+        ]
+      },
+      {
+        "event": "TERN-701(MK-4208) 3상 계획 공개와 CARDINAL 성숙 자료",
+        "why_it_matters": "인수 가치(지분가치 약 67억 달러)가 정당화되는지는 알로스테릭 계열 내 asciminib 대비 우위 입증에 달려 있다.",
+        "expected_date": "미확인(CT.gov 1차 평가 완료 예정 2029-11-30)",
+        "source_ids": [
+          "S53",
+          "S39"
+        ]
+      },
+      {
+        "event": "asciminib 신규 진단 적응증의 가속 승인 확증(정식 승인 전환)",
+        "why_it_matters": "라벨은 2026-09-22 기준에도 신규 진단 CP 적응증이 가속 승인이며 확증 시험 결과에 따라 지속 여부가 정해진다고 적혀 있다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S47",
+          "S11"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Enliven Therapeutics",
+        "country": "미확인",
+        "stage": "ELVN-001 1b상 진행, 3상 ENABLE-2 등록(시작 예정 2026-12-31)",
+        "funding": {
+          "text": "자금 조달 내역은 이번에 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S57"
+          ]
+        },
+        "source_ids": [
+          "S57",
+          "S41"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Ascentage Pharma",
+        "country": "미확인",
+        "stage": "olverembatinib 중국 승인, 글로벌 3상 POLARIS-2와 POLARIS-1 진행",
+        "funding": {
+          "text": "자금 조달 내역은 이번에 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S58"
+          ]
+        },
+        "source_ids": [
+          "S58",
+          "S42",
+          "S43"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-03-25",
+        "date_precision": "day",
+        "deal_type": "acquisition",
+        "licensor": "Terns Pharmaceuticals 주주",
+        "licensee": "Merck",
+        "asset": "Terns Pharmaceuticals 법인 전체(대표 자산 TERN-701, 경구 알로스테릭 BCR::ABL1 억제제, 1/2상 CARDINAL)",
+        "upfront": "주당 현금 53.00달러(공개매수)",
+        "milestones": "해당 없음(보도자료에 조건부 지급권 언급 없음)",
+        "value_total": "지분가치 약 67억 달러, 인수 현금 차감 약 57억 달러(회사 발표)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S53",
+          "S54"
+        ],
+        "note": "두 금액은 같은 거래의 다른 기준이다. 지분가치 약 67억 달러는 주식 인수 총액이고 인수 현금을 뺀 순액이 약 57억 달러다. 차이 약 10억 달러는 Terns의 보유 현금에 해당한다는 산술 추정이며 보도자료는 현금 액수를 명시하지 않았다. 총액은 Terns 법인 전체에 대한 값이므로 TERN-701 단독 가치가 아니다. Merck는 약 58억 달러를 자산 인수 R&D 비용으로 인식할 것으로 예상했다. 2026-05-04 공개매수가 만료되어 약 86.36퍼센트가 응모했고 종결 보도는 2026-05-05이다. 원문은 Merck 보도자료를 직접 열람했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 초과로 조회하지 못했다(한도 초기화 2027-01-22). Orange Book 등 대체 조회는 이번에 하지 않았다. asciminib, TERN-701 등 특허 만료와 청구항은 미확인이다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "POLARIS-2나 ENABLE-2 등 후발 3상이 기존 TKI 대비 반응 우위를 입증하지 못하면 T315I와 후기 치료 공백이 이미 충족된 것이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S42",
+          "S41"
+        ]
+      },
+      {
+        "text": "TERN-701이 CARDINAL 성숙 자료에서 asciminib 대비 의미 있는 우위를 보이지 못하면 알로스테릭 후발의 가치가 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39",
+          "S56"
+        ]
+      },
+      {
+        "text": "TFR이 널리 달성되어 장기 투약 환자 수가 줄면 상업 규모가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S24"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "ENABLE-2(ELVN-001 3상) 시작",
+        "expected_date": "2026-12-31",
+        "source_ids": [
+          "S41"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "POLARIS-2 1차 평가 완료",
+        "expected_date": "2027-06-30",
+        "source_ids": [
+          "S42"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "V1(변이 없음), V2(T315I), V3(복합변이, 알로스테릭 내성)를 나누어 어느 범위를 투자 논거로 삼는가, 범위별 환자 수와 근거 수준은 무엇인가.",
+      "TERN-701과 ELVN-001의 asciminib 이후 환자 반응을 기존 약물과 비교하려면 어떤 무작위 설계가 필요한가, 현재 단일군 수치는 직접 비교가 아님을 어떻게 반영했는가.",
+      "ponatinib과 nilotinib의 boxed warning이 T315I 대응 약물의 선택 기준에 어떤 영향을 주는가.",
+      "asciminib 내성 변이의 빈도와 ATP 경쟁 약물과의 교차 저항 패턴은 확인되었는가.",
+      "TFR 추세가 장기 투약 수요에 미치는 영향은 얼마로 추정되는가(역학 자료 필요).",
+      "Merck/Terns 인수의 지분가치 약 67억 달러와 순액 약 57억 달러 차이를 가치 평가에 어떻게 쓰는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "ABL1은 타깃으로서 입증되었는가.",
+        "answer_logic": {
+          "text": "BCR::ABL1은 무작위 3상(IRIS)과 승인 약물 6종으로 입증된 가장 완성된 키나아제 표적이다. 다만 T315I와 복합변이 범위는 단일군 근거여서 범위별로 나누어 답해야 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S10",
+            "S16",
+            "S15",
+            "S47"
+          ]
+        }
+      },
+      {
+        "question": "신규 약물의 차별화 여지는 무엇인가.",
+        "answer_logic": {
+          "text": "1차 만성기는 승인 약물과 제네릭이 많아 작고, T315I, 복합변이, 알로스테릭 내성과 장기 내약성이 남은 공백이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S24",
+            "S23",
+            "S10"
+          ]
+        }
+      },
+      {
+        "question": "Merck/Terns 거래 금액을 어떻게 읽어야 하는가.",
+        "answer_logic": {
+          "text": "지분가치 약 67억 달러는 인수 총액, 순액 약 57억 달러는 인수 현금을 뺀 값이며 Terns 법인 전체의 값이다. TERN-701 단독 가치가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53",
+            "S54"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "BCR::ABL1 IS 정량 PCR",
+        "type": "반응 모니터링 검사",
+        "vendor_or_source": "임상시험 표준(ASC4FIRST 정의)",
+        "note": "MMR은 IS 0.1퍼센트 이하.",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "name": "asciminib(ABL001)과 myristoyl 포켓 구조 연구",
+        "type": "도구 화합물과 구조",
+        "vendor_or_source": "Novartis, 논문",
+        "note": "알로스테릭 결합 모드와 저항 변이 분석에 쓰인다.",
+        "source_ids": [
+          "S20",
+          "S21"
+        ]
+      },
+      {
+        "name": "BCR::ABL1 복합변이 저항 프로파일",
+        "type": "시험관 저항 프로파일",
+        "vendor_or_source": "논문",
+        "note": "복합변이별 TKI 저항 수준을 시험관에서 평가한 자료.",
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "12637609",
+        "title": "Imatinib compared with interferon and low-dose cytarabine for newly diagnosed chronic-phase chronic myeloid leukemia.",
+        "why": "imatinib이 interferon 병용을 이긴 첫 무작위 3상이다.",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "28273028",
+        "title": "Long-Term Outcomes of Imatinib Treatment for Chronic Myeloid Leukemia.",
+        "why": "10년 이상 추적에서 전체생존율 83.3퍼센트와 허용 가능한 누적 독성을 보였다.",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "38820078",
+        "title": "Asciminib in Newly Diagnosed Chronic Myeloid Leukemia.",
+        "why": "알로스테릭 억제제가 1차에서 무작위 3상 우위를 보인 근거다.",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "31826340",
+        "title": "Asciminib in Chronic Myeloid Leukemia after ABL Kinase Inhibitor Failure.",
+        "why": "asciminib 1상과 T315I 하위군 첫 근거다.",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "24180494",
+        "title": "A phase 2 trial of ponatinib in Philadelphia chromosome-positive leukemias.",
+        "why": "T315I 대응 ATP 경쟁 TKI의 승인 근거와 동맥 혈전 위험.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "28329763",
+        "title": "The allosteric inhibitor ABL001 enables dual targeting of BCR-ABL1.",
+        "why": "myristoyl 포켓 알로스테릭 억제의 전임상 근거.",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "25132497",
+        "title": "BCR-ABL1 compound mutations combining key kinase domain positions confer clinical resistance to ponatinib in Ph chromosome-positive leukemia.",
+        "why": "복합변이 저항의 구조와 TKI별 저항 수준.",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "38722621",
+        "title": "Ponatinib vs Imatinib in Frontline Philadelphia Chromosome-Positive Acute Lymphoblastic Leukemia: A Randomized Clinical Trial.",
+        "why": "Ph+ ALL 1차에서 ponatinib의 MRD 음성 관해 우위.",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "42463944",
+        "title": "Asciminib monotherapy in patients with BCR::ABL1 T315I-mutated chronic-phase chronic myeloid leukemia: phase 1 trial final results.",
+        "why": "T315I 범위의 장기 단일군 자료.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "33223528",
+        "title": "Pathogenic variants causing ABL1 malformation syndrome cluster in a myristoyl-binding pocket and increase tyrosine kinase activity.",
+        "why": "생식세포 기능 획득 변이가 같은 myristoyl 포켓에 모인다는 인간 유전학 근거.",
+        "source_ids": [
+          "S25"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "BCR::ABL1 융합, 키나아제 도메인 변이 없음(p210와 p190 포함)",
+      "category": "융합",
+      "description": {
+        "text": "t(9;22) 전좌로 BCR와 ABL1이 융합한 BCR::ABL1이 만성골수성백혈병(CML)과 Ph+ 급성림프모구백혈병(ALL)의 드라이버다. 키나아제 도메인 변이가 없는 상태가 신규 진단 환자의 일반적 출발점이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S19",
+          "S1"
+        ],
+        "note": "UniProt 질환 항목이 t(9;22) BCR 융합을 CML 원인으로 기재한다. 신규 진단 시점의 변이 보유 비율은 이번에 확인하지 못했다."
+      },
+      "biomarker": "BCR::ABL1 전사체의 국제 표준(IS) 정량 PCR로 진단과 반응(MMR은 IS 0.1퍼센트 이하)을 평가한다(ASC4FIRST 정의).",
+      "modalities": [
+        "ATP 경쟁 TKI(imatinib, dasatinib, nilotinib, bosutinib, ponatinib, olverembatinib, ELVN-001)",
+        "STAMP 알로스테릭 억제제(asciminib, TERN-701)"
+      ],
+      "source_ids": [
+        "S2",
+        "S10",
+        "S19",
+        "S20"
+      ],
+      "note": "1차 치료의 무작위 3상 근거가 모여 있는 범위다."
+    },
+    {
+      "id": "V2",
+      "name": "BCR::ABL1 T315I 게이트키퍼 변이",
+      "category": "변이",
+      "description": {
+        "text": "T315I는 imatinib과 2세대 TKI 모두에 저항을 만드는 게이트키퍼 변이이며, ponatinib과 asciminib은 T315I에서 활성을 보인 약물로 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S16",
+          "S14"
+        ],
+        "note": "olverembatinib과 ELVN-001도 T315I 대응으로 개발 중이나 T315I 단독 성적은 이번에 확인하지 못했다."
+      },
+      "biomarker": "키나아제 도메인 변이 검사로 T315I를 확인한다. 검사법의 세부와 승인된 동반진단 여부는 이번 조회에서 확인하지 못했다.",
+      "modalities": [
+        "ATP 경쟁 TKI(ponatinib, olverembatinib, ELVN-001)",
+        "STAMP 알로스테릭 억제제(asciminib 200 mg 하루 2회 근거)"
+      ],
+      "source_ids": [
+        "S24",
+        "S16",
+        "S14",
+        "S15",
+        "S47"
+      ],
+      "note": "asciminib 라벨에 T315I 적응증이 포함되어 있다(2024-10-29 보충 승인). T315I 단독 무작위 대조 자료는 없다."
+    },
+    {
+      "id": "V3",
+      "name": "BCR::ABL1 그 외 키나아제 도메인 변이와 복합변이(asciminib 내성 변이 포함)",
+      "category": "변이",
+      "description": {
+        "text": "키나아제 도메인 점돌연변이가 imatinib 임상 저항의 원인으로 보고되었고, 같은 대립유전자에 여러 변이가 겹치는 복합변이는 ponatinib 저항을 만든다. 알로스테릭 억제제는 촉매 부위 억제제와 다른 저항 변이 양상을 보인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S22",
+          "S20",
+          "S23"
+        ]
+      },
+      "biomarker": "키나아제 도메인 시퀀싱. 복합변이는 같은 대립유전자(phased) 확인이 필요하다는 사례가 보고되었으나 표준 검사 지침은 이번에 확인하지 못했다.",
+      "modalities": [
+        "ATP 경쟁 TKI와 알로스테릭 억제제의 순차 또는 병용(문헌 논의)",
+        "차세대 ATP 경쟁 TKI(ELVN-001), 차세대 알로스테릭(TERN-701, TGRX-678)"
+      ],
+      "source_ids": [
+        "S18",
+        "S22",
+        "S20",
+        "S23"
+      ],
+      "note": "asciminib 내성 변이의 구체 목록(A337V, P465S 등)은 이번에 원문으로 확인하지 못해 적지 않았다."
+    }
+  ]
+}

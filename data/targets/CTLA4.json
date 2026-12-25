@@ -1,0 +1,3345 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "CTLA4",
+    "hgnc_id": "HGNC:2505",
+    "approved_name": "cytotoxic T-lymphocyte associated protein 4",
+    "aliases": [
+      "CD152",
+      "CTLA-4",
+      "CD",
+      "CELIAC3",
+      "GSE",
+      "IDDM12",
+      "ALPS5",
+      "GRD4"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증이 아형이 아니라 작용 방향(차단 대 CTLA-4 Ig 융합단백질)과 모달리티로 갈리므로 variants[]로 나누었다. 이 파일의 작용 범위는 CTLA-4 단백질 자체를 차단하는 약물(항체, 이중특이, 다중특이)이며, CTLA-4 Ig 융합단백질(abatacept, belatacept)은 리간드 CD80과 CD86에 결합하므로 V3로 분리해 참고로만 적는다. PD-1 쪽 약물은 PDCD1 파일, VEGF-A 쪽은 VEGFA 파일을 본다.",
+    "isoforms": [
+      {
+        "name": "CTLA-4 표준 아형(UniProt P16410)",
+        "transcript": "P16410",
+        "expression": "활성화 T세포와 조절 T세포, 림프 조직에 높음",
+        "basis": {
+          "text": "UniProt는 CTLA4가 림프 조직에서 가장 높게 발현되고 활성화 T세포에서 CD28보다 30배에서 50배 낮은 수준으로 검출된다고 기재한다. 가용형 등 다른 스플라이스 아형은 이 조사에서 구분하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000163599",
+    "uniprot": [
+      "P16410"
+    ],
+    "locus": "2번 염색체 203,853,888-203,873,965 (GRCh38, 양성 가닥, Open Targets 26.12)",
+    "protein_family": "면역글로불린 슈퍼패밀리 제1형 막단백질. CD28 계열 억제성 공동수용체, CD80과 CD86 결합"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. HGNC ID는 Ensembl 교차참조로 확인했다. 작용 범위(CTLA-4 차단 대 CTLA-4 Ig)와 PDCD1 파일과의 거래 교차 참조를 파일 첫머리에 명시했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "YERVOY": "2026-08-20",
+      "IMJUDO": "2026-08-31",
+      "ORENCIA": "2025-11-13",
+      "NULOJIX": "2021-07-28"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-25",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "summary": {
+    "one_line_judgment": {
+      "text": "CTLA-4 차단은 ipilimumab과 tremelimumab의 무작위 3상과 FDA 승인으로 항암 병용요법의 한 축으로 검증되었으나 단독 효능과 독성 한계가 뚜렷하고, 차세대 Fc 강화 단독 항체와 PD-1 x CTLA-4 이중특이 중 volrustomig 3상 프로그램이 2026-12-22 중단되고 botensilimab 3상 BATTMAN이 종료되어 차세대 가설은 아직 입증되지 않았다. 제안, 사용자 확정 필요",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S5",
+        "S55",
+        "S57",
+        "S14"
+      ],
+      "note": "에이전트 제안이며 사용자 확정 전이다."
+    },
+    "key_risks": [
+      {
+        "text": "ipilimumab 병용에서 중대 면역 관련 이상반응이 빈번하다. CheckMate 067에서 3등급 이상 치료 관련 이상반응은 nivolumab + ipilimumab 55.0퍼센트, ipilimumab 27.3퍼센트, nivolumab 16.3퍼센트였다. 현재 YERVOY 라벨의 경고 및 주의사항 1순위는 중증 및 치명적 면역 매개 이상반응이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S5"
+        ]
+      },
+      {
+        "text": "차세대 CTLA-4 계열 3상이 연이어 중단되었다. volrustomig(PD-1 x CTLA-4) 프로그램은 2026-12-22 전체 중단(eVOLVE-Lung02는 2026-08-17 독립 데이터 모니터링 위원회 권고로 중단)되었고, botensilimab + balstilimab 3상 BATTMAN은 2026-07 종료되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S55",
+          "S56",
+          "S57",
+          "S50"
+        ]
+      },
+      {
+        "text": "전립선암에서 ipilimumab은 무작위 3상 2건 모두 전체생존 1차 평가변수를 충족하지 못했다(CA184-043 위험비 0.85, CA184-095 위험비 1.11). tremelimumab도 흑색종 3상과 중피종 2b상에서 실패했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24",
+          "S25",
+          "S26",
+          "S27"
+        ]
+      },
+      {
+        "text": "CTLA4 기능 저하는 사람에서 면역조절 이상 증후군을 일으킨다. 이형접합 결핍은 조절 T세포 기능 이상, 효과 T세포 과활성, 장기 림프구 침윤으로 나타났고 이는 치료적 차단에서 예상되는 계열 독성의 유전학적 대응이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28",
+          "S29"
+        ]
+      },
+      {
+        "text": "차세대 모달리티(Fc 강화 항체, 이중특이, 삼중특이)의 효능 입증은 무작위 3상 1차 평가변수 충족 사례가 없고(cadonilimab의 중국 3상은 회사 보도자료 수준), 독성이 줄었는지도 대조 자료로 확인되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59",
+          "S58"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "PRESERVE-003(gotistobart 대 docetaxel, 항PD-(L)1 후 진행 NSCLC) 3상 1차 평가 완료",
+        "expected_date": "2027-08",
+        "basis": "ClinicalTrials.gov NCT05671510 등록 정보. 1차 평가 완료 예정일 2027-08-31, 상태 ACTIVE_NOT_RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "event": "porustobart + pembrolizumab 수술 전 2상(NCT07808151) 자료",
+        "expected_date": "2027 하반기",
+        "basis": "Solstice Oncology 보도자료(2026-12-22) 자료 예상 시기",
+        "certainty": "estimate",
+        "source_ids": [
+          "S62",
+          "S53"
+        ]
+      },
+      {
+        "event": "ROBBIN(botensilimab + balstilimab 수술 전 3상) 시작",
+        "expected_date": "2027-01",
+        "basis": "ClinicalTrials.gov NCT07958080 시작 예정일(추정). 상태 NOT_YET_RECRUITING",
+        "certainty": "estimate",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "event": "cadonilimab 1차 치료 3상(NCT07700979) 1차 평가 완료",
+        "expected_date": "2029-08",
+        "basis": "ClinicalTrials.gov 등록 정보. 1차 평가 완료 예정일 2029-08-18",
+        "certainty": "estimate",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "event": "volrustomig 프로그램 중단 후 AstraZeneca의 자료 공개",
+        "expected_date": "미확인",
+        "basis": "AstraZeneca 보도자료는 자료를 추후 공유하겠다고만 기재",
+        "certainty": "unverified",
+        "source_ids": [
+          "S55"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "ipilimumab은 무작위 3상 1차 평가변수를 충족했다. MDX010-20은 전체생존 중앙값 10.0개월 대 6.4개월(gp100 단독, 위험비 0.68), CA184-024는 11.2개월 대 9.1개월(dacarbazine 병용, 위험비 0.72), EORTC 18071은 보조요법으로 무재발생존 26.1개월 대 17.1개월(위험비 0.75)이었고 FDA 승인(2011-03-25)이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S12",
+              "S13",
+              "S6"
+            ]
+          },
+          {
+            "text": "독립된 3상이 병용 설정에서 재현했다. CheckMate 067 10년 추적에서 nivolumab + ipilimumab의 전체생존 중앙값은 71.9개월, ipilimumab 단독 19.9개월(위험비 0.53), CheckMate 214 신세포암 전체생존 위험비 0.63, CheckMate 743 중피종 18.1개월 대 14.1개월(위험비 0.74), CheckMate 9DW 간세포암 23.7개월 대 20.6개월(위험비 0.79)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S16",
+              "S19",
+              "S21"
+            ]
+          },
+          {
+            "text": "tremelimumab은 durvalumab 병용 HIMALAYA에서 sorafenib 대비 5년 전체생존 19.6퍼센트 대 9.4퍼센트(위험비 0.76)를 보였고 FDA 승인(2022-10-21)이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S8"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "단독요법은 제한적이다. 전립선암 3상 2건(CA184-043, CA184-095)은 전체생존 1차 평가변수 미충족, tremelimumab 단독은 흑색종 3상(위험비 0.88, P=.127)과 중피종 2b상에서 실패했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S25",
+              "S26",
+              "S27"
+            ]
+          },
+          {
+            "text": "차세대 CTLA-4 계열에서는 volrustomig 3상 eVOLVE-Lung02가 독립 데이터 모니터링 위원회 권고로 중단되고(2026-08-17) 프로그램 전체가 중단(2026-12-22)되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S56",
+              "S55"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "ipilimumab과 tremelimumab 병용 범위에서 상이며 가장 앞선 범위를 노드에 두었다(8항). 단독요법 실패와 차세대 모달리티 미입증은 by_scope의 하위 범위로 분리했다. 인간 유전학 기둥의 인과 등급이 상이므로 보정 1단계 상향은 이미 상인 등급에 적용 대상이 아니다. 승인은 FDA만 확인했으며 EMA와 다른 지역은 조회하지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "CTLA-4 차단 항체 또는 PD-1 병용(항암, 승인 범위)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "ipilimumab 단독 3상 3건 충족과 PD-1 병용 3상 다수 충족, FDA 승인 2종.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S11",
+                  "S14",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PD-1 x CTLA-4 이중특이(cadonilimab, 중국 승인)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "Akeso는 cadonilimab이 NMPA에서 3개 적응증으로 승인되었고 자궁경부암 1차 3상이 두 평가변수를 충족했다고 발표했다. 수치와 독립 검증은 열람하지 못했다.",
+                "kind": "company",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S59"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "승인은 중국 한정. 서구 대조 자료 없음."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Fc 강화 단독 항체, 삼중특이(botensilimab, porustobart, gotistobart, HH160)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 3상 1차 평가변수 충족 사례가 없다. BATTMAN 종료, PRESERVE-003 1단계는 편평 NSCLC 87명 명목 P값이며 2단계 진행 중이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S57",
+                  "S58",
+                  "S39"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "CTLA-4 차단 항체 또는 PD-1 병용(항암, 승인 범위)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "Fc 강화 단독 항체, 삼중특이(botensilimab, porustobart, gotistobart, HH160)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 2종이다. ipilimumab(BLA125377, 2011-03-25)과 tremelimumab(BLA761289, 2022-10-21)이 FDA 라벨에 CTLA-4 차단 항체로 기재되며 PD-1 병용 적응증이 흑색종, 신세포암, MSI-H 대장암, 간세포암, 폐암, 중피종, 식도암에 걸쳐 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S7",
+              "S8"
+            ]
+          },
+          {
+            "text": "3상 경쟁 프로그램이 2개 이상이다. gotistobart(PRESERVE-003, NCT05671510), cadonilimab(NCT07700979, NCT07023315, 중국 승인), quavonlimab 병용군(LITESPARK-012, NCT04736706), KN046(등록 상태 UNKNOWN 2건), botensilimab + balstilimab 수술 전 3상 ROBBIN(2027-01 시작 예정)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S39",
+              "S41",
+              "S42",
+              "S49",
+              "S47",
+              "S48",
+              "S51"
+            ]
+          },
+          {
+            "text": "대형 제약사 보유: Bristol Myers Squibb(ipilimumab), AstraZeneca(tremelimumab, volrustomig 중단), Merck(quavonlimab), BioNTech(gotistobart 협력). 승인 병용 요법이 1차 치료 차수를 선점했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S7",
+              "S55",
+              "S58",
+              "S49"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "3상 일부는 종료되었다. volrustomig 3상 4건(NCT05984277, NCT06129864, NCT06079671, NCT06097728)은 프로그램 중단 대상이고, BATTMAN(NCT07152821)은 종료 상태이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S55",
+              "S50",
+              "S43"
+            ]
+          },
+          {
+            "text": "KN046 3상 2건은 ClinicalTrials.gov 등록 상태가 UNKNOWN(갱신 중단)이어서 실제 진행 여부를 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S47",
+              "S48"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "승인 약물 2종과 3상 경쟁 프로그램 다수로 상 기준을 충족한다. 집계 기준일 2026-12-25, 검색: ClinicalTrials.gov(gotistobart, porustobart, botensilimab, volrustomig, cadonilimab, quavonlimab, KN046)와 openFDA 라벨, 약물 단위로 집계했다. 연구자 주도 임상(중국 병원 주도 cadonilimab 2상 다수)은 집계에서 제외했다. 중국 개발 약물의 승인 또는 3상 상태는 NMPA 원문을 열람하지 못했다. 같은 약물을 두 파일에서 세지 않도록 PD-1 쪽 경쟁은 PDCD1 파일을 본다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "CTLA-4 차단 항체 또는 PD-1 병용(항암, 승인 범위)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2종과 3상 다수.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S7",
+                  "S39"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "차세대 CTLA-4 모달리티(승인은 중국 cadonilimab 1종)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미국 승인 없음, 3상은 gotistobart 1건이 최전선이고 volrustomig와 BATTMAN은 중단되었다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S39",
+                  "S55",
+                  "S57"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "낮은 쪽을 택해 중으로 적었다. 승인 약물(중국)과 3상 2건 이상이므로 기준상 상일 수 있다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "CTLA-4 차단 항체 또는 PD-1 병용(항암, 승인 범위)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "차세대 CTLA-4 모달리티(승인은 중국 cadonilimab 1종)"
+          }
+        }
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "ipilimumab은 전립선암 3상에서 3등급 이상 면역 관련 이상반응이 26퍼센트(CA184-043) 및 31퍼센트(CA184-095)였고 치료 관련 사망이 각각 4명(1퍼센트)과 9명(2퍼센트)이었다. 보조요법 EORTC 18071은 약물 관련 사망 5명(1퍼센트), 이상반응으로 인한 치료 중단 52퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S25",
+              "S13"
+            ]
+          },
+          {
+            "text": "PD-1 병용에서 독성이 더 커진다. CheckMate 067의 3등급 이상 치료 관련 이상반응은 nivolumab + ipilimumab 55.0퍼센트 대 ipilimumab 27.3퍼센트 대 nivolumab 16.3퍼센트이고, CheckMate 214에서 치료 관련 이상반응에 의한 중단은 22퍼센트였다(sunitinib 12퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S16"
+            ]
+          },
+          {
+            "text": "Ctla4 결손 마우스는 대량 림프구 증식과 다장기 조직 파괴로 조기 사망하고, 사람 CTLA4 이형접합 결핍도 면역조절 이상 증후군을 일으켜 계열 on-target 독성의 존재를 지지한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S31",
+              "S28"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "tremelimumab 1회 + durvalumab(STRIDE) 5년 추적에서 만기 치료 관련 중대 이상반응이 보고되지 않았고 안전성은 관리 가능했다고 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "text": "YERVOY 현재 라벨에는 박스 경고가 없다(openFDA 라벨 유효 2026-08-20).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "기준 4항에 따라 중은 독성 중단율 10퍼센트 미만이어야 하는데 병용에서 중단율이 이를 넘고 계열 전반 중대 면역 독성과 치료 관련 사망이 보고되어 낮은 쪽인 하로 제안한다. 라벨에 박스 경고가 없다는 점과 STRIDE의 낮은 용량 설계는 중 후보 근거이나 STRIDE의 중단율은 확인하지 못했다. 차세대 Fc 강화 항체의 독성은 대조 자료가 없어 평가하지 않았다. 정상조직 발현은 림프 조직과 활성화 T세포에 국한된다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "ipilimumab 또는 tremelimumab 고용량 단독, PD-1 병용(nivolumab + ipilimumab)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "3등급 이상 치료 관련 이상반응 55.0퍼센트(CheckMate 067), 보조요법 중단 52퍼센트.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "tremelimumab 1회 투여 + durvalumab(STRIDE)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "5년 추적에서 만기 치료 관련 중대 이상반응 없음. 중단율은 미확인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "중단율을 확인하지 못해 중 후보로만 적었다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "tremelimumab 1회 투여 + durvalumab(STRIDE)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ipilimumab 또는 tremelimumab 고용량 단독, PD-1 병용(nivolumab + ipilimumab)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "승인 병용요법이 흑색종(CheckMate 067 10년 전체생존 중앙값 71.9개월), 신세포암, MSI-H 대장암, 간세포암, 폐암, 중피종의 1차 치료를 이미 채웠다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S14",
+              "S20"
+            ]
+          },
+          {
+            "text": "tremelimumab + durvalumab도 간세포암과 폐암에 승인되었고 PD-1 계열과 병용이 표준이 되어 단독 CTLA-4 약물이 들어갈 자리가 좁다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S22",
+              "S23"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "미충족은 남아 있다. MSS 대장암(BATTMAN 종료, ROBBIN 시작 예정, porustobart 2상), PD-1 불응 폐암(PRESERVE-003), 독성이 낮은 CTLA-4 계열이 그것이나 모두 대조 3상 입증 전이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S57",
+              "S51",
+              "S39",
+              "S53"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "승인 적응증에서는 선도 병용요법이 효능과 투여 편의를 대체로 충족하나 독성 공백이 남는다. 낮은 쪽인 하를 대표로 제안한다. MSS 대장암, PD-1 불응 환자, 독성 감소 모달리티 범위는 선도 후보가 이미 2상 이상에 진입했고 BATTMAN과 volrustomig 중단이 가설 위험을 보여 중으로 적었다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "승인 적응증(흑색종, 신세포암, 간세포암, 폐암, 중피종, MSI-H 대장암)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "PD-1 병용이 1차 치료 차수를 선점하고 10년 추적 자료까지 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S14",
+                  "S16",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "MSS 대장암, PD-1 불응 폐암, 수술 전 투여",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 botensilimab과 gotistobart, porustobart가 이미 임상에 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S51",
+                  "S39",
+                  "S53"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "미진입 영역이나 선도 후보 임상 존재로 중."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "MSS 대장암, PD-1 불응 폐암, 수술 전 투여"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "승인 적응증(흑색종, 신세포암, 간세포암, 폐암, 중피종, MSI-H 대장암)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "CTLA-4(CD152)는 면역글로불린 슈퍼패밀리 제1형 막단백질이며 이황화 결합 동종이량체로 존재한다. CD80과 CD86에 대한 친화도가 공동자극 수용체 CD28보다 훨씬 강해 유인 수용체처럼 작용한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "UniProt는 CTLA4가 림프 조직에 가장 높게 발현되고 활성화 T세포에서 CD28보다 30배에서 50배 낮은 수준으로 발현된다고 기재한다. 같은 CD28 계열 억제 수용체인 PD-1(PDCD1 파일)과 다른 신호 지점에서 작용한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "CTLA-4는 T세포 반응의 주요 음성 조절자이다. CD80과 CD86을 세포 밖에서 포획해 내재화(trans-endocytosis)하여 공동자극 리간드를 제거하는 세포 외 기능이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S34"
+        ]
+      },
+      {
+        "text": "Ctla4 결손 마우스는 대량 림프구 증식과 다장기 조직 파괴로 조기 사망한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S31"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "종양에서 CTLA-4는 T세포 초기 활성화(priming) 단계의 억제 신호로 작용하며, 차단은 항종양 면역을 높인다는 것이 마우스에서 먼저 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "text": "항CTLA-4 항체의 효능에는 CTLA-4 차단뿐 아니라 Fc 의존적 종양 내 조절 T세포 감소가 기여하는 것으로 마우스에서 보고되었으며, 사람에서의 기여도는 계속 논쟁 중이다. 이 해석은 차세대 Fc 강화 항체(botensilimab, porustobart, gotistobart)의 설계 근거이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S33",
+          "S35"
+        ],
+        "note": "사람 종양에서 Fc 의존 Treg 고갈의 기여도는 이 조사에서 직접 확인하지 못했다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "CTLA4 이형접합 기능 저하 면역조절 이상 증후군(CTLA-4 haploinsufficiency, 자가면역 림프증식 증후군 5형)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "이형접합 CTLA4 변이가 4개 가계(Science)와 6개 가계(Nat Med)에서 조절 T세포 기능 이상, 효과 T세포 과활성, 장기 림프구 침윤, 저감마글로불린혈증, 자가면역을 일으켰다. 불완전 침투도가 있다. Open Targets 연관 점수 0.80.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S29",
+            "S2"
+          ],
+          "note": "두 연구는 독립 코호트이다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "자가면역 갑상선 질환과 제1형 당뇨 감수성(CTLA4 다형성)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "CTLA4 유전자 변이가 Graves병, 자가면역 갑상선염, 제1형 당뇨 감수성과 연관되었다(Nature 2003). Open Targets 유전 연관 점수는 Hashimoto 갑상선염 0.89, 전신 홍반 루푸스 0.75이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S2"
+          ],
+          "note": "방향성과 공동국재화는 이 조사에서 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "절제 불가 또는 전이성 흑색종(단독, nivolumab 병용), 보조요법",
+        "stage": "승인",
+        "basis": {
+          "text": "YERVOY 라벨은 12세 이상 성인과 소아의 절제 불가 또는 전이성 흑색종(단독 또는 nivolumab 병용)과 림프절 침범 흑색종 완전 절제 후 보조요법을 적응증으로 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S11",
+            "S13",
+            "S14"
+          ],
+          "note": "CheckMate 067 10년 추적은 nivolumab + ipilimumab 71.9개월, ipilimumab 19.9개월."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "중등도 및 불량 위험 진행성 신세포암(1차, nivolumab 병용)",
+        "stage": "승인",
+        "basis": {
+          "text": "YERVOY 라벨은 nivolumab 병용 1차 치료를 기재한다. CheckMate 214는 sunitinib 대비 전체생존 위험비 0.63, 객관 반응률 42퍼센트 대 27퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "MSI-H 또는 dMMR 전이성 대장암(nivolumab 병용)",
+        "stage": "승인",
+        "basis": {
+          "text": "YERVOY 라벨은 FDA 승인 검사로 확인된 MSI-H 또는 dMMR 절제 불가 또는 전이성 대장암의 nivolumab 병용을 기재한다. CheckMate 8HW는 24개월 무진행생존 72퍼센트 대 14퍼센트(화학요법)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S20"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "절제 불가 간세포암(nivolumab + ipilimumab, tremelimumab + durvalumab)",
+        "stage": "승인",
+        "basis": {
+          "text": "YERVOY 라벨은 1차와 sorafenib 치료 후 nivolumab 병용을, IMJUDO 라벨은 durvalumab 병용을 기재한다. CheckMate 9DW 전체생존 위험비 0.79, HIMALAYA 5년 전체생존 19.6퍼센트 대 9.4퍼센트.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S21",
+            "S22"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "전이성 비소세포폐암(1차, nivolumab 병용 또는 화학요법 병용, tremelimumab + durvalumab + 화학요법)",
+        "stage": "승인",
+        "basis": {
+          "text": "YERVOY 라벨은 EGFR와 ALK 변이가 없는 전이성 NSCLC의 nivolumab 병용(PD-L1 1퍼센트 이상) 및 화학요법 병용을, IMJUDO 라벨은 durvalumab과 백금 화학요법 병용을 기재한다. CheckMate 9LA 6년 위험비 0.74, POSEIDON 5년 위험비 0.76.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S18",
+            "S23",
+            "S17"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "절제 불가 악성 흉막 중피종(1차, nivolumab 병용), 식도 편평세포암(1차, PD-L1 1 이상)",
+        "stage": "승인",
+        "basis": {
+          "text": "YERVOY 라벨은 두 적응증을 기재한다. CheckMate 743은 전체생존 18.1개월 대 14.1개월(화학요법, 위험비 0.74).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "MSS 또는 pMMR 대장암(불응성, 수술 전)",
+        "stage": "임상",
+        "basis": {
+          "text": "botensilimab + balstilimab은 불응성 MSS 대장암에서 3상 BATTMAN이 종료되었고, 수술 전 3상 ROBBIN(NCT07958080)이 2027-01 시작 예정이다. porustobart는 수술 전 2상(NCT07808151)을 시작했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57",
+            "S50",
+            "S51",
+            "S53"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "류마티스 관절염, 소아 특발성 관절염, 건선성 관절염, 급성 이식편대숙주병 예방(abatacept)과 신장 이식 거부 예방(belatacept)",
+        "stage": "승인",
+        "basis": {
+          "text": "ORENCIA와 NULOJIX는 CTLA-4 세포외 도메인과 IgG Fc의 융합단백질로 CD80과 CD86에 결합해 CD28 공동자극을 차단한다. CTLA-4 단백질을 차단하는 약물이 아니라 리간드 쪽 약물이며 이 파일의 4개 축 등급 대상에서 제외했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ],
+          "note": "V3는 참고용이다."
+        },
+        "variant_ids": [
+          "V3"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "ipilimumab과 tremelimumab은 CTLA-4를 차단하는 단일클론항체이다(YERVOY는 'CTLA-4-blocking antibody', IMJUDO는 'CTLA-4 blocking antibody'로 라벨에 기재). 차세대는 (1) Fc 효과 기능을 높여 종양 내 조절 T세포를 줄이는 항체(botensilimab, porustobart, gotistobart), (2) PD-1 x CTLA-4 이중특이(cadonilimab), (3) PD-1, CTLA-4, VEGF-A 삼중특이(HH160)이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S61",
+          "S59",
+          "S63"
+        ]
+      },
+      {
+        "text": "CTLA-4를 활성화하는 접근(자가면역)은 CTLA-4 Ig 융합단백질(abatacept, belatacept)이 리간드 쪽에서 구현한다. 이는 CTLA-4 차단과 반대 방향의 같은 경로 조절이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "UniProt는 CTLA-4가 CD80과 CD86(B7 계열)에 결합하고 ICOSLG와 상호작용하며 동종이량체를 이룬다고 기재한다. CD80과 CD86에 대한 친화도는 CD28보다 크다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 경로 3개에 속한다: CTLA4에 의한 공동억제(R-HSA-389513), CD28에 의한 공동자극(R-HSA-389356), RUNX1과 FOXP3의 조절 T세포 발생 조절(R-HSA-8877330).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Ctla4 결손 마우스는 대량 림프구 증식과 다장기 조직 파괴로 조기 사망한다. Open Targets 마우스 표현형 질의는 이 조사에서 오류로 조회하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31"
+          ],
+          "note": "Open Targets mousePhenotypes 질의 오류."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "종양 세포주 의존성은 조회하지 않았다. 표적이 T세포에 있어 해당 없음에 가깝다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "DepMap 조회 미실시."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "Fc 효과 기능이 있는 항체는 CTLA-4 차단과 함께 종양 내 조절 T세포를 줄일 수 있고, Fc가 약한 항체는 차단 효과가 주된 것으로 알려져 있다. 사람에서 어느 쪽이 효능을 결정하는지는 입증되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S33",
+            "S35",
+            "S61"
+          ]
+        },
+        {
+          "text": "PD-1 병용은 두 억제 경로를 함께 풀어 효능이 커지나 독성도 커진다(CheckMate 067의 3등급 이상 이상반응 55퍼센트).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S14"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "CD28 공동자극 신호 감소로 T세포 활성화와 증식 신호(PI3K와 AKT 계열)가 줄고, 조절 T세포의 FOXP3 프로그램이 유지된다. 조절 T세포에서 CTLA-4는 CD80과 CD86 포획으로 항원제시세포의 공동자극을 낮춘다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S34"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "말초혈 T세포 활성화 표지(ICOS, Ki-67)와 면역 관련 이상반응(대장염, 갑상선염, 하수체염)이 약력학적 정보로 쓰였으나 이 조사에서 개별 출처를 확인하지 못했다. 임상적으로는 irAE 발생이 작용 지표로 논의된다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "PD-1 경로와 다른 억제 수용체(LAG-3, TIGIT)로의 우회, 차단 후 조절 T세포 보상은 일반 개념으로 알려져 있으나 이 조사에서 출처를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후속 조사 필요."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "항원제시세포의 CD80과 CD86에 T세포 CD28이 결합하면 공동자극이 일어나고, CTLA-4가 더 높은 친화도로 같은 리간드를 차지하거나 제거해 신호를 끈다. 항CTLA-4 항체는 이 억제를 풀어 T세포 priming을 늘린다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S34"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome UniProt 매핑에서 CTLA4가 속한 경로 3개를 확인했다. SIGNOR와 WikiPathways는 조회하지 않았다. 따라서 edge는 경로 소속 수준(멤버십) 3건이며 방향과 효과 점수는 확인하지 못했다.",
+        "edges": [
+          {
+            "source": "CTLA4",
+            "target": "CD28 공동자극(R-HSA-389356)",
+            "effect": "억제",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "CD28 공동자극 경로에 소속. 억제 방향은 UniProt 기능 기술(음성 조절)에서 따왔고 Reactome 반응 수준은 확인하지 않았다",
+            "db_id": "R-HSA-389356"
+          },
+          {
+            "source": "CTLA4",
+            "target": "CTLA4에 의한 공동억제(R-HSA-389513)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "경로 소속 수준",
+            "db_id": "R-HSA-389513"
+          },
+          {
+            "source": "CTLA4",
+            "target": "조절 T세포 발생(R-HSA-8877330)",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "RUNX1과 FOXP3의 조절 T세포 발생 경로 소속. 방향 미확인",
+            "db_id": "R-HSA-8877330"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "T세포 CD28 공동자극과 CTLA-4 억제를 나란히 보이고 항CTLA-4 항체, 이중특이, CTLA-4 Ig 융합단백질의 작용 지점을 구분해 표시하는 그림",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "CTLA4 이형접합 변이가 독립된 두 연구에서 면역조절 이상 증후군을 일으켰다. 4개 가계(Kuehn)와 6개 가계(Schubert)에서 조절 T세포 기능과 CTLA-4 발현 저하, 장기 림프구 침윤이 확인되었고 완전하지 않은 침투도가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S29"
+          ]
+        },
+        {
+          "text": "자가면역 질환 감수성과 연관된 CTLA4 변이가 보고되었다(Nature 2003). Open Targets 유전 연관 점수는 CTLA4 haploinsufficiency 0.87, Hashimoto 갑상선염 0.89.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S2"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "이 기둥의 인과는 기능 저하(자가면역)이다. 항암 차단 치료는 이 방향의 약리적 모사이며 종양 발생과 CTLA4 변이의 유전적 연관은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S2"
+          ],
+          "note": "Open Targets 점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 희귀 이형접합 기능 저하가 독립 가계에서 재현되어 상으로 제안한다. 치료 적응증 지지는 indication_support에 따로 적는다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "기능 저하가 과활성 면역을 일으킨다는 방향은 차단 치료의 기전과 일치하나 항암 적응증을 직접 지지하는 종양 유전 근거는 없다. 자가면역 쪽(V3, CTLA-4 Ig)은 감수성 변이 방향과 일치하나 방향성 확인은 못 했다.",
+        "source_ids": [
+          "S28",
+          "S29",
+          "S36"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "유전적 제거와 약리적 차단이 모두 표현형을 보인다. Ctla4 결손은 치명적 림프구 증식이고(Tivol, Waterhouse), 항CTLA-4 항체는 마우스 종양에서 항종양 면역을 높였다(Leach 1996).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S32"
+          ]
+        },
+        {
+          "text": "IgG2a 이소타입 항체는 종양 내 조절 T세포를 줄여 효능이 커졌고(Selby), 항CTLA-4와 항PD-1은 서로 다른 세포 기전을 보였다(Wei 2017). 독립 모델에서 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S35"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "마우스 Ctla4 이형접합은 뚜렷한 표현형이 없으나 사람 이형접합은 질환을 일으킨다. 종간 차이로 마우스 독성 자료의 사람 외삽에 한계가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 제거와 항체 차단 모두 독립 모델에서 확인되어 상으로 제안한다. 사람 종양에서 Fc 의존 기전의 기여는 확인되지 않았다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "ipilimumab이 무작위 3상 1차 평가변수를 충족하고 FDA 승인(2011-03-25), 독립 3상(CA184-024, EORTC 18071)과 PD-1 병용 3상 다수로 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S12",
+            "S13",
+            "S14",
+            "S6"
+          ]
+        },
+        {
+          "text": "tremelimumab + durvalumab은 HIMALAYA에서 승인(2022-10-21)되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S8"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "전립선암 3상 2건과 tremelimumab 단독 3상과 2b상은 1차 평가변수를 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S26",
+            "S27"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "가장 앞선 범위를 노드에 둔다(8항). 차세대 모달리티 범위는 3상 입증이 없다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "CTLA-4 차단 항체 또는 PD-1 병용(항암, 승인 범위)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "ipilimumab 3상 충족과 승인, PD-1 병용 3상 다수.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S11",
+                "S14"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "PD-1 x CTLA-4 이중특이(cadonilimab, 중국 승인)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "회사 보도자료상 중국 3상 충족과 NMPA 승인. 수치와 독립 검증 미열람.",
+              "kind": "company",
+              "certainty": "unverified",
+              "source_ids": [
+                "S59"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "Fc 강화 단독 항체와 삼중특이",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 3상 충족 사례 없음. PRESERVE-003 1단계 편평 87명 명목 P값, BATTMAN 종료, volrustomig 중단.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S58",
+                "S57",
+                "S55"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "CTLA-4 차단 항체 또는 PD-1 병용(항암, 승인 범위)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "Fc 강화 단독 항체와 삼중특이"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "Ctla4 이형접합 마우스는 뚜렷한 표현형이 없는데 사람 이형접합은 면역조절 이상 증후군을 일으켜 마우스가 사람의 용량 민감도를 과소 예측한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "text": "사람 CTLA-4 항체의 마우스 종양 효능 모델은 인간화 마우스와 Fc 이소타입 차이에 민감하다는 해석이 있으나 이 조사에서 개별 출처를 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "항체의 영장류 교차 반응성과 독성 자료는 이 조사에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "후속 조사 필요."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "면역 관련 이상반응 발생과 말초혈 T세포 활성화 지표. 개별 출처 미확인.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "단독요법 결과가 엇갈린다. ipilimumab은 흑색종에서 전체생존을 개선했으나(위험비 0.68) 전립선암 3상 2건에서는 개선하지 못했다(위험비 0.85, 1.11). 서로 다른 임상이라 직접 비교가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S24",
+          "S25"
+        ],
+        "note": "cross_trial_not_comparable"
+      },
+      {
+        "text": "CheckMate 9DW에서 nivolumab + ipilimumab은 초기 6개월에 사망 위험이 더 높았고(위험비 1.65) 이후 이점이 나타나(0.61) 전체 위험비 0.79로 개선되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "차세대 Fc 강화 CTLA-4 항체가 무작위 3상에서 PD-1 단독 대비 전체생존을 개선하는가. 가장 앞선 시험은 PRESERVE-003(gotistobart)이다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "volrustomig 중단 사유(효능 부족 대 독성 대 설계)가 자료로 공개될 때 이중특이 설계의 한계인지 약물 특이적 문제인지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "text": "botensilimab 계열의 MSS 대장암 효능이 대조군 비교에서 재현되는가. BATTMAN은 종료되었고 ROBBIN이 2027-01 시작 예정이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S57"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "항CTLA-4 단일클론항체(ipilimumab, tremelimumab)",
+        "binding_site": "CTLA-4 세포외 도메인(CD80, CD86 결합 차단)",
+        "resistance": "내성 기전은 이 조사에서 출처 미확인",
+        "assessment": {
+          "text": "무작위 3상과 FDA 승인 2종으로 입증되었다. 단독 효능은 제한적이고 PD-1 병용에서 효능과 독성이 함께 커진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S15"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "PD-1 x CTLA-4 이중특이(cadonilimab, volrustomig)",
+        "binding_site": "PD-1과 CTLA-4 동시 결합",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "cadonilimab은 중국에서 승인되었고 volrustomig은 3상 중단되었다. 이중특이 설계의 서구 대조 입증은 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S59",
+            "S55"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "Fc 강화 항체(botensilimab, porustobart, gotistobart)",
+        "binding_site": "CTLA-4. porustobart는 2세대 Fc 강화, 조절 T세포 고갈 증대와 짧은 반감기를 회사가 주장",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "회사는 Fc 강화로 효능을 높이고 독성을 줄인다고 주장하나 대조 3상 입증은 없다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S62",
+            "S61"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "PD-1, CTLA-4, VEGF-A 삼중특이(HH160)",
+        "binding_site": "3개 표적 동시 결합",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "전임상 단계이며 2025 AACR 발표 수준. 임상 자료 없음.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S63"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "CTLA-4 Ig 융합단백질(abatacept, belatacept)",
+        "binding_site": "CD80과 CD86(리간드 쪽)",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "CTLA-4 단백질이 아니라 리간드에 결합해 CD28 공동자극을 차단한다. 자가면역과 이식에서 승인되었다. 참고 범위.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "소분자",
+        "binding_site": "해당 없음",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "Open Targets 개발 가능성 정보에서 소분자 승인 또는 임상 약물이 없고 항체 승인 약물만 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt 기준 림프 조직에서 가장 높고 활성화 T세포와 조절 T세포에서 검출된다. 생명 유지에 필수적인 비면역 조직의 발현은 확인하지 못했다. 이 조사에서 단일세포 또는 면역조직화학 자료는 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "면역 관련 이상반응이 가장 중요한 on-target 독성이다. YERVOY 라벨은 면역 매개 대장염, 간염, 피부, 내분비, 폐렴, 신염 등 중증 및 치명적 이상반응을 경고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "보조요법 10 mg/kg(EORTC 18071)에서 3등급 이상 면역 관련 이상반응은 위장관 16퍼센트, 간 11퍼센트, 내분비 8퍼센트였고 약물 관련 사망이 5명(1퍼센트)이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "CTLA-4를 차단하는 항체 계열 전반(ipilimumab, tremelimumab)에서 대장염 등 면역 관련 이상반응이 반복되고, tremelimumab 단독 흑색종 3상과 중피종 2b상에서도 치료 관련 사망이 있었다(각각 7명, 5명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S27",
+            "S13"
+          ]
+        },
+        {
+          "text": "belatacept(CTLA-4 Ig)은 박스 경고에 이식 후 림프증식성 질환(PTLD)과 중증 감염이 있다. 반대 방향(공동자극 차단)의 계열 효과이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거를 확인하지 못했다. 미확인. 고용량(10 mg/kg)에서 독성이 높고 3 mg/kg와 병용 용량이 라벨에 쓰인다는 점이 용량 의존 독성의 간접 근거이나 직접 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "용량별 독성 비교 자료 미조사."
+      },
+      "toxicity_items": [
+        {
+          "event": "3등급 이상 치료 관련 이상반응(병용)",
+          "rate": "nivolumab + ipilimumab 55.0퍼센트, ipilimumab 27.3퍼센트, nivolumab 16.3퍼센트(CheckMate 067)",
+          "drug": "nivolumab + ipilimumab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "면역 관련 이상반응이 병용에서 크게 늘었다. PD-1 기여와 CTLA-4 기여는 분리되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "note": "단독 ipilimumab 27.3퍼센트와 병용 55.0퍼센트의 차이에는 PD-1 차단 기여가 포함된다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "3등급 이상 면역 관련 이상반응(보조요법 10 mg/kg)",
+          "rate": "위장관 16퍼센트, 간 11퍼센트, 내분비 8퍼센트. 이상반응 치료 중단 52퍼센트, 약물 관련 사망 1퍼센트",
+          "drug": "ipilimumab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "보조요법 3상에서 약물 관련 사망 5명(대장염 3명, 심근염 1명, 다장기 부전과 길랭 바레 증후군 1명).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "3등급 이상 면역 관련 이상반응(전립선암)",
+          "rate": "CA184-043 26퍼센트(대조 3퍼센트), CA184-095 31퍼센트(대조 2퍼센트). 치료 관련 사망 1퍼센트와 2퍼센트",
+          "drug": "ipilimumab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "두 3상에서 전체생존 이점 없이 면역 관련 독성이 늘었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S25"
+            ],
+            "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "자가면역과 림프구 침윤(유전적 CTLA4 이형접합 결핍)",
+          "rate": "불완전 침투. 수치 미확인",
+          "drug": "CTLA4 haploinsufficiency",
+          "attribution": "on_target",
+          "basis": {
+            "text": "유전적 기능 저하가 장기 림프구 침윤과 자가면역, 저감마글로불린혈증을 일으켜 차단 치료의 계열 독성 방향과 일치한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28",
+              "S29"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "이식 후 림프증식성 질환(PTLD)과 중증 감염",
+          "rate": "박스 경고(수치 미확인)",
+          "drug": "belatacept",
+          "attribution": "on_target",
+          "basis": {
+            "text": "CD80과 CD86 쪽 공동자극 차단에서 나타나는 면역억제 독성이다. CTLA-4 차단 약물의 독성과 반대 방향이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "PD-L1 발현 조건(NSCLC nivolumab + ipilimumab 1차)",
+          "value": "PD-L1 1퍼센트 이상 또는 화학요법 병용 시 조건 없음",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "population": "전이성 NSCLC, EGFR와 ALK 변이 없음",
+          "source_ids": [
+            "S5"
+          ],
+          "note": "유병률 수치가 아니라 라벨 조건이다. CheckMate 227은 PD-L1 1퍼센트 미만에서도 전체생존 17.2개월 대 12.2개월",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "ipilimumab + nivolumab(대장암)",
+          "criterion": "MSI-H 또는 dMMR(FDA 승인 검사로 확인)",
+          "assay": "FDA 승인 검사(제품명 미확인)",
+          "source_ids": [
+            "S5",
+            "S20"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "CheckMate 8HW는 지역 검사로 등록하고 중앙 확인군에서 1차 평가."
+        },
+        {
+          "program": "ipilimumab + nivolumab(NSCLC 1차 병용)",
+          "criterion": "PD-L1 1퍼센트 이상(FDA 승인 검사), EGFR와 ALK 변이 없음. 화학요법 병용군은 PD-L1 조건 없음",
+          "assay": "FDA 승인 검사(제품명 미확인)",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "ipilimumab + nivolumab(식도 편평세포암)",
+          "criterion": "종양 PD-L1 1 이상",
+          "assay": "미확인",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "MSI-H 또는 dMMR과 PD-L1은 라벨에 FDA 승인 검사로 명시된다. 제품별 동반진단 승인 정보는 이 조사에서 조회하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "이 조사에서 적응증별 환자 수를 산출하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "programs": [
+        {
+          "drug": "ipilimumab (YERVOY)",
+          "company": "Bristol Myers Squibb",
+          "modality": "항CTLA-4 항체",
+          "highest_phase": "승인",
+          "line": "흑색종 1차와 보조요법, 신세포암, MSI-H 대장암, 간세포암, NSCLC, 중피종, 식도암(nivolumab 병용 다수)",
+          "indication": "흑색종 외 6개 암종",
+          "key_trials": [
+            "NCT00094653",
+            "NCT00324155",
+            "NCT00636168",
+            "NCT01844505",
+            "NCT04008030",
+            "NCT04039607"
+          ],
+          "status": "FDA 최초 승인 2011-03-25, 라벨 유효 2026-08-20. 다른 지역 승인은 미확인",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S38",
+            "S37"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "tremelimumab (IMJUDO)",
+          "company": "AstraZeneca",
+          "modality": "항CTLA-4 항체",
+          "highest_phase": "승인",
+          "line": "간세포암 1차(durvalumab 병용), NSCLC 1차(durvalumab + 화학요법)",
+          "indication": "간세포암, NSCLC",
+          "key_trials": [
+            "NCT03298451",
+            "NCT03164616"
+          ],
+          "status": "FDA 승인 2022-10-21, 라벨 유효 2026-08-31",
+          "source_ids": [
+            "S7",
+            "S8",
+            "S22"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "cadonilimab (AK104)",
+          "company": "Akeso",
+          "modality": "PD-1 x CTLA-4 이중특이 항체",
+          "highest_phase": "승인",
+          "line": "자궁경부암 1차와 후기, 위암 1차",
+          "indication": "자궁경부암, 위암(중국 승인 3개 적응증)",
+          "key_trials": [
+            "NCT07700979",
+            "NCT07023315"
+          ],
+          "status": "중국 승인(회사 보도자료 2025-06-04). 미국 승인 없음. 3상 2건 모집 중",
+          "source_ids": [
+            "S59",
+            "S41",
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "중국"
+          ],
+          "note": "NMPA 원문 미열람. PDCD1 파일에도 같은 약물이 기재됨."
+        },
+        {
+          "drug": "gotistobart (ONC-392, BNT316)",
+          "company": "OncoC4, BioNTech(협력)",
+          "modality": "Fc 강화 항CTLA-4 항체",
+          "highest_phase": "3상",
+          "line": "항PD-(L)1 및 백금 후 진행 편평 NSCLC 2차",
+          "indication": "NSCLC",
+          "key_trials": [
+            "NCT05671510",
+            "NCT07659379"
+          ],
+          "status": "3상 PRESERVE-003 ACTIVE_NOT_RECRUITING, 1차 평가 완료 예정 2027-08. 1단계 편평 87명 명목 P값 보고",
+          "source_ids": [
+            "S39",
+            "S40",
+            "S58"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "KN046",
+          "company": "Alphamab",
+          "modality": "PD-L1 x CTLA-4 이중특이 항체",
+          "highest_phase": "3상",
+          "line": "편평 NSCLC, 췌관선암",
+          "indication": "NSCLC, 췌장암",
+          "key_trials": [
+            "NCT04474119",
+            "NCT05149326"
+          ],
+          "status": "3상 2건의 등록 상태가 UNKNOWN(갱신 중단). 현재 개발 상태 미확인",
+          "source_ids": [
+            "S47",
+            "S48"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "quavonlimab (MK-1308A, pembrolizumab 공동제형)",
+          "company": "Merck",
+          "modality": "항CTLA-4 항체",
+          "highest_phase": "3상",
+          "line": "신세포암 1차(lenvatinib 병용)",
+          "indication": "신세포암",
+          "key_trials": [
+            "NCT04736706"
+          ],
+          "status": "LITESPARK-012의 한 군으로 등록(ACTIVE_NOT_RECRUITING, 1차 평가 완료 예정일 2026-02-04). 결과 미확인",
+          "source_ids": [
+            "S49"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "3상 내 하위 군이며 quavonlimab 단독 승인 계획은 확인하지 못했다."
+        },
+        {
+          "drug": "botensilimab + balstilimab",
+          "company": "Agenus",
+          "modality": "Fc 강화 항CTLA-4 항체 + 항PD-1",
+          "highest_phase": "3상",
+          "line": "불응성 MSS 대장암, 수술 전 결장암",
+          "indication": "대장암",
+          "key_trials": [
+            "NCT07152821",
+            "NCT07958080",
+            "NCT05608044"
+          ],
+          "status": "BATTMAN(NCT07152821) 2026-07 종료. 수술 전 3상 ROBBIN(NCT07958080) 2027-01 시작 예정. 2상 진행",
+          "source_ids": [
+            "S50",
+            "S51",
+            "S52",
+            "S57"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "volrustomig (MEDI5752)",
+          "company": "AstraZeneca",
+          "modality": "PD-1 x CTLA-4 이중특이 항체",
+          "highest_phase": "3상",
+          "line": "NSCLC, 두경부암, 자궁경부암, 중피종",
+          "indication": "고형암",
+          "key_trials": [
+            "NCT05984277",
+            "NCT06129864",
+            "NCT06079671",
+            "NCT06097728"
+          ],
+          "status": "프로그램 전체 중단(2026-12-22). eVOLVE-Lung02는 2026-08-17 중단",
+          "source_ids": [
+            "S55",
+            "S56",
+            "S43",
+            "S44",
+            "S45",
+            "S46"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "porustobart (HBM4003)",
+          "company": "Harbour BioMed, Solstice Oncology",
+          "modality": "Fc 강화 항CTLA-4 중쇄 항체",
+          "highest_phase": "2상",
+          "line": "pMMR/MSS 결장암 수술 전(pembrolizumab 병용)",
+          "indication": "결장암",
+          "key_trials": [
+            "NCT07808151",
+            "NCT05167071"
+          ],
+          "status": "2상 2026-12-22 첫 환자 투여, 자료 2027 하반기 예상. Harbour BioMed 2상(tislelizumab 병용) 객관 반응률 30퍼센트(7/23)",
+          "source_ids": [
+            "S53",
+            "S54",
+            "S62",
+            "S61"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "중쇄 항체 여부는 회사 설명에서 확인하지 못했다."
+        },
+        {
+          "drug": "HH160",
+          "company": "Huahui Health, BeOne Medicines(옵션)",
+          "modality": "PD-1 x CTLA-4 x VEGF-A 삼중특이 항체",
+          "highest_phase": "전임상",
+          "line": "고형암",
+          "indication": "고형암",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "BeOne 옵션 계약 2026-04-30. 임상 등록 미확인",
+          "source_ids": [
+            "S63"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "PDCD1 파일의 같은 거래를 교차 참조한다."
+        },
+        {
+          "drug": "abatacept (ORENCIA), belatacept (NULOJIX)",
+          "company": "Bristol Myers Squibb",
+          "modality": "CTLA-4 Ig 융합단백질(리간드 차단)",
+          "highest_phase": "승인",
+          "line": "류마티스 관절염, 소아 특발성 관절염, 건선성 관절염, 급성 이식편대숙주병 예방, 신장 이식",
+          "indication": "자가면역, 이식",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 승인(abatacept 2005-12-23, belatacept 2011-06-15). CTLA-4 차단 약물이 아니라 참고 범위",
+          "source_ids": [
+            "S9",
+            "S10"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        }
+      ],
+      "note": "집계 기준일 2026-12-25. 검색: ClinicalTrials.gov(gotistobart, porustobart, botensilimab, volrustomig, cadonilimab, quavonlimab, KN046)와 openFDA 라벨, Drugs@FDA. 약물 단위로 집계했다. 연구자 주도 임상 제외. 중국 개발 약물의 NMPA 승인과 3상은 원문 미열람. CTLA-4 Ig(V3)는 경쟁 집계에서 제외했다. PD-1 쪽 경쟁은 PDCD1 파일을 본다."
+    },
+    "lead_assets": [
+      {
+        "drug": "nivolumab + ipilimumab (CheckMate 067)",
+        "trial_id": "NCT01844505",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값(10년 추적)",
+            "value": "71.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "nivolumab + ipilimumab",
+            "population": "미치료 진행성 흑색종",
+            "trial_id": "NCT01844505",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값(10년 추적)",
+            "value": "19.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "ipilimumab 단독",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT01844505",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "name": "전체생존 위험비(대 ipilimumab)",
+            "value": "0.53",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.44-0.65",
+            "arm": "nivolumab + ipilimumab 대 ipilimumab",
+            "trial_id": "NCT01844505",
+            "source_ids": [
+              "S14"
+            ],
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "3등급 이상 치료 관련 이상반응",
+            "value": "55.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "nivolumab + ipilimumab",
+            "trial_id": "NCT01844505",
+            "source_ids": [
+              "S15"
+            ],
+            "note": "ipilimumab 27.3퍼센트, nivolumab 16.3퍼센트"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "병용군 3등급 이상 치료 관련 이상반응 55.0퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ipilimumab (MDX010-20)",
+        "trial_id": "NCT00094653",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "10.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "ipilimumab + gp100",
+            "population": "기치료 전이성 흑색종(HLA-A*0201 양성)",
+            "trial_id": "NCT00094653",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "6.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "gp100 단독",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT00094653",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.68",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "ipilimumab + gp100 대 gp100",
+            "trial_id": "NCT00094653",
+            "source_ids": [
+              "S11"
+            ],
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 또는 4등급 면역 관련 이상반응이 10퍼센트에서 15퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tremelimumab + durvalumab (HIMALAYA)",
+        "trial_id": "NCT03298451",
+        "metrics": [
+          {
+            "name": "5년 전체생존율",
+            "value": "19.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "tremelimumab + durvalumab(STRIDE)",
+            "population": "절제 불가 간세포암 1차",
+            "trial_id": "NCT03298451",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "name": "5년 전체생존율",
+            "value": "9.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "sorafenib",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT03298451",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.76",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.65-0.89",
+            "arm": "STRIDE 대 sorafenib",
+            "trial_id": "NCT03298451",
+            "source_ids": [
+              "S22"
+            ],
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "5년 추적에서 만기 치료 관련 중대 이상반응 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "nivolumab + ipilimumab (CheckMate 9DW)",
+        "trial_id": "NCT04039607",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "23.7",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "nivolumab + ipilimumab",
+            "population": "미치료 절제 불가 간세포암",
+            "trial_id": "NCT04039607",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "20.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "lenvatinib 또는 sorafenib",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT04039607",
+            "source_ids": [
+              "S21"
+            ]
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.79",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.65-0.96",
+            "arm": "nivolumab + ipilimumab 대 대조",
+            "trial_id": "NCT04039607",
+            "source_ids": [
+              "S21"
+            ],
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "치료 관련 사망이 병용군 12명, 대조군 3명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "gotistobart (PRESERVE-003, 1단계 편평 NSCLC)",
+        "trial_id": "NCT05671510",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "18.5",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "개월",
+            "arm": "gotistobart",
+            "population": "항PD-(L)1 및 백금 후 진행 편평 NSCLC, 1단계 87명",
+            "trial_id": "NCT05671510",
+            "source_ids": [
+              "S58"
+            ],
+            "note": "2차 출처(ASCO Post). 명목 P=.0295, 사전 확정 검정 아님"
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "10.0",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "개월",
+            "arm": "docetaxel",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT05671510",
+            "source_ids": [
+              "S58"
+            ]
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.56",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "arm": "gotistobart 대 docetaxel",
+            "trial_id": "NCT05671510",
+            "source_ids": [
+              "S58"
+            ],
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 44.4퍼센트 대 48.8퍼센트(docetaxel).",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S58"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "sunitinib(CheckMate 214 대조군, 신세포암 1차)",
+        "trial_id": "NCT02231749",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "26.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "sunitinib",
+            "population": "중등도 및 불량 위험 신세포암",
+            "trial_id": "NCT02231749",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "regimen": "lenvatinib 또는 sorafenib(CheckMate 9DW 대조군)",
+        "trial_id": "NCT04039607",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "20.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "lenvatinib 또는 sorafenib",
+            "population": "절제 불가 간세포암 1차",
+            "trial_id": "NCT04039607",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "regimen": "백금 화학요법(CheckMate 743 대조군, 중피종 1차)",
+        "trial_id": "NCT02899299",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값",
+            "value": "14.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "arm": "pemetrexed와 백금 화학요법",
+            "population": "절제 불가 악성 흉막 중피종",
+            "trial_id": "NCT02899299",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "ipilimumab 방사선 후 전립선암(CA184-043)",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "전체생존 중앙값 11.2개월 대 10.0개월(위험비 0.85, P=0.053), 비례위험 가정 위반.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        },
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "program": "ipilimumab 화학요법 미치료 전립선암(CA184-095)",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "전체생존 중앙값 28.7개월 대 29.7개월(위험비 1.11, P=.3667). 3등급 이상 면역 관련 이상반응 31퍼센트, 치료 관련 사망 2퍼센트.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ]
+        },
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "program": "tremelimumab 단독 흑색종 1차",
+        "stage_stopped": "3상 무용성 경계 통과",
+        "reason": {
+          "text": "전체생존 중앙값 12.6개월 대 10.7개월(위험비 0.88, P=.127).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "program": "tremelimumab 단독 중피종 2차 또는 3차(DETERMINE)",
+        "stage_stopped": "2b상 1차 평가변수 미충족",
+        "reason": {
+          "text": "전체생존을 위약 대비 유의하게 늘리지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        },
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "program": "volrustomig(PD-1 x CTLA-4) eVOLVE-Lung02와 프로그램 전체",
+        "stage_stopped": "3상 중단(2026-08-17), 프로그램 중단(2026-12-22)",
+        "reason": {
+          "text": "독립 데이터 모니터링 위원회가 PD-L1 1퍼센트 미만 집단에서 이중 1차 평가변수(무진행생존, 전체생존) 충족 가능성이 낮다고 판단했고 AstraZeneca는 eVOLVE-HNSCC 사전 지정 무용성 분석을 포함한 프로그램 자료에 근거해 전체 개발을 중단했다. 수치는 공개되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S55"
+          ]
+        },
+        "source_ids": [
+          "S56",
+          "S55"
+        ]
+      },
+      {
+        "program": "botensilimab + balstilimab BATTMAN(불응성 MSS 대장암)",
+        "stage_stopped": "3상 종료(2026-07)",
+        "reason": {
+          "text": "Agenus는 수술 전 3상 ROBBIN으로의 우선순위 전환이라고 설명했고 ClinicalTrials.gov 종료 사유는 후원사 재정 지원 중단이다. 효능 또는 안전성 무용성 판단은 보고되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57",
+            "S50"
+          ]
+        },
+        "source_ids": [
+          "S57",
+          "S50"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "승인 적응증은 PD-1 병용이 선점했다. 신규 진입은 MSS 대장암 수술 전 투여, PD-1 불응 폐암, 독성이 낮은 Fc 설계에 열려 있으나 선도 후보가 이미 2상 이상이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S51",
+          "S39",
+          "S53"
+        ]
+      },
+      {
+        "text": "중국에서는 cadonilimab이 3개 적응증으로 승인되었고 3상을 늘리고 있어 지역별로 경쟁 구도가 다르다. PD-1 x CTLA-4 이중특이의 서구 개발은 volrustomig 중단으로 약화되었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S59",
+          "S55",
+          "S41"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "PRESERVE-003(gotistobart) 3상 2단계 결과",
+        "why_it_matters": "Fc 강화 단독 CTLA-4 항체가 PD-1 이후 진행 폐암에서 무작위 3상으로 전체생존을 개선하는지가 차세대 모달리티 가설의 첫 대조 검증이다",
+        "expected_date": "1차 평가 완료 예정일 2027-08-31",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "event": "ROBBIN(botensilimab + balstilimab 수술 전 3상) 시작",
+        "why_it_matters": "BATTMAN 종료 후 MSS 대장암에서 개발 방향을 수술 전 투여로 옮긴 시험이며 FDA와 설계 합의를 회사가 주장한다",
+        "expected_date": "시작 예정 2027-01",
+        "source_ids": [
+          "S51",
+          "S57"
+        ]
+      },
+      {
+        "event": "porustobart + pembrolizumab 수술 전 2상 자료",
+        "why_it_matters": "2026년 Solstice 거래와 2.25억 달러 시리즈 A의 첫 검증 자료이다",
+        "expected_date": "2027 하반기(회사 예상)",
+        "source_ids": [
+          "S62",
+          "S61"
+        ]
+      },
+      {
+        "event": "volrustomig 프로그램 자료 공개",
+        "why_it_matters": "PD-1 x CTLA-4 이중특이 설계 전체의 한계인지 약물 특이적 문제인지 판단하는 근거가 된다",
+        "expected_date": "미확인(AstraZeneca가 추후 공유라고 기재)",
+        "source_ids": [
+          "S55"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Solstice Oncology",
+        "country": "미확인(보도자료 발신지 Cambridge, Rotterdam, Shanghai)",
+        "stage": "2상(porustobart)",
+        "funding": {
+          "text": "2026-09-09 시리즈 A 2.25억 달러를 발표했다. RA Capital Management이 주도했고 Canaan Partners, Forbion 등이 참여했다. Harbour BioMed가 2026-02 라이선스와 함께 지분을 받았다고 2차 보도는 전한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61",
+            "S60"
+          ]
+        },
+        "source_ids": [
+          "S61",
+          "S60"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "OncoC4",
+        "country": "미확인",
+        "stage": "3상(gotistobart)",
+        "funding": {
+          "text": "조달 내역은 이 조사에서 확인하지 못했다. BioNTech과의 협력 사실만 PRESERVE-003 보도에서 확인했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S58"
+          ]
+        },
+        "source_ids": [
+          "S39",
+          "S58"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Huahui Health",
+        "country": "중국(보도자료 발신지 Beijing)",
+        "stage": "전임상(HH160)",
+        "funding": {
+          "text": "BeOne의 향후 financing 참여를 별도 협의한다고 보도자료에 기재되었으나 조달 내역은 미확인이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S63"
+          ]
+        },
+        "source_ids": [
+          "S63"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-04-30",
+        "licensor": "Huahui Health",
+        "licensee": "BeOne Medicines",
+        "asset": "HH160(PD-1, CTLA-4, VEGF-A 삼중특이 항체) 글로벌 독점 옵션(개발, 제조, 상업화)",
+        "upfront": "2,000만 달러(옵션 계약 선급). 옵션 행사 시 1억 달러",
+        "milestones": "개발, 허가, 판매 마일스톤 최대 19억 달러. 순매출 계단식 로열티(요율 미공개)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S63"
+        ],
+        "note": "Huahui Health 보도자료(Kyodo PR Wire 사본)를 열람해 확인했다. 후보 보고서의 총 약 19.94억 달러는 원문의 선급 0.2억, 옵션 행사 1억, 마일스톤 최대 19억 달러와 합계가 맞지 않아 원문 항목을 따랐다. 전임상 자산이며 BeOne이 보유한 것은 옵션이다. 교차 참조: PDCD1 파일의 같은 거래(PD-1 쪽 서술은 그 파일을 본다).",
+        "deal_type": "option",
+        "value_total": "미확인(원문 합계 미표기. 원문 항목의 단순 합 20.2억 달러는 산출값이며 원문 수치가 아니다)",
+        "date_precision": "day"
+      },
+      {
+        "date": "2026-02(2차 보도 2026-02-25)",
+        "licensor": "Harbour BioMed",
+        "licensee": "Solstice Oncology",
+        "asset": "HBM4003(porustobart) 중화권 제외 독점 개발과 상업화 권리",
+        "upfront": "미확인(2차 보도: 선급 합계 1.05억 달러 = 현금 0.5억, 근시일 약정 0.05억, Solstice 지분 0.5억)",
+        "milestones": "미확인(2차 보도: 개발과 상업화 마일스톤 최대 약 11억 달러)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S60",
+          "S62"
+        ],
+        "note": "조건은 BioSpace(2차)에만 있고 Harbour BioMed와 Solstice의 원문(2026-02 발표)은 열람하지 못했다(Solstice 2026-12-22 보도자료는 중화권 제외 독점권만 기재). 후보 보고서는 선급 0.5억 달러, 총 11.55억 달러로 적었으나 2차 보도의 선급은 지분을 포함한 1.05억 달러라 차이가 있다. 원문 미열람.",
+        "deal_type": "license",
+        "value_total": "미확인",
+        "date_precision": "month"
+      },
+      {
+        "date": "2026-09-09",
+        "licensor": "Solstice Oncology 투자자(RA Capital Management 주도)",
+        "licensee": "Solstice Oncology",
+        "asset": "시리즈 A 2.25억 달러(porustobart 개발)",
+        "upfront": "해당 없음(주식 발행)",
+        "milestones": "해당 없음",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S61"
+        ],
+        "note": "기술이전이 아니라 자금 조달이다. 금액은 Solstice 보도자료(PR Newswire)에서 확인했다.",
+        "deal_type": "financing",
+        "value_total": "2.25억 달러",
+        "date_precision": "day"
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 소진(2027-01-22까지 재개 불가)으로 조회하지 못했다. 특허 정보 없음이 아니라 미조회이다. patents는 비워 두었다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "PRESERVE-003 2단계(전체생존)가 docetaxel 대비 이점을 재현하지 못하면 Fc 강화 단독 CTLA-4 가설은 약해진다. 1단계 편평 87명의 명목 P값에 의존하기 때문이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39",
+          "S58"
+        ]
+      },
+      {
+        "text": "차세대 모달리티의 독성이 ipilimumab과 구분되지 않으면(3등급 이상 면역 관련 이상반응 비슷) 차별화 근거가 사라진다. 현재 대조 독성 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "volrustomig 중단 자료가 이중특이 설계 전반의 비효능을 시사하면 cadonilimab을 제외한 PD-1 x CTLA-4 계열의 서구 개발이 어려워진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S55",
+          "S56"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "ROBBIN 시작",
+        "expected_date": "2027-01",
+        "source_ids": [
+          "S51"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "porustobart 수술 전 2상 자료",
+        "expected_date": "2027 하반기",
+        "source_ids": [
+          "S62"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "PRESERVE-003 3상 1차 평가 완료",
+        "expected_date": "2027-08",
+        "source_ids": [
+          "S39"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "volrustomig 자료 공개",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S55"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 자산의 CTLA-4 계열 효능 근거는 단독, PD-1 병용, 차세대 Fc 강화 중 어느 범위의 어떤 대조 자료인가(범위별 근거 수준이 다르다).",
+      "PD-1 병용 대비 증분 효능과 증분 독성은 얼마인가(CheckMate 067의 3등급 이상 이상반응 55퍼센트가 기준선이다).",
+      "Fc 강화 설계가 사람에서 종양 내 조절 T세포를 줄이고 독성을 줄인다는 직접 자료가 있는가.",
+      "대상 자산이 volrustomig 중단 사유와 같은 설계 위험을 갖는가. 이중특이 대 병용 항체 비교 자료가 있는가.",
+      "MSS 대장암 같은 미충족 적응증에서 BATTMAN 종료 이후 규제 합의 근거와 대조군 설계는 무엇인가.",
+      "지역별(미국, 중국) 승인 상태와 BeOne, AstraZeneca, Merck, Bristol Myers Squibb 자산 대비 차별점은 무엇인가.",
+      "특허 만료와 권리 지역(중화권 제외 등)이 거래 구조와 맞는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "CTLA-4 가설은 검증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "ipilimumab과 tremelimumab 무작위 3상과 FDA 승인 2종, PD-1 병용 3상 다수가 있다. 다만 단독 효능은 제한적이고 병용 독성이 크며 차세대 모달리티는 3상 입증이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S14",
+            "S22",
+            "S55"
+          ]
+        }
+      },
+      {
+        "question": "인간 유전학 근거는 있는가.",
+        "answer_logic": {
+          "text": "CTLA4 이형접합 기능 저하가 독립된 두 연구에서 면역조절 이상 증후군을 일으켰다. 항암 적응증을 직접 지지하는 종양 유전 근거는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S29"
+          ]
+        }
+      },
+      {
+        "question": "BeOne과 Huahui 거래와 PDCD1 파일의 관계는 무엇인가.",
+        "answer_logic": {
+          "text": "HH160(PD-1, CTLA-4, VEGF-A 삼중특이)에 대한 같은 옵션 거래이다. PDCD1 파일과 이 파일에 모두 기재했고 금액은 원문(선급 2,000만 달러, 마일스톤 최대 19억 달러)을 따른다. 전임상 자산이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S63"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "CTLA4 연관 질환과 개발 가능성. 마우스 표현형 질의는 오류로 미조회.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Reactome",
+        "type": "데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "CTLA4 경로 3개. 버전 99.",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "name": "openFDA 라벨과 Drugs@FDA",
+        "type": "데이터베이스",
+        "vendor_or_source": "FDA",
+        "note": "YERVOY, IMJUDO, ORENCIA, NULOJIX 라벨과 승인 이력",
+        "source_ids": [
+          "S5",
+          "S6"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "8596936",
+        "title": "Enhancement of antitumor immunity by CTLA-4 blockade",
+        "why": "CTLA-4 차단 항종양 가설의 출발",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "pmid": "7584144",
+        "title": "Loss of CTLA-4 leads to massive lymphoproliferation (Tivol)",
+        "why": "결손 마우스 표현형, 계열 독성의 근거",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "pmid": "20525992",
+        "title": "Improved survival with ipilimumab in patients with metastatic melanoma",
+        "why": "첫 3상 전체생존 개선",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "39282897",
+        "title": "Final, 10-Year Outcomes with Nivolumab plus Ipilimumab in Advanced Melanoma",
+        "why": "PD-1 병용 장기 생존",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "40222621",
+        "title": "Five-year overall survival update from the HIMALAYA study",
+        "why": "tremelimumab + durvalumab 5년 생존",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "25213377",
+        "title": "Immune dysregulation in human subjects with heterozygous germline mutations in CTLA4",
+        "why": "인간 유전학 인과",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "25329329",
+        "title": "Autosomal dominant immune dysregulation syndrome in humans with CTLA4 mutations",
+        "why": "인간 유전학 인과 재현",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "pmid": "21474713",
+        "title": "Trans-endocytosis of CD80 and CD86",
+        "why": "CTLA-4 세포 외 기전",
+        "source_ids": [
+          "S34"
+        ]
+      },
+      {
+        "pmid": "24777248",
+        "title": "Anti-CTLA-4 antibodies of IgG2a isotype enhance antitumor activity",
+        "why": "Fc 의존 조절 T세포 감소, 차세대 설계 근거",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "pmid": "28803728",
+        "title": "Distinct Cellular Mechanisms Underlie Anti-CTLA-4 and Anti-PD-1 Checkpoint Blockade",
+        "why": "CTLA-4와 PD-1 기전 차이",
+        "source_ids": [
+          "S35"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "CTLA-4 차단(면역관문 억제, 항암)",
+      "category": "기타",
+      "description": {
+        "text": "CTLA-4 단백질을 차단해 T세포 억제를 푸는 접근이다. ipilimumab과 tremelimumab이 승인되었고 PD-1 병용이 표준이다. 차세대로 Fc 강화 항체, PD-1 x CTLA-4 이중특이, 삼중특이가 개발되었거나 중단되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S55"
+        ]
+      },
+      "biomarker": "MSI-H 또는 dMMR(대장암), PD-L1 1퍼센트 이상(NSCLC 일부 병용) 등 라벨 조건",
+      "modalities": [
+        "항CTLA-4 항체",
+        "PD-1 x CTLA-4 이중특이",
+        "Fc 강화 항체",
+        "삼중특이"
+      ],
+      "source_ids": [
+        "S5",
+        "S7",
+        "S55",
+        "S59"
+      ],
+      "note": "이 파일의 4개 축 판정 대상이다."
+    },
+    {
+      "id": "V2",
+      "name": "CTLA4 이형접합 기능 저하(생식세포 변이)",
+      "category": "변이",
+      "description": {
+        "text": "CTLA4 이형접합 기능 저하는 면역조절 이상 증후군(자가면역, 림프구 침윤, 저감마글로불린혈증)을 일으킨다. 치료 대상 변이가 아니라 유전적 인과 근거이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S28",
+          "S29"
+        ]
+      },
+      "biomarker": "해당 없음",
+      "modalities": [
+        "해당 없음"
+      ],
+      "source_ids": [
+        "S28",
+        "S29"
+      ],
+      "note": "인간 유전학 기둥과 안전성 계열 독성의 근거로 쓴다."
+    },
+    {
+      "id": "V3",
+      "name": "CTLA-4 Ig 융합단백질(리간드 CD80, CD86 차단, 자가면역과 이식)",
+      "category": "기타",
+      "description": {
+        "text": "abatacept와 belatacept는 CTLA-4 세포외 도메인과 IgG Fc의 융합단백질이다. CTLA-4 자체가 아니라 CD80과 CD86에 결합해 CD28 공동자극을 막는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      },
+      "biomarker": "해당 없음",
+      "modalities": [
+        "CTLA-4 Ig 융합단백질"
+      ],
+      "source_ids": [
+        "S9",
+        "S10"
+      ],
+      "note": "참고 범위이며 4개 축 판정에서 제외했다."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S2",
+      "type": "open_targets",
+      "value": "ENSG00000163599",
+      "title": "Open Targets Platform CTLA4 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000163599"
+    },
+    {
+      "id": "S3",
+      "type": "other",
+      "value": "UniProt P16410",
+      "title": "UniProtKB CTLA4(Cytotoxic T-lymphocyte protein 4) 엔트리. 기능, 소단위, 조직 특이성",
+      "accessed": "2026-12-25",
+      "url": "https://rest.uniprot.org/uniprotkb/P16410.json"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "UniProt P16410 매핑",
+      "title": "Reactome ContentService: P16410이 속한 경로 3개(R-HSA-389356, R-HSA-389513, R-HSA-8877330). 데이터베이스 버전 99",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P16410/pathways?species=9606"
+    },
+    {
+      "id": "S5",
+      "type": "fda_label",
+      "value": "BLA125377 YERVOY 라벨(openFDA, 유효 2026-08-20)",
+      "title": "openFDA 의약품 라벨: YERVOY(ipilimumab). 적응증, 경고 및 주의사항",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ipilimumab%22"
+    },
+    {
+      "id": "S6",
+      "type": "fda_approval",
+      "value": "BLA125377 ORIG-1 2011-03-25",
+      "title": "Drugs@FDA: YERVOY BLA125377 최초 승인(2011-03-25)과 효능 보충 승인 이력",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA125377%22"
+    },
+    {
+      "id": "S7",
+      "type": "fda_label",
+      "value": "BLA761289 IMJUDO 라벨(openFDA, 유효 2026-08-31)",
+      "title": "openFDA 의약품 라벨: IMJUDO(tremelimumab). 적응증",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tremelimumab%22"
+    },
+    {
+      "id": "S8",
+      "type": "fda_approval",
+      "value": "BLA761289 ORIG-1 2022-10-21",
+      "title": "Drugs@FDA: IMJUDO BLA761289 최초 승인(2022-10-21)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761289%22"
+    },
+    {
+      "id": "S9",
+      "type": "fda_label",
+      "value": "BLA125118 ORENCIA 라벨(openFDA, 유효 2025-11-13)",
+      "title": "openFDA 의약품 라벨: ORENCIA(abatacept, CTLA-4 Ig 융합단백질). 적응증. 최초 승인 2005-12-23(Drugs@FDA)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22abatacept%22"
+    },
+    {
+      "id": "S10",
+      "type": "fda_label",
+      "value": "BLA125288 NULOJIX 라벨(openFDA, 유효 2021-07-28)",
+      "title": "openFDA 의약품 라벨: NULOJIX(belatacept). 신장이식 거부 예방, 박스 경고(PTLD). 최초 승인 2011-06-15(Drugs@FDA)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22belatacept%22"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "20525992",
+      "title": "Improved survival with ipilimumab in patients with metastatic melanoma. N Engl J Med 2010",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20525992/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "21639810",
+      "title": "Ipilimumab plus dacarbazine for previously untreated metastatic melanoma. N Engl J Med 2011",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21639810/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "25840693",
+      "title": "Adjuvant ipilimumab versus placebo after complete resection of high-risk stage III melanoma (EORTC 18071). Lancet Oncol 2015",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25840693/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "39282897",
+      "title": "Final, 10-Year Outcomes with Nivolumab plus Ipilimumab in Advanced Melanoma. N Engl J Med 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282897/"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "26027431",
+      "title": "Combined Nivolumab and Ipilimumab or Monotherapy in Untreated Melanoma. N Engl J Med 2015",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26027431/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "29562145",
+      "title": "Nivolumab plus Ipilimumab versus Sunitinib in Advanced Renal-Cell Carcinoma. N Engl J Med 2018",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29562145/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "31562796",
+      "title": "Nivolumab plus Ipilimumab in Advanced Non-Small-Cell Lung Cancer. N Engl J Med 2019",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31562796/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "40446626",
+      "title": "Nivolumab plus ipilimumab with chemotherapy as first-line treatment of patients with metastatic NSCLC: final, 6-year outcomes from CheckMate 9LA. ESMO Open 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40446626/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "33485464",
+      "title": "First-line nivolumab plus ipilimumab in unresectable malignant pleural mesothelioma (CheckMate 743). Lancet 2021",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33485464/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "39602630",
+      "title": "Nivolumab plus Ipilimumab in Microsatellite-Instability-High Metastatic Colorectal Cancer. N Engl J Med 2024",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39602630/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "40349714",
+      "title": "Nivolumab plus ipilimumab versus lenvatinib or sorafenib as first-line treatment for unresectable hepatocellular carcinoma (CheckMate 9DW). Lancet 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40349714/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "40222621",
+      "title": "Five-year overall survival update from the HIMALAYA study of tremelimumab plus durvalumab in unresectable HCC. J Hepatol 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40222621/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "39243945",
+      "title": "Durvalumab With or Without Tremelimumab in Combination With Chemotherapy in First-Line Metastatic NSCLC: Five-Year Overall Survival Outcomes From the Phase 3 POSEIDON Trial. J Thorac Oncol 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39243945/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "24831977",
+      "title": "Ipilimumab versus placebo after radiotherapy in patients with metastatic castration-resistant prostate cancer that had progressed after docetaxel chemotherapy (CA184-043). Lancet Oncol 2014",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24831977/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "28034081",
+      "title": "Randomized, Double-Blind, Phase III Trial of Ipilimumab Versus Placebo in Asymptomatic or Minimally Symptomatic Patients With Metastatic Chemotherapy-Naive Castration-Resistant Prostate Cancer. J Clin Oncol 2017",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28034081/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "23295794",
+      "title": "Phase III randomized clinical trial comparing tremelimumab with standard-of-care chemotherapy in patients with advanced melanoma. J Clin Oncol 2013",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23295794/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "28729154",
+      "title": "Tremelimumab as second-line or third-line treatment in relapsed malignant mesothelioma (DETERMINE). Lancet Oncol 2017",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28729154/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "25213377",
+      "title": "Immune dysregulation in human subjects with heterozygous germline mutations in CTLA4. Science 2014",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25213377/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "25329329",
+      "title": "Autosomal dominant immune dysregulation syndrome in humans with CTLA4 mutations. Nat Med 2014",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25329329/"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "7584144",
+      "title": "Loss of CTLA-4 leads to massive lymphoproliferation and fatal multiorgan tissue destruction. Immunity 1995",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7584144/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "7481803",
+      "title": "Lymphoproliferative disorders with early lethality in mice deficient in Ctla-4. Science 1995",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7481803/"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "8596936",
+      "title": "Enhancement of antitumor immunity by CTLA-4 blockade. Science 1996",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8596936/"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "24777248",
+      "title": "Anti-CTLA-4 antibodies of IgG2a isotype enhance antitumor activity through reduction of intratumoral regulatory T cells. Cancer Immunol Res 2013",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24777248/"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "21474713",
+      "title": "Trans-endocytosis of CD80 and CD86: a molecular basis for the cell-extrinsic function of CTLA-4. Science 2011",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21474713/"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "28803728",
+      "title": "Distinct Cellular Mechanisms Underlie Anti-CTLA-4 and Anti-PD-1 Checkpoint Blockade. Cell 2017",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28803728/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "12724780",
+      "title": "Association of the T-cell regulatory gene CTLA4 with susceptibility to autoimmune disease. Nature 2003",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12724780/"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT04039607",
+      "title": "CheckMate 9DW. nivolumab + ipilimumab vs lenvatinib 또는 sorafenib, 간세포암. COMPLETED, 3상",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04039607"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT01844505",
+      "title": "CheckMate 067. nivolumab, nivolumab + ipilimumab vs ipilimumab, 흑색종. COMPLETED, 3상",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT01844505"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT05671510",
+      "title": "PRESERVE-003. ONC-392(gotistobart) vs docetaxel, 항PD-(L)1 후 진행 NSCLC. ACTIVE_NOT_RECRUITING, 3상, n=630, 1차 평가 완료 예정 2027-08-31",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05671510"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT07659379",
+      "title": "Gotistobart Long Term Extension Study. ENROLLING_BY_INVITATION, 3상",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07659379"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT07700979",
+      "title": "Cadonilimab + 화학요법 vs 화학요법(+/- nivolumab) 1차 치료 3상. RECRUITING, n=900",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07700979"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT07023315",
+      "title": "Cadonilimab + SOX 수술 전후 치료, 절제 가능 위 또는 위식도접합부 선암 3상. RECRUITING, n=760",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07023315"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT05984277",
+      "title": "eVOLVE-Lung02. volrustomig + 화학요법 vs pembrolizumab + 화학요법, 전이성 NSCLC. ACTIVE_NOT_RECRUITING, 3상, n=895",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05984277"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT06129864",
+      "title": "eVOLVE-HNSCC. volrustomig, 비절제 국소 진행 두경부편평세포암. RECRUITING, 3상, n=1145",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06129864"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT06079671",
+      "title": "eVOLVE-Cervical. volrustomig, 고위험 국소 진행 자궁경부암. RECRUITING, 3상, n=800",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06079671"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06097728",
+      "title": "eVOLVE-Meso. volrustomig + 백금 화학요법, 비절제 흉막 중피종. ACTIVE_NOT_RECRUITING, 3상, n=863",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06097728"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT04474119",
+      "title": "KN046(PD-L1 x CTLA-4) 진행성 편평 NSCLC 3상. 등록 상태 UNKNOWN, n=482",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04474119"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT05149326",
+      "title": "KN046 진행성 췌관선암 3상. 등록 상태 UNKNOWN, n=408",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05149326"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT04736706",
+      "title": "LITESPARK-012. pembrolizumab/quavonlimab(MK-1308A) + lenvatinib 군을 포함한 신세포암 3상. ACTIVE_NOT_RECRUITING, n=1688",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04736706"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT07152821",
+      "title": "BATTMAN. botensilimab + balstilimab vs 최선 지지요법, 화학요법 불응 대장암 3상. TERMINATED(종료 사유: 제약 후원사의 재정 지원 중단), n=21",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07152821"
+    },
+    {
+      "id": "S51",
+      "type": "nct",
+      "value": "NCT07958080",
+      "title": "botensilimab + balstilimab 수술 전 투여, 고위험 II~III기 non-MSI-H/dMMR 결장암 3상. NOT_YET_RECRUITING, 시작 예정 2027-01, n=850",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07958080"
+    },
+    {
+      "id": "S52",
+      "type": "nct",
+      "value": "NCT05608044",
+      "title": "botensilimab + balstilimab 대장암 2상. ACTIVE_NOT_RECRUITING, n=234",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05608044"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT07808151",
+      "title": "porustobart + pembrolizumab 수술 전 투여, 절제 가능 pMMR/MSS 결장암 2상. RECRUITING, n=100, Solstice Oncology",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07808151"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT05167071",
+      "title": "HBM4003(porustobart) + toripalimab, 신경내분비종양과 고형암 1상. ACTIVE_NOT_RECRUITING, n=53",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05167071"
+    },
+    {
+      "id": "S55",
+      "type": "company_release",
+      "value": "AstraZeneca 2026-12-22",
+      "title": "AstraZeneca 보도자료: volrustomig 개발 프로그램 중단(eVOLVE-HNSCC, eVOLVE-Cervical, eVOLVE-Meso 포함). eVOLVE-HNSCC 사전 지정 무용성 분석 언급, 수치 미공개",
+      "accessed": "2026-12-25",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
+    },
+    {
+      "id": "S56",
+      "type": "company_release",
+      "value": "AstraZeneca 2026-08-17",
+      "title": "AstraZeneca 보도자료: eVOLVE-Lung02 3상 중단. 독립 데이터 모니터링 위원회가 PD-L1 1퍼센트 미만 집단에서 이중 1차 평가변수 충족 가능성이 낮다고 판단",
+      "accessed": "2026-12-25",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-on-evolve-lung02-phase-iii-trial.html"
+    },
+    {
+      "id": "S57",
+      "type": "press",
+      "value": "CancerNetwork 2026-07-14",
+      "title": "CancerNetwork: Agenus가 3상 BATTMAN 중단(2026-07-13 발표), 수술 전 투여 3상 ROBBIN으로 우선순위 전환, 3년 전체생존 33퍼센트 등 2상 이하 자료 인용",
+      "accessed": "2026-12-25",
+      "url": "https://www.cancernetwork.com/view/agenus-discontinues-phase-3-battman-trial-metastatic-mss-colorectal-cancer"
+    },
+    {
+      "id": "S58",
+      "type": "press",
+      "value": "ASCO Post 2026-11",
+      "title": "ASCO Post: PRESERVE-003 1단계 편평 NSCLC 87명 중앙 전체생존 18.5개월 대 10.0개월(HR 0.56, 명목 P=.0295). IASLC WCLC 2026 발표 소개. 2차 출처",
+      "accessed": "2026-12-25",
+      "url": "https://www.ascopost.com/articles/2026/11-november/beyond-chemotherapy-overall-survival-nearly-doubled-with-investigational-immunotherapy-in-advanced-squamous-nsclc/"
+    },
+    {
+      "id": "S59",
+      "type": "company_release",
+      "value": "Akeso 2025-06-04",
+      "title": "Akeso 보도자료(2025-06-04): cadonilimab(PD-1 x CTLA-4)이 NMPA에서 자궁경부암 1차 치료로 승인, 세 번째 승인 적응증. 승인 3개 적응증(자궁경부암 후기, 위암 1차, 자궁경부암 1차)",
+      "accessed": "2026-12-25",
+      "url": "https://www.biospace.com/press-releases/akesos-pd-1-ctla-4-bispecific-antibody-cadonilimab-approved-for-first-line-treatment-of-cervical-cancer-in-all-comer-populations-third-approved-indication-for-cadonilimab"
+    },
+    {
+      "id": "S60",
+      "type": "press",
+      "value": "BioSpace 2026-02-25",
+      "title": "BioSpace: Harbour BioMed와 Solstice Oncology의 HBM4003(porustobart) 라이선스와 지분 제휴 보도. 선급 합계 1.05억 달러(현금 0.5억, 근시일 약정 0.05억, 지분 0.5억), 마일스톤 최대 약 11억 달러, 중화권 제외 권리. 2차 출처",
+      "accessed": "2026-12-25",
+      "url": "https://www.biospace.com/business/harbour-co-founds-cancer-startup-hands-off-clinical-stage-antibody"
+    },
+    {
+      "id": "S61",
+      "type": "company_release",
+      "value": "Solstice 2026-09-09",
+      "title": "PR Newswire: Solstice Oncology 시리즈 A 2.25억 달러(RA Capital 주도), porustobart는 2세대 Fc 강화 항CTLA-4 항체, Harbour BioMed의 tislelizumab 병용 2상(후기 MSS 전이성 대장암, 간전이 없음)에서 객관 반응률 30퍼센트(7/23), 반응 지속기간 중앙값 8.4개월(회사 발표)",
+      "accessed": "2026-12-25",
+      "url": "https://www.prnewswire.com/news-releases/harbour-biomed-partner-solstice-oncology-announces-225-million-series-a-financing-to-advance-porustobart-a-neoadjuvant-immuno-oncology-therapy-302873689.html"
+    },
+    {
+      "id": "S62",
+      "type": "company_release",
+      "value": "Solstice 2026-12-22",
+      "title": "PR Newswire(Morningstar 사본): Solstice Oncology가 porustobart + pembrolizumab 수술 전 2상(NCT07808151) 첫 환자 투여, 자료 2027년 하반기 예상, 2026년 2월 라이선스는 중화권 제외 독점권으로만 기재",
+      "accessed": "2026-12-25",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261222cn25355/harbour-biomeds-partner-solstice-oncology-doses-first-patient-in-phase-2-trial-of-porustobart-in-combination-with-pembrolizumab-for-neoadjuvant-treatment-of-mss-colon-cancer"
+    },
+    {
+      "id": "S63",
+      "type": "company_release",
+      "value": "Huahui Health 2026-04-30",
+      "title": "Huahui Health와 BeOne Medicines HH160(PD-1, CTLA-4, VEGF-A 삼중특이) 옵션 계약 보도자료(Kyodo PR Wire 사본). 선급 2,000만 달러, 옵션 행사 1억 달러, 마일스톤 최대 19억 달러",
+      "accessed": "2026-12-25",
+      "url": "https://kyodonewsprwire.jp/release/202604308434"
+    }
+  ]
+}

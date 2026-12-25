@@ -1,0 +1,2314 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "MSTN",
+    "hgnc_id": "HGNC:4223",
+    "approved_name": "myostatin",
+    "aliases": [
+      "GDF8",
+      "GDF-8",
+      "growth differentiation factor 8"
+    ],
+    "isoform_focus": "해당 없음(유전자 단위 아형 구분 없음). 이 파일의 작용 범위는 MSTN 단백질(성숙 GDF8)의 활성화 경로이며 약물마다 결합 대상이 다르다: apitegromab은 전구체와 잠복 복합체, trevogrumab은 성숙 GDF8, taldefgrobep alfa는 myostatin과 ActRII 리간드 일부다. ActRIIA/B 수용체 항체(bimagrumab)와 activin A 항체(garetosmab)는 MSTN 단독 표적이 아니며 이 파일의 경쟁 집계에서 제외했다.",
+    "isoforms": [
+      {
+        "name": "myostatin 전구체(375개 아미노산), 프로펩타이드와 성숙 이합체로 가공",
+        "transcript": "O14793",
+        "expression": "골격근에서 주로 발현하는 음성 조절자로 알려져 있다(UniProt). 조직별 발현 수치는 미확인.",
+        "basis": {
+          "text": "UniProt O14793은 myostatin을 골격근 성장의 음성 조절자로, 이황화 결합 동종이합체로 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000138379",
+    "uniprot": [
+      "O14793"
+    ],
+    "locus": "2번 염색체 190,055,700-190,062,740, 역가닥(Open Targets 26.12)",
+    "protein_family": "TGF-beta 초과계(GDF 계열), 성장 분화 인자 8"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 검토 전이다. 작용 범위(전구체 선택 항체 대 성숙 리간드 항체 대 다중 리간드 트랩)를 파일 첫머리에 명시했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "ISEMBYLD": "2026-09-14(openFDA label effective_time)"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-25 (UniProt O14793 매핑)",
+      "signor": "getData(O14793, 9606) 조회일 2026-12-25",
+      "wikipathways": "미조회(이번 작성에서 접근하지 않음). 미확인"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000138379",
+      "title": "Open Targets Platform MSTN 타깃 레코드, 릴리스 26.12",
+      "url": "https://platform.opentargets.org/target/ENSG00000138379",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "O14793",
+      "title": "UniProtKB O14793 GDF8_HUMAN, myostatin",
+      "url": "https://rest.uniprot.org/uniprotkb/O14793.json",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "fda_approval",
+      "value": "BLA761463",
+      "title": "Drugs@FDA(openFDA) BLA761463 ISEMBYLD(apitegromab-mstn) 승인 기록, 최초 승인 2026-09-11, 우선심사, 희귀의약품",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761463",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "fda_label",
+      "value": "761463",
+      "title": "ISEMBYLD 처방정보(openFDA label, 유효일 2026-09-14), 효과 1항 적응증, 5.1 골절, 6 이상반응, 14 임상시험",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761463Orig1s000lbl.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "nct",
+      "value": "NCT05156320",
+      "title": "SAPPHIRE, apitegromab 후기 발병 SMA 3상(n=188)",
+      "url": "https://clinicaltrials.gov/study/NCT05156320",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "40818473",
+      "title": "SAPPHIRE 3상 결과 논문, Lancet Neurol 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40818473/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "38330285",
+      "title": "TOPAZ 2상 결과 논문, Neurology 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38330285/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "nct",
+      "value": "NCT05626855",
+      "title": "ONYX, apitegromab 장기 연장 시험(n=238)",
+      "url": "https://clinicaltrials.gov/study/NCT05626855",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "nct",
+      "value": "NCT05337553",
+      "title": "RESILIENT, taldefgrobep alfa SMA 3상(n=269)",
+      "url": "https://clinicaltrials.gov/study/NCT05337553",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "39408601",
+      "title": "taldefgrobep alfa와 RESILIENT 3상 설계 종설, Int J Mol Sci 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39408601/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "press",
+      "value": "Fierce-2024-11-25",
+      "title": "Fierce Biotech, Biohaven fails phase 3 SMA test(2024-11-25), 1차 평가변수 미충족 보도",
+      "url": "https://www.fiercebiotech.com/biotech/biohaven-fails-phase-3-sma-test-plans-talks-fda-plots-move-obesity",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT02310763",
+      "title": "domagrozumab(PF-06252616) 뒤시엔 근이영양증 2상(n=121), 종료",
+      "url": "https://clinicaltrials.gov/study/NCT02310763",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "32522498",
+      "title": "domagrozumab 2상과 연장 시험 결과, Neuromuscul Disord 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32522498/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT06299098",
+      "title": "COURAGE, trevogrumab 단독 또는 garetosmab 병용과 semaglutide 2상(n=1005)",
+      "url": "https://clinicaltrials.gov/study/NCT06299098",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "43014326",
+      "title": "COURAGE 결과 논문, Lancet(온라인 선공개, 인쇄 호 표기 2027 Dec 19)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT06445075",
+      "title": "apitegromab 과체중 또는 비만 성인 2상(n=102), 완료",
+      "url": "https://clinicaltrials.gov/study/NCT06445075",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT07281495",
+      "title": "taldefgrobep alfa 과체중 또는 비만 성인 2상(n=150)",
+      "url": "https://clinicaltrials.gov/study/NCT07281495",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "15215484",
+      "title": "MSTN 변이와 아동의 근비대, N Engl J Med 2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15215484/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "9139826",
+      "title": "McPherron 1997, 새 TGF-beta 초과계 구성원에 의한 근육량 조절(Mstn 결손 마우스), Nature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9139826/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "9356471",
+      "title": "소의 이중 근육(double muscling)과 myostatin 유전자 변이, PNAS 1997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9356471/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "12559968",
+      "title": "성체 마우스에서 myostatin 억제가 근육량과 근력을 높임, BBRC 2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12559968/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "30481286",
+      "title": "myostatin 활성화의 특이적 억제가 SMA 마우스 모델에서 유익함, Hum Mol Genet 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30481286/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "32031328",
+      "title": "myostatin 억제와 antisense 병용이 SMA 결과를 개선함, J Cachexia Sarcopenia Muscle 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32031328/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT07047144",
+      "title": "OPAL, apitegromab 2세 미만 SMA 2상(n=52)",
+      "url": "https://clinicaltrials.gov/study/NCT07047144",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT07435129",
+      "title": "apitegromab 안면견갑상완 근이영양증(FSHD) 2상(n=60)",
+      "url": "https://clinicaltrials.gov/study/NCT07435129",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT03921528",
+      "title": "TOPAZ, SRK-015(apitegromab) 2상(n=58)",
+      "url": "https://clinicaltrials.gov/study/NCT03921528",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "reactome",
+      "value": "R-HSA-9617828",
+      "title": "Reactome ContentService 매핑 UniProt O14793, FOXO-mediated transcription of cell cycle genes(데이터베이스 버전 99)",
+      "url": "https://reactome.org/content/detail/R-HSA-9617828",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "signor",
+      "value": "O14793",
+      "title": "SIGNOR getData(O14793, 9606) 관계 조회",
+      "url": "https://signor.uniroma2.it/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "40565321",
+      "title": "SMA에서 myostatin 조절의 전임상과 임상 근거 체계적 종설, Int J Mol Sci 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40565321/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT05616013",
+      "title": "bimagrumab(ActRII 수용체 항체)과 semaglutide 비만 2상(n=507), 참고용",
+      "url": "https://clinicaltrials.gov/study/NCT05616013",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "MSTN은 체세포 변이나 발현 구간으로 환자를 나누는 표적이 아니다. 치료 약물은 변이와 무관하게 myostatin 신호를 낮추며, 구분은 변이가 아니라 모달리티와 적응증으로 한다(by_scope).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S4"
+        ]
+      },
+      "modalities": [
+        "전구체 및 잠복형 선택 항체(apitegromab)",
+        "성숙 GDF8 선택 항체(trevogrumab, domagrozumab)",
+        "다중 리간드 트랩 융합단백질(taldefgrobep alfa)"
+      ],
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "note": "유전자 단위 구분 없음."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "MSTN은 근육량을 억제하는 인자로, 근육 표적 첫 약물 apitegromab이 SMA에서 3상과 승인을 얻어 가설이 부분적으로 입증되었으나 효과 크기가 작고 같은 표적의 다른 약물(domagrozumab, taldefgrobep alfa)은 실패해 약물별 결합 지점이 성패를 가르는 표적으로 보인다. 비만 근육 보존은 2상 단계다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S4",
+        "S13",
+        "S11",
+        "S15"
+      ],
+      "note": "제안, 사용자 확정 필요. 한 줄 판단은 확정하지 않는다."
+    },
+    "key_risks": [
+      {
+        "text": "효과 크기가 작다. SAPPHIRE 1차 평가변수 차이는 2.2점(HFMSE 만점 66)이고 p값은 명목이며 20 mg/kg군은 유의하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "text": "같은 표적의 다른 접근이 두 번 실패했다(domagrozumab DMD 2상 p=0.94, taldefgrobep alfa SMA 3상 미충족 보도).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S11"
+        ]
+      },
+      {
+        "text": "골절 위험이 라벨에 경고로 올랐고(10 mg/kg군 9%) CPK 상승, 폐렴 중대 사례가 있다. 장기 안전성은 연장 시험에서 20 mg/kg 자료만 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "비만 적응증은 2상이고 임상 이득(근력과 기능)이 입증되지 않았다. 제지방 보존이 기능 이득으로 이어지는지가 불확실하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "apitegromab 비만 2상(NCT06445075) 결과 공개",
+        "expected_date": "미확인(시험은 2025-03 1차 완료로 등록)",
+        "basis": "ClinicalTrials.gov 등록 상태. 결과 공개 여부는 확인하지 못했다.",
+        "source_ids": [
+          "S16"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "taldefgrobep alfa 비만 2상(NCT07281495) 1차 완료 예정",
+        "expected_date": "2026-09 (등록 예정일)",
+        "basis": "ClinicalTrials.gov 등록의 예상 1차 완료일. 결과 공개는 확인하지 못했다.",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "apitegromab 2세 미만 SMA 2상(OPAL, NCT07047144) 진행",
+        "expected_date": "2028-11 (1차 완료 예정)",
+        "basis": "ClinicalTrials.gov 등록 예상일",
+        "source_ids": [
+          "S24"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "apitegromab FSHD 2상(NCT07435129)",
+        "expected_date": "2028-06 (1차 완료 예정)",
+        "basis": "ClinicalTrials.gov 등록 예상일",
+        "source_ids": [
+          "S25"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "apitegromab은 myostatin의 전구 형태와 잠복 myostatin에 결합해 활성화를 막는 항체이며(FDA 라벨 12.1), 무작위배정 이중맹검 3상 SAPPHIRE(NCT05156320, n=188)의 1차 평가변수(1년 HFMSE 변화)에서 2~12세 10 mg/kg군이 위약보다 2.2점(95% CI 0.49~3.95, 명목 p=0.0121) 높았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S5"
+            ]
+          },
+          {
+            "text": "FDA가 2026-09-11 BLA761463으로 승인했다(우선심사, 희귀의약품). 적응증은 SMN2 표적 치료를 받는 2세 이상 SMA다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4"
+            ]
+          },
+          {
+            "text": "논문판 SAPPHIRE는 2~12세 두 용량 합산 대 위약 차이가 1.8점(95% CI 0.30~3.32, p=0.019)이었고 20 mg/kg 단독은 유의하지 않았다(p=0.11).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "같은 계열의 domagrozumab은 뒤시엔 근이영양증 2상에서 4계단 오르기 시간 차이 0.27초(p=0.94)로 효과가 없었고, taldefgrobep alfa는 SMA 3상 RESILIENT에서 1차 평가변수를 충족하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S11"
+            ]
+          },
+          {
+            "text": "SAPPHIRE의 20 mg/kg군은 위약 대비 유의하지 않았고 FDA 라벨은 이 용량이 추가 효능을 보이지 않았다고 적었다. 효과 크기는 작다(HFMSE 2.2점, 만점 66).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S6"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "상을 제안한다. SMA 범위에서 표적 직접 조절 약물이 무작위 3상 1차 평가변수를 충족하고 승인되었다. 다만 근거는 단일 3상이고 p값이 명목이며 효과 크기가 작다. 같은 표적의 다른 약물은 DMD와 SMA에서 실패했고 비만은 2상이다. 노드 등급은 범위 중 가장 앞선 SMA 기준이며 이 사실을 판정자가 확인해야 한다. 인간 유전학 상향 보정은 쓰지 않았다(유전학 기둥 하).",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "SMA(SMN2 표적 치료 병용, apitegromab)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "SAPPHIRE 3상 1차 평가변수 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "indication",
+            "scope": "뒤시엔 근이영양증(domagrozumab)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "2상에서 4계단 오르기 시간과 2차 임상 평가변수 모두 위약과 차이가 없었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S13",
+                  "S12"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "체중 감량 중 제지방 보존(trevogrumab, semaglutide 병용)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "2상 COURAGE 1차 평가변수(26주 제지방률 변화)에서 trevogrumab 병용군이 위약 병용군보다 제지방 감소가 적었다(예: 400 mg +2.7%포인트, 95% CI 1.5~4.0).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S14"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "trevogrumab은 성숙 GDF8 결합 항체이며 apitegromab과 작용 지점이 다르다. 임상 이득(근력, 기능)은 이 시험에서 확인되지 않았다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "SMA(SMN2 표적 치료 병용, apitegromab)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "뒤시엔 근이영양증(domagrozumab)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 약물은 apitegromab(Isembyld) 1개이며 미국에서만 확인했다(2026-09-11).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "SMA에서 3상 경쟁 프로그램은 확인하지 못했다. taldefgrobep alfa의 3상 RESILIENT는 1차 평가변수 미충족으로 보도되었다. 비만에서는 2상이 apitegromab(NCT06445075), trevogrumab(NCT06299098), taldefgrobep alfa(NCT07281495)로 3개다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11",
+              "S14",
+              "S16",
+              "S17"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 약물이 있으나 3상 경쟁이 2개 미만이라 기준표의 상에 미치지 못한다. 기준표는 승인 약물이 없는 경우의 중을 정의하므로 이 조합은 기준에 직접 없다. 비만 범위의 2상 3개 조건을 근거로 중을 제안한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S14",
+              "S16",
+              "S17"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "중을 제안한다. SMA는 승인 1개와 3상 경쟁 0개, 비만은 승인 없음과 2상 3개다. 기준표에 없는 조합이라 판정 논의가 필요하다. bimagrumab(ActRII 수용체 항체, NCT05616013)과 garetosmab(activin A 항체)은 MSTN 단독 표적이 아니어서 집계에서 제외했고 별도 표적으로 다룬다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "SMA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1개(apitegromab), 3상 경쟁 없음(taldefgrobep alfa 3상은 미충족 보도).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S11"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비만 체중 감량 중 근육 보존",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 없음, 2상 프로그램 3개(apitegromab, trevogrumab, taldefgrobep alfa).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S16",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "비만 체중 감량 중 근육 보존"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "SMA"
+          }
+        }
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "FDA 라벨 5.1은 골절을 경고한다. 10 mg/kg군 5/53(9%), 20 mg/kg군 3/53(6%)이 골절을 보였고 위약군은 1명(2%)이었다. 연장 시험(20 mg/kg)에서는 22명(9%)이 골절을 보였고 대퇴골 골절 5건이 중대 사례였다. 골절로 중단한 환자는 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "text": "CPK 상승이 10 mg/kg군 28% 대 위약 12%였고 6%가 정상 상한 2.5배를 넘었다. 폐렴 중대 사례가 3건(위약 0건)이었다. 금기는 없고 상자 경고도 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "text": "COURAGE에서 trevogrumab 400 mg과 garetosmab 병용군은 중대 이상반응 9%(14/149), 치료 중단 32%(48/149)로 높았다. 단독 trevogrumab은 semaglutide 위약 병용과 비슷한 안전성이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "SAPPHIRE에서 이상반응으로 중단한 환자는 없었고 이상반응의 빈도와 중증도는 위약과 비슷했다(논문). 근육량 증가에 따른 구조적 위험은 승인 약물 자료에서 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 병용 범위를 따랐다. 하를 제안하지만 병용 범위의 독성은 activin A 차단(garetosmab) 쪽 기여가 클 수 있어 MSTN 특이 독성으로 단정하지 못한다(미해결). MSTN 단독 범위(apitegromab, trevogrumab)는 중이다. 판정자가 병용 범위를 MSTN 안전성에 포함할지 결정해야 한다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "apitegromab(MSTN 전구체 및 잠복형 항체), SMA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "골절 9%, CPK 상승 28%, 감염 증가가 관리 가능한 수준으로 승인되었고 이상반응 중단은 없었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "trevogrumab 단독(성숙 GDF8 항체) 비만, semaglutide 병용",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "단독 trevogrumab은 병용 위약과 비슷한 안전성이었다고 보고되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "trevogrumab 병용 garetosmab(activin A 항체), 비만",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "중대 이상반응 9%와 치료 중단 32%.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "activin A 기여 가능성이 크다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "apitegromab(MSTN 전구체 및 잠복형 항체), SMA"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "trevogrumab 병용 garetosmab(activin A 항체), 비만"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "SMA에서 첫 근육 표적 약물이 승인되어 선점되었다. 남은 공백은 효과 크기가 작은 점(HFMSE 2.2점), 정맥 4주 간격 투여, 2세 미만(OPAL 2상 NCT07047144 진행), 다른 근육 질환(FSHD 2상 NCT07435129)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S24",
+              "S25"
+            ]
+          },
+          {
+            "text": "비만에서 GLP-1 계열 체중 감량 중 제지방 손실(COURAGE 위약군 제지방 -6.6%)이 미충족이며 trevogrumab 병용은 제지방 감소를 줄였고(400 mg 추정 차이 +2.7%포인트) 지방 감소는 오히려 더 컸으나(400 mg -3.4%포인트) 근력과 기능 이득은 이 시험에서 입증되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "선도 약물이 SMA에서 승인되어 있고 apitegromab이 비만 2상(NCT06445075)과 FSHD로 확장 중이다. 후발은 다른 기전(다중 리간드 트랩, 수용체 항체)과의 경쟁도 받는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S25",
+              "S30"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "중을 제안한다. 미충족은 명확하나 apitegromab이 SMA를 선점했고 비만 근육 보존에도 3개 프로그램이 동시에 진행 중이다. 비어 있는 영역은 2세 미만과 근육 질환 확장, 임상 이득 입증이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "SMA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "선도 약물 승인, 효과 작고 정맥 투여, 확장 시험 진행.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S24"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "비만 근육 보존",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "프로그램 3개 동시 진행, 임상 이득 미입증.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S15",
+                  "S16",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "SMA"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "비만 근육 보존"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "MSTN은 TGF-beta 초과계의 분비 단백질(성장 분화 인자 8, GDF8)이며 375개 아미노산 전구체로 합성되어 프로펩타이드와 이황화 결합 이합체의 성숙형으로 가공된다. 프로펩타이드와 결합한 잠복 복합체가 세포 밖에 저장되고 단백질 분해로 활성화된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S4"
+        ],
+        "note": "잠복 복합체 서술은 FDA 라벨의 약물 기전 문장(promyostatin과 latent myostatin 결합)에서 따랐다."
+      },
+      {
+        "text": "apitegromab은 promyostatin과 latent myostatin에 결합해 활성화를 막는 완전 인간 IgG4 항체다(FDA 라벨 12.1). 성숙 GDF8을 직접 겨냥하는 항체(trevogrumab)나 다중 리간드 트랩(taldefgrobep alfa)과 결합 지점이 다르다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S10",
+          "S15"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "myostatin은 골격근 성장의 음성 조절자다. 마우스에서 Mstn을 없애면 근육량이 크게 늘고(McPherron 1997), 소의 이중 근육 품종은 myostatin 유전자 변이로 설명된다. 사람에서는 MSTN 기능 상실 변이를 가진 아동의 근비대가 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S20",
+          "S18",
+          "S2"
+        ]
+      },
+      {
+        "text": "성체 마우스에서 myostatin 항체 투여가 근육량과 근력을 높였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "MSTN은 병을 일으키는 변이 표적이 아니라 근육 소모 질환에서 억제할 정상 음성 조절자다. SMA에서는 SMN 결핍으로 운동신경이 소실된 뒤 남는 근위축과 근력 저하를 myostatin 억제로 보완하려는 가설이다. 신경 소실 자체는 SMN 표적 치료(nusinersen, risdiplam 등)가 다룬다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S22",
+          "S23"
+        ],
+        "note": "작용제 가설이며 병인 서술이 아니다. SMN 표적 치료는 이 파일 범위 밖이다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "myostatin 관련 근비대(MSTN 기능 상실)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets에서 myostatin-related muscle hypertrophy와 MSTN 점수는 0.50(genetic_association 0.66, genetic_literature 0.61, animal_model 0.52)이며, 아동 사례 1건이 NEJM에 보고되었다. 독립 코호트 재현은 이 파일에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S18"
+          ],
+          "note": "점수는 근거 수준 지표이며 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "척수성 근위축증(SMA), SMN2 표적 치료 병용(apitegromab)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "2026-09-11 FDA 승인(BLA761463). 2세 이상 SMA 환자 중 SMN2 표적 치료를 받는 경우. 10 mg/kg 4주마다 정맥 주입.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      },
+      {
+        "name": "SMA 2세 미만(apitegromab)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "OPAL 2상(NCT07047144, n=52)이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        }
+      },
+      {
+        "name": "체중 감량 중 제지방 보존(apitegromab, trevogrumab, taldefgrobep alfa)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "trevogrumab COURAGE 2상은 제지방 감소를 줄였다. apitegromab(NCT06445075)과 taldefgrobep alfa(NCT07281495)도 2상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S16",
+            "S17"
+          ]
+        }
+      },
+      {
+        "name": "안면견갑상완 근이영양증(FSHD, apitegromab)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "2상 NCT07435129(n=60)가 2026-07 시작했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ]
+        }
+      },
+      {
+        "name": "뒤시엔 근이영양증(domagrozumab)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "domagrozumab 2상에서 효능이 없어 시험이 종료되었다(NCT02310763 TERMINATED). 현재 승인이나 진행 중인 MSTN 프로그램은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13"
+          ]
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "억제가 원리다. 근육 성장을 막는 myostatin 신호(ActRIIB, ALK4 또는 5를 통한 Smad2/3)를 낮춰 근육량과 근력을 높인다. 선택성 설계가 핵심이다. apitegromab은 활성화 전 단계를 막아 성숙 GDF8만 겨냥하고 활성 GDF11 같은 다른 리간드와 구분하려는 설계이며, 다중 리간드 트랩은 activin 신호까지 낮춘다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S10",
+          "S15"
+        ],
+        "note": "리간드 선택성이 독성(예: activin A 차단 병용의 높은 중단율)과 연결된다는 해석은 분석 의견이다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(마우스 근거 포함)는 MSTN이 ACVR2B를 활성화하고 FST(follistatin)와 FSTL3가 MSTN 활성을 낮춘다고 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ],
+          "note": "종과 근거 수준은 행마다 다르며 상세 점수는 확인하지 못했다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome은 MSTN을 FOXO-mediated transcription of cell cycle genes 경로에 둔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Mstn 결손 마우스는 근육량이 크게 증가한다. SMA 약물 모델에서 myostatin 활성화 억제 항체가 근육량, 근기능, 골 표현형을 개선했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S22"
+          ],
+          "note": "Open Targets 마우스 표현형 수는 이번에 조회하지 않았다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "DepMap 세포주 의존성은 이 표적에서 해당 사항이 없다. 필수 유전자 근거를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "빈 값은 자료 없음이며 안전하다는 뜻이 아니다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "전구체 및 잠복형 선택 항체(apitegromab): 성숙 GDF8 생성 감소로 근육량과 운동 기능 개선. 혈청 총 잠복 myostatin이 증가하는 것이 약력학 지표다(FDA 라벨).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S22"
+          ]
+        },
+        {
+          "text": "성숙 GDF8 항체(trevogrumab): 체중 감량 중 제지방 감소를 줄였고 400 mg군에서는 지방 감소도 위약 병용보다 더 컸다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        {
+          "text": "다중 리간드 트랩(taldefgrobep alfa): myostatin과 ActRII 리간드를 함께 막아 효과 폭이 넓으나 SMA 3상 1차 평가변수는 충족하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S10",
+            "S11"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "ActRIIB와 ALK4/5를 통한 Smad2/3 인산화 감소, 근육 단백질 합성 경로(Akt, mTOR) 활성 증가가 핵심 하류로 알려져 있다. SIGNOR는 MSTN이 AKT 활성을 낮춘다고 적는다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S28",
+            "S19"
+          ],
+          "note": "하류 분자 목록은 문헌 일반 서술이며 이 파일에서 개별 확인하지 못했다."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈청 총 잠복 myostatin(약물 결합 후 증가), 제지방량(DXA 또는 MRI), HFMSE 등 운동기능 점수, CPK.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S15"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "GDF11과 activin A 등 같은 수용체를 쓰는 리간드가 보상할 수 있다. 마우스에서 myostatin과 GDF11의 기능 중복이 보고되었으나 이 파일에서 확인한 출처는 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "note": "추정이며 확인한 자료가 없다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "잠복 myostatin 복합체 단백질 분해로 활성 -> 성숙 GDF8이 ActRIIB와 ALK4 또는 5에 결합 -> Smad2/3 인산화 -> 근육 성장 억제. apitegromab은 활성화 단계를, trevogrumab은 성숙 리간드를 차단한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S15",
+            "S28"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "SIGNOR getData(O14793)에서 MSTN 관련 관계 7건을 옮겼고 마우스 근거가 섞여 있다. Reactome은 경로 소속만 제공했다. WikiPathways는 조회하지 않았다. 근거 수준 점수는 확인하지 못해 수준 없음으로 적었다.",
+        "edges": [
+          {
+            "source": "MSTN",
+            "target": "ACVR2B",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": false,
+            "interaction_type": "binding",
+            "note": "SIGNOR 결합, 마우스(10090)"
+          },
+          {
+            "source": "FST",
+            "target": "MSTN",
+            "effect": "억제",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": false,
+            "interaction_type": "binding",
+            "note": "SIGNOR 활성 억제, 마우스"
+          },
+          {
+            "source": "FSTL3",
+            "target": "MSTN",
+            "effect": "억제",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": false,
+            "interaction_type": "binding",
+            "note": "SIGNOR, 사람(9606)"
+          },
+          {
+            "source": "MSTN",
+            "target": "AKT",
+            "effect": "억제",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "SIGNOR, 사람. 세포 맥락 의존"
+          },
+          {
+            "source": "PPARGC1A",
+            "target": "MSTN",
+            "effect": "억제",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "SIGNOR 전사 억제, 마우스"
+          },
+          {
+            "source": "TDGF1",
+            "target": "MSTN",
+            "effect": "억제",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "SIGNOR, 사람"
+          },
+          {
+            "source": "CEBPD",
+            "target": "MSTN",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "SIGNOR 전사 활성화, 마우스"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상(근육 성장을 억제하는 myostatin 신호)과 약리 상태(apitegromab의 활성화 차단)를 비교하는 그림 설명안.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "Open Targets에서 MSTN과 myostatin-related muscle hypertrophy 연관 점수는 0.50이고 genetic_association 0.66, genetic_literature 0.61이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "점수는 근거 수준 지표이며 임상 성공확률이 아니다."
+        },
+        {
+          "text": "MSTN 기능 상실이 근비대와 연결된 사람 사례가 NEJM에 보고되었다(아동 1례). 소와 마우스에서는 결손이 근비대를 일으킨다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S19",
+            "S20"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "사람에서 독립 코호트로 재현된 희귀변이 인과와 GWAS 공동국재화 근거를 이 파일에서 확인하지 못했다. 사람 사례의 방향(근비대)은 억제 가설과 일치하나 SMA 같은 적응증의 유전 근거는 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S18"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 사람 1례와 동물 근거만 확인해 하를 제안한다. 독립 사례가 있다면 중이나 상으로 오를 수 있다. 확인하지 못한 점이 불확실성이다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "MSTN 기능 상실이 근비대를 일으켜 근육량 증가 방향은 억제 모달리티와 일치하나 SMA, DMD, 비만의 유전 근거는 확인하지 못했다.",
+        "source_ids": [
+          "S18",
+          "S1"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "유전적 제거(Mstn 결손 마우스, 소 변이)가 근비대를 보이고 약리학적 억제(성체 마우스 항체)가 근육량과 근력을 높였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S20",
+            "S21"
+          ]
+        },
+        {
+          "text": "SMA 약물 모델에서 myostatin 활성화 억제 항체(muSRK-015P)가 근육량과 근기능을 개선했고 SMN 복원과 병용 효과도 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "마우스 근육량 증가가 DMD 2상에서 기능 이득으로 옮겨지지 않았다(domagrozumab). 전임상 효과가 사람 효능을 보장하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "상을 제안한다. 유전적과 약리학적 방법이 여러 모델에서 일치한다. 다만 사람 기능 이득으로의 이행은 약물마다 달랐다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "근육량 증가(마우스, 소)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "결손과 항체 투여 모두 근비대.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S19",
+                "S21"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "indication",
+          "scope": "SMA 약물 모델 기능 개선",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "SMA 모델에서 항체가 근육과 골 표현형을 개선했다(독립 모델 재현 확인은 제한적).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S22",
+                "S23"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "근육량 증가(마우스, 소)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "SMA 약물 모델 기능 개선"
+        }
+      }
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "SAPPHIRE 3상 1차 평가변수 충족과 FDA 승인(SMA).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5"
+          ]
+        },
+        {
+          "text": "COURAGE 2상에서 제지방 보존 1차 평가변수 충족(trevogrumab 병용, 임상 이득은 미확인).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        {
+          "text": "TOPAZ 2상(비무작위 코호트 포함)은 SMA에서 안정화 또는 개선 신호를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S26"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "domagrozumab DMD 2상과 taldefgrobep alfa SMA 3상은 1차 평가변수를 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S11"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "상을 제안한다(SMA 범위의 승인). 단일 3상이며 승인 용량의 효과 크기가 작다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "SMA, apitegromab",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 1차 충족과 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S5"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "indication",
+          "scope": "체중 감량 중 제지방 보존, trevogrumab",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "무작위 2상 1차 충족, 기능 이득 미확인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S15"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "indication",
+          "scope": "DMD, domagrozumab",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 2상 1차 평가변수 효능 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S13"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "SMA, apitegromab"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "DMD, domagrozumab"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스의 근비대는 크지만 사람 근육량 증가는 효과 크기가 작고 기능 이득이 약물과 질환에 따라 달랐다. SMA 모델은 약물로 SMN을 복원한 모델이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S22",
+          "S13"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "apitegromab 비임상 독성은 FDA 라벨에 따르면 랫드에서 출생 후 발달과 생식 기능 이상(자손의 성성숙 지연, 신경행동 변화)이 보고되었다. 종간 결합 선택성의 상세는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈청 총 잠복 myostatin 증가가 약물 노출의 약력학 지표다(10 mg/kg과 20 mg/kg이 비슷).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "논문판과 FDA 라벨의 효과 크기가 다르다. 라벨은 10 mg/kg군 2.2점(p=0.0121, 명목), 논문은 두 용량 합산 1.8점(p=0.019)이고 20 mg/kg군은 유의하지 않았다. 분석 집단과 용량 구성이 다르다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "text": "myostatin 계열 약물이 질환에 따라 반대 결과를 냈다(SMA 승인 대 DMD와 다른 SMA 약물 실패).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S13",
+          "S11"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "승인 효과(HFMSE 2.2점)가 장기 연장에서 유지되고 임상적으로 의미 있는가. ONYX 연장 시험(NCT05626855, n=238)이 답한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "text": "약물별 결합 지점(전구체 대 성숙 리간드 대 다중 리간드)이 효능 차이를 설명하는가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S10"
+        ]
+      },
+      {
+        "text": "체중 감량 중 제지방 보존이 기능과 대사 이득으로 이어지는가. trevogrumab 400 mg의 추가 지방 감소가 대사 이득으로 이어지는가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "골절 위험이 용량과 SMA 골밀도와 어떤 관계인가. 계통 종설(PMID 40565321)이 SMA의 myostatin 조절 근거를 정리하나 이 파일에서는 본문을 읽지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S29"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "전구체 및 잠복형 선택 항체(apitegromab, IgG4)",
+        "binding_site": "promyostatin과 latent myostatin. 활성화 전 복합체.",
+        "resistance": "내성 기전은 확인하지 못했다. 면역원성 상세 미확인.",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "정맥 주입 4주 간격 항체로 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S3"
+          ]
+        }
+      },
+      {
+        "modality": "성숙 GDF8 항체(trevogrumab, domagrozumab)",
+        "binding_site": "성숙 myostatin",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "trevogrumab은 비만 2상에서 제지방을 보존했고 domagrozumab은 DMD에서 효능이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S13"
+          ]
+        }
+      },
+      {
+        "modality": "다중 리간드 트랩 융합단백질(taldefgrobep alfa)",
+        "binding_site": "myostatin과 ActRII 리간드 일부",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "SMA 3상은 1차 평가변수 미충족으로 보도되었고 비만 2상이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S17"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 myostatin을 골격근 성장 음성 조절자로 기술한다. 조직별 정량 발현은 확인하지 못했다. 골격근은 생명 유지 조직은 아니나 근력 호흡 근육과 심근 영향은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "골절(10 mg/kg군 9%, 위약 2%), CPK 상승(28% 대 12%)이 보고되었다. 근육 증가 방향 작용과 골 영향은 추정이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "trevogrumab과 garetosmab 병용군은 중대 이상반응 9%, 중단 32%였다. 이는 activin A 차단 기여가 커 보이나 확정하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역은 미확인이다. 20 mg/kg은 10 mg/kg보다 효능이 더 크지 않았으며 골절 빈도는 낮지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S4"
+        ],
+        "note": "산출 근거 없음. 비교 용량 간 직접 시험은 SAPPHIRE 내부(within_trial)에 한정."
+      },
+      "toxicity_items": [
+        {
+          "event": "골절",
+          "rate": "10 mg/kg군 5/53(9%), 20 mg/kg군 3/53(6%), 위약 1/50(2%)",
+          "drug": "apitegromab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "FDA 라벨 5.1. 연장 시험 20 mg/kg에서 22명(9%), 대퇴골 중대 5건. 대부분 저골밀도나 골절 이력, 구축이 있던 환자.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        },
+        {
+          "event": "CPK 상승",
+          "rate": "28% 대 12%(위약), 정상 상한 2.5배 초과 6% 대 0%",
+          "drug": "apitegromab",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "FDA 라벨 6.1. 대부분 무증상.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        },
+        {
+          "event": "폐렴 중대 사례",
+          "rate": "3명 대 0명(위약)",
+          "drug": "apitegromab",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "FDA 라벨 6.1. 급성 호흡부전은 2명 대 1명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        },
+        {
+          "event": "중대 이상반응과 치료 중단",
+          "rate": "중대 이상반응 9%(14/149), 중단 32%(48/149)",
+          "drug": "trevogrumab 400 mg과 garetosmab 10 mg/kg 병용(semaglutide 병용)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "COURAGE 논문 초록. activin A 차단 기여 가능성이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "SMA 환자 수와 유병률",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "출처를 확인하지 못했다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "체중 감량 치료 중 제지방 손실 비율",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "population": "비만",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "COURAGE 위약군 제지방 -6.6%(26주)는 시험 값이며 일반 유병률이 아니다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "apitegromab SAPPHIRE(NCT05156320)",
+          "criterion": "2~21세, 유전적으로 확인된 SMN 결핍 비보행 2형 또는 3형 SMA, HFMSE 10~45점, nusinersen 10개월 이상 또는 risdiplam 6개월 이상 투여 후",
+          "assay": "유전 검사와 HFMSE 임상 평가",
+          "source_ids": [
+            "S6"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "trevogrumab COURAGE(NCT06299098)",
+          "criterion": "18~80세, BMI 30 kg/m2 이상 비만",
+          "assay": "체질량지수와 DXA 제지방",
+          "source_ids": [
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단은 필요하지 않다. 적응증은 SMA 진단과 SMN2 표적 치료 투여 여부로 정해진다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "unit": "해당 없음",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "note": "출처 확인 전이라 추정하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준 2026-12-25. 약물 단위로 센다. 쿼리는 ClinicalTrials.gov API 용어 검색(apitegromab, taldefgrobep alfa, trevogrumab, myostatin inhibitor)과 FDA openFDA 조회다. 연구자 주도 시험은 제외했다. SRK-439 등 전임상과 1상 프로그램, 국내 프로그램은 조사하지 못했다(미확인). bimagrumab(ActRII)과 garetosmab(activin A)은 MSTN 단독 표적이 아니라 제외했다.",
+      "programs": [
+        {
+          "drug": "apitegromab(Isembyld)",
+          "company": "Scholar Rock",
+          "modality": "전구체 및 잠복형 myostatin 선택 IgG4 항체, 정맥",
+          "highest_phase": "승인",
+          "line": "병용(추가)",
+          "indication": "SMA(승인), 비만 2상, FSHD 2상, 2세 미만 SMA 2상",
+          "key_trials": [
+            "NCT05156320",
+            "NCT05626855",
+            "NCT07047144",
+            "NCT06445075",
+            "NCT07435129"
+          ],
+          "status": "2026-09-11 FDA 승인(SMN2 표적 치료 병용, 2세 이상). 연장 시험 진행. 비만 2상 완료(결과 미확인).",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5",
+            "S8",
+            "S16",
+            "S24",
+            "S25"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "SMA 승인 라인: SMN2 표적 치료 병용(추가).",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "taldefgrobep alfa",
+          "company": "Biohaven",
+          "modality": "myostatin 및 ActRII 리간드 결합 융합단백질",
+          "highest_phase": "3상",
+          "line": "미확인",
+          "indication": "SMA(3상 미충족 보도), 비만 2상",
+          "key_trials": [
+            "NCT05337553",
+            "NCT07281495"
+          ],
+          "status": "SMA 3상 1차 평가변수 미충족 보도(2024-11). 비만 2상 NCT07281495 진행.",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "3상 결과 수치와 p값은 원문 미열람."
+        },
+        {
+          "drug": "trevogrumab(단독 또는 garetosmab 병용)",
+          "company": "Regeneron",
+          "modality": "성숙 GDF8 항체, 피하",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "semaglutide 병용 체중 감량 중 제지방 보존",
+          "key_trials": [
+            "NCT06299098"
+          ],
+          "status": "2상 COURAGE 완료, 결과 논문 발표(Lancet).",
+          "source_ids": [
+            "S14",
+            "S15"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "domagrozumab(PF-06252616)",
+          "company": "Pfizer",
+          "modality": "성숙 myostatin 항체",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "뒤시엔 근이영양증",
+          "key_trials": [
+            "NCT02310763"
+          ],
+          "status": "2상 종료, 효능 없음(4계단 오르기 시간 p=0.94).",
+          "source_ids": [
+            "S12",
+            "S13"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "apitegromab, SMA 3상 SAPPHIRE",
+        "trial_id": "NCT05156320",
+        "metrics": [
+          {
+            "name": "HFMSE 1년 변화량 차이(10 mg/kg 대 위약)",
+            "value": "2.2",
+            "unit": "점",
+            "arm": "apitegromab 10 mg/kg 4주마다",
+            "population": "2~12세 SMN2 표적 치료 중 SMA(10 mg/kg n=53, 위약 n=50)",
+            "trial_id": "NCT05156320",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI 0.49~3.95, 명목 p=0.0121",
+            "note": "FDA 라벨 값."
+          },
+          {
+            "name": "HFMSE 3점 이상 개선 환자 비율",
+            "value": "34.2 대 13.5",
+            "unit": "%",
+            "arm": "apitegromab 10 mg/kg 대 위약",
+            "population": "같은 집단",
+            "trial_id": "NCT05156320",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "오즈비 3.8(95% CI 1.33~10.90), 명목 p=0.0125"
+          },
+          {
+            "name": "HFMSE 1년 변화량 차이(두 용량 합산 대 위약, 논문)",
+            "value": "1.8",
+            "unit": "점",
+            "arm": "apitegromab 합산 대 위약",
+            "population": "2~12세",
+            "trial_id": "NCT05156320",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI 0.30~3.32, p=0.019",
+            "note": "20 mg/kg 단독은 차이 1.4점(p=0.11)로 유의하지 않음."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "골절 9%, CPK 상승 28%, 폐렴 중대 사례 3건. 이상반응 중단은 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "trevogrumab 400 mg + semaglutide, COURAGE 2상 A부",
+        "trial_id": "NCT06299098",
+        "metrics": [
+          {
+            "name": "26주 제지방 변화율의 위약 병용 대비 추정 차이",
+            "value": "+2.7",
+            "unit": "%포인트",
+            "arm": "trevogrumab 400 mg + semaglutide 대 위약 + semaglutide",
+            "population": "비만 성인 A부(n=605)",
+            "trial_id": "NCT06299098",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI 1.5~4.0"
+          },
+          {
+            "name": "26주 지방량 변화율의 위약 병용 대비 추정 차이",
+            "value": "-3.4",
+            "unit": "%포인트",
+            "arm": "trevogrumab 400 mg + semaglutide 대 위약 + semaglutide",
+            "population": "같은 집단",
+            "trial_id": "NCT06299098",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -5.9~-0.9",
+            "note": "위약 병용군 지방량 변화는 -15.6%이며 음의 차이는 지방 감소가 더 컸다는 뜻이다(논문 초록 기준, 본문 미열람)."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "병용 garetosmab군에서 중대 이상반응 9%와 중단 32%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "SMN2 표적 치료(nusinersen 또는 risdiplam 등)가 SMA의 기본 치료이며 apitegromab은 병용 추가로 승인되었다. 상세 성적은 이 파일 범위 밖이다.",
+        "trial_id": "NCT05156320",
+        "metrics": [
+          {
+            "name": "SMN2 표적 치료 단독 성적",
+            "value": "미확인",
+            "unit": "해당 없음",
+            "population": "SMA",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "note": "이 파일에서는 조사하지 않았다.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "domagrozumab, DMD 2상",
+        "stage_stopped": "2상 종료",
+        "reason": {
+          "text": "4계단 오르기 시간 차이 0.27초(95% CI -7.4~7.9, p=0.94), 2차 임상 평가변수도 차이 없음. 근육 부피는 비유의하게 증가.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        },
+        "source_ids": [
+          "S12",
+          "S13"
+        ]
+      },
+      {
+        "program": "taldefgrobep alfa, SMA 3상 RESILIENT",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "언론은 1차 평가변수(48주 MFM-32 변화)에서 위약 대비 이득이 없었다고 보도했다. 수치, p값, 환자 수는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "note": "원문 미열람."
+        },
+        "source_ids": [
+          "S9",
+          "S11"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "SMA는 apitegromab이 선점했다. 후발 진입 여지는 병용 후보(다른 기전), 효과 크기 개선, 2세 미만, 근육 질환 확장에 있다. 비만 제지방 보존은 3개 프로그램이 2상에서 경쟁하는 초기 단계이며 임상 이득 입증이 진입 조건이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S15",
+          "S16",
+          "S17"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "apitegromab 비만 2상(NCT06445075) 결과 공개",
+        "why_it_matters": "비만 근육 보존 적응증에서 apitegromab의 첫 무작위 자료이며 trevogrumab과 직접 대비된다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "event": "ONYX 장기 연장(NCT05626855) 결과",
+        "why_it_matters": "SMA 효과의 지속성과 골절 안전성을 검증한다.",
+        "expected_date": "2026-11 (1차 완료 예정으로 등록)",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "event": "taldefgrobep alfa 비만 2상(NCT07281495)",
+        "why_it_matters": "다중 리간드 트랩의 비만 신호이며 SMA 3상 실패 이후 첫 읽기다.",
+        "expected_date": "2026-09 (1차 완료 예정으로 등록)",
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Scholar Rock",
+        "country": "미국(회사 자료 기준)",
+        "stage": "apitegromab 승인, 비만과 FSHD 2상",
+        "listing": "미확인",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-25",
+        "licensor": "해당 없음",
+        "licensee": "해당 없음",
+        "asset": "MSTN 관련 거래는 이번 조사에서 확인하지 못했다. 후보 보고서에도 집계 기간 거래 0건으로 표기되어 있다.",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S3"
+        ],
+        "deal_type": "other",
+        "value_total": "미확인",
+        "date_precision": "day",
+        "note": "거래 없음으로 단정하지 않는다. 미조회 상태를 뜻한다. 조회일을 date에 적었다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "특허 조회 도구(Amass, Firecrawl)를 이번 작업에서 사용하지 않았다. 조회하지 못해 patents는 비웠다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "ONYX 연장에서 효과가 유지되지 않거나 골절 위험이 용량에 비례해 커지면 SMA 승인 가치가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S4"
+        ]
+      },
+      {
+        "text": "비만 2상에서 제지방 보존이 기능 또는 대사 이득으로 이어지지 않으면 비만 근육 보존 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "text": "선택성이 다른 새 약물이 apitegromab보다 큰 효과를 보이면 SMA 선점의 가치가 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S13"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "ONYX(NCT05626855) 1차 완료 예정",
+        "expected_date": "2026-11",
+        "source_ids": [
+          "S8"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "taldefgrobep alfa 비만 2상 1차 완료 예정",
+        "expected_date": "2026-09",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "apitegromab 비만 2상 결과 발표",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S16"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "SAPPHIRE에서 10 mg/kg의 효과가 연장 시험에서 유지되는가, 승인 용량 선택 근거(20 mg/kg이 더 낫지 않음)는 무엇인가.",
+      "골절 위험을 높이는 기전과 위험 환자(저골밀도, 구축)는 무엇이며 모니터링 비용은 얼마인가.",
+      "apitegromab이 성공하고 domagrozumab, taldefgrobep alfa가 실패한 차이는 결합 지점인가, 질환 선택인가.",
+      "비만에서 제지방 보존이 기능 이득으로 이어지는지 입증할 평가변수는 무엇인가.",
+      "SMN2 표적 치료와의 병용 가정에서 지불자가 추가 효과(2.2점)를 어떻게 평가하는가.",
+      "다중 리간드(ActRII, activin) 차단과 MSTN 선택 차단의 안전성 차이는 어떻게 분리해 해석하는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "효과가 작은데 승인된 이유는 무엇인가.",
+        "answer_logic": {
+          "text": "무작위 3상에서 1차 평가변수가 충족되었고 희귀 소아 질환의 미충족 수요와 SMN 치료 후에도 남는 운동 기능 결손이 고려된 것으로 추정한다. FDA 심사 문서(검토 목차)를 확인해야 한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "question": "같은 표적의 약물이 실패한 이유는 무엇인가.",
+        "answer_logic": {
+          "text": "질환(DMD 대 SMA), 결합 지점, 용량, 시험 설계가 다르다. 이유는 입증되지 않았으며 약물별 비교는 직접 비교가 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S13",
+            "S11",
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S13",
+          "S11"
+        ]
+      },
+      {
+        "question": "비만 적응증의 가능성은 무엇인가.",
+        "answer_logic": {
+          "text": "제지방 보존은 2상에서 보였으나 임상 이득과 장기 안전성이 입증되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "apitegromab(muSRK-015P) 마우스 모델",
+        "type": "전임상 약리 도구",
+        "vendor_or_source": "Scholar Rock",
+        "note": "SMA 약물 모델 논문 기반. 상용 여부 미확인.",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "name": "혈청 총 잠복 myostatin 측정",
+        "type": "약력학 마커",
+        "vendor_or_source": "임상시험 분석",
+        "note": "FDA 라벨 약력학 항목. 상용 키트는 미확인.",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "name": "HFMSE 척도",
+        "type": "임상 평가 도구",
+        "vendor_or_source": "SAPPHIRE 1차 평가변수",
+        "note": "33개 항목, 만점 66.",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "40818473",
+        "title": "SAPPHIRE 3상 apitegromab",
+        "why": "승인 근거 3상 논문. 용량별 결과 차이.",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "38330285",
+        "title": "TOPAZ 2상",
+        "why": "SMA에서 apitegromab 초기 신호.",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "43014326",
+        "title": "COURAGE 2상",
+        "why": "비만 제지방 보존과 병용 독성.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "32522498",
+        "title": "domagrozumab DMD 2상",
+        "why": "계열 실패 사례.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "15215484",
+        "title": "MSTN 변이 근비대 아동",
+        "why": "사람 유전학 근거.",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "9139826",
+        "title": "McPherron 1997 Mstn 결손 마우스",
+        "why": "표적 가설의 기원.",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "30481286",
+        "title": "SMA 마우스에서 myostatin 활성화 억제",
+        "why": "전임상 SMA 근거.",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "39408601",
+        "title": "taldefgrobep alfa와 RESILIENT 설계",
+        "why": "실패 3상의 설계와 기전 설명.",
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ]
+  }
+}

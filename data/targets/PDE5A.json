@@ -1,0 +1,2201 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "PDE5A",
+    "hgnc_id": "HGNC:8784",
+    "approved_name": "phosphodiesterase 5A",
+    "aliases": [],
+    "isoform_focus": "해당 없음. 약물은 PDE5A 촉매 부위를 억제하는 소분자이며 아형 구분 없이 쓴다. 이 파일은 승인된 말초 적응증(V1), 알츠하이머병(V2), 기타 재목적화(V3)를 구분해 다룬다.",
+    "isoforms": [
+      {
+        "name": "PDE5A(정규 단백질 O76074, 4번 염색체)",
+        "transcript": "O76074",
+        "expression": "혈관 평활근, 음경 해면체, 폐 혈관 등에서 cGMP를 가수분해한다. 조직별 정량 발현은 이번에 조회하지 못했다.",
+        "basis": {
+          "text": "Reactome은 PDE5A 이량체가 억제제와 결합하는 반응과 PDE에 의한 cGMP 분해를 기록한다. SUPER-1 논문 초록은 PDE5가 cGMP를 대사해 혈관 평활근 이완과 증식 억제를 매개한다고 서술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S16"
+          ],
+          "note": "아형 변이체의 조직 분포는 조회하지 않았다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000138735",
+    "uniprot": [
+      "O76074"
+    ],
+    "locus": "4번 염색체 119,494,397-119,629,259 (GRCh38, Open Targets), 4q27",
+    "protein_family": "cGMP 특이 포스포디에스테라아제 PDE5 계열(PDE5A 단일 유전자)."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4차 작성. 구조 검증 깊이. 등급과 한 줄 판단은 제안이며 사용자 확정이 필요하다. 승인 말초 적응증(V1)과 알츠하이머병(V2)을 구분했다. POLARIS-AD 수치는 회사 주장이다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "VIAGRA": "2017-12-15",
+      "REVATIO": "2026-12-09",
+      "ADCIRCA": "2026-12-09",
+      "CIALIS": "2026-06-03"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "Reactome ContentService UniProt O76074 매핑 조회(2026-12-25)",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "말초 혈관과 비뇨 적응증의 PDE5 억제(발기부전, 폐동맥 고혈압, 전립선비대)",
+      "category": "기타",
+      "description": {
+        "text": "sildenafil과 tadalafil이 발기부전(Viagra 1998, Cialis 2003), 폐동맥 고혈압(Revatio 2005, Adcirca 2009), 전립선비대 증상(Cialis)에 승인되어 있다. 이 변이는 승인된 치료 적응증이며 병의 원인 질환과 구분한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S9",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14"
+        ]
+      },
+      "modalities": [
+        "경구 소분자 PDE5 억제제"
+      ],
+      "source_ids": [
+        "S8",
+        "S10",
+        "S12",
+        "S14"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "알츠하이머병의 PDE5 억제(AR1001, 3상 POLARIS-AD)",
+      "category": "기타",
+      "description": {
+        "text": "아리바이오의 경구 PDE5 억제제 AR1001(논문 키워드상 mirodenafil)이 초기 알츠하이머병에서 52주 3상 POLARIS-AD를 마쳤다. 기존 승인 약물과 달리 중추신경 적응증이며 인지 기능 평가변수를 쓴다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "note": "AR1001과 mirodenafil의 동일성은 PMID 40912996 키워드에 근거한다. 보도자료 본문은 mirodenafil을 언급하지 않는다."
+      },
+      "modalities": [
+        "경구 소분자 PDE5 억제제"
+      ],
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "승인 적응증 밖의 PDE5 억제 재목적화(HFpEF, 태아성장제한 등)",
+      "category": "기타",
+      "description": {
+        "text": "sildenafil이 박출률 보존 심부전과 중증 조기 태아성장제한에서 시험되었다. RELAX는 1차 평가변수 음성이었고 캐나다 STRIDER 시험은 중단되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S20"
+        ],
+        "note": "STRIDER 중단 사유와 결과는 초록 제목만 확인했다."
+      },
+      "source_ids": [
+        "S18",
+        "S20"
+      ]
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. PDE5A 억제는 발기부전과 폐동맥 고혈압에서 오래 검증된 표적이나, 알츠하이머병 3상 POLARIS-AD(AR1001)는 전체 대상 1차 평가변수를 충족하지 못했고 사전 지정 단독요법군만 유의했다는 회사 주장이어서 알츠하이머 가설은 독립 재현 전까지 입증되지 않았다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "note": "S5, S3, S16, S17 근거."
+    },
+    "key_risks": [
+      {
+        "text": "AR1001 3상은 전체 대상(n=1,535)에서 CDR-SB -0.11(p=0.4015)로 1차 평가변수를 충족하지 못했다. 사전 지정 단독요법군(n=604)의 -0.44(p=0.0266)는 회사 주장이며 다중성 보정과 독립 재현이 확인되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "AR1001 2상(210명)은 26주 1차 평가변수(ADAS-Cog 13, ADCS-CGIC)에서 위약과 차이가 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "text": "PDE5 억제는 HFpEF(RELAX)와 태아성장제한(STRIDER 캐나다 시험 중단)에서 재목적화 성과가 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S20"
+        ]
+      },
+      {
+        "text": "Fosun Pharma 계약 금액은 보도마다 다르다(후보 보고서 2.4억 달러, 보도 총 47억 달러 규모). 당사자 원문을 열람하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "AR1001 개방표지 연장 시험 완료",
+        "expected_date": "2027년 3분기(회사 발표)",
+        "basis": "보도자료 서술",
+        "source_ids": [
+          "S5"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "FDA와의 POLARIS-AD 전체 결과 협의와 학회 추가 분석",
+        "expected_date": "미확인",
+        "basis": "회사가 FDA 협의와 추가 분석 발표 예정이라고 서술",
+        "source_ids": [
+          "S5"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "POLARIS-AD 등록상 연구 완료",
+        "expected_date": "2027-10(등록상 예정)",
+        "basis": "ClinicalTrials.gov 등록 정보. 1차 평가 완료 2026-06-29(실제)",
+        "source_ids": [
+          "S3"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "sildenafil과 tadalafil은 무작위 위약 대조 시험에서 폐동맥 고혈압의 6분 보행 거리를 개선했고(SUPER-1 위약 보정 45에서 50 m, PHIRST 40 mg 33 m) 폐동맥 고혈압, 발기부전, 전립선비대에 FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S17",
+              "S9",
+              "S11",
+              "S13",
+              "S14"
+            ]
+          },
+          {
+            "text": "발기부전 승인 약물 sildenafil의 근거 논문이 NEJM 1998년 보고이며 FDA 승인일은 1998-03-27이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S9"
+            ],
+            "note": "논문 초록 수치는 이번에 열람하지 않았다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "알츠하이머병에서 AR1001 3상은 전체 대상 1차 평가변수를 충족하지 못했다(CDR-SB -0.11, p=0.4015). 단독요법군 -0.44(p=0.0266)는 회사 주장이며 독립 재현이 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "text": "HFpEF에서 sildenafil은 1차 평가변수 최고 산소 섭취량 변화에서 위약과 차이가 없었다(RELAX, 두 군 중앙값 -0.20).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          },
+          {
+            "text": "AR1001 2상(210명)은 26주 1차 평가변수를 충족하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드는 가장 앞선 범위(V1, 상)다. 이 범위의 검증은 승인된 말초 적응증에 대한 것이며 PDE5 억제가 알츠하이머병에 효과가 있다는 가설의 입증이 아니다. 알츠하이머 범위(V2)는 하로 적었다. 인간 유전학 상향 보정은 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "발기부전, 폐동맥 고혈압, 전립선비대(V1)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 시험 충족과 FDA 승인(1998, 2003, 2005, 2009).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S16",
+                  "S17",
+                  "S9",
+                  "S11",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "알츠하이머병(V2)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "전체 대상 1차 미충족. 사전 지정 단독요법군 충족은 회사 주장이고 재현과 다중성 처리가 확인되지 않음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "판단이 갈려 낮은 쪽(하)으로 적었다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "HFpEF, 태아성장제한(V3)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "RELAX 1차 평가변수 음성, STRIDER 중단.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S18",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "발기부전, 폐동맥 고혈압, 전립선비대(V1)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "알츠하이머병(V2)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 PDE5 억제제가 발기부전, 폐동맥 고혈압, 전립선비대에 이미 있다(sildenafil, tadalafil). 알츠하이머병에서는 승인이 없고 AR1001 3상 1개가 경쟁자의 전부다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11",
+              "S13",
+              "S14",
+              "S3"
+            ]
+          },
+          {
+            "text": "알츠하이머병의 다른 PDE5 억제 프로그램은 연구자 주도 2상 1건(NCT07172815, tadalafil)뿐이며 집계에서 제외했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "AR1001의 지역 계약이 2건 있고 Fosun Pharma 계약은 선급 6,000만 달러로 보도되었다. 신규 진입자에게는 이미 대형 자금이 붙은 선도 약물이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ],
+            "note": "Fosun 금액은 2차 보도."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드는 가장 치열한 범위로 둔다. V1은 승인 약물이 있으나 산업계 3상 경쟁 프로그램을 확인하지 못해(연구자 주도 3상은 제외) 기준표의 공백이며 낮은 쪽인 중으로 적었고, V2도 3상 1개라 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "발기부전, 폐동맥 고혈압, 전립선비대(V1)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물 다수(일반의약품 포함)이나 산업계 3상 경쟁 확인 못 함(기준표 공백).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9",
+                  "S11",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "공백이라 낮은 쪽으로 둔다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "알츠하이머병(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 없음, 3상 1개(AR1001).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S3",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "발기부전, 폐동맥 고혈압, 전립선비대(V1)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "발기부전, 폐동맥 고혈압, 전립선비대(V1)"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "sildenafil 라벨은 nitrate와 guanylate cyclase 자극제(riociguat) 병용을 금기로 하고, 비동맥염 전방 허혈성 시신경병증(NAION)과 청력 소실, 4시간 넘는 발기 지속증, 알파차단제 병용 저혈압을 경고한다. 박스 경고는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          },
+          {
+            "text": "AR1001 3상에서 이상반응 중단은 5.2퍼센트(위약 1.7퍼센트), 사망은 0.5퍼센트(4명, 위약 0.3퍼센트 2명)였다. 설사 7.7퍼센트(4.4), 낙상 7.3(5.9), 어지럼 6.1(3.1).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "note": "회사 발표 수치."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "라벨은 치명적 독성 때문에 개발이 중단된 사례를 보고하지 않으며 박스 경고도 없다. 안전성은 예측 가능한 혈관 이완 독성이 라벨로 관리되는 수준이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "승인 약물 기준 중이다. PDE5A는 평활근과 혈소판 등에 발현하나 조직별 정량은 이번에 조회하지 않았다. 알츠하이머 고령 환자에서 낙상과 어지럼이 늘어난 점은 AR1001의 별도 부담이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "승인 적응증의 PDE5 억제(V1)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "예측 가능한 독성이 라벨로 관리됨. 박스 경고 없음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S8"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "알츠하이머병 고령 집단(AR1001)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "이상반응 중단 5.2퍼센트(위약 1.7), 낙상과 어지럼 증가. 중단율 10퍼센트 미만.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "회사 수치."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "승인 적응증의 PDE5 억제(V1)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "승인 적응증의 PDE5 억제(V1)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "PDE5 억제는 발기부전, 폐동맥 고혈압, 전립선비대에서 일반의약품이 되어 남은 공백이 적다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11",
+              "S13",
+              "S14"
+            ]
+          },
+          {
+            "text": "알츠하이머병에서는 전체 대상 1차 평가변수 미충족이 선도 약물의 효능 공백이나 단독요법군 신호와 경구 투여 편의가 새 접근을 열 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "알츠하이머병의 비PDE5 경쟁 약물 목록은 이번에 조회하지 않았다. 차별화 판단은 PDE5 범위 안에서만 한 것이다.",
+            "kind": "analysis",
+            "certainty": "unverified"
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드는 가장 낮은 범위(V1, 하)다. 신규 진입 관점의 의미 있는 범위는 V2(중)이다. 알츠하이머 경쟁은 이번에 조회하지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "발기부전, 폐동맥 고혈압, 전립선비대(V1)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "일반의약품화한 성숙 시장.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S9",
+                  "S11",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "알츠하이머병(V2)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 효능 근거가 회사 주장 단독요법군에 한정되어 경쟁 판단은 보류.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "알츠하이머병(V2)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "발기부전, 폐동맥 고혈압, 전립선비대(V1)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "PDE5A는 cGMP를 특이적으로 가수분해하는 포스포디에스테라아제다. UniProt O76074. Reactome에 PDE5A 이량체 억제제 결합과 PDE에 의한 cGMP 분해가 기록되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S23",
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "PDE5A는 산화질소 신호가 만든 cGMP를 분해해 평활근 이완을 끝낸다. PDE5 억제는 cGMP 매개 평활근 이완과 성장 억제를 높인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S22"
+        ],
+        "note": "조직별 기능 서술은 SUPER-1 논문 초록과 Reactome에 한정된다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "폐동맥 고혈압과 발기부전에서는 산화질소와 cGMP 경로가 약해져 혈관 이완이 부족하며 PDE5 억제가 남은 cGMP를 보존한다. 알츠하이머병 기전(PDE5 억제가 인지 기능 또는 Aβ와 tau를 개선한다는 가설)은 AR1001 임상 논문 배경의 회사 서술과 상관 연구에 근거한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S2",
+          "S19"
+        ],
+        "note": "병태 기전은 이 파일에서 1차 연구로 확인하지 못했다. AD 가설은 전임상 원문을 열람하지 않았다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "PDE5A 변이에 의한 인과 질환(확인된 것 없음)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets에서 PDE5A와 연관 점수가 높은 질환은 대부분 임상 선례(약물 적응증) 근거이며 유전 근거는 관상동맥 질환 GWAS 신호(0.70)와 굴절 이상(0.51)뿐이다. 멘델 인과 질환은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "점수는 임상 성공확률이 아니다. 발기부전, 폐동맥 고혈압, 알츠하이머병은 원인 질환이 아니라 치료 대상 질환에만 둔다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "발기부전(sildenafil, tadalafil)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "VIAGRA는 발기부전 치료에 승인되었다(ORIG 1998-03-27). CIALIS는 발기부전과 전립선비대 증상에 승인되었다(ORIG 2003-11-21).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "폐동맥 고혈압(WHO Group 1), 성인과 소아(sildenafil, tadalafil)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "REVATIO(ORIG 2005-06-03)는 성인과 1에서 17세 소아의 PAH에, ADCIRCA(ORIG 2009-05-22)는 PAH에 승인되었다. SUPER-1은 6분 보행 거리를 위약 보정 45에서 50 m, PHIRST는 40 mg에서 33 m 개선했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S12",
+            "S13",
+            "S16",
+            "S17"
+          ],
+          "note": "두 시험은 다른 약물과 용량이라 직접 비교가 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "전립선비대 증상(tadalafil)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "CIALIS 라벨은 전립선비대의 징후와 증상을 적응증으로 적는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "초기 알츠하이머병(AR1001, 경구)",
+        "stage": "임상",
+        "basis": {
+          "text": "52주 3상 POLARIS-AD(NCT05531526)가 1차 평가 완료 2026-06-29(실제)로 등록되었고, 회사는 2026-11에 전체 대상 미충족과 단독요법군 충족을 발표했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ],
+          "note": "미국 외 지역 계약은 있으나 승인 또는 허가 신청은 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "박출률 보존 심부전, 중증 조기 태아성장제한(sildenafil)",
+        "stage": "임상",
+        "basis": {
+          "text": "HFpEF RELAX는 음성이었고 캐나다 STRIDER 시험은 중단되었다. 승인 적응증이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S20"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "PDE5A를 억제하면 cGMP가 보존되어 평활근이 이완한다(V1). 알츠하이머병(V2)에서는 뇌 cGMP 증가가 시냅스 기능과 Aβ, tau 처리를 개선한다는 가설이다. AR1001 3상에서 뇌척수액 cGMP가 위약보다 높았다(전체 p<0.0001, 단독요법군 p=0.0058).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S2"
+        ],
+        "note": "AD 가설의 인과 연결은 입증되지 않았다. 뇌척수액 cGMP 상승은 표적 관여의 지표이며 임상 효과의 증거가 아니다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Reactome에 PDE5A 이량체 억제제 결합 반응(R-HSA-9708104)이 있다. SIGNOR는 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 반응 cGMP is degraded by PDEs(R-HSA-418456)와 PDE5A dimer binds PDE5A inhibitors(R-HSA-9708104)가 UniProt O76074에 매핑된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets mousePhenotypes는 질의하지 않았다. PDE5A 결손 마우스 표현형은 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성(DepMap)은 조회하지 않았다. 항암 적응증이 아니라 핵심 항목이 아니다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "경구 소분자 PDE5 억제: V1에서는 6분 보행 거리 개선(PAH)과 발기 기능 개선이 확인되었고 V2에서는 전체 대상 CDR-SB 변화가 -0.11로 작다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S5"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "NO, 가용성 guanylate cyclase, cGMP 증가, PKG 활성화, 평활근 이완. AD 맥락의 하류(CREB, 시냅스 단백질)는 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16",
+            "S22"
+          ],
+          "note": "하류 서술은 일반 약리 지식을 포함한다."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "뇌척수액 cGMP(AR1001 3상에서 위약보다 상승), 뇌척수액 p-tau217(단독요법군 -5.34 pg/mL, p=0.0402), 혈장 p-tau181과 p-tau217(2상 30 mg군 개선).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S2"
+          ],
+          "note": "회사 발표. Aβ42/40 차이는 없었다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "다른 PDE(PDE9 등)의 cGMP 가수분해 보상은 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 산화질소가 가용성 guanylate cyclase를 활성화해 cGMP를 만든다. 2단계. PDE5A가 cGMP를 분해해 신호를 끝낸다. 3단계. PDE5 억제로 cGMP가 보존되어 평활근이 이완한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S22",
+            "S23"
+          ],
+          "note": "1단계는 일반 약리 지식, 2와 3단계는 Reactome과 논문 초록 근거."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome ContentService(UniProt O76074 반응)에서 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "PDE5A",
+            "target": "cGMP",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-418456",
+            "note": "PDE에 의한 cGMP 분해"
+          },
+          {
+            "source": "PDE5A 억제제",
+            "target": "PDE5A",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-9708104",
+            "note": "PDE5A 이량체가 억제제와 결합"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "NO, cGMP 생성, PDE5A에 의한 분해, PDE5 억제 시 cGMP 보존과 평활근 이완",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "rationale": [
+        {
+          "text": "Open Targets 26.12에서 PDE5A의 유전 근거는 관상동맥 질환 GWAS 신호(0.70)와 굴절 이상(0.51)이며 멘델 인과 질환은 확인되지 않았다. 재현과 공동국재화는 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "알츠하이머병과 PDE5A의 Open Targets 근거는 임상 선례(0.46)와 문헌(0.64)이며 유전 근거 항목이 없다. 보험 자료 기반 관찰 연구(sildenafil 사용과 알츠하이머병 위험 감소)는 인과 근거가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S19"
+          ],
+          "note": "Fang 2021 초록은 이번에 열람하지 않았다. 제목만 확인했다."
+        }
+      ],
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 판단이 갈려(GWAS 유의 신호는 있으나 방향과 재현 미확인) 낮은 쪽으로 적었다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "발기부전, 폐동맥 고혈압, 알츠하이머병 어느 적응증도 유전 근거가 확인되지 않았다. 알츠하이머는 관찰 연구 근거(S19)만 있다.",
+        "source_ids": [
+          "S1",
+          "S19"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "PDE5 억제가 cGMP 가수분해를 막아 평활근 이완과 성장 억제를 높인다는 약리 기전은 폐동맥 고혈압 임상 논문 초록에 서술되어 있고 Reactome에 반응이 있다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16",
+            "S22"
+          ],
+          "note": "이번에 전임상 원문을 열람하지 않았다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "알츠하이머 전임상 근거는 AR1001 2상 논문 배경의 서술(모델에서 인지 개선과 Aβ, p-tau 감소)뿐이며 개발사 소속 저자가 쓴 것이다. 전임상 원문과 독립 재현은 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "V1은 약리 기전 서술로 중, V2는 개발사 서술뿐이라 하다. 노드는 가장 앞선 범위(V1, 중)다. 유전적 제거(마우스 결손) 자료는 조회하지 않았다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "승인 말초 적응증(V1)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "약리 억제는 임상 PD로 입증되었으나 유전적 제거와 독립 모델 자료는 조회하지 않음.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S16",
+                "S22"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "알츠하이머병(V2)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "개발사 서술만 확인, 원문 미열람.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S2"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "중",
+          "scope": "승인 말초 적응증(V1)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "알츠하이머병(V2)"
+        }
+      }
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "sildenafil과 tadalafil이 무작위 시험에서 폐동맥 고혈압의 보행 거리를 개선하고 FDA 승인을 받았다(SUPER-1 n=278, PHIRST n=405).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S11",
+            "S13"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "알츠하이머병 3상 전체 대상 1차 평가변수 미충족과 2상 미충족, HFpEF 음성이 있다. 단독요법군 충족은 회사 주장이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S2",
+            "S18"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드는 가장 앞선 범위(V1, 상)다. 알츠하이머병 PoC는 입증되지 않았다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "폐동맥 고혈압, 발기부전(V1)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 시험 충족과 승인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S16",
+                "S17",
+                "S11"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "알츠하이머병(V2)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "3상 전체 대상 1차 미충족, 2상 미충족. 단독요법군 회사 주장.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S5",
+                "S2"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "판단이 갈려 낮은 쪽으로 적었다."
+        },
+        {
+          "scope_type": "indication",
+          "scope": "HFpEF(V3)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "RELAX 1차 평가변수 음성.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S18"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "폐동맥 고혈압, 발기부전(V1)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "알츠하이머병(V2)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "알츠하이머 전임상 모델의 한계와 종간 차이는 원문을 열람하지 못해 평가하지 않았다. AR1001 3상은 사람 뇌척수액 cGMP 상승으로 표적 관여를 보였다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "PDE5A의 종간 억제제 효력 차이는 조회하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "AR1001 3상에서 뇌척수액 cGMP가 위약보다 높았고(전체 p<0.0001) 뇌척수액 p-tau217이 단독요법군에서 낮았다(-5.34 pg/mL, p=0.0402). Aβ42/40은 차이가 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ],
+        "note": "회사 발표."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "표적 관여(뇌척수액 cGMP 상승)는 전체 대상에서도 확인되었으나 전체 대상의 CDR-SB 개선은 -0.11로 미충족이다. 표적 관여와 임상 효능이 분리된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "2상(NCT03625622)에서 30 mg군의 혈장 p-tau가 개선되었으나 인지 평가변수는 차이가 없었다. 3상 전체 대상도 같은 양상이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "단독요법군(콜린에스테라아제 억제제와 memantine 미사용) 효과가 독립 시험에서 재현되는가. 사전 지정 분석의 다중성 보정과 1차 평가변수 정의는 무엇인가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "기존 승인 PDE5 억제제(sildenafil, tadalafil)를 알츠하이머병에 쓴 무작위 자료가 있는가(NCT07172815는 2상 모집 예정).",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "AR1001이 mirodenafil과 같은 물질이면 승인 약물 대비 뇌 이행과 선택성 차이가 효과 차이를 설명하는가.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "경구 소분자 PDE5 억제(V1, V3)",
+        "binding_site": "촉매 도메인 cGMP 결합 부위(Reactome 억제제 결합 반응). 구조 정보는 이번에 열람하지 않음",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "sildenafil과 tadalafil이 4가지 NDA(발기부전 2개, PAH 2개)로 구현을 입증했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S13",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "modality": "경구 소분자 PDE5 억제, 중추신경 적응증(V2)",
+        "binding_site": "미확인(AR1001의 구조와 선택성은 열람하지 않음)",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "뇌척수액 cGMP 상승이 사람에서 확인되어 표적 관여는 입증되었으나 임상 효능은 전체 대상에서 입증되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ],
+          "note": "회사 주장."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "조직별 정량 발현은 이번에 조회하지 못했다. 혈관 평활근, 음경 해면체가 약리 표적 조직이다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "sildenafil 라벨은 nitrate와 riociguat 병용을 금기로 하며 nitrate의 저혈압 효과를 증강한다고 적는다. 알파차단제와 항고혈압제 병용은 주의한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "text": "sildenafil 라벨은 NAION, 청력 소실, 4시간 넘는 발기 지속증을 경고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "PDE5 억제 계열의 혈관 이완 부작용(두통, 홍조, 소화불량)은 SUPER-1에서 보고되었다. tadalafil은 두통, 근육통, 홍조가 흔했다(PHIRST).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17"
+          ]
+        }
+      ],
+      "toxicity_items": [
+        {
+          "event": "이상반응에 의한 투여 중단(AR1001, 알츠하이머병 3상)",
+          "rate": "5.2퍼센트(위약 1.7퍼센트)",
+          "drug": "AR1001",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V2"
+          ],
+          "basis": {
+            "text": "보도자료 수치. 독립 검증 전.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        },
+        {
+          "event": "치명적 이상반응(AR1001, 3상)",
+          "rate": "0.5퍼센트 4명(위약 0.3퍼센트 2명)",
+          "drug": "AR1001",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V2"
+          ],
+          "basis": {
+            "text": "보도자료 수치. 인과는 평가되지 않았다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        },
+        {
+          "event": "설사, 낙상, 어지럼(AR1001, 3상)",
+          "rate": "설사 7.7 대 4.4, 낙상 7.3 대 5.9, 어지럼 6.1 대 3.1(퍼센트, 위약 비교)",
+          "drug": "AR1001",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V2"
+          ],
+          "basis": {
+            "text": "보도자료 수치.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        },
+        {
+          "event": "NAION, 청력 소실, 지속 발기",
+          "rate": "미확인(라벨 경고 항목)",
+          "drug": "sildenafil",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "VIAGRA 라벨 5.2에서 5.4. 빈도 수치는 이번에 추출하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "치료역 산출 근거를 확인하지 못했다."
+      }
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "알츠하이머병 단독요법군 비율(기저 acetylcholinesterase inhibitor 또는 memantine 미사용)",
+          "value": "39.3",
+          "comparability": "within_trial",
+          "certainty": "estimate",
+          "unit": "퍼센트",
+          "source_ids": [
+            "S5"
+          ],
+          "population": "POLARIS-AD 전체 1,535명 중 단독요법군 604명",
+          "trial_id": "NCT05531526",
+          "variant_ids": [
+            "V2"
+          ],
+          "numerator": "604",
+          "denominator": "1535",
+          "note": "604를 1,535로 나눈 계산값. 회사 발표 인원 기준."
+        },
+        {
+          "name": "알츠하이머병 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "1차 출처를 확인하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "폐동맥 고혈압, 발기부전 유병률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "1차 출처를 확인하지 못했다. 추정하지 않는다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "AR1001 (POLARIS-AD)",
+          "criterion": "초기 알츠하이머병. 사전 지정 단독요법군은 기저에 acetylcholinesterase inhibitor 또는 memantine 미사용",
+          "assay": "임상 평가(CDR-SB). 바이오마커 선별 기준은 보도자료에서 확인하지 못함",
+          "source_ids": [
+            "S5",
+            "S3"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "sildenafil, tadalafil (승인 적응증)",
+          "criterion": "발기부전, PAH(WHO Group 1), 전립선비대 증상. 바이오마커 선별 기준 없음",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S8",
+            "S10",
+            "S12",
+            "S14"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단이 필요한 바이오마커 기준은 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S5"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "population": "미확인",
+          "note": "유병률 1차 출처가 없어 산출하지 않았다.",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "ClinicalTrials.gov API v2를 2026-12-25에 약물명(AR1001, sildenafil, tadalafil 등)과 조건(알츠하이머병, 폐동맥 고혈압, 발기부전)으로 조회했다. 연구자 주도 임상은 집계하지 않았다. 산업계 3상 경쟁 프로그램의 개수는 정확히 세지 못했다. 알츠하이머병의 비PDE5 경쟁 약물은 조회하지 않았다.",
+      "programs": [
+        {
+          "drug": "sildenafil (VIAGRA, REVATIO)",
+          "company": "Viatris(원개발 Pfizer 계열은 이번에 확인하지 않음), 일반의약품 다수",
+          "modality": "경구 소분자 PDE5 억제",
+          "highest_phase": "승인",
+          "line": "발기부전, PAH(성인과 소아)",
+          "indication": "발기부전, PAH",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "VIAGRA ORIG 1998-03-27, REVATIO ORIG 2005-06-03. REVATIO 라벨 시행일 2026-12-09. 일반의약품 다수.",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S10",
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "tadalafil (CIALIS, ADCIRCA)",
+          "company": "Eli Lilly, 일반의약품 다수",
+          "modality": "경구 소분자 PDE5 억제",
+          "highest_phase": "승인",
+          "line": "발기부전, 전립선비대, PAH",
+          "indication": "발기부전, 전립선비대 증상, PAH",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "CIALIS ORIG 2003-11-21, ADCIRCA ORIG 2009-05-22(라벨 시행일 2026-12-09).",
+          "source_ids": [
+            "S12",
+            "S13",
+            "S14",
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "AR1001 (mirodenafil으로 추정)",
+          "company": "아리바이오",
+          "modality": "경구 소분자 PDE5 억제",
+          "highest_phase": "3상",
+          "line": "초기 알츠하이머병",
+          "indication": "알츠하이머병",
+          "key_trials": [
+            "NCT05531526",
+            "NCT03625622"
+          ],
+          "status": "3상 POLARIS-AD 1차 평가 완료(2026-06-29 실제), 상태 활성 모집 종료. 회사는 전체 대상 미충족, 사전 지정 단독요법군 충족을 발표했다(2026-11). 개방표지 연장 진행.",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5",
+            "S2"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "AR1001",
+        "trial_id": "NCT05531526",
+        "metrics": [
+          {
+            "name": "CDR-SB 52주 변화, 위약 대비 차이",
+            "value": "-0.11",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "점",
+            "source_ids": [
+              "S5"
+            ],
+            "trial_id": "NCT05531526",
+            "arm": "AR1001 대 위약",
+            "population": "전체 대상 n=1,535",
+            "ci": "p=0.4015(미충족)",
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "보도자료 수치, 회사 주장, 독립 검증 전."
+          },
+          {
+            "name": "CDR-SB 52주 변화, 위약 대비 차이",
+            "value": "-0.44",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "점",
+            "source_ids": [
+              "S5"
+            ],
+            "trial_id": "NCT05531526",
+            "arm": "AR1001 대 위약",
+            "population": "사전 지정 단독요법군 n=604(기저에 acetylcholinesterase inhibitor 또는 memantine 미사용)",
+            "ci": "p=0.0266, 회사는 31퍼센트 진행 둔화로 서술",
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "보도자료 수치, 회사 주장, 독립 검증 전."
+          },
+          {
+            "name": "ADAS-Cog 13 위약 대비 차이",
+            "value": "-1.16",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "점",
+            "source_ids": [
+              "S5"
+            ],
+            "trial_id": "NCT05531526",
+            "arm": "AR1001 대 위약",
+            "population": "단독요법군",
+            "ci": "p=0.0798(이차 평가변수)",
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "보도자료 수치, 회사 주장, 독립 검증 전."
+          },
+          {
+            "name": "MMSE 위약 대비 차이",
+            "value": "0.7",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "점",
+            "source_ids": [
+              "S5"
+            ],
+            "trial_id": "NCT05531526",
+            "arm": "AR1001 대 위약",
+            "population": "단독요법군",
+            "ci": "p=0.0232(이차 평가변수)",
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "보도자료 수치, 회사 주장, 독립 검증 전."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 중단 5.2퍼센트(위약 1.7), 치명적 이상반응 0.5퍼센트(4명, 위약 0.3 2명), 전체 이상반응 69.0(66.4), 중대 이상반응 10.0(9.8).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "sildenafil",
+        "trial_id": "SUPER-1(NCT 미확인)",
+        "metrics": [
+          {
+            "name": "6분 보행 거리, 위약 보정 변화(20 mg, 40 mg, 80 mg)",
+            "value": "45, 46, 50",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "m",
+            "source_ids": [
+              "S16"
+            ],
+            "arm": "sildenafil 하루 3회 12주",
+            "population": "PAH 278명(원인 불문 특발성, 결합조직질환, 선천 단락 교정 후)",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "note": "P<0.001 세 용량 모두."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "홍조, 소화불량, 설사가 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tadalafil",
+        "trial_id": "PHIRST(NCT 미확인)",
+        "metrics": [
+          {
+            "name": "6분 보행 거리, 위약 보정 변화(40 mg 하루 1회)",
+            "value": "33",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "m",
+            "source_ids": [
+              "S17"
+            ],
+            "ci": "95% CI 15 to 50",
+            "arm": "tadalafil 40 mg 16주(전체 용량 중 40 mg만 사전 지정 유의 수준 충족)",
+            "population": "PAH 405명",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "두통, 근육통, 홍조가 가장 흔했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "PAH 위약군(SUPER-1은 병용 요법 없는 단독 투여 위주)",
+        "trial_id": "SUPER-1(NCT 미확인)",
+        "metrics": [
+          {
+            "name": "sildenafil 1년 장기 투여 6분 보행 거리 기저 대비 개선",
+            "value": "51",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "m",
+            "source_ids": [
+              "S16"
+            ],
+            "population": "12주 후 단독요법 1년 완료 222명",
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "note": "단일군 연장 자료."
+          }
+        ],
+        "source_ids": [
+          "S16"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "AR1001 2상(NCT03625622)",
+        "stage_stopped": "2상 1차 평가변수 미충족",
+        "reason": {
+          "text": "210명 26주에서 ADAS-Cog 13과 ADCS-CGIC 모두 위약과 차이가 없었다. 30 mg군에서 혈장 p-tau181, p-tau217, GFAP가 위약 대비 개선되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "program": "AR1001 3상 POLARIS-AD 전체 대상",
+        "stage_stopped": "3상, 전체 대상 1차 평가변수 미충족(회사 발표)",
+        "reason": {
+          "text": "전체 대상 CDR-SB 차이 -0.11(p=0.4015). 사전 지정 단독요법군에서 -0.44(p=0.0266)로 충족했다고 회사가 주장한다. 두 군 모두 사전 지정된 1차 평가 대상이라는 회사 서술이며 통계 계획서는 열람하지 못했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        "source_ids": [
+          "S5",
+          "S3"
+        ]
+      },
+      {
+        "program": "sildenafil HFpEF(RELAX)",
+        "stage_stopped": "2상급 무작위 시험 음성(1차 평가변수 최고 산소 섭취량)",
+        "reason": {
+          "text": "216명 24주에서 위약과 차이가 없었다(평균 군간 차이 0.01 mL/kg/min, 95% CI -0.60 to 0.61).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "program": "sildenafil 중증 조기 태아성장제한(캐나다 STRIDER)",
+        "stage_stopped": "시험 중단",
+        "reason": {
+          "text": "중단 사유와 결과는 논문 제목만 확인했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "S20 제목 기준."
+        },
+        "source_ids": [
+          "S20"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "알츠하이머병에서 PDE5 억제의 경쟁자는 AR1001 3상 1개와 연구자 주도 tadalafil 2상(NCT07172815)이다. 재현 시험 설계가 열려 있으나 전체 대상 미충족이 후발 진입자의 임상 설계(단독요법군 선택)에 선례를 만든다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S5",
+          "S21"
+        ],
+        "note": "제안."
+      },
+      {
+        "text": "승인된 말초 적응증은 일반의약품 시장이며 신규 진입 여지가 낮다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S11",
+          "S13"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "FDA와 POLARIS-AD 전체 결과 협의 결과",
+        "why_it_matters": "전체 대상 미충족 후 단독요법군 분석으로 허가 경로가 열리는지 결정한다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "event": "독립 재현 또는 단독요법군 전향 시험",
+        "why_it_matters": "회사 주장 효과(CDR-SB -0.44)의 재현 여부가 알츠하이머 가설을 가른다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "아리바이오",
+        "country": "대한민국",
+        "stage": "AR1001 3상 POLARIS-AD 1차 평가 완료, 개방표지 연장 진행",
+        "funding": {
+          "text": "자금 조달 정보는 이번에 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S3",
+          "S5"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-06-10",
+        "licensor": "아리바이오",
+        "licensee": "Acino(Arcera 그룹, 아부다비)",
+        "asset": "AR1001, 중남미와 중동 등 일부 지역의 독점 상업화권과 공급",
+        "upfront": "미확인(보도자료에 미기재)",
+        "milestones": "금액과 일정 미기재",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "약 6억 달러(개발, 출시, 상업화 전체의 추정치로 회사가 서술)",
+        "source_ids": [
+          "S6"
+        ],
+        "note": "Arcera 보도자료 페이지를 열람했다. 총액은 마일스톤 달성에 달린 추정치이며 선급과 마일스톤 내역은 없다. 지역은 중남미, 중동, 남아프리카, 우크라이나, 일부 유라시아 국가이며 한국과 미국, 유럽은 포함되지 않는다."
+      },
+      {
+        "date": "2026-05",
+        "licensor": "아리바이오",
+        "licensee": "Fosun Pharma",
+        "asset": "AR1001, 미국, 유럽, 일본 등 글로벌 권리(한국, 중동, 중남미 제외)",
+        "upfront": "6,000만 달러(2차 보도)",
+        "milestones": "3상 톱라인 발표 시 8,000만 달러와 허가, 상업화 마일스톤(금액 미기재), 판매 로열티 최대 20퍼센트(별도), 총 47억 달러 규모(2차 보도)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "deal_type": "license",
+        "date_precision": "month",
+        "value_total": "미확인(2차 보도는 47억 달러 규모, 후보 보고서는 2.4억 달러)",
+        "source_ids": [
+          "S7"
+        ],
+        "note": "Seoul Economic Daily 2차 보도만 열람했고 당사자 원문(아리바이오 또는 Fosun 보도자료)은 열람하지 못했다. 후보 보고서의 딜북 금액 2.4억 달러와 보도의 47억 달러가 일치하지 않으며 어느 쪽도 확정하지 않는다. 날짜는 보도일 2026-05-15 기준 월 단위(후보 보고서 2026-05-14). 보도는 이 계약이 이전 1월 ASEAN 10개국 계약을 확대한 것이라고 서술하나 확인하지 못했다. 3상 톱라인 마일스톤이 전체 대상 미충족 결과에 어떻게 적용되는지는 알 수 없다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "미조회",
+      "note": "FDA Orange Book과 특허 DB를 이번 작성에서 조회하지 않았다. AR1001(mirodenafil)의 물질과 용도 특허는 미확인이다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "단독요법군 효과(CDR-SB -0.44)가 독립 시험 또는 FDA 검토에서 재현되지 않는 경우(알츠하이머 가설 약화).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "전체 대상 미충족이 FDA에서 허가 경로 불가로 해석되는 경우.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "고령 환자에서 낙상, 어지럼, 치명적 이상반응의 불균형이 장기 연장 시험에서 커지는 경우.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "FDA와 POLARIS-AD 전체 결과 협의 및 학회 추가 분석",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S5"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "AR1001 개방표지 연장 시험 완료",
+        "expected_date": "2027년 3분기(회사 발표)",
+        "source_ids": [
+          "S5"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "POLARIS-AD 1차 평가변수의 정의는 무엇인가. 전체 대상과 단독요법군이 모두 1차 평가 대상이면 다중성 보정은 어떻게 했고 단독요법군 p=0.0266은 보정 후에도 유의한가.",
+      "단독요법군(n=604, 전체의 약 39퍼센트) 선택이 사전 지정이었다면 지정 시점과 통계 계획서의 날짜는 무엇인가. 전체 대상에서 -0.11인데 단독요법군에서 -0.44가 나오는 기전은 무엇인가.",
+      "AR1001과 mirodenafil은 같은 물질인가. 승인 PDE5 억제제와 뇌 이행과 선택성은 어떻게 다른가.",
+      "고령 알츠하이머 환자의 낙상(7.3 대 5.9), 어지럼(6.1 대 3.1), 치명적 이상반응(0.5 대 0.3)은 장기 투여에서 어떻게 변하는가.",
+      "Fosun Pharma 계약의 선급, 마일스톤, 총액은 얼마이며 3상 톱라인 마일스톤이 전체 대상 미충족 결과에서 지급되는가.",
+      "승인 말초 적응증(발기부전, PAH)과 알츠하이머 적응증을 같은 변이로 합산하지 않았는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "AR1001 3상은 성공했는가.",
+        "answer_logic": {
+          "text": "전체 대상(n=1,535)의 CDR-SB 차이는 -0.11(p=0.4015)로 1차 평가변수를 충족하지 못했다. 사전 지정 단독요법군(n=604)에서 -0.44(p=0.0266)였다는 것은 회사 주장이며 독립 검증과 재현이 없다. 따라서 성공으로 서술하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ],
+          "note": "서술 방식은 회사가 서술한 대로 구분해 적었다."
+        }
+      },
+      {
+        "question": "PDE5 억제가 알츠하이머병에 유효하다는 근거가 있는가.",
+        "answer_logic": {
+          "text": "표적 관여는 뇌척수액 cGMP 상승으로 확인되었으나 2상과 3상 전체 대상에서 인지 평가변수는 위약과 차이가 없었다. 유전 근거는 없고 관찰 연구가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S2",
+            "S19"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12 PDE5A 페이지",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환과 데이터소스 점수",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome PDE5A 반응(R-HSA-418456, R-HSA-9708104)",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "cGMP 분해와 억제제 결합",
+        "source_ids": [
+          "S22",
+          "S23"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov NCT05531526",
+        "type": "임상 등록",
+        "vendor_or_source": "NIH",
+        "note": "POLARIS-AD 설계와 일정",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "40912996",
+        "title": "A phase 2 randomized, placebo-controlled study on the efficacy and safety of AR1001 in mild-to-moderate Alzheimer's disease",
+        "why": "AR1001 2상 미충족과 혈장 바이오마커",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "16291984",
+        "title": "Sildenafil citrate therapy for pulmonary arterial hypertension",
+        "why": "PAH 승인의 근거 3상급 시험",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "19470885",
+        "title": "Tadalafil therapy for pulmonary arterial hypertension",
+        "why": "tadalafil PAH 시험",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "9580646",
+        "title": "Oral sildenafil in the treatment of erectile dysfunction",
+        "why": "발기부전 승인 근거 시험",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "23478662",
+        "title": "Effect of phosphodiesterase-5 inhibition on exercise capacity and clinical status in HFpEF",
+        "why": "재목적화 음성 결과(RELAX)",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "35572351",
+        "title": "Endophenotype-based in silico network medicine ... identifies sildenafil as a candidate drug for Alzheimer's disease",
+        "why": "알츠하이머 재목적화 관찰 근거",
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000138735",
+      "title": "Open Targets Platform release 26.12: PDE5A (ENSG00000138735) 연관 질환과 데이터소스 점수",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000138735"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "40912996",
+      "title": "A phase 2 randomized, placebo-controlled study on the efficacy and safety of AR1001, a PDE5 inhibitor, in mild-to-moderate Alzheimer's disease (Greeley, J Prev Alzheimers Dis 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40912996/"
+    },
+    {
+      "id": "S3",
+      "type": "nct",
+      "value": "NCT05531526",
+      "title": "Phase 3 trial to evaluate the efficacy and safety of AR1001 over 52 weeks in early Alzheimer's disease (POLARIS-AD, AriBio)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05531526"
+    },
+    {
+      "id": "S4",
+      "type": "nct",
+      "value": "NCT03625622",
+      "title": "Efficacy and Safety of 26-Week Treatment of AR1001 in Patients With Mild to Moderate Alzheimer's Disease (AriBio, 2상)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03625622"
+    },
+    {
+      "id": "S5",
+      "type": "company_release",
+      "value": "AriBio GlobeNewswire 2026-11",
+      "title": "AriBio's oral AR1001 meets primary efficacy objective in prespecified monotherapy population in Phase 3 POLARIS-AD trial (GlobeNewswire, 보도자료 본문 2026-11-16, URL 날짜 2026-11-17). 회사 주장",
+      "accessed": "2026-12-25",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3404242/0/en/aribio-s-oral-ar1001-meets-primary-efficacy-objective-in-prespecified-monotherapy-population-in-phase-3-polaris-ad-trial.html"
+    },
+    {
+      "id": "S6",
+      "type": "company_release",
+      "value": "Arcera 2025-06-10",
+      "title": "AriBio and Arcera sign exclusive licensing and supply agreements for investigational drug for Alzheimer's disease (Arcera 보도자료 페이지, 2025-06-10)",
+      "accessed": "2026-12-25",
+      "url": "https://www.arceralifesciences.com/news/article/aribio-and-arcera-sign-exclusive-licensing-and-supply-agreements-for-investigational-drug-for-alzheimers-disease/"
+    },
+    {
+      "id": "S7",
+      "type": "press",
+      "value": "Seoul Economic Daily 2026-05-15",
+      "title": "AriBio signs $4.7 billion global licensing deal for Alzheimer's drug (Seoul Economic Daily, 2026-05-15, Fosun Pharma 계약, 2차 보도, 이번에 당사자 원문 미열람)",
+      "accessed": "2026-12-25",
+      "url": "https://en.sedaily.com/finance/2026/05/15/aribio-signs-47-billion-global-licensing-deal-for"
+    },
+    {
+      "id": "S8",
+      "type": "fda_label",
+      "value": "0b0be196-0c62-461c-94f4-9a35339b4501",
+      "title": "VIAGRA (sildenafil) US prescribing information (openFDA label, 시행일 2017-12-15): 적응증, 금기, 경고",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Viagra%22"
+    },
+    {
+      "id": "S9",
+      "type": "fda_approval",
+      "value": "NDA020895",
+      "title": "Drugs@FDA NDA 020895 VIAGRA (sildenafil): ORIG 1998-03-27, 스폰서 Viatris (openFDA drugsfda 조회)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22Viagra%22"
+    },
+    {
+      "id": "S10",
+      "type": "fda_label",
+      "value": "3bb9363e-b28d-4019-8aae-539233dca214",
+      "title": "REVATIO (sildenafil) US prescribing information (openFDA label, 시행일 2026-12-09): 성인과 소아 PAH(WHO Group I)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Revatio%22"
+    },
+    {
+      "id": "S11",
+      "type": "fda_approval",
+      "value": "NDA021845",
+      "title": "Drugs@FDA NDA 021845 REVATIO (sildenafil): ORIG 2005-06-03, 스폰서 Viatris (openFDA drugsfda 조회)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22Revatio%22"
+    },
+    {
+      "id": "S12",
+      "type": "fda_label",
+      "value": "ff61b237-be8e-461b-8114-78c52a8ad0ae",
+      "title": "ADCIRCA (tadalafil) US prescribing information (openFDA label, 시행일 2026-12-09): PAH(WHO Group 1)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Adcirca%22"
+    },
+    {
+      "id": "S13",
+      "type": "fda_approval",
+      "value": "NDA022332",
+      "title": "Drugs@FDA NDA 022332 ADCIRCA (tadalafil): ORIG 2009-05-22, 스폰서 Eli Lilly (openFDA drugsfda 조회)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22Adcirca%22"
+    },
+    {
+      "id": "S14",
+      "type": "fda_label",
+      "value": "bcd8f8ab-81a2-4891-83db-24a0b0e25895",
+      "title": "CIALIS (tadalafil) US prescribing information (openFDA label, NDA021368, 시행일 2026-06-03): 발기부전, 전립선비대 증상",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Cialis%22"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "9580646",
+      "title": "Oral sildenafil in the treatment of erectile dysfunction (Goldstein, N Engl J Med 1998)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9580646/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "16291984",
+      "title": "Sildenafil citrate therapy for pulmonary arterial hypertension (SUPER-1, Galie, N Engl J Med 2005)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16291984/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "19470885",
+      "title": "Tadalafil therapy for pulmonary arterial hypertension (PHIRST, Galie, Circulation 2009)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19470885/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "23478662",
+      "title": "Effect of phosphodiesterase-5 inhibition on exercise capacity and clinical status in heart failure with preserved ejection fraction (RELAX, Redfield, JAMA 2013)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23478662/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "35572351",
+      "title": "Endophenotype-based in silico network medicine discovery combined with insurance record data mining identifies sildenafil as a candidate drug for Alzheimer's disease (Fang, Nat Aging 2021)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35572351/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "35799272",
+      "title": "Halting the Canadian STRIDER randomised controlled trial of sildenafil for severe, early-onset fetal growth restriction (von Dadelszen, BMC Res Notes 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35799272/"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT07172815",
+      "title": "PDE5 Inhibitor for Alzheimer's Disease (Imperial College London, 2상, 모집 예정, 연구자 주도)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07172815"
+    },
+    {
+      "id": "S22",
+      "type": "reactome",
+      "value": "R-HSA-418456",
+      "title": "Reactome: cGMP is degraded by PDEs (R-HSA-418456)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-418456"
+    },
+    {
+      "id": "S23",
+      "type": "reactome",
+      "value": "R-HSA-9708104",
+      "title": "Reactome: PDE5A dimer binds PDE5A inhibitors (R-HSA-9708104)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-9708104"
+    }
+  ]
+}

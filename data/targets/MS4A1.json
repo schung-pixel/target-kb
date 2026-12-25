@@ -1,0 +1,2879 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "MS4A1",
+    "hgnc_id": "HGNC:7315",
+    "approved_name": "membrane spanning 4-domains A1",
+    "aliases": [
+      "CD20",
+      "B1",
+      "Bp35",
+      "FMC7",
+      "CVID5",
+      "LEU-16",
+      "S7",
+      "B-lymphocyte antigen CD20"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증이 아형이 아니라 질환군(B세포 악성종양, 자가면역과 신경면역)과 모달리티(비접합 항체, CD3 연결 이중항체)로 갈리므로 variants[]로 나누었다. CD20 x CD3 이중항체는 CD3E 쪽과 표적을 공유한다. 이 파일은 CD20(MS4A1) 쪽 근거와 혈액암 임상을 주 항목으로 하고 CD3E 쪽 공통 안전성(사이토카인 방출 증후군)과 결합 설계는 CD3E 파일을 본다. CD19 쪽(blinatumomab, tafasitamab, inebilizumab, CAR-T)은 CD19 파일, BCMA는 TNFRSF17 파일을 본다.",
+    "isoforms": [
+      {
+        "name": "MS4A1 표준 아형(UniProt P11836)",
+        "transcript": "P11836",
+        "expression": "B세포",
+        "basis": {
+          "text": "UniProt는 MS4A1이 B세포에서 발현되며 동종사량체를 이루고 B세포 수용체의 IgM 사슬과 상호작용한다고 기재한다. 다른 스플라이스 아형은 구분하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000156738",
+    "uniprot": [
+      "P11836"
+    ],
+    "locus": "11번 염색체 60,455,752-60,470,752 (GRCh38, 양성 가닥, Open Targets 26.12)",
+    "protein_family": "MS4A(membrane-spanning 4-domains) 계열 4회 막통과 단백질. B세포 표면 항원 CD20, 저장 조절 칼슘 유입 채널 구성 요소"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. HGNC ID는 Ensembl 교차참조로 확인했다. CD3E, CD19, TNFRSF17 파일과의 역할 분담은 target.isoform_focus에 명시했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "RITUXAN": "2026-11-13",
+      "RITUXAN HYCELA": "2026-09-23",
+      "KESIMPTA": "2026-04-01",
+      "GAZYVA": "2026-12-11",
+      "OCREVUS": "2026-11-13",
+      "BRIUMVI": "2026-02-19",
+      "COLUMVI": "2026-11-30",
+      "EPKINLY": "2026-06-22",
+      "LUNSUMIO": "2026-06-29",
+      "ZEVALIN": "2023-04-25"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-25",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "summary": {
+    "one_line_judgment": {
+      "text": "MS4A1(CD20)은 rituximab 이후 혈액암 3상과 다발경화증, 혈관염, 천포창, 루푸스 신염의 무작위 3상으로 검증된 B세포 고갈의 표준 표적이며 승인 약물이 9종이다. 신규 진입 여지는 비접합 항체가 아니라 CD3 연결 이중항체의 대조 3상 입증(EPCORE FL-1 충족, EPCORE DLBCL-1 전체생존 미충족)과 자가면역 확장, 새 작용기전(DR-0201)에 좁혀져 있다. 제안, 사용자 확정 필요",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S5",
+        "S8",
+        "S30",
+        "S28"
+      ],
+      "note": "에이전트 제안이며 사용자 확정 전이다."
+    },
+    "key_risks": [
+      {
+        "text": "EPCORE DLBCL-1(NCT04628494, n=483)에서 epcoritamab은 1차 평가변수인 전체생존을 개선하지 못했다(위험비 0.96, 95% CI 0.77-1.20, P=0.7285). PFS 위험비는 0.74(95% CI 0.60-0.92)로 신뢰구간이 1을 포함하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S39"
+        ]
+      },
+      {
+        "text": "CD20 항체와 CD3 이중항체 모두 박스 경고가 있다. rituximab은 치명적 주입 반응, 중증 점막피부 반응, B형 간염 재활성화, 진행성 다초점 백질뇌병증(PML)이고, 이중항체(epcoritamab, glofitamab, mosunetuzumab)는 사이토카인 방출 증후군(CRS)이며 epcoritamab은 ICANS도 포함한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S12",
+          "S11",
+          "S13"
+        ]
+      },
+      {
+        "text": "효능이 질환에 따라 갈린다. rituximab은 루푸스 신염 2b/3상(LUNAR)에서 1차 평가변수를 충족하지 못했고 원발진행형 다발경화증 3상(OLYMPUS)에서도 1차 평가변수 시간이 유의하지 않았다. 반면 obinutuzumab은 루푸스 신염 3상(REGENCY)에서 충족했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S21",
+          "S26"
+        ]
+      },
+      {
+        "text": "승인 약물이 많은 포화 시장이며 rituximab 바이오시밀러가 존재한다(이번에 개별 라벨은 조회하지 않았다). 비접합 항체로는 신규 진입 여지가 사실상 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "CD3E 쪽 공통 위험(CRS, ICANS)과 결합 설계의 안전성은 이 파일에서 CD20 이중항체 범위만 다룬다. CD3E 파일은 이 작성 시점에 저장소에 없어 교차 참조를 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "EPCORE DLBCL-1 결과의 학회 발표와 규제기관 협의 결과(확증 시험 지위)",
+        "expected_date": "미확인",
+        "basis": "AbbVie 보도자료(2026-01-16)는 탑라인만 공개했고 후속 일정은 이번에 확인하지 못함",
+        "certainty": "unverified",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "event": "CELESTIMO(mosunetuzumab + lenalidomide, 여포 림프종) 3상 결과",
+        "expected_date": "미확인(등록 상 1차 평가 완료일 2026-06-03)",
+        "basis": "ClinicalTrials.gov NCT04712097, 상태 ACTIVE_NOT_RECRUITING, 결과 미게시",
+        "certainty": "unverified",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "event": "EPCORE DLBCL-2(epcoritamab + R-CHOP, 미치료 DLBCL) 3상 1차 평가 완료",
+        "expected_date": "2027-06",
+        "basis": "ClinicalTrials.gov NCT05578976 등록 정보",
+        "certainty": "estimate",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "event": "SKYGLO(glofitamab + Pola-R-CHP) 3상 1차 평가 완료",
+        "expected_date": "2027-10",
+        "basis": "ClinicalTrials.gov NCT06047080 등록 정보. 1차 평가 완료 예정일 2027-10-01",
+        "certainty": "estimate",
+        "source_ids": [
+          "S35"
+        ]
+      },
+      {
+        "event": "mosunetuzumab 전신 홍반 루푸스 2상 1차 평가 완료",
+        "expected_date": "2028-08",
+        "basis": "ClinicalTrials.gov NCT07598396 등록 정보. 1차 평가 완료 예정일 2028-08-11",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "B세포 악성종양에서 rituximab이 CHOP 병용 무작위 시험(Coiffier 2002)에서 완전관해율 76퍼센트 대 63퍼센트를 보였고 obinutuzumab이 CLL11에서 chlorambucil 병용 무진행생존 26.7개월 대 11.1개월(위험비 0.18), rituximab 병용 대비도 우월(위험비 0.39)했다. FDA 승인(rituximab 1997-11-26, obinutuzumab 2013-11-01)이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S16",
+              "S5",
+              "S8"
+            ]
+          },
+          {
+            "text": "다발경화증에서 ocrelizumab(OPERA, 재발률 0.16 대 0.29), ofatumumab(ASCLEPIOS, 0.10-0.11 대 0.22-0.25), ublituximab(ULTIMATE, 0.08-0.09 대 0.18-0.19)이 무작위 3상 1차 평가변수를 충족했고 ocrelizumab은 원발진행형에서도 ORATORIO를 충족했다. 모두 FDA 승인.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S23",
+              "S24",
+              "S25",
+              "S9",
+              "S7",
+              "S10"
+            ]
+          },
+          {
+            "text": "rituximab이 ANCA 혈관염(RAVE 비열등), 천포창(Ritux 3, 완전관해 89퍼센트 대 34퍼센트), 류마티스 관절염(REFLEX, ACR20 51퍼센트 대 18퍼센트)에서, obinutuzumab이 루푸스 신염(REGENCY, 완전 신반응 46.4퍼센트 대 33.1퍼센트)에서 무작위 3상을 충족했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S18",
+              "S19",
+              "S26"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "rituximab은 루푸스 신염(LUNAR)에서 1차 평가변수를 충족하지 못했고, 원발진행형 다발경화증(OLYMPUS)에서 장애 진행까지 시간이 대조와 유의하게 다르지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S21"
+            ]
+          },
+          {
+            "text": "CD20 x CD3 이중항체는 EPCORE DLBCL-1에서 1차 평가변수 전체생존을 충족하지 못했다(위험비 0.96, P=0.7285). 같은 표적을 겨냥해도 모달리티에 따라 결과가 갈린다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S39"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "혈액암과 자가면역 모두에서 비접합 CD20 항체로 상이다. 가장 앞선 범위를 노드에 둔다(8항). CD20 x CD3 이중항체 범위는 EPCORE FL-1이 두 평가변수를 충족했으나 EPCORE DLBCL-1 전체생존 미충족과 승인 3종 모두 일부 적응증이 가속승인이라 중으로 낮췄다. 인간 유전학 기둥이 하라 상향 보정은 없다. 승인은 FDA 중심으로 확인했고 EU(odronextamab 등)와 다른 지역은 EPAR 존재만 확인했다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "B세포 악성종양(V1, 비접합 항체와 화학면역요법)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "Coiffier 2002와 CLL11 충족, FDA 승인 다수.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S16",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "자가면역과 신경면역 질환(V2, 비접합 항체)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "OPERA, ORATORIO, ASCLEPIOS, ULTIMATE, REGENCY, RAVE, Ritux 3 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S24",
+                  "S26",
+                  "S9"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CD20 x CD3 이중항체(혈액암, 승인은 3종)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "EPCORE FL-1 3상 충족(ORR 95퍼센트 대 79퍼센트, PFS 위험비 0.21)과 STARGLO 전체생존 개선(위험비 0.59 첫 분석)이 있으나 EPCORE DLBCL-1 전체생존은 미충족이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S28",
+                  "S27",
+                  "S30"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "서로 다른 임상이라 직접 비교가 아니다. 판단이 갈려 낮은 쪽인 중으로 둠."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "B세포 악성종양(V1, 비접합 항체와 화학면역요법)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "CD20 x CD3 이중항체(혈액암, 승인은 3종)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 9종이다. rituximab(정맥과 피하 제형), ofatumumab, obinutuzumab, ocrelizumab, ublituximab, ibritumomab tiuxetan(방사면역), epcoritamab, glofitamab, mosunetuzumab이 FDA 라벨에 CD20 지향으로 기재되어 있다(rituximab 바이오시밀러는 제외).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S7",
+              "S8",
+              "S9",
+              "S10",
+              "S14",
+              "S12",
+              "S11",
+              "S13"
+            ]
+          },
+          {
+            "text": "3상 경쟁 프로그램이 2개 이상이다. epcoritamab(EPCORE DLBCL-2 등), mosunetuzumab(CELESTIMO, SUNMO), glofitamab(SKYGLO), odronextamab(OLYMPIA 3상 다수), obinutuzumab(ALLEGORY 등 신장과 루푸스)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32",
+              "S33",
+              "S34",
+              "S35",
+              "S36",
+              "S37"
+            ]
+          },
+          {
+            "text": "대형 제약사가 보유한다: Roche(Genentech), Novartis, AbbVie와 Genmab, Regeneron, Sanofi(DR-0201 인수). 적응증 확장은 신장과 루푸스, 항체 전달 방식(피하주사)으로 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S7",
+              "S12",
+              "S40",
+              "S36"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "자가면역용 신규 모달리티(CD20 x CD3 이중항체, myeloid cell engager)는 2상 이하이다(mosunetuzumab 루푸스 2상, DR-0201 1상).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S38",
+              "S40"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "승인 9종과 3상 다수로 상이다. 신규 모달리티의 자가면역 범위는 2상 이하 프로그램이 2개 이하로 하 기준에 해당한다. 집계 기준일 2026-12-25, 검색: ClinicalTrials.gov(odronextamab, mosunetuzumab, epcoritamab, glofitamab, obinutuzumab, ocrelizumab)와 openFDA 라벨. 약물 단위, 연구자 주도 임상과 중국 개발 약물, rituximab 바이오시밀러는 집계에서 제외했다. odronextamab의 FDA 승인 여부는 조회하지 못했고 EMA EPAR 페이지만 확인했다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "B세포 악성종양(V1, 비접합 항체와 화학면역요법)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 7종(rituximab, ofatumumab, obinutuzumab, ibritumomab, 이중항체 3종)과 3상 다수.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S8",
+                  "S12"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "자가면역과 신경면역 질환(V2, 비접합 항체)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 5종(rituximab, ofatumumab, obinutuzumab, ocrelizumab, ublituximab)과 3상(ALLEGORY 등).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S7",
+                  "S10",
+                  "S37"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "자가면역용 CD20 x CD3와 myeloid cell engager(DR-0201)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "최고 단계 2상, 프로그램 2개 수준(집계 불완전).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S38",
+                  "S40"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "낮은 쪽. 집계 누락 가능성이 있어 하는 잠정이다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "B세포 악성종양(V1, 비접합 항체와 화학면역요법)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "자가면역용 CD20 x CD3와 myeloid cell engager(DR-0201)"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "rituximab 박스 경고는 치명적 주입 반응, 중증 점막피부 반응, B형 간염 재활성화, PML이다. obinutuzumab 박스 경고는 B형 간염 재활성화와 PML이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S8"
+            ]
+          },
+          {
+            "text": "이중항체 박스 경고는 CRS이며 epcoritamab은 ICANS도 포함한다. STARGLO에서 glofitamab 병용군 CRS는 44퍼센트였고 치료 관련 사망 3퍼센트 대 1퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S11",
+              "S13",
+              "S28",
+              "S27"
+            ]
+          },
+          {
+            "text": "다발경화증용 항체는 박스 경고가 없다. ublituximab은 ULTIMATE에서 주입 반응이 47.7퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S25"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "CD20 결핍 사람 환자(CVID5)는 T 비의존 항체 반응이 손상되어 B세포 고갈의 면역 계열 효과를 지지한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29",
+              "S3"
+            ]
+          },
+          {
+            "text": "rituximab을 제외한 MS 항체들은 박스 경고 없이 감염과 면역글로불린 감소 경고(B세포 회복 때까지 모니터링)가 라벨에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S7"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "정상조직 발현은 B세포에 국한되어 비필수 조직이나 B세포 고갈이 감염과 저감마글로불린혈증, 백신 반응 저하를 일으킨다. 박스 경고(HBV, PML, CRS)가 있으나 라벨 지침(전처치, 모니터링)으로 관리되고 CD20 결핍 환자가 생존하므로 중으로 제안한다. 독성에 의한 치료 중단률은 확인하지 못했다. 가장 낮은 범위(이중항체와 박스 경고 항체)를 노드로 둔다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "CD20 x CD3 이중항체(박스 경고 CRS, ICANS)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "CRS와 ICANS 박스 경고, 라벨 지침으로 관리.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S12",
+                  "S11",
+                  "S13"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비접합 항체, 혈액암(rituximab, obinutuzumab: 주입 반응, HBV, PML 박스 경고)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "박스 경고 4종(rituximab) 또는 2종(obinutuzumab).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S8"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "modality",
+            "scope": "다발경화증용 항체(ocrelizumab, ofatumumab, ublituximab)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "박스 경고 없음. 감염, 면역글로불린 감소, PML 경고는 있음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S7",
+                  "S10"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "다발경화증용 항체(ocrelizumab, ofatumumab, ublituximab)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "CD20 x CD3 이중항체(박스 경고 CRS, ICANS)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "혈액암에서 rituximab, obinutuzumab, 이중항체 3종이 대부분의 치료 차수를 이미 채웠다. 다발경화증은 ocrelizumab, ofatumumab, ublituximab이 재발형과 진행형(ocrelizumab)을 채웠다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S12",
+              "S9",
+              "S7"
+            ]
+          },
+          {
+            "text": "자가면역 확장도 이미 선점되었다. obinutuzumab이 루푸스 신염, 소아 신증후군, 막성 신병증, 전신 홍반 루푸스까지 라벨에 올랐다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "미충족은 남아 있다. 이중항체의 DLBCL 대조 3상 전체생존 이점, 피하주사 등 투여 편의, 자가면역에서 조직 내 깊은 B세포 고갈과 면역 재설정(CD20 x CD3, myeloid cell engager)이다. 단 선도 후보가 2상 이상이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S30",
+              "S40",
+              "S38"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "승인 적응증에서 선도 약물이 효능과 투여를 대체로 충족해 하이다. 미충족 영역(깊은 고갈, 진행형 MS, 루푸스)의 신규 모달리티 범위는 중으로 별도 적었다. 낮은 쪽을 노드로 둔다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "승인 적응증(혈액암, 다발경화증, 신장 질환)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "선도 약물이 대부분의 공백을 채움.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S9",
+                  "S8"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "자가면역용 신규 모달리티(깊은 B세포 고갈)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 mosunetuzumab, DR-0201 등이 임상에 진입.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S38",
+                  "S40"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "자가면역용 신규 모달리티(깊은 B세포 고갈)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "승인 적응증(혈액암, 다발경화증, 신장 질환)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "MS4A1(CD20)은 4회 막통과 단백질이며 B세포 표면에서 동종사량체를 이룬다. UniProt는 이 단백질이 B세포 수용체(BCR)의 IgM 사슬과 상호작용하고 저장 조절 칼슘 채널의 구성 요소로 기능한다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "CD20의 세포 단계별 발현 범위(전구 B세포, 형질세포 등)는 이번 조사에서 출처를 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "후속 조사 필요."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "CD20은 B세포의 칼슘 유입과 활성화에 관여하는 막 채널 구성 요소로 기재된다. 사람 CD20 결핍 환자 1명은 T 비의존 항체 반응이 손상되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S29"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "MS4A1 자체의 기능 이상이 아니라 CD20이 B세포 표면 항원이므로 항체가 B세포를 겨냥하는 부착점으로 쓰인다. Reactome은 rituximab:CD20 복합체가 NK 세포에 의한 항체 의존 세포독성(ADCC)으로 B세포를 표적화한다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "항CD20 항체의 효능은 B세포 고갈로 설명되며 자가면역에서는 항체 생성 세포가 아닌 B세포(항원 제시, 사이토카인 분비)를 줄이는 효과가 거론되나, 이번 조사에서 개별 출처를 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "note": "기전 서술은 일반 개념이며 출처 미확인."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "일반가변면역결핍 5형(CVID5, MS4A1 결핍)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "UniProt는 MS4A1 결핍을 CVID5로 기재하고 사람 CD20 결핍 환자 1명에서 T 비의존 항체 반응이 손상되었다고 보고되었다(J Clin Invest 2010). 단일 증례이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S29"
+          ],
+          "note": "가계 재현과 독립 코호트는 이 조사에서 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "비호지킨 림프종(DLBCL, 여포 림프종 등)과 만성 림프구성 백혈병(CLL)",
+        "stage": "승인",
+        "basis": {
+          "text": "RITUXAN 라벨은 비호지킨 림프종과 CLL을, GAZYVA 라벨은 CLL과 여포 림프종을 적응증으로 기재한다. Coiffier 2002는 CHOP 병용에서 완전관해율 76퍼센트 대 63퍼센트, CLL11은 obinutuzumab + chlorambucil의 무진행생존 26.7개월 대 11.1개월(위험비 0.18)을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S8",
+            "S15",
+            "S16"
+          ],
+          "note": "이중항체와 방사면역 약물(ZEVALIN)의 적응증은 아래 항목과 라벨을 따로 참조."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "재발 또는 불응성 DLBCL, 여포 림프종(CD20 x CD3 이중항체)",
+        "stage": "승인",
+        "basis": {
+          "text": "EPKINLY와 COLUMVI는 DLBCL에서, EPKINLY와 LUNSUMIO는 여포 림프종에서 가속승인 또는 승인되었고 3종 모두 CRS 박스 경고가 있다. EPCORE FL-1은 epcoritamab + R2가 R2 대비 PFS 위험비 0.21, 객관 반응률 95퍼센트 대 79퍼센트를 보였다. EPCORE DLBCL-1은 1차 평가변수 전체생존을 충족하지 못했다(위험비 0.96).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S11",
+            "S13",
+            "S28",
+            "S30",
+            "S39"
+          ],
+          "note": "EPCORE DLBCL-1에서 PFS 위험비 0.74(95% CI 0.60-0.92, 신뢰구간이 1을 포함하지 않음)로 유의, 전체생존 위험비 0.96(95% CI 0.77-1.20, P=0.7285)은 유의하지 않음."
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "재발형과 원발진행형 다발경화증",
+        "stage": "승인",
+        "basis": {
+          "text": "OCREVUS(재발형과 원발진행형), KESIMPTA(재발형), BRIUMVI(재발형)가 승인되었다. OPERA는 재발률 0.16 대 0.29, ORATORIO는 12주 확증 장애 진행 32.9퍼센트 대 39.3퍼센트(위험비 0.76)를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S7",
+            "S10",
+            "S22",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "류마티스 관절염, ANCA 연관 혈관염(GPA, MPA), 천포창",
+        "stage": "승인",
+        "basis": {
+          "text": "RITUXAN 라벨은 TNF 억제제 실패 후 류마티스 관절염, GPA와 MPA, 천포창을 적응증으로 기재한다. REFLEX ACR20 51퍼센트 대 18퍼센트, RAVE 6개월 prednisone 없는 관해 64퍼센트 대 53퍼센트(비열등), Ritux 3 완전관해 89퍼센트 대 34퍼센트.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S19",
+            "S17",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "루푸스 신염, 소아 신증후군, 막성 신병증, 전신 홍반 루푸스(obinutuzumab)",
+        "stage": "승인",
+        "basis": {
+          "text": "GAZYVA 라벨은 이 적응증을 기재한다. REGENCY는 완전 신반응 46.4퍼센트 대 33.1퍼센트를 보였다. 반면 rituximab은 LUNAR에서 1차 평가변수를 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S26",
+            "S20"
+          ],
+          "note": "ALLEGORY(NCT04963296, 전신 홍반 루푸스)는 결과가 게시되었으나 이번에 열람하지 못했다."
+        },
+        "variant_ids": [
+          "V2"
+        ],
+        "regions": [
+          "미국(FDA)"
+        ]
+      },
+      {
+        "name": "자가면역 질환(DR-0201, CD20 x myeloid cell engager)",
+        "stage": "임상",
+        "basis": {
+          "text": "Sanofi는 Dren Bio의 DR-0201(CD20 표적 이중특이 myeloid cell engager)을 인수했으며 1상 2건이 진행 중이라고 밝혔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "비접합 항체(rituximab, ofatumumab, obinutuzumab, ocrelizumab, ublituximab)는 CD20에 결합해 B세포를 고갈시킨다. 이중항체(epcoritamab, glofitamab, mosunetuzumab, odronextamab)는 CD20과 CD3를 함께 묶어 T세포가 B세포를 죽이게 한다. 방사면역 약물(ibritumomab tiuxetan)은 CD20 항체에 방사성 핵종을 붙인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S8",
+          "S9",
+          "S12",
+          "S11",
+          "S13",
+          "S14"
+        ]
+      },
+      {
+        "text": "자가면역에서 CD20 x CD3 이중항체와 myeloid cell engager는 조직 내 B세포를 더 깊이 고갈하려는 접근이다. 이 가설은 mosunetuzumab 루푸스 2상과 DR-0201 1상 단계라 검증되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S40"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "rituximab, obinutuzumab, ofatumumab, ocrelizumab, ublituximab이 CD20에 결합한다. 결합 에피토프 구분(1형, 2형)은 이번에 출처를 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S8",
+            "S7",
+            "S9",
+            "S10"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 경로 2개에 속한다: 항원이 B세포 수용체를 활성화해 2차 전령을 만드는 경로(R-HSA-983695)와 rituximab:CD20이 NK 세포 ADCC로 B세포를 표적화하는 경로(R-HSA-9992296).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 질의는 오류로 조회하지 못했다. 마우스 Ms4a1 결손 표현형은 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "Open Targets mousePhenotypes 질의 오류."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "종양 세포주 의존성(DepMap)은 조회하지 않았다. 항체 부착점으로 쓰이므로 의존성은 약리 근거가 아니다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "DepMap 조회 미실시."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "비접합 항체는 ADCC, 보체 의존 세포독성, 직접 세포사멸로 B세포를 줄이고 이중항체는 T세포 매개 살상으로 줄인다. 어느 기전이 임상 효능을 좌우하는지는 약물과 적응증마다 다르며 이번에 개별 출처를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        },
+        {
+          "text": "방사면역 접합체(ibritumomab tiuxetan)는 방사선으로 인접 세포를 죽이는 접근이며 FDA 승인(2002-02-19)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "CD20 결합은 B세포 고갈로 이어지며 항체 반응 감소와 감염 위험 증가, 면역글로불린 감소가 따른다(라벨 경고와 CD20 결핍 보고).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S9",
+            "S29"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "말초혈 B세포 수는 라벨이 감염과 면역글로불린 감소 모니터링 맥락에서 다룬다. 개별 약력학 임계값은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S7"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "CD20 발현 소실이나 감소를 통한 내성은 일반 개념이나 이번 조사에서 출처를 확인하지 못했다. CD19, BCMA 표적 약물이 대안이다(CD19, TNFRSF17 파일 참조).",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "후속 조사 필요."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "CD20은 BCR과 함께 칼슘 유입을 조절하는 것으로 알려져 있으며, 항체가 결합하면 신호 변화보다는 B세포 제거가 주된 약리이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome UniProt 매핑에서 MS4A1이 속한 경로 2개를 확인했다. SIGNOR와 WikiPathways는 조회하지 않았다. edge는 경로 소속 수준 2건이며 효과 방향은 확인하지 못했다.",
+        "edges": [
+          {
+            "source": "MS4A1",
+            "target": "B세포 수용체 항원 자극과 2차 전령 생성(R-HSA-983695)",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "경로 소속 수준. 방향 미확인",
+            "db_id": "R-HSA-983695"
+          },
+          {
+            "source": "MS4A1",
+            "target": "rituximab:CD20 NK 세포 ADCC(R-HSA-9992296)",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "rituximab과 CD20의 결합이 B세포를 NK 세포 표적으로 만드는 경로. 약물 의존 경로",
+            "db_id": "R-HSA-9992296"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "CD20 표적 모달리티(비접합 항체, CD3 이중항체, 방사면역 접합체, myeloid cell engager)의 작용 지점과 B세포 고갈 경로를 나란히 보이는 그림",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "사람 CD20 결핍은 환자 1명에서 T 비의존 항체 반응 손상으로 보고되었고 UniProt가 CVID5로 기재한다. 가계 재현이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S3"
+          ]
+        },
+        {
+          "text": "Open Targets의 상위 연관 질환(CLL 0.628, 다발경화증 0.622, DLBCL 0.622, 류마티스 관절염 0.622)에는 유전 연관 데이터 유형이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "Open Targets 점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "이 표적의 치료 근거는 유전 인과가 아니라 B세포 고갈 약리이다. 유전 기둥이 낮아도 임상 검증에는 영향이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S9"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과만 가리킨다(2026-12-25 사용자 결정). 단일 증례라 하로 제안한다. 치료 적응증 지지는 indication_support에 따로 적었다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "CD20 결핍이 항체 반응을 낮추는 방향은 B세포 고갈 약리의 안전성 방향과 일치하나, 혈액암과 자가면역 적응증을 직접 지지하는 인간 유전 근거는 없다.",
+        "source_ids": [
+          "S29",
+          "S2"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Reactome은 rituximab:CD20이 NK 세포 ADCC로 B세포를 표적화하는 경로를 기재한다. 약리적 B세포 고갈이 임상에서 반복 검증되었으므로 전임상 가설은 임상으로 사실상 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S15",
+            "S22"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "마우스 결손과 전임상 종양 모델 자료는 이번에 확인하지 못했다(Open Targets 마우스 표현형 질의 오류).",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "임상 검증이 전임상 근거를 대체하므로 전임상 기둥은 근거 부족으로 중으로 제안한다. 자료를 모으면 상향될 수 있다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "rituximab(1997-11-26 최초 승인)과 이후 약물들이 무작위 3상에서 B세포 악성종양과 자가면역 질환의 1차 평가변수를 충족했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S16",
+            "S22",
+            "S24",
+            "S5"
+          ]
+        },
+        {
+          "text": "독립된 다수 약물과 질환에서 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S26",
+            "S19"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "rituximab은 LUNAR(루푸스 신염)에서 1차 평가변수를 충족하지 못했고 OLYMPUS(원발진행형 MS)에서 시간 평가변수가 유의하지 않았다. CD20 x CD3 이중항체는 EPCORE DLBCL-1 전체생존을 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S21",
+            "S30"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "가장 앞선 범위를 노드에 둔다(8항). 음성 무작위 시험(LUNAR, OLYMPUS)은 하위 범위가 아니라 counter_evidence에 적었다. 하 등급의 정의(대조군 비교 자료 없음)가 음성 시험과 맞지 않아서이다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "B세포 악성종양(V1, 비접합 항체와 화학면역요법)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "Coiffier 2002, CLL11 충족과 승인 다수.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S15",
+                "S16",
+                "S5"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "variant",
+          "scope": "자가면역과 신경면역 질환(V2, 비접합 항체)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "OPERA, ORATORIO, ASCLEPIOS, ULTIMATE, REGENCY 충족과 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S22",
+                "S24",
+                "S25",
+                "S26"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "CD20 x CD3 이중항체(혈액암, 승인은 3종)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "EPCORE FL-1과 STARGLO 충족, EPCORE DLBCL-1 전체생존 미충족.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S28",
+                "S27",
+                "S30"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "서로 다른 임상이라 직접 비교가 아니다."
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "B세포 악성종양(V1, 비접합 항체와 화학면역요법)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "CD20 x CD3 이중항체(혈액암, 승인은 3종)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "종양과 자가면역 동물 모델의 사람 외삽 한계는 이번에 개별 출처를 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "항체의 영장류 교차 반응성은 이번에 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "후속 조사 필요."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "B세포 고갈과 면역글로불린 감소 모니터링이 라벨에 다루어진다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S7"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "rituximab 효능이 질환에 따라 갈린다. LUNAR(루푸스 신염)과 OLYMPUS(원발진행형 MS)는 음성이고 REFLEX, RAVE, Ritux 3은 양성이다. 서로 다른 임상이라 직접 비교가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S21",
+          "S19",
+          "S17",
+          "S18"
+        ],
+        "note": "cross_trial_not_comparable"
+      },
+      {
+        "text": "EPCORE DLBCL-1은 PFS 위험비가 유의(0.74, 95% CI 0.60-0.92)했으나 1차 평가변수 전체생존 위험비는 유의하지 않았다(0.96, 95% CI 0.77-1.20). 대조군이 연구자 선택 화학요법이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S39"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "CD20 x CD3 이중항체가 DLBCL 후기 치료에서 전체생존 이점을 보일 수 있는가. EPCORE DLBCL-1 외 SUNMO, EPCORE DLBCL-2, SKYGLO가 판단 근거를 더한다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S30",
+          "S34",
+          "S32",
+          "S35"
+        ]
+      },
+      {
+        "text": "자가면역에서 깊은 B세포 고갈이 현재 승인 약물 대비 임상 이점을 주는가. mosunetuzumab 루푸스 2상과 DR-0201 1상이 첫 자료이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S38",
+          "S40"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "비접합 항CD20 항체(rituximab, ofatumumab, obinutuzumab, ocrelizumab, ublituximab)",
+        "binding_site": "CD20 세포외 고리",
+        "resistance": "내성 기전은 이번 조사에서 출처 미확인",
+        "assessment": {
+          "text": "무작위 3상과 FDA 승인 5종으로 입증되었다. 혈액암과 자가면역(다발경화증, 혈관염, 신장 질환) 모두에서 B세포 고갈이 효능의 중심이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S8",
+            "S9",
+            "S7",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "modality": "CD20 x CD3 이중항체(epcoritamab, glofitamab, mosunetuzumab, odronextamab)",
+        "binding_site": "CD20과 CD3 동시 결합",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "epcoritamab, glofitamab, mosunetuzumab이 FDA 승인(일부 가속승인)이다. EPCORE FL-1은 충족했고 EPCORE DLBCL-1은 전체생존을 충족하지 못했다. odronextamab은 EMA EPAR 페이지만 확인했고 FDA 상태는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S11",
+            "S13",
+            "S28",
+            "S30",
+            "S41"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "방사면역 접합체(ibritumomab tiuxetan)",
+        "binding_site": "CD20 세포외 고리",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "ZEVALIN은 2002-02-19 FDA 승인이다. 현재 사용 범위는 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "CD20 x myeloid cell engager(DR-0201)",
+        "binding_site": "CD20과 골수계 세포 수용체 동시 결합",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "Sanofi가 Dren Bio에서 인수한 이중특이 myeloid cell engager이며 1상 2건이 진행 중이다. 작용 가설은 회사 설명 수준이다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S40"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "소분자",
+        "binding_site": "해당 없음",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "Open Targets 개발 가능성 정보에서 소분자 승인 또는 임상 약물은 이번에 확인하지 못했고 항체 계열이 승인을 차지한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 CD20이 B세포에서 발현된다고 기재한다. 생명 유지 비면역 조직의 발현은 확인하지 못했다. 단일세포 또는 면역조직화학 자료는 이번에 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "on-target 효과는 B세포 고갈이다. 라벨은 감염, 저감마글로불린혈증, B형 간염 재활성화, PML을 경고한다. rituximab은 치명적 주입 반응과 중증 점막피부 반응이 박스 경고에 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S9",
+            "S7"
+          ]
+        },
+        {
+          "text": "이중항체는 CRS 박스 경고가 있고 epcoritamab은 ICANS도 포함한다. STARGLO에서 glofitamab 병용군 CRS는 44퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S11",
+            "S13",
+            "S27"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "CD20 항체 계열에 B형 간염 재활성화와 PML 경고가 반복된다(rituximab, obinutuzumab 박스 경고).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S8"
+          ]
+        },
+        {
+          "text": "CD3 이중항체 계열의 CRS는 CD3E 파일의 공통 항목이기도 하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S11",
+            "S13"
+          ],
+          "note": "CD3E 파일은 작성 시점에 저장소에 없어 교차 참조를 확인하지 못했다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거를 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "용량별 독성 비교 자료 미조사."
+      },
+      "toxicity_items": [
+        {
+          "event": "치명적 주입 반응, 중증 점막피부 반응, B형 간염 재활성화, PML(박스 경고)",
+          "rate": "수치 미확인(박스 경고 항목)",
+          "drug": "rituximab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "rituximab 라벨 박스 경고 4항목이다. B세포 고갈과 항체 투여 반응에 연관되며 용량 의존성은 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "B형 간염 재활성화, PML(박스 경고)",
+          "rate": "수치 미확인(박스 경고 항목)",
+          "drug": "obinutuzumab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "obinutuzumab 라벨 박스 경고 2항목이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "event": "CRS 박스 경고(epcoritamab은 ICANS 포함)",
+          "rate": "STARGLO glofitamab 병용군 CRS 44퍼센트, glofitamab 또는 rituximab 관련 사망 3퍼센트 대 1퍼센트",
+          "drug": "glofitamab, epcoritamab, mosunetuzumab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "CD3 이중항체의 CRS는 T세포 활성화에서 오는 계열 독성이다. STARGLO 사망 비교는 서로 다른 약물군 간 비교이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S11",
+              "S13",
+              "S27"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "주입 반응(ublituximab)",
+          "rate": "47.7퍼센트(ULTIMATE)",
+          "drug": "ublituximab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "주입 반응이 ULTIMATE에서 47.7퍼센트였다. 다발경화증용 ublituximab 라벨에 박스 경고는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S10"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "T 비의존 항체 반응 손상(CD20 결핍)",
+          "rate": "단일 증례",
+          "drug": "CD20 결핍(유전)",
+          "attribution": "on_target",
+          "basis": {
+            "text": "유전적 CD20 결핍은 항체 반응을 낮추어 B세포 고갈의 면역 계열 효과 방향과 일치한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29"
+            ]
+          },
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "CD20 발현 조건",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S5"
+          ],
+          "note": "적응증별 CD20 양성률은 이번에 확인하지 못했다. rituximab 라벨의 CD20 양성 조건은 별도 확인이 필요하다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "rituximab, obinutuzumab(B세포 악성종양)",
+          "criterion": "CD20 양성 B세포 림프종 또는 CLL",
+          "assay": "미확인",
+          "source_ids": [
+            "S5",
+            "S8"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "라벨의 CD20 양성 표기 여부는 이번에 개별 확인하지 못했다."
+        },
+        {
+          "program": "ocrelizumab, ofatumumab, ublituximab(다발경화증)",
+          "criterion": "바이오마커 조건 없음(재발형 또는 원발진행형 진단)",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S9",
+            "S7",
+            "S10"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단 승인 정보는 이번 조사에서 조회하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "이번 조사에서 적응증별 환자 수를 산출하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "programs": [
+        {
+          "drug": "rituximab (RITUXAN, RITUXAN HYCELA)",
+          "company": "Genentech(Roche)",
+          "modality": "항CD20 항체(정맥, 피하)",
+          "highest_phase": "승인",
+          "line": "NHL, CLL, 류마티스 관절염, GPA와 MPA, 천포창",
+          "indication": "B세포 악성종양, 자가면역",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 최초 승인 1997-11-26(RITUXAN), 라벨 유효 2026-11-13",
+          "source_ids": [
+            "S5",
+            "S6"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ],
+          "note": "바이오시밀러는 이번에 조회하지 않았다."
+        },
+        {
+          "drug": "ofatumumab (KESIMPTA, ARZERRA)",
+          "company": "Novartis",
+          "modality": "항CD20 항체",
+          "highest_phase": "승인",
+          "line": "재발형 다발경화증(피하), CLL(ARZERRA)",
+          "indication": "다발경화증, CLL",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 승인(ARZERRA 2009-10-26, KESIMPTA 2020-08-20), KESIMPTA 라벨 2026-04-01",
+          "source_ids": [
+            "S7",
+            "S24"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "obinutuzumab (GAZYVA)",
+          "company": "Genentech(Roche)",
+          "modality": "항CD20 항체(글리코엔지니어링)",
+          "highest_phase": "승인",
+          "line": "CLL, 여포 림프종, 루푸스 신염, 소아 신증후군, 막성 신병증, 전신 홍반 루푸스",
+          "indication": "B세포 악성종양, 신장과 루푸스",
+          "key_trials": [
+            "NCT04963296"
+          ],
+          "status": "FDA 최초 승인 2013-11-01, 라벨 2026-12-11. ALLEGORY 3상 결과 게시(미열람)",
+          "source_ids": [
+            "S8",
+            "S16",
+            "S26",
+            "S37"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "ocrelizumab (OCREVUS)",
+          "company": "Genentech(Roche)",
+          "modality": "항CD20 인간화 항체",
+          "highest_phase": "승인",
+          "line": "재발형과 원발진행형 다발경화증",
+          "indication": "다발경화증",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 승인 2017-03-28, 라벨 2026-11-13",
+          "source_ids": [
+            "S9",
+            "S22",
+            "S23"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "ublituximab (BRIUMVI)",
+          "company": "TG Therapeutics",
+          "modality": "항CD20 항체(글리코엔지니어링)",
+          "highest_phase": "승인",
+          "line": "재발형 다발경화증",
+          "indication": "다발경화증",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 승인 2022-12-28, 라벨 2026-02-19",
+          "source_ids": [
+            "S10",
+            "S25"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "ibritumomab tiuxetan (ZEVALIN)",
+          "company": "미확인",
+          "modality": "방사면역 접합체",
+          "highest_phase": "승인",
+          "line": "여포 림프종 등(라벨 기준)",
+          "indication": "B세포 림프종",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "FDA 승인 2002-02-19, 라벨 2023-04-25",
+          "source_ids": [
+            "S14"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "epcoritamab (EPKINLY)",
+          "company": "Genmab, AbbVie",
+          "modality": "CD20 x CD3 이중항체",
+          "highest_phase": "승인",
+          "line": "재발 또는 불응성 DLBCL(가속승인), 여포 림프종",
+          "indication": "DLBCL, 여포 림프종",
+          "key_trials": [
+            "NCT04628494",
+            "NCT05409066",
+            "NCT05578976"
+          ],
+          "status": "FDA 승인 2023-05-19, 라벨 2026-06-22. EPCORE DLBCL-1은 1차 평가변수 전체생존 미충족, EPCORE FL-1 충족, DLBCL-2 3상 진행",
+          "source_ids": [
+            "S12",
+            "S30",
+            "S31",
+            "S32",
+            "S39",
+            "S28"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "glofitamab (COLUMVI)",
+          "company": "Genentech(Roche)",
+          "modality": "CD20 x CD3 이중항체",
+          "highest_phase": "승인",
+          "line": "3차 이상 DLBCL(가속승인)",
+          "indication": "DLBCL",
+          "key_trials": [
+            "NCT06047080"
+          ],
+          "status": "FDA 승인 2023-06-15, 라벨 2026-11-30. SKYGLO 3상 1차 평가 완료 예정 2027-10",
+          "source_ids": [
+            "S11",
+            "S35",
+            "S27"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "mosunetuzumab (LUNSUMIO)",
+          "company": "Genentech(Roche)",
+          "modality": "CD20 x CD3 이중항체",
+          "highest_phase": "승인",
+          "line": "여포 림프종(가속승인)",
+          "indication": "여포 림프종, 전신 홍반 루푸스(2상)",
+          "key_trials": [
+            "NCT04712097",
+            "NCT05171647",
+            "NCT07598396"
+          ],
+          "status": "FDA 승인 2022-12-22, 라벨 2026-06-29. CELESTIMO와 SUNMO 3상, 루푸스 2상 모집 중",
+          "source_ids": [
+            "S13",
+            "S33",
+            "S34",
+            "S38"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국(FDA)"
+          ]
+        },
+        {
+          "drug": "odronextamab",
+          "company": "Regeneron",
+          "modality": "CD20 x CD3 이중항체",
+          "highest_phase": "3상",
+          "line": "여포 림프종, DLBCL",
+          "indication": "B세포 림프종",
+          "key_trials": [
+            "NCT06091254"
+          ],
+          "status": "3상 5건 중 OLYMPIA(NCT06091254) 모집 중. EMA EPAR 페이지(Ordspono)가 있으나 FDA 상태는 확인하지 못함",
+          "source_ids": [
+            "S36",
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "FDA 승인 여부 미확인."
+        },
+        {
+          "drug": "DR-0201",
+          "company": "Sanofi(Dren Bio에서 인수)",
+          "modality": "CD20 x myeloid cell engager",
+          "highest_phase": "1상",
+          "line": "자가면역 질환",
+          "indication": "자가면역",
+          "key_trials": [
+            "미확인"
+          ],
+          "status": "1상 2건 진행 중(회사 발표). 인수 2025-03-20",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "임상 등록 번호는 이번에 확인하지 못했다."
+        }
+      ],
+      "note": "집계 기준일 2026-12-25. 검색: ClinicalTrials.gov(odronextamab, mosunetuzumab, epcoritamab, glofitamab, obinutuzumab, ocrelizumab)와 openFDA 라벨, Drugs@FDA. 약물 단위로 집계했다. 연구자 주도 임상과 중국 개발 약물, rituximab 바이오시밀러는 집계하지 않았다. CD19 표적(CD19 파일), BCMA 표적(TNFRSF17 파일), CD3 이중항체 일반(CD3E 파일)은 해당 파일을 본다."
+    },
+    "lead_assets": [
+      {
+        "drug": "epcoritamab (EPCORE DLBCL-1)",
+        "trial_id": "NCT04628494",
+        "metrics": [
+          {
+            "name": "전체생존 중앙값(1차 평가변수)",
+            "value": "11.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 7.8-15.7",
+            "arm": "epcoritamab",
+            "population": "재발 또는 불응성 DLBCL, 73퍼센트가 2개 이상 선행 치료",
+            "trial_id": "NCT04628494",
+            "source_ids": [
+              "S30"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값(1차 평가변수)",
+            "value": "10.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 9.0-12.5",
+            "arm": "연구자 선택 화학요법",
+            "population": "같은 임상 대조군",
+            "trial_id": "NCT04628494",
+            "source_ids": [
+              "S30"
+            ]
+          },
+          {
+            "name": "전체생존 위험비",
+            "value": "0.96",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.77-1.20",
+            "arm": "epcoritamab 대 화학요법",
+            "trial_id": "NCT04628494",
+            "source_ids": [
+              "S30",
+              "S39"
+            ],
+            "note": "통계적으로 유의하지 않음(P=0.7285)",
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "PFS 위험비",
+            "value": "0.74",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.60-0.92",
+            "arm": "epcoritamab 대 화학요법",
+            "trial_id": "NCT04628494",
+            "source_ids": [
+              "S39"
+            ],
+            "note": "신뢰구간이 1을 포함하지 않아 유의. 보도자료는 P값을 제시하지 않음",
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "EPCORE DLBCL-1은 PFS 위험비는 유의했으나 1차 평가변수 전체생존 위험비는 유의하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S39"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "epcoritamab + lenalidomide + rituximab (EPCORE FL-1)",
+        "trial_id": "NCT05409066",
+        "metrics": [
+          {
+            "name": "PFS 위험비",
+            "value": "0.21",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "epcoritamab + R2 대 R2",
+            "population": "재발 또는 불응성 여포 림프종",
+            "trial_id": "NCT05409066",
+            "source_ids": [
+              "S28"
+            ],
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "객관 반응률",
+            "value": "95",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "epcoritamab + R2",
+            "population": "같은 임상",
+            "trial_id": "NCT05409066",
+            "source_ids": [
+              "S28"
+            ]
+          },
+          {
+            "name": "객관 반응률",
+            "value": "79",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "R2 대조군",
+            "population": "같은 임상",
+            "trial_id": "NCT05409066",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 세부는 이번에 열람하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "glofitamab + GemOx (STARGLO)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "전체생존 위험비(1차 분석)",
+            "value": "0.59",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "arm": "glofitamab + GemOx 대 rituximab + GemOx",
+            "population": "재발 또는 불응성 DLBCL",
+            "source_ids": [
+              "S27"
+            ],
+            "note": "등록 번호와 신뢰구간은 이번에 확인하지 못했다.",
+            "effect_measure": "hazard_ratio"
+          },
+          {
+            "name": "사이토카인 방출 증후군",
+            "value": "44",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "unit": "퍼센트",
+            "arm": "glofitamab + GemOx",
+            "population": "같은 임상",
+            "source_ids": [
+              "S27"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "glofitamab 또는 rituximab 관련 사망이 3퍼센트 대 1퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ocrelizumab (OPERA II)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "연간 재발률",
+            "value": "0.16",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "ocrelizumab",
+            "population": "재발형 다발경화증",
+            "source_ids": [
+              "S22"
+            ],
+            "note": "OPERA I과 II 통합 논문 기준. 등록 번호는 이번에 확인하지 못했다."
+          },
+          {
+            "name": "연간 재발률",
+            "value": "0.29",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "interferon beta-1a",
+            "population": "같은 임상 대조군",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "OPERA 주입 반응 등 안전성 세부는 라벨에서 확인했고 박스 경고는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "CHOP(Coiffier 2002 대조군, 고령 DLBCL)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "완전관해율",
+            "value": "63",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "CHOP",
+            "population": "고령 미치료 DLBCL",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "regimen": "chlorambucil + rituximab(CLL11 대조군)",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "PFS 위험비(obinutuzumab + chlorambucil 대 rituximab + chlorambucil)",
+            "value": "0.39",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "arm": "obinutuzumab 대 rituximab",
+            "population": "동반 질환이 있는 CLL",
+            "source_ids": [
+              "S16"
+            ],
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "source_ids": [
+          "S16"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "rituximab 루푸스 신염(LUNAR)",
+        "stage_stopped": "무작위 시험 1차 평가변수 미충족",
+        "reason": {
+          "text": "LUNAR에서 rituximab은 1차 평가변수를 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20"
+          ]
+        },
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "program": "rituximab 원발진행형 다발경화증(OLYMPUS)",
+        "stage_stopped": "무작위 시험 1차 평가변수 비유의",
+        "reason": {
+          "text": "OLYMPUS에서 장애 진행까지 시간이 대조와 유의하게 다르지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        },
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "program": "epcoritamab EPCORE DLBCL-1 전체생존",
+        "stage_stopped": "3상 1차 평가변수 미충족",
+        "reason": {
+          "text": "1차 평가변수 전체생존 위험비 0.96(95% CI 0.77-1.20, P=0.7285). PFS 위험비는 0.74(95% CI 0.60-0.92)로 유의했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S39"
+          ]
+        },
+        "source_ids": [
+          "S30",
+          "S39"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "비접합 항체 영역은 승인 약물이 많고 바이오시밀러가 가능해 신규 진입 여지가 사실상 없다. 열려 있는 곳은 이중항체의 3상 확증(DLBCL 전체생존), 자가면역의 깊은 B세포 고갈, 투여 편의이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30",
+          "S38",
+          "S40"
+        ]
+      },
+      {
+        "text": "CD19(CD19 파일)와 BCMA(TNFRSF17 파일) 표적 이중항체와 세포치료가 CD20 이중항체와 B세포 질환에서 경쟁한다. 비교는 해당 파일을 본다.",
+        "kind": "analysis",
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "EPCORE DLBCL-2(epcoritamab + R-CHOP, 미치료 DLBCL) 3상 1차 평가 완료",
+        "why_it_matters": "CD20 x CD3 이중항체가 1차 치료로 이동해 표준 R-CHOP 대비 우월성을 보이는지 판단하는 첫 대조 3상이다. EPCORE DLBCL-1에서 전체생존을 충족하지 못한 뒤라 의미가 크다.",
+        "expected_date": "2027-06(등록 정보상 1차 평가 완료 예정)",
+        "source_ids": [
+          "S32",
+          "S30"
+        ]
+      },
+      {
+        "event": "SKYGLO(glofitamab + Pola-R-CHP) 3상 1차 평가 완료",
+        "why_it_matters": "같은 1차 치료 DLBCL에서 다른 이중항체의 대조 3상 결과를 비교하는 근거이다(직접 비교는 아니다).",
+        "expected_date": "2027-10(등록 정보상 1차 평가 완료 예정)",
+        "source_ids": [
+          "S35"
+        ]
+      },
+      {
+        "event": "CELESTIMO 3상 결과",
+        "why_it_matters": "mosunetuzumab + lenalidomide가 rituximab + lenalidomide 대비 우월한지 보여준다.",
+        "expected_date": "미확인(등록 상 1차 평가 완료일 2026-06-03, 결과 미게시)",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "event": "자가면역 CD20 x CD3와 myeloid cell engager 초기 자료",
+        "why_it_matters": "조직 내 깊은 B세포 고갈이 현재 승인 약물 대비 임상 이점을 주는지 처음 가리는 자료이다.",
+        "expected_date": "미확인(mosunetuzumab 루푸스 2상 1차 평가 완료 예정 2028-08)",
+        "source_ids": [
+          "S38",
+          "S40"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Dren Bio",
+        "country": "미확인",
+        "stage": "1상(DR-0201은 Sanofi로 이전)",
+        "funding": {
+          "text": "조달 내역은 이번에 확인하지 못했다. DR-0201을 Sanofi에 매각한 사실만 확인했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S40"
+          ]
+        },
+        "source_ids": [
+          "S40"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-03-20",
+        "licensor": "Dren Bio",
+        "licensee": "Sanofi",
+        "asset": "DR-0201(CD20 표적 이중특이 myeloid cell engager) 인수",
+        "upfront": "6억 달러",
+        "milestones": "최대 13억 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S40"
+        ],
+        "note": "Sanofi 보도자료에서 선급과 마일스톤 항목을 확인했다. 후보 보고서의 총 19억 달러는 원문 합계가 아니라 두 항목의 단순 합(산출값)이다. 후보 보고서는 MS4A1 관련 딜을 2건으로 적었으나 이번 조사에서 두 번째 건은 찾지 못했다.",
+        "deal_type": "acquisition",
+        "value_total": "미확인(원문 합계 미표기. 단순 합 19억 달러는 산출값)",
+        "date_precision": "day"
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 소진(2027-01-22까지 재개 불가)으로 조회하지 못했다. 특허 정보 없음이 아니라 미조회이다. patents는 비워 두었다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "CD20 x CD3 이중항체가 DLBCL 대조 3상(EPCORE DLBCL-2, SKYGLO 등)에서도 전체생존 이점을 보이지 못하면 이중항체의 1차 치료 이동 가설이 약해진다. EPCORE DLBCL-1에서 PFS는 유의했으나 전체생존이 비유의였다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30",
+          "S32",
+          "S35"
+        ]
+      },
+      {
+        "text": "자가면역에서 깊은 B세포 고갈 모달리티가 승인된 비접합 항체(ocrelizumab, ofatumumab, ublituximab, obinutuzumab) 대비 증분 이점을 보이지 못하면 차별화 여지가 사라진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S40",
+          "S9"
+        ]
+      },
+      {
+        "text": "이중항체 CRS와 감염 독성이 라벨 지침으로 관리되지 않으면 자가면역 확장이 어렵다(CRS 박스 경고).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12",
+          "S11",
+          "S13"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "EPCORE DLBCL-2 3상 1차 평가 완료",
+        "expected_date": "2027-06",
+        "source_ids": [
+          "S32"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "SKYGLO 3상 1차 평가 완료",
+        "expected_date": "2027-10",
+        "source_ids": [
+          "S35"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "CELESTIMO 3상 결과 게시",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S33"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 자산이 비접합 항체인지 이중항체인지 myeloid cell engager인지에 따라 근거 범위가 다르다. 어느 모달리티의 어떤 대조 자료인가.",
+      "이중항체의 전체생존 이점은 대조 3상에서 확인되었는가(EPCORE DLBCL-1은 미충족, PFS만 유의).",
+      "자가면역 적응증에서 현재 승인 약물 대비 증분 효능과 안전성(CRS, 감염, 면역글로불린 감소)은 무엇인가.",
+      "CD20 발현 소실과 CD19 또는 BCMA 표적으로의 전환이 내성 경로로 확인되었는가(CD19, TNFRSF17 파일 참조).",
+      "rituximab 바이오시밀러와 피하 제형 등 투여 방식이 경쟁 구도에 미치는 영향은 무엇인가(이번에 조회하지 않음).",
+      "특허 상태(조성물, 용도, 투여법)는 어떠한가(이번에 접근 불가).",
+      "EPCORE DLBCL-1 PFS 위험비의 P값과 후속 규제기관 입장은 무엇인가(보도자료에는 P값이 없음)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "CD20 가설은 검증되었는가.",
+        "answer_logic": {
+          "text": "rituximab 이후 혈액암과 다발경화증, 혈관염, 천포창, 루푸스 신염에서 무작위 3상과 FDA 승인 다수가 있다. 다만 rituximab은 루푸스 신염과 원발진행형 MS에서 음성이었고 이중항체는 EPCORE DLBCL-1 전체생존을 충족하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S22",
+            "S26",
+            "S20",
+            "S30"
+          ]
+        }
+      },
+      {
+        "question": "인간 유전학 근거는 있는가.",
+        "answer_logic": {
+          "text": "CD20 결핍이 단일 증례로 보고되었을 뿐 질환 연관 유전 근거는 없다. 이 표적의 근거는 B세포 고갈 약리에서 온다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S2"
+          ]
+        }
+      },
+      {
+        "question": "CD3E와 CD19 파일과의 관계는 무엇인가.",
+        "answer_logic": {
+          "text": "CD20 x CD3 이중항체는 이 파일에서 CD20 쪽 근거와 임상을 다루고 CD3E 공통 위험(CRS)은 CD3E 파일을, CD19 표적 약물(blinatumomab, tafasitamab, inebilizumab)은 CD19 파일을 본다. CD3E 파일은 작성 시점에 저장소에 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S11",
+            "S13"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "MS4A1 연관 질환. 마우스 표현형 질의는 오류로 미조회.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Reactome",
+        "type": "데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "MS4A1 경로 2개. 버전 99.",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "name": "openFDA 라벨과 Drugs@FDA",
+        "type": "데이터베이스",
+        "vendor_or_source": "FDA",
+        "note": "RITUXAN, GAZYVA, OCREVUS, KESIMPTA, BRIUMVI, EPKINLY, COLUMVI, LUNSUMIO, ZEVALIN 라벨",
+        "source_ids": [
+          "S5",
+          "S12"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "11807147",
+        "title": "CHOP chemotherapy plus rituximab compared with CHOP alone in elderly patients with diffuse large-B-cell lymphoma",
+        "why": "rituximab 최초 대조 3상 근거",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "24401022",
+        "title": "Obinutuzumab plus chlorambucil in patients with CLL and coexisting conditions",
+        "why": "obinutuzumab CLL 3상",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "28002679",
+        "title": "Ocrelizumab versus Interferon Beta-1a in Relapsing Multiple Sclerosis",
+        "why": "자가면역 쪽 대표 3상",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "28002688",
+        "title": "Ocrelizumab versus Placebo in Primary Progressive Multiple Sclerosis",
+        "why": "원발진행형 MS 3상",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "39927615",
+        "title": "Efficacy and Safety of Obinutuzumab in Active Lupus Nephritis",
+        "why": "루푸스 신염 3상 충족",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "22231479",
+        "title": "Efficacy and safety of rituximab in patients with active proliferative lupus nephritis",
+        "why": "음성 무작위 시험",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "39550172",
+        "title": "Glofitamab plus gemcitabine and oxaliplatin versus rituximab-GemOx for relapsed or refractory DLBCL",
+        "why": "이중항체 DLBCL 무작위 3상",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "41371238",
+        "title": "Epcoritamab, lenalidomide, and rituximab versus lenalidomide and rituximab for relapsed or refractory follicular lymphoma",
+        "why": "이중항체 여포 림프종 3상",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "20038800",
+        "title": "CD20 deficiency in humans results in impaired T cell-independent antibody responses",
+        "why": "인간 유전학 단일 증례",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "B세포 악성종양(CD20 양성 림프종과 CLL)",
+      "category": "기타",
+      "description": {
+        "text": "CD20은 B세포 림프종과 CLL의 치료 표적이다. rituximab, obinutuzumab, 이중항체 3종, 방사면역 약물이 승인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S8",
+          "S12"
+        ]
+      },
+      "biomarker": "CD20 양성(라벨 조건 미확인)",
+      "modalities": [
+        "비접합 항체",
+        "CD20 x CD3 이중항체",
+        "방사면역 접합체"
+      ],
+      "source_ids": [
+        "S5",
+        "S8",
+        "S12",
+        "S14"
+      ],
+      "note": "혈액암 범위. 이중항체 범위는 별도 모달리티 범위로 등급을 달리 제안했다."
+    },
+    {
+      "id": "V2",
+      "name": "자가면역과 신경면역 질환(다발경화증, 혈관염, 천포창, 루푸스, 신장 질환)",
+      "category": "기타",
+      "description": {
+        "text": "B세포를 고갈시키는 CD20 항체가 다발경화증, ANCA 혈관염, 천포창, 류마티스 관절염, 루푸스 신염에서 승인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S7",
+          "S10",
+          "S5",
+          "S8"
+        ]
+      },
+      "biomarker": "해당 없음",
+      "modalities": [
+        "비접합 항체",
+        "CD20 x CD3 이중항체(2상)",
+        "CD20 x myeloid cell engager(1상)"
+      ],
+      "source_ids": [
+        "S9",
+        "S7",
+        "S10",
+        "S5",
+        "S8"
+      ],
+      "note": "음성 시험(LUNAR, OLYMPUS)이 있어 질환별 차이가 크다."
+    },
+    {
+      "id": "V3",
+      "name": "MS4A1 결핍(CVID5, 생식세포 변이)",
+      "category": "변이",
+      "description": {
+        "text": "UniProt는 MS4A1 결핍을 CVID5로 기재하고 사람 CD20 결핍 환자 1명이 보고되었다. 치료 대상이 아니라 유전 근거 범위이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S29"
+        ]
+      },
+      "biomarker": "해당 없음",
+      "modalities": [
+        "해당 없음"
+      ],
+      "source_ids": [
+        "S3",
+        "S29"
+      ],
+      "note": "인간 유전학 기둥에만 사용한다. 4개 축 등급 대상이 아니다."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S2",
+      "type": "open_targets",
+      "value": "ENSG00000156738",
+      "title": "Open Targets Platform MS4A1 타깃 레코드. 데이터 릴리스 26.12",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000156738"
+    },
+    {
+      "id": "S3",
+      "type": "other",
+      "value": "UniProt P11836",
+      "title": "UniProtKB MS4A1(B-lymphocyte antigen CD20) 엔트리. 기능, 소단위, 조직 특이성, 질환(CVID5)",
+      "accessed": "2026-12-25",
+      "url": "https://rest.uniprot.org/uniprotkb/P11836.json"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "UniProt P11836 매핑",
+      "title": "Reactome ContentService: P11836이 속한 경로 2개(R-HSA-983695, R-HSA-9992296). 데이터베이스 버전 99",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P11836/pathways?species=9606"
+    },
+    {
+      "id": "S5",
+      "type": "fda_label",
+      "value": "BLA103705 RITUXAN 라벨 유효 2026-11-13",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: RITUXAN(rituximab). 적응증, 경고. 최초 승인 1997-11-26",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22rituximab%22"
+    },
+    {
+      "id": "S6",
+      "type": "fda_label",
+      "value": "BLA761064 RITUXAN HYCELA 라벨 유효 2026-09-23",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: RITUXAN HYCELA(rituximab). 적응증, 경고. 최초 승인 미확인(이번에 승인 이력 미조회)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22rituximab%22"
+    },
+    {
+      "id": "S7",
+      "type": "fda_label",
+      "value": "BLA125326 KESIMPTA 라벨 유효 2026-04-01",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: KESIMPTA(ofatumumab). 적응증, 경고. 최초 승인 Arzerra 2009-10-26, Kesimpta 효능 보충 승인 2020-08-20",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ofatumumab%22"
+    },
+    {
+      "id": "S8",
+      "type": "fda_label",
+      "value": "BLA125486 GAZYVA 라벨 유효 2026-12-11",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: GAZYVA(obinutuzumab). 적응증, 경고. 최초 승인 2013-11-01(효능 보충 승인 다수, 2025-10-17부터 2026-12-04까지 5건)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22obinutuzumab%22"
+    },
+    {
+      "id": "S9",
+      "type": "fda_label",
+      "value": "BLA761053 OCREVUS 라벨 유효 2026-11-13",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: OCREVUS(ocrelizumab). 적응증, 경고. 최초 승인 2017-03-28",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ocrelizumab%22"
+    },
+    {
+      "id": "S10",
+      "type": "fda_label",
+      "value": "BLA761238 BRIUMVI 라벨 유효 2026-02-19",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: BRIUMVI(ublituximab). 적응증, 경고. 최초 승인 2022-12-28",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ublituximab%22"
+    },
+    {
+      "id": "S11",
+      "type": "fda_label",
+      "value": "BLA761309 COLUMVI 라벨 유효 2026-11-30",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: COLUMVI(glofitamab). 적응증, 경고. 최초 승인 2023-06-15",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22glofitamab%22"
+    },
+    {
+      "id": "S12",
+      "type": "fda_label",
+      "value": "BLA761324 EPKINLY 라벨 유효 2026-06-22",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: EPKINLY(epcoritamab). 적응증, 경고. 최초 승인 2023-05-19(효능 보충 승인 2024-06-26, 2025-11-18, 2026-03-27)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22epcoritamab%22"
+    },
+    {
+      "id": "S13",
+      "type": "fda_label",
+      "value": "BLA761263 LUNSUMIO 라벨 유효 2026-06-29",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: LUNSUMIO(mosunetuzumab). 적응증, 경고. 최초 승인 2022-12-22(효능 보충 승인 2024-11-22, 2025-12-19)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22mosunetuzumab%22"
+    },
+    {
+      "id": "S14",
+      "type": "fda_label",
+      "value": "BLA125019 ZEVALIN 라벨 유효 2023-04-25",
+      "title": "openFDA 의약품 라벨과 Drugs@FDA: ZEVALIN(ibritumomab tiuxetan). 적응증, 경고. 최초 승인 2002-02-19",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ibritumomab%20tiuxetan%22"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "11807147",
+      "title": "CHOP chemotherapy plus rituximab compared with CHOP alone in elderly patients with diffuse large-B-cell lymphoma. N Engl J Med 2002",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11807147/"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "24401022",
+      "title": "Obinutuzumab plus chlorambucil in patients with CLL and coexisting conditions. N Engl J Med 2014",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24401022/"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "20647199",
+      "title": "Rituximab versus cyclophosphamide for ANCA-associated vasculitis. N Engl J Med 2010",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20647199/"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "28342637",
+      "title": "First-line rituximab combined with short-term prednisone versus prednisone alone for pemphigus (Ritux 3). Lancet 2017",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28342637/"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "16947627",
+      "title": "Rituximab for rheumatoid arthritis refractory to anti-tumor necrosis factor therapy (REFLEX). Arthritis Rheum 2006",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16947627/"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "22231479",
+      "title": "Efficacy and safety of rituximab in patients with active proliferative lupus nephritis: the Lupus Nephritis Assessment with Rituximab study. Arthritis Rheum 2012",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22231479/"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "19847908",
+      "title": "Rituximab in patients with primary progressive multiple sclerosis: results of a randomized double-blind placebo-controlled multicenter trial. Ann Neurol 2009",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19847908/"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "28002679",
+      "title": "Ocrelizumab versus Interferon Beta-1a in Relapsing Multiple Sclerosis (OPERA I and II). N Engl J Med 2017",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28002679/"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "28002688",
+      "title": "Ocrelizumab versus Placebo in Primary Progressive Multiple Sclerosis (ORATORIO). N Engl J Med 2017",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28002688/"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "32757523",
+      "title": "Ofatumumab versus Teriflunomide in Multiple Sclerosis (ASCLEPIOS I and II). N Engl J Med 2020",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32757523/"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "36001711",
+      "title": "Ublituximab versus Teriflunomide in Relapsing Multiple Sclerosis (ULTIMATE I and II). N Engl J Med 2022",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36001711/"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "39927615",
+      "title": "Efficacy and Safety of Obinutuzumab in Active Lupus Nephritis (REGENCY). N Engl J Med 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39927615/"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "39550172",
+      "title": "Glofitamab plus gemcitabine and oxaliplatin versus rituximab-GemOx for relapsed or refractory DLBCL (STARGLO). Lancet 2024",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39550172/"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "41371238",
+      "title": "Epcoritamab, lenalidomide, and rituximab versus lenalidomide and rituximab for relapsed or refractory follicular lymphoma (EPCORE FL-1). Lancet 2026",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41371238/"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "20038800",
+      "title": "CD20 deficiency in humans results in impaired T cell-independent antibody responses. J Clin Invest 2010",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20038800/"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT04628494",
+      "title": "EPCORE DLBCL-1. epcoritamab vs 연구자 선택 화학요법, R/R DLBCL. ACTIVE_NOT_RECRUITING, 3상, n=483, 결과 게시(1차 평가변수 전체생존)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04628494"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT05409066",
+      "title": "EPCORE FL-1. epcoritamab + rituximab + lenalidomide, 여포 림프종. ACTIVE_NOT_RECRUITING, 3상, n=549",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05409066"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT05578976",
+      "title": "EPCORE DLBCL-2. epcoritamab + R-CHOP, 미치료 DLBCL. ACTIVE_NOT_RECRUITING, 3상, n=900, 1차 평가 완료 예정 2027-06",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05578976"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT04712097",
+      "title": "CELESTIMO. mosunetuzumab + lenalidomide vs rituximab + lenalidomide, 여포 림프종. ACTIVE_NOT_RECRUITING, 3상, n=478",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04712097"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT05171647",
+      "title": "SUNMO. mosunetuzumab + polatuzumab vedotin vs rituximab + GemOx, 대세포 림프종. ACTIVE_NOT_RECRUITING, 3상, n=208, 결과 게시",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05171647"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT06047080",
+      "title": "SKYGLO. glofitamab + Pola-R-CHP vs Pola-R-CHP, 미치료 대세포 림프종. ACTIVE_NOT_RECRUITING, 3상, n=1130",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06047080"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT06091254",
+      "title": "OLYMPIA 3상. odronextamab vs rituximab 병용요법, 여포 림프종. RECRUITING, n=822(Regeneron). 같은 개발의 3상 5건 중 1건",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06091254"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT04963296",
+      "title": "ALLEGORY. obinutuzumab, 전신 홍반 루푸스. ACTIVE_NOT_RECRUITING, 3상, n=303, 결과 게시",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04963296"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT07598396",
+      "title": "mosunetuzumab, 전신 홍반 루푸스. RECRUITING, 2상, n=30, 시작 2026-05-25",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07598396"
+    },
+    {
+      "id": "S39",
+      "type": "company_release",
+      "value": "AbbVie 2026-01-16",
+      "title": "AbbVie 보도자료: epcoritamab EPCORE DLBCL-1 3상 탑라인. PFS 위험비 0.74(95% CI 0.60-0.92), 전체생존 위험비 0.96(95% CI 0.77-1.20, 통계적으로 유의하지 않음)",
+      "accessed": "2026-12-25",
+      "url": "https://news.abbvie.com/2026-01-16-AbbVie-Announces-Topline-Results-for-Epcoritamab-DuoBody-R-CD3xCD20-from-Phase-3-EPCORE-R-DLBCL-1-Trial-in-Patients-with-Relapsed-Refractory-Diffuse-Large-B-cell-Lymphoma-DLBCL"
+    },
+    {
+      "id": "S40",
+      "type": "company_release",
+      "value": "Sanofi 2025-03-20",
+      "title": "Sanofi 보도자료: Dren Bio의 DR-0201(CD20 표적 이중특이 myeloid cell engager) 인수. 선급 6억 달러, 마일스톤 최대 13억 달러, 1상 2건 진행 중",
+      "accessed": "2026-12-25",
+      "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-03-20-06-00-00-3045945"
+    },
+    {
+      "id": "S41",
+      "type": "ema",
+      "value": "EMA EPAR Ordspono",
+      "title": "EMA EPAR 페이지(Ordspono, odronextamab). 적응증과 승인 상태 세부는 이번에 열람하지 못함",
+      "accessed": "2026-12-25",
+      "url": "https://www.ema.europa.eu/it/medicines/human/EPAR/ordspono"
+    }
+  ]
+}

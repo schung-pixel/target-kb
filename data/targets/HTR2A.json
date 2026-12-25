@@ -1,0 +1,2962 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "HTR2A",
+    "hgnc_id": "HGNC:5293",
+    "approved_name": "5-hydroxytryptamine receptor 2A",
+    "aliases": [
+      "5-HT2A",
+      "5-HT2A receptor",
+      "HTR2"
+    ],
+    "isoform_focus": "해당 없음. 약물 선택을 가르는 아형은 없다. 이 파일의 구분 축은 약물 방향(역작용제 대 작용제)과 적응증이다. 파일 범위는 HTR2A(5-HT2A 수용체)에 작용하는 약물 중 HTR2A가 주된 약리로 제시되는 약물이다. 선택적 역작용제(pimavanserin, remlifanserin)와 5-HT2A 작용제(psilocybin, lysergide, deuterated psilocin, mebufotenin, DMT)를 포함한다. 이 약물들은 5-HT1A, 5-HT2C 등 다른 수용체에도 작용하므로 효능이 HTR2A만으로 귀속된다는 증거는 아니다. 비정형 항정신병약(risperidone, olanzapine, quetiapine 등)과 lumateperone은 다수 수용체 약물이어서 맥락으로만 적고 경쟁 집계와 등급 근거에서 제외한다.",
+    "ensembl_gene_id": "ENSG00000102468",
+    "uniprot": [
+      "P28223"
+    ],
+    "locus": "13번 염색체 46,831,546-46,897,091(음성 가닥, Open Targets 26.12 좌표)",
+    "protein_family": "G 단백질 연결 수용체(GPCR), 세로토닌 수용체 5-HT2 계열(5-HT2A, 5-HT2B, 5-HT2C). 471개 아미노산, Gq/11 신호(UniProt, SIGNOR)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 세 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 파일 범위는 HTR2A(5-HT2A 수용체)에 작용하는 약물 중 HTR2A가 주된 약리로 제시되는 약물이다. 선택적 역작용제(pimavanserin, remlifanserin)와 5-HT2A 작용제(psilocybin, lysergide, deuterated psilocin, mebufotenin, DMT)를 포함한다. 이 약물들은 5-HT1A, 5-HT2C 등 다른 수용체에도 작용하므로 효능이 HTR2A만으로 귀속된다는 증거는 아니다. 비정형 항정신병약(risperidone, olanzapine, quetiapine 등)과 lumateperone은 다수 수용체 약물이어서 맥락으로만 적고 경쟁 집계와 등급 근거에서 제외한다. Lilly와 AtaiBeckley 거래는 선급(약 28억 달러)과 조건부 지급 CVR(최대 약 10억 달러)을 구분해 적었다. 3상 성적 다수는 회사 발표 단계이며 동료심사 논문이 아니다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": "NUPLAZID 라벨 효력일 2026-06-18(openFDA), CAPLYTA 라벨 효력일 2025-12-15(openFDA). COMP360은 미승인",
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 검색 조회일 2026-12-25, 데이터베이스 버전 99",
+      "signor": "getData.php P28223 조회일 2026-12-25, 30행(대표 일부 반영)",
+      "wikipathways": "조회하지 않음"
+    }
+  },
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. HTR2A는 선택적 역작용제(pimavanserin)가 파킨슨병 정신증에서 3상과 승인으로 검증되었고 작용제 계열(psilocybin, lysergide 등)도 3상이 잇따라 충족되어 NDA 심사와 대형 인수(Lilly, 선급 약 28억 달러)까지 왔으나, 모든 약물이 다른 수용체에도 작용해 효능이 HTR2A 하나로 귀속되지 않고 환각성 작용제는 선도 약물이 선점한 경쟁 구도라서 후발 가치는 비환각성 모달리티나 미충족 적응증에 달려 있다.",
+      "kind": "analysis",
+      "certainty": "unverified"
+    },
+    "key_risks": [
+      {
+        "text": "파일 범위와 귀속의 한계: pimavanserin 라벨은 기전이 불확실하며 5-HT2C 작용 가능성을 적고, 작용제는 5-HT1A 등에도 작용한다(mebufotenin은 5-HT1A와 5-HT2A 작용제). HTR2A 가설의 검증과 약물의 검증이 구분되지 않는다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "text": "3상 양성 결과 다수가 회사 발표이며 동료심사 전이다. 대조가 위약, 1 mg, 0.3 mg로 서로 다르고 환각 경험으로 인한 맹검 훼손 가능성이 있다(분석 의견).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S5",
+          "S2"
+        ]
+      },
+      {
+        "text": "pimavanserin은 음성증상과 MDD 보조 3상이 미충족이고 remlifanserin 2상은 1차 평가변수가 경계(P=0.0603)에서 놓쳤다. 역작용제 효능은 파킨슨병 정신증을 넘어 확장되지 않았다.",
+        "kind": "analysis",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S7",
+          "S8"
+        ]
+      },
+      {
+        "text": "작용제는 승인 후에도 Schedule I 재분류, 감독 하 장시간 투여(DT120은 퇴원 기준 충족까지 Emerge 평균 5.8시간, Voyage 중앙 6.1시간), 자살 관련 이상반응 모니터링 부담이 따른다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S10",
+          "S11",
+          "S12"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "COMP360 TRD NDA 결정 예정일(우선심사, FDA가 조기 조치를 계획한다고 회사가 서술)",
+        "expected_date": "2027-07-04",
+        "basis": "Compass 보도자료. FDA 문서로는 확인하지 못함",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "event": "DT120 FDA 사전 NDA 면담과 신약 신청 제출",
+        "expected_date": "미확인",
+        "basis": "Panorama 보도에 제출 시점 미기재",
+        "certainty": "unverified",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "event": "HLP003 EMBRACE 3상 결과",
+        "expected_date": "2027-Q4",
+        "basis": "Helus 발표 인용(보도)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S15"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "선택적 5-HT2A 역작용제 pimavanserin이 파킨슨병 정신증 무작위 3상(199명)에서 1차 평가변수를 충족했고(SAPS-PD 차이 -3.06, p=0.001) FDA 승인(2016-04-29)을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S17",
+              "S1"
+            ]
+          },
+          {
+            "text": "작용제 범위는 COMP360 3상 2건, DT120 3상 3건(범불안장애 2건, MDD 1건), HLP003 3상 1건이 1차 평가변수를 충족했다고 회사가 발표했다. 승인과 동료심사 논문은 미확인이다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S5",
+              "S10",
+              "S13",
+              "S11",
+              "S14"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "같은 역작용제의 정신분열증 음성증상 3상(ADVANCE-2, 454명, P=0.48)과 MDD 보조요법 3상(298명, P=0.2956)은 1차 평가변수를 충족하지 못했다. 즉 가설이 적응증에 따라 갈린다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S7"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 가장 앞선 범위(pimavanserin, 파킨슨병 정신증, 상)의 등급이다. pimavanserin의 효과가 5-HT2A 역작용에만 귀속되는지는 5-HT2C 기여 때문에 확인되지 않았으며 사용자 검토가 필요하다. 작용제 범위는 회사 발표 단계라 중으로 제안한다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "선택적 5-HT2A 역작용제, 파킨슨병 정신증",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "3상 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "5-HT2A 작용제(환각성), 치료저항성 우울증과 주요우울장애와 범불안장애",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "3상 6건 충족(회사 발표). 승인과 동료심사 3상 논문은 미확인.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S10",
+                  "S14"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "선택적 5-HT2A 역작용제, 정신분열증 음성증상과 MDD 보조요법",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "3상 미충족. 임상 대조 자료는 있으나 효과가 없었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "선택적 5-HT2A 역작용제, 파킨슨병 정신증"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "선택적 5-HT2A 역작용제, 정신분열증 음성증상과 MDD 보조요법"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 있다. pimavanserin(파킨슨병 정신증)이며, 다수 수용체 lumateperone도 승인되었으나 집계에서 제외한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S18"
+            ]
+          },
+          {
+            "text": "3상 경쟁은 역작용제 계열에서 remlifanserin과 roluperidone, 작용제 계열에서 COMP360(NDA 심사), DT120, HLP003, Usona psilocybin으로 모두 3상 단계이다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S19",
+              "S20",
+              "S21",
+              "S22",
+              "S23"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "역작용제 범위의 상 판정은 roluperidone의 HTR2A 귀속(미확인)에 의존한다. 제외하면 승인 1개와 3상 1개(remlifanserin)로 중이다. 작용제 범위는 승인이 없어 중이다. 방향이 반대인 두 계열이라 합산 집계는 하지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S20",
+              "S19"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-25. 검색: ClinicalTrials.gov 약물명(pimavanserin, ACP-204, roluperidone, psilocybin, COMP360, DT120, MM120, CYB003, BPL-003, VLS-01, GH001). 프로그램은 약물 단위로 센다. 규칙 8에 따라 가장 치열한 범위(역작용제)를 대표로 둔다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "5-HT2A 역작용제와 길항제",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 pimavanserin 1개와 3상 remlifanserin, roluperidone.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S19",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "5-HT2A 작용제(환각성)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 없음. 3상 COMP360(NDA 심사), DT120, HLP003, Usona psilocybin.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S21",
+                  "S22",
+                  "S23"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "5-HT2A 역작용제와 길항제"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "5-HT2A 작용제(환각성)"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "역작용제: pimavanserin 라벨에 박스 경고(치매 관련 정신증 고령자 사망 증가)와 QT 연장 경고가 있고, 흔한 이상반응은 말초 부종과 혼동이다. 파킨슨병 정신증 3상에서 이상반응 중단은 10명이었다(대 위약 2명).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S16"
+            ]
+          },
+          {
+            "text": "작용제: 투약일 환각 유사 증상 68퍼센트, 구역 37퍼센트, 이상반응 94.8퍼센트(DT120 100 µg 대 위약 62.9퍼센트), 감독 하 투여. COMP360 2b상에서 자살 사고 또는 행동이 모든 용량군에서 발생했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S12"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "5-HT2B 작용에 따른 판막병증 위험(만성 투여)은 단회 투여 작용제에서는 이론적이며 이 파일에서 근거를 확인하지 못했다. 5-HT2A는 뇌 피질과 혈소판에서 검출되어 필수 장기 발현으로 보기 어렵다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S24",
+              "S25"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "규칙 8에 따라 가장 낮은 범위를 대표로 둔다. 두 범위 모두 중이다. 하 기준(생명 유지 조직 발현 또는 계열 중대 on-target 독성으로 개발 중단)에 해당하는 자료는 없다. 약물이 다수 수용체에 작용해 이상반응의 HTR2A 귀속은 분리되지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "5-HT2A 역작용제(pimavanserin)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "박스 경고와 QT 연장, 그러나 관리되며 승인 유지.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "5-HT2A 작용제(환각성)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "투약일 일과성 이상반응이 대부분, 감독 하 투여, 자살 관련 사건 모니터링 필요.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S13",
+                  "S12"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "5-HT2A 역작용제(pimavanserin)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "5-HT2A 작용제(환각성)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "환각성 작용제의 주요 적응증(TRD, MDD, 범불안장애)은 COMP360(NDA 우선심사), DT120(3상 3건 충족), HLP003(3상 충족)이 선점했고 Lilly가 BPL-003과 VLS-01을 확보했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S10",
+              "S14",
+              "S26"
+            ]
+          },
+          {
+            "text": "역작용제는 알츠하이머병 정신증을 remlifanserin이 3상으로 선점했고 음성증상은 pimavanserin과 roluperidone 사례에서 미충족이 확인되나 효능 근거가 약하다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S19",
+              "S6",
+              "S27"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "투여 편의성(DT120 퇴원 기준 충족 5.8시간에서 6.1시간, BPL-003 퇴원 준비 평가)과 비환각성 5-HT2A 작용제라는 비어 있는 모달리티가 남아 있으나 임상 근거는 전임상 수준이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S11",
+              "S2",
+              "S28"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "규칙 8에 따라 가장 낮은 범위(환각성 작용제 후발, 하)를 대표로 둔다. 역작용제와 비환각성 작용제는 중으로 제안한다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "5-HT2A 역작용제",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(음성증상, 치매 정신증)은 명확하나 remlifanserin이 선점하고 효능 근거가 약하다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S19",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "5-HT2A 작용제(환각성) 후발",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "주요 적응증을 승인 심사 단계 약물과 대형 제약사가 선점.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S26"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "비환각성 5-HT2A 작용제(전임상)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "비어 있는 모달리티이나 임상 근거 없음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "5-HT2A 역작용제"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "5-HT2A 작용제(환각성) 후발"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "HTR2A는 471개 아미노산의 세로토닌 5-HT2A 수용체(GPCR)로 Gq/11에 결합한다. mescaline, psilocybin, LSD 같은 환각 물질의 수용체이며 사람 5-HT2A에 환각제가 결합한 Gq 복합체 구조가 보고되었다. 뇌 피질에서 단백질 수준으로, 혈소판에서도 검출된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S29",
+          "S30"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "세로토닌에 의해 활성화되어 Gq/11 경로를 통해 신경 흥분성과 가소성을 조절한다. 마우스에서 피질 5-HT2A 신호가 불안 유사 행동을 조절한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S31"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "HTR2A를 원인으로 하는 단일 유전자 질환은 없다. 정신증에서 5-HT2A 과활성 가설은 pimavanserin 라벨이 '역작용과 길항 작용을 통해 매개될 수 있다'고 불확실하게 적은 수준이고, 우울과 불안에서 작용제 효과의 기전은 5-HT2A 신호, 가소성(TrkB 직접 결합 가설 포함)이 경합한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "해당 없음(HTR2A를 단일 원인으로 하는 질환이 확인되지 않음)",
+        "evidence_level": "자료 없음",
+        "basis": {
+          "text": "Open Targets에서 상위 연관 질환 점수는 임상과 문헌 근거에서 나왔고 유전 근거는 주요우울장애 0.547뿐이다. 점수는 연관 강도이며 임상 성공확률이 아니다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "파킨슨병 정신증의 환각과 망상(pimavanserin)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "FDA 승인 2016-04-29, 3상 SAPS-PD 차이 -3.06(p=0.001).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "치료저항성 우울증과 주요우울장애(5-HT2A 작용제)",
+        "stage": "임상",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "COMP360 NDA 접수와 우선심사(결정 예정일 2027-07-04), DT120 MDD 3상 Emerge 충족, HLP003 3상 충족.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "범불안장애(DT120)",
+        "stage": "임상",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "3상 Voyage와 Panorama가 1차 평가변수를 충족했다고 회사가 발표했고 NDA 제출은 미확인이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "알츠하이머병 정신증(remlifanserin)",
+        "stage": "임상",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "2/3상 진행, 2상 60 mg P=0.0603, 3상 계속.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "정신분열증과 양극성 우울과 MDD 보조(lumateperone, 다수 수용체)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "lumateperone은 FDA 승인된 다수 수용체 약물이며 HTR2A 단독 귀속은 불가하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18"
+          ],
+          "note": "이 파일의 HTR2A 적응증 근거에서 제외하는 참고 항목."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "역작용 또는 길항: 병적 5-HT2A 신호를 낮춘다(정신증). 작용: 환각성 또는 비환각성 5-HT2A 활성화로 가소성을 유도해 짧은 투여 후 증상 개선을 노린다. 방향이 반대인 두 접근이 같은 표적에 공존한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S33",
+          "S28"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(P28223)에서 serotonin이 HTR2A를 활성화(점수 0.8)하고 HTR2A가 GNAQ에 결합(0.623)한다. risperidone, olanzapine, clozapine, haloperidol, lurasidone, ziprasidone, paliperidone 등 비정형 항정신병약이 억제(0.8)로 기재되어 다수 수용체 약물이 HTR2A를 억제함을 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29"
+          ],
+          "note": "SIGNOR는 quetiapine을 활성화로 기재한 행이 있어 큐레이션 오류 가능성이 있다. 반영하지 않았다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome에 HTR2A 구성요소(R-HSA-390947)와 5-HT 결합 복합체(R-HSA-390951)가 있다(5-HT 수용체 반응 단위).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ],
+          "note": "반응 단위 세부 경로는 조회하지 않았다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "마우스에서 피질 5-HT2A 신호가 불안 유사 행동을 조절하고, 피질에만 5-HT2A를 발현시킨 마우스에서 환각제의 신호와 행동 반응이 재현된다. Open Targets 마우스 표현형 질의는 필드 오류로 미조회.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S33"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음. 신경 수용체라 암 세포주 의존성은 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "역작용제: 정신증에서 병적 신호 감소. 효과가 파킨슨병 정신증에서만 확인되었다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S6"
+          ]
+        },
+        {
+          "text": "환각성 작용제: 5-HT2A가 인체 정서 편향 효과의 중심임이 길항제 ketanserin 병용으로 보였다(건강인 17명). 임상 항우울 효과의 필요조건인지는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S35"
+          ]
+        },
+        {
+          "text": "비환각성 5-HT2A 작용제: 구조 기반 설계로 마우스에서 환각 유사 행동 없이 효과를 보고했다. 사람 자료는 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S28"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "Gq/11에서 포스포리파제 C 경로가 활성화된다. 환각제는 Gi/o와 Src까지 부가로 모집한다는 보고가 있으며 가소성(TrkB 직접 결합 가설 포함)으로 이어진다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S33",
+            "S3"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "임상에서 쓰인 것은 투약 후 퇴원 준비 시간과 환각 유사 이상반응이다. 수용체 점유(PET)는 이 파일에서 PMID로 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2",
+            "S10"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "우회 경로 자료는 확인하지 못했다. 5-HT2C와 5-HT1A 기여는 약물별 귀속 문제로 남는다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 세로토닌 또는 환각제가 HTR2A에 결합한다(구조 보고).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S29"
+          ]
+        },
+        {
+          "text": "2단계. HTR2A가 Gq/11(GNAQ, GNA11)에 결합해 포스포리파제 C를 활성화한다. 환각제는 Gi/o와 Src까지 모집한다는 보고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S33"
+          ]
+        },
+        {
+          "text": "3단계. 피질 신경세포의 흥분성과 가소성 변화가 정서와 인지 효과로 이어진다는 것이 가설이다. 항우울 효과의 인과 경로는 확정되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S33",
+            "S3"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "SIGNOR P28223 30행 중 대표 14행을 반영했다(GPCR 결합, serotonin 활성화, 비정형 항정신병약 억제). Reactome 구성요소는 pathways에 기재. WikiPathways 미조회.",
+        "edges": [
+          {
+            "source": "serotonin",
+            "target": "HTR2A",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-264293",
+            "score": 0.8,
+            "interaction_type": "chemical activation"
+          },
+          {
+            "source": "HTR2A",
+            "target": "GNAQ",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-257137",
+            "score": 0.623,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "HTR2A",
+            "target": "GNA11",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-281609",
+            "score": 0.574,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "HTR2A",
+            "target": "GNA15",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-282073",
+            "score": 0.502,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "HTR2A",
+            "target": "GNA14",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-257227",
+            "score": 0.471,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "HTR2A",
+            "target": "GNAI1",
+            "effect": "결합",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": true,
+            "db_id": "SIGNOR-256742",
+            "score": 0.341,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "risperidone",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-258529",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          },
+          {
+            "source": "olanzapine",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-258506",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          },
+          {
+            "source": "clozapine",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-258516",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          },
+          {
+            "source": "haloperidol",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-258520",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          },
+          {
+            "source": "lurasidone",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-259465",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          },
+          {
+            "source": "ziprasidone",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-258500",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          },
+          {
+            "source": "paliperidone",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-258564",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          },
+          {
+            "source": "sertindole",
+            "target": "HTR2A",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-258548",
+            "score": 0.8,
+            "interaction_type": "chemical inhibition"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "세로토닌 또는 작용제가 HTR2A를 활성화하면 Gq/11이 포스포리파제 C를 켜고 피질 신경 흥분성과 가소성이 바뀐다. 역작용제는 이 신호를 낮춘다. 약물 다수는 5-HT1A, 5-HT2C 등에도 작용한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "Open Targets 유전 연관 점수는 주요우울장애 0.547이며 상위 연관(MDD 0.701, 정신분열증 0.630)은 임상 근거와 문헌 점수가 지배한다. 희귀 변이가 질환을 일으킨다는 근거는 없다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        {
+          "text": "rs6313(T102C) 다형성과 항정신병약 효능의 연관을 다룬 메타분석이 있으나 초록을 읽지 못했다(제목만 확인). 약물 반응 연관은 질환 인과가 아니다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S36"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "상충 근거 확인되지 않음. 정신질환 표적은 일반적으로 유전 신호가 다유전자적이라 단일 유전자 인과 근거가 약하다(분석 의견).",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다. 치료 적응증 지지는 indication_support에 따로 적는다. 유전 연관 보고만 있고 재현은 확인하지 못해 하로 제안한다. 이 기둥은 검증 수준의 상향 보정에 쓰이지 않는다.",
+      "indication_support": {
+        "value": "미확인",
+        "note": "치료 적응증(파킨슨병 정신증, 우울증, 불안)을 직접 지지하는 유전 근거를 조회에서 확인하지 못했다. Open Targets 점수만 보았고 GWAS 원문은 열람하지 않았다.",
+        "source_ids": [
+          "S32"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "유전적 근거: 마우스에서 피질 5-HT2A 신호가 불안 유사 행동을 조절하고 피질 발현만으로 환각제의 신호와 행동 반응이 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S33"
+          ]
+        },
+        {
+          "text": "약리학적 근거: 건강인에서 5-HT2A 길항제 ketanserin이 psilocybin의 기분 개선 효과를 차단했다(17명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "정신증과 우울의 동물 모델이 사람 적응증을 예측하는 정도는 한계가 있다. 환각제 효과의 TrkB 직접 결합 가설(제목만 확인)은 5-HT2A 비의존 경로 가능성을 제기한다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적과 약리학적 근거가 모두 있으나 우울과 정신증 적응증 모델에서 독립 2개 이상 재현을 PMID로 확인하지 못해 중으로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "pimavanserin이 파킨슨병 정신증 무작위 3상에서 1차 평가변수를 충족했고(199명) 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17"
+          ]
+        },
+        {
+          "text": "작용제 범위에서 3상 6건이 1차 평가변수를 충족했다고 회사가 발표했다(COMP360 2건, DT120 3건, HLP003 1건). 대조가 위약, 1 mg, 0.3 mg로 다르다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S5",
+            "S10",
+            "S13",
+            "S11",
+            "S14"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "pimavanserin의 음성증상과 MDD 보조 3상은 미충족이고 remlifanserin 알츠하이머병 정신증 2상은 경계 미충족이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 가장 앞선 범위(파킨슨병 정신증, 상)이며 가장 낮은 범위는 grade_range에 적었다. 작용제 범위는 회사 발표 단계라 중이다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "파킨슨병 정신증(역작용제)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "3상 충족과 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S16",
+                "S17"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "치료저항성 우울증, MDD, 범불안장애(작용제)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "3상 6건 충족(회사 발표), 승인 전.",
+              "kind": "company",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S9",
+                "S10",
+                "S14"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "정신분열증 음성증상과 MDD 보조요법(역작용제)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "3상 미충족.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S6",
+                "S7"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "파킨슨병 정신증(역작용제)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "정신분열증 음성증상과 MDD 보조요법(역작용제)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "설치류 5-HT2A 반응(환각 유사 행동)과 사람의 환각 경험, 우울과 불안 모델의 예측력이 사람 적응증으로 이어지는 정도는 이 파일에서 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "사람과 마우스의 5-HT2A 약리 차이와 약물별 종간 교차성은 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "임상 PD로 확인된 것은 투약 후 퇴원 준비 시간(BPL-003 2b상에서 평가)과 환각 유사 증상 빈도다. 수용체 점유와 EEG 지표는 PMID로 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "같은 5-HT2A 역작용제가 파킨슨병 정신증에서는 3상을 충족했고(p=0.001) MDD 보조요법(P=0.2956)과 음성증상(P=0.48)에서는 충족하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S7",
+          "S6"
+        ]
+      },
+      {
+        "text": "작용제 3상은 위약이 아닌 1 mg 대조(COMP006)와 위약 대조(COMP005)에서 효과 크기가 -3.8과 -3.6으로 DT120 MDD(-8.1)나 HLP003(-7.6)보다 작다. 서로 다른 임상의 수치는 직접 비교가 아니다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S5",
+          "S11",
+          "S14"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "5-HT2A 활성화는 항우울 효과의 필요조건인가, 아니면 환각과 가소성이 분리되는가(비환각성 작용제로 검증).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28",
+          "S3"
+        ]
+      },
+      {
+        "text": "작용제 효과의 지속(1회 투여 후 12주에서 26주 이후)과 재투여 필요성은 무엇인가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S9"
+        ]
+      },
+      {
+        "text": "역작용제가 파킨슨병 정신증 외로 확장되지 않는 이유가 약물 선택성인가 적응증 기전인가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S7"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "선택적 5-HT2A 역작용제와 길항제(소분자, 경구)",
+        "binding_site": "5-HT2A 직교 결합 부위(구조 보고, 약물별 세부는 미확인)",
+        "resistance": "내성 기전 자료 없음",
+        "assessment": {
+          "text": "pimavanserin이 승인으로 약물화를 입증했다. 5-HT2C 작용 가능성이 라벨에 적혀 선택성 귀속은 불완전하다. remlifanserin이 후속 선택적 분자다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "5-HT2A 작용제(환각성, 소분자, 경구와 비강과 buccal)",
+        "binding_site": "직교 결합 부위의 작용제 결합(구조 보고 Kim 2020)",
+        "resistance": "내성 자료 없음. 반복 투여 시 수용체 하향조절 가능성은 확인하지 못함",
+        "assessment": {
+          "text": "3상 6건이 충족되었고 투여 경로가 다양하다(경구, 비강, buccal, 흡입). 문제는 감독 하 장시간 투여, 규제(Schedule I), 환각 경험으로 인한 맹검 훼손이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S13",
+            "S26"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "비환각성 5-HT2A 작용제(소분자)",
+        "binding_site": "5-HT2A, 구조 기반 설계",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "마우스에서 환각 유사 행동 없이 효과가 보고되었다. 사람 임상 자료는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "다수 수용체 약물(비정형 항정신병약, lumateperone)",
+        "binding_site": "다수 GPCR",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "SIGNOR에 비정형 항정신병약의 HTR2A 억제가 다수 기재되어 있으나 효능 귀속은 분리되지 않는다. 이 파일의 등급 근거에서 제외한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt 기준 뇌 피질에서 단백질 수준으로, 혈소판에서도 검출된다. HPA와 GTEx 정량은 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ],
+          "note": "필수 장기가 아닌 신경과 혈액 발현이 보고되었다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "작용제의 투약일 환각 유사 증상, 구역, 두통은 5-HT2A 매개일 가능성이 높으나 다른 수용체 기여가 분리되지 않았다(귀속은 분석 의견).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S13",
+            "S35"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "비정형 항정신병약 계열은 치매 관련 정신증 고령자의 사망 증가 박스 경고가 있다(pimavanserin과 lumateperone 라벨 모두 기재).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S18"
+          ],
+          "note": "이 계열 경고가 HTR2A 억제에 귀속되는지는 확인하지 못했다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 약물별 노출 대비 독성 비율 자료를 확보하지 못했다. 수치를 만들지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      "toxicity_items": [
+        {
+          "event": "치매 관련 정신증 고령자 사망 증가(박스 경고)",
+          "drug": "pimavanserin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "항정신병약 계열 라벨 경고.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "QT 연장",
+          "drug": "pimavanserin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고와 주의 사항.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "말초 부종, 혼동",
+          "rate": "5퍼센트 이상이고 위약의 2배 이상",
+          "drug": "pimavanserin",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 최다 이상반응.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "투약일 환각 유사 증상(illusion), 구역, 두통",
+          "rate": "68, 37, 24퍼센트(DT120 100 µg, Panorama)",
+          "drug": "DT120",
+          "attribution": "on_target",
+          "basis": {
+            "text": "5-HT2A 매개 가능성이 높으나 귀속은 분석 의견이다. 회사 발표.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "자살 사고 또는 행동, 자해",
+          "rate": "모든 용량군에서 발생(건수는 초록에 없음)",
+          "drug": "COMP360(2b상)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "치료저항성 우울증 모집단에서 발생했고 약물 귀속은 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "심장 판막병증(5-HT2B 작용 이론)",
+          "drug": "작용제 일반",
+          "attribution": "off_target",
+          "basis": {
+            "text": "만성 노출 이론이며 단회 투여에서의 임상 근거는 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S24"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "치료저항성 우울증 미국 환자 수(Compass 서술)",
+          "value": "약 400만",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9"
+          ],
+          "unit": "명",
+          "population": "미국",
+          "note": "회사 추정, 산출 근거 미확인.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "DT120(Voyage, Panorama)",
+          "criterion": "DSM-5 범불안장애, HAM-A 20 이상, 18세에서 74세",
+          "assay": "임상 평가(HAM-A)",
+          "source_ids": [
+            "S10",
+            "S13"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "바이오마커 선택 기준은 없다."
+        },
+        {
+          "program": "COMP360(COMP005, COMP006)",
+          "criterion": "치료저항성 우울증, 변이나 수용체 기반 선별 없음(세부 기준은 원문 미열람)",
+          "assay": "임상 평가(MADRS)",
+          "source_ids": [
+            "S4",
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 동반진단은 없다. HTR2A 유전형이나 발현으로 환자를 선별하는 임상은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S32"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "TRD, MDD, 범불안장애, 파킨슨병 정신증",
+          "note": "미국 TRD 약 400만명은 유병 환자 추정이며 연간 대상자와 치료 가능 인구 산출 근거는 없다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준일 2026-12-25. 파일 범위는 HTR2A(5-HT2A 수용체)에 작용하는 약물 중 HTR2A가 주된 약리로 제시되는 약물이다. 선택적 역작용제(pimavanserin, remlifanserin)와 5-HT2A 작용제(psilocybin, lysergide, deuterated psilocin, mebufotenin, DMT)를 포함한다. 이 약물들은 5-HT1A, 5-HT2C 등 다른 수용체에도 작용하므로 효능이 HTR2A만으로 귀속된다는 증거는 아니다. 비정형 항정신병약(risperidone, olanzapine, quetiapine 등)과 lumateperone은 다수 수용체 약물이어서 맥락으로만 적고 경쟁 집계와 등급 근거에서 제외한다. 프로그램은 약물 단위로 센다. 서로 다른 임상의 수치는 직접 비교가 아니며 대조(위약, 1 mg, 0.3 mg)와 평가변수가 다르다. lumateperone과 비정형 항정신병약은 집계 제외.",
+      "programs": [
+        {
+          "drug": "pimavanserin(NUPLAZID)",
+          "company": "Acadia Pharmaceuticals",
+          "modality": "선택적 5-HT2A 역작용제와 길항제(5-HT2C 작용은 약함, 라벨)",
+          "highest_phase": "승인",
+          "indication": "파킨슨병 정신증의 환각과 망상",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT01174004"
+          ],
+          "approved_regions": [
+            "미국"
+          ],
+          "status": "FDA 승인 2016-04-29(우선심사). 라벨 박스 경고: 치매 관련 정신증 고령자 사망 증가. 음성증상 3상(ADVANCE-2)과 MDD 보조 3상은 1차 평가변수를 충족하지 못했다.",
+          "source_ids": [
+            "S17",
+            "S1",
+            "S16",
+            "S6",
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "라벨은 기전이 불확실하며 5-HT2A 외에 5-HT2C 작용도 가능성으로 적는다."
+        },
+        {
+          "drug": "remlifanserin(ACP-204)",
+          "company": "Acadia Pharmaceuticals",
+          "modality": "선택적 5-HT2A 역작용제(회사 서술)",
+          "highest_phase": "2/3상",
+          "indication": "알츠하이머병 정신증",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT06159673"
+          ],
+          "status": "2/3상 마스터 프로토콜. 2상 부분 결과 2026-09-24: 60 mg SAPS-H+D P=0.0603(경계 미충족), 두 3상 계속. FDA 패스트트랙(2026-07 보도).",
+          "source_ids": [
+            "S19",
+            "S8"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "3상 진행 중으로 본다. 결과 요약은 회사 발표 기준이며 상세는 CTAD 발표 예정이었다."
+        },
+        {
+          "drug": "roluperidone(MIN-101)",
+          "company": "Minerva Neurosciences",
+          "modality": "다중 수용체 길항제(5-HT2A 포함 여부와 작용 기전은 전문가가 불명확하다고 평가)",
+          "highest_phase": "3상",
+          "indication": "음성증상 정신분열증",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT07565428"
+          ],
+          "status": "2024-02 FDA 완전 회신 서한. 3상(NCT07565428) 2026-04 시작, 모집 중.",
+          "source_ids": [
+            "S20",
+            "S27"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "HTR2A 귀속이 확인되지 않았다. 경쟁 집계에서 이 약물을 제외하면 길항 범위 경쟁 등급이 상에서 중으로 내려간다."
+        },
+        {
+          "drug": "lumateperone(CAPLYTA)",
+          "company": "Intra-Cellular Therapies(openFDA 스폰서 표기)",
+          "modality": "다수 수용체(5-HT2A 길항과 D2 부분작용, 라벨)",
+          "highest_phase": "승인",
+          "indication": "정신분열증, 양극성 우울, MDD 보조요법",
+          "line": "해당 없음",
+          "key_trials": [],
+          "approved_regions": [
+            "미국"
+          ],
+          "status": "FDA 승인 2019-12-20(정신분열증), 2021-12-17(양극성 우울), 2025-11-05(MDD 보조). 박스 경고: 치매 관련 정신증 사망 증가와 자살 사고.",
+          "source_ids": [
+            "S18"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "다수 수용체 약물이라 HTR2A 단독 귀속 불가. 경쟁 집계에서 제외한다."
+        },
+        {
+          "drug": "COMP360 psilocybin",
+          "company": "Compass Pathways",
+          "modality": "5-HT2A 작용제(환각성, psilocybin의 활성체 psilocin은 다른 수용체에도 작용)",
+          "highest_phase": "3상",
+          "indication": "치료저항성 우울증",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT05624268",
+            "NCT05711940",
+            "NCT03775200"
+          ],
+          "status": "3상 2건 1차 평가변수 충족(회사 발표). NDA FDA 접수, 우선심사, 결정 예정일 2027-07-04(회사 발표). 시판은 승인과 DEA 재분류가 필요(Schedule I).",
+          "source_ids": [
+            "S9",
+            "S37",
+            "S38",
+            "S39",
+            "S4",
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "승인 전. highest_phase는 3상으로 쓰되 실제는 NDA 심사 단계다."
+        },
+        {
+          "drug": "DT120(MM120, lysergide tartrate)",
+          "company": "Definium Therapeutics(구 MindMed)",
+          "modality": "5-HT2A 작용제(환각성, 5-HT1A 등 다른 수용체에도 작용)",
+          "highest_phase": "3상",
+          "indication": "범불안장애, 주요우울장애",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT06741228",
+            "NCT06809595",
+            "NCT06941844",
+            "NCT07592689"
+          ],
+          "status": "범불안장애 3상 Voyage(2026-08-12)와 Panorama(2026-09-14), 주요우울장애 3상 Emerge(2026-06-22)가 1차 평가변수 충족(회사 발표). Ascend 모집 중. 범불안장애 Breakthrough 지정. NDA 제출 시점 미확인.",
+          "source_ids": [
+            "S21",
+            "S40",
+            "S41",
+            "S42",
+            "S10",
+            "S13",
+            "S11",
+            "S43"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "회사명 변경(MindMed에서 Definium)은 보도 기준. CT.gov는 Definium Therapeutics US로 표기한다."
+        },
+        {
+          "drug": "HLP003(CYB003, deuterated psilocin analog)",
+          "company": "Helus Pharma(구 Cybin, CT.gov 스폰서 Cybin IRL)",
+          "modality": "5-HT2A 작용제(환각성, psilocin 중수소 유도체)",
+          "highest_phase": "3상",
+          "indication": "주요우울장애(보조요법)",
+          "line": "보조요법",
+          "key_trials": [
+            "NCT06564818",
+            "NCT06793397"
+          ],
+          "status": "APPROACH 3상 1차 평가변수 충족(2026-11-16, 회사 발표). EMBRACE 3상 모집 중, 결과 2027 4분기 예정(회사 발표).",
+          "source_ids": [
+            "S22",
+            "S15",
+            "S14"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "psilocybin(Usona Institute)",
+          "company": "Usona Institute",
+          "modality": "5-HT2A 작용제(환각성)",
+          "highest_phase": "3상",
+          "indication": "주요우울장애",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT06308653"
+          ],
+          "status": "3상 uAspire 238명 등록 완료, 추적 중. 결과 미확인.",
+          "source_ids": [
+            "S23"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "BPL-003(mebufotenin benzoate, 5-MeO-DMT 비강)",
+          "company": "Lilly(AtaiBeckley 인수, 2026-09-11 종결)",
+          "modality": "5-HT1A와 5-HT2A 작용제(환각성)",
+          "highest_phase": "2상",
+          "indication": "치료저항성 우울증",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT05870540"
+          ],
+          "status": "2b상이 1차 평가변수를 충족했다(JAMA 2026-12-08). Lilly는 Breakthrough 지정과 3상 활동 개시를 서술했으나 3상 NCT는 확인하지 못했다.",
+          "source_ids": [
+            "S44",
+            "S2",
+            "S26"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "highest_phase는 확인된 최고 단계(2b상)로 적었다."
+        },
+        {
+          "drug": "VLS-01(DMT buccal film)",
+          "company": "Lilly(AtaiBeckley 인수)",
+          "modality": "5-HT2A 포함 작용제(환각성)",
+          "highest_phase": "2상",
+          "indication": "치료저항성 우울증",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT06524830"
+          ],
+          "status": "2b상 진행(Lilly 서술). CT.gov 상태는 완료이며 결과 미확인.",
+          "source_ids": [
+            "S45",
+            "S26"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "CT.gov 완료와 Lilly의 진행 중 서술이 다르다. 불일치는 미해결."
+        },
+        {
+          "drug": "GH001(흡입 mebufotenin)",
+          "company": "GH Research",
+          "modality": "5-HT1A와 5-HT2A 작용제(환각성)",
+          "highest_phase": "2상",
+          "indication": "치료저항성 우울증",
+          "line": "해당 없음",
+          "key_trials": [
+            "NCT05800860"
+          ],
+          "status": "TRD 2b상 완료(81명). 결과와 3상 계획은 이번 조회에서 확인하지 못했다.",
+          "source_ids": [
+            "S46"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "비환각성 5-HT2A 작용제(AtaiBeckley 발굴 프로그램, tabernanthalog 등 계열)",
+          "company": "Lilly(AtaiBeckley 인수)와 학계",
+          "modality": "비환각성 5-HT2A 작용제",
+          "highest_phase": "전임상",
+          "indication": "우울증 등(전임상)",
+          "line": "해당 없음",
+          "status": "Lilly 발표가 AtaiBeckley의 비환각성 5-HT2A 작용제 발굴 프로그램을 적었고 구조 기반 비환각성 유사체가 마우스에서 보고되었다(Science 2022).",
+          "source_ids": [
+            "S26",
+            "S28"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "pimavanserin(NUPLAZID, 파킨슨병 정신증 3상 -020)",
+        "trial_id": "NCT01174004",
+        "metrics": [
+          {
+            "name": "SAPS-PD 점수 변화 차이(6주)",
+            "value": "-3.06",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "점",
+            "arm": "pimavanserin 40 mg/일",
+            "population": "파킨슨병 정신증 199명 무작위",
+            "trial_id": "NCT01174004",
+            "effect_measure": "other",
+            "comparator": "위약(-2.73 대 -5.79, p=0.001, Cohen d 0.50)",
+            "ci": "-4.91에서 -1.20",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "이상반응으로 인한 중단",
+            "value": "10 대 2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "명",
+            "arm": "pimavanserin 대 위약",
+            "trial_id": "NCT01174004",
+            "note": "pimavanserin군 10명 중 4명은 시작 후 10일 안에 정신증 또는 환각으로 중단.",
+            "effect_measure": "count",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "전반적으로 내약성이 좋고 운동 기능 악화는 없었다고 보고되었다. 라벨은 5퍼센트 이상이고 위약의 2배인 이상반응으로 말초 부종과 혼동을 적는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "COMP360 psilocybin(COMP005, TRD 3상)",
+        "trial_id": "NCT05624268",
+        "metrics": [
+          {
+            "name": "MADRS 변화 차이(6주, 25 mg 단회 대 위약)",
+            "value": "-3.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "unit": "점",
+            "arm": "COMP360 25 mg",
+            "population": "TRD 258명",
+            "trial_id": "NCT05624268",
+            "note": "회사 주장. 보도 요약 기준이며 동료심사 논문은 확인하지 못했다.",
+            "effect_measure": "other",
+            "comparator": "위약(p<0.001)",
+            "ci": "-5.7에서 -1.5",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "독립 자료안전성모니터링위원회가 예상 밖 안전성 소견을 보고하지 않았고 자살 사고에서 군간 임상적으로 의미 있는 불균형이 없었다고 회사가 발표했다. 건수는 공개되지 않았다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "COMP360 psilocybin(COMP006, TRD 3상)",
+        "trial_id": "NCT05711940",
+        "metrics": [
+          {
+            "name": "MADRS 변화 차이(6주, 25 mg 대 1 mg, 2회 투여)",
+            "value": "-3.8",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "점",
+            "arm": "COMP360 25 mg 2회",
+            "population": "TRD(CT.gov 등록 572명, 시험 수치 규모 미확인)",
+            "trial_id": "NCT05711940",
+            "note": "회사 주장. 대조가 위약이 아니라 1 mg 저용량이다.",
+            "effect_measure": "other",
+            "comparator": "1 mg(P<0.001)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "모든 치료 관련 이상반응이 경증 또는 중등도였고 대부분 24시간 안에 해소되었다고 회사가 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "DT120 lysergide(Voyage, 범불안장애 3상)",
+        "trial_id": "NCT06741228",
+        "metrics": [
+          {
+            "name": "HAM-A 최소제곱 평균 변화 차이(12주, 100 µg 대 위약)",
+            "value": "-5.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ],
+            "unit": "점",
+            "arm": "DT120 100 µg 단회",
+            "population": "범불안장애 214명(HAM-A 20 이상)",
+            "trial_id": "NCT06741228",
+            "note": "회사 주장.",
+            "effect_measure": "other",
+            "comparator": "위약(-11.6 대 -6.2, p<0.0001)",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "12주 반응률",
+            "value": "43 대 16",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ],
+            "unit": "퍼센트",
+            "arm": "DT120 대 위약",
+            "trial_id": "NCT06741228",
+            "note": "관해 14 대 4퍼센트(p=0.0222).",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "신규 안전성 신호와 자살성 신호는 없었고 이상반응은 대부분 투약일에 경증 또는 중등도였다고 회사가 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "DT120 lysergide(Panorama, 범불안장애 3상)",
+        "trial_id": "NCT06809595",
+        "metrics": [
+          {
+            "name": "HAM-A 변화 차이(12주, 100 µg 대 위약)",
+            "value": "-5.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "unit": "점",
+            "arm": "DT120 100 µg 단회",
+            "population": "범불안장애 245명(2:1:2)",
+            "trial_id": "NCT06809595",
+            "note": "50 µg군(n=52)은 비교 검정력 부족. 회사 주장.",
+            "effect_measure": "other",
+            "comparator": "위약(-9.8 대 -4.7, P<0.0001, d=0.64)",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "이상반응 발생률",
+            "value": "94.8 대 62.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ],
+            "unit": "퍼센트",
+            "arm": "100 µg 대 위약",
+            "trial_id": "NCT06809595",
+            "note": "투약일 환각 유사 증상(illusion) 68퍼센트, 구역 37퍼센트, 두통 24퍼센트(100 µg). 중단율 10.4 대 10.3퍼센트.",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "약물 관련 중대 이상반응과 자살성 신호는 없었다고 회사가 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "DT120 lysergide(Emerge, 주요우울장애 3상)",
+        "trial_id": "NCT06941844",
+        "metrics": [
+          {
+            "name": "MADRS 변화 차이(6주, 100 µg 대 위약)",
+            "value": "-8.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "unit": "점",
+            "arm": "DT120 100 µg 단회",
+            "population": "주요우울장애 149명",
+            "trial_id": "NCT06941844",
+            "note": "12주 차이 -7.3. 회사 주장. NCT는 CT.gov 제목 검색으로 대응했다.",
+            "effect_measure": "other",
+            "comparator": "위약(-13.3 대 -5.2, P<0.0001)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응의 99퍼센트가 경증 또는 중등도였고 자살 사고나 행동 증가는 없었다고 회사가 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "HLP003 deuterated psilocin(APPROACH, 주요우울장애 보조요법 3상)",
+        "trial_id": "NCT06564818",
+        "metrics": [
+          {
+            "name": "MADRS 변화 차이(6주)",
+            "value": "-7.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "점",
+            "arm": "HLP003",
+            "population": "주요우울장애 222명(ITT)",
+            "trial_id": "NCT06564818",
+            "note": "회사 주장. 보도 본문은 CYB003 표기와 NCT 번호를 적지 않아 CT.gov 제목(deuterated psilocin analog CYB003, 223명)과 대응시킨 것이다.",
+            "effect_measure": "other",
+            "comparator": "위약(-19.5 대 -11.9, P<0.0001, 효과 크기 0.653)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "치료 관련 중대 이상반응 3건이 있었고 신규 안전성 신호는 없다고 회사가 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "BPL-003 mebufotenin benzoate(비강, TRD 2b상)",
+        "trial_id": "NCT05870540",
+        "metrics": [
+          {
+            "name": "MADRS 변화 차이(29일, 12 mg 대 0.3 mg)",
+            "value": "-5.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "unit": "점",
+            "arm": "12 mg 비강 단회",
+            "population": "TRD 193명(8 mg 46, 12 mg 73, 0.3 mg 74)",
+            "trial_id": "NCT05870540",
+            "note": "8 mg 대 0.3 mg 차이 -6.2(95퍼센트 CI -10.2에서 -2.1). 대조가 저용량이다. mebufotenin은 5-HT1A와 5-HT2A 작용제다.",
+            "effect_measure": "other",
+            "comparator": "0.3 mg 저용량(P=.003)",
+            "ci": "-8.9에서 -1.8",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주요 변수로 퇴원 준비 시간을 평가했다. 29일 반응률 8 mg 35퍼센트, 12 mg 34퍼센트, 0.3 mg 12퍼센트(초록).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "pimavanserin 40 mg/일(파킨슨병 정신증, FDA 승인 2016-04-29)",
+        "trial_id": "NCT01174004",
+        "metrics": [
+          {
+            "name": "SAPS-PD 점수 변화 차이(6주)",
+            "value": "-3.06",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "unit": "점",
+            "arm": "pimavanserin 40 mg",
+            "population": "파킨슨병 정신증 199명",
+            "trial_id": "NCT01174004",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S16",
+          "S17",
+          "S47"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "pimavanserin ADVANCE-2(정신분열증 음성증상 보조, 3상)",
+        "stage_stopped": "3상 미충족",
+        "reason": {
+          "text": "454명에서 26주 NSA-16 변화가 위약과 유의하게 다르지 않았다(최소제곱 평균 차이 -0.67, P=0.48).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        },
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "program": "pimavanserin MDD 보조요법 3상 2건(NCT03968159 등)",
+        "stage_stopped": "3상 미충족",
+        "reason": {
+          "text": "합산 298명에서 5주 HAM-D-17 변화 차이가 -0.9로 유의하지 않았다(P=0.2956).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S48"
+          ]
+        },
+        "source_ids": [
+          "S7",
+          "S48"
+        ]
+      },
+      {
+        "program": "remlifanserin(ACP-204) 알츠하이머병 정신증 2상",
+        "stage_stopped": "2상 1차 평가변수 경계",
+        "reason": {
+          "text": "60 mg에서 6주 SAPS-H+D 변화 -12.6 대 위약 -10.4, P=0.0603으로 통상 유의수준에 미치지 못했다. 30 mg은 효과가 미미했다. 회사는 두 3상을 수정해 계속한다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        "source_ids": [
+          "S8",
+          "S19"
+        ]
+      },
+      {
+        "program": "roluperidone NDA(음성증상 정신분열증)",
+        "stage_stopped": "FDA 완전 회신 서한",
+        "reason": {
+          "text": "FDA가 단일 양성 시험이 실질적 증거로 불충분하고 임상적 의미, 병용 자료, 12개월 노출 자료가 부족하다고 지적했다(2024-02).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27"
+          ]
+        },
+        "source_ids": [
+          "S27"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "환각성 작용제는 COMP360이 NDA 우선심사(결정 예정일 2027-07-04)로, DT120이 3상 3건 충족으로, HLP003이 3상 충족으로 선점했고 Lilly가 BPL-003과 VLS-01을 확보했다. 후발 진입 여지는 비환각성 모달리티, 비강과 buccal 같은 짧은 투여, 미진입 적응증(PTSD, 알코올 등 연구자 주도 임상 중)에 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S10",
+          "S14",
+          "S26"
+        ]
+      },
+      {
+        "text": "역작용제는 알츠하이머병 정신증을 remlifanserin이 3상으로 선점했다. pimavanserin이 파킨슨병 정신증을 차지한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S17"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "COMP360 FDA 결정과 DEA 재분류",
+        "why_it_matters": "5-HT2A 작용제 계열의 첫 승인이 되며 환각성 모달리티의 시장성과 Schedule I 재분류 경로를 검증한다. Lilly의 CVR 일부도 BPL-003과 VLS-01의 승인과 DEA 재분류에 연동된다.",
+        "expected_date": "2027-07-04(회사 발표 결정 예정일)",
+        "source_ids": [
+          "S9",
+          "S26"
+        ]
+      },
+      {
+        "event": "DT120 NDA 제출과 EMBRACE 3상 결과",
+        "why_it_matters": "범불안장애와 MDD에서 3상 5건 충족(회사 발표)이 승인으로 이어지는지 판가름한다.",
+        "expected_date": "NDA 제출 미확인, EMBRACE 2027-Q4",
+        "source_ids": [
+          "S13",
+          "S14"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Usona Institute",
+        "country": "미국(CT.gov 스폰서, 소재지 미확인)",
+        "stage": "psilocybin 3상(uAspire) 추적 중",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S23"
+        ],
+        "listing": "비상장"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-07-16",
+        "licensor": "AtaiBeckley(주주, 인수 대상)",
+        "licensee": "Eli Lilly",
+        "asset": "AtaiBeckley 전체: BPL-003(mebufotenin benzoate), VLS-01(DMT buccal film), EMP-01((R)-MDMA, 5-HT2A 주 표적 아님), 비환각성 5-HT2A 작용제 발굴 프로그램",
+        "upfront": "주당 6.75달러 현금, 지분가치 합계 약 28억 달러(선급, 종결 시 지급)",
+        "milestones": "CVR(조건부 지급)이며 지급이 보장되지 않는다. 주당 최대 2.50달러, 합계 약 10억 달러: (a) VLS-01 3상 개시 시 1.00달러(종결 4주년 전), (b) BPL-003 미국 승인과 DEA 재분류 시 0.50달러(5주년 전), (c) VLS-01 미국 승인과 DEA 재분류 시 1.00달러(7주년 전)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S49"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "상한 약 38억 달러(선급 약 28억과 CVR 약 10억의 자체 합산, Lilly 원문은 합계를 적지 않음). 선급은 확정 지급이고 CVR은 조건부다.",
+        "date_precision": "day",
+        "note": "후보 보고서의 선급 약 28억, CVR 약 10억, 2026-07-16과 일치하며 딜북 38억은 두 금액의 합이다. 종결은 2026-09-11(Lilly 발표, 종결 시 주당 가격은 해당 문서에 미기재). 이 금액은 회사 전체 인수가이며 HTR2A 작용 자산 단독 가치가 아니다. EMP-01은 HTR2A 약물이 아니다. CVR 주당 2.00달러분(자체 계산 1.00+1.00)이 VLS-01의 3상 개시와 승인에 연동되고 BPL-003 승인 연동분은 주당 0.50달러다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "특허 조회 도구(Amass PatentCore, Firecrawl)의 한도 소진을 전제로 조회하지 않았다. patents는 비웠다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "COMP360 NDA가 완전 회신 서한을 받거나 FDA가 환각성 작용제의 맹검 훼손과 안전성을 이유로 추가 시험을 요구하면 작용제 계열 가치가 훼손된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "text": "3상 양성 결과가 동료심사나 후속 확증에서 약화되면 효과 크기와 지속성에 대한 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "text": "비환각성 작용제가 사람에서 항우울 효과를 내지 못하면 5-HT2A 활성화가 환각과 분리되지 않는다는 결론이 되어 모달리티 차별화가 사라진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S28"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "COMP360 FDA 결정 예정일",
+        "expected_date": "2027-07-04",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "event": "HLP003 EMBRACE 3상 결과",
+        "expected_date": "2027-Q4",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15",
+          "S14"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "각 약물의 효능이 HTR2A 하나에 귀속되는가(5-HT2C, 5-HT1A, TrkB 기여의 분리).",
+      "작용제 3상의 맹검 훼손(환각 경험)이 효과 크기에 얼마나 영향을 주는가. 대조가 위약인지 저용량인지에 따라 해석이 달라지는가.",
+      "COMP360 NDA의 FDA 검토에서 자살 관련 사건 자료와 REMS 요건은 무엇인가.",
+      "DT120 범불안장애 3상 2건과 MDD 3상의 효과 크기와 지속(12주 이후)은 승인 요건을 충족하는가.",
+      "역작용제가 파킨슨병 정신증 외로 확장되지 않는 이유는 무엇인가(ADVANCE-2, CLARITY 미충족).",
+      "Lilly 인수의 CVR 중 VLS-01 연동분(2.00달러)이 큰 비중인데 VLS-01 2b상 결과는 무엇이고 CT.gov 완료와 진행 중 서술의 불일치는 어떻게 해소되는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "HTR2A 조절은 임상적으로 검증된 표적인가.",
+        "answer_logic": {
+          "text": "역작용 방향에서는 파킨슨병 정신증에서 그렇다(3상과 승인). 작용 방향은 3상 충족이 회사 발표로 다수 있으나 승인 전이다. 두 방향 모두 약물이 다른 수용체에도 작용해 HTR2A 단독 귀속은 불확실하다. 서로 다른 임상의 수치는 직접 비교가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S9",
+            "S1"
+          ]
+        },
+        "source_ids": [
+          "S16",
+          "S17",
+          "S9",
+          "S1"
+        ]
+      },
+      {
+        "question": "Lilly의 AtaiBeckley 인수 금액을 어떻게 읽는가.",
+        "answer_logic": {
+          "text": "선급 약 28억 달러(주당 6.75달러)와 조건부 CVR 최대 약 10억 달러(주당 최대 2.50달러)를 구분한다. CVR은 VLS-01 3상 개시, BPL-003과 VLS-01의 승인과 DEA 재분류에 연동되어 지급이 보장되지 않는다. 합계 약 38억 달러는 상한이며 회사 전체 가격이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S49"
+          ]
+        },
+        "source_ids": [
+          "S26",
+          "S49"
+        ]
+      },
+      {
+        "question": "이 파일은 어떤 약물을 포함하는가.",
+        "answer_logic": {
+          "text": "HTR2A가 주된 약리로 제시되는 역작용제와 작용제를 포함한다. 비정형 항정신병약과 lumateperone은 다수 수용체 약물이라 맥락으로만 적고 등급 근거에서 제외한다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        },
+        "source_ids": []
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets HTR2A(ENSG00000102468)",
+        "type": "표적 근거 데이터베이스",
+        "vendor_or_source": "Open Targets Platform 26.12",
+        "note": "연관 질환 561건. 점수는 임상 성공확률이 아니다. 마우스 표현형 질의는 필드 오류로 미조회.",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "name": "SIGNOR P28223(HTR2A)",
+        "type": "신호 연결 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "GPCR 결합과 약물 억제 행, 대표 14행 반영.",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "name": "openFDA drugsfda와 label",
+        "type": "규제 자료",
+        "vendor_or_source": "openFDA",
+        "note": "pimavanserin과 lumateperone 승인일, 라벨 경고.",
+        "source_ids": [
+          "S17",
+          "S1",
+          "S18"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "24183563",
+        "title": "Pimavanserin for patients with Parkinson's disease psychosis: a randomised, placebo-controlled phase 3 trial",
+        "why": "5-HT2A 역작용제의 3상 근거",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "36322843",
+        "title": "Single-dose psilocybin for a treatment-resistant episode of major depression",
+        "why": "작용제 psilocybin의 용량 반응 2상, 자살 사건 포함 안전성",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "40906494",
+        "title": "Single treatment with MM120 (lysergide) in generalized anxiety disorder",
+        "why": "LSD 유사 작용제 2b상, 3상 설계의 근거",
+        "source_ids": [
+          "S43"
+        ]
+      },
+      {
+        "pmid": "42931733",
+        "title": "Single intranasal administration of the psychedelic mebufotenin for treatment-resistant depression",
+        "why": "BPL-003 2b상, 5-HT1A와 5-HT2A 작용제",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "32946782",
+        "title": "Structure of a hallucinogen-activated Gq-coupled 5-HT2A serotonin receptor",
+        "why": "작용제 결합 구조",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "pmid": "35084960",
+        "title": "Structure-based discovery of nonhallucinogenic psychedelic analogs",
+        "why": "비환각성 5-HT2A 작용제의 전임상 근거",
+        "source_ids": [
+          "S28"
+        ]
+      },
+      {
+        "pmid": "40181715",
+        "title": "ADVANCE-2: pimavanserin for negative symptoms of schizophrenia",
+        "why": "역작용제의 3상 미충족 근거",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "17270739",
+        "title": "Hallucinogens recruit specific cortical 5-HT2A receptor-mediated signaling pathways to affect behavior",
+        "why": "피질 5-HT2A가 환각제 반응에 충분함을 보인 마우스 근거",
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "HTR2A는 변이나 발현 구간으로 약물과 적응증이 갈리지 않는다. 약물의 방향(역작용제 대 작용제)과 적응증이 구분 축이며 이는 by_scope의 모달리티와 적응증 범위로 적는다. 단일 유전자 원인 질환이 없고 다형성(rs6313 등)은 약물 반응 연관 보고 수준이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S32",
+          "S25",
+          "S36"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "치료저항성 우울증 미국 환자 수(Compass 서술)",
+          "value": "약 400만",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9"
+          ],
+          "unit": "명",
+          "population": "미국, 치료저항성 우울증",
+          "note": "회사 보도자료의 추정이며 산출 근거는 확인하지 못했다. 같은 보도자료는 TRD 지정 치료를 받는 환자가 5퍼센트 미만이라고 서술한다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker": "해당 없음. 환자 선택에 5-HT2A 발현이나 유전형 검사를 쓰는 임상은 확인하지 못했다.",
+      "modalities": [
+        "선택적 5-HT2A 역작용제",
+        "5-HT2A 작용제(환각성)",
+        "비환각성 5-HT2A 작용제(전임상)"
+      ],
+      "source_ids": [
+        "S32",
+        "S25"
+      ],
+      "note": "파일 범위와 약물 귀속 한계는 target.isoform_focus와 review.note를 본다."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "type": "fda_label",
+      "value": "NDA207318/NDA210793",
+      "title": "NUPLAZID 라벨 openFDA(효력일 2026-06-18): 파킨슨병 정신증의 환각과 망상, 치매 관련 정신증 고령자 사망 증가 박스 경고, QT 연장",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:pimavanserin"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "42931733",
+      "title": "Single intranasal administration of the psychedelic mebufotenin for treatment-resistant depression: a randomized clinical trial (Feifel, JAMA 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42931733/"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "37280397",
+      "title": "Psychedelics promote plasticity by directly binding to BDNF receptor TrkB (Moliner, Nat Neurosci 2023). 제목만 확인",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37280397/"
+    },
+    {
+      "id": "S4",
+      "type": "press",
+      "value": "Psychiatric Times 2025-06-23",
+      "title": "Psychiatric Times: COMP005 3상 결과(258명, MADRS 차이 -3.6, 95퍼센트 CI -5.7에서 -1.5, P<0.001)",
+      "accessed": "2026-12-25",
+      "url": "https://www.psychiatrictimes.com/view/comp360-psilocybin-for-treatment-resistant-depression-positive-phase-3-efficacy-data"
+    },
+    {
+      "id": "S5",
+      "type": "press",
+      "value": "Psychiatric Times 2026-02-17",
+      "title": "Psychiatric Times: COMP006 3상 1차 평가변수 충족(MADRS 25 mg 대 1 mg 차이 -3.8, P<0.001)",
+      "accessed": "2026-12-25",
+      "url": "https://www.psychiatrictimes.com/view/comp360-psilocybin-for-treatment-resistant-depression-achieves-primary-endpoint-in-phase-3-trial"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "40181715",
+      "title": "ADVANCE-2: adjunctive pimavanserin for negative symptoms of schizophrenia, phase 3 (Bugarski-Kirola, Schizophr Bull 2026)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40181715/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "36339271",
+      "title": "Adjunctive pimavanserin in patients with major depressive disorder: combined results from two randomized phase 3 studies (Dirks, Psychopharmacol Bull 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36339271/"
+    },
+    {
+      "id": "S8",
+      "type": "press",
+      "value": "Psychiatric Times 2026-09-24",
+      "title": "Psychiatric Times: remlifanserin 알츠하이머병 정신증 2상 결과(60 mg SAPS-H+D 차이, P=0.0603)",
+      "accessed": "2026-12-25",
+      "url": "https://www.psychiatrictimes.com/view/positive-phase-2-topline-results-remlifanserin-for-the-treatment-of-alzheimer-disease-psychosis"
+    },
+    {
+      "id": "S9",
+      "type": "company_release",
+      "value": "Compass 2026-12-23",
+      "title": "Compass Pathways, COMP360 NDA FDA 접수 발표(우선심사, 결정 예정일 2027-07-04, Business Wire. 본문에 날짜 없고 URL 20261223 기준)",
+      "accessed": "2026-12-25",
+      "url": "https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression"
+    },
+    {
+      "id": "S10",
+      "type": "press",
+      "value": "Dealroom 2026-08-12",
+      "title": "Dealroom: Definium DT120 Voyage 3상 1차 평가변수 충족(HAM-A 차이 -5.4, p<0.0001, 214명)",
+      "accessed": "2026-12-25",
+      "url": "https://dealroom.co/news/144660-definium-s-dt120-hits-primary-endpoint-in-phase-3-voyage-gad-trial/"
+    },
+    {
+      "id": "S11",
+      "type": "press",
+      "value": "Psychiatric Times 2026-06-22",
+      "title": "Psychiatric Times: Emerge 3상 결과(149명, MADRS 차이 -8.1, P<0.0001)",
+      "accessed": "2026-12-25",
+      "url": "https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-3-emerge-study-of-dt120-odt-in-major-depressive-disorder"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "36322843",
+      "title": "Single-dose psilocybin for a treatment-resistant episode of major depression (Goodwin, N Engl J Med 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
+    },
+    {
+      "id": "S13",
+      "type": "press",
+      "value": "Psychiatric Times 2026-09-14",
+      "title": "Psychiatric Times: Panorama 3상 결과(245명, 100 µg 차이 -5.1, P<0.0001, 이상반응 94.8퍼센트 대 62.9퍼센트)",
+      "accessed": "2026-12-25",
+      "url": "https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-3-panorama-study-of-dt120-odt-in-generalized-anxiety-disorder"
+    },
+    {
+      "id": "S14",
+      "type": "press",
+      "value": "Psychiatric Times 2026-11-16",
+      "title": "Psychiatric Times: Helus HLP003 APPROACH 3상 결과(222명, MADRS 차이 -7.6, P<0.0001)",
+      "accessed": "2026-12-25",
+      "url": "https://www.psychiatrictimes.com/view/positive-phase-3-results-hlp003-as-adjunctive-treatment-for-major-depressive-disorder"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT06793397",
+      "title": "CYB003 주요우울장애 3상(2개 용량 대 위약, EMBRACE), 예상 330명, 2025-12-10 시작, 모집 중",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06793397"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "24183563",
+      "title": "Pimavanserin for patients with Parkinson's disease psychosis: a randomised, placebo-controlled phase 3 trial (Cummings, Lancet 2014)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24183563/"
+    },
+    {
+      "id": "S17",
+      "type": "fda_approval",
+      "value": "NDA207318",
+      "title": "NUPLAZID (pimavanserin) NDA207318, openFDA drugsfda: ORIG 1 승인 2016-04-29(우선심사, 신규 분자 물질), 스폰서 ACADIA",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:pimavanserin"
+    },
+    {
+      "id": "S18",
+      "type": "fda_label",
+      "value": "NDA209500",
+      "title": "CAPLYTA (lumateperone) NDA209500 openFDA: ORIG 1 승인 2019-12-20, 양극성 우울 2021-12-17, MDD 보조 2025-11-05, 라벨 효력일 2025-12-15, 작용 기전은 5-HT2A 길항과 D2 부분작용(라벨, 불확실 표현)",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:lumateperone"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT06159673",
+      "title": "ACP-204(remlifanserin) 알츠하이머병 정신증 2/3상 마스터 프로토콜, 예상 1,074명, 2023-11-14 시작",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06159673"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT07565428",
+      "title": "Roluperidone 음성증상 정신분열증 3상, 예상 380명, 2026-04-23 시작",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07565428"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT06741228",
+      "title": "Voyage: DT120 범불안장애 3상, 214명, 2024-12-11 시작",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06741228"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT06564818",
+      "title": "CYB003(HLP003) 주요우울장애 보조요법 3상(APPROACH), 223명, 2024-12-17 시작, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06564818"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT06308653",
+      "title": "Usona Institute psilocybin 주요우울장애 3상(uAspire), 238명, 2024-03-13 시작, 추적 중",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06308653"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "38214279",
+      "title": "Microdosing psychedelics and the risk of cardiac fibrosis and valvulopathy: comparison to known cardiotoxins (Rouaud, J Psychopharmacol 2024). 제목만 확인",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38214279/"
+    },
+    {
+      "id": "S25",
+      "type": "other",
+      "value": "P28223",
+      "title": "UniProt P28223 5HT2A_HUMAN (REST API): 471 aa, Gq/11 결합 세로토닌 수용체, mescaline, psilocybin, LSD의 수용체, 뇌 피질과 혈소판에서 검출",
+      "accessed": "2026-12-25",
+      "url": "https://www.uniprot.org/uniprotkb/P28223"
+    },
+    {
+      "id": "S26",
+      "type": "company_release",
+      "value": "Lilly 2026-07-16",
+      "title": "Lilly, AtaiBeckley 인수 발표(주당 6.75달러 현금, CVR 최대 주당 2.50달러, 2026-07-16)",
+      "accessed": "2026-12-25",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-ataibeckley-advance-therapies-treatment-resistant"
+    },
+    {
+      "id": "S27",
+      "type": "press",
+      "value": "Psychiatric Times 2024-02-27",
+      "title": "Psychiatric Times: FDA, roluperidone NDA에 완전 회신 서한(단일 시험 불충분 등)",
+      "accessed": "2026-12-25",
+      "url": "https://www.psychiatrictimes.com/view/fda-issues-crl-for-roluperidone-in-the-treatment-of-negative-symptoms-of-schizophrenia"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "35084960",
+      "title": "Structure-based discovery of nonhallucinogenic psychedelic analogs (Cao, Science 2022)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35084960/"
+    },
+    {
+      "id": "S29",
+      "type": "signor",
+      "value": "P28223",
+      "title": "SIGNOR getData.php P28223 조회(2026-12-25): GNAQ 결합 0.623, serotonin 활성화 0.8, 비정형 항정신병약 억제 0.8 등 30행",
+      "accessed": "2026-12-25",
+      "url": "https://signor.uniroma2.it/getData.php?id=P28223&organism=9606"
+    },
+    {
+      "id": "S30",
+      "type": "pmid",
+      "value": "32946782",
+      "title": "Structure of a hallucinogen-activated Gq-coupled 5-HT2A serotonin receptor (Kim, Cell 2020)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32946782/"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "16873667",
+      "title": "Cortical 5-HT2A receptor signaling modulates anxiety-like behaviors in mice (Weisstaub, Science 2006)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16873667/"
+    },
+    {
+      "id": "S32",
+      "type": "open_targets",
+      "value": "ENSG00000102468",
+      "title": "Open Targets Platform 26.12 HTR2A: 연관 질환 561건, 주요우울장애 점수 0.701(임상과 문헌 근거 중심), 유전 연관 점수 0.547",
+      "accessed": "2026-12-25",
+      "url": "https://platform.opentargets.org/target/ENSG00000102468"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "17270739",
+      "title": "Hallucinogens recruit specific cortical 5-HT2A receptor-mediated signaling pathways to affect behavior (Gonzalez-Maeso, Neuron 2007)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17270739/"
+    },
+    {
+      "id": "S34",
+      "type": "reactome",
+      "value": "R-HSA-390947",
+      "title": "Reactome HTR2A(R-HSA-390947)와 5-HT 결합 복합체(R-HSA-390951), ContentService 검색, 데이터베이스 버전 99",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-390947"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "22578254",
+      "title": "Psilocybin biases facial recognition, goal-directed behavior, and mood state toward positive relative to negative emotions through different serotonergic subreceptors (Kometer, Biol Psychiatry 2012)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22578254/"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "37726709",
+      "title": "Association between the rs6313 polymorphism in the 5-HTR2A gene and the efficacy of antipsychotic drugs (Wang, BMC Psychiatry 2023). 제목만 확인",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37726709/"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT05624268",
+      "title": "COMP005: COMP360 25 mg 대 위약 TRD 3상, 258명, 2023-01-24 시작, 완료(1차 평가변수 완료 2025-05-28)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05624268"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT05711940",
+      "title": "COMP006: COMP360 25 mg 대 1 mg, 2회 투여, TRD 3상, 등록 572명(CT.gov), 2023-02-14 시작",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05711940"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT03775200",
+      "title": "COMP360 TRD 2b상(COMP001), 233명, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03775200"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT06809595",
+      "title": "Panorama: DT120 범불안장애 3상, 245명, 2025-01-29 시작",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06809595"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT06941844",
+      "title": "Emerge: DT120 주요우울장애 3상, 149명, 2025-04-14 시작",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06941844"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT07592689",
+      "title": "Ascend: DT120 주요우울장애 3상(두 번째 확증 연구), 예상 165명, 2026-05-10 시작, 모집 중",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07592689"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "40906494",
+      "title": "Single treatment with MM120 (lysergide) in generalized anxiety disorder: a randomized clinical trial (Robison, JAMA 2025)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40906494/"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT05870540",
+      "title": "BPL-003 비강 TRD 2b상, 196명, 2023-09-14 시작, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05870540"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT06524830",
+      "title": "VLS-01 buccal film(DMT) 2상, 142명, 2024-12-30 시작, CT.gov 상태 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06524830"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT05800860",
+      "title": "GH001(흡입 mebufotenin) TRD 2b상, 81명, 완료. 결과 미확인",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05800860"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT01174004",
+      "title": "Pimavanserin 파킨슨병 정신증 3상(-020), 199명, 2010-07 시작, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT01174004"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT03968159",
+      "title": "Pimavanserin MDD 보조요법 3상(미국, CLARITY 계열), 개별 시험",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT03968159"
+    },
+    {
+      "id": "S49",
+      "type": "company_release",
+      "value": "Lilly 2026-09-11",
+      "title": "Lilly, AtaiBeckley 인수 완료 발표(2026-09-11, finviz 재게시본)",
+      "accessed": "2026-12-25",
+      "url": "https://finviz.com/news/391233/lilly-completes-acquisition-of-ataibeckley-to-advance-therapies-for-treatment-resistant-depression-and-other-mental-health-conditions"
+    }
+  ]
+}

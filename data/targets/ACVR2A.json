@@ -1,0 +1,2077 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "ACVR2A",
+    "hgnc_id": "HGNC:173",
+    "approved_name": "activin A receptor type 2A",
+    "aliases": [
+      "ACVR2",
+      "ActRIIA",
+      "ACTRII"
+    ],
+    "isoform_focus": "해당 없음. 이 파일의 작용 범위는 ACVR2A 유전자 단독이 아니라 activin 신호 억제다. 승인 약물 sotatercept는 ACVR2A 세포외 부위를 Fc에 붙인 리간드 trap 융합단백질이다.",
+    "isoforms": [
+      {
+        "name": "UniProt P27037 정규 항목",
+        "transcript": "P27037",
+        "expression": "정상 조직별 정량 분포는 이번에 조회하지 못했다.",
+        "basis": {
+          "text": "동형별 차이와 조직 발현은 조회하지 않았다. 유전자 좌표는 Ensembl REST로 확인했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1",
+            "S28"
+          ],
+          "note": "확인 필요."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000121989",
+    "uniprot": [
+      "P27037"
+    ],
+    "locus": "2번 염색체 147,844,378-147,930,838(Open Targets와 Ensembl 좌표, 정방향, 어셈블리 버전 미확인)",
+    "protein_family": "TGF-beta 슈퍼패밀리 II형 세린/트레오닌 키나아제 수용체(activin 수용체 계열, ACVR2B와 쌍)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 기준 키 ACVR2A와 작용 범위(activin 신호 억제)는 제안이다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "WINREVAIR": "2026-09-21"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 조회 2026-12-25 (UniProt P27037 매핑과 R-HSA-1549526)",
+      "signor": "조회하지 않음",
+      "wikipathways": "조회하지 않음"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "치료 대상 환자를 ACVR2A 변이로 고르지 않는다. 승인 약물은 임상 진단(PAH WHO 그룹 1)으로 환자를 선별한다. 약물은 모달리티(리간드 trap, 선택성 trap, 수용체 항체)로 갈린다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      "modalities": [
+        "Fc 융합 리간드 trap(sotatercept)",
+        "선택성 개선 trap(HS235)",
+        "수용체 항체(bimagrumab, 비PAH)"
+      ],
+      "source_ids": [
+        "S3",
+        "S12"
+      ],
+      "note": "모달리티별 구분은 competition.pipeline과 각 by_scope에 적었다."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000121989",
+      "title": "Open Targets Platform ACVR2A 타깃 레코드. 데이터 릴리스 26.12(MCP). 연관 질환 368건, 임상 후보 1건(diboterm alfa, sotatercept 연결 없음), 마우스 표현형 조회함",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "P27037",
+      "title": "Reactome UniProt P27037 경로 매핑(Signaling by Activin R-HSA-1502540, Signaling by BMP R-HSA-201451, Signaling by NODAL R-HSA-1181150)과 이벤트 R-HSA-1549526",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/P27037/pathways?species=9606"
+    },
+    {
+      "id": "S3",
+      "type": "fda_label",
+      "value": "WINREVAIR",
+      "title": "openFDA drug label WINREVAIR(sotatercept-csrk). 라벨 effective 2026-09-21. 적응증, 12.1항 기전, 5항 경고, 6항 이상반응, 14항 임상 연구",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:WINREVAIR"
+    },
+    {
+      "id": "S4",
+      "type": "fda_approval",
+      "value": "BLA761363",
+      "title": "Drugs@FDA BLA761363 WINREVAIR(Merck Sharp and Dohme). ORIG-1 승인 2024-03-26(Type 1 신규 분자 실체), SUPPL-7 효능 2025-10-24, SUPPL-12 효능 2026-09-21 등",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:WINREVAIR"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "36877098",
+      "title": "Hoeper MM et al. Phase 3 Trial of Sotatercept for Treatment of Pulmonary Arterial Hypertension (STELLAR). N Engl J Med 2023",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36877098/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "40167274",
+      "title": "Humbert M et al. Sotatercept in Patients with Pulmonary Arterial Hypertension at High Risk for Death (ZENITH). N Engl J Med 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40167274/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "41025556",
+      "title": "McLaughlin VV et al. Sotatercept for Pulmonary Arterial Hypertension within the First Year after Diagnosis (HYPERION). N Engl J Med 2025",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41025556/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "33789009",
+      "title": "Humbert M et al. Sotatercept for the Treatment of Pulmonary Arterial Hypertension (PULSAR 2상). N Engl J Med 2021",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33789009/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "32404506",
+      "title": "Yung LM et al. ACTRIIA-Fc rebalances activin/GDF versus BMP signaling in pulmonary hypertension. Sci Transl Med 2020",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32404506/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "10903931",
+      "title": "Deng Z et al. Familial primary pulmonary hypertension (gene PPH1) is caused by mutations in the bone morphogenetic protein receptor-II gene. Am J Hum Genet 2000",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10903931/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "29650961",
+      "title": "Graf S et al. Identification of rare sequence variation underlying heritable pulmonary arterial hypertension. Nat Commun 2018",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29650961/"
+    },
+    {
+      "id": "S12",
+      "type": "company_release",
+      "value": "GSK 2026-02-25",
+      "title": "GSK 보도자료 GSK enters agreement to acquire 35Pharma Inc.(2026-02-25). 현금 9.5억 달러, HS235 activin 신호 억제제, 원문 열람",
+      "accessed": "2026-12-25",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-35pharma-inc/"
+    },
+    {
+      "id": "S13",
+      "type": "company_release",
+      "value": "GSK 2026-04-15",
+      "title": "GSK 보도자료 GSK completes acquisition of 35Pharma Inc.(2026-04-15). 인수 완료와 HS235 PAH, PH-HFpEF 개념증명 시험 개시 예정 서술, 원문 열람",
+      "accessed": "2026-12-25",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-35pharma-inc/"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT07143448",
+      "title": "HS235 PAH 성인 1/2상(35Pharma, GSK 계열). 90명 예정, 모집 중, 시작 2026-08-19",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07143448"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT07123779",
+      "title": "HS235 과체중 비만 환자의 combined pre- and post-capillary PH 1/2상. 126명 예정, 모집 중, 시작 2026-10-21",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07123779"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT06714825",
+      "title": "HS235 과체중 비만 건강인 단회 및 반복 투여 1상. 39명, 완료(2025-12-02)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06714825"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT05975905",
+      "title": "KER-012 PAH 2상 TROPOS(Keros). 113명, 종료. 종료 사유 ClinicalTrials.gov 기재: 안전성 검토 후 심낭삼출 관찰로 자발적 조기 종료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05975905"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT04945460",
+      "title": "sotatercept CADENCE 2상, HFpEF에 의한 combined pre- and post-capillary PH. 165명, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04945460"
+    },
+    {
+      "id": "S19",
+      "type": "press",
+      "value": "ACC.26 CADENCE",
+      "title": "American College of Cardiology 학회 보도 CADENCE 2026-03-25. 164명, 24주 PVR 1차 평가변수 충족, Circulation 동시 게재(보도 내용, 논문 원문 미열람)",
+      "accessed": "2026-12-25",
+      "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/03/25/21/27/sun-1045am-cadence-acc-2026"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT07920887",
+      "title": "bimagrumab HFpEF 2상(Eli Lilly). 540명 예정, 모집 중, 시작 2026-11-19",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07920887"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT07218029",
+      "title": "sotatercept SOTERIA 장기 추적 3상(MK-7962). 815명, 진행 중(모집 종료), 시작 2021-05-12",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT07218029"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT05587712",
+      "title": "sotatercept MOONBEAM 소아 PAH 2상. 42명, 모집 중, 시작 2023-01-19",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05587712"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT04576988",
+      "title": "STELLAR 3상. sotatercept 대 위약, PAH. 324명, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04576988"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT04896008",
+      "title": "ZENITH 3상. WHO FC III 또는 IV, 사망 고위험 PAH. 173명, 완료(조기 중단 후)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04896008"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT04811092",
+      "title": "HYPERION 3상. 진단 1년 이내 중등도에서 고위험 PAH. 321명, 종결(임상적 평형 상실로 조기 중단)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT04811092"
+    },
+    {
+      "id": "S26",
+      "type": "press",
+      "value": "AJMC 2024-09-11",
+      "title": "AJMC 보도 Sotatercept gains European approval for PAH for use with other treatments(2024-09-11). 웹 검색 결과 제목만 확인, 원문 미열람. EMA EPAR 페이지 존재는 검색 결과로만 확인",
+      "accessed": "2026-12-25",
+      "url": "https://www.ajmc.com/view/sotatercept-gains-european-approval-for-pah-for-use-with-other-treatments"
+    },
+    {
+      "id": "S27",
+      "type": "other",
+      "value": "ClinicalTrials.gov API v2 2026-12-25",
+      "title": "ClinicalTrials.gov API v2 검색 2026-12-25: sotatercept, HS235, KER-012 OR cibotercept, bimagrumab, garetosmab, 조건 pulmonary hypertension와 activin OR ActRIIA OR ActRIIB",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/api/v2/studies"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "40035659",
+      "title": "Montani D et al. Consistent Safety and Efficacy of Sotatercept for Pulmonary Arterial Hypertension in BMPR2 Mutation Carriers and Noncarriers: A Planned Analysis. Am J Respir Crit Care Med 2025 (제목 일부만 확인)",
+      "accessed": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40035659/"
+    },
+    {
+      "id": "S28",
+      "type": "other",
+      "value": "Ensembl REST 2026-12-25",
+      "title": "Ensembl REST lookup ACVR2A. ENSG00000121989, HGNC:173, 2번 염색체 147,844,378-147,930,838 정방향",
+      "accessed": "2026-12-25",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/ACVR2A"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT05394116",
+      "title": "garetosmab(activin A 항체) 섬유이형성 골화성 근염 3상. 63명, 진행 중(Regeneron)",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT05394116"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT06643728",
+      "title": "bimagrumab와 tirzepatide 체중 관리 2상(Eli Lilly). 252명, 완료",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/study/NCT06643728"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "ACVR2A 단독 표적이 아니라 activin 신호 억제로서 sotatercept(리간드 trap)가 PAH 3상 3건과 FDA 승인으로 검증되었고, 후발 HS235(GSK, 인수 9.5억 달러)는 1/2상이며 KER-012는 심낭삼출로 중단되어, 가치는 선택성 개선과 PAH 외 적응증이 열리는지에 달려 있다(제안, 사용자 확정 필요).",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S12",
+        "S17"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "sotatercept는 ACVR2A 수용체를 막는 약이 아니라 수용체 세포외 부위를 Fc에 붙인 리간드 trap이다. 승인과 3상 근거를 ACVR2A 수용체 억제 가설의 검증으로 읽으면 과대 해석이 된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ],
+        "note": "라벨 12.1항은 sotatercept를 activin A와 기타 TGF-beta 계열 리간드에 결합하는 ActRIIA-Fc 융합단백질로 기술한다."
+      },
+      {
+        "text": "후발 activin 신호 억제제 KER-012의 PAH 2상(TROPOS)은 심낭삼출 관찰로 조기 종료되었다. 원인이 표적 계열 효과인지 분자 특이 효과인지 분리되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "text": "sotatercept 라벨은 적혈구증가증, 중증 혈소판감소, 중증 출혈, 태아 독성, 생식능 저하를 경고하며 epistaxis와 telangiectasia가 흔하다. 후발 약물은 BMP9와 BMP10 결합을 줄여 출혈을 줄인다고 회사가 주장하나 사람 자료는 공개되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S12"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "HS235 PAH 1/2상과 PH-HFpEF 1/2상 진행(첫 사람 환자 자료)",
+        "expected_date": "2027년 이후, 시험 종료일 미확인",
+        "basis": "ClinicalTrials.gov 등록(NCT07143448, NCT07123779). 시작 2026-08와 2026-10",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S15"
+        ]
+      },
+      {
+        "event": "sotatercept 추가 적응증 또는 PH-HFpEF 3상 개시 여부",
+        "expected_date": "미확인",
+        "basis": "CADENCE 2상이 1차 평가변수를 충족했으나(학회 보도) 3상 등록은 이번 조회에서 확인하지 못함",
+        "certainty": "unverified",
+        "source_ids": [
+          "S18",
+          "S19",
+          "S27"
+        ]
+      },
+      {
+        "event": "bimagrumab HFpEF 2상 개시",
+        "expected_date": "시작 2026-11-19(등록 정보)",
+        "basis": "ClinicalTrials.gov NCT07920887",
+        "certainty": "estimate",
+        "source_ids": [
+          "S20"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "sotatercept가 PAH 무작위 3상 3건(STELLAR, ZENITH, HYPERION)에서 사전 설정 1차 평가변수를 충족했다. STELLAR 6분 보행거리 위약 보정 중앙값 +41 m(95% CI 28-54, p<0.001), ZENITH 1차 복합 HR 0.24(0.13-0.43), HYPERION 임상 악화 HR 0.24(0.14-0.41).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S5",
+              "S6",
+              "S7"
+            ]
+          },
+          {
+            "text": "FDA가 2024-03-26 WINREVAIR(BLA761363)를 승인했고 2025-10-24 효능 보충신청으로 적응증이 임상 악화 위험 감소까지 확장되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 근거는 activin 리간드를 붙잡는 trap의 효과다. ACVR2A 수용체를 직접 막은 약물의 사람 대조 자료는 PAH에 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S12"
+            ]
+          },
+          {
+            "text": "sotatercept는 BMP9, BMP10 등 다른 TGF-beta 계열 리간드에도 결합하며 출혈 이상반응이 있어, 효능이 activin 억제 때문인지 다른 리간드 억제 때문인지 분리되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S9"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "범위 구분: 리간드 trap(승인)은 상, ACVR2A 수용체 직접 차단은 PAH 대조 자료가 없어 하. 노드는 가장 앞선 범위의 등급이다. 인간 유전학 기둥이 자료 없음이므로 상향 보정은 쓰지 않았다. 표적 직접 조절 여부는 사용자 판단이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "activin 리간드 trap(ActRIIA-Fc, sotatercept), PAH",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 3건 1차 평가변수 충족과 FDA 승인(2024-03-26).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S5",
+                  "S6",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ACVR2A 수용체 직접 차단(항체 등), PAH",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "PAH에서 수용체 직접 차단 약물의 임상 대조 자료는 확인되지 않았다. bimagrumab은 PAH 시험이 아니라 비만과 HFpEF 시험이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S20",
+                  "S27"
+                ],
+                "note": "bimagrumab의 수용체 결합 특성(ACVR2A와 ACVR2B)은 이번에 원문으로 확인하지 못했다."
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "activin 리간드 trap(ActRIIA-Fc, sotatercept), PAH"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ACVR2A 수용체 직접 차단(항체 등), PAH"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 약물은 sotatercept 1개(Merck)다. 같은 기전 후발은 HS235(1/2상 2건)와 KER-012(2상 종료)이며 PAH 3상 경쟁 프로그램은 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S14",
+              "S15",
+              "S17",
+              "S27"
+            ]
+          },
+          {
+            "text": "GSK가 HS235 보유 회사 35Pharma를 현금 9.5억 달러로 인수해 대형사 간 경쟁이 시작되었다(2026-02-25 발표, 2026-04-15 완료).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S13"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 약물과 대형사 보유가 있으나 3상 경쟁 프로그램이 2개 미만이라 상 기준(승인 1개 이상과 3상 경쟁 2개 이상)에 못 미친다. 2상 이하 후발은 HS235 1개와 bimagrumab(비PAH)이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S27"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "경쟁 강도는 더 치열한 범위를 노드에 둔다. 판단이 갈려 낮은 쪽(중)으로 적었다. 집계 기준일 2026-12-25, ClinicalTrials.gov API v2 약물명 검색과 조건 검색(S27). 연구자 주도 임상(Brest 대학병원 영상 시험 NCT07357974 등)은 집계에서 제외했다. 약물 단위로 센다. 같은 시기에 activin A 항체 garetosmab은 FOP 3상 중이나 표적이 리간드(INHBA 산물)라 이 파일의 표적과 다르다고 보고 집계에서 제외했다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "PAH, activin 신호 억제",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1개(sotatercept)와 3상 경쟁 없음, 1/2상 후발 1개(HS235).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S14",
+                  "S27"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "PH-HFpEF와 비만 동반 PH, 수용체와 리간드 차단",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "sotatercept 2상 CADENCE 완료, HS235 1/2상 진행, bimagrumab HFpEF 2상 개시. 3상은 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S18",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "PAH, activin 신호 억제"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "PH-HFpEF와 비만 동반 PH, 수용체와 리간드 차단"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "sotatercept 라벨 경고: 과민반응, 적혈구증가증(Hgb가 정상 상한보다 2 g/dL 초과 상승 15퍼센트), 중증 혈소판감소(3~6퍼센트), 중증 출혈(STELLAR 4퍼센트 대 1퍼센트), 태아 독성, 생식능 저하.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "STELLAR에서 이상반응에 의한 투약 중단은 sotatercept 4퍼센트, 위약 7퍼센트였다. 중단율은 10퍼센트 미만이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "KER-012 PAH 2상은 심낭삼출 관찰로 조기 종료되었다. 같은 기전군 중대 독성으로 해석되면 하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          {
+            "text": "HS235의 사람 안전성 자료는 1상 완료(건강인)뿐이며 공개 자료가 없다. 회사는 BMP9와 BMP10 결합 감소로 출혈 위험이 낮다고 주장한다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 승인 약물 범위(중)로 두었다. 규칙상 최저 범위는 하(KER-012)이나 중단 원인이 표적 계열 효과인지 분자 특이 효과인지 분리되지 않았고 승인 약물은 모니터링과 용량 조절로 관리되어 예외로 둔다. 사용자 판단이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "ActRIIA-Fc 리간드 trap(sotatercept, 승인)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "출혈, 적혈구증가증, 혈소판감소는 예측 가능하고 투약 전 혈액 검사로 관리한다. 투약 중단률 STELLAR 4퍼센트, ZENITH 1퍼센트, HYPERION 3퍼센트(sotatercept군).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "KER-012(activin 신호 억제 후발), PAH 2상",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "심낭삼출 관찰로 TROPOS가 자발적으로 조기 종료되었다. 원인 귀속은 미확인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "ActRIIA-Fc 리간드 trap(sotatercept, 승인)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "KER-012(activin 신호 억제 후발), PAH 2상"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "sotatercept는 3주마다 피하 주사이고 epistaxis(22.1퍼센트 대 1.9퍼센트), telangiectasia(16.6퍼센트 대 4.4퍼센트), 혈액 모니터링 부담이 있다. 후발은 선택성 개선과 투여 편의가 차별점이 될 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "HS235는 BMP9와 BMP10 결합을 줄이도록 설계되었고 PAH와 PH-HFpEF 시험이 시작되어 GSK가 이미 해당 축에 진입했다(회사 서술).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S13",
+              "S14",
+              "S15"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 약물이 PAH에서 3상 3건과 사망과 임상 악화 감소를 보여 효능 공백이 작다. 남은 공백은 안전성, 투여 편의, 비PAH 적응증이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S6",
+              "S7"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "미충족은 명확하나 주요 경쟁자(GSK)가 선택성 축을 선점해 중으로 적었다. 대사 이점(지방 선택적 체중 감소 등)은 회사 서술이며 사람 자료는 확인하지 못했다."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "ACVR2A(activin A receptor type 2A)는 TGF-beta 슈퍼패밀리 II형 세린/트레오닌 키나아제 수용체다. activin A와 B, 일부 BMP, GDF 리간드가 결합하고 I형 수용체와 복합체를 이뤄 SMAD2/3 또는 SMAD1/5/8을 인산화한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3"
+        ],
+        "note": "Reactome은 UniProt P27037을 Signaling by Activin, Signaling by BMP, Signaling by NODAL에 매핑한다. 라벨은 ActRIIA/Smad2/3(증식 촉진)와 BMPRII/Smad1/5/8(증식 억제) 신호의 균형을 서술한다."
+      },
+      {
+        "text": "이 파일의 범위는 ACVR2A 유전자 하나가 아니라 activin 신호 억제다. 승인 약물 sotatercept는 ACVR2A 세포외 부위를 Fc에 붙인 리간드 trap이며 수용체를 억제하지 않고 리간드를 가로챈다. 수용체 직접 차단 약물(항체)은 PAH에서 시험된 바 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3"
+        ],
+        "note": "기준 키 ACVR2A는 제안이다. 파일명 변경 여부는 사용자 판단이 필요하다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "Open Targets 마우스 표현형은 ACVR2A 결손에서 구개열, 앞니 결여, 두개안면 이상, 하악 저형성, 난소와 고환 이상(황체 결여, 작은 고환), 무안구증, 소안구증을 보고한다. 발생과 생식 기능에 필요한 수용체다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "표현형 목록이며 정량과 원문은 확인하지 못했다."
+      },
+      {
+        "text": "sotatercept 라벨은 생식능 저하 가능성과 배아 태아 독성을 경고한다(5.5항, 5.6항).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "PAH에서 BMPR2 경로의 기능 저하와 activin, GDF 경로의 우세가 혈관 평활근과 내피세포 증식을 키운다는 가설이다. sotatercept는 이 불균형을 되돌려 혈관 증식 신호를 줄이는 것으로 설명된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S9"
+        ],
+        "note": "가설 수준이며 라벨은 설치류 PAH 모델에서 sotatercept 유사체가 혈관 증식과 염증을 줄이고 우심실 리모델링을 일부 되돌렸다고 기재한다(12.1항)."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "유전성 폐동맥 고혈압(BMPR2, GDF2 등 BMP 경로 유전자 변이)",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "BMPR2 변이가 가족성 원발 폐고혈압의 원인으로 밝혀졌고, 전장 유전체 연구에서 GDF2(BMPR2 리간드), ATP13A3, AQP1, SOX17의 희귀 변이가 확인되었다. ACVR2A 자체의 변이가 PAH의 원인이라는 근거는 찾지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S11"
+          ],
+          "note": "경로 수준의 인과다. ACVR2A 유전자 인과가 아니므로 이 파일의 인간 유전학 기둥 등급에는 반영하지 않았다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "폐동맥 고혈압(PAH, WHO 그룹 1) 성인, 운동능력과 WHO 기능 분류 개선, 임상 악화 위험 감소",
+        "stage": "승인",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "WINREVAIR(sotatercept-csrk)가 2024-03-26 FDA 승인을 받았다. 라벨 effective 2026-09-21. EU 승인은 2차 보도 제목만 확인했고 일본과 중국은 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S26"
+          ]
+        }
+      },
+      {
+        "name": "HFpEF에 의한 combined pre- and post-capillary 폐고혈압(CpcPH)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "sotatercept 2상 CADENCE(164명)가 24주 폐혈관저항 1차 평가변수를 충족했다고 학회에서 보고되었다. 3상은 이번 조회에서 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S19"
+          ],
+          "note": "학회 보도 수준이며 논문 원문은 열람하지 못했다."
+        }
+      },
+      {
+        "name": "소아 PAH",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "sotatercept 소아 2상 MOONBEAM이 모집 중이다(42명 예정).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "리간드 trap: ACVR2A 세포외 부위를 Fc에 융합한 단백질이 activin A와 일부 TGF-beta 계열 리간드를 붙잡아 SMAD2/3 신호를 줄인다. HS235는 BMP9와 BMP10 결합을 줄이도록 설계되었다고 회사가 서술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S12"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "sotatercept(ActRIIA-Fc)는 activin A와 기타 TGF-beta 계열 리간드(라벨은 BMP9, BMP10, GDF11 등 구체 목록을 12.1항에 쓰지 않는다)에 결합한다. 결합 리간드 전체 목록은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "HS235의 결합 프로파일은 회사 서술(BMP9, BMP10 결합 감소)만 확인했다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 P27037에 매핑하는 사람 경로: Signaling by Activin(R-HSA-1502540), Signaling by BMP(R-HSA-201451), Signaling by NODAL(R-HSA-1181150), Regulation of signaling by NODAL(R-HSA-1433617), TGFBR3 regulates activin signaling(R-HSA-9839406).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형: 구개열, 앞니 결여, 두개안면 이상, 하악 저형성, 난소 형태 이상, 황체 결여, 작은 고환, 무안구증, 소안구증, 눈꺼풀 이상.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "해당 없음. ACVR2A 세포주 의존성은 이번에 조회하지 않았다. 종양 연관성(간세포암 0.49 등)은 Open Targets 점수가 문헌 위주로 판단된다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "리간드 trap은 activin과 BMP 계열 리간드를 광범위하게 막아 PAH에서 증식 신호 균형을 되돌린다. 효과는 PAH 3상에서 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5",
+            "S6",
+            "S7"
+          ]
+        },
+        {
+          "text": "수용체 직접 차단 항체는 리간드 선택성과 다른 양상을 보일 것으로 예상되나 PAH에서 시험된 바 없어 예측이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S20"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "activin:수용체 복합체에 의한 SMAD2와 SMAD3 인산화가 핵심 하류다(Reactome R-HSA-1549526). 균형 상대 신호는 BMPRII에서 SMAD1/5/8로 이어지는 증식 억제 경로다(라벨 12.1항).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "PAH 임상의 약력학 지표 후보는 NT-proBNP, 폐혈관저항, 헤모글로빈, 혈소판이다. 라벨이 헤모글로빈과 혈소판을 투약 전 감시 항목으로 둔다. activin A 혈중 농도를 PD로 쓴 근거는 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "작성자 제안."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "BMPR2 경로 자체가 결손된 환자에서도 효과가 일관된다는 계획된 분석이 있으나(Montani 2025, AJRCCM, 제목만 확인) 보상 경로 근거는 이번에 정리하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S31"
+          ],
+          "note": "확인 필요."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. activin A 등 리간드가 ACVR2A(II형 수용체)에 결합하고 I형 수용체와 복합체를 이룬다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "2단계. 복합체가 SMAD2와 SMAD3를 인산화한다(Reactome R-HSA-1549526).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "3단계. 인산화 SMAD가 핵으로 가 증식 관련 유전자 발현을 조절한다. 이 신호가 BMPR2 경로(SMAD1/5/8, 증식 억제)와 균형을 이룬다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "균형 서술은 라벨 12.1항을 따른다."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome R-HSA-1549526(Phosphorylation of SMAD2,3 by Activin:Activin Receptor)와 R-HSA-1502540에서 관계 2건을 수동으로 옮겼다. SIGNOR와 WikiPathways는 조회하지 않았다. BMP 경로(R-HSA-201451) 이벤트는 열람하지 않았다.",
+        "edges": [
+          {
+            "source": "ACVR2A",
+            "target": "SMAD2",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-1549526",
+            "context_dependent": false,
+            "note": "Activin:Activin Receptor 복합체에 의한 SMAD2,3 인산화"
+          },
+          {
+            "source": "ACVR2A",
+            "target": "SMAD3",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-1549526",
+            "context_dependent": false,
+            "note": "같은 이벤트"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 상태(BMPR2 신호와 activin 신호의 균형)와 PAH 상태(activin 우세), 리간드 trap 투여 후 상태를 비교하는 그림(미작성).",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "PAH의 BMP 경로 유전학은 BMPR2, GDF2 등 다른 유전자에 있고 ACVR2A 변이가 PAH나 다른 질환의 원인이라는 근거는 이번 조회에서 찾지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S10",
+            "S11"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Open Targets에서 ACVR2A와 PAH의 연관 점수는 0.08(문헌 위주 0.67)이며 유전 연관 근거가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 경로 수준 유전학(BMPR2, GDF2)은 적응증 지지에 적었다. ACVR2A의 GWAS, 희귀변이는 별도로 조회하지 않았다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "BMPR2와 GDF2 같은 BMP 경로 유전자 변이가 PAH를 일으켜 경로 균형 가설을 지지하나, ACVR2A 유전자 자체의 변이 근거는 없다.",
+        "source_ids": [
+          "S10",
+          "S11"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "라벨은 설치류 PAH 모델에서 sotatercept 유사체가 혈관 세포 증식과 염증을 줄이고 우심실 리모델링을 일부 되돌렸다고 기재한다. Yung 2020은 ActRIIA-Fc가 활성화 신호와 BMP 신호의 균형을 되돌린다고 보고했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S9"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "ACVR2A 유전적 제거는 PAH 표현형 개선과 연결되지 않고 마우스 결손은 발생과 생식 이상을 보인다. 약리학적 방식(리간드 trap) 한 가지만 확인된 상태다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 제거와 약리 억제가 모두 개선을 보이는 상 기준에 못 미쳐 중으로 제안한다. Yung 2020은 초록 수준으로 열람했다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "PAH 무작위 3상 3건 충족과 FDA 승인(S3 S4 S5 S6 S7). PULSAR 2상은 24주 폐혈관저항 0.3 mg/kg -145.8, 0.7 mg/kg -239.5 dyn sec cm^-5(위약 대비)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "PH-HFpEF 범위는 2상 1건(CADENCE)이며 학회 보도 수준이다. HS235와 수용체 직접 차단은 환자 대조 자료가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S14"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 가장 앞선 범위(PAH, 상)다. 가장 낮은 범위는 하(HS235, 수용체 직접 차단).",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "PAH, sotatercept",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "3상 3건 충족과 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S4"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "HFpEF에 의한 CpcPH, sotatercept",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "2상 CADENCE가 24주 PVR 1차 평가변수를 충족(학회 보도).",
+              "kind": "company",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S18",
+                "S19"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "HS235 등 후발 activin 신호 억제제",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "1상 건강인 시험만 완료. 환자 자료 공개 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S16",
+                "S14"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "PAH, sotatercept"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "HS235 등 후발 activin 신호 억제제"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "PAH 설치류 모델은 사람 질환의 혈관 폐쇄성 병변을 완전히 재현하지 못한다는 일반적 한계가 있다. sotatercept 유사체는 래트 모델에서만 확인되었다(라벨 12.1항).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "sotatercept는 사람 ACVR2A 세포외 부위이며 설치류 모델에는 유사체를 쓴다. 종간 결합 차이의 정량은 이번에 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "라벨은 헤모글로빈과 혈소판 감시를 투약 전 5회와 이후 주기적으로 요구한다. 효능 PD로는 NT-proBNP와 폐혈관저항이 시험에서 쓰였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S5",
+          "S8"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "KER-012(activin 신호 억제)의 PAH 2상은 심낭삼출로 조기 종료되어, 같은 기전군의 안전성이 균일하지 않을 수 있음을 보인다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "text": "CADENCE에서 0.3 mg/kg 용량이 0.7 mg/kg보다 PVR 감소가 컸다. 용량 반응이 단조롭지 않다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19"
+        ],
+        "note": "학회 보도 수치 기준."
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "효능이 activin A 억제 때문인지 BMP9, BMP10, GDF11 등 다른 리간드 억제 때문인지 분리되지 않았다. HS235의 선택성이 효능을 유지하는지가 핵심이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "text": "수용체 직접 차단이 리간드 trap과 같은 효능과 안전성을 보일지 미확인이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "text": "PH-HFpEF 3상 개시와 장기 사망률 효과가 열린 질문이다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "Fc 융합 리간드 trap(sotatercept)",
+        "binding_site": "ACVR2A 세포외 부위가 activin A와 기타 TGF-beta 계열 리간드에 결합(라벨 12.1항)",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "3주마다 피하 주사로 승인된 모달리티이며 PAH 3상에서 효능이 확인되었다. 출혈, 적혈구증가증, 혈소판감소 감시가 필요하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        }
+      },
+      {
+        "modality": "선택성 개선 리간드 trap(HS235)",
+        "binding_site": "activin 수용체 신호 경로를 겨냥하고 BMP9와 BMP10 결합을 줄이도록 설계(회사 서술)",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "1상(건강인)을 마쳤고 PAH와 PH-HFpEF 시험이 2026-08, 10월에 등록되었다. 선택성의 사람 효과는 미확인.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S14",
+            "S15"
+          ]
+        }
+      },
+      {
+        "modality": "수용체 직접 차단 항체(bimagrumab 등)",
+        "binding_site": "미확인",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "비만과 HFpEF 시험이 진행 중이며 PAH 시험은 확인되지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S20"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "ACVR2A의 정상 조직 발현 분포는 이번에 Open Targets 발현 필드로 조회하지 않았다. 마우스 표현형은 두개안면, 생식 기관과 눈 발생에 관여함을 보인다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "sotatercept 라벨: 적혈구증가증, 혈소판감소, 중증 출혈(위장관, 두개내), 태아 독성, 생식능 저하. 흔한 이상반응은 epistaxis, telangiectasia, 두통, 설사, 발진, 어지럼이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "BMP9와 BMP10 억제는 출혈과 telangiectasia와 연결된다는 것이 GSK의 서술이다(회사 주장)."
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "KER-012 PAH 2상에서 심낭삼출로 시험이 중단되었다. 기전군 공통 독성인지 분자 특이인지 미확인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. CADENCE에서 0.3 mg/kg이 0.7 mg/kg보다 PVR 감소가 컸으며(학회 보도) 치료역 산출 근거는 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      "toxicity_items": [
+        {
+          "event": "epistaxis",
+          "rate": "22.1퍼센트 (위약 1.9퍼센트, STELLAR 이중 눈가림 기간과 장기 이중 눈가림 기간)",
+          "drug": "sotatercept",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항 표 3",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "telangiectasia",
+          "rate": "16.6퍼센트 (위약 4.4퍼센트, STELLAR)",
+          "drug": "sotatercept",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항 표 3",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "중증 출혈",
+          "rate": "STELLAR 4퍼센트 대 1퍼센트, ZENITH 7퍼센트 대 5퍼센트, HYPERION 4퍼센트 대 2퍼센트",
+          "drug": "sotatercept",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 5.4항",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "헤모글로빈 상승(정상 상한보다 2 g/dL 초과)",
+          "rate": "15퍼센트",
+          "drug": "sotatercept",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 5.2항. 4 g/dL 이상 상승은 관찰되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "중증 혈소판감소(<50,000/mm3)",
+          "rate": "3~6퍼센트",
+          "drug": "sotatercept",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 5.3항. 프로스타사이클린 주입 병용에서 더 잦다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "심낭삼출",
+          "rate": "미확인(시험 종료 사유로만 기재)",
+          "drug": "KER-012",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "ClinicalTrials.gov 종료 사유",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "PAH 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "유병률 원자료를 확인하지 못함",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "sotatercept, HS235 (PAH)",
+          "criterion": "바이오마커 선별 없음. 임상 진단(WHO 그룹 1, WHO FC II 또는 III, ZENITH는 FC III 또는 IV와 REVEAL Lite 2 점수 9 이상).",
+          "assay": "해당 없음(우심장 카테터와 임상 평가)",
+          "source_ids": [
+            "S3",
+            "S6"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단 요건이 없다. 헤모글로빈과 혈소판 감시가 투약 전 필수다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S3"
+          ],
+          "note": "추정하지 않음. 유병률 출처 미확보",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "ClinicalTrials.gov API v2 검색 2026-12-25: 약물명 sotatercept, HS235, KER-012 OR cibotercept, bimagrumab, garetosmab, 조건 pulmonary hypertension AND activin OR ActRIIA OR ActRIIB. 연구자 주도 임상과 activin A 항체(garetosmab, FOP 3상 NCT05394116)는 집계에서 제외했다. luspatercept 등 ACVR2B 기반 trap은 빈혈 적응증이며 범위 밖이다.",
+      "programs": [
+        {
+          "drug": "sotatercept (WINREVAIR, MK-7962)",
+          "company": "Merck Sharp and Dohme",
+          "modality": "ActRIIA-Fc 리간드 trap",
+          "highest_phase": "승인",
+          "indication": "PAH(승인), CpcPH(2상), 소아 PAH(2상)",
+          "status": "FDA 승인 2024-03-26, 적응증 확장 2025-10-24, 라벨 개정 2026-09-21",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S21",
+            "S22",
+            "S23",
+            "S24",
+            "S25"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04576988",
+            "NCT04896008",
+            "NCT04811092",
+            "NCT07218029",
+            "NCT04945460",
+            "NCT05587712"
+          ],
+          "note": "EU 승인은 2차 보도 제목만 확인했다(S26). 일본과 중국은 미확인.",
+          "line": "기존 PAH 치료에 추가",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "HS235",
+          "company": "35Pharma(GSK 계열)",
+          "modality": "activin 신호 억제 융합단백질(상세 구조 미확인)",
+          "highest_phase": "1상",
+          "indication": "PAH, 비만 동반 CpcPH",
+          "status": "1상 건강인 완료, 1/2상 2건 모집 중",
+          "source_ids": [
+            "S12",
+            "S13",
+            "S14",
+            "S15",
+            "S16"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07143448",
+            "NCT07123779",
+            "NCT06714825"
+          ],
+          "note": "highest_phase에 1/2상이 없어 1상으로 적었다. 1/2상 2건이 등록되어 있다."
+        },
+        {
+          "drug": "KER-012 (cibotercept)",
+          "company": "Keros Therapeutics",
+          "modality": "activin 신호 억제(구조 상세 미확인)",
+          "highest_phase": "2상",
+          "indication": "PAH",
+          "status": "TROPOS 2상 심낭삼출 관찰로 조기 종료(종료 2025-03-11)",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05975905"
+          ]
+        },
+        {
+          "drug": "bimagrumab (LY3985863)",
+          "company": "Eli Lilly",
+          "modality": "ActRII 수용체 항체(결합 특성 미확인)",
+          "highest_phase": "2상",
+          "indication": "HFpEF(2상 개시), 비만(2상 완료, tirzepatide 병용)",
+          "status": "PAH 시험 없음. 이 파일의 표적과 같은 수용체 범위인지는 미확인",
+          "source_ids": [
+            "S20",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07920887",
+            "NCT06643728"
+          ],
+          "note": "비PAH 프로그램이며 경쟁 집계는 비PAH 범위에서만 참고한다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "sotatercept 0.7 mg/kg 3주마다 (STELLAR, PAH)",
+        "trial_id": "NCT04576988",
+        "metrics": [
+          {
+            "name": "6분 보행거리 위약 보정 중앙값 변화(24주, 1차)",
+            "value": "41",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "m",
+            "arm": "sotatercept (n=163)",
+            "population": "WHO FC II 또는 III PAH, 위약 n=160",
+            "trial_id": "NCT04576988",
+            "source_ids": [
+              "S3",
+              "S5",
+              "S23"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI 28-54, p<0.001"
+          },
+          {
+            "name": "사망 또는 PAH 임상 악화 사건 비율(라벨 기준)",
+            "value": "5.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "sotatercept 9/163",
+            "population": "위약 42/160(26.3퍼센트), HR 0.16(0.08-0.35)",
+            "trial_id": "NCT04576988",
+            "source_ids": [
+              "S3",
+              "S23"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응에 의한 투약 중단 4퍼센트(위약 7퍼센트). epistaxis 22.1퍼센트, telangiectasia 16.6퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "sotatercept (ZENITH, 고위험 PAH)",
+        "trial_id": "NCT04896008",
+        "metrics": [
+          {
+            "name": "사망, 폐이식, PAH 악화 입원 복합 1차 평가변수 사건 비율",
+            "value": "17.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "sotatercept 15/86",
+            "population": "위약 47/86(54.7퍼센트), HR 0.24(0.13-0.43), 사전 계획된 중간 분석에서 조기 중단",
+            "trial_id": "NCT04896008",
+            "source_ids": [
+              "S3",
+              "S6",
+              "S24"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "투약 중단 sotatercept 1퍼센트(위약 5퍼센트). 중증 혈소판감소 6퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "sotatercept (HYPERION, 진단 1년 이내 PAH)",
+        "trial_id": "NCT04811092",
+        "metrics": [
+          {
+            "name": "임상 악화 1차 평가변수 사건 비율",
+            "value": "10.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "sotatercept 17/160",
+            "population": "위약 59/160(36.9퍼센트), HR 0.24(0.14-0.41). 임상적 평형 상실로 조기 중단, 중앙 추적 13.2개월",
+            "trial_id": "NCT04811092",
+            "source_ids": [
+              "S7",
+              "S25"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "투약 중단 3퍼센트(주로 epistaxis), 위약 0퍼센트(라벨).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "PAH 표준 치료는 이중 또는 삼중 병용(경구와 흡입 약물, 프로스타사이클린 주입)이며 sotatercept는 추가 요법으로 승인되었다. 직접 비교 수치는 시험이 달라 옮기지 않았다.",
+        "metrics": [
+          {
+            "name": "해당 없음",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "note": "STELLAR 대상의 61퍼센트가 3제, 40퍼센트가 프로스타사이클린 주입을 받았다(라벨).",
+            "source_ids": [
+              "S3"
+            ],
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "KER-012 PAH 2상 TROPOS (NCT05975905)",
+        "stage_stopped": "2상, 자발적 조기 종료",
+        "reason": {
+          "text": "ClinicalTrials.gov는 안전성 검토 후 심낭삼출 관찰로 자발적으로 조기 종료했다고 기재한다. 종료는 2025-03-11이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ]
+        },
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "PAH는 승인 약물과 후발 1개(HS235)로 진입 여지는 선택성 개선, 투여 편의, 출혈 관리에서 열려 있다. GSK가 이미 선점했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "text": "activin A 항체 garetosmab은 FOP 3상이며(NCT05394116) 표적이 리간드라 이 파일의 집계에 넣지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "text": "PH-HFpEF와 비만 동반 PH는 sotatercept 2상과 HS235 1/2상만 있어 3상 진입 창이 열려 있다. CADENCE 수치는 학회 보도 수준이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "HS235 1/2상 첫 환자 자료",
+        "why_it_matters": "선택성 설계가 PAH 효능을 유지하면서 출혈과 telangiectasia를 줄이는지가 후발 가치의 핵심이다.",
+        "expected_date": "미확인(시험 시작 2026-08, 2026-10)",
+        "source_ids": [
+          "S12",
+          "S14",
+          "S15"
+        ]
+      },
+      {
+        "event": "sotatercept PH-HFpEF 3상 개시",
+        "why_it_matters": "PAH보다 큰 환자군으로 적응증이 확장되는지 결정한다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S18",
+          "S19"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "35Pharma(2026-04-15 GSK가 인수 완료)",
+        "country": "미확인(GSK 발표가 캐나다 규제 절차를 언급하나 소재지는 기재하지 않음)",
+        "stage": "HS235 1/2상",
+        "funding": {
+          "text": "GSK가 지분 100퍼센트를 현금 9.5억 달러로 인수했다. 발표 2026-02-25, 완료 2026-04-15.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13"
+          ]
+        },
+        "source_ids": [
+          "S12",
+          "S13"
+        ],
+        "listing": "비상장"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-02-25",
+        "licensor": "35Pharma Inc.(주주)",
+        "licensee": "GSK",
+        "asset": "HS235, activin 신호 억제제. 건강인 1상 완료. 회사 전체 인수",
+        "upfront": "현금 9.5억 달러(전액 종결 시 지급, 선급금과 마일스톤 구분 없음)",
+        "milestones": "원문에 별도 마일스톤 서술 없음",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12",
+          "S13"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "9.5억 달러(현금)",
+        "date_precision": "day",
+        "note": "GSK 보도자료 원문 열람. 발표 2026-02-25, 완료 2026-04-15. 금액은 35Pharma 전체 지분이며 HS235 단일 가치와 같다고 보장되지 않는다. 후보 보고서의 9.5억 달러와 일치한다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore 사용 한도 소진(2027-01-22 초기화)으로 조회하지 못했다. Orange Book과 특허 검색은 조회하지 않았다. patents는 비움."
+    },
+    "thesis_breakers": [
+      {
+        "text": "HS235 사람 자료에서 효능이 sotatercept보다 낮거나 심낭삼출 같은 KER-012형 독성이 나타나면 후발 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "text": "효능이 BMP9, BMP10 같은 다른 리간드 억제에서 나온 것으로 밝혀지면 선택성을 높일수록 효능이 줄어 activin 단독 억제 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "HS235 PAH 1/2상 진행",
+        "expected_date": "시험 시작 2026-08-19, 종료일 미확인",
+        "source_ids": [
+          "S14"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "bimagrumab HFpEF 2상 시작",
+        "expected_date": "2026-11-19(등록 정보)",
+        "source_ids": [
+          "S20"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "sotatercept의 효능이 activin A 억제에서 나오는지 BMP9, BMP10, GDF11 억제에서 나오는지 기전 분리 자료가 있는가.",
+      "HS235의 사람 약력학과 선택성(BMP9, BMP10 결합 감소)의 정량 자료와 PAH 1/2상의 안전성 보고 계획은 무엇인가.",
+      "KER-012 심낭삼출의 기전과 같은 기전군에서의 발생 가능성은 무엇인가.",
+      "PH-HFpEF에서 CADENCE 이후 3상 설계와 대표 평가변수는 무엇인가.",
+      "ACVR2A 수용체 직접 차단 모달리티가 PAH에서 합리적인가.",
+      "sotatercept의 EU, 일본, 중국 승인 지역과 상업 규모는 어떠한가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "ACVR2A는 승인 약물이 있는 표적인가.",
+        "answer_logic": {
+          "text": "승인 약물 sotatercept는 ACVR2A 세포외 부위를 리간드 trap으로 쓴 약이다. 수용체 억제제가 아니므로 ACVR2A 수용체 가설의 승인이 아니라 activin 신호 억제 가설의 승인이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "question": "후발 약물이 들어갈 여지가 있는가.",
+        "answer_logic": {
+          "text": "승인 약물에 epistaxis, telangiectasia, 혈액 감시 부담이 있고 GSK의 HS235가 선택성 개선을 겨냥한다. KER-012 중단은 기전군 안전성 부담을 보여준다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S12",
+          "S17"
+        ]
+      },
+      {
+        "question": "GSK 인수 금액의 의미는 무엇인가.",
+        "answer_logic": {
+          "text": "9.5억 달러는 35Pharma 전체 인수 현금이며 마일스톤과 구분 없이 종결 시 지급이다. 1상 완료 자산의 가치로 쓰기에는 사람 환자 자료가 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        "source_ids": [
+          "S12",
+          "S13"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform ACVR2A 레코드",
+        "type": "타깃-질환 연관 데이터베이스",
+        "vendor_or_source": "Open Targets 26.12",
+        "note": "연관 질환 368건, 임상 후보 1건(sotatercept 연결 없음). 발현과 tractability는 조회하지 않음.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome UniProt P27037 매핑",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome ContentService",
+        "note": "Signaling by Activin, BMP, NODAL.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "openFDA label와 Drugs@FDA",
+        "type": "규제 자료",
+        "vendor_or_source": "api.fda.gov",
+        "note": "WINREVAIR 라벨과 제출 이력.",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "36877098",
+        "title": "Phase 3 Trial of Sotatercept for Treatment of Pulmonary Arterial Hypertension",
+        "why": "STELLAR. 승인의 핵심 3상.",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "40167274",
+        "title": "Sotatercept in Patients with Pulmonary Arterial Hypertension at High Risk for Death",
+        "why": "ZENITH. 고위험 PAH에서 사망, 이식, 입원 복합 감소.",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "41025556",
+        "title": "Sotatercept for Pulmonary Arterial Hypertension within the First Year after Diagnosis",
+        "why": "HYPERION. 신규 진단 PAH에서 임상 악화 감소.",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "33789009",
+        "title": "Sotatercept for the Treatment of Pulmonary Arterial Hypertension",
+        "why": "PULSAR 2상. 폐혈관저항 개선.",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "32404506",
+        "title": "ACTRIIA-Fc rebalances activin/GDF versus BMP signaling in pulmonary hypertension",
+        "why": "전임상 기전 근거(활성화 신호와 BMP 신호 균형).",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "10903931",
+        "title": "Familial primary pulmonary hypertension (gene PPH1) is caused by mutations in the bone morphogenetic protein receptor-II gene",
+        "why": "BMPR2 변이가 PAH를 일으킨다는 경로 수준 인간 유전학 근거.",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "29650961",
+        "title": "Identification of rare sequence variation underlying heritable pulmonary arterial hypertension",
+        "why": "GDF2 등 BMP 경로 희귀변이 확대.",
+        "source_ids": [
+          "S11"
+        ]
+      }
+    ]
+  }
+}

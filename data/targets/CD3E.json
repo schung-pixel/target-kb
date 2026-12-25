@@ -1,0 +1,3218 @@
+{
+ "schema_version": "1.1",
+ "target": {
+  "hgnc_symbol": "CD3E",
+  "hgnc_id": "HGNC:1674",
+  "approved_name": "CD3 epsilon subunit of T-cell receptor complex",
+  "aliases": [
+   "CD3e",
+   "CD3-epsilon",
+   "T3E",
+   "TCRE",
+   "IMD18",
+   "T-cell surface glycoprotein CD3 epsilon chain"
+  ],
+  "isoform_focus": "작용 범위: 이 파일은 CD3 epsilon 사슬을 한쪽 결합 지점으로 쓰는 약물 전체(CD3 결합 이중특이 T 세포 인게이저, TCR 융합 이중특이, 항-CD3 단일클론항체)를 다룬다. 짝 표적(CD19, CD20, BCMA, GPRC5D, DLL3 등)별 상세는 CD19, TNFRSF17, GPRC5D, DLL3 파일과 교차 참조하며 이 파일은 계열 공통 안전성과 결합 설계, 비종양 영역을 중심으로 한다. CD20 x CD3는 MS4A1 파일이 없어 이 파일에 기록한다. 약물별 에피토프와 CD3 아단위 특이성은 이번에 비교하지 않았다.",
+  "ensembl_gene_id": "ENSG00000198851",
+  "uniprot": [
+   "P07766"
+  ],
+  "locus": "11번 염색체 118,304,701-118,316,175 (Open Targets 좌표, 양성 가닥)",
+  "protein_family": "면역글로불린 상과 제1형 막통과 단백질. T 세포 수용체(TCR) 복합체의 불변 신호 아단위로 CD3 gamma, delta, zeta, TCR alpha와 beta 사슬과 복합체를 이룬다. 세포질 쪽 신호 영역을 LCK가 인산화한다."
+ },
+ "review": {
+  "status": "초안",
+  "last_reviewed": "2026-12-25",
+  "grades_confirmed_by_user": false,
+  "one_line_confirmed_by_user": false,
+  "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. CD3E는 짝 표적과 쌍으로 쓰이는 결합 지점이어서 4개 축 기준이 맞지 않는 부분이 있다. 이 파일은 계열 공통 안전성과 결합 설계, 비종양 영역을 중심으로 쓰고 짝 표적별 상세는 CD19, TNFRSF17, GPRC5D, DLL3 파일을 가리킨다."
+ },
+ "data_versions": {
+  "open_targets": "26.12 (조회 2026-12-25)",
+  "clinicaltrials_gov_accessed": "2026-12-25",
+  "fda_label_effective": {
+   "BLINCYTO": "2026-04-14",
+   "KIMMTRAK": "2026-08-20",
+   "TZIELD": "2026-11-06",
+   "TECVAYLI": "2026-12-14",
+   "LUNSUMIO": "2026-06-29",
+   "EPKINLY": "2026-06-22",
+   "COLUMVI": "2026-11-30",
+   "TALVEY": "2026-12-15",
+   "ELREXFIO": "2026-09-14(문서 2건 중 최신)",
+   "IMDELLTRA": "2026-09-11"
+  },
+  "pubmed_searched": "2026-12-25",
+  "pathway_db": {
+   "reactome": "ContentService 데이터베이스 버전 99, Open Targets 교차 참조 경로 6개 중 TCR 신호 4개의 이름 확인, 조회일 2026-12-25",
+   "signor": "getData(P07766) 조회일 2026-12-25. 관계 6건 반환",
+   "wikipathways": "미조회"
+  }
+ },
+ "summary": {
+  "one_line_judgment": {
+   "text": "제안, 사용자 확정 필요. CD3E는 단독 치료 표적이 아니라 T 세포를 종양이나 B세포 쪽 표적으로 끌어오는 결합 지점이다. 승인 약물이 11개이고 혈액암과 고형암에서 무작위 3상 전체생존 이점이 있어 가설은 검증이 끝났으나 CRS와 신경독성이 계열 공통 과제이며 혈액암은 포화되었다. 신규 진입 여지는 단계적 증량 이후의 독성 감소, 고형암 짝 표적, 자가면역으로 좁혀졌다. 4개 축 기준이 단일 타깃을 전제로 하여 짝 표적별 판단이 따로 필요하다.",
+   "kind": "analysis",
+   "certainty": "unverified",
+   "source_ids": [
+    "S2",
+    "S18",
+    "S19",
+    "S6"
+   ],
+   "note": "에이전트 제안이며 사용자가 확정하기 전까지 unverified로 둔다."
+  },
+  "key_risks": [
+   {
+    "text": "계열 전체에 CRS가 상자 경고로 있다. 라벨 기준 CRS 발생률은 mosunetuzumab 39퍼센트, tarlatamab 57퍼센트, elranatamab 58퍼센트, teclistamab 65퍼센트, glofitamab 70퍼센트, talquetamab 76퍼센트다. 서로 다른 임상의 수치이며 직접 비교할 수 없다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S3",
+     "S11",
+     "S7",
+     "S6",
+     "S5",
+     "S8"
+    ]
+   },
+   {
+    "text": "신경독성과 ICANS가 BCMA, GPRC5D, DLL3 짝 표적 약물 라벨에 경고로 있다. teclistamab 라벨에서 신경독성 55퍼센트(3등급 이상 5퍼센트), tarlatamab 라벨에서 신경독성 65퍼센트(3등급 이상 7퍼센트, 치명 0.2퍼센트)다. 신경독성이 CD3 쪽 때문인지 짝 표적 쪽 때문인지는 분리되지 않았다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S6",
+     "S11"
+    ]
+   },
+   {
+    "text": "teplizumab 라벨은 상자 경고로 EBV, CMV 등 바이러스 재활성화를 적고 면역 저하자에서 금기다. 항-CD3 항체의 면역 조절은 감염 위험을 동반한다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S14"
+    ]
+   },
+   {
+    "text": "CD3 인게이저는 혈액암에서 승인 7개와 3상 다수로 포화되어 신규 자산이 기존 약물과 직접 비교 임상을 요구받을 가능성이 높다. 차별점은 독성 감소나 투여 편의 같은 간접 지표에 의존한다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S6",
+     "S20"
+    ]
+   },
+   {
+    "text": "자가면역 적응증의 근거는 6명 동정적 사용 보고(blinatumomab)와 1상 개시 단계여서 대조군 자료가 없다. 고가 인수가 이어졌으나 가치는 아직 임상 자료가 아닌 기대에 기반한다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S21",
+     "S22",
+     "S23"
+    ]
+   }
+  ],
+  "next_catalysts": [
+   {
+    "event": "OM336 등록 목적 임상 진입(Gilead 발표 기준 2027년 예상)",
+    "expected_date": "2027년",
+    "basis": "Gilead 발표문에 기재된 예상이며 회사 주장",
+    "certainty": "unverified",
+    "source_ids": [
+     "S23"
+    ]
+   },
+   {
+    "event": "전립선암 CD3 인게이저 3상(xaluritamig NCT06691984, pasritamig NCT07164443) 첫 결과",
+    "expected_date": "미확인",
+    "basis": "CT.gov 등록 정보만 확인했고 결과 예정일은 확인하지 못했다",
+    "certainty": "unverified",
+    "source_ids": [
+     "S12",
+     "S13"
+    ]
+   },
+   {
+    "event": "cizutamig 자가면역 1상(류마티스 관절염, 루푸스, 중증 근무력증) 초기 자료",
+    "expected_date": "미확인",
+    "basis": "임상 등록만 확인",
+    "certainty": "unverified",
+    "source_ids": [
+     "S16",
+     "S24",
+     "S25"
+    ]
+   }
+  ],
+  "axes": {
+   "validation_level": {
+    "grade": "상",
+    "rationale": [
+     {
+      "text": "blinatumomab(TOWER, 사망 위험비 0.71)과 tebentafusp(IMCgp100-202, 사망 위험비 0.51)이 무작위 3상 전체생존 이점으로 승인되었다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18",
+       "S19"
+      ]
+     },
+     {
+      "text": "FDA 승인 CD3 결합 약물이 11개이며 짝 표적이 CD19, CD20, BCMA, GPRC5D, DLL3, gp100 HLA로 다양하다(openFDA 조회, 전수 보장 아님).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S2",
+       "S10",
+       "S11",
+       "S9"
+      ]
+     },
+     {
+      "text": "MajesTEC-3(teclistamab + daratumumab) 3상이 있고 TECVAYLI 라벨에 해당 병용 적응증이 있다. 결과 수치는 이번에 확인하지 않았다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S34",
+       "S6"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "teplizumab의 승인 근거는 무작위 2상과 C-peptide 대리 평가변수다. 자가면역 T 세포 인게이저는 대조군이 없다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15",
+       "S14",
+       "S21"
+      ]
+     },
+     {
+      "text": "효과는 CD3E 단독이 아니라 짝 표적 선택과 결합 설계에 의존하므로 CD3E 조절 자체의 입증으로 보기 어렵다.",
+      "kind": "analysis",
+      "certainty": "estimate"
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "노드 등급은 범위 중 가장 앞선 범위(V2, V3)의 등급이다. CD3E는 짝 표적과 쌍으로 쓰이므로 가설 입증이 짝 표적의 선택에 크게 좌우되어 상위 모델 검토 필요. 인간 유전학 보정은 쓰지 않았다. 사용자 확정 필요.",
+    "by_scope": [
+     {
+      "scope_type": "variant",
+      "scope": "V2 혈액암 쪽 짝 표적",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "blinatumomab은 TOWER 무작위 3상에서 중앙 전체생존 7.7개월 대 4.0개월, 사망 위험비 0.71(95퍼센트 CI 0.55 내지 0.93)로 1차 평가변수를 충족했고 FDA 승인을 받았다. 이후 CD20, BCMA, GPRC5D 짝 표적 약물 7개가 승인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S18",
+         "S26",
+         "S2"
+        ]
+       }
+      ],
+      "representative": true,
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V3 고형암 쪽 짝 표적",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "tebentafusp은 무작위 3상(IMCgp100-202)에서 1년 전체생존 73퍼센트 대 59퍼센트, 사망 위험비 0.51을 보여 승인되었다. tarlatamab의 3상은 DLL3 파일을 따른다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S19",
+         "S27",
+         "S10"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V4 비종양(항-CD3 항체, 자가면역 인게이저)",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "teplizumab은 무작위 2상 TN-10에서 진단까지 중앙 시간 48.4개월 대 24.4개월, 위험비 0.41로 1차 평가변수를 충족했고 승인되었다. 병기 3 적응증은 가속승인이다. 자가면역 T 세포 인게이저는 대조군 자료가 없다(하).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S15",
+         "S14",
+         "S21"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V4"
+      ],
+      "note": "기준 상은 무작위 3상 충족과 승인이 필요하다. 병기 2 적응증의 승인 근거가 2상이어서 중으로 낮췄다."
+     }
+    ],
+    "grade_range": {
+     "highest": {
+      "grade": "상",
+      "scope": "V2 혈액암 쪽 짝 표적"
+     },
+     "lowest": {
+      "grade": "중",
+      "scope": "V4 비종양(항-CD3 항체, 자가면역 인게이저)"
+     }
+    }
+   },
+   "competition": {
+    "grade": "상",
+    "rationale": [
+     {
+      "text": "미국 승인 CD3 결합 약물 11개(blinatumomab 2014-12-03, tebentafusp 2022-01-25, teplizumab 2022-11-17, teclistamab 2022-10-25, mosunetuzumab 2022-12-22, epcoritamab 2023-05-19, glofitamab 2023-06-15, talquetamab 2023-08-09, elranatamab 2023-08-14, tarlatamab 2024-05-16, linvoseltamab 2025-07-02).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S2",
+       "S10",
+       "S14",
+       "S6",
+       "S3",
+       "S4",
+       "S5",
+       "S8",
+       "S7",
+       "S11",
+       "S9"
+      ]
+     },
+     {
+      "text": "3상 경쟁이 다수다. odronextamab, surovatamig(AZD0486), xaluritamig, pasritamig, linvoseltamab 병용, 중국 개발 TQB2934와 TQB2825, tebentafusp 흑색종 등이다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S20",
+       "S28",
+       "S12",
+       "S13",
+       "S29",
+       "S30",
+       "S33"
+      ]
+     },
+     {
+      "text": "대형 제약사가 참여한다(Amgen, Genentech, Janssen, Pfizer, Regeneron, AstraZeneca, Genmab, UCB, Gilead, Novartis).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S2",
+       "S3",
+       "S22",
+       "S23",
+       "S35"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "일부 프로그램은 짝 표적마다 경쟁이 따로 성립한다. CD3E 단위 집계는 경쟁 강도를 과대 표현할 수 있어 짝 표적 파일(CD19, TNFRSF17, GPRC5D, DLL3)의 집계와 겹친다.",
+      "kind": "analysis",
+      "certainty": "estimate"
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "집계 기준일 2026-12-25. 연구자 주도 임상은 제외했다. 노드 등급은 가장 치열한 범위(V2, V3가 상)다. 짝 표적 파일과 중복 집계된다. 사용자 확정 필요.",
+    "by_scope": [
+     {
+      "scope_type": "variant",
+      "scope": "V2 혈액암 쪽 짝 표적",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "승인 약물 8개(blinatumomab, mosunetuzumab, epcoritamab, glofitamab, teclistamab, elranatamab, talquetamab, linvoseltamab)가 있고 3상이 odronextamab, surovatamig, linvoseltamab, TQB2934 등 다수 진행 중이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S2",
+         "S3",
+         "S9",
+         "S20",
+         "S28",
+         "S29",
+         "S30"
+        ]
+       }
+      ],
+      "representative": true,
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V3 고형암 쪽 짝 표적",
+      "grade": "상",
+      "basis": [
+       {
+        "text": "승인 약물 2개(tebentafusp, tarlatamab)이고 3상이 xaluritamig 2건, pasritamig 2건, tebentafusp 흑색종 1건으로 3개 이상이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S10",
+         "S11",
+         "S12",
+         "S31",
+         "S13",
+         "S32",
+         "S33"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V4 비종양(항-CD3 항체, 자가면역 인게이저)",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "승인 약물은 teplizumab 1개이고 자가면역 인게이저는 1상이 다수이나 3상은 확인하지 못했다. 상 기준(승인 1개 이상과 3상 2개 이상)에는 3상 조건이 맞지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+         "S14",
+         "S16",
+         "S17"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V4"
+      ]
+     }
+    ],
+    "grade_range": {
+     "highest": {
+      "grade": "상",
+      "scope": "V2 혈액암 쪽 짝 표적"
+     },
+     "lowest": {
+      "grade": "중",
+      "scope": "V4 비종양(항-CD3 항체, 자가면역 인게이저)"
+     }
+    }
+   },
+   "safety": {
+    "grade": "중",
+    "rationale": [
+     {
+      "text": "CRS가 상자 경고이고 라벨 기준 발생률이 mosunetuzumab 39퍼센트 내지 talquetamab 76퍼센트다. 단계적 증량으로 대부분 첫 3회 용량에 집중되며 대부분 1에서 2등급이다(예: teclistamab 1등급 47퍼센트, 2등급 17퍼센트, 3등급 0.4퍼센트).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6",
+       "S3",
+       "S8"
+      ]
+     },
+     {
+      "text": "tebentafusp에서 CRS로 인한 영구 중단은 1.2퍼센트이고 CRS 2등급 이상은 라벨상 77퍼센트다. 3상에서 이상반응으로 인한 중단은 2퍼센트였다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S10",
+       "S19"
+      ]
+     },
+     {
+      "text": "CD3 발현은 T 세포 계열에 국한되어 생명 유지 조직 발현은 없다. 단 면역 억제와 감염(바이러스 재활성화, 기회 감염)이 따른다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S1",
+       "S14"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "신경독성이 teclistamab 55퍼센트, tarlatamab 65퍼센트이고 치명 사례가 있다(tarlatamab 0.2퍼센트). talquetamab은 3등급 이상 신경독성 6퍼센트다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6",
+       "S11",
+       "S8"
+      ]
+     },
+     {
+      "text": "teplizumab 라벨은 바이러스 재활성화를 상자 경고로 적고 면역 저하자에 금기다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S14"
+      ]
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "범위가 모두 중이어서 by_scope를 쓰지 않았다. 독성 중단율 10퍼센트 미만을 약물별로 모두 확인하지는 못해 낮은 쪽 하 가능성을 배제하지 못한다(상위 모델 검토 필요). 모달리티 차이: mRNA 인코딩과 항-CD3 단일클론항체의 안전성은 별도다. 사용자 확정 필요."
+   },
+   "differentiation": {
+    "grade": "하",
+    "rationale": [
+     {
+      "text": "혈액암은 승인 8개와 단계적 증량, 피하 제형, 3상 확장이 이미 있어 후발 자산의 공백이 작다.",
+      "kind": "analysis",
+      "certainty": "estimate",
+      "source_ids": [
+       "S6",
+       "S4",
+       "S34"
+      ]
+     },
+     {
+      "text": "고형암은 선도 약물이 전립선암 3상에 먼저 있으나 암종 공백이 크다. 자가면역은 미충족이 크지만 대형 제약사 3곳이 선점했다.",
+      "kind": "analysis",
+      "certainty": "estimate",
+      "source_ids": [
+       "S12",
+       "S22",
+       "S23"
+      ]
+     }
+    ],
+    "counter_evidence": [
+     {
+      "text": "독성 감소(CRS 없는 인게이저, 저친화도 CD3 팔), 투여 편의(피하, 장기 지속), 고형암 짝 표적, 자가면역은 아직 비어 있는 방향이다.",
+      "kind": "analysis",
+      "certainty": "estimate",
+      "source_ids": [
+       "S36",
+       "S16"
+      ]
+     }
+    ],
+    "assessed_on": "2026-12-25",
+    "confirmed_by_user": false,
+    "note": "노드 등급은 범위 중 가장 낮은 범위(V2 혈액암, 하)의 등급이며 가장 앞선 범위(V3 고형암, V4 자가면역, 중)는 grade_range에 병기한다. 사용자 확정 필요.",
+    "by_scope": [
+     {
+      "scope_type": "variant",
+      "scope": "V2 혈액암 쪽 짝 표적",
+      "grade": "하",
+      "basis": [
+       {
+        "text": "승인 8개와 단계적 증량, 피하 제형이 이미 갖춰져 있고 2차 이후에서 1차 치료로 확장하는 3상이 다수다. 남은 공백은 CRS 저감, 감염, 항원 소실이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S6",
+         "S34",
+         "S20"
+        ]
+       }
+      ],
+      "representative": true,
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V3 고형암 쪽 짝 표적",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "승인은 포도막 흑색종과 소세포폐암으로 좁다. 전립선암 등 다른 암종은 미충족이 명확하나 xaluritamig와 pasritamig가 3상에 먼저 들어가 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S10",
+         "S11",
+         "S12",
+         "S13"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "scope_type": "variant",
+      "scope": "V4 비종양(항-CD3 항체, 자가면역 인게이저)",
+      "grade": "중",
+      "basis": [
+       {
+        "text": "승인 TCE가 없고 미충족이 크나 UCB, Gilead, Novartis가 BCMA x CD3와 CD19 x CD3를 이미 인수 또는 옵션으로 선점했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+         "S22",
+         "S23",
+         "S35"
+        ]
+       }
+      ],
+      "representative": false,
+      "variant_ids": [
+       "V4"
+      ]
+     }
+    ],
+    "grade_range": {
+     "highest": {
+      "grade": "중",
+      "scope": "V3 고형암 쪽 짝 표적"
+     },
+     "lowest": {
+      "grade": "하",
+      "scope": "V2 혈액암 쪽 짝 표적"
+     }
+    }
+   }
+  }
+ },
+ "target_understanding": {
+  "identity": [
+   {
+    "text": "CD3E는 11번 염색체 11q 위치(118.30 Mb 부근)의 단백질 암호 유전자이며 CD3 epsilon 사슬을 만든다. 제1형 막통과 단백질로 T 세포 수용체(TCR) 복합체의 불변 신호 아단위다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S1"
+    ]
+   },
+   {
+    "text": "TCR 복합체의 CD3 불변 사슬은 gamma, delta, epsilon, zeta이며 CD3 epsilon 사슬은 복합체 조립의 중심이다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S37"
+    ]
+   },
+   {
+    "text": "작용 범위: 약물은 CD3 epsilon 사슬이 포함된 TCR-CD3 복합체에 결합해 T 세포를 활성화한다. 약물별 에피토프와 CD3 아단위(epsilon, gamma, delta) 특이성은 이번에 약물별로 확인하지 않았다.",
+    "kind": "analysis",
+    "certainty": "unverified"
+   }
+  ],
+  "physiological_role": [
+   {
+    "text": "CD3 epsilon 사슬은 TCR가 항원을 인식한 뒤 신호를 세포 안으로 전달하며 LCK가 CD3E를 인산화하고 NCK1이 동원된다(SIGNOR).",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S38"
+    ]
+   },
+   {
+    "text": "Cd3e 표적 변이 마우스는 흉선세포가 CD44-/low CD25+ 이중음성 단계에서 정지해 T 세포 발달이 막힌다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S39"
+    ]
+   }
+  ],
+  "pathologic_mechanism": [
+   {
+    "text": "CD3E 기능 상실 변이는 TCR/CD3 복합체 발현 결함에 의한 면역결핍을 일으킨다. 치료 쪽에서는 CD3E 변이가 질환 원인이 아니라 CD3가 T 세포를 활성화하는 결합 지점으로 쓰인다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S37",
+     "S40"
+    ]
+   },
+   {
+    "text": "종양이나 B세포 표적과 CD3를 동시에 붙잡는 이중특이는 T 세포를 표적 세포 가까이로 모아 활성화한다. blinatumomab은 CD3 양성 T 세포가 CD19 양성 백혈병 세포를 인식하고 제거하게 하는 이중특이 구조체다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S18"
+    ]
+   }
+  ],
+  "causal_diseases": [
+   {
+    "name": "면역결핍 18(CD3E 결핍 T 세포 수용체 복합체 면역결핍)",
+    "evidence_level": "상",
+    "basis": {
+     "text": "Open Targets 연관 질환에서 immunodeficiency 18의 유전 연관 점수가 0.915다. 서로 독립된 두 CD3E 변이가 부모에게서 환아로 분리되어 CD3 epsilon 합성 결함을 일으킨 보고(Soudais 1993)와 알려진 CD3E 변이의 동형접합 SCID 사례(Erman 2020)가 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S37",
+      "S40"
+     ]
+    },
+    "variant_ids": [
+     "V1"
+    ]
+   }
+  ],
+  "therapeutic_indications": [
+   {
+    "name": "급성 림프모구 백혈병 B 전구세포형(blinatumomab)",
+    "stage": "승인",
+    "basis": {
+     "text": "BLINCYTO 라벨은 CD19 양성 B 전구세포 ALL 성인과 1개월 이상 소아에 적응증을 둔다. TOWER 3상에서 전체생존이 개선되었다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S2",
+      "S18"
+     ]
+    },
+    "variant_ids": [
+     "V2"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "B세포 림프종(여포, 미만성 거대 B세포)과 다발골수종(CD20, BCMA, GPRC5D 짝 표적)",
+    "stage": "승인",
+    "basis": {
+     "text": "mosunetuzumab은 3차 이상 여포 림프종, epcoritamab과 glofitamab은 LBCL, teclistamab, elranatamab, talquetamab, linvoseltamab은 다발골수종에 라벨 적응증이 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+     ]
+    },
+    "variant_ids": [
+     "V2"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "HLA-A*02:01 양성 절제 불가 또는 전이성 포도막 흑색종",
+    "stage": "승인",
+    "basis": {
+     "text": "KIMMTRAK 라벨 적응증. 3상 IMCgp100-202에서 사망 위험비 0.51.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S10",
+      "S19"
+     ]
+    },
+    "variant_ids": [
+     "V3"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "확장기 소세포폐암 백금 치료 후(tarlatamab, DLL3)",
+    "stage": "승인",
+    "basis": {
+     "text": "IMDELLTRA 라벨 적응증. DLL3 파일의 주 항목이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S11"
+     ]
+    },
+    "variant_ids": [
+     "V3"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "전이성 거세저항성 전립선암(xaluritamig, pasritamig)",
+    "stage": "임상",
+    "basis": {
+     "text": "xaluritamig와 pasritamig 3상이 등록되어 모집 중이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S12",
+      "S13"
+     ]
+    },
+    "variant_ids": [
+     "V3"
+    ]
+   },
+   {
+    "name": "제1형 당뇨 2기 발병 지연과 병기 3 C-peptide 감소 지연(teplizumab)",
+    "stage": "승인",
+    "basis": {
+     "text": "TZIELD 라벨 적응증. 병기 3 적응증은 C-peptide 감소 지연 근거의 가속승인이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S14",
+      "S41"
+     ]
+    },
+    "variant_ids": [
+     "V4"
+    ],
+    "regions": [
+     "미국"
+    ]
+   },
+   {
+    "name": "자가면역 질환(류마티스 관절염, 루푸스, 중증 근무력증, 쇼그렌병, 자가면역 용혈성 빈혈 등, BCMA 또는 CD19 x CD3)",
+    "stage": "임상",
+    "basis": {
+     "text": "cizutamig와 OM336 1상이 여러 자가면역 적응증으로 등록되어 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S16",
+      "S24",
+      "S25",
+      "S17",
+      "S42"
+     ]
+    },
+    "variant_ids": [
+     "V4"
+    ]
+   }
+  ],
+  "therapeutic_principle": [
+   {
+    "text": "CD3 결합 팔이 TCR-CD3 복합체에 붙고 다른 팔이 종양이나 B세포 표적에 붙어 T 세포를 표적 세포에 근접시키고 활성화해 세포를 죽인다. 전체 T 세포가 클론 특이성과 무관하게 동원된다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S18",
+     "S43"
+    ]
+   },
+   {
+    "text": "teplizumab은 Fc 수용체에 결합하지 않는 항-CD3 단일클론항체로 자가면역 T 세포를 조절해 당뇨 진행을 늦춘다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S15"
+    ]
+   }
+  ],
+  "modulation_effects": {
+   "direct_binders": [
+    {
+     "text": "승인 CD3 결합 약물은 blinatumomab, tebentafusp, teplizumab, teclistamab, mosunetuzumab, epcoritamab, glofitamab, talquetamab, elranatamab, tarlatamab, linvoseltamab이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S2",
+      "S10",
+      "S14",
+      "S9"
+     ]
+    }
+   ],
+   "pathways": [
+    {
+     "text": "Reactome 경로 Downstream TCR signaling(R-HSA-202424), Phosphorylation of CD3 and TCR zeta chains(R-HSA-202427), Translocation of ZAP-70 to Immunological synapse(R-HSA-202430), Generation of second messenger molecules(R-HSA-202433)가 CD3E에 매핑된다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S44"
+     ]
+    }
+   ],
+   "mouse_phenotypes": [
+    {
+     "text": "Open Targets는 마우스 표현형 26건을 기록한다. Cd3e 결손은 흉선세포 발달 정지를 일으킨다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1",
+      "S39"
+     ]
+    }
+   ],
+   "cell_line_dependency": [
+    {
+     "text": "CD3E는 T 세포 수용체 구성 요소이며 암세포주 의존성(DepMap)이 적용되지 않는다. 이번에 조회하지 않았다.",
+     "kind": "analysis",
+     "certainty": "unverified"
+    }
+   ],
+   "expected_by_modality": [
+    {
+     "text": "이중특이 인게이저는 짝 표적 양성 세포를 제거한다(blinatumomab 대 화학요법 전체생존 개선).",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S18"
+     ]
+    },
+    {
+     "text": "Fc 비결합 항-CD3 단일클론항체(teplizumab)는 발병 진행을 늦춘다. 진단까지 중앙 48.4개월 대 24.4개월.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S15"
+     ]
+    }
+   ],
+   "key_downstream": [
+    {
+     "text": "LCK가 CD3E를 인산화하고, NCK1이 CD3E에 동원되며, ZAP-70가 면역 시냅스로 이동해 2차 전달자 생성으로 이어진다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S38",
+      "S44"
+     ]
+    }
+   ],
+   "pd_marker_candidates": [
+    {
+     "text": "후보로 혈중 사이토카인(IL-6 등), T 세포 활성화와 일시적 감소, 짝 표적 양성 세포 고갈(CD19 또는 BCMA)이다. 약물별 PD 마커는 이번에 비교하지 않았다. mosunetuzumab 모델 연구는 단계적 용량이 IL-6 반응을 줄인다고 시뮬레이션했다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S36"
+     ]
+    }
+   ],
+   "bypass_and_compensation": [
+    {
+     "text": "내성은 CD3E가 아니라 짝 표적 소실과 T 세포 소진에서 생긴다. 이중특이 이후 짝 표적 소실 문제는 TNFRSF17(BCMA)과 GPRC5D 파일을 따른다.",
+     "kind": "analysis",
+     "certainty": "unverified",
+     "source_ids": [
+      "S6"
+     ]
+    }
+   ]
+  },
+  "downstream_signaling": {
+   "core_axis": [
+    {
+     "text": "TCR가 항원을 인식하면 LCK가 CD3 사슬의 ITAM 영역(CD3E 포함)을 인산화하고 ZAP-70가 동원되어 PLC-gamma와 칼슘, NFAT 경로로 이어지는 T 세포 활성화 신호가 만들어진다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S38",
+      "S44"
+     ]
+    },
+    {
+     "text": "이중특이 인게이저는 이 신호를 짝 표적 존재 아래 직접 유도한다. 공동 자극(CD28)이 없어도 활성화되는 정도는 약물별로 다르며 이번에 확인하지 않았다.",
+     "kind": "analysis",
+     "certainty": "unverified"
+    }
+   ],
+   "auto_network": {
+    "generated_on": "2026-12-25",
+    "note": "SIGNOR getData(P07766) 6건을 그대로 옮겼다(점수 0.7 이상 상, 0.4 이상 중, 그 미만 하). Reactome은 경로 단위만 확인했고 반응 단위 간선은 만들지 않았다. WikiPathways는 미조회.",
+    "edges": [
+     {
+      "source": "CD3E",
+      "target": "NCK1",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-259934",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.364. 기전 relocalization. 근거 PMID 12110186."
+     },
+     {
+      "source": "CD3E",
+      "target": "CD3 복합체",
+      "effect": "결합",
+      "evidence_level": "상",
+      "db": "signor",
+      "db_id": "SIGNOR-255294",
+      "context_dependent": false,
+      "note": "SIGNOR 점수 0.816. 기전 binding. 근거 PMID 12507424."
+     },
+     {
+      "source": "STOML2",
+      "target": "CD3E",
+      "effect": "활성화",
+      "evidence_level": "하",
+      "db": "signor",
+      "db_id": "SIGNOR-260375",
+      "context_dependent": true,
+      "note": "SIGNOR 점수 0.2. 기전 binding. 근거 PMID 18641330."
+     },
+     {
+      "source": "LCK",
+      "target": "CD3E",
+      "effect": "활성화",
+      "evidence_level": "상",
+      "db": "signor",
+      "db_id": "SIGNOR-259930",
+      "context_dependent": false,
+      "note": "SIGNOR 점수 0.706. 기전 phosphorylation. 근거 PMID 2470098."
+     },
+     {
+      "source": "LCK",
+      "target": "CD3E",
+      "effect": "활성화",
+      "evidence_level": "상",
+      "db": "signor",
+      "db_id": "SIGNOR-251368",
+      "context_dependent": false,
+      "note": "SIGNOR 점수 0.706. 기전 phosphorylation. 근거 PMID 11855827."
+     },
+     {
+      "source": "LCK",
+      "target": "CD3E",
+      "effect": "활성화",
+      "evidence_level": "상",
+      "db": "signor",
+      "db_id": "SIGNOR-251369",
+      "context_dependent": false,
+      "note": "SIGNOR 점수 0.706. 기전 phosphorylation. 근거 PMID 11855827."
+     }
+    ]
+   },
+   "figure": {
+    "path": "미확인",
+    "caption": "CD3 인게이저 작용 비교 그림. 짝 표적 양성 세포와 T 세포를 잇는 이중특이의 시냅스 형성, TCR-CD3 신호(LCK, ZAP-70)의 활성화, 단계적 증량이 막으려는 CRS 사이토카인 급증을 함께 표시",
+    "status": "미작성"
+   }
+  }
+ },
+ "validity": {
+  "human_genetics": {
+   "grade": "상",
+   "rationale": [
+    {
+     "text": "CD3E 기능 상실 변이가 TCR/CD3 복합체 면역결핍을 일으킨다. 서로 독립된 변이 두 개가 가계에서 분리된 보고(Soudais 1993)가 있고 이후 알려진 변이의 동형접합 SCID 사례(Erman 2020)가 재현했다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S37",
+      "S40"
+     ]
+    },
+    {
+     "text": "Open Targets에서 immunodeficiency 18의 유전 연관 점수 0.915, 동물 모델 0.30.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1"
+     ]
+    }
+   ],
+   "counter_evidence": [
+    {
+     "text": "보고 가계 수와 모든 변이의 기능 확인은 이번에 집계하지 않았다. 인과는 CD3E 결핍이 T 세포를 없애는 방향이며 치료 쪽의 CD3 활성화 가설과 방향이 다르다.",
+     "kind": "analysis",
+     "certainty": "estimate"
+    }
+   ],
+   "assessed_on": "2026-12-25",
+   "confirmed_by_user": false,
+   "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 인과는 면역결핍 18이며 치료 적응증(종양, 자가면역)과 다르다. 독립 가계 재현이 있으나 규모가 작아 중으로 낮출 수 있다. 사용자 확정 필요.",
+   "indication_support": {
+    "value": "없음",
+    "note": "CD3E 결핍은 T 세포 부재 면역결핍으로 인게이저가 쓰이는 적응증(종양, 자가면역)을 지지하는 유전 근거가 아니다.",
+    "source_ids": [
+     "S37",
+     "S1"
+    ]
+   }
+  },
+  "preclinical": {
+   "grade": "중",
+   "rationale": [
+    {
+     "text": "유전적 제거 쪽에서 Cd3e 변이 마우스가 T 세포 발달 정지를 보여 CD3E가 T 세포 기능에 필수임을 확인했다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S39"
+     ]
+    },
+    {
+     "text": "mosunetuzumab과 blinatumomab 비임상, 임상 자료로 만든 기전 모델이 단계적 용량이 사이토카인 방출을 줄이면서 종양 반응을 유지한다고 예측했고 이 결과가 1상 일정 변경을 뒷받침했다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S36"
+     ]
+    }
+   ],
+   "counter_evidence": [
+    {
+     "text": "유전적 제거는 활성화가 아닌 소실 방향의 표현형이며 치료 가설(결합을 통한 T 세포 재유도)을 직접 시험하지 않는다. 약물이 사람 CD3 특이적이어서 마우스는 인간화 모델이나 대체 분자를 써야 하며 개별 모델 논문은 이번에 확인하지 않았다.",
+     "kind": "analysis",
+     "certainty": "estimate"
+    }
+   ],
+   "assessed_on": "2026-12-25",
+   "confirmed_by_user": false,
+   "note": "유전적 방식은 간접, 약리 모델은 개별 확인 없이 임상 결과가 대신 입증한다. 낮은 쪽(중)으로 제안했다. 사용자 확정 필요."
+  },
+  "clinical_poc": {
+   "grade": "상",
+   "rationale": [
+    {
+     "text": "혈액암과 고형암에서 CD3 인게이저가 무작위 3상 전체생존을 개선했고(blinatumomab, tebentafusp) FDA 승인과 복수 짝 표적에서의 재현이 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S18",
+      "S19",
+      "S6"
+     ]
+    },
+    {
+     "text": "teplizumab은 비종양 질환에서 무작위 2상 1차 평가변수를 충족했다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S15"
+     ]
+    }
+   ],
+   "counter_evidence": [
+    {
+     "text": "자가면역 T 세포 인게이저는 6명 동정적 사용 외 대조군 자료가 없다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S21"
+     ]
+    }
+   ],
+   "assessed_on": "2026-12-25",
+   "confirmed_by_user": false,
+   "note": "노드 등급은 범위 중 가장 앞선 범위(V2, V3가 상)의 등급이다. 범위별 등급은 검증 수준과 같게 두었다. 사용자 확정 필요.",
+   "by_scope": [
+    {
+     "scope_type": "variant",
+     "scope": "V2 혈액암 쪽 짝 표적",
+     "grade": "상",
+     "basis": [
+      {
+       "text": "TOWER 3상 전체생존 개선, 승인 약물 8개.",
+       "kind": "fact",
+       "certainty": "confirmed",
+       "source_ids": [
+        "S18",
+        "S2"
+       ]
+      }
+     ],
+     "representative": true,
+     "variant_ids": [
+      "V2"
+     ]
+    },
+    {
+     "scope_type": "variant",
+     "scope": "V3 고형암 쪽 짝 표적",
+     "grade": "상",
+     "basis": [
+      {
+       "text": "tebentafusp 3상 전체생존 개선.",
+       "kind": "fact",
+       "certainty": "confirmed",
+       "source_ids": [
+        "S19"
+       ]
+      }
+     ],
+     "representative": false,
+     "variant_ids": [
+      "V3"
+     ]
+    },
+    {
+     "scope_type": "variant",
+     "scope": "V4 비종양(항-CD3 항체, 자가면역 인게이저)",
+     "grade": "중",
+     "basis": [
+      {
+       "text": "teplizumab 무작위 2상 충족. 자가면역 인게이저는 하.",
+       "kind": "fact",
+       "certainty": "confirmed",
+       "source_ids": [
+        "S15",
+        "S21"
+       ]
+      }
+     ],
+     "representative": false,
+     "variant_ids": [
+      "V4"
+     ]
+    }
+   ],
+   "grade_range": {
+    "highest": {
+     "grade": "상",
+     "scope": "V2 혈액암 쪽 짝 표적"
+    },
+    "lowest": {
+     "grade": "중",
+     "scope": "V4 비종양(항-CD3 항체, 자가면역 인게이저)"
+    }
+   }
+  },
+  "animal_model_limits": [
+   {
+    "text": "치료 약물이 인간 CD3와 짝 표적에 특이적이어서 일반 마우스에서 효능과 CRS를 재현하기 어렵다. 종간 교차반응성은 약물별로 확인하지 않았다.",
+    "kind": "analysis",
+    "certainty": "unverified"
+   }
+  ],
+  "cross_species": [
+   {
+    "text": "약물별 종간 교차반응 자료(시노몰구스 원숭이 등)는 조회하지 않았다. 동물 독성 자료의 해석 한계를 약물별로 확인해야 한다.",
+    "kind": "analysis",
+    "certainty": "unverified"
+   }
+  ],
+  "pd_markers": [
+   {
+    "text": "혈중 IL-6 등 사이토카인, T 세포 일시 감소와 활성화 표지, 짝 표적 세포 고갈이 후보이다. 약물별 PD 마커는 확인하지 않았다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S36"
+    ]
+   }
+  ],
+  "conflicting_evidence": [
+   {
+    "text": "CD3 인게이저의 효능 대비 CRS와 신경독성이 상충한다. 단계적 증량으로 CRS는 대부분 1에서 2등급이나 라벨 기준 CRS 발생률이 39에서 76퍼센트로 높다. 서로 다른 임상의 수치이며 직접 비교할 수 없다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S3",
+     "S8",
+     "S6"
+    ]
+   },
+   {
+    "text": "TOWER 시험은 CT.gov에 종료(TERMINATED) 상태로 등록되어 있다. 사유는 이번에 확인하지 않았다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S26"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "CD3 쪽 친화도, 형식(1+1, 2+1), 투여 경로가 CRS와 효능에 미치는 영향을 같은 짝 표적에서 직접 비교한 자료가 있는가.",
+    "kind": "analysis",
+    "certainty": "unverified"
+   },
+   {
+    "text": "자가면역에서 형질세포 또는 B세포를 없애는 T 세포 인게이저가 약물 없는 관해를 지속하는가. 대조군 자료는 언제 나오는가.",
+    "kind": "analysis",
+    "certainty": "unverified",
+    "source_ids": [
+     "S21"
+    ]
+   },
+   {
+    "text": "고형암에서 CD3 인게이저가 CRS 이외의 짝 표적 정상 조직 독성(on-target, off-tumor)을 어떻게 피하는가.",
+    "kind": "analysis",
+    "certainty": "unverified",
+    "source_ids": [
+     "S45"
+    ]
+   }
+  ]
+ },
+ "druggability": {
+  "modality_fit": [
+   {
+    "modality": "이중특이 T 세포 인게이저(CD3 팔 + 종양 또는 B세포 팔), 정맥과 피하",
+    "binding_site": "TCR-CD3 복합체의 CD3 epsilon 포함 부위. 약물별 에피토프는 비교하지 않았다",
+    "resistance": "짝 표적 소실, T 세포 소진, 면역 억제 미세환경(약물별 환자 수준 자료는 이번에 조사하지 않았다)",
+    "assessment": {
+     "text": "검증이 끝난 모달리티다. 승인 11개와 피하 제형, 단계적 증량이 있다. 설계 변수는 CD3 친화도, 형식, 반감기, 투여 경로다. 설계의 우열은 직접 비교가 없어 미확인이다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S6",
+      "S4",
+      "S36"
+     ]
+    },
+    "variant_ids": [
+     "V2",
+     "V3"
+    ]
+   },
+   {
+    "modality": "Fc 비결합 항-CD3 단일클론항체",
+    "binding_site": "CD3 epsilon에 결합(teplizumab, 에피토프 비교 미실시)",
+    "resistance": "미확인",
+    "assessment": {
+     "text": "teplizumab은 14일 단일 과정으로 제1형 당뇨 2기 발병을 늦춘다(진단까지 48.4개월 대 24.4개월).",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S15",
+      "S14"
+     ]
+    },
+    "variant_ids": [
+     "V4"
+    ]
+   },
+   {
+    "modality": "TCR 융합 이중특이(ImmTAC, tebentafusp)",
+    "binding_site": "gp100 펩타이드-HLA-A*02:01 복합체와 CD3",
+    "resistance": "HLA-A*02:01 양성에만 적용",
+    "assessment": {
+     "text": "HLA 선별로 환자군이 좁으나 무작위 3상 생존 개선과 승인이 있다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S10",
+      "S19"
+     ]
+    },
+    "variant_ids": [
+     "V3"
+    ]
+   },
+   {
+    "modality": "mRNA 인코딩 인게이저(in vivo 생산, ABO2203 CD19 x CD3)와 자가면역 T 세포 인게이저",
+    "binding_site": "CD3와 CD19 또는 BCMA(약물별 미확인)",
+    "resistance": "미확인",
+    "assessment": {
+     "text": "Novartis가 Abogen의 mRNA 인코딩 CD19 x CD3 ABO2203 옵션을 확보했다(보도). 임상 자료는 초기 단계다.",
+     "kind": "company",
+     "certainty": "unverified",
+     "source_ids": [
+      "S35"
+     ],
+     "note": "당사자 원문 미열람. 보도 기준."
+    },
+    "variant_ids": [
+     "V4"
+    ]
+   }
+  ],
+  "safety": {
+   "normal_tissue_expression": [
+    {
+     "text": "CD3E는 T 세포 계열의 TCR 복합체 구성 요소로 세포막에 있다(Open Targets 세포 위치). 정상 조직 발현 분포(단일세포, 면역조직화학)는 이번에 확인하지 않았다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S1"
+     ]
+    }
+   ],
+   "on_target_toxicity": [
+    {
+     "text": "T 세포 활성화에 따른 CRS가 계열 전체의 on-target 독성이다. 라벨 기준 발생률 39퍼센트(mosunetuzumab)에서 76퍼센트(talquetamab).",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S3",
+      "S8"
+     ]
+    },
+    {
+     "text": "tebentafusp는 gp100 양성 멜라닌세포 관련 피부 반응(발진 83퍼센트, 소양 69퍼센트)이 짝 표적 기인 독성이다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S19"
+     ]
+    }
+   ],
+   "class_toxicity": [
+    {
+     "text": "계열 공통 상자 경고는 CRS이며 BCMA, GPRC5D, DLL3 짝 표적 약물은 신경독성과 ICANS가 함께 있다. 서로 다른 임상의 수치로 직접 비교할 수 없다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S6",
+      "S8",
+      "S11",
+      "S7"
+     ]
+    },
+    {
+     "text": "teplizumab 라벨의 상자 경고는 바이러스 재활성화다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S14"
+     ]
+    },
+    {
+     "text": "단계적 증량이 CRS를 줄인다. mosunetuzumab에서 CRS의 대부분이 1 mg, 2 mg, 60 mg 초기 용량에서 나타난다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S3",
+      "S36"
+     ]
+    }
+   ],
+   "therapeutic_window": {
+    "text": "치료역 산출 근거는 확인하지 못했다. 미확인. 단계적 증량과 전처치(glofitamab은 전처치 필수)가 사실상 용량 한계를 정한다.",
+    "kind": "analysis",
+    "certainty": "unverified",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   "toxicity_items": [
+    {
+     "event": "사이토카인 방출 증후군",
+     "rate": "39퍼센트(mosunetuzumab, 라벨)",
+     "drug": "mosunetuzumab(LUNSUMIO)",
+     "attribution": "on_target",
+     "basis": {
+      "text": "라벨 CRS 39퍼센트(1등급 28, 2등급 15, 3등급 2, 4등급 0.5퍼센트로 표기).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S3"
+      ]
+     },
+     "variant_ids": [
+      "V2"
+     ]
+    },
+    {
+     "event": "사이토카인 방출 증후군",
+     "rate": "65퍼센트(teclistamab, 라벨 통합 739명)",
+     "drug": "teclistamab(TECVAYLI)",
+     "attribution": "on_target",
+     "basis": {
+      "text": "라벨 CRS 65퍼센트(1등급 47, 2등급 17, 3등급 0.4퍼센트).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6"
+      ]
+     },
+     "variant_ids": [
+      "V2"
+     ]
+    },
+    {
+     "event": "사이토카인 방출 증후군",
+     "rate": "57퍼센트(tarlatamab, 라벨 통합 473명)",
+     "drug": "tarlatamab(IMDELLTRA)",
+     "attribution": "on_target",
+     "basis": {
+      "text": "라벨 CRS 57퍼센트(1등급 39, 2등급 15, 3등급 1.7, 4등급 0.2퍼센트).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S11"
+      ]
+     },
+     "variant_ids": [
+      "V3"
+     ]
+    },
+    {
+     "event": "신경독성(ICANS 포함)",
+     "rate": "55퍼센트(teclistamab), 65퍼센트(tarlatamab)",
+     "drug": "teclistamab, tarlatamab",
+     "attribution": "unresolved",
+     "basis": {
+      "text": "teclistamab 라벨 신경독성 55퍼센트(3등급 이상 5퍼센트), tarlatamab 라벨 65퍼센트(3등급 이상 7퍼센트). CD3 기인과 짝 표적 기인이 분리되지 않았다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S6",
+       "S11"
+      ]
+     },
+     "variant_ids": [
+      "V2",
+      "V3"
+     ]
+    },
+    {
+     "event": "바이러스 재활성화(EBV, CMV)",
+     "rate": "미확인",
+     "drug": "teplizumab(TZIELD)",
+     "attribution": "on_target",
+     "basis": {
+      "text": "상자 경고. 면역 저하자 금기.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S14"
+      ]
+     },
+     "variant_ids": [
+      "V4"
+     ]
+    }
+   ]
+  },
+  "indication_and_selection": {
+   "prevalence": [
+    {
+     "name": "짝 표적 양성률(CD19, CD20, BCMA 등)",
+     "value": "미확인",
+     "comparability": "cross_trial_not_comparable",
+     "certainty": "unverified",
+     "note": "이 파일은 CD3E 단위이며 짝 표적별 양성률은 각 표적 파일을 따른다. 추정하지 않는다.",
+     "variant_ids": [
+      "V2"
+     ]
+    }
+   ],
+   "biomarker_criteria": [
+    {
+     "program": "tebentafusp(KIMMTRAK)",
+     "criterion": "HLA-A*02:01 양성 성인",
+     "assay": "HLA 유전형 검사(검사 제품은 이번에 확인하지 않았다)",
+     "source_ids": [
+      "S10"
+     ],
+     "variant_ids": [
+      "V3"
+     ]
+    },
+    {
+     "program": "teplizumab(TZIELD)",
+     "criterion": "제1형 당뇨 2기(자가항체 양성 이상 혈당)",
+     "assay": "항체 검사와 경구 당부하 검사(라벨 조건은 세부 미확인)",
+     "source_ids": [
+      "S14"
+     ],
+     "variant_ids": [
+      "V4"
+     ]
+    }
+   ],
+   "companion_diagnostics": [
+    {
+     "text": "CD3E 자체의 동반진단은 없다. tebentafusp은 HLA-A*02:01 검사를 쓴다. 승인된 동반진단 PMA 번호는 확인하지 않았다.",
+     "kind": "analysis",
+     "certainty": "unverified",
+     "source_ids": [
+      "S10"
+     ]
+    }
+   ],
+   "addressable_patients": [
+    {
+     "name": "연간 대상 환자 수",
+     "value": "미확인",
+     "comparability": "cross_trial_not_comparable",
+     "certainty": "unverified",
+     "note": "짝 표적과 적응증마다 달라 CD3E 단위 합산은 의미가 없다. 추정하지 않는다.",
+     "variant_ids": [
+      "V1"
+     ]
+    }
+   ]
+  }
+ },
+ "competition": {
+  "pipeline": {
+   "as_of": "2026-12-25",
+   "note": "집계 기준일 2026-12-25. 검색: openFDA drugsfda와 label(승인, 라벨 CRS 수치), ClinicalTrials.gov API v2(3상 CD3 결합 이중특이 검색, 단계 PHASE3, 모집 상태), 연구자 주도 임상은 집계에서 제외했다. 승인 11개는 openFDA 라벨 문구 검색(CD3)과 개별 활성 성분 조회로 확인한 것이며 전수 보장이 아니다. 짝 표적별 3상 전체는 CD19, TNFRSF17, GPRC5D, DLL3 파일과 겹치므로 이 파일에는 대표 항목만 기록했다. 이중특이는 두 표적 파일에 이중 수록되는 문제가 있어 주 항목을 note로 표시했다.",
+   "programs": [
+    {
+     "drug": "blinatumomab(BLINCYTO)",
+     "company": "Amgen",
+     "modality": "CD19 x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "CD19 양성 B 전구세포 ALL",
+     "status": "승인(원 신청 2014-12-03, 라벨 2026-04-14). CD19 파일의 주 항목",
+     "source_ids": [
+      "S2"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT02013167"
+     ]
+    },
+    {
+     "drug": "tebentafusp(KIMMTRAK)",
+     "company": "Immunocore",
+     "modality": "gp100 펩타이드-HLA x CD3 TCR 융합",
+     "highest_phase": "승인",
+     "indication": "HLA-A*02:01 양성 포도막 흑색종",
+     "status": "승인(2022-01-25). 흑색종 3상 TEBE-AM 모집 중",
+     "source_ids": [
+      "S10",
+      "S33"
+     ],
+     "variant_ids": [
+      "V3"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT03070392",
+      "NCT05549297"
+     ]
+    },
+    {
+     "drug": "teplizumab(TZIELD)",
+     "company": "Provention Bio(승인 기록 스폰서)",
+     "modality": "Fc 비결합 항-CD3 단일클론항체",
+     "highest_phase": "승인",
+     "indication": "제1형 당뇨 2기 발병 지연, 병기 3 C-peptide 감소 지연(가속승인)",
+     "status": "승인(2022-11-17, 라벨 2026-11-06)",
+     "source_ids": [
+      "S14"
+     ],
+     "variant_ids": [
+      "V4"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT01030861",
+      "NCT03875729"
+     ]
+    },
+    {
+     "drug": "teclistamab(TECVAYLI)",
+     "company": "Janssen Biotech",
+     "modality": "BCMA x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "재발 또는 불응 다발골수종",
+     "status": "승인(2022-10-25). TNFRSF17 파일의 주 항목",
+     "source_ids": [
+      "S6"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT05083169"
+     ]
+    },
+    {
+     "drug": "mosunetuzumab(LUNSUMIO)",
+     "company": "Genentech",
+     "modality": "CD20 x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "3차 이상 여포 림프종(가속승인)",
+     "status": "승인(2022-12-22). MS4A1 파일 부재로 이 파일에 기록",
+     "source_ids": [
+      "S3"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT02500407"
+     ]
+    },
+    {
+     "drug": "epcoritamab(EPKINLY)",
+     "company": "Genmab US(승인 기록 스폰서)",
+     "modality": "CD20 x CD3 이중특이 피하",
+     "highest_phase": "승인",
+     "indication": "LBCL 등",
+     "status": "승인(2023-05-19)",
+     "source_ids": [
+      "S4"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT03625037"
+     ]
+    },
+    {
+     "drug": "glofitamab(COLUMVI)",
+     "company": "Genentech",
+     "modality": "CD20 x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "2차 이상 치료 DLBCL, LBCL",
+     "status": "승인(2023-06-15), 전처치 필수",
+     "source_ids": [
+      "S5"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ]
+    },
+    {
+     "drug": "talquetamab(TALVEY)",
+     "company": "Janssen Biotech",
+     "modality": "GPRC5D x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "재발 또는 불응 다발골수종",
+     "status": "승인(2023-08-09). GPRC5D 파일의 주 항목",
+     "source_ids": [
+      "S8"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ]
+    },
+    {
+     "drug": "elranatamab(ELREXFIO)",
+     "company": "Pfizer",
+     "modality": "BCMA x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "4차 이상 치료 다발골수종",
+     "status": "승인(2023-08-14). TNFRSF17 파일",
+     "source_ids": [
+      "S7"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ]
+    },
+    {
+     "drug": "tarlatamab(IMDELLTRA)",
+     "company": "Amgen",
+     "modality": "DLL3 x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "백금 치료 후 확장기 소세포폐암",
+     "status": "승인(2024-05-16). DLL3 파일의 주 항목",
+     "source_ids": [
+      "S11"
+     ],
+     "variant_ids": [
+      "V3"
+     ],
+     "approved_regions": [
+      "미국"
+     ]
+    },
+    {
+     "drug": "linvoseltamab(LYNOZYFIC)",
+     "company": "Regeneron",
+     "modality": "BCMA x CD3 이중특이",
+     "highest_phase": "승인",
+     "indication": "다발골수종",
+     "status": "승인(2025-07-02). TNFRSF17 파일. 후속 3상 LINKER-MM5",
+     "source_ids": [
+      "S9",
+      "S29"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "approved_regions": [
+      "미국"
+     ],
+     "key_trials": [
+      "NCT07222761"
+     ]
+    },
+    {
+     "drug": "odronextamab",
+     "company": "Regeneron",
+     "modality": "CD3 결합 이중특이(CD20 짝 표적은 문헌 지식이며 등록 기록에 미기재, 미확인)",
+     "highest_phase": "3상",
+     "indication": "B세포 림프종(rituximab 등 대조 3상 다수)",
+     "status": "모집 중. openFDA drugsfda 승인 기록 없음(조회일). 미국 외 승인 여부는 확인하지 않았다",
+     "source_ids": [
+      "S20",
+      "S46"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "key_trials": [
+      "NCT06149286"
+     ]
+    },
+    {
+     "drug": "surovatamig(AZD0486)",
+     "company": "AstraZeneca",
+     "modality": "IgG4 이중특이 항체(CD3 결합, CD19 짝 표적은 문헌 지식이며 등록 기록에 미기재, 미확인)",
+     "highest_phase": "3상",
+     "indication": "LBCL 1차, 여포 림프종, CLL 등",
+     "status": "3상 다수 모집 중 또는 모집 전",
+     "source_ids": [
+      "S28",
+      "S47"
+     ],
+     "variant_ids": [
+      "V2"
+     ],
+     "key_trials": [
+      "NCT07215585",
+      "NCT06549595"
+     ]
+    },
+    {
+     "drug": "xaluritamig",
+     "company": "Amgen",
+     "modality": "CD3 결합 이중특이(STEAP1 짝 표적은 문헌 지식이며 등록 기록에 미기재, 미확인)",
+     "highest_phase": "3상",
+     "indication": "전이성 거세저항성 전립선암",
+     "status": "3상 2건(NCT06691984 진행 중, NCT07213674 모집 중)",
+     "source_ids": [
+      "S12",
+      "S31"
+     ],
+     "variant_ids": [
+      "V3"
+     ],
+     "key_trials": [
+      "NCT06691984",
+      "NCT07213674"
+     ]
+    },
+    {
+     "drug": "pasritamig",
+     "company": "Janssen Research & Development",
+     "modality": "CD3 결합 이중특이(짝 표적 KLK2는 문헌 지식이며 등록 기록에 미기재, 미확인)",
+     "highest_phase": "3상",
+     "indication": "전이성 거세저항성 전립선암",
+     "status": "3상 2건 모집 중",
+     "source_ids": [
+      "S13",
+      "S32"
+     ],
+     "variant_ids": [
+      "V3"
+     ],
+     "note": "3상 2건의 등록 기록에 약물 설명이 투여 경로만 적혀 있어 CD3 결합 여부도 이번에 등록 기록으로 확인하지 못했다",
+     "key_trials": [
+      "NCT07164443",
+      "NCT07225946"
+     ]
+    },
+    {
+     "drug": "TQB2934(BCMA x CD3), TQB2825(CD20 x CD3), M701(EpCAM x CD3)",
+     "company": "Chia Tai Tianqing 계열, Wuhan YZY Biopharma",
+     "modality": "CD3 결합 이중특이(CT.gov 약물 설명 기준)",
+     "highest_phase": "3상",
+     "indication": "다발골수종, B세포 림프종, 악성 복수",
+     "status": "TQB2934와 TQB2825는 모집 전, M701은 진행 중",
+     "source_ids": [
+      "S30",
+      "S48",
+      "S49"
+     ],
+     "variant_ids": [
+      "V2",
+      "V3"
+     ],
+     "note": "짝 표적은 CT.gov 약물 설명에서 확인했다. 3개 약물은 프로그램 1개 항목으로 묶었으며 약물 단위 집계는 3개다",
+     "key_trials": [
+      "NCT07569757",
+      "NCT07187960",
+      "NCT06432296"
+     ]
+    },
+    {
+     "drug": "cizutamig(CND261)",
+     "company": "Candid Therapeutics(UCB가 인수 완료 2026-06-17)",
+     "modality": "BCMA x CD3 이중특이",
+     "highest_phase": "1상",
+     "indication": "자가면역(류마티스 관절염, 루푸스, 중증 근무력증 등)",
+     "status": "1상 다수",
+     "source_ids": [
+      "S16",
+      "S24",
+      "S25",
+      "S50"
+     ],
+     "variant_ids": [
+      "V4"
+     ],
+     "key_trials": [
+      "NCT07052032",
+      "NCT07215663",
+      "NCT07215650"
+     ]
+    },
+    {
+     "drug": "OM336(gamgertamig)",
+     "company": "Ouro Medicines(Gilead 인수 발표 2026-03-23), CT.gov 스폰서는 Lakefront Biotherapeutics West",
+     "modality": "BCMA x CD3 이중특이",
+     "highest_phase": "1상",
+     "indication": "자가면역 혈구감소증, 쇼그렌병, 근염 등",
+     "status": "1상 또는 1/2상(회사 발표). 등록 목적 임상은 2027년 예상(회사 주장)",
+     "source_ids": [
+      "S17",
+      "S42",
+      "S23"
+     ],
+     "variant_ids": [
+      "V4"
+     ],
+     "key_trials": [
+      "NCT07229144",
+      "NCT07083960"
+     ]
+    },
+    {
+     "drug": "ABO2203",
+     "company": "Abogen(Novartis 옵션)",
+     "modality": "mRNA 인코딩 CD19 x CD3 인게이저",
+     "highest_phase": "1상",
+     "indication": "R/R B-NHL 초기 자료, 자가면역 목적 계약",
+     "status": "초기 임상. 단계 세부 미확인",
+     "source_ids": [
+      "S35"
+     ],
+     "variant_ids": [
+      "V4"
+     ],
+     "note": "원문 미열람. 보도 기준."
+    }
+   ]
+  },
+  "lead_assets": [
+   {
+    "drug": "blinatumomab(TOWER, 재발 또는 불응 B 전구세포 ALL)",
+    "trial_id": "NCT02013167",
+    "metrics": [
+     {
+      "name": "중앙 전체생존",
+      "value": "7.7",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18"
+      ],
+      "unit": "개월",
+      "arm": "blinatumomab",
+      "trial_id": "NCT02013167",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "name": "중앙 전체생존",
+      "value": "4.0",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18"
+      ],
+      "unit": "개월",
+      "arm": "화학요법",
+      "trial_id": "NCT02013167",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "name": "사망 위험비",
+      "value": "0.71",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18"
+      ],
+      "ci": "0.55 내지 0.93",
+      "arm": "blinatumomab 대 화학요법",
+      "trial_id": "NCT02013167",
+      "effect_measure": "hazard_ratio",
+      "note": "1차 평가변수",
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "name": "완전 관해(완전한 혈액학적 회복)",
+      "value": "34 대 16",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18"
+      ],
+      "unit": "퍼센트",
+      "arm": "blinatumomab 대 화학요법",
+      "trial_id": "NCT02013167",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V2"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "CRS와 신경독성이 상자 경고에 있다. 비교 시험의 상세 등급은 이번에 확인하지 않았다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "tebentafusp(IMCgp100-202, 이전 치료 없는 전이성 포도막 흑색종)",
+    "trial_id": "NCT03070392",
+    "metrics": [
+     {
+      "name": "1년 전체생존",
+      "value": "73",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S19"
+      ],
+      "unit": "퍼센트",
+      "arm": "tebentafusp",
+      "trial_id": "NCT03070392",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "name": "1년 전체생존",
+      "value": "59",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S19"
+      ],
+      "unit": "퍼센트",
+      "arm": "연구자 선택(pembrolizumab, ipilimumab, dacarbazine)",
+      "trial_id": "NCT03070392",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V3"
+      ]
+     },
+     {
+      "name": "사망 위험비",
+      "value": "0.51",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S19"
+      ],
+      "ci": "0.37 내지 0.71",
+      "arm": "tebentafusp 대 대조군",
+      "trial_id": "NCT03070392",
+      "effect_measure": "hazard_ratio",
+      "note": "1차 평가변수",
+      "variant_ids": [
+       "V3"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "치료 관련 이상반응이 CRS와 피부 반응이며 발진 83퍼센트, 발열 76퍼센트, 소양 69퍼센트다. 이상반응으로 인한 중단 2퍼센트.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S19"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "teplizumab(TN-10, 제1형 당뇨 위험 친족)",
+    "trial_id": "NCT01030861",
+    "metrics": [
+     {
+      "name": "진단까지 중앙 시간",
+      "value": "48.4",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ],
+      "unit": "개월",
+      "arm": "teplizumab",
+      "trial_id": "NCT01030861",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V4"
+      ]
+     },
+     {
+      "name": "진단까지 중앙 시간",
+      "value": "24.4",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ],
+      "unit": "개월",
+      "arm": "위약",
+      "trial_id": "NCT01030861",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V4"
+      ]
+     },
+     {
+      "name": "진단 위험비",
+      "value": "0.41",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ],
+      "ci": "0.22 내지 0.78",
+      "arm": "teplizumab 대 위약",
+      "trial_id": "NCT01030861",
+      "effect_measure": "hazard_ratio",
+      "variant_ids": [
+       "V4"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "발진과 일시적 림프구 감소가 예상된 이상반응이었다.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S15"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "mosunetuzumab(단일군 2상, 3차 이상 여포 림프종)",
+    "trial_id": "NCT02500407",
+    "metrics": [
+     {
+      "name": "완전 관해율",
+      "value": "60.0",
+      "comparability": "single_arm",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S43"
+      ],
+      "unit": "퍼센트",
+      "ci": "49.1 내지 70.2",
+      "arm": "mosunetuzumab",
+      "trial_id": "NCT02500407",
+      "effect_measure": "proportion",
+      "note": "독립 판독. 역사 대조 14퍼센트와 비교(단일군)",
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "name": "CRS 발생",
+      "value": "44",
+      "comparability": "single_arm",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S43"
+      ],
+      "unit": "퍼센트",
+      "arm": "mosunetuzumab",
+      "trial_id": "NCT02500407",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V2"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "CRS 44퍼센트(1등급 26, 2등급 17퍼센트), 치료 관련 사망 없음.",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S43"
+      ]
+     }
+    ]
+   },
+   {
+    "drug": "epcoritamab(EPCORE NHL-1 확장 코호트, LBCL)",
+    "trial_id": "NCT03625037",
+    "metrics": [
+     {
+      "name": "객관 반응률",
+      "value": "63.1",
+      "comparability": "single_arm",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S51"
+      ],
+      "unit": "퍼센트",
+      "ci": "55.0 내지 70.6",
+      "arm": "epcoritamab",
+      "trial_id": "NCT03625037",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V2"
+      ]
+     },
+     {
+      "name": "완전 반응률",
+      "value": "38.9",
+      "comparability": "single_arm",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S51"
+      ],
+      "unit": "퍼센트",
+      "ci": "31.2 내지 46.9",
+      "arm": "epcoritamab",
+      "trial_id": "NCT03625037",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V2"
+      ]
+     }
+    ],
+    "toxicity": [
+     {
+      "text": "CRS 49.7퍼센트(3등급 2.5퍼센트), ICANS 6.4퍼센트(치명 1건).",
+      "kind": "fact",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S51"
+      ]
+     }
+    ]
+   }
+  ],
+  "standard_of_care": [
+   {
+    "regimen": "화학요법(blinatumomab TOWER 대조군, 재발 또는 불응 ALL)",
+    "trial_id": "NCT02013167",
+    "source_ids": [
+     "S18"
+    ],
+    "metrics": [
+     {
+      "name": "중앙 전체생존",
+      "value": "4.0",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S18"
+      ],
+      "unit": "개월",
+      "arm": "화학요법",
+      "trial_id": "NCT02013167",
+      "effect_measure": "median",
+      "variant_ids": [
+       "V2"
+      ]
+     }
+    ]
+   },
+   {
+    "regimen": "pembrolizumab, ipilimumab, dacarbazine 중 연구자 선택(tebentafusp 대조군)",
+    "trial_id": "NCT03070392",
+    "source_ids": [
+     "S19"
+    ],
+    "metrics": [
+     {
+      "name": "1년 전체생존",
+      "value": "59",
+      "comparability": "within_trial",
+      "certainty": "confirmed",
+      "source_ids": [
+       "S19"
+      ],
+      "unit": "퍼센트",
+      "arm": "대조군",
+      "trial_id": "NCT03070392",
+      "effect_measure": "proportion",
+      "variant_ids": [
+       "V3"
+      ]
+     }
+    ]
+   }
+  ],
+  "failures": [
+   {
+    "program": "자가면역에서 cizutamig IgE 매개 질환 1상(NCT07408869)",
+    "stage_stopped": "1상 철회(WITHDRAWN)",
+    "reason": {
+     "text": "CT.gov 상태 WITHDRAWN. 사유는 이번에 확인하지 않았다. cizutamig 자가면역 프로그램 전체의 중단은 아니다.",
+     "kind": "fact",
+     "certainty": "unverified",
+     "source_ids": [
+      "S16"
+     ]
+    },
+    "source_ids": [
+     "S16"
+    ]
+   },
+   {
+    "program": "blinatumomab TOWER 시험 종료 상태",
+    "stage_stopped": "3상 TERMINATED 등록 상태",
+    "reason": {
+     "text": "CT.gov에 TERMINATED로 등록되어 있다. 1차 평가변수는 충족했다. 종료 사유는 이번에 확인하지 않았다.",
+     "kind": "fact",
+     "certainty": "unverified",
+     "source_ids": [
+      "S26"
+     ]
+    },
+    "source_ids": [
+     "S26"
+    ]
+   }
+  ],
+  "entry_window": [
+   {
+    "text": "혈액암은 CD19, CD20, BCMA, GPRC5D가 선점되어 후발 자산은 독성 저감, 피하와 장기 지속 투여, 1차 치료 확장으로 차별해야 한다. 직접 비교 임상을 요구받을 가능성이 높다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S6",
+     "S34",
+     "S20"
+    ]
+   },
+   {
+    "text": "고형암은 승인이 포도막 흑색종과 소세포폐암뿐이어서 짝 표적 선택이 진입 창이다. 전립선암은 xaluritamig와 pasritamig가 3상에 먼저 있다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S10",
+     "S11",
+     "S12",
+     "S13"
+    ]
+   },
+   {
+    "text": "자가면역은 승인 인게이저가 없으나 UCB, Gilead, Novartis가 BCMA x CD3와 CD19 x CD3를 선점했다. 후발은 다른 짝 표적(CD20, CD38 등)이나 CRS를 피하는 설계가 진입 창이다. 구체 표적은 미확인.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S22",
+     "S23",
+     "S35"
+    ]
+   }
+  ]
+ },
+ "value_and_return": {
+  "value_inflections": [
+   {
+    "event": "자가면역에서 BCMA x CD3 또는 CD19 x CD3 이중특이의 첫 대조군 자료",
+    "why_it_matters": "UCB, Gilead, Novartis가 선급 합계 약 38억 달러 이상의 거래를 했으나 가치는 아직 1상 단계의 기대에 기반한다. 대조군 성적이 약물 없는 관해를 보이면 모달리티 가치가 재평가된다. 교차 참조: TNFRSF17, CD19 파일.",
+    "expected_date": "미확인",
+    "source_ids": [
+     "S22",
+     "S23",
+     "S35"
+    ]
+   },
+   {
+    "event": "전립선암 CD3 인게이저(xaluritamig, pasritamig) 3상 결과",
+    "why_it_matters": "고형암에서 두 번째, 세 번째 영역 확장이 입증되면 CD3 인게이저가 소세포폐암과 포도막 흑색종 밖으로 확대된다는 근거가 된다.",
+    "expected_date": "미확인",
+    "source_ids": [
+     "S12",
+     "S13"
+    ]
+   },
+   {
+    "event": "CRS와 신경독성을 줄인 설계(저친화도 CD3 팔, 단계적 증량 생략, 피하와 장기 지속)의 승인 약물 대비 우월성",
+    "why_it_matters": "계열 공통 상자 경고를 줄이면 후발 자산의 차별화가 가능하다.",
+    "expected_date": "미확인",
+    "source_ids": [
+     "S36",
+     "S6"
+    ]
+   }
+  ],
+  "private_developers": [
+   {
+    "company": "Candid Therapeutics(UCB 인수 완료)",
+    "country": "미국",
+    "stage": "cizutamig 자가면역 1상 다수. UCB가 2026-06-17 인수 완료",
+    "source_ids": [
+     "S50"
+    ],
+    "listing": "비상장"
+   },
+   {
+    "company": "Ouro Medicines(Gilead 인수 발표)",
+    "country": "미확인",
+    "stage": "OM336 1상 또는 1/2상. Gilead 인수 발표 2026-03-23, 완료 여부 미확인",
+    "source_ids": [
+     "S23"
+    ],
+    "listing": "비상장"
+   },
+   {
+    "company": "Abogen",
+    "country": "중국(보도)",
+    "stage": "ABO2203 초기 임상",
+    "source_ids": [
+     "S35"
+    ],
+    "listing": "미확인"
+   }
+  ],
+  "deals": [
+   {
+    "date": "2026-05-04(발표), 2026-06-17(인수 완료)",
+    "licensor": "Candid Therapeutics 주주",
+    "licensee": "UCB",
+    "asset": "Candid Therapeutics 인수. 주력 자산 cizutamig(BCMA x CD3 이중특이, 자가면역 1상 다수)",
+    "upfront": "20억 달러",
+    "milestones": "최대 2억 달러",
+    "terms_disclosed": true,
+    "certainty": "confirmed",
+    "source_ids": [
+     "S22",
+     "S50"
+    ],
+    "deal_type": "acquisition",
+    "value_total": "최대 22억 달러(선급 20억과 마일스톤 최대 2억의 합, 발표문 기재)",
+    "date_precision": "day",
+    "note": "BioSpace 게재 UCB 보도자료와 UCB 완료 발표를 열람했다. 후보 보고서 22억과 일치. 회사는 2개 선도 자산과 다중특이 인게이저 포트폴리오를 가졌다고 설명한다."
+   },
+   {
+    "date": "2026-03-23",
+    "licensor": "Ouro Medicines 주주",
+    "licensee": "Gilead Sciences",
+    "asset": "Ouro Medicines 인수. 주력 자산 OM336(gamgertamig, BCMA x CD3, 자가면역과 항체 매개 질환)",
+    "upfront": "16억 7,500만 달러(인수 완료 시 현금)",
+    "milestones": "최대 5억 달러",
+    "terms_disclosed": true,
+    "certainty": "confirmed",
+    "source_ids": [
+     "S23"
+    ],
+    "deal_type": "acquisition",
+    "value_total": "발표문에 합계 미기재. 선급과 마일스톤 최대의 합 21억 7,500만 달러는 작성자 산술",
+    "date_precision": "day",
+    "note": "Business Wire 원문 열람. 후보 보고서 21.75억과 같은 산술값이다. 발표문에 Galapagos 비용 분담 논의(진행 중으로 표기)가 있으나 계약 확정으로 보지 않았다. OM336은 AIHA와 ITP에 FDA 패스트 트랙과 희귀의약품 지정(회사 발표)."
+   },
+   {
+    "date": "2026-10-02",
+    "licensor": "Abogen",
+    "licensee": "Novartis",
+    "asset": "ABO2203(mRNA 인코딩 CD19 x CD3 인게이저) 옵션과 라이선스, 및 Abogen RNA 기술 접근",
+    "upfront": "5억 7,500만 달러",
+    "milestones": "최대 72억 달러(개발과 상업 마일스톤, 보도)",
+    "terms_disclosed": false,
+    "certainty": "unverified",
+    "source_ids": [
+     "S35"
+    ],
+    "deal_type": "option",
+    "value_total": "보도는 최대 78억 달러. 선급과 마일스톤 합 77.75억은 작성자 산술이며 패키지 거래라 해당 자산 가치가 아니다",
+    "date_precision": "day",
+    "note": "원문 미열람. BioPharma Dive 보도 기준. 옵션 행사 전 단계로 총액은 패키지 금액이며 ABO2203 단독 가치가 아니다. 후보 보고서 77.75억은 선급과 마일스톤의 산술합으로 보도의 78억과 단위가 다르다."
+   }
+  ],
+  "patents": [],
+  "patents_status": {
+   "status": "접근 불가",
+   "note": "Amass PatentCore가 이용 한도 초과(2027-01-22 재개)로 거절되어 조회하지 못했다. CD3 결합 팔 서열과 형식의 특허, 바이오시밀러 일정은 미확인이다."
+  },
+  "thesis_breakers": [
+   {
+    "text": "자가면역 1상에서 CRS나 감염이 허용 한도를 넘거나 약물 없는 관해가 지속되지 않으면 자가면역 인수 가치가 흔들린다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S22",
+     "S23"
+    ]
+   },
+   {
+    "text": "혈액암에서 CAR-T나 다른 모달리티가 인게이저를 대체하는 3상 결과가 나오면 혈액암 경쟁 가치가 낮아진다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S34"
+    ]
+   },
+   {
+    "text": "CRS와 신경독성이 짝 표적 정상조직 독성과 분리되지 않으면 고형암 확장이 지연된다.",
+    "kind": "analysis",
+    "certainty": "estimate",
+    "source_ids": [
+     "S11",
+     "S45"
+    ]
+   }
+  ],
+  "calendar_12m": [
+   {
+    "event": "OM336 등록 목적 임상 진입(Gilead 발표 기대)",
+    "expected_date": "2027년",
+    "certainty": "unverified",
+    "source_ids": [
+     "S23"
+    ]
+   },
+   {
+    "event": "Gilead의 Ouro 인수 완료 여부 확인",
+    "expected_date": "미확인",
+    "certainty": "unverified",
+    "source_ids": [
+     "S23"
+    ]
+   }
+  ]
+ },
+ "reference": {
+  "dd_questions": [
+   "대상 자산은 CD3 결합 팔의 설계(친화도, 형식)를 바꾼 자산인가, 짝 표적만 바꾼 자산인가. 어느 파일이 주 항목인가(CD19, TNFRSF17, GPRC5D, DLL3 파일과의 중복 집계).",
+   "같은 짝 표적에서 승인 약물(teclistamab, mosunetuzumab 등) 대비 CRS와 신경독성을 직접 비교한 자료가 있는가. 직접 비교가 없다면 어떤 간접 지표로 차별화를 주장하는가.",
+   "자가면역 적응증에서 대조군 자료가 있는가. 약물 없는 관해의 지속 기간과 감염, 저감마글로불린혈증 관리 자료는 무엇인가.",
+   "고형암 짝 표적의 정상 조직 발현이 on-target, off-tumor 독성을 낳는가. 용량 제한 독성이 CRS인가 짝 표적 독성인가.",
+   "종간 교차반응성이 있는 동물에서 독성 시험을 했는가. 첫 사람 용량(최소 효과 용량 기반) 근거는 무엇인가.",
+   "특허와 형식의 자유 실시 범위(FTO)는 무엇인가. 조회하지 못했다."
+  ],
+  "exchange_qa": [
+   {
+    "question": "CD3E는 단독 타깃인가.",
+    "answer_logic": {
+     "text": "CD3E는 이중특이 약물의 한쪽 결합 지점이며 효능, 안전성, 경쟁은 대부분 짝 표적에 좌우된다. 이 파일은 계열 공통 안전성과 결합 설계, 비종양 영역을 다루고 짝 표적별 상세는 각 파일을 가리킨다.",
+     "kind": "analysis",
+     "certainty": "estimate",
+     "source_ids": [
+      "S6",
+      "S11"
+     ]
+    },
+    "source_ids": [
+     "S6",
+     "S11"
+    ]
+   },
+   {
+    "question": "CD3 인게이저의 가설은 입증되었는가.",
+    "answer_logic": {
+     "text": "blinatumomab(사망 위험비 0.71)과 tebentafusp(0.51)이 무작위 3상 전체생존 이점으로 승인되었고 승인 약물이 11개다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S18",
+      "S19",
+      "S9"
+     ]
+    },
+    "source_ids": [
+     "S18",
+     "S19"
+    ]
+   },
+   {
+    "question": "계열 공통 위험은 무엇인가.",
+    "answer_logic": {
+     "text": "CRS가 상자 경고이며 라벨 기준 39에서 76퍼센트다. 신경독성, 감염, 바이러스 재활성화(teplizumab)도 있다. 서로 다른 임상의 수치이며 직접 비교가 아니다.",
+     "kind": "fact",
+     "certainty": "confirmed",
+     "source_ids": [
+      "S3",
+      "S8",
+      "S14"
+     ]
+    },
+    "source_ids": [
+     "S3",
+     "S8"
+    ]
+   }
+  ],
+  "research_tools": [
+   {
+    "name": "openFDA drugsfda와 label",
+    "type": "승인일, 라벨 효력일, 상자 경고, CRS와 신경독성 수치",
+    "vendor_or_source": "U.S. FDA",
+    "note": "승인 11개 확인과 CRS 수치 추출",
+    "source_ids": [
+     "S6",
+     "S2"
+    ]
+   },
+   {
+    "name": "ClinicalTrials.gov API v2",
+    "type": "3상 경쟁 프로그램과 자가면역 1상 확인",
+    "vendor_or_source": "NIH NLM",
+    "note": "CD3 결합 이중특이 3상 목록과 NCT 확인",
+    "source_ids": [
+     "S20",
+     "S16"
+    ]
+   },
+   {
+    "name": "Open Targets Platform 26.12",
+    "type": "타깃 레코드, 연관 질환, 위치",
+    "vendor_or_source": "Open Targets",
+    "note": "immunodeficiency 18 유전 연관 점수와 마우스 표현형 건수",
+    "source_ids": [
+     "S1"
+    ]
+   }
+  ],
+  "key_papers": [
+   {
+    "pmid": "8490660",
+    "title": "인간 CD3-epsilon 유전자의 독립 변이에 의한 TCR/CD3 복합체 면역결핍(Soudais 1993)",
+    "why": "CD3E 기능 상실이 면역결핍을 일으킴을 보인 최초 보고.",
+    "source_ids": [
+     "S37"
+    ]
+   },
+   {
+    "pmid": "7588594",
+    "title": "CD3-epsilon 유전자 표적 변이 마우스의 T 세포 발달 이상(Malissen 1995)",
+    "why": "Cd3e 결손 마우스의 T 세포 발달 정지.",
+    "source_ids": [
+     "S39"
+    ]
+   },
+   {
+    "pmid": "31180194",
+    "title": "제1형 당뇨 위험 친족에서 항-CD3 항체 teplizumab(Herold 2019)",
+    "why": "항-CD3 단일클론항체의 무작위 2상, 발병 지연.",
+    "source_ids": [
+     "S15"
+    ]
+   },
+   {
+    "pmid": "28249141",
+    "title": "진행성 ALL에서 blinatumomab 대 화학요법(Kantarjian 2017)",
+    "why": "CD3 인게이저의 전체생존 이점을 보인 3상(TOWER).",
+    "source_ids": [
+     "S18"
+    ]
+   },
+   {
+    "pmid": "34551229",
+    "title": "전이성 포도막 흑색종에서 tebentafusp 전체생존 이점(Nathan 2021)",
+    "why": "고형암 CD3 인게이저의 무작위 3상 전체생존 개선.",
+    "source_ids": [
+     "S19"
+    ]
+   },
+   {
+    "pmid": "35803286",
+    "title": "재발 또는 불응 여포 림프종에서 mosunetuzumab 단일군 2상(Budde 2022)",
+    "why": "단계적 증량과 고정 기간 CD20 x CD3 성적, CRS 44퍼센트.",
+    "source_ids": [
+     "S43"
+    ]
+   },
+   {
+    "pmid": "36548927",
+    "title": "LBCL에서 피하 epcoritamab 용량 확장(Thieblemont 2023)",
+    "why": "피하 CD20 x CD3의 반응률과 CRS, ICANS.",
+    "source_ids": [
+     "S51"
+    ]
+   },
+   {
+    "pmid": "32859946",
+    "title": "mosunetuzumab CRS 위험 완화와 단계적 용량 모델(Hosseini 2020)",
+    "why": "CRS를 줄이는 단계적 용량 설계의 근거.",
+    "source_ids": [
+     "S36"
+    ]
+   },
+   {
+    "pmid": "38671240",
+    "title": "난치 류마티스 관절염에서 이중특이 T 세포 인게이저(Bucci 2024)",
+    "why": "자가면역에서 CD3 인게이저의 최초 소규모 사람 자료.",
+    "source_ids": [
+     "S21"
+    ]
+   },
+   {
+    "pmid": "37870955",
+    "title": "전이성 포도막 흑색종에서 tebentafusp 3년 전체생존(Hassel 2023)",
+    "why": "장기 추적(제목 확인, 수치 인용 안 함).",
+    "source_ids": [
+     "S52"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "V1",
+   "name": "전체(구분 없음): CD3E 결합 약물 공통",
+   "category": "전체(구분 없음)",
+   "description": {
+    "text": "CD3E는 유전자 변이로 약물이 갈리는 타깃이 아니다. 작용 범위는 CD3 epsilon 사슬 하나로 정해지며 약물은 대부분 CD3 결합 팔과 종양 또는 B세포 쪽 팔을 합친 이중특이 형식이다. 공통 안전성(CRS, 신경독성, 감염)과 결합 설계(단계적 증량, 친화도, 투여 경로)를 이 범위에서 다룬다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S1",
+     "S2"
+    ]
+   },
+   "modalities": [
+    "이중특이 T 세포 인게이저",
+    "항-CD3 단일클론항체",
+    "TCR 융합 이중특이",
+    "mRNA 인코딩 인게이저"
+   ],
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "V2",
+   "name": "혈액암 쪽 짝 표적(CD19, CD20, BCMA, GPRC5D)",
+   "category": "기타",
+   "description": {
+    "text": "CD3 인게이저의 가장 큰 승인 군이다. CD19(blinatumomab), CD20(mosunetuzumab, epcoritamab, glofitamab), BCMA(teclistamab, elranatamab, linvoseltamab), GPRC5D(talquetamab)가 승인되었다. 짝 표적별 상세는 CD19, TNFRSF17, GPRC5D 파일과 교차 참조한다. CD20 x CD3 약물은 MS4A1 파일이 아직 없어 이 파일에 기록한다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S9"
+    ]
+   },
+   "biomarker": "짝 표적 발현(CD19, CD20, BCMA, GPRC5D). CD3E 쪽 선별 기준 없음",
+   "modalities": [
+    "이중특이 T 세포 인게이저"
+   ],
+   "source_ids": [
+    "S2",
+    "S3",
+    "S6"
+   ]
+  },
+  {
+   "id": "V3",
+   "name": "고형암 쪽 짝 표적(DLL3, gp100 펩타이드-HLA, 전립선암 표적 등)",
+   "category": "기타",
+   "description": {
+    "text": "고형암에서 CD3 인게이저는 tebentafusp(HLA-A*02:01 양성 포도막 흑색종)와 tarlatamab(DLL3, 소세포폐암)이 승인되었다. 전립선암(xaluritamig, pasritamig)은 3상 단계이며 두 약물의 짝 표적 구성은 등록 기록으로 확인하지 못했다. DLL3 상세는 DLL3 파일과 교차 참조한다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S10",
+     "S11",
+     "S12",
+     "S13"
+    ]
+   },
+   "biomarker": "tebentafusp는 HLA-A*02:01 양성 선별. tarlatamab은 승인 라벨상 DLL3 발현 선별 없음",
+   "modalities": [
+    "이중특이 T 세포 인게이저",
+    "TCR 융합 이중특이"
+   ],
+   "source_ids": [
+    "S10",
+    "S11"
+   ]
+  },
+  {
+   "id": "V4",
+   "name": "비종양: 항-CD3 단일클론항체와 자가면역 T 세포 인게이저",
+   "category": "기타",
+   "description": {
+    "text": "teplizumab(Fc 수용체 비결합 항-CD3 항체)은 제1형 당뇨 2기에서 발병을 늦추는 적응증으로 승인되었다. 자가면역에서 B세포 또는 형질세포를 없애는 CD3 인게이저(BCMA x CD3 cizutamig, OM336, CD19 x CD3 ABO2203)는 1상 단계다.",
+    "kind": "fact",
+    "certainty": "confirmed",
+    "source_ids": [
+     "S14",
+     "S15",
+     "S16",
+     "S17"
+    ]
+   },
+   "modalities": [
+    "Fc 비결합 항-CD3 단일클론항체",
+    "자가면역용 T 세포 인게이저"
+   ],
+   "source_ids": [
+    "S14",
+    "S16"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "type": "open_targets",
+   "value": "ENSG00000198851",
+   "title": "Open Targets Platform CD3E 타깃 레코드. 릴리스 26.12. 위치, 단백질 ID, 별칭, 접근성, 연관 질환, 마우스 표현형 건수",
+   "url": "https://platform.opentargets.org/target/ENSG00000198851",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S2",
+   "type": "fda_label",
+   "value": "BLA125557",
+   "title": "openFDA drugsfda BLINCYTO 원 신청 승인 2014-12-03, 라벨 효력일 2026-04-14. 상자 경고 CRS와 신경독성",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:blinatumomab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S3",
+   "type": "fda_label",
+   "value": "BLA761263",
+   "title": "openFDA drugsfda LUNSUMIO 원 신청 승인 2022-12-22, 라벨 효력일 2026-06-29. CRS 39퍼센트",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:mosunetuzumab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S4",
+   "type": "fda_label",
+   "value": "BLA761324",
+   "title": "openFDA drugsfda EPKINLY 원 신청 승인 2023-05-19, 라벨 효력일 2026-06-22. LBCL에서 CRS 51퍼센트",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:epcoritamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S5",
+   "type": "fda_label",
+   "value": "BLA761309",
+   "title": "openFDA drugsfda COLUMVI 원 신청 승인 2023-06-15, 라벨 효력일 2026-11-30. CRS 70퍼센트, 전처치 요구",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:glofitamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S6",
+   "type": "fda_label",
+   "value": "BLA761291",
+   "title": "openFDA drugsfda TECVAYLI 원 신청 승인 2022-10-25, 라벨 효력일 2026-12-14. CRS 65퍼센트, 신경독성 55퍼센트",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:teclistamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S7",
+   "type": "fda_label",
+   "value": "BLA761345",
+   "title": "openFDA drugsfda ELREXFIO 원 신청 승인 2023-08-14, 라벨 효력일 2026-05-14와 2026-09-14(문서 2건). CRS 58퍼센트",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:elranatamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S8",
+   "type": "fda_label",
+   "value": "BLA761342",
+   "title": "openFDA drugsfda TALVEY 원 신청 승인 2023-08-09, 라벨 효력일 2026-12-15. 단독 CRS 76퍼센트",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:talquetamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S9",
+   "type": "fda_approval",
+   "value": "BLA761400",
+   "title": "openFDA drugsfda LYNOZYFIC(linvoseltamab) 원 신청 승인 2025-07-02. 라벨 문서는 openFDA label에서 조회되지 않았다",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:linvoseltamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S10",
+   "type": "fda_label",
+   "value": "BLA761228",
+   "title": "openFDA drugsfda KIMMTRAK 원 신청 승인 2022-01-25, 라벨 효력일 2026-08-20. 상자 경고 CRS, CRS 2등급 이상 77퍼센트(IMCgp100-202)",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:tebentafusp",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S11",
+   "type": "fda_label",
+   "value": "BLA761344",
+   "title": "openFDA drugsfda IMDELLTRA 원 신청 승인 2024-05-16, 라벨 효력일 2026-09-11. CRS 57퍼센트, 신경독성 65퍼센트",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:tarlatamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S12",
+   "type": "nct",
+   "value": "NCT06691984",
+   "title": "xaluritamig 대 cabazitaxel 또는 2차 안드로겐 수용체 표적 요법. mCRPC 3상, Amgen",
+   "url": "https://clinicaltrials.gov/study/NCT06691984",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S13",
+   "type": "nct",
+   "value": "NCT07164443",
+   "title": "pasritamig 단독 또는 JNJ-87189401 병용 대 위약. 후기 mCRPC 3상, Janssen",
+   "url": "https://clinicaltrials.gov/study/NCT07164443",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S14",
+   "type": "fda_label",
+   "value": "BLA761183",
+   "title": "openFDA drugsfda TZIELD 원 신청 승인 2022-11-17(스폰서 Provention Bio), 라벨 효력일 2026-11-06. 적응증, 상자 경고 바이러스 재활성화, 가속승인 적응증",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:teplizumab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S15",
+   "type": "pmid",
+   "value": "31180194",
+   "title": "Herold KC 외. 제1형 당뇨 위험 친족에서 항-CD3 항체 teplizumab(TN-10). N Engl J Med 2019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31180194/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S16",
+   "type": "nct",
+   "value": "NCT07052032",
+   "title": "CND261(cizutamig) 혈청 양성 류마티스 관절염 공개 라벨 1상, Candid Therapeutics",
+   "url": "https://clinicaltrials.gov/study/NCT07052032",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S17",
+   "type": "nct",
+   "value": "NCT07229144",
+   "title": "OM336, 혈청 양성 자가면역 질환(쇼그렌병, 특발성 염증성 근병증) 1상, 스폰서 Lakefront Biotherapeutics West",
+   "url": "https://clinicaltrials.gov/study/NCT07229144",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S18",
+   "type": "pmid",
+   "value": "28249141",
+   "title": "Kantarjian H 외. 진행성 급성 림프모구 백혈병에서 blinatumomab 대 화학요법(TOWER). N Engl J Med 2017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28249141/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S19",
+   "type": "pmid",
+   "value": "34551229",
+   "title": "Nathan P 외. 전이성 포도막 흑색종에서 tebentafusp의 전체생존 이점. N Engl J Med 2021",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34551229/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S20",
+   "type": "nct",
+   "value": "NCT06149286",
+   "title": "odronextamab + lenalidomide(rituximab 대조), 3상, Regeneron, 모집 중",
+   "url": "https://clinicaltrials.gov/study/NCT06149286",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S21",
+   "type": "pmid",
+   "value": "38671240",
+   "title": "Bucci L 외. 난치 류마티스 관절염에서 이중특이 T 세포 인게이저 요법(blinatumomab 6명, 동정적 사용). Nat Med 2024",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38671240/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S22",
+   "type": "company_release",
+   "value": "UCB 2026-05-04",
+   "title": "UCB의 Candid Therapeutics 인수 발표. 선급 20억 달러, 마일스톤 최대 2억 달러, 총 최대 22억 달러, cizutamig(BCMA x CD3). BioSpace 게재 보도자료 사본",
+   "url": "https://www.biospace.com/press-releases/ucb-to-acquire-candid-therapeutics-building-upon-its-existing-immunology-pipeline-with-novel-t-cell-engagers",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S23",
+   "type": "company_release",
+   "value": "Gilead 2026-03-23",
+   "title": "Gilead의 Ouro Medicines 인수 발표. 선급 현금 16억 7,500만 달러, 마일스톤 최대 5억 달러, OM336(gamgertamig, BCMA x CD3). Business Wire 원문",
+   "url": "https://www.businesswire.com/news/home/20260323998270/en/Gilead-Sciences-to-Acquire-Ouro-Medicines-to-Advance-First-in-Class-T-Cell-Engager-Program-for-Autoimmune-Diseases",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S24",
+   "type": "nct",
+   "value": "NCT07215663",
+   "title": "cizutamig 전신 홍반 루푸스 1상, Candid Therapeutics",
+   "url": "https://clinicaltrials.gov/study/NCT07215663",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S25",
+   "type": "nct",
+   "value": "NCT07215650",
+   "title": "cizutamig 전신 중증 근무력증 1상, Candid Therapeutics",
+   "url": "https://clinicaltrials.gov/study/NCT07215650",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S26",
+   "type": "nct",
+   "value": "NCT02013167",
+   "title": "Blinatumomab versus standard of care chemotherapy in relapsed or refractory ALL(TOWER). 3상, 405명, 종료 상태 TERMINATED",
+   "url": "https://clinicaltrials.gov/study/NCT02013167",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S27",
+   "type": "nct",
+   "value": "NCT03070392",
+   "title": "IMCgp100 versus investigator choice in advanced uveal melanoma. 378명, 완료. CT.gov 단계 표기는 PHASE2이나 NEJM 논문은 3상으로 기술",
+   "url": "https://clinicaltrials.gov/study/NCT03070392",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S28",
+   "type": "nct",
+   "value": "NCT07215585",
+   "title": "AZD0486 1차 요법, 고령 또는 허약 LBCL, 3상, AstraZeneca",
+   "url": "https://clinicaltrials.gov/study/NCT07215585",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S29",
+   "type": "nct",
+   "value": "NCT07222761",
+   "title": "LINKER-MM5. linvoseltamab 단독 또는 carfilzomib 병용 대 표준요법, 3상, Regeneron, 915명",
+   "url": "https://clinicaltrials.gov/study/NCT07222761",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S30",
+   "type": "nct",
+   "value": "NCT07569757",
+   "title": "TQB2934 주사제, 재발 또는 불응 다발골수종, 3상, Chia Tai Tianqing, 모집 전",
+   "url": "https://clinicaltrials.gov/study/NCT07569757",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S31",
+   "type": "nct",
+   "value": "NCT07213674",
+   "title": "xaluritamig + abiraterone 대 연구자 선택. mCRPC 3상, Amgen, 모집 중",
+   "url": "https://clinicaltrials.gov/study/NCT07213674",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S32",
+   "type": "nct",
+   "value": "NCT07225946",
+   "title": "pasritamig + docetaxel 대 docetaxel. mCRPC 3상, Janssen",
+   "url": "https://clinicaltrials.gov/study/NCT07225946",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S33",
+   "type": "nct",
+   "value": "NCT05549297",
+   "title": "TEBE-AM. 치료 이력이 있는 진행성 흑색종에서 tebentafusp 대 연구자 선택, 3상, 모집 중, 540명",
+   "url": "https://clinicaltrials.gov/study/NCT05549297",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S34",
+   "type": "nct",
+   "value": "NCT05083169",
+   "title": "MajesTEC-3. teclistamab + daratumumab SC 대 daratumumab SC, pomalidomide, dexamethasone 등. 3상, 587명",
+   "url": "https://clinicaltrials.gov/study/NCT05083169",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S35",
+   "type": "press",
+   "value": "BioPharma Dive 2026-10-02",
+   "title": "Novartis와 Abogen의 ABO2203(mRNA 인코딩 CD19 x CD3) 옵션과 라이선스 계약 보도. 선급 5억 7,500만 달러, 총 최대 78억 달러(보도). 당사자 원문 미열람",
+   "url": "https://www.biopharmadive.com/news/novartis-abogen-pipeline-collaboration-china/832008/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S36",
+   "type": "pmid",
+   "value": "32859946",
+   "title": "Hosseini I 외. mosunetuzumab 1상의 CRS 위험 완화와 단계적 용량 증량 모델. NPJ Syst Biol Appl 2020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32859946/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S37",
+   "type": "pmid",
+   "value": "8490660",
+   "title": "Soudais C 외. 인간 CD3-epsilon 유전자의 독립 변이에 의한 TCR/CD3 복합체 면역결핍. Nat Genet 1993",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8490660/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S38",
+   "type": "signor",
+   "value": "P07766",
+   "title": "SIGNOR getData(P07766) 관계 6건(NCK1, CD3 복합체, STOML2, LCK 인산화)",
+   "url": "https://signor.uniroma2.it/getData.php?id=P07766",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S39",
+   "type": "pmid",
+   "value": "7588594",
+   "title": "Malissen M 외. CD3-epsilon 유전자 표적 변이 마우스의 T 세포 발달 이상. EMBO J 1995",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7588594/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S40",
+   "type": "pmid",
+   "value": "32016651",
+   "title": "Erman B 외. 중증 복합 면역결핍 환자에서 알려진 CD3E 변이의 동형접합 형태. J Clin Immunol 2020(제목 확인)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32016651/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S41",
+   "type": "nct",
+   "value": "NCT03875729",
+   "title": "PROTECT. 최근 발병 제1형 당뇨에서 teplizumab 효능과 안전성. 3상, 328명, 완료",
+   "url": "https://clinicaltrials.gov/study/NCT03875729",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S42",
+   "type": "nct",
+   "value": "NCT07083960",
+   "title": "OM336 자가면역 혈구감소증(온난 및 냉 자가면역 용혈성 빈혈) 1상, 스폰서 Lakefront Biotherapeutics West",
+   "url": "https://clinicaltrials.gov/study/NCT07083960",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S43",
+   "type": "pmid",
+   "value": "35803286",
+   "title": "Budde LE 외. 재발 또는 불응 여포 림프종에서 mosunetuzumab 단일군 2상. Lancet Oncol 2022",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35803286/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S44",
+   "type": "reactome",
+   "value": "R-HSA-202424",
+   "title": "Reactome Downstream TCR signaling(R-HSA-202424), Phosphorylation of CD3 and TCR zeta chains(R-HSA-202427), Translocation of ZAP-70 to Immunological synapse(R-HSA-202430), Generation of second messenger molecules(R-HSA-202433). Open Targets 교차 참조 경유, displayName 조회 확인",
+   "url": "https://reactome.org/content/detail/R-HSA-202424",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S45",
+   "type": "pmid",
+   "value": "42676742",
+   "title": "Bastien E 외. 고형암 T 세포 인게이저 요법의 독성 개관. Ther Adv Med Oncol 2026(제목 확인)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42676742/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S46",
+   "type": "fda_approval",
+   "value": "odronextamab 조회 결과 없음",
+   "title": "openFDA drugsfda 활성 성분 odronextamab 조회 시 승인 기록 없음(2026-12-25 조회)",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:odronextamab",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S47",
+   "type": "nct",
+   "value": "NCT06549595",
+   "title": "surovatamig(AZD0486) + rituximab, 미치료 여포 림프종, 3상, AstraZeneca",
+   "url": "https://clinicaltrials.gov/study/NCT06549595",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S48",
+   "type": "nct",
+   "value": "NCT07187960",
+   "title": "TQB2825 주사제 대 면역요법(rituximab 포함 대조), 3상, Chia Tai Tianqing 계열, 모집 전",
+   "url": "https://clinicaltrials.gov/study/NCT07187960",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S49",
+   "type": "nct",
+   "value": "NCT06432296",
+   "title": "M701 이중특이 항체, 상피성 고형암 악성 복수 3상, Wuhan YZY Biopharma",
+   "url": "https://clinicaltrials.gov/study/NCT06432296",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S50",
+   "type": "company_release",
+   "value": "UCB 2026-06-17",
+   "title": "UCB의 Candid Therapeutics 인수 완료 발표(2026-06-17)",
+   "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-completes-acquisition-of-candid-therapeutics-strengthening-next-generation-immunology-pipeline",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S51",
+   "type": "pmid",
+   "value": "36548927",
+   "title": "Thieblemont C 외. 재발 또는 불응 LBCL에서 피하 epcoritamab 용량 확장. J Clin Oncol 2023",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36548927/",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "S52",
+   "type": "pmid",
+   "value": "37870955",
+   "title": "Hassel JC 외. 전이성 포도막 흑색종에서 tebentafusp 3년 전체생존. N Engl J Med 2023(제목 확인)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37870955/",
+   "accessed": "2026-12-25"
+  }
+ ]
+}
