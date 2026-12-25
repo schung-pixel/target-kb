@@ -56,6 +56,7 @@ th{font-size:12px;color:var(--mut);font-weight:700;background:#efebe0;position:s
 .mx th,.mx td{text-align:center;white-space:nowrap}
 .mx th:first-child,.mx td:first-child{text-align:left;position:sticky;left:0;background:#fff}
 .mx th:first-child{background:#efebe0;z-index:2}
+.mini .rg,.mx td .rg{display:block;font-size:12px;color:var(--mut);margin-top:2px}
 .mx th button{background:none;border:0;font-weight:700;font-size:12px;color:var(--mut)}
 .mx tr.row{cursor:pointer}.mx tr.row:hover td{background:#f3f6fb}
 .dtl{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;margin-top:16px}
@@ -184,6 +185,9 @@ dialog .act a.btn{display:inline-flex;align-items:center;text-decoration:none}
 "use strict";
 const AX=[["v","검증 수준","상=높음"],["c","경쟁 강도","상=치열"],["sf","안전성","상=양호"],["df","차별화 여지","상=여지 큼"]];
 const PL=[["g","인간 유전학"],["p","전임상"],["pc","임상 PoC"]];
+const RK={v:"vr",c:"cr",sf:"sfr",df:"dfr",g:"gr",p:"pr",pc:"pcr"};
+const rng=(t,k)=>{const r=t[RK[k]];return r&&r[0]!==r[1]?`<span class="rg">범위 ${esc(r[0])}~${esc(r[1])}</span>`:""};
+function support(x){return x?`<div class="st" style="margin-top:8px"><b>적응증 유전 지지: ${esc(x.value)}</b>${chips(x.source_ids)}<div class="sub">${esc(x.note)}</div></div>`:""}
 const SEC=["요약","타깃 이해","타당성","약물화 가능성","경쟁","가치와 회수","참고"];
 const AXKEY={v:"validation_level",c:"competition",sf:"safety",df:"differentiation"};
 const LBL={name:"이름",stage:"단계",regions:"지역",evidence_level:"근거 수준",drug:"약물",company:"회사",modality:"모달리티",highest_phase:"최고 단계",line:"치료 라인",indication:"적응증",status:"상태",event:"사건",expected_date:"예상 시기",basis:"근거",licensor:"양도",licensee:"양수",date:"일자",asset:"자산",upfront:"선급금",milestones:"마일스톤",value_total:"총액",deal_type:"구조",rate:"빈도",attribution:"귀속",country:"국가",funding:"자금",trial_id:"시험",regimen:"요법",question:"질문",answer_logic:"답변 논리",binding_site:"결합 부위",resistance:"내성",assessment:"평가",program:"프로그램",reason:"사유",stage_stopped:"중단 단계",value:"값",unit:"단위",arm:"투여군",population:"대상",comparator:"대조",ci:"신뢰구간",certainty:"확실성",note:"비고",pmid:"PMID",title:"제목",why:"의의",tool:"도구",purpose:"용도",limit:"한계",kind:"구분",text:"내용",source_ids:"출처"};
@@ -255,7 +259,7 @@ function secs(d){
   <h3>조절 효과</h3>${Object.entries(ms).map(([k,a])=>details(esc(LBL[k]||{direct_binders:"직접 결합체",pathways:"경로",mouse_phenotypes:"마우스 표현형",cell_line_dependency:"세포주 의존성",expected_by_modality:"모달리티별 기대 효과",key_downstream:"주요 하위 인자",pd_marker_candidates:"PD 마커 후보",bypass_and_compensation:"우회와 보상"}[k]||k),any(a))).join("")}
   <h3>하위 신호 경로</h3>${list(tu.downstream_signaling&&tu.downstream_signaling.core_axis)}${tu.downstream_signaling&&tu.downstream_signaling.auto_network&&(tu.downstream_signaling.auto_network.edges||[]).length?details("자동 생성 간선 ("+tu.downstream_signaling.auto_network.edges.length+"건, "+esc(tu.downstream_signaling.auto_network.note||"")+")",tbl(["출발","도착","효과","DB"],tu.downstream_signaling.auto_network.edges.map(e=>[esc(e.source),esc(e.target),esc(e.effect),esc(e.db)+" "+esc(e.db_id||"")]))):""}`);
   // 3
-  out.push(`<div class="boxes">${PL.map(([k,l])=>{const p=v[{g:"human_genetics",p:"preclinical",pc:"clinical_poc"}[k]];return `<div class="box"><div class="l">${l}</div><div style="margin-top:6px">${pill(p.grade,1)}</div>${rangeHtml(p)}</div>`}).join("")}</div>
+  out.push(`<div class="sub" style="margin-bottom:8px">인간 유전학 등급은 유전자와 질환의 인과를 뜻합니다. 치료 적응증을 지지하는 유전 근거는 따로 표시합니다.</div><div class="boxes">${PL.map(([k,l])=>{const p=v[{g:"human_genetics",p:"preclinical",pc:"clinical_poc"}[k]];return `<div class="box"><div class="l">${l}</div><div style="margin-top:6px">${pill(p.grade,1)}</div>${rangeHtml(p)}${support(p.indication_support)}</div>`}).join("")}</div>
   ${PL.map(([k,l])=>{const p=v[{g:"human_genetics",p:"preclinical",pc:"clinical_poc"}[k]];return details(`${l} ${pill(p.grade)} 근거`,axisFull(p,l,""))}).join("")}
   <h3>상충 근거</h3>${list(v.conflicting_evidence)}<h3>열린 질문</h3>${list(v.open_questions)}<h3>동물 모델 한계</h3>${list(v.animal_model_limits)}<h3>종간 차이</h3>${list(v.cross_species)}<h3>PD 마커</h3>${list(v.pd_markers)}`);
   // 4
@@ -400,7 +404,7 @@ function filtered(){
   return a;
 }
 const GR=["상","중","하","자료 없음"];
-const COLS=[["s","타깃"],["v","검증 수준"],["vr","검증 범위"],["c","경쟁 강도"],["sf","안전성"],["df","차별화 여지"],["g","인간 유전학"],["p","전임상"],["pc","임상 PoC"]];
+const COLS=[["s","타깃"],["v","검증 수준"],["c","경쟁 강도"],["sf","안전성"],["df","차별화 여지"],["g","인간 유전학"],["is","적응증 유전 지지"],["p","전임상"],["pc","임상 PoC"]];
 const SORTABLE=["s","v","c","sf","df"];
 function home(){
   ++SEQ;document.title="Target KB";
@@ -424,12 +428,12 @@ function res(){
   document.querySelectorAll(".chip[data-k]").forEach(b=>b.setAttribute("aria-pressed",F.f[b.dataset.k]===b.dataset.g));
   const r=$("#res"),none=`<p class="muted">조건에 맞는 타깃이 없습니다.</p>`;
   if(F.v==="cards"){
-    r.innerHTML=a.length?`<div class="grid">${a.map(t=>`<a class="card" data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><div class="sym">${esc(t.s)}</div><div class="nm">${esc(t.n)}</div><div class="mini">${AX.map(([k,l])=>`<div><span class="l">${l}</span>${pill(t[k])}</div>`).join("")}</div><div class="rg">${t.vr?`검증 범위 ${t.vr[0]} ~ ${t.vr[1]}`:"검증 범위 단일"}</div></a>`).join("")}</div>`:none;
+    r.innerHTML=a.length?`<div class="grid">${a.map(t=>`<a class="card" data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><div class="sym">${esc(t.s)}</div><div class="nm">${esc(t.n)}</div><div class="mini">${AX.map(([k,l])=>`<div><span class="l">${l}</span>${pill(t[k])}${rng(t,k)}</div>`).join("")}</div><div class="rg">적응증 유전 지지: ${esc(t.is||"미확인")}</div></a>`).join("")}</div>`:none;
     return;
   }
   const old=r.querySelector(".mx"),sx=old?old.scrollLeft:0,foc=document.activeElement&&document.activeElement.dataset.fk;
-  const sel=(k,l)=>["s","vr"].includes(k)?"":`<select data-f="${k}" data-fk="f-${k}" aria-label="${l} 필터"><option value="">전체</option>${GR.filter(g=>IDX.targets.some(t=>t[k]===g)).map(g=>`<option${F.f[k]===g?" selected":""}>${g}</option>`).join("")}</select>`;
-  r.innerHTML=`<div class="sub" style="margin-bottom:8px">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 열 제목 아래에서 등급별로 거를 수 있습니다.</div><div class="tbw mx" tabindex="0" role="region" aria-label="타깃 비교표"><table><thead><tr>${COLS.map(([k,l])=>`<th scope="col"${F.sort===k?` aria-sort="${k==="s"?"ascending":"descending"}"`:""}>${SORTABLE.includes(k)?`<button data-s="${k}" data-fk="s-${k}">${l}${F.sort===k?" ▾":""}</button>`:l}</th>`).join("")}</tr><tr>${COLS.map(([k,l])=>k==="s"?`<th><span class="sub">필터</span></th>`:`<th>${sel(k,l)}</th>`).join("")}</tr></thead><tbody>${a.map(t=>`<tr class="row" data-s="${esc(t.s)}"><td><a data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><b>${esc(t.s)}</b> <span class="sub">${esc(t.n.length>26?t.n.slice(0,26)+"…":t.n)}</span></a></td><td>${pill(t.v)}</td><td>${t.vr?pill(t.vr[0])+" ~ "+pill(t.vr[1]):'<span class="sub">단일</span>'}</td><td>${pill(t.c)}</td><td>${pill(t.sf)}</td><td>${pill(t.df)}</td><td>${pill(t.g)}</td><td>${pill(t.p)}</td><td>${pill(t.pc)}</td></tr>`).join("")}</tbody></table>${a.length?"":none}</div>`;
+  const sel=(k,l)=>k==="s"?"":`<select data-f="${k}" data-fk="f-${k}" aria-label="${l} 필터"><option value="">전체</option>${(k==="is"?["지지","부분","없음","미확인"]:GR).filter(g=>IDX.targets.some(t=>t[k]===g)).map(g=>`<option${F.f[k]===g?" selected":""}>${g}</option>`).join("")}</select>`;
+  r.innerHTML=`<div class="sub" style="margin-bottom:8px">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 범위는 적응증, 변이, 모달리티별 최고와 최저 등급입니다. 열 제목 아래에서 거를 수 있습니다.</div><div class="tbw mx" tabindex="0" role="region" aria-label="타깃 비교표"><table><thead><tr>${COLS.map(([k,l])=>`<th scope="col"${F.sort===k?` aria-sort="${k==="s"?"ascending":"descending"}"`:""}>${SORTABLE.includes(k)?`<button data-s="${k}" data-fk="s-${k}">${l}${F.sort===k?" ▾":""}</button>`:l}</th>`).join("")}</tr><tr>${COLS.map(([k,l])=>k==="s"?`<th><span class="sub">필터</span></th>`:`<th>${sel(k,l)}</th>`).join("")}</tr></thead><tbody>${a.map(t=>`<tr class="row" data-s="${esc(t.s)}"><td><a data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><b>${esc(t.s)}</b> <span class="sub">${esc(t.n.length>26?t.n.slice(0,26)+"…":t.n)}</span></a></td>${["v","c","sf","df","g"].map(k=>`<td>${pill(t[k])}${rng(t,k)}</td>`).join("")}<td>${esc(t.is||"미확인")}</td>${["p","pc"].map(k=>`<td>${pill(t[k])}${rng(t,k)}</td>`).join("")}</tr>`).join("")}</tbody></table>${a.length?"":none}</div>`;
   r.querySelector(".mx").scrollLeft=sx;
   r.querySelectorAll("tr.row").forEach(tr=>tr.onclick=e=>{if(!e.target.closest("a"))location.hash="#/t/"+tr.dataset.s});
   r.querySelectorAll("th button").forEach(b=>b.onclick=()=>{F.sort=b.dataset.s;$("#so").value=F.sort;res()});
@@ -445,7 +449,7 @@ async function route(){
 }
 window.addEventListener("hashchange",route);
 mq.addEventListener("change",()=>{document.body.classList.toggle("m",mq.matches);if(document.querySelector("section.sec")){const i=[...document.querySelectorAll("section.sec")].findIndex(e=>e.classList.contains("act"));showSec(Math.max(i,0),null)}});
-const CACHE="tkb-v2";
+const CACHE="tkb-v3";
 async function saveAll(){
   if(!IDX||!("caches" in window))return;
   const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;
