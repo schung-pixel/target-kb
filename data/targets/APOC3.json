@@ -472,6 +472,29 @@
       "title": "추가 타깃 후보 2차 보고서(2026-12-24). 딜 금액 사용 시 주의 표에서 Sobi와 Ribo 거래를 총 44억이 아니라 확정 옵션 6개 프로그램 기준 27억으로 정정",
       "url": "/mnt/project-files/target-kb/reports/2026-12-24-추가타깃-후보-2차.md",
       "accessed": "2026-12-24"
+    },
+    {
+      "id": "S55",
+      "type": "company_release",
+      "value": "Sobi 보도자료",
+      "title": "Sobi와 Ribo siRNA 옵션 거래 원문 확인(2026-12-25)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S56",
+      "type": "patent",
+      "value": "US9163239B2",
+      "title": "Google Patents US9163239B2 조회(2026-12-25). 만료일은 Google Patents 표기 기준이며 법적 결론이 아니다.",
+      "accessed": "2026-12-25",
+      "url": "https://patents.google.com/patent/US9163239B2"
+    },
+    {
+      "id": "S57",
+      "type": "patent",
+      "value": "US10597657B2",
+      "title": "Google Patents US10597657B2 조회(2026-12-25). 만료일은 Google Patents 표기 기준이며 법적 결론이 아니다.",
+      "accessed": "2026-12-25",
+      "url": "https://patents.google.com/patent/US10597657B2"
     }
   ],
   "variants": [
@@ -2924,26 +2947,50 @@
         "date": "2026-12-09",
         "licensor": "Suzhou Ribo Life Science",
         "licensee": "Sobi",
-        "asset": "siRNA 6개 프로그램 옵션(혈액, 신장, 심혈관 대사). APOC3와 PCSK9 siRNA 조합 SR122 포함(후보 파일 서술)",
+        "asset": "siRNA 6개 프로그램 옵션. SR122는 APOC3와 PCSK9 siRNA 병용으로 원문 명시",
         "terms_disclosed": true,
-        "certainty": "unverified",
+        "certainty": "confirmed",
         "source_ids": [
+          "S55",
           "S52",
           "S53",
           "S54"
         ],
         "deal_type": "option",
         "date_precision": "day",
-        "upfront": "1억 달러(Sobi 보도 제목)",
-        "milestones": "미확인(원문 미열람)",
-        "value_total": "약 27억 달러(확정 옵션 6개 프로그램 기준, 후보 파일 주의 표)",
-        "note": "원문 미열람(WebFetch 한도 소진, 제목과 요약만 확인)이라 unverified. 후보 파일 딜북의 총 44억 달러는 선택하지 않은 4개 프로그램을 포함한 값이라 사용하지 않고, 주의 표의 27억 달러를 따랐다(외부 보도 제목은 최대 44억을 표기). 패키지 거래(6개 프로그램)이며 총액이 APOC3 자산 가치가 아니다. SR122(APOC3와 PCSK9 조합)는 PCSK9 파일에 교차 참조하고 ClinicalTrials.gov SR122 검색으로는 시험을 확인하지 못했다."
+        "upfront": "1억 달러",
+        "milestones": "확정 옵션 6개 프로그램 총 가치 27억 달러에 포함(원문 명시)",
+        "value_total": "확정 옵션 6개 프로그램 총 가치 27억 달러, 추가 4개 포함 약 44억 달러(모두 Sobi 보도자료 원문 명시)",
+        "note": "1차 원문 확인. 패키지 거래이므로 총액은 APOC3 타깃 단독 가치가 아니다."
       }
     ],
-    "patents": [],
+    "patents": [
+      {
+        "number_or_family": "US9163239B2",
+        "holder": "미확인",
+        "subject": "olezarsen 대표 패밀리 특허",
+        "expiry": "2034-05-01",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S56"
+        ],
+        "note": "만료일은 Google Patents 표기 기준이며 법적 결론이 아니다."
+      },
+      {
+        "number_or_family": "US10597657B2",
+        "holder": "미확인",
+        "subject": "plozasiran 대표 패밀리 특허",
+        "expiry": "2038-09-10",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S57"
+        ],
+        "note": "만료일은 Google Patents 표기 기준이며 법적 결론이 아니다."
+      }
+    ],
     "patents_status": {
-      "status": "접근 불가",
-      "note": "Amass PatentCore 사용 한도 소진(2027-01-22 초기화)으로 조회하지 못했고 patents는 비웠다. 후속 조사 필요."
+      "status": "조회함",
+      "note": "Google Patents로 대표 자산 특허를 조회했다(2026-12-25). 만료일은 표기 기준이며 법적 결론이 아니다."
     },
     "thesis_breakers": [
       {

@@ -519,6 +519,28 @@
       "title": "SystImmune and Bristol Myers Squibb announce global strategic collaboration for BL-B01D1 (2023-12-10). EGFR 파일에 기재된 원문 주소를 인용했으며 이번 작성에서 원문은 열람하지 못했다",
       "accessed": "2026-12-24",
       "url": "https://www.businesswire.com/news/home/20231210000508/en"
+    },
+    {
+      "id": "S57",
+      "type": "other",
+      "value": "Alphamab HKEX 공시와 Pathos AI 보도자료",
+      "title": "JSKN016 라이선스 원문 확인(2026-12-25). 총 대가 문구가 두 원문에서 상충한다",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S58",
+      "type": "company_release",
+      "value": "Daiichi Sankyo와 Merck 보도자료",
+      "title": "DXd ADC 3종 협력 원문 확인(2026-12-25)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S59",
+      "type": "patent",
+      "value": "JP6513128B2",
+      "title": "Google Patents JP6513128B2 조회(2026-12-25). 만료일은 Google Patents 표기 기준이며 법적 결론이 아니다.",
+      "accessed": "2026-12-25",
+      "url": "https://patents.google.com/patent/JP6513128B2"
     }
   ],
   "summary": {
@@ -3335,36 +3357,38 @@
         "date": "2026-08-03",
         "licensor": "Alphamab Oncology",
         "licensee": "Pathos AI",
-        "asset": "JSKN016(TROP2 x HER3 이중특이 ADC)",
-        "upfront": "미확인(2차 후보 파일 기재: 1억 2,500만 달러)",
-        "milestones": "미확인(2차 후보 파일 기재: 최대 20억 9,300만 달러)",
-        "terms_disclosed": false,
+        "asset": "JSKN016(TROP2 x HER3 이중특이 ADC). 중국 본토, 홍콩, 마카오, 대만 제외 전 세계",
+        "upfront": "1억 2,500만 달러. 별도 워런트 6,250만 달러",
+        "milestones": "미확인. HKEX 공시는 총 대가 최대 20억 9,300만 달러, Pathos AI 보도자료는 마일스톤 최대 20억 9,300만 달러로 문구가 상충한다",
+        "terms_disclosed": true,
         "certainty": "unverified",
         "deal_type": "license",
         "date_precision": "day",
-        "value_total": "미확인(Fierce 제목은 22억 달러 규모로 표기)",
+        "value_total": "미확인. 두 원문의 문구가 상충해 총액을 확정하지 않는다",
         "source_ids": [
+          "S57",
           "S52",
           "S53"
         ],
-        "note": "원문 미열람(businesswire 차단, WebFetch 한도 소진). 금액은 후보 파일과 기사 제목의 2차 기재이며 원문 확인 전까지 확정하지 않는다. 제목의 22억 달러는 선급 포함 총액으로 보이나 확인하지 못했다. Pathos AI가 같은 시기 AstraZeneca와 별도 계약을 체결했다는 보도가 있다. 지역 범위(중국 제외 여부)는 미확인."
+        "note": "1차 원문 확인. 선급과 워런트는 확인했으나 총액 해석이 원문끼리 상충해 certainty를 unverified로 유지한다."
       },
       {
         "date": "2023-10-19",
         "licensor": "Daiichi Sankyo",
         "licensee": "Merck",
         "asset": "patritumab deruxtecan(HER3-DXd) 포함 DXd ADC 3종(HER3-DXd, I-DXd, R-DXd)",
-        "upfront": "미확인",
-        "milestones": "미확인",
-        "terms_disclosed": false,
-        "certainty": "unverified",
+        "upfront": "체결 시 40억 달러, 연속 지급 15억 달러, 환불 가능 선급 10억 달러(3종 합계)",
+        "milestones": "매출 마일스톤 자산당 최대 55억 달러",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
         "deal_type": "collaboration",
         "date_precision": "day",
-        "value_total": "미확인(Scrip 제목은 3종 합산 약 220억 달러)",
+        "value_total": "3종 합계 최대 220억 달러(원문 명시). patritumab deruxtecan 몫은 선급성 20억 달러와 매출 마일스톤 최대 55억 달러로 자체 계산",
         "source_ids": [
+          "S58",
           "S51"
         ],
-        "note": "패키지 거래(3개 자산)이므로 총액은 HER3 타깃의 가치가 아니다. HER3-DXd 몫의 선급과 마일스톤은 원문 미열람이라 적지 않았다. 보도자료 주소 날짜 기준."
+        "note": "1차 원문 확인. 3종 패키지 거래이므로 총액은 ERBB3 타깃 단독 가치가 아니다. 이익 균등 분담 구조라 로열티형 거래와 직접 비교하지 않는다."
       },
       {
         "date": "2023-10(월 단위, 기사 기준)",
@@ -3416,7 +3440,19 @@
         "note": "검색 결과 제목과 SEC 별첨 주소만 확인하고 계약 본문은 열람하지 못했다. 라벨의 이상반응 신고 연락처와 eNRGy 후원사가 Partner Therapeutics로 확인된다. Merus는 2025-09 Genmab에 인수되는 거래(EGFR 파일 기재, 주당 97달러, 약 80억 달러)가 있었고 이는 petosemtamab을 포함한 회사 인수이므로 zenocutuzumab 가치가 아니다."
       }
     ],
-    "patents": [],
+    "patents": [
+      {
+        "number_or_family": "JP6513128B2",
+        "holder": "미확인",
+        "subject": "patritumab deruxtecan 접합체 대표 패밀리 특허",
+        "expiry": "2035-04-10",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S59"
+        ],
+        "note": "만료일은 Google Patents 표기 기준이며 법적 결론이 아니다."
+      }
+    ],
     "thesis_breakers": [
       {
         "text": "HER3 ADC의 효과가 표적 발현이 아니라 페이로드에 의존한다면(H-score 0에서도 반응, 발현 독립 효과) HER3 표적성의 고유 가치가 낮아져 다른 표적 ADC와 구별되지 않는다.",
@@ -3473,8 +3509,8 @@
       }
     ],
     "patents_status": {
-      "status": "접근 불가",
-      "note": "Amass PatentCore는 사용 한도 소진(2027-01-22 초기화)으로 조회가 거부되었고 Firecrawl도 사용하지 않았다. 특허 목록은 비워 두었다."
+      "status": "조회함",
+      "note": "Google Patents로 대표 자산 특허를 조회했다(2026-12-25). 만료일은 표기 기준이며 법적 결론이 아니다."
     }
   },
   "reference": {
