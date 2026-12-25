@@ -190,7 +190,7 @@ const rng=(t,k)=>{const r=t[RK[k]];return r&&r[0]!==r[1]?`<span class="rg">범�
 function support(x){return x?`<div class="st" style="margin-top:8px"><b>적응증 유전 지지: ${esc(x.value)}</b>${chips(x.source_ids)}<div class="sub">${esc(x.note)}</div></div>`:""}
 const SEC=["요약","타깃 이해","타당성","약물화 가능성","경쟁","가치와 회수","참고"];
 const AXKEY={v:"validation_level",c:"competition",sf:"safety",df:"differentiation"};
-const LBL={name:"이름",stage:"단계",regions:"지역",evidence_level:"근거 수준",drug:"약물",company:"회사",modality:"모달리티",highest_phase:"최고 단계",line:"치료 라인",indication:"적응증",status:"상태",event:"사건",expected_date:"예상 시기",basis:"근거",licensor:"양도",licensee:"양수",date:"일자",asset:"자산",upfront:"선급금",milestones:"마일스톤",value_total:"총액",deal_type:"구조",rate:"빈도",attribution:"귀속",country:"국가",funding:"자금",trial_id:"시험",regimen:"요법",question:"질문",answer_logic:"답변 논리",binding_site:"결합 부위",resistance:"내성",assessment:"평가",program:"프로그램",reason:"사유",stage_stopped:"중단 단계",value:"값",unit:"단위",arm:"투여군",population:"대상",comparator:"대조",ci:"신뢰구간",certainty:"확실성",note:"비고",pmid:"PMID",title:"제목",why:"의의",tool:"도구",purpose:"용도",limit:"한계",kind:"구분",text:"내용",source_ids:"출처"};
+const LBL={holder:"권리자",subject:"대상",expiry:"만료",number_or_family:"번호 또는 패밀리",name:"이름",stage:"단계",regions:"지역",evidence_level:"근거 수준",drug:"약물",company:"회사",modality:"모달리티",highest_phase:"최고 단계",line:"치료 라인",indication:"적응증",status:"상태",event:"사건",expected_date:"예상 시기",basis:"근거",licensor:"양도",licensee:"양수",date:"일자",asset:"자산",upfront:"선급금",milestones:"마일스톤",value_total:"총액",deal_type:"구조",rate:"빈도",attribution:"귀속",country:"국가",funding:"자금",trial_id:"시험",regimen:"요법",question:"질문",answer_logic:"답변 논리",binding_site:"결합 부위",resistance:"내성",assessment:"평가",program:"프로그램",reason:"사유",stage_stopped:"중단 단계",value:"값",unit:"단위",arm:"투여군",population:"대상",comparator:"대조",ci:"신뢰구간",certainty:"확실성",note:"비고",pmid:"PMID",title:"제목",why:"의의",tool:"도구",purpose:"용도",limit:"한계",kind:"구분",text:"내용",source_ids:"출처"};
 let IDX=null,CUR=null,SRC={},F={q:"",f:{},sort:"s",v:"cards"};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -228,7 +228,7 @@ function any(x,d=0){
   }
   const rows=Object.entries(x).filter(([k,v])=>v!==""&&v!=null&&k!=="source_ids"&&k!=="variant_ids"&&!(Array.isArray(v)&&!v.length&&k!=="metrics"));
   const sid=x.source_ids?chips(x.source_ids):"";
-  return `<dl class="kv">${rows.map(([k,v])=>`<dt>${esc(LBL[k]||k)}</dt><dd>${d>3?esc(JSON.stringify(v)):any(v,d+1)}</dd>`).join("")}${sid?`<dt>출처</dt><dd>${sid}</dd>`:""}</dl>`;
+  return `<dl class="kv">${rows.map(([k,v])=>`<dt>${esc(LBL[k]||k)}</dt><dd>${k==="certainty"?cert(v):d>3?esc(JSON.stringify(v)):any(v,d+1)}</dd>`).join("")}${sid?`<dt>출처</dt><dd>${sid}</dd>`:""}</dl>`;
 }
 function list(arr){return (arr||[]).map(st).join("")||`<div class="empty">자료 없음</div>`}
 function tbl(h,rows){return `<div class="tbw"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
