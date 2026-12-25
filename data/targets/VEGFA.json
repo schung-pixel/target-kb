@@ -13,7 +13,7 @@
       "L-VEGF",
       "N-VEGF"
     ],
-    "isoform_focus": "해당 없음. 이 파일은 단일 유전자 VEGFA를 모달리티(기존 항-VEGF 종양, 기존 항-VEGF 안과, PD-(L)1 x VEGF 이중특이)로 나누어 다룬다. PDCD1과 CD274는 별도 파일 없이 조합 상대로 기록한다",
+    "isoform_focus": "해당 없음. 이 파일은 단일 유전자 VEGFA를 모달리티(기존 항-VEGF 종양, 기존 항-VEGF 안과, PD-(L)1 x VEGF 이중특이)로 나누어 다룬다. CD274는 별도 파일 없이 조합 상대로 기록하고, PDCD1은 별도 파일(PDCD1.json)과 교차 참조한다",
     "isoforms": [
       {
         "name": "VEGF165 (UniProt P15692-4)",
@@ -1626,7 +1626,7 @@
         ]
       },
       {
-        "text": "PD-(L)1 x VEGF 이중특이는 PD-1(ivonescimab, SSGJ-707, MK-2010) 또는 PD-L1(BNT327 pumitamig)과 VEGF-A를 한 분자로 겨냥한다. 파트너 표적(PDCD1 또는 CD274)은 별도 파일을 만들지 않고 이 파일에 조합 상대로 기록한다.",
+        "text": "PD-(L)1 x VEGF 이중특이는 PD-1(ivonescimab, SSGJ-707, MK-2010) 또는 PD-L1(BNT327 pumitamig)과 VEGF-A를 한 분자로 겨냥한다. 파트너 표적 중 PD-1(PDCD1)은 별도 파일(PDCD1.json)이 있어 교차 참조하고, PD-L1(CD274)은 별도 파일 없이 이 파일에 조합 상대로 기록한다.",
         "kind": "fact",
         "certainty": "confirmed",
         "source_ids": [
@@ -2261,7 +2261,7 @@
             "S53",
             "S52"
           ],
-          "note": "PDCD1과 CD274는 별도 파일 없이 조합 상대로 기록한다. BNT327은 PD-L1 x VEGF-A이므로 PD-1이 아니라 PD-L1과 짝이다."
+          "note": "CD274는 별도 파일 없이 조합 상대로 기록하고 PDCD1은 PDCD1.json과 교차 참조한다. BNT327은 PD-L1 x VEGF-A이므로 PD-1이 아니라 PD-L1과 짝이다."
         },
         "variant_ids": [
           "V1"
@@ -2682,7 +2682,7 @@
           "approved_regions": [
             "중국"
           ],
-          "note": "PD-1 표적은 약물 범주 정보이며 PDCD1 파일은 만들지 않는다. 미국 승인 아님."
+          "note": "PD-1 표적은 약물 범주 정보이며 PDCD1 파일(PDCD1.json)과 교차 참조한다. 미국 승인 아님."
         },
         {
           "drug": "ivonescimab 후속 3상(HARMONi-GI3, HARMONi-10, 췌장암, 소세포폐암 LS-SCLC)",

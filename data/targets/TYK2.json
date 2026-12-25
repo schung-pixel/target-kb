@@ -1,0 +1,3051 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "TYK2",
+    "hgnc_id": "HGNC:12440",
+    "approved_name": "tyrosine kinase 2",
+    "aliases": [
+      "JTK1",
+      "IMD35"
+    ],
+    "isoform_focus": "해당 없음. 약물은 TYK2 단백질의 조절 도메인(JH2)에 결합하는 알로스테릭 선택적 억제제와 촉매 도메인에 작용하는 TYK2/JAK1 이중 억제제로 갈린다.",
+    "isoforms": [
+      {
+        "name": "UniProt P29597 정규 항목(Open Targets protein ID 기준)",
+        "transcript": "P29597",
+        "expression": "정상 조직별 정량 분포는 이번에 조회하지 못했다. 면역세포에서 사이토카인 신호를 매개한다.",
+        "basis": {
+          "text": "동형별 차이와 조직 발현은 조회하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "확인 필요."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000105397",
+    "uniprot": [
+      "P29597"
+    ],
+    "locus": "19번 염색체 10,350,528-10,380,608 (Open Targets 좌표, 음성 가닥, 어셈블리 버전 미확인)",
+    "protein_family": "Janus 키나아제(JAK) 계열 비수용체 티로신 인산화효소. JAK1, JAK2와 짝을 이뤄 사이토카인 수용체 신호를 매개한다(라벨)."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. HGNC ID는 Ensembl REST 교차 참조로 확인했다(genenames.org는 프록시 403)."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "SOTYKTU": "2026-06-30",
+      "LISRAYA": "2026-11-05"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 조회 2026-12-25 (R-HSA-9020933 이벤트 목록과 UniProt P29597 매핑 경로)",
+      "signor": "조회하지 않음",
+      "wikipathways": "조회하지 않음"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "치료 대상 환자를 변이로 고르지 않는다. 승인 약물은 모두 임상 진단으로 환자를 선별하고 TYK2 유전자형 바이오마커가 없다. 약물은 결합 부위(JH2 조절 도메인 대 JH1 ATP 부위)와 선택성으로 갈린다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S5"
+        ]
+      },
+      "modalities": [
+        "경구 저분자 JH2 알로스테릭 선택적 TYK2 억제제",
+        "경구 저분자 TYK2/JAK1 이중 억제제",
+        "중추신경 투과형 선택적 TYK2 억제제(전임상에서 1상 준비)"
+      ],
+      "source_ids": [
+        "S3",
+        "S5",
+        "S12"
+      ],
+      "note": "모달리티별 약물과 적응증 구분은 competition.pipeline과 각 by_scope에 적었다."
+    },
+    {
+      "id": "V2",
+      "name": "V2 TYK2 기능 감소 보호 변이(P1104A, I684S, A928V)",
+      "category": "변이",
+      "description": {
+        "text": "TYK2 P1104A(rs34536443), A928V(rs35018800), I684S(rs12720356)는 류마티스 관절염에서 독립적으로 보호 효과를 보였고(오즈비 각각 0.66, 0.53, 0.86) 같은 세 변이가 전신 홍반 루푸스에서도 보호였다. P1104A 동형접합은 IL-23 반응을 선택적으로 약화시킨다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S16",
+          "S19"
+        ]
+      },
+      "modalities": [
+        "유전적 기능 감소(치료 모달리티 아님, 억제제의 인간 유전학 모사 근거)"
+      ],
+      "source_ids": [
+        "S15",
+        "S16",
+        "S19"
+      ],
+      "note": "인구 수준의 보호 변이이며 치료 대상 환자 변이가 아니다. P1104A 동형접합은 결핵 감수성 증가와 연관(PMID 32055999)."
+    },
+    {
+      "id": "V3",
+      "name": "V3 TYK2 완전 결핍 희귀 변이(면역결핍 35)",
+      "category": "결실",
+      "description": {
+        "text": "TYK2의 희귀 완전 기능 상실 변이 동형접합 환자는 마이코박테리아와 바이러스 감염을 보이고 IL-12, IL-23, 인터페론 알파와 베타 반응이 약화되나 소실되지는 않는다. 고IgE 증후군 표현형은 모든 환자에서 나타나지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S17"
+        ]
+      },
+      "modalities": [
+        "유전적 기능 상실(치료 모달리티 아님, 과차단 시 안전성 상한 근거)"
+      ],
+      "source_ids": [
+        "S18",
+        "S17",
+        "S19"
+      ],
+      "note": "category는 결실로 표기했으나 변이 유형은 여러 가지 null 변이를 포함한다."
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "TYK2 억제는 건선과 건선성 관절염에서 3상과 FDA 승인으로 검증되었고 zasocitinib이 head-to-head 우월성과 우선심사 접수로 뒤따르나, 효능은 장질환과 루푸스에서 불확실하고 경쟁은 건선에서 치열하며 사업 가치는 비건선 적응증과 중추신경 투과형이 열 수 있는지에 달려 있다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S9",
+        "S11",
+        "S36"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "건선과 건선성 관절염 외 적응증의 효능이 불확실하다. 크론병 2상은 효능 부족으로 종료되었고 루푸스 3상은 2건 중 1건만 충족했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S36",
+          "S34"
+        ]
+      },
+      {
+        "text": "건선 경쟁이 치열하다. 승인 약물 외에 zasocitinib(우선심사 접수)이 head-to-head에서 deucravacitinib보다 높은 PASI 100을 보였고 envudeucitinib과 fadeucravacitinib이 3상을 마쳤다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S10",
+          "S47"
+        ]
+      },
+      {
+        "text": "TYK2 억제 안전성은 감염(결핵 평가 필요), 헤르페스, CPK 상승이며 JAK 계열 위험을 공유하는지는 알려져 있지 않다. TYK2/JAK1 이중 억제제는 boxed warning이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S5"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "zasocitinib 판상 건선 FDA 결정",
+        "expected_date": "2027년 1분기(PDUFA 목표)",
+        "basis": "Takeda 보도자료(2026-09-14)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "event": "deucravacitinib 루푸스 상세 결과와 규제 논의, 쇼그렌 3상 결과",
+        "expected_date": "2027년(BMS 예고, 일정 미확정)",
+        "basis": "Fierce 보도(2026-11-25)",
+        "certainty": "unverified",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "event": "zasocitinib 건선성 관절염 3상 1차 평가 완료",
+        "expected_date": "2027-05-18(ClinicalTrials.gov 등록 예정)",
+        "basis": "ClinicalTrials.gov",
+        "certainty": "estimate",
+        "source_ids": [
+          "S42"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "deucravacitinib이 건선 무작위 3상 2건에서 공동 1차 평가변수를 위약과 apremilast 대비 충족했고 FDA 승인을 받았다(2022-09-09).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22",
+              "S3",
+              "S4"
+            ]
+          },
+          {
+            "text": "건선성 관절염 무작위 3상 2건(PsA-1, PsA-2)이 모두 16주 ACR20 1차 평가변수를 충족하고 FDA가 2026-03-06 적응을 추가했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S31",
+              "S32"
+            ]
+          },
+          {
+            "text": "TYK2/JAK1 이중 억제 brepocitinib이 피부근염 무작위 3상에서 1차 평가변수를 충족하고 승인되었다. 표적 귀속은 분리되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S5"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "루푸스 3상은 2건 중 1건만 충족했고(회사 탑라인) 크론병 2상은 효능 부족으로 중단되었다. 알로스테릭 선택적 TYK2 억제의 효능은 건선과 건선성 관절염에 확인된 상태이며 장질환에는 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S36"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(판상 건선, 상)의 등급이다. 가장 낮은 범위(크론병, 하)는 grade_range에 있다. 인간 유전학 기둥 등급(상)에 따른 상향 보정은 이미 상이라 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "판상 건선(deucravacitinib 승인, JH2 알로스테릭)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "deucravacitinib 6 mg 1일 1회가 무작위 3상 PSO-1과 PSO-2에서 sPGA 0/1과 PASI 75 공동 1차 평가변수를 위약 대비 충족했고(16주 sPGA 0/1 54퍼센트와 50퍼센트 대 위약 7퍼센트와 9퍼센트) FDA 승인(2022-09-09)을 받았다. 같은 계열 다른 약물(zasocitinib)의 3상 결과는 회사 발표 단계다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S4",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "건선성 관절염(deucravacitinib 승인)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 PsA-1과 PsA-2 모두에서 16주 ACR20이 위약보다 높았고(54퍼센트 대 34퍼센트, 54퍼센트 대 39퍼센트) FDA가 성인 활동성 건선성 관절염 적응을 승인했다(Drugs@FDA SUPPL-2, 2026-03-06).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S4"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "전신 홍반 루푸스(deucravacitinib 3상 2건)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "BMS 탑라인(2026-11-25)에 따르면 SLE-1은 52주 SRI-4 1차 평가변수를 충족했고 SLE-2는 충족하지 못했다. 수치와 p값은 열람하지 못했다.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S33",
+                  "S34"
+                ],
+                "note": "회사 탑라인이며 독립 검증과 논문이 없다."
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "3상 2건 중 1건 충족이라 재현은 실패. 대표 아님."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "피부근염(brepocitinib, TYK2/JAK1 이중 억제)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 VALOR에서 brepocitinib 30 mg이 52주 Total Improvement Score가 위약보다 높았고(NEJM 46.5 대 31.2, 차이 15.3) FDA가 2026-08-27 승인했다. TYK2와 JAK1을 함께 억제해 TYK2 단독 기여는 분리되지 않는다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S25",
+                  "S5",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "표적 귀속이 분리되지 않아 대표 아님. 최고 범위는 건선이다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "크론병(deucravacitinib 2상)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 2상이 단기 급성기 효능 부족으로 조기 종료되었다(등록 사유). 궤양성 대장염 2상은 결과가 등록되어 있으나 이번에 열람하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S36",
+                  "S37"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "음성 결과에 대한 등급 규칙이 없어 하로 표기. 스키마 문제 항목 참조."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "판상 건선(deucravacitinib 승인, JH2 알로스테릭)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "크론병(deucravacitinib 2상)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "TYK2 표적 승인 약물은 deucravacitinib(건선, 건선성 관절염)과 TYK2/JAK1 이중 억제제 brepocitinib(피부근염)이다. brepocitinib은 표적 선택성이 달라 건선 경쟁자로 직접 보지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S6"
+            ]
+          },
+          {
+            "text": "건선 3상 경쟁은 zasocitinib(Takeda), envudeucitinib(Alumis), fadeucravacitinib(InnoCare)이며 zasocitinib은 FDA 우선심사 접수(PDUFA 2027년 1분기, 회사 발표)다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S47",
+              "S48",
+              "S49"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "중추신경과 신경염증 같은 비전통 적응증은 프로그램이 LNK01006 한 건뿐이며 1상 준비 단계라 경쟁이 거의 없다. 건선이 아닌 범위에서는 경쟁 강도가 낮다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "경쟁 강도는 더 치열한 범위(건선, 상)를 대표로 둔다. 연구자 주도 임상과 작용 기전을 확인하지 못한 프로그램(예: TQH3906 건선 3상 NCT07724366)은 집계에서 제외하고 note에만 적었다. 집계 기준일 2026-12-25, ClinicalTrials.gov 약물명 검색.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "판상 건선(TYK2 직접 표적 약물)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 약물 deucravacitinib(2022-09-09)이 있고 3상 단계 경쟁은 zasocitinib(NDA 우선심사 접수), envudeucitinib(3상 2건 완료), fadeucravacitinib(중국 3상)이다. 승인 약물 1개와 3상 경쟁 3개로 상 기준을 충족한다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S8",
+                  "S47",
+                  "S48",
+                  "S49"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "중추신경 투과형 선택적 TYK2 억제제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "LNK01006은 FDA IND 승인과 1상 준비 단계이며 등록된 임상은 이번 조회에서 확인되지 않았다. 같은 모달리티의 다른 프로그램은 확인하지 못했다.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S12"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "판상 건선(TYK2 직접 표적 약물)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "중추신경 투과형 선택적 TYK2 억제제"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "선택적 알로스테릭 TYK2 억제제 deucravacitinib의 52주 풀링 안전성에서 중대 감염 1.7/100인년(위약 0.8), 악성종양 1.0/100인년(위약 0), 여드름 2.9/100인년, 모낭염 2.8/100인년이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ]
+          },
+          {
+            "text": "인간 TYK2 완전 결핍은 마이코박테리아와 바이러스 감염을 일으키며 IL-12, IL-23, 인터페론 반응이 약화된다. 결핵 평가가 라벨 요건이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S3"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "JAK 계열 경고(감염, 사망, 악성종양, MACE, 혈전)는 TYK2/JAK1 이중 억제제 brepocitinib 라벨에 boxed warning으로 있고, deucravacitinib 라벨은 이 위험이 TYK2 억제에도 해당하는지 알 수 없다고 적는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S3"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 선택적 TYK2 억제 범위(중)를 택했다. 가장 낮은 범위(TYK2/JAK1 이중 억제, 하)는 JAK1 억제가 주된 원인으로 추정되어 TYK2 표적 자체의 위험으로 보지 않았으나 분리되지 않으므로 사용자 판단이 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "JH2 알로스테릭 선택적 TYK2 억제(deucravacitinib 6 mg, 건선과 건선성 관절염)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "boxed warning이 없고 16주 위약대조 풀링에서 이상반응 중단율 2.4퍼센트(위약 3.8퍼센트)였다. 상기도 감염 19.2퍼센트 대 14.8퍼센트, CPK 상승 2.7퍼센트 대 1.2퍼센트, 단순포진 2퍼센트 대 0.2퍼센트가 위약보다 높았다. 라벨은 감염, 결핵, 악성종양(림프종 포함), 횡문근융해와 CPK 상승 경고를 둔다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "예측되는 감염과 대사 이상이 실제로 나타나나 중단율 10퍼센트 미만이라 중."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "TYK2/JAK1 이중 억제(brepocitinib 30 mg, 피부근염)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "라벨에 감염, 사망, 악성종양, MACE, 혈전 boxed warning이 있다. NEJM 3상에서 중대 감염이 30 mg군 10퍼센트 대 위약 1퍼센트였다. JAK1 억제 기여가 크며 TYK2 선택적 억제와 구분해야 한다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "JAK1 억제 계열 경고이며 TYK2 on-target 독성인지는 분리되지 않는다."
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "JH2 알로스테릭 선택적 TYK2 억제(deucravacitinib 6 mg, 건선과 건선성 관절염)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "TYK2/JAK1 이중 억제(brepocitinib 30 mg, 피부근염)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "건선과 건선성 관절염은 승인 약물이 있고 zasocitinib이 head-to-head 3상에서 deucravacitinib보다 높은 PASI 100을 회사 발표로 보여 효능 공백이 줄고 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S10",
+              "S3"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "비건선 자가면역과 중추신경 적응증에서는 선택적 TYK2 억제의 효능이 아직 입증되지 않아 공백이 크다. 대표를 건선(하)으로 둔 것이 사업 판단에 과소 반영일 수 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "대표는 규칙(가장 낮은 등급)에 따라 건선(하)으로 두었다. 비건선과 CNS 범위는 중으로 보며 이 범위의 사업 가치는 효능 입증에 달려 있다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "판상 건선",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "승인된 deucravacitinib에 더해 zasocitinib이 head-to-head 3상에서 PASI 100 36.5퍼센트 대 13.9퍼센트로 우월성을 회사 발표로 보였고(수치는 학회 보도), envudeucitinib과 fadeucravacitinib도 3상을 마쳐 건선 후발 여지가 좁다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S10",
+                  "S9",
+                  "S40"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "장질환, 루푸스, 쇼그렌 등 비건선 자가면역",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "deucravacitinib의 크론병 2상은 효능 부족으로 중단, 루푸스 3상은 1/2 충족, 쇼그렌 3상은 결과 대기이며 zasocitinib은 궤양성 대장염과 크론병 2상 중이다. 효능 공백은 크며 주요 경쟁자가 이미 임상에 들어와 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S36",
+                  "S11",
+                  "S35"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "중추신경 투과형 TYK2 억제",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "TYK2 승인 약물은 모두 말초 면역 표적이며 CNS 투과형은 LNK01006이 유일한 공개 프로그램이다. 적응증은 미공개이고 CNS 면역 경로에서 TYK2의 역할은 가설이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S12"
+                ],
+                "note": "가설. 확인 필요."
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "장질환, 루푸스, 쇼그렌 등 비건선 자가면역"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "판상 건선"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "TYK2(tyrosine kinase 2)는 Janus 키나아제(JAK) 계열 비수용체 티로신 인산화효소다. deucravacitinib은 TYK2 조절 도메인에 결합해 조절 도메인과 촉매 도메인의 억제성 상호작용을 안정화한다(알로스테릭 억제).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "Open Targets 기준 19번 염색체 10,350,528-10,380,608 음성 가닥의 단백질 코딩 유전자이며 UniProt 정규 항목은 P29597이다. 조회한 파일에 어셈블리 버전은 명시되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "TYK2는 JAK1과 짝을 이뤄 여러 사이토카인 경로를 매개하고 JAK2와도 신호를 전달한다. Reactome은 TYK2를 IL-12, IL-23, IL-27, IL-6, IL-10, 인터페론 알파와 베타 신호 경로에 매핑한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S2"
+        ]
+      },
+      {
+        "text": "사람 TYK2 완전 결핍 환자는 IL-12, IL-23, 인터페론 알파와 베타 반응이 약화되나 소실되지는 않으며 마이코박테리아와 바이러스 감염을 보인다. IL-21, IL-27, IFN-gamma 반응은 정상이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "IL-23가 IL23R와 IL12RB1 수용체에 결합하면 JAK2와 TYK2가 인산화되고 STAT3와 STAT4가 활성화된다. IL-23와 IL-12, I형 인터페론 신호가 건선과 건선성 관절염, 루푸스 같은 면역 매개 질환 병태에 기여한다고 가정된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S21"
+        ],
+        "note": "라벨은 TYK2 억제와 건선, 건선성 관절염 치료 효과를 잇는 정확한 기전이 알려져 있지 않다고 기재한다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "면역결핍 35(TYK2 결핍, 마이코박테리아와 바이러스 감염 감수성)",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V3"
+        ],
+        "basis": {
+          "text": "TYK2 null 변이 동형접합 환자 8명 이상이 5개 가계 4개 민족에서 마이코박테리아 또는 바이러스 감염을 보였다. IL-23 의존성 IFN-gamma 유도 장애가 공통 기전이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S19"
+          ],
+          "note": "인과는 기능 상실이 질환을 일으키는 방향이며 억제제의 과차단 위험과 관련된다."
+        }
+      },
+      {
+        "name": "자가면역 질환 감수성(류마티스 관절염, 루푸스, 건선 등) - TYK2 보호 변이로 위험 감소",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "P1104A, A928V, I684S 세 변이가 류마티스 관절염과 루푸스에서 보호 효과를 보였다. 건선과 건선성 관절염에 대한 변이 효과는 Open Targets 연관 점수(0.93, 0.53)로만 확인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S16",
+            "S1"
+          ],
+          "note": "기능 감소가 질환을 막는 방향이며 억제 모달리티와 일치."
+        }
+      },
+      {
+        "name": "결핵 감수성(P1104A 동형접합)",
+        "evidence_level": "중",
+        "variant_ids": [
+          "V2"
+        ],
+        "basis": {
+          "text": "P1104A 동형접합은 IL-23 반응을 선택적으로 약화시키고 두 코호트의 결핵 환자에서 발견되었으며 유럽계 결핵의 약 1퍼센트에 기여하는 것으로 추정된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S19"
+          ],
+          "note": "억제제 안전성에서 결핵 평가가 필요한 근거."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "판상 건선(성인 중등증에서 중증, 전신 또는 광선 치료 대상)",
+        "stage": "승인",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "SOTYKTU(deucravacitinib)가 2022-09-09 FDA 승인을 받았다. 다른 지역 승인은 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      },
+      {
+        "name": "활동성 건선성 관절염(성인)",
+        "stage": "승인",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "FDA가 deucravacitinib의 건선성 관절염 적응을 승인했다(Drugs@FDA SUPPL-2, 2026-03-06).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        }
+      },
+      {
+        "name": "성인 피부근염(TYK2/JAK1 이중 억제제 brepocitinib)",
+        "stage": "승인",
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "LISRAYA(brepocitinib)가 2026-08-27 FDA 승인을 받았다(NDA 220106, 우선심사, 희귀의약품). TYK2 선택적 억제제가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S7"
+          ]
+        }
+      },
+      {
+        "name": "판상 건선(zasocitinib, 승인 전)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "FDA가 NDA를 우선심사로 접수했고 PDUFA 목표일은 2027년 1분기이며 EMA도 허가신청을 접수했다(Takeda 보도자료 2026-09-14).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ],
+          "note": "FDA 접수 사실 자체는 Takeda 원문 확인. 승인 여부는 미결정."
+        }
+      },
+      {
+        "name": "전신 홍반 루푸스",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "deucravacitinib 3상 SLE-1은 충족, SLE-2는 미충족(BMS 탑라인 2026-11-25).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S33",
+            "S34"
+          ]
+        }
+      },
+      {
+        "name": "쇼그렌 증후군",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "deucravacitinib 3상(NCT05946941)이 진행 중이다(ACTIVE_NOT_RECRUITING, 774명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35"
+          ]
+        }
+      },
+      {
+        "name": "크론병",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "deucravacitinib 크론병 2상은 단기 효능 부족으로 종료되었다(등록 사유).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36"
+          ],
+          "note": "개발이 사실상 중단된 범위. 승인 단계 아님."
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "JH2 조절 도메인에 결합해 TYK2 촉매 도메인을 잠그는 알로스테릭 억제는 ATP 부위 결합 JAK 억제제보다 JAK1, JAK2, JAK3에 대한 선택성이 높다고 설명되며 라벨은 TYK2 억제가 JAK 억제 위험을 동반하는지 알려져 있지 않다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S21"
+        ]
+      },
+      {
+        "text": "TYK2/JAK1 이중 억제(brepocitinib)는 TYK2 선택성이 낮아 더 넓은 사이토카인을 막고 JAK 계열 boxed warning을 동반한다. 같은 표적 파일에서 두 접근을 구분해 읽어야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "deucravacitinib은 TYK2 조절 도메인(JH2)에 결합하고 BMT-153261 활성 대사체도 비슷한 역가를 가진다. brepocitinib은 효소 시험에서 TYK2와 JAK1이 JAK2보다 3.4배 이상, JAK3보다 286배 이상 강하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt P29597에 매핑하는 사람 경로에는 Interleukin-23 signaling(R-HSA-9020933), Interleukin-12 signaling(R-HSA-9020591), Interferon alpha/beta signaling(R-HSA-909733), Interleukin-6 signaling, Interleukin-10 signaling 등이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 조회는 필드 질의 오류로 하지 못했다. 사람과 마우스의 TYK2 기능 차이는 Minegishi 2006이 지적한다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S18"
+          ],
+          "note": "조회 한계. 확인 필요."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "해당 없음. TYK2는 면역 신호 전달 효소이며 암세포주 의존성을 이번에 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "알로스테릭 억제는 IL-23, IL-12, I형 인터페론 신호를 차단하나 IL-6, IL-10 같은 JAK2 또는 JAK1 의존 신호는 상대적으로 보존된다고 BMS 전임상 연구가 보고했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ],
+          "note": "BMS 연구자 저자의 논문이며 독립 재현은 이번에 열람하지 못했다."
+        },
+        {
+          "text": "ATP 부위 이중 억제(brepocitinib)는 JAK1 의존 신호(IL-6, 인터페론 감마 등)까지 막을 것으로 예상된다. 이는 분석가 추론이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "IL-23 경로에서 IL23R 인산화, JAK2와 TYK2 인산화, STAT3와 STAT4 인산화와 핵 이동이 핵심 축이다(Reactome 이벤트 R-HSA-8950591, R-HSA-8950269).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "건선 환자에서 TYK2 억제의 약력학 지표 후보는 IL-17A, IL-17F, IL-19 같은 IL-23 하류 사이토카인이다. 이번에 원문으로 확인하지 못해 작성자 제안이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "확인 필요."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "건선 외 질환에서 TYK2 선택적 억제가 효과가 약한 이유로 JAK1, JAK2 의존 사이토카인의 보상 경로가 가설로 가능하다(크론병 2상 종료, 루푸스 3상 1/2 충족).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S36",
+            "S11"
+          ],
+          "note": "가설. 확인 필요."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. IL-23(IL23A와 IL12B 이종이량체)가 IL23R와 IL12RB1 수용체 복합체에 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "2단계. 수용체에 결합한 JAK2와 TYK2가 서로 인산화한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "3단계. 인산화된 수용체에 STAT3와 STAT4가 결합하고 JAK2와 TYK2가 이를 인산화한다. 이량체가 핵으로 이동해 전사를 켠다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome R-HSA-9020933(Interleukin-23 signaling) 이벤트에서 TYK2 관련 4개 관계를 수동으로 옮겼다. SIGNOR와 WikiPathways는 조회하지 않았다.",
+        "edges": [
+          {
+            "source": "IL23R",
+            "target": "TYK2",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-8950591",
+            "context_dependent": false,
+            "note": "IL23A:IL12B:IL23R:JAK2:IL12RB1:TYK2 복합체에서 JAK2, TYK2 인산화"
+          },
+          {
+            "source": "TYK2",
+            "target": "STAT3",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-8950269",
+            "context_dependent": false,
+            "note": "STAT3, STAT4가 p-JAK2, p-TYK2에 의해 인산화"
+          },
+          {
+            "source": "TYK2",
+            "target": "STAT4",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-8950269",
+            "context_dependent": false,
+            "note": "STAT3, STAT4가 p-JAK2, p-TYK2에 의해 인산화"
+          },
+          {
+            "source": "IL23A",
+            "target": "IL23R",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-447130",
+            "context_dependent": false,
+            "note": "Interleukin-23 binds interleukin-23 receptor"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "IL-23, IL-12, I형 인터페론 수용체에서 JAK2 또는 JAK1과 짝을 이룬 TYK2가 STAT를 활성화하는 정상 상태와, JH2 알로스테릭 억제 또는 ATP 부위 억제 이후의 차단 상태를 비교하는 그림(미작성).",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "P1104A, A928V, I684S가 류마티스 관절염과 루푸스에서 독립적으로 보호 효과를 보였다(대규모 Immunochip, Exomechip, 엑손 시퀀싱).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        {
+          "text": "Open Targets 유전 연관 점수는 건선 0.93, 류마티스 관절염 0.91, 루푸스 0.86, 크론병 0.79로 높다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "P1104A 동형접합이 IL-23 신호를 선택적으로 약화시키는 기능 연구와 방향이 일치한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19",
+            "S16"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "P1104A 동형접합은 결핵 감수성을 높이며(유럽계 결핵의 약 1퍼센트에 기여) TYK2 결핍은 감염 위험을 부른다. 궤양성 대장염의 유전 연관 점수는 0.05로 낮다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S1"
+          ],
+          "note": "보호 효과의 크기는 질환마다 다르다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 적응증 지지는 indication_support에 따로 적었다. 건선과 건선성 관절염에 대한 변이 효과 원문은 이번에 열람하지 못하고 Open Targets 점수로만 확인했다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "류마티스 관절염, 루푸스, 건선 등 자가면역 질환의 보호 변이(P1104A, A928V, I684S)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "세 TYK2 코딩 변이가 독립적으로 류마티스 관절염을 막고(P1104A 오즈비 0.66, P=2.3x10^-21) 루푸스도 막는다. 동형접합 효과로 면역결핍과 자가면역 사이의 신호 최적점이 제안되었다. P1104A는 IL-23 반응을 선택적으로 약화시킨다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S15",
+                "S16",
+                "S19"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "기능 감소가 질환을 막는 방향이며 억제제와 일치."
+        },
+        {
+          "scope_type": "variant",
+          "scope": "TYK2 완전 결핍(면역결핍 35)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "희귀 null 변이 동형접합 환자는 마이코박테리아와 바이러스 감염을 보인다(독립 가계 재현). 억제제의 과차단 안전성 상한을 보여준다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S18",
+                "S17"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "유전자와 질환 인과이나 치료 적응증이 아니다."
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "류마티스 관절염, 루푸스, 건선 등 자가면역 질환의 보호 변이(P1104A, A928V, I684S)"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "TYK2 완전 결핍(면역결핍 35)"
+        }
+      },
+      "indication_support": {
+        "value": "부분",
+        "note": "류마티스 관절염과 루푸스는 변이 보호 효과와 억제 방향이 일치하나 승인 적응증인 건선과 건선성 관절염에 대한 변이 효과 원문은 확인하지 못했고 장질환은 점수가 낮거나 임상이 음성이다.",
+        "source_ids": [
+          "S15",
+          "S1"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "약리 억제가 마우스 루푸스 신염과 장염 모델에서 효능을 보이고 사람 세포와 1상에서 같은 경로 차단이 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        },
+        {
+          "text": "deucravacitinib 건선 2상(PMID 30205746)과 zasocitinib 2b상(NCT04999839)이 용량 반응을 보였다(zasocitinib 30 mg PASI 75 67퍼센트 대 위약 6퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S27",
+            "S44"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "마우스 Tyk2 결손은 사람 결핍과 표현형이 다르다고 알려져 있다(Minegishi 2006은 사람 TYK2가 마우스보다 더 넓은 사이토카인 신호에 필수라고 기술). Open Targets 마우스 표현형 조회는 이번에 하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 제거(사람 변이)와 약리 억제가 모두 있어 상으로 제안하나 마우스 유전 결손 표현형은 미확인이다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "JH2 알로스테릭 선택적 TYK2 억제(BMS-986165, deucravacitinib)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "BMS-986165는 TYK2 조절 도메인에 결합해 사람 TH17, TH1, B 세포, 골수 세포 신호를 시험관과 1상에서 막았고 마우스 루푸스 신염과 염증성 장질환 모델에서 효능을 보였다. 사람 보호 변이와 같은 표현형을 약리학적으로 모사한다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S21"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "동일 연구 안에서 약리 억제와 사람 변이 근거가 함께 제시되었으나 독립 2개 이상 모델 재현 여부는 원문 전체를 열람하지 못했다."
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "JH2 알로스테릭 선택적 TYK2 억제(BMS-986165, deucravacitinib)"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "JH2 알로스테릭 선택적 TYK2 억제(BMS-986165, deucravacitinib)"
+        }
+      }
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "건선과 건선성 관절염에서 3상 4건이 충족되고 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S22"
+          ]
+        },
+        {
+          "text": "zasocitinib이 건선 3상 3001과 3002에서 16주 PASI 75 76퍼센트와 71퍼센트(위약 12퍼센트)를 회사 발표로 보였고 head-to-head 3상에서 deucravacitinib보다 높은 PASI 100을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S10"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "크론병 2상은 효능 부족으로 종료되었고 루푸스 3상은 1/2 충족이다. 건선 계열 효능이 다른 면역 질환으로 확장되는지는 불확실하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S11"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(건선과 건선성 관절염, 상)의 등급이며 가장 낮은 범위(크론병, 하)는 grade_range에 있다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "판상 건선과 건선성 관절염",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 FDA 승인. 건선 3상 2건과 건선성 관절염 3상 2건이 모두 1차 평가변수를 충족했다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S22"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "피부근염(TYK2/JAK1 이중 억제)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 충족과 FDA 승인. 표적 귀속은 분리되지 않는다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S25",
+                "S5"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "전신 홍반 루푸스",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "3상 2건 중 1건 충족(회사 탑라인).",
+              "kind": "company",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S11"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "크론병",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 2상 효능 부족으로 종료.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S36"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "판상 건선과 건선성 관절염"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "크론병"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 모델의 TYK2 기능은 사람과 다르다. 사람 결핍 환자는 마우스 결손보다 더 넓은 사이토카인 신호 이상을 보인다는 보고가 있어 동물 효능과 독성의 사람 외삽에 한계가 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18"
+        ],
+        "note": "Open Targets 마우스 표현형은 조회하지 못했다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "deucravacitinib의 마우스, 래트, 토끼 독성 자료는 라벨 8.1항의 생식 독성 시험(래트, 토끼)만 확인했고 종간 TYK2 교차반응성 자체는 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "deucravacitinib은 사람 1상에서 TYK2 의존성 신호(IFN 알파 자극 반응 등)를 용량 의존적으로 막았고 건선 환자 반응과 연결되는 경로 표지가 연구되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21"
+        ],
+        "note": "이번에 초록 수준만 확인."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "P1104A는 자가면역을 막지만 동형접합은 결핵 감수성을 높인다. 완전 결핍은 감염을 부른다. 억제 정도의 최적점이 가설로 제시되었다(신호 최적점).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S20"
+        ]
+      },
+      {
+        "text": "deucravacitinib은 건선과 건선성 관절염에서 3상을 충족했으나 크론병 2상은 효능 부족으로 종료되고 루푸스 3상은 1/2 충족이다. 표적 억제 효과가 질환별로 크게 다르다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S36",
+          "S11"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "TYK2 알로스테릭 선택적 억제가 장질환에서 효과가 약한 이유가 용량과 노출 때문인지 표적 한계인지 불명이다. zasocitinib의 궤양성 대장염과 크론병 2상 결과로 확인된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S51"
+        ]
+      },
+      {
+        "text": "zasocitinib이 deucravacitinib보다 높은 효능을 보이는 이유(결합 선택성, 노출 차이)와 이것이 안전성 차이로 이어지는지 확정되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "text": "CNS 투과형 TYK2 억제가 중추 면역 경로 질환에서 유효한지 임상 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12"
+        ],
+        "note": "가설. 확인 필요."
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "경구 저분자 JH2 알로스테릭 선택적 TYK2 억제제(deucravacitinib, zasocitinib)",
+        "binding_site": "TYK2 조절 도메인(JH2)에 결합해 촉매 도메인(JH1)과의 억제성 상호작용을 안정화한다(라벨). zasocitinib도 allosteric로 기술(PMID 39167366).",
+        "resistance": "내성 변이는 이번에 조사하지 않았다. 미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "승인 1개(deucravacitinib)와 3상 후발 다수로 구현 가능성이 확인된 모달리티다. 1일 1회 경구, 음식 영향이 작다(deucravacitinib Cmax 24퍼센트, AUC 11퍼센트 감소).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S8"
+          ]
+        }
+      },
+      {
+        "modality": "경구 저분자 TYK2/JAK1 이중 억제제(brepocitinib)",
+        "binding_site": "효소 시험에서 TYK2와 JAK1이 JAK2보다 3.4배 이상, JAK3보다 286배 이상 강하다(라벨). 결합 부위(JH1 또는 JH2)는 이번에 확인하지 못함.",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "피부근염에서 3상과 FDA 승인으로 구현되었다. JAK 계열 boxed warning을 동반한다. 과학적 근거 종설이 있으나 초록은 열람하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S25",
+            "S26"
+          ]
+        }
+      },
+      {
+        "modality": "경구 중추신경 투과형 선택적 TYK2 억제제(LNK01006)",
+        "binding_site": "회사는 알로스테릭 억제제로 서술한다. 결합 세부와 CNS 노출 자료는 비공개.",
+        "resistance": "미확인",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "CNS 노출과 선택성은 모두 회사의 설계 주장이며 임상 자료가 없다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S12"
+          ],
+          "note": "1상 시작 전. 확인 필요."
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "TYK2는 면역세포에서 사이토카인 신호를 매개하는 것으로 알려져 있으나 정상 조직별 정량 발현 분포는 이번에 조회하지 못했다. Open Targets 발현 필드 질의에 실패했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "deucravacitinib 라벨은 감염, 결핵, 악성종양(림프종 포함), 횡문근융해와 CPK 상승, 중성지방과 간 효소 이상, 과민반응(혈관부종)을 경고한다. 사람 TYK2 결핍에서 마이코박테리아와 바이러스 감염이 나타나 감염은 on-target으로 해석될 수 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S17"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "JAK 계열 억제제는 류마티스 관절염에서 사망, MACE, 혈전, 악성종양 증가와 연관되었으며 TYK2 억제가 이를 공유하는지는 알려져 있지 않다고 deucravacitinib 라벨이 기재한다. brepocitinib 라벨에는 boxed warning으로 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 용량 반응과 안전성 차이는 있으나 치료역 산출 근거는 없다. deucravacitinib 건선 노출은 6 mg에서 Cmax 45 ng/mL, AUC24 473 ng hr/mL로 라벨에 기재되어 있다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      "toxicity_items": [
+        {
+          "event": "상기도 감염",
+          "rate": "19.2퍼센트 (위약 14.8퍼센트, 16주)",
+          "drug": "deucravacitinib",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항 표 1",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "CPK 상승",
+          "rate": "2.7퍼센트 (위약 1.2퍼센트, 16주)",
+          "drug": "deucravacitinib",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항 표 1, 5.5항",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "단순포진",
+          "rate": "2퍼센트 (위약 0.2퍼센트, 16주)",
+          "drug": "deucravacitinib",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항 표 1",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "구내염",
+          "rate": "1.9퍼센트 (위약 0퍼센트, 16주)",
+          "drug": "deucravacitinib",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항 표 1",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "모낭염, 여드름",
+          "rate": "1.7퍼센트와 1.4퍼센트 (위약 0퍼센트와 0.2퍼센트)",
+          "drug": "deucravacitinib",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항 표 1",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        },
+        {
+          "event": "중대 감염",
+          "rate": "1.7/100인년 (위약 0.8/100인년, 52주 풀링)",
+          "drug": "deucravacitinib",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "PSO-1과 PSO-2 풀링 안전성",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        },
+        {
+          "event": "중대 감염",
+          "rate": "10퍼센트 (위약 1퍼센트, 52주)",
+          "drug": "brepocitinib 30 mg",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "VALOR NEJM. TYK2와 JAK1 억제 기여를 분리하지 못함",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "건선, 건선성 관절염, 피부근염, 루푸스 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "유병률 원자료를 확인하지 못함",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "deucravacitinib, zasocitinib (건선)",
+          "criterion": "바이오마커 선택 기준 없음. 임상 진단과 중증도(PSO-1과 PSO-2 등록: BSA 10퍼센트 이상, PASI 12 이상, sPGA 3 이상).",
+          "assay": "해당 없음(임상 평가)",
+          "source_ids": [
+            "S3"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "brepocitinib (피부근염)",
+          "criterion": "임상 진단 기준. 심혈관 위험 인자 또는 죽상경화성 질환 병력 65퍼센트, 간질성 폐질환 20퍼센트가 3상 등록 환자에 있었다.",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "TYK2 억제는 동반진단 없이 임상 진단으로 환자를 고른다. 승인 라벨에 동반진단 요건이 없다. 결핵 평가는 투약 전 의무다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "추정하지 않음. 유병률 출처 미확보",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "TYK2 직접 표적 프로그램만 수록했다(ClinicalTrials.gov 약물명 검색 2026-12-25: deucravacitinib, zasocitinib, brepocitinib, ESK-001, ICP-488, VTX958, LNK01006). 일반 JAK 억제제(JAK1, JAK2 선택성이 주된 것)는 제외했다. 연구자 주도 임상과 기전을 확인하지 못한 프로그램(TQH3906 건선 3상 NCT07724366, TLL-018)은 제외했다. VTX958(Ventyx)는 건선, 건선성 관절염, 크론병 2상이 모두 종료되어 failures에 두었다. ropsacitinib(PF-06826647)은 2상 이후 진행이 확인되지 않았다(미확인). brepocitinib은 표적 선택성이 TYK2 단독이 아니므로 건선 경쟁 집계에서 별도 취급한다.",
+      "programs": [
+        {
+          "drug": "deucravacitinib (SOTYKTU, BMS-986165)",
+          "company": "Bristol-Myers Squibb",
+          "modality": "경구 JH2 알로스테릭 선택적 TYK2 억제제",
+          "highest_phase": "승인",
+          "indication": "판상 건선(승인), 건선성 관절염(승인). 루푸스 3상 2건(1건 충족), 쇼그렌 3상 진행",
+          "status": "FDA 승인 2022-09-09, 건선성 관절염 추가 2026-03-06(Drugs@FDA SUPPL-2), 라벨 개정 2026-06-30",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT03624127",
+            "NCT03611751",
+            "NCT04908202",
+            "NCT04908189",
+            "NCT05617677",
+            "NCT05620407",
+            "NCT05946941"
+          ],
+          "note": "이번에 확인한 승인 지역은 미국뿐이다. EU, 일본, 중국 승인은 조회하지 않았다. 크론병 2상은 효능 부족으로 종료(NCT03599622).",
+          "line": "전신 치료 또는 광선 치료 대상 건선",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "brepocitinib (LISRAYA, PF-06700841)",
+          "company": "Priovant Therapeutics",
+          "modality": "경구 TYK2/JAK1 이중 억제제(라벨은 효소 시험 선택성만 기재)",
+          "highest_phase": "승인",
+          "indication": "성인 피부근염(승인). 비감염성 비전방 포도막염 3상, 편평태선 모발성(2/3상), 피부 사르코이드증(2/3상) 진행",
+          "status": "FDA 승인 2026-08-27(NDA 220106, 우선심사, 희귀의약품), 라벨 개정 2026-12-17",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05437263",
+            "NCT06431373"
+          ],
+          "note": "표적 선택성이 TYK2 단독이 아니다. 라벨은 효소 시험에서 TYK2와 JAK1이 JAK2보다 3.4배 이상, JAK3보다 286배 이상 강하다고 기재한다. 건선 경쟁자가 아니며 TYK2 파일의 안전성 추론에 JAK1 기여를 분리해야 한다.",
+          "line": "성인 피부근염(스테로이드 감량 포함)",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "zasocitinib (TAK-279, NDI-034858)",
+          "company": "Takeda",
+          "modality": "경구 알로스테릭 선택적 TYK2 억제제",
+          "highest_phase": "3상",
+          "indication": "판상 건선(NDA 우선심사 접수, PDUFA 2027년 1분기). 건선성 관절염 3상 2건, 소아 건선 3상, 손발바닥 건선 3상 예정. 궤양성 대장염과 크론병, 화농성 한선염, 백반증 2상",
+          "status": "FDA NDA 우선심사 접수와 EMA 허가신청 접수(Takeda 보도자료 2026-09-14). 승인 전.",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S10",
+            "S51",
+            "S38",
+            "S39",
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06088043",
+            "NCT06108544",
+            "NCT06973291",
+            "NCT06671483",
+            "NCT06671496"
+          ],
+          "note": "head-to-head 3상 Atlas에서 deucravacitinib 대비 PASI 100 우월(회사 발표, 학회 보도 수치). 승인 일정은 Takeda 원문 열람으로 확인했으나 FDA 결정 전이다.",
+          "line": "전신 치료 대상 건선(예정)"
+        },
+        {
+          "drug": "envudeucitinib (ESK-001)",
+          "company": "Alumis",
+          "modality": "경구 선택적 TYK2 억제제(결합 부위는 이번에 확인하지 못함)",
+          "highest_phase": "3상",
+          "indication": "중등증에서 중증 판상 건선(3상 2건 완료)",
+          "status": "ONWARD1과 ONWARD2 3상 완료, Lancet 온라인 게재 인용(2026-11-26). NDA 제출 여부 미확인",
+          "source_ids": [
+            "S14",
+            "S47",
+            "S48"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06586112",
+            "NCT06588738"
+          ],
+          "note": "수치는 2차 자료(Dermatology Times). 하루 2회 투여로 40 mg 용량."
+        },
+        {
+          "drug": "fadeucravacitinib (ICP-488)",
+          "company": "InnoCare",
+          "modality": "경구 TYK2 억제제(결합 부위는 이번에 확인하지 못함)",
+          "highest_phase": "3상",
+          "indication": "중등증에서 중증 판상 건선(중국 3상 1차 평가변수 충족 보도)",
+          "status": "중국 3상 1차 충족 보도(2026-07-27), 규제 제출 전",
+          "source_ids": [
+            "S13",
+            "S49"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06842199"
+          ],
+          "note": "구체 수치 미공개. 2024년 2상 PASI 75는 77.3퍼센트와 78.6퍼센트(위약 11.6퍼센트, 2차 자료)."
+        },
+        {
+          "drug": "LNK01006",
+          "company": "Bleecker Bio(Formation Bio 자회사)와 Lynk Pharmaceuticals",
+          "modality": "경구 중추신경 투과형 고선택적 TYK2 억제제(회사 설명: 알로스테릭)",
+          "highest_phase": "1상",
+          "indication": "적응증 미공개(자가면역 및 염증, 중추 또는 구획화된 면역 경로 질환 가능성으로만 서술)",
+          "status": "FDA IND 승인, 미국 1상은 2026년 상반기 개시 계획(2025-12-10 발표). 등록된 임상은 이번에 확인하지 못함",
+          "source_ids": [
+            "S12"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "CNS 투과, 선택성, 효능은 모두 회사 설계 주장이며 임상 자료 없음. 계약상 권리는 중화권 제외 전 세계."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "deucravacitinib 6 mg 1일 1회 (POETYK PSO-1, 건선)",
+        "trial_id": "NCT03624127",
+        "metrics": [
+          {
+            "name": "sPGA 0/1 반응률(16주, 공동 1차)",
+            "value": "54",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "deucravacitinib (178/330)",
+            "population": "중등증에서 중증 판상 건선 성인(위약 7퍼센트 12/166, apremilast 32퍼센트 54/168)",
+            "trial_id": "NCT03624127",
+            "source_ids": [
+              "S3",
+              "S22",
+              "S29"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "PASI 75 반응률(16주, 공동 1차)",
+            "value": "58",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "deucravacitinib (193/330)",
+            "population": "중등증에서 중증 판상 건선 성인(위약 13퍼센트, apremilast 35퍼센트)",
+            "trial_id": "NCT03624127",
+            "source_ids": [
+              "S3",
+              "S29"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "16주 위약대조 풀링(PSO-1과 PSO-2)에서 이상반응으로 인한 중단 2.4퍼센트(위약 3.8퍼센트). 가장 흔한 이상반응은 상기도 감염, CPK 상승, 단순포진, 구내염, 모낭염, 여드름.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "deucravacitinib 6 mg 1일 1회 (POETYK PSO-2, 건선)",
+        "trial_id": "NCT03611751",
+        "metrics": [
+          {
+            "name": "sPGA 0/1 반응률(16주, 공동 1차)",
+            "value": "50",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "deucravacitinib (253/511)",
+            "population": "중등증에서 중증 판상 건선 성인(위약 9퍼센트 22/255, apremilast 34퍼센트)",
+            "trial_id": "NCT03611751",
+            "source_ids": [
+              "S3",
+              "S30"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "PASI 75 반응률(16주, 공동 1차)",
+            "value": "53",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "deucravacitinib (271/511)",
+            "population": "중등증에서 중증 판상 건선 성인(위약 9퍼센트, apremilast 40퍼센트)",
+            "trial_id": "NCT03611751",
+            "source_ids": [
+              "S3",
+              "S30"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "PSO-1과 같은 안전성 풀링에 포함(위 항목).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "deucravacitinib 6 mg 1일 1회 (POETYK PsA-1, 건선성 관절염)",
+        "trial_id": "NCT04908202",
+        "metrics": [
+          {
+            "name": "ACR20 반응률(16주, 1차)",
+            "value": "54",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "deucravacitinib (N=336)",
+            "population": "활동성 건선성 관절염 성인(위약 34퍼센트 N=334, 차이 20퍼센트포인트 95퍼센트 신뢰구간 13에서 27)",
+            "trial_id": "NCT04908202",
+            "source_ids": [
+              "S3",
+              "S31"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안전성 양상이 건선과 일관적이라고 라벨에 기재(PsA-2 NCT04908189 포함 두 시험 기준).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S32"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "zasocitinib 30 mg 1일 1회 (LATITUDE Atlas, 건선, 회사 발표 학회 보도)",
+        "trial_id": "NCT06973291",
+        "metrics": [
+          {
+            "name": "PASI 100 반응률(16주, 1차)",
+            "value": "36.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "zasocitinib 30 mg (n=301)",
+            "population": "중등증에서 중증 판상 건선 성인(deucravacitinib 6 mg 13.9퍼센트 n=303, P<0.001)",
+            "trial_id": "NCT06973291",
+            "source_ids": [
+              "S10",
+              "S9",
+              "S40"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "수치는 2차 자료(HCPLive, EADV 2026). Takeda 탑라인은 수치 없이 우월성만 발표."
+          },
+          {
+            "name": "PASI 90 반응률(16주, 주요 2차)",
+            "value": "62.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "zasocitinib 30 mg",
+            "population": "같은 시험(deucravacitinib 34.0퍼센트)",
+            "trial_id": "NCT06973291",
+            "source_ids": [
+              "S10",
+              "S40"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "sPGA 0 반응률(16주, 주요 2차)",
+            "value": "43.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "zasocitinib 30 mg",
+            "population": "같은 시험(deucravacitinib 18.5퍼센트)",
+            "trial_id": "NCT06973291",
+            "source_ids": [
+              "S10",
+              "S40"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "Takeda는 안전성 새 신호가 없다고 발표했다. 3상 3001과 3002에서 가장 흔한 이상반응(5퍼센트 이상)은 상기도 감염 10.1퍼센트, 여드름 6.5퍼센트, 비인두염 6.2퍼센트.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "zasocitinib 30 mg 1일 1회 (LATITUDE PsO 3001, 건선, 회사 발표)",
+        "trial_id": "NCT06088043",
+        "metrics": [
+          {
+            "name": "PASI 75 반응률(16주)",
+            "value": "76",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "zasocitinib",
+            "population": "중등증에서 중증 판상 건선 성인(위약 12퍼센트, apremilast 37퍼센트)",
+            "trial_id": "NCT06088043",
+            "source_ids": [
+              "S8",
+              "S38"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "Takeda 보도자료 수치. 동료심사 전."
+          },
+          {
+            "name": "sPGA 0/1 반응률(16주)",
+            "value": "71",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "zasocitinib",
+            "population": "같은 시험(위약 11퍼센트, apremilast 32퍼센트)",
+            "trial_id": "NCT06088043",
+            "source_ids": [
+              "S8",
+              "S38"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "Atlas 항목 참조.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "brepocitinib 30 mg 1일 1회 (VALOR, 피부근염, TYK2/JAK1 이중 억제)",
+        "trial_id": "NCT05437263",
+        "metrics": [
+          {
+            "name": "Total Improvement Score 평균(52주, 1차, 논문)",
+            "value": "46.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "점",
+            "arm": "brepocitinib 30 mg (n=81)",
+            "population": "성인 피부근염(위약 31.2점 n=79, 차이 15.3점 95퍼센트 신뢰구간 6.7에서 24.0, P<0.001)",
+            "trial_id": "NCT05437263",
+            "source_ids": [
+              "S25",
+              "S45"
+            ],
+            "effect_measure": "other",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "FDA 라벨은 최소제곱 평균 47.5점 대 33.3점, 차이 14.2점(5.5에서 22.9)로 달리 기재. 분석 방법 차이."
+          },
+          {
+            "name": "TIS 60 이상 주요 개선(52주)",
+            "value": "48",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "brepocitinib 30 mg (n=81)",
+            "population": "성인 피부근염(위약 26퍼센트, 차이 22퍼센트포인트, 라벨)",
+            "trial_id": "NCT05437263",
+            "source_ids": [
+              "S5",
+              "S45"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 감염 10퍼센트 대 위약 1퍼센트(논문). 이상반응 중단 6퍼센트(30 mg) 대 11퍼센트(위약, FDA 보도자료). boxed warning 있음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S7",
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "envudeucitinib 40 mg 1일 2회 (ONWARD1, 건선, 2차 자료)",
+        "trial_id": "NCT06586112",
+        "metrics": [
+          {
+            "name": "PASI 75 반응률(16주)",
+            "value": "76.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "envudeucitinib (351/459)",
+            "population": "중등증에서 중증 판상 건선 성인(위약 18.7퍼센트 43/230, P<0.0001)",
+            "trial_id": "NCT06586112",
+            "source_ids": [
+              "S14",
+              "S47"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "2차 자료. 온워드2는 70.4퍼센트 대 13.7퍼센트(NCT06588738)이며 시험이 달라 이 항목과 직접 비교할 수 없다."
+          },
+          {
+            "name": "sPGA 0/1 반응률(16주)",
+            "value": "61.0",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "퍼센트",
+            "arm": "envudeucitinib (280/459)",
+            "population": "같은 시험(위약 10.0퍼센트 23/230)",
+            "trial_id": "NCT06586112",
+            "source_ids": [
+              "S14",
+              "S47"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "16주 이상반응 59.0퍼센트(위약 37.6퍼센트, apremilast 51.1퍼센트), 중대 이상반응 2.1퍼센트(위약 1.1퍼센트). 두통 10.9퍼센트, 비인두염 10.4퍼센트, 여드름 6.7퍼센트(2차 자료).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "note": "독립 검증 전 회사 발표를 매체가 전한 수치."
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "건선 표준 치료는 생물학제제(IL-17, IL-23, TNF 차단), 경구 apremilast, deucravacitinib이다. 직접 비교 수치는 시험이 달라 옮기지 않았고 각 lead_assets를 참조한다.",
+        "metrics": [
+          {
+            "name": "해당 없음",
+            "value": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "note": "IL23A, IL23R 파일과 각 3상 결과를 참조. 이 파일에서는 apremilast 대조군 수치만 lead_assets에 병기.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "deucravacitinib 크론병 2상(NCT03599622)",
+        "stage_stopped": "2상, 효능 부족으로 종료",
+        "reason": {
+          "text": "등록 종료 사유는 단기 급성기에서 효능 부족이다. 같은 시기 궤양성 대장염 2상(NCT03934216)은 완료되었으나 결과를 열람하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S37"
+          ]
+        },
+        "source_ids": [
+          "S36",
+          "S37"
+        ]
+      },
+      {
+        "program": "deucravacitinib 루푸스 3상 SLE-2(NCT05620407)",
+        "stage_stopped": "3상 1차 평가변수 미충족(회사 탑라인)",
+        "reason": {
+          "text": "SLE-2가 52주 SRI-4 1차 평가변수를 충족하지 못했고 SLE-1은 충족했다. 수치 미열람.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        },
+        "source_ids": [
+          "S11",
+          "S34"
+        ]
+      },
+      {
+        "program": "VTX958(Ventyx) 건선 2상(NCT05655299), 건선성 관절염 2상(NCT05715125)과 크론병 2상",
+        "stage_stopped": "2상 종료(등록 사유: Business Decision 또는 sponsor decision)",
+        "reason": {
+          "text": "등록 종료 사유가 사업적 결정이다. 효능과 안전성 결과는 이번에 열람하지 못해 종료 원인을 단정하지 않는다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S50"
+          ],
+          "note": "확인 필요."
+        },
+        "source_ids": [
+          "S50"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "건선과 건선성 관절염은 승인 약물과 zasocitinib(우선심사), envudeucitinib, fadeucravacitinib이 있어 후발 여지가 좁다. 후발은 효능(PASI 100), 장질환, 루푸스, 쇼그렌 같은 확장 적응증, 또는 CNS 같은 새 구획에서 차별화해야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8",
+          "S10",
+          "S14"
+        ]
+      },
+      {
+        "text": "TYK2 이중 억제(brepocitinib)는 희귀 자가면역(피부근염)과 포도막염에서 진행 중이며 선택적 TYK2 억제제와 적응증이 겹치지 않는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S46"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "zasocitinib 판상 건선 FDA 결정(PDUFA 2027년 1분기)",
+        "why_it_matters": "head-to-head 우월성을 갖춘 두 번째 TYK2 선택적 억제제의 승인은 건선 경쟁 구도와 deucravacitinib의 위치를 바꾼다.",
+        "expected_date": "2027년 1분기(Takeda 발표)",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "event": "deucravacitinib 루푸스 규제 논의와 쇼그렌 3상 결과",
+        "why_it_matters": "비건선 적응증에서 TYK2 억제의 효능이 확인되면 TYK2 가치가 건선 밖으로 확장된다. 실패하면 건선과 건선성 관절염 중심 가설로 고정된다.",
+        "expected_date": "BMS는 쇼그렌 후기 임상 결과를 2027년으로 예고(Fierce 보도)",
+        "source_ids": [
+          "S11",
+          "S35"
+        ]
+      },
+      {
+        "event": "zasocitinib 건선성 관절염 3상(NCT06671483, NCT06671496)과 장질환 2상",
+        "why_it_matters": "건선성 관절염 승인 경쟁과 장질환에서 2상 효능 확인 여부가 확장 가치를 정한다.",
+        "expected_date": "건선성 관절염 3상 1차 평가 완료 2027-05-18(등록 예정)",
+        "source_ids": [
+          "S42",
+          "S43",
+          "S51"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Lynk Pharmaceuticals(LNK01006 라이선스 제공자)",
+        "country": "미확인(계약상 권리는 중화권 제외 전 세계)",
+        "stage": "LNK01006 1상 준비. FDA IND 승인.",
+        "funding": {
+          "text": "Lynk는 Bleecker Bio의 소수 지분, 선급금, 개발과 규제, 상업 마일스톤(합계 최대 6.05억 달러로 서술), 판매 로열티를 받는다. 선급금 규모는 공개되지 않았다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        "source_ids": [
+          "S12"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Formation Bio(Bleecker Bio 모회사)",
+        "country": "미확인",
+        "stage": "LNK01006 1상 준비. 미국 1상 2026년 상반기 개시 계획.",
+        "funding": {
+          "text": "Bleecker Bio에 Pacific Bridge NY가 소수 공동 투자자로 참여한다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        "source_ids": [
+          "S12"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-12-10",
+        "licensor": "Lynk Pharmaceuticals",
+        "licensee": "Formation Bio(자회사 Bleecker Bio)",
+        "asset": "LNK01006, 중추신경 투과형 고선택적 TYK2 억제제. 중화권 제외 전 세계 권리",
+        "upfront": "공개 안 됨",
+        "milestones": "개발, 규제, 상업 마일스톤 합계 최대 6.05억 달러(보도자료 서술), 판매 단계별 로열티",
+        "terms_disclosed": false,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12"
+        ],
+        "deal_type": "license",
+        "value_total": "마일스톤 최대 6.05억 달러, 선급금 비공개",
+        "date_precision": "day",
+        "note": "Formation Bio 보도자료 본문을 열람해 확인. 후보 보고서의 총 6.05억 달러는 마일스톤 상한이며 선급금이 별도다. 단일 자산 거래이므로 패키지 거래 주의는 해당 없음. 딜북이 TYK2 거래를 2025년 2건으로 집계했으나 다른 1건은 이번에 확인하지 못했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass 한도 소진과 Orange Book 접근 제한(accessdata 과다 요청 차단, fda.gov 프록시 403)으로 특허를 조회하지 못했다. 후속 조회가 필요하다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "zasocitinib이 FDA 결정에서 지연되거나 거절되면 두 번째 선택적 TYK2 억제제 가설과 head-to-head 우월성 서사가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "text": "비건선 적응증(루푸스, 쇼그렌, 장질환)에서 선택적 TYK2 억제가 계속 실패하면 TYK2 시장은 건선과 건선성 관절염에 한정되고 경쟁 포화로 후발 가치가 낮다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S11"
+        ]
+      },
+      {
+        "text": "TYK2 억제에서 JAK 계열 중대 안전성 신호(악성종양, 혈전, 감염)가 장기 자료에서 나타나면 선택성 서사가 훼손된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S23"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "zasocitinib 판상 건선 FDA 결정",
+        "expected_date": "2027년 1분기(PDUFA 목표, Takeda 발표)",
+        "source_ids": [
+          "S8"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "deucravacitinib 루푸스 상세 결과 학회 발표와 규제 논의",
+        "expected_date": "미정(BMS 예고)",
+        "source_ids": [
+          "S11"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "LNK01006 미국 1상 개시",
+        "expected_date": "2026년 상반기 계획(2025-12 발표, 개시 여부 미확인)",
+        "source_ids": [
+          "S12"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "zasocitinib의 head-to-head 3상(Atlas) 전체 결과(안전성, 중단율, 감염 비율)와 동료심사 논문은 언제 나오는가. 현재 수치는 학회 보도 수준이다.",
+      "deucravacitinib 루푸스 SLE-1과 SLE-2의 SRI-4 반응률 수치와 용량 차이는 무엇이며 규제기관은 1건 충족으로 신청을 받아줄 것인가.",
+      "TYK2 선택적 억제의 장질환 효능 부족은 용량, 노출, 질환 생물학 중 무엇의 문제인가. zasocitinib 2상으로 구분되는가.",
+      "brepocitinib의 JAK1 억제 기여를 제외한 TYK2 단독 안전성 위험은 무엇인가. 두 약물의 boxed warning 차이는 어디서 오는가.",
+      "LNK01006의 CNS 노출, 선택성, 적응증과 1상 개시 여부, 선급금 규모는 무엇인가.",
+      "P1104A 보유자의 건선과 건선성 관절염 보호 효과 크기는 무엇이며 TYK2 억제 용량 선택에 쓸 수 있는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "TYK2는 JAK 억제제와 무엇이 다른가.",
+        "answer_logic": {
+          "text": "알로스테릭 JH2 결합은 JAK1, JAK2, JAK3 선택성이 높아 JAK 계열 boxed warning이 라벨에 없다. 그러나 라벨은 TYK2 억제가 JAK 위험을 공유하는지 모른다고 쓰며, TYK2/JAK1 이중 억제제 brepocitinib은 boxed warning이 있다. 선택성은 안전성 가설이지 입증이 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S5"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "question": "zasocitinib이 deucravacitinib보다 우월하다는 근거는 확정적인가.",
+        "answer_logic": {
+          "text": "head-to-head 3상(NCT06973291)에서 16주 PASI 100 36.5퍼센트 대 13.9퍼센트 등 우월성이 회사 발표와 학회 보도로 나왔다. 같은 시험 내 비교이므로 직접 비교가 맞으나 동료심사 전이며 장기 안전성은 별개다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9",
+            "S10"
+          ]
+        },
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "question": "TYK2 인간 유전학은 얼마나 강한가.",
+        "answer_logic": {
+          "text": "P1104A와 두 변이가 류마티스 관절염과 루푸스에서 독립적으로 보호하고 기능 연구가 방향을 뒷받침한다. 반면 동형접합은 결핵 감수성이 늘어 억제의 최적점이 있다는 가설이 제시되었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S16",
+            "S20"
+          ]
+        },
+        "source_ids": [
+          "S15",
+          "S16",
+          "S20"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform TYK2 레코드",
+        "type": "타깃-질환 연관 데이터베이스",
+        "vendor_or_source": "Open Targets 26.12",
+        "note": "연관 질환 530건, 임상 후보 19건(JAK 억제제 다수 포함). 마우스 표현형과 발현 조회는 실패.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome Interleukin-23 signaling",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "UniProt P29597 매핑 경로 20건 이상. TYK2 이벤트 R-HSA-8950591, R-HSA-8950269.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Drugs@FDA와 openFDA 라벨",
+        "type": "규제 문서",
+        "vendor_or_source": "FDA",
+        "note": "SOTYKTU, LISRAYA 라벨과 승인 이력 확인. zasocitinib은 미승인이라 등재 없음.",
+        "source_ids": [
+          "S4",
+          "S6"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "25849893",
+        "title": "TYK2 protein-coding variants protect against rheumatoid arthritis and autoimmunity, with no evidence of major pleiotropic effects on non-autoimmune complex traits",
+        "why": "P1104A, A928V, I684S가 류마티스 관절염과 루푸스를 막는다는 인간 유전학 근거.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "27807284",
+        "title": "Resolving TYK2 locus genotype-to-phenotype differences in autoimmunity",
+        "why": "동형접합 보호 효과와 면역결핍 사이의 신호 최적점 개념을 제안한 논문.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "26304966",
+        "title": "Human TYK2 deficiency: Mycobacterial and viral infections without hyper-IgE syndrome",
+        "why": "TYK2 null 환자의 핵심 표현형. 과차단 안전성 상한 근거.",
+        "source_ids": [
+          "S17"
+        ]
+      },
+      {
+        "pmid": "36094518",
+        "title": "Impaired IL-23-dependent induction of IFN-gamma underlies mycobacterial disease in patients with inherited TYK2 deficiency",
+        "why": "P1104A와 부분 결핍에서 IL-23 선택적 장애 기전.",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "31341059",
+        "title": "Autoimmune pathways in mice and humans are blocked by pharmacological stabilization of the TYK2 pseudokinase domain",
+        "why": "JH2 알로스테릭 억제의 전임상과 1상 근거.",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "pmid": "35820547",
+        "title": "Deucravacitinib versus placebo and apremilast in moderate to severe plaque psoriasis: POETYK PSO-1",
+        "why": "건선 3상의 대표 효능 결과.",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "pmid": "38451052",
+        "title": "Deucravacitinib in moderate-to-severe plaque psoriasis: Pooled safety and tolerability over 52 weeks",
+        "why": "52주 풀링 안전성(노출 보정 발생률).",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "41910335",
+        "title": "A Phase 3 Trial of Brepocitinib in Dermatomyositis",
+        "why": "TYK2/JAK1 이중 억제제의 첫 승인 근거 3상.",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "pmid": "39167366",
+        "title": "Tyrosine Kinase 2 Inhibition With Zasocitinib (TAK-279) in Psoriasis: A Randomized Clinical Trial",
+        "why": "zasocitinib 건선 2b상 용량 반응.",
+        "source_ids": [
+          "S27"
+        ]
+      },
+      {
+        "pmid": "40615297",
+        "title": "Highly selective tyrosine kinase 2 inhibition with zasocitinib (TAK-279) improves outcomes in patients with active psoriatic arthritis: a randomised phase 2b study",
+        "why": "zasocitinib 건선성 관절염 2b상. ACR20 54.2퍼센트 대 위약 29.2퍼센트(30 mg).",
+        "source_ids": [
+          "S28"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000105397",
+      "title": "Open Targets Platform TYK2 타깃 레코드. 데이터 릴리스 26.12. 연관 질환 530건, 임상 후보 19건. 질환별 유전 연관 점수(건선 0.93, 류마티스 관절염 0.91, 루푸스 0.86, 크론병 0.79, 건선성 관절염 0.53, 궤양성 대장염 0.05)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-9020933",
+      "title": "Reactome Interleukin-23 signaling 이벤트 12건과 UniProt P29597 매핑 경로(IL-12, IL-23, IL-27, IL-6, IL-10, 인터페론 알파와 베타 신호 등)",
+      "accessed": "2026-12-25",
+      "url": "https://reactome.org/content/detail/R-HSA-9020933"
+    },
+    {
+      "id": "S3",
+      "type": "fda_label",
+      "value": "NDA214958",
+      "title": "SOTYKTU(deucravacitinib) FDA 라벨. openFDA 개정 20260630. 판상 건선과 건선성 관절염 적응, boxed warning 없음",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "fda_approval",
+      "value": "NDA214958",
+      "title": "Drugs@FDA NDA214958 SOTYKTU(Bristol-Myers Squibb). ORIG-1 승인 2022-09-09, SUPPL-2(효능) 승인 2026-03-06, 라벨 개정 2026-06-30과 2026-12-18",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA214958"
+    },
+    {
+      "id": "S5",
+      "type": "fda_label",
+      "value": "5023a17b-e96a-67d4-e063-6394a90a14a7",
+      "title": "LISRAYA(brepocitinib) FDA 라벨. openFDA 개정 20261105. 성인 피부근염, boxed warning(감염, 사망, 악성종양, MACE, 혈전)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "fda_approval",
+      "value": "NDA220106",
+      "title": "Drugs@FDA NDA220106 LISRAYA(Priovant Therapeutics). ORIG-1 승인 2026-08-27(우선 심사, 희귀의약품), SUPPL-1(라벨) 승인 2026-12-17",
+      "accessed": "2026-12-25",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA220106"
+    },
+    {
+      "id": "S7",
+      "type": "regulatory",
+      "value": "fda-lisraya-2026-08-27",
+      "title": "FDA 보도자료. FDA approves first oral drug indicated to treat dermatomyositis in adults(2026-08-27). 성인 52주 3상 241명, 30 mg 1일 1회",
+      "accessed": "2026-12-25",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults"
+    },
+    {
+      "id": "S8",
+      "type": "company_release",
+      "value": "takeda-zasocitinib-priority-2026-09-14",
+      "title": "Takeda 보도자료(2026-09-14). FDA의 zasocitinib 판상 건선 NDA 우선심사 접수, EMA 허가신청 접수, PDUFA 목표일 2027년 1분기, LATITUDE PsO 3001과 3002 16주 결과",
+      "accessed": "2026-12-25",
+      "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+    },
+    {
+      "id": "S9",
+      "type": "company_release",
+      "value": "takeda-zasocitinib-atlas-2026-06-11",
+      "title": "Takeda 보도자료(2026-06-11). LATITUDE Atlas(TAK-279-PsO-3004) zasocitinib 대 deucravacitinib 16주 PASI 100 우월(탑라인, 수치는 학회 발표 참조)",
+      "accessed": "2026-12-25",
+      "url": "https://takeda.com/newsroom/newsreleases/2026/zasocitinib-outperforms-deucravacitinib-study/"
+    },
+    {
+      "id": "S10",
+      "type": "press",
+      "value": "hcplive-eadv-2026-atlas",
+      "title": "HCPLive(2026-09-30). EADV 2026 zasocitinib tops deucravacitinib for PASI 100(2차 자료). 36.5퍼센트 대 13.9퍼센트, PASI 90 62.5퍼센트 대 34.0퍼센트, sPGA 0 43.2퍼센트 대 18.5퍼센트",
+      "accessed": "2026-12-25",
+      "url": "https://www.hcplive.com/view/eadv-2026-zasocitinib-tops-deucravacitinib-for-pasi-100-in-plaque-psoriasis"
+    },
+    {
+      "id": "S11",
+      "type": "press",
+      "value": "fiercepharma-sotyktu-sle-2026-11-25",
+      "title": "Fierce Pharma(2026-11-25). Bristol Myers Sotyktu posts a hit and a miss in pair of Ph 3 lupus trials(2차 자료, 수치 없음)",
+      "accessed": "2026-12-25",
+      "url": "https://www.fiercepharma.com/pharma/bristol-myers-sotyktu-posts-hit-and-miss-pair-ph-3-lupus-trials"
+    },
+    {
+      "id": "S12",
+      "type": "company_release",
+      "value": "formation-bio-lnk01006-2025-12-10",
+      "title": "Formation Bio 보도자료(2025-12-10). Formation Bio Licenses Phase 1-Ready CNS Penetrant TYK2 Inhibitor from Lynk Pharmaceuticals. WebFetch로 본문 열람",
+      "accessed": "2026-12-25",
+      "url": "https://www.formation.bio/blog/formation-bio-licenses-phase-1-ready-cns-penetrant-tyk2-inhibitor-from-lynk-pharmaceuticals"
+    },
+    {
+      "id": "S13",
+      "type": "press",
+      "value": "fiercebiotech-innocare-icp488-2026-07-27",
+      "title": "Fierce Biotech(2026-07-27). InnoCare의 fadeucravacitinib(ICP-488) 중국 3상 1차 평가변수 충족 보도(2차 자료, 수치 없음)",
+      "accessed": "2026-12-25",
+      "url": "https://www.fiercebiotech.com/biotech/innocares-oral-tyk2-inhibitor-races-psoriasis-treatment-finish-line"
+    },
+    {
+      "id": "S14",
+      "type": "press",
+      "value": "dermatologytimes-onward-2026-12-12",
+      "title": "Dermatology Times(2026-12-12). Envudeucitinib ONWARD1과 ONWARD2 16주 결과(2차 자료, Lancet 온라인 2026-11-26 인용)",
+      "accessed": "2026-12-25",
+      "url": "https://www.dermatologytimes.com/view/envudeucitinib-psoriasis-what-onward1-onward2-showed"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "25849893",
+      "title": "TYK2 protein-coding variants protect against rheumatoid arthritis and autoimmunity, with no evidence of major pleiotropic effects on non-autoimmune complex traits (Diogo, PLoS One 2015)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "27807284",
+      "title": "Resolving TYK2 locus genotype-to-phenotype differences in autoimmunity (Dendrou, Sci Transl Med 2016)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "26304966",
+      "title": "Human TYK2 deficiency: Mycobacterial and viral infections without hyper-IgE syndrome (Kreins, J Exp Med 2015)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "17088085",
+      "title": "Human tyrosine kinase 2 deficiency reveals its requisite roles in multiple cytokine signals involved in innate and acquired immunity (Minegishi, Immunity 2006)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "36094518",
+      "title": "Impaired IL-23-dependent induction of IFN-gamma underlies mycobacterial disease in patients with inherited TYK2 deficiency (Ogishi, J Exp Med 2022)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "32055999",
+      "title": "The monogenic basis of human tuberculosis (Boisson-Dupuis, Hum Genet 2020)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "31341059",
+      "title": "Autoimmune pathways in mice and humans are blocked by pharmacological stabilization of the TYK2 pseudokinase domain (Burke, Sci Transl Med 2019)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "35820547",
+      "title": "Deucravacitinib versus placebo and apremilast in moderate to severe plaque psoriasis: POETYK PSO-1 52-week results (Armstrong, J Am Acad Dermatol 2023)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "38451052",
+      "title": "Deucravacitinib in moderate-to-severe plaque psoriasis: Pooled safety and tolerability over 52 weeks from POETYK PSO-1 and PSO-2 (Strober, J Eur Acad Dermatol Venereol 2024)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "30205746",
+      "title": "Phase 2 Trial of Selective Tyrosine Kinase 2 Inhibition in Psoriasis (Papp, N Engl J Med 2018)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "41910335",
+      "title": "A Phase 3 Trial of Brepocitinib in Dermatomyositis (Vleugels, N Engl J Med 2026). VALOR",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "39008325",
+      "title": "Brepocitinib, a potent and selective TYK2/JAK1 inhibitor: scientific and clinical rationale for dermatomyositis (Paik, Clin Exp Rheumatol 2025). 초록 미열람",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "39167366",
+      "title": "Tyrosine Kinase 2 Inhibition With Zasocitinib (TAK-279) in Psoriasis: A Randomized Clinical Trial (Armstrong, JAMA Dermatol 2024). 2b상",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "40615297",
+      "title": "Highly selective tyrosine kinase 2 inhibition with zasocitinib (TAK-279) improves outcomes in patients with active psoriatic arthritis: a randomised phase 2b study (Kivitz, Ann Rheum Dis 2025)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT03624127",
+      "title": "POETYK PSO-1 deucravacitinib 건선 3상(라벨 Trial PSO-1). COMPLETED, 666명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT03611751",
+      "title": "POETYK PSO-2 deucravacitinib 건선 3상(라벨 Trial PSO-2). COMPLETED, 1020명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT04908202",
+      "title": "POETYK PsA-1 deucravacitinib 건선성 관절염 3상. ACTIVE_NOT_RECRUITING, 670명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT04908189",
+      "title": "POETYK PsA-2 deucravacitinib 건선성 관절염 3상(apremilast 안전성 대조군 포함). ACTIVE_NOT_RECRUITING, 729명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT05617677",
+      "title": "POETYK SLE-1 deucravacitinib 전신 홍반 루푸스 3상. ACTIVE_NOT_RECRUITING, 516명, 1차 평가 SRI-4",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT05620407",
+      "title": "POETYK SLE-2 deucravacitinib 전신 홍반 루푸스 3상. ACTIVE_NOT_RECRUITING, 513명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT05946941",
+      "title": "deucravacitinib 쇼그렌 증후군 3상. ACTIVE_NOT_RECRUITING, 774명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT03599622",
+      "title": "BMS-986165 크론병 2상. TERMINATED(등록 사유: 단기 급성기 효능 부족)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT03934216",
+      "title": "BMS-986165 궤양성 대장염 2상. COMPLETED, 131명, 결과 등록됨(이번에 미열람)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT06088043",
+      "title": "LATITUDE PsO 3001 zasocitinib 건선 3상(52주). COMPLETED, 693명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT06108544",
+      "title": "LATITUDE PsO 3002 zasocitinib 건선 3상(60주, 중단과 재투여 포함). COMPLETED, 1108명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT06973291",
+      "title": "LATITUDE Atlas zasocitinib 대 deucravacitinib 건선 3상. COMPLETED, 606명, 1차 평가 PASI 100",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT06550076",
+      "title": "LATITUDE PsO 3003 zasocitinib 건선 장기 안전성 공개 3상. ACTIVE_NOT_RECRUITING, 2099명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT06671483",
+      "title": "zasocitinib 건선성 관절염 3상(생물학제제 미경험). ACTIVE_NOT_RECRUITING, 1583명, 1차 평가 완료 예정 2027-05-18",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06671496",
+      "title": "zasocitinib 건선성 관절염 3상(생물학제제 경험 포함). ACTIVE_NOT_RECRUITING, 601명, 1차 평가 완료 예정 2027-05-18",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT04999839",
+      "title": "NDI-034858(zasocitinib) 건선 2b상. COMPLETED, 259명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT05437263",
+      "title": "VALOR brepocitinib 피부근염 3상. COMPLETED, 241명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT06431373",
+      "title": "brepocitinib 비감염성 비전방 포도막염 3상. ACTIVE_NOT_RECRUITING, 371명, 1차 평가 완료 2026-09-11(등록 기재)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT06586112",
+      "title": "ONWARD1 ESK-001(envudeucitinib) 건선 3상. COMPLETED, 912명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT06588738",
+      "title": "ONWARD2 ESK-001(envudeucitinib) 건선 3상. COMPLETED, 862명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT06842199",
+      "title": "ICP-488(fadeucravacitinib) 중등증에서 중증 판상 건선 3상(중국). RECRUITING, 383명",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT05655299",
+      "title": "VTX958 건선 2상. TERMINATED(등록 사유: Business Decision), 결과 등록됨(이번에 미열람)",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S51",
+      "type": "other",
+      "value": "ClinicalTrials.gov API v2 검색 2026-12-25",
+      "title": "ClinicalTrials.gov API v2 약물명 검색(zasocitinib OR TAK-279, deucravacitinib OR BMS-986165, brepocitinib OR PF-06700841, ESK-001, ICP-488, VTX958, LNK01006). 단계, 상태, 등록 정보 확인",
+      "accessed": "2026-12-25",
+      "url": "https://clinicaltrials.gov/api/v2/studies"
+    }
+  ]
+}

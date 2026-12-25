@@ -1,0 +1,2927 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "ANGPT2",
+    "hgnc_id": "HGNC:485",
+    "approved_name": "angiopoietin 2",
+    "aliases": [
+      "Ang2",
+      "ANG-2",
+      "ANG2",
+      "AGPT2",
+      "LMPHM10",
+      "Tie2-ligand",
+      "수용체 Tie2(HGNC 기호 TEK, 별칭 TIE2)를 같은 파일에서 다룸"
+    ],
+    "isoform_focus": "해당 없음. 정식 이소형(496개 아미노산, UniProt O15123-1) 기준이다. 약물은 모두 성숙 분비 단백질 Ang2를 중화하며 이소형을 구분하지 않는다.",
+    "isoforms": [
+      {
+        "name": "ANGPT2 이소형 1(O15123-1, 496개 아미노산)",
+        "transcript": "ENST00000325203.9",
+        "expression": "분비 단백질(UniProt 기재). 조직별 발현 분포는 이번에 조회하지 않았다.",
+        "basis": {
+          "text": "UniProt O15123은 이소형 3개(O15123-1, O15123-2, O15123-3)를 기재하고 세포 내 위치를 분비로 적는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000091879",
+    "uniprot": [
+      "O15123",
+      "Q02763"
+    ],
+    "locus": "8번 염색체 6,499,632-6,563,436 (Open Targets 좌표, 음성 가닥). 수용체 TEK는 9번 염색체 27,109,030-27,232,092(UniProt Q02763)",
+    "protein_family": "angiopoietin 계열의 분비 리간드이며 수용체 Tie2(TEK)의 길항 또는 부분 작용 리간드다. 같은 계열의 ANGPT1이 주 작용 리간드다(UniProt)."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 리간드 Ang2와 수용체 Tie2(TEK)를 한 파일에 담고 약물마다 작용 지점(V1 Ang2 중화, V2 VEGF와 Ang2 이중, V3 Tie2 작용)을 구분했다. TEK 파일은 만들지 않았다. faricimab은 VEGFA 파일에도 수록되어 있어 이중 수록이다. 이 파일을 Ang2 쪽 주 항목으로 본다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "VABYSMO": "2026-11-13"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, UniProt O15123 매핑 사람 경로 1건(Tie2 Signaling), 조회일 2026-12-25",
+      "signor": "getData(O15123) 관계 5건, getData(Q02763) 관계 다수, 조회일 2026-12-25",
+      "wikipathways": "미조회. 이번 작업에서 접속을 시도하지 않았다"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "other",
+      "value": "O15123",
+      "title": "UniProtKB O15123 (ANGP2_HUMAN) 레코드. 기능, 이소형, 질환(LMPHM10), 분비 단백질 기재",
+      "url": "https://rest.uniprot.org/uniprotkb/O15123.json",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "other",
+      "value": "Q02763",
+      "title": "UniProtKB Q02763 (TIE2_HUMAN) 레코드. 기능, 조직 특이성, 질환(VMCM, GLC3E) 기재",
+      "url": "https://rest.uniprot.org/uniprotkb/Q02763.json",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "open_targets",
+      "value": "ENSG00000091879",
+      "title": "Open Targets Platform 26.12 ANGPT2 타깃 레코드(연관 질환 736건, 마우스 표현형 16건, 증거)",
+      "url": "https://platform.opentargets.org/target/ENSG00000091879",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "open_targets",
+      "value": "ENSG00000120156",
+      "title": "Open Targets Platform 26.12 TEK 타깃 레코드(연관 질환 698건, 마우스 표현형 20건)",
+      "url": "https://platform.opentargets.org/target/ENSG00000120156",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "reactome",
+      "value": "R-HSA-210993",
+      "title": "Reactome 경로 Tie2 Signaling. UniProt O15123에 매핑된 사람 경로 1건(ContentService 데이터베이스 버전 99)",
+      "url": "https://reactome.org/content/detail/R-HSA-210993",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "signor",
+      "value": "O15123, Q02763",
+      "title": "SIGNOR getData 조회. ANGPT2 관련 5건, TEK 관련 다수(ANGPT2와 TEK 결합 점수 0.928, PTPRB 탈인산화 0.542)",
+      "url": "https://signor.uniroma2.it/getData.php?id=O15123",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "9204896",
+      "title": "Angiopoietin-2, a natural antagonist for Tie2 that disrupts in vivo angiogenesis. Science 1997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9204896/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "12361603",
+      "title": "Angiopoietin-2 is required for postnatal angiogenesis and lymphatic patterning, and only the latter role is rescued by Angiopoietin-1. Dev Cell 2002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12361603/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "15047628",
+      "title": "Angiopoietin-2 causes pericyte dropout in the normal retina: evidence for involvement in diabetic retinopathy. Diabetes 2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15047628/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "27742718",
+      "title": "Targeting key angiogenic pathways with a bispecific CrossMAb optimized for neovascular eye diseases. EMBO Mol Med 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27742718/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "32908006",
+      "title": "Characterization of ANGPT2 mutations associated with primary lymphedema. Sci Transl Med 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32908006/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "34876502",
+      "title": "Biallelic ANGPT2 loss-of-function causes severe early-onset non-immune hydrops fetalis. J Med Genet 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34876502/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "27270174",
+      "title": "Angiopoietin receptor TEK mutations underlie primary congenital glaucoma with variable expressivity. J Clin Invest 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27270174/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "35085502",
+      "title": "Efficacy, durability, and safety of intravitreal faricimab up to every 16 weeks for neovascular age-related macular degeneration (TENAYA and LUCERNE). Lancet 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35085502/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "35085503",
+      "title": "Efficacy, durability, and safety of intravitreal faricimab with extended dosing up to every 16 weeks in patients with diabetic macular oedema (YOSEMITE and RHINE). Lancet 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35085503/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "38280653",
+      "title": "Efficacy and Safety of Faricimab for Macular Edema due to Retinal Vein Occlusion: 24-Week Results from the BALATON and COMINO Trials. Ophthalmology 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38280653/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "fda_label",
+      "value": "BLA761235",
+      "title": "VABYSMO (faricimab) FDA 라벨, openFDA 버전 12, 효력일 2026-11-13",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VABYSMO",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "fda_approval",
+      "value": "BLA761235",
+      "title": "Drugs@FDA(openFDA drugsfda) BLA761235 Genentech 원 신청서 ORIG-1 승인(AP) 2022-01-28, 신규 분자 실체",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:VABYSMO",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "company_release",
+      "value": "2026-11-16",
+      "title": "Johnson & Johnson 보도자료. Ollin Biosciences와 후기 단계 이중특이 항체 OLN324 인수(선급 22억 달러, 마일스톤 최대 약 11.25억 달러, Blackstone 개발 자금 7.5억 달러)",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "press",
+      "value": "2026-11",
+      "title": "Bloomberg Government 헤드라인 J&J to Buy Ollin for $3.33 Billion. 본문 미열람, 제목만 확인",
+      "url": "https://news.bgov.com/mergers-and-acquisitions/j-j-to-buy-ollin-for-3-33-billion-to-expand-in-ophthalmology",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT07816315",
+      "title": "OLN324 3상 nAMD(OLN324-CP-04), aflibercept 대조, 500명 예정, 시작 2026-11-06",
+      "url": "https://clinicaltrials.gov/study/NCT07816315",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT07816289",
+      "title": "OLN324 3상 nAMD(OLN324-CP-05), ranibizumab 대조, 400명 예정, 시작 2026-11-03",
+      "url": "https://clinicaltrials.gov/study/NCT07816289",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT07842016",
+      "title": "OLN324 3상 DME(OLN324-CP-03, GOBI), aflibercept 대조, 450명 예정, 시작 2026-11-05",
+      "url": "https://clinicaltrials.gov/study/NCT07842016",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT07841899",
+      "title": "OLN324 3상 DME(OLN324-CP-02), 450명 예정, 등록 전, 시작 예정 2026-10-15",
+      "url": "https://clinicaltrials.gov/study/NCT07841899",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT07484074",
+      "title": "OLN324 1b상 nAMD 또는 DME, 두 제형, 164명, 완료(결과 미게시)",
+      "url": "https://clinicaltrials.gov/study/NCT07484074",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "42321788",
+      "title": "A novel Tie2xVEGF bispecific antibody fusion demonstrates enhanced therapeutic efficacy through direct Tie2 activation and VEGF neutralization. J Transl Med 2026(MabTics와 Curacle 소속 저자, MT-103 발명자가 저자)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42321788/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "press",
+      "value": "2026-05-11",
+      "title": "한국경제 보도. 큐라클과 맵틱스의 MT-103 기술이전, 선급 800만 달러, 개발 허가 마일스톤 8,225만 달러, 상업화 마일스톤 9억 8,750만 달러(기사 합계 표기는 산술과 불일치)",
+      "url": "https://www.hankyung.com/article/202605117081P",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "press",
+      "value": "2026-06-09",
+      "title": "데일리메디 보도. 선급 800만 달러, 큐라클 몫 400만 달러(현금 325만, 지분 75만), 상대방 Memento Medicines, 총 최대 10억 7,775만 달러",
+      "url": "https://www.dailymedi.com/news/news_view.php?wr_id=937175",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "press",
+      "value": "2026-05-13",
+      "title": "데일리팜 영문판 보도. 선급 800만 달러(총액의 0.7퍼센트), 총 10.77억 달러, 전임상 단계, 큐라클과 맵틱스 50대 50 배분",
+      "url": "https://m.dailypharm.com/eng/user/news/8042",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "company_release",
+      "value": "2026-06-18",
+      "title": "Memento Medicines 보도자료(BioSpace 게재). 시리즈 A 9,300만 달러, MMT-205(구 MT-103) Tie2 활성화와 VEGF 저해 이중특이 항체, 맵틱스와 큐라클의 전 세계 독점 라이선스, 2027년 임상 개시 예상",
+      "url": "https://www.biospace.com/press-releases/memento-medicines-launches-with-93-million-series-a-financing-to-advance-tie2-agonist-and-vegf-inhibitor-bispecific-antibody-therapy-for-retinal-diseases",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "pmid",
+      "value": "35234673",
+      "title": "Intravitreal nesvacumab (anti-angiopoietin 2) plus aflibercept in diabetic macular edema: Phase 2 RUBY randomized trial. Retina 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35234673/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT02712008",
+      "title": "RUBY 2상, nesvacumab + aflibercept 대 aflibercept, DME, 302명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT02712008",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "24950985",
+      "title": "Anti-angiopoietin therapy with trebananib for recurrent ovarian cancer (TRINOVA-1). Lancet Oncol 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24950985/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "27546885",
+      "title": "Final results of a phase 3 study of trebananib plus weekly paclitaxel in recurrent ovarian cancer (TRINOVA-1): long-term survival. Gynecol Oncol 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27546885/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT01204749",
+      "title": "TRINOVA-1 3상, AMG 386 또는 위약 + weekly paclitaxel, 재발 난소암, 919명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT01204749",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT01493505",
+      "title": "TRINOVA-3 3상, AMG 386 + paclitaxel carboplatin 난소암, 1015명, 종결",
+      "url": "https://clinicaltrials.gov/study/NCT01493505",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "32162804",
+      "title": "The McCAVE Trial: Vanucizumab plus mFOLFOX-6 versus bevacizumab plus mFOLFOX-6 in previously untreated metastatic colorectal carcinoma. Oncologist 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32162804/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT02141295",
+      "title": "McCAVE 2상, vanucizumab 대 bevacizumab + FOLFOX, 대장암, 197명, 종결",
+      "url": "https://clinicaltrials.gov/study/NCT02141295",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT03197870",
+      "title": "TIME-2b 2상, AKB-9778(razuprotafib) 비증식성 당뇨망막병증, 167명, 완료, 스폰서 EyePoint",
+      "url": "https://clinicaltrials.gov/study/NCT03197870",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT04405245",
+      "title": "razuprotafib 안약 + latanoprost 2상, 고안압 또는 개방각 녹내장, 194명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT04405245",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT03823287",
+      "title": "TENAYA 3상, faricimab 대 aflibercept, nAMD, 671명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT03823287",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT03823300",
+      "title": "LUCERNE 3상, faricimab 대 aflibercept, nAMD, 658명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT03823300",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT03622580",
+      "title": "YOSEMITE 3상, faricimab 대 aflibercept, DME, 940명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT03622580",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT03622593",
+      "title": "RHINE 3상, faricimab 대 aflibercept, DME, 951명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT03622593",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT04740905",
+      "title": "BALATON 3상, faricimab 대 aflibercept, 분지 RVO 황반부종, 553명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT04740905",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT04740931",
+      "title": "COMINO 3상, faricimab 대 aflibercept, 중심 또는 반구 RVO 황반부종, 729명, 완료",
+      "url": "https://clinicaltrials.gov/study/NCT04740931",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. Ang2 차단은 VEGF 차단과 병용한 안과 이중특이(faricimab)로 무작위 3상과 FDA 승인까지 검증되었으나 3상은 모두 aflibercept 대비 비열등성이어서 Ang2의 독립 기여는 입증되지 않았고, 대형사 2곳(Roche, Johnson & Johnson)이 선점했다. 차별화 여지는 수용체 Tie2를 직접 작용시키는 전임상 접근(MT-103)에 있으나 임상 근거가 아직 없다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S14",
+        "S15",
+        "S17",
+        "S19",
+        "S26"
+      ],
+      "note": "에이전트 제안이며 사용자가 확정하기 전까지 unverified로 둔다."
+    },
+    "key_risks": [
+      {
+        "text": "faricimab 3상 6건(TENAYA, LUCERNE, YOSEMITE, RHINE, BALATON, COMINO)은 모두 aflibercept 2 mg 대비 비열등성 설계이고, 시력 개선은 대조군과 같은 수준이었다. Ang2 차단의 독립적 이득(내구성은 별개)은 이 설계로 분리되지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S16"
+        ]
+      },
+      {
+        "text": "Ang2 단독 추가 근거는 음성이다. nesvacumab + aflibercept는 DME 2상에서 aflibercept 대비 추가 시력 이득이 없었고, vanucizumab은 대장암 2상에서 bevacizumab 대비 무진행생존 위험비 1.00이었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S38"
+        ]
+      },
+      {
+        "text": "Ang2 기능 상실은 사람에서 림프 이상을 일으킨다(상염색체 우성 원발 림프부종, 양대립 기능 상실에서 태아 수종). 안구 내 국소 투여와 달리 전신 Ang2 차단의 안전성 부담 가능성을 시사한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S12",
+          "S1"
+        ]
+      },
+      {
+        "text": "OLN324 3상 4건이 2026-10과 11월에 시작되어 1차 평가변수(BCVA 변화) 결과는 2028년 말 이후다. J&J 인수는 2026 말 종결 예정으로 발표되었으나 종결 여부는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S21",
+          "S23",
+          "S19"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "J&J의 Ollin 인수 종결과 OLN324 3상 등록 진행(NCT07816315, NCT07816289, NCT07842016, NCT07841899)",
+        "expected_date": "2026 말(J&J 발표 기준 종결 예정)",
+        "basis": "J&J 보도자료의 종결 예정 시점. 종결 공시는 확인하지 못함",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S21"
+        ]
+      },
+      {
+        "event": "OLN324 3상 nAMD 1차 평가변수 완료(NCT07816315 예상 1차 완료 2028-12-15)",
+        "expected_date": "2028-12-15",
+        "basis": "ClinicalTrials.gov 예상 1차 완료일(estimated)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "event": "Memento Medicines의 MMT-205(구 MT-103) IND 가능 시험과 임상 개시",
+        "expected_date": "2027",
+        "basis": "회사 보도자료의 임상 개시 예상(2027). 독립 확인 없음",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "VEGF-A와 Ang2 이중특이 faricimab이 무작위 3상 6건에서 사전 설정 1차 평가변수(BCVA 변화, 비열등성)를 충족했고 FDA 승인(2022-01-28)을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S15",
+              "S16",
+              "S18"
+            ]
+          },
+          {
+            "text": "faricimab 라벨은 VEGF와 Ang-2 저해제로 nAMD, DME, RVO 후 황반부종을 적응증으로 적는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "3상은 모두 비열등성 설계이고 aflibercept 대비 시력 우월성은 없다. Ang2 차단 단독 추가 근거(nesvacumab 2상, vanucizumab 2상)는 음성이어서 승인이 Ang2 차단의 독립 가치를 입증한다고 보기 어렵다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S32",
+              "S38"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(VEGF-A와 Ang2 이중 차단 안과, 상)의 등급이다. 단 승인과 3상은 이중특이의 비열등성이며 Ang2 차단만의 기여는 분리되지 않았다. 이 해석은 상위 모델 검토가 필요하다. 승인은 미국 기준이며 다른 지역 승인은 이번에 확인하지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "faricimab 무작위 3상 6건 1차 평가변수 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S15",
+                  "S16",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Ang2 또는 Ang1과 Ang2 전신 차단(종양)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "trebananib(Ang1과 Ang2 차단)이 재발 난소암 3상 TRINOVA-1에서 무진행생존을 개선했으나(위험비 0.66) 전체생존은 유의하지 않았고 승인되지 않았다. vanucizumab 2상은 음성.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S34",
+                  "S35",
+                  "S38"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ],
+            "note": "trebananib은 Ang2 선택적이 아니다."
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Tie2 직접 작용 또는 활성화",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "MT-103(MMT-205)은 마우스 모델 전임상뿐이고 razuprotafib 무작위 2상(NCT03197870)의 결과는 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S26",
+                  "S40"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "Tie2 직접 작용 또는 활성화"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "Ang2를 겨냥한 승인 약물은 faricimab 1개다. 3상 경쟁 프로그램은 OLN324 1개(3상 4건, 2026-10과 11월 시작)다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S21",
+              "S23",
+              "S22",
+              "S24"
+            ]
+          },
+          {
+            "text": "대형사 2곳이 보유한다. Roche(faricimab), Johnson & Johnson(OLN324, Ollin 인수).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S19"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "상 기준(승인 1개 이상과 3상 경쟁 2개 이상)에서 3상 경쟁이 1개 모자라 중으로 제안한다. 같은 시장의 항-VEGF 단독 경쟁(aflibercept 등 승인 다수)까지 보면 신규 진입자의 체감 경쟁은 더 높다(VEGFA 파일 참조).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S18",
+              "S21"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 치열한 범위(VEGF-A와 Ang2 이중 차단 안과, 중)의 등급이다. 기준표에는 승인 약물이 있으나 3상 경쟁이 1개인 경우의 칸이 없어 상위 모델이 판단해야 한다. 집계 기준일 2026-12-25, 연구자 주도 임상은 제외했다. 다른 중국 등 Ang2 x VEGF 후보는 전수 조사하지 못했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1(faricimab), 3상 1(OLN324).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S18",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Tie2 직접 작용 또는 활성화",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "최고 단계 2상(razuprotafib, 개발 현황 미확인)과 전임상(MT-103) 2개.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S40",
+                  "S30"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Ang2 또는 Ang1과 Ang2 전신 차단(종양)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "trebananib 3상과 vanucizumab 2상은 종료되었고 진행 중인 Ang2 전신 차단 프로그램을 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S36",
+                  "S37",
+                  "S39"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "Tie2 직접 작용 또는 활성화"
+          }
+        }
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "안구 내 faricimab은 라벨상 가장 흔한 이상반응이 백내장 15퍼센트와 결막 출혈 8퍼센트이고 전신 독성이 용량을 제한하지 않는다. 경고는 안내염, 망막박리, 안압 상승, 동맥 혈전색전 가능성, 망막 혈관염이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          {
+            "text": "전신 Ang1과 Ang2 차단(trebananib)은 위약 대비 부종 64퍼센트 대 28퍼센트, 이상반응에 따른 치료 중단 17퍼센트 대 6퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ]
+          },
+          {
+            "text": "Ang2 기능 상실은 사람에서 림프 이상(우성 원발 림프부종)과 태아 수종(양대립)을 일으킨다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S12",
+              "S1"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "안과 범위에서는 중대한 on-target 독성이 보고되지 않아 상으로 볼 수 있다. 전신 범위의 중단율 17퍼센트는 중 기준(10퍼센트 미만)을 넘지만 생명 유지 조직 독성이나 사망으로 개발이 중단된 근거는 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S17",
+              "S34"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위(전신 Ang2 또는 Ang1과 Ang2 차단 종양, 하)의 등급이다. 하는 판단이 갈릴 때 낮은 쪽을 택한 것이며 중도 가능하다(생명 유지 조직 독성 근거는 없음). 안과 범위는 상이다. 대부분의 현재 경쟁 약물이 안구 내 투여이므로 노드 등급이 안과 투자 판단보다 비관적으로 읽힐 수 있어 상위 모델 검토가 필요하다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "faricimab 라벨의 이상반응은 국소 안구 반응이며 전신 독성이 용량을 제한하지 않는다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Tie2 직접 작용 또는 활성화",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "MT-103은 전임상이어서 사람 안전성 자료가 없고 razuprotafib 안전성 결과는 확인하지 못했다. 자료 부족으로 중으로 제안한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S26",
+                  "S40"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Ang2 또는 Ang1과 Ang2 전신 차단(종양)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "trebananib 부종과 치료 중단 17퍼센트, Ang2 유전적 기능 상실 시 림프 이상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S34",
+                  "S11"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "Ang2 또는 Ang1과 Ang2 전신 차단(종양)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "faricimab 3상은 nAMD에서 최대 16주 간격 투여로 aflibercept 8주 간격과 비열등했다. 시력 우월성은 입증되지 않았고 내구성이 차별점이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "text": "OLN324는 소형 단백질 형식(미니바디)으로 망막 액 조절이 개선될 수 있다고 회사가 주장하며 3상이 이미 시작되었다.",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          {
+            "text": "Tie2 직접 작용은 아직 임상에 들어간 항체가 없다. MT-103 연구진은 마우스 모델에서 Ang2 x VEGF 이중특이보다 효력이 컸다고 보고했다(회사 소속 저자).",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S26"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "미충족의 크기는 안과 임상에서 간접적으로만 보인다. faricimab이 시력 우월성이 없고, 이중 차단의 Ang2 기여가 분리되지 않은 상태에서 Tie2 직접 작용이 더 낫다는 근거는 마우스와 세포 자료뿐이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S14",
+              "S26"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위의 등급이며 두 범위가 같은 중이다. Tie2 직접 작용은 비어 있는 모달리티이나 임상 근거가 없고 개발 초기여서 상으로 올리지 않았다. 종양 범위는 개발이 종료되어 차별화 여지를 따로 매기지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "faricimab 승인과 OLN324 3상 선점. 미충족은 내구성과 액 조절이나 효능 우월성은 미입증.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S19"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Tie2 직접 작용 또는 활성화",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "Tie2 직접 작용 임상 항체는 비어 있으나 근거가 전임상이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S26",
+                  "S30"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V3"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "VEGF-A와 Ang2 이중 차단(안과)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "Tie2 직접 작용 또는 활성화"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "ANGPT2(Ang2)는 분비되는 당단백질로 수용체 Tie2(TEK)에 결합하며 Tie2의 ANGPT1 결합 부위를 두고 경쟁한다. 단백질 길이는 496개 아미노산이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S6"
+        ]
+      },
+      {
+        "text": "수용체 Tie2(TEK)는 1,124개 아미노산의 수용체 티로신 인산화효소이며 내피세포와 그 전구세포에 주로 발현하고 정지 상태 내피세포의 세포 간 접촉부에 모인다. 가용성 세포외 도메인이 혈장에서 검출된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "ANGPT1과 ANGPT2는 Tie2에 비슷한 친화도로 결합한다. ANGPT1은 Tie2 인산화를 강하게 유도하고 ANGPT2는 낮은 수준의 인산화를 유도하며 ANGPT1이 유도하는 인산화를 약화시킨다(SIGNOR 결합 점수 ANGPT2 0.928, ANGPT1 0.808).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S7"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "Ang2는 VEGF 같은 혈관신생 유도 인자가 없을 때 내피세포와 기질의 접촉을 느슨하게 해 내피세포 자멸과 혈관 퇴축을 일으킬 수 있고, VEGF가 있으면 내피세포 이동과 증식을 허용하는 신호가 된다. 림프관 형성에도 관여한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S7"
+        ]
+      },
+      {
+        "text": "Angpt2 결손 마우스는 출생 후 혈관신생(망막 혈관 퇴축)과 림프관 패턴 형성에 결함을 보이며 림프관 결함만 Ang1로 구제된다. Open Targets는 Angpt2 마우스 표현형 16건(비정상 혈관신생, 비정상 혈관 퇴축, 유리체 혈관계 잔존, 비정상 림프관 형태, 복수 등)을 반환했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S3"
+        ],
+        "note": "표현형 16건 중 처음 10건만 확인했다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "당뇨와 허혈에서 내피 Ang2가 증가해 Tie2 신호를 약화시키고 혈관 안정성(주위세포 피복)을 떨어뜨려 누출과 VEGF 의존 신생혈관에 취약한 상태를 만든다는 것이 이 접근의 가설이다. 망막에서 Ang2를 과발현시키면 주위세포가 소실되고 당뇨망막병증과 비슷한 소견이 생긴다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S10"
+        ],
+        "note": "가설의 사람 환자 수준 확인은 faricimab의 이중 차단 임상에서도 Ang2 기여가 분리되지 않았다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "림프 기형 10(LMPHM10, ANGPT2 상염색체 우성 원발 림프부종)과 양대립 기능 상실의 태아 수종",
+        "evidence_level": "상",
+        "basis": {
+          "text": "ANGPT2 이형접합 변이가 상염색체 우성 원발 림프부종(LMPHM10)을 일으키고 호모접합 기능 상실이 근친 가계의 중증 조기 발병 태아 수종을 일으킨다는 독립된 두 보고가 있다. Open Targets는 LMPHM10 연관 점수 약 0.62이며 Genomics England와 EVA 근거를 담는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S12",
+            "S3",
+            "S1"
+          ],
+          "note": "Open Targets 점수는 근거 수준이며 임상 성공확률이 아니다. 가계 수는 적다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "name": "TEK(수용체 Tie2) 기능 획득과 정맥 기형(다발성 피부 점막 정맥 기형 VMCM), TEK 기능 상실과 원발 선천 녹내장(GLC3E)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "UniProt는 TEK 우성 변이가 정맥 기형(VMCM)을, 체세포 변이가 단발성과 다발성 산발 정맥 기형을 일으킨다고 기재하고 우성 원발 선천 녹내장(GLC3E)도 기재한다. Open Targets의 TEK 최상위 연관은 정맥 기형(점수 약 0.81)이고 선천 녹내장이 다음이다(약 0.72). 선천 녹내장은 TEK 변이 가계 보고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S4",
+            "S13"
+          ],
+          "note": "TEK 유전 근거이며 ANGPT2 자체의 인과가 아니다. 정맥 기형은 Tie2 과활성, 녹내장은 Tie2 활성 저하와 연결되어 Tie2를 활성화하는 접근의 방향성은 녹내장 쪽만 일치한다."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "신생혈관 연령 관련 황반변성(nAMD, faricimab)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "VABYSMO는 nAMD, DME, RVO 후 황반부종 치료를 적응증으로 승인되었다(FDA 원 신청서 2022-01-28, 라벨 효력일 2026-11-13).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "당뇨병성 황반부종(DME, faricimab)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "YOSEMITE와 RHINE에서 faricimab(8주 간격 또는 개인별 간격)이 aflibercept 8주 간격 대비 1년 평균 BCVA 변화에서 비열등했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S17"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "망막정맥폐쇄 후 황반부종(RVO, faricimab)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "BALATON과 COMINO에서 24주 BCVA 변화에서 aflibercept와 비열등했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "nAMD와 DME(OLN324)",
+        "stage": "임상",
+        "basis": {
+          "text": "OLN324 3상 4건이 2026-10과 11월에 개시되었다(nAMD 2건, DME 2건, 대조는 aflibercept 또는 ranibizumab).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S22",
+            "S23",
+            "S24"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "nAMD와 DME(MT-103, MMT-205)",
+        "stage": "전임상",
+        "basis": {
+          "text": "Memento Medicines가 MMT-205(구 MT-103)의 IND 가능 시험을 진행 중이며 2027년 임상 개시를 예상한다(회사 주장).",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S30"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "비증식성 당뇨망막병증과 고안압 또는 녹내장(razuprotafib, VE-PTP 저해)",
+        "stage": "임상",
+        "basis": {
+          "text": "무작위 2상 TIME-2b(비증식성 당뇨망막병증)와 latanoprost 병용 2상(녹내장)이 완료되었으나 결과는 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S41"
+          ],
+          "note": "개발 지속 여부 미확인."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "재발 난소암과 전이성 대장암(trebananib, vanucizumab)",
+        "stage": "임상",
+        "basis": {
+          "text": "trebananib은 TRINOVA-1 3상에서 무진행생존을 개선했으나 승인되지 않았고 vanucizumab 2상은 bevacizumab 대비 이득이 없었다. 현재 진행 중인 프로그램은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S38"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "V1과 V2는 분비 리간드 Ang2를 중화해 Tie2 길항 효과를 풀어 혈관 안정화를 노린다. V2는 VEGF-A를 함께 중화한다(faricimab은 VEGF-A와 Ang-2를 독립적으로 동시에 결합).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S10"
+        ]
+      },
+      {
+        "text": "V3는 Tie2를 직접 작용시킨다. MT-101(Tie2 작용 항체)은 Tie2 신호(AKT-eNOS, ERK)를 켜고 마우스 모델에서 aflibercept와 비슷한 효과를 냈으며, MT-103은 MT-101에 VEGFR1/2 도메인을 융합했다. razuprotafib은 Tie2를 탈인산화하는 VE-PTP를 저해한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S6",
+          "S40"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR는 ANGPT2가 TEK에 결합해 활성을 올린다고 기재한다(점수 0.928). ANGPT1(0.808), ANGPT4(0.713)도 TEK 결합이며 PTPRB는 TEK를 탈인산화한다(0.542). ANGPT2 발현은 TAL1, LYL1, LMO2, MECOM이 올린다(점수 0.2-0.33).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "수치는 SIGNOR 관계 점수이며 근거 수준 지표다. ANGPT2의 TEK 결합이 작용인지 길항인지는 세포 맥락에 따라 다르다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt O15123에 매핑하는 사람 경로는 Tie2 Signaling(R-HSA-210993) 1건이다. WikiPathways는 이번에 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets는 Angpt2 마우스 표현형 16건을 반환했다(비정상 혈관신생, 비정상 혈관 퇴축, 투명한 피부, 유리체 혈관계 잔존, 피부 부종, 비정상 림프관 형태, 비정상 망막 혈관 형태, 복수, 순환 중성지방 감소 등). 같은 수용체 Tek 마우스는 20건(혈관 분지 실패, 심장 발달 이상, 두개 내 출혈 등)이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "note": "각 처음 10건만 확인했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "ANGPT2의 세포주 의존성(DepMap) 자료는 이번에 조회하지 않았다. 분비 리간드이며 내피세포 비자율 신호로 작용하므로 세포주 필수성은 해당성이 낮다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "분석 의견이며 Open Targets DepMap 필드를 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "V2 안과 이중특이는 VEGF 의존 누출과 신생혈관을 줄이고 Ang2 차단으로 혈관 안정성을 높여 투여 간격을 늘릴 가능성이 있다. 3상 설계로 Ang2 기여는 분리되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S10"
+          ],
+          "note": "faricimab 비열등성 결과와 Regula 2016 전임상 가설에서 도출한 해석이다."
+        },
+        {
+          "text": "V3 Tie2 직접 작용은 Ang2 중화보다 강한 Tie2 신호를 만들어 주위세포 피복과 혈관 안정화를 더 얻는다는 가설이다. 근거는 마우스 모델 한 건이며 연구진이 발명자다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        {
+          "text": "V1 Ang2 단독 추가는 효능 증분이 없었다는 임상(nesvacumab, vanucizumab)이 있어 모달리티로서는 근거가 약하다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S32",
+            "S38"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "AKT와 eNOS 활성화(Tie2 하류, 내피 생존과 혈관 안정성).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S26"
+          ],
+          "note": "MT-101이 AKT-eNOS와 ERK 경로를 켠다는 논문 초록에서 가져왔다."
+        },
+        {
+          "text": "PI3K 결합(TEK에서 PIK3R1 결합, SIGNOR 점수 0.555).",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        },
+        {
+          "text": "주위세포 피복과 VE-cadherin 접합 안정성(혈관 누출 감소).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9",
+            "S26"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "안구 내 약물의 PD 마커로 중심 망막 두께(OCT)와 형광 혈관 조영상 누출이 쓰인다. 유리체 Ang2 농도는 약력학 지표 후보이나 표준화는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S16"
+          ],
+          "note": "BALATON과 COMINO는 누출 소실 비율을 평가했다(faricimab 33.6퍼센트 대 21.0퍼센트 분지 RVO, 24주). 이는 구조 지표이며 Ang2 PD 지표가 아니다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "Ang2 차단 시 VEGF 경로가 우회한다는 가설 때문에 VEGF 병용이 쓰인다. 반대로 VEGF 차단 시 Ang2 보상이 있을 수 있다는 가설도 있으나 환자 수준 확인은 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S10"
+          ],
+          "note": "분석 의견이며 개별 내성 기전은 원문 확인이 필요하다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 저산소와 당뇨 같은 스트레스에서 내피 Ang2 발현과 분비가 늘고 VEGF-A도 늘어난다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S9",
+            "S7"
+          ]
+        },
+        {
+          "text": "2단계. 분비된 Ang2가 Tie2에서 Ang1을 밀어내 Tie2 인산화를 약화시켜 혈관 안정성이 떨어진다(주위세포 소실, 접합 느슨).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S7",
+            "S9"
+          ]
+        },
+        {
+          "text": "3단계. VEGF-A와 Ang2가 함께 있으면 누출과 신생혈관이 진행된다. 약물은 V1 Ang2 중화, V2 VEGF와 Ang2 동시 중화, V3 Tie2 직접 작용으로 이 단계에 개입한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S10",
+            "S26"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "SIGNOR(O15123과 Q02763 관계 중 대표 항목)와 Reactome(R-HSA-210993)에서 생성했다. WikiPathways는 조회하지 않았다. evidence_level은 SIGNOR 점수 0.7 이상이면 상, 0.4 이상 0.7 미만이면 중, 0.4 미만이면 하로 작성자가 임의 변환했다.",
+        "edges": [
+          {
+            "source": "ANGPT2",
+            "target": "TEK",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "SIGNOR 점수 0.928, 기전 binding. 낮은 수준의 인산화 유도이고 ANGPT1 신호를 약화시키므로 맥락 의존으로 표시했다.",
+            "db_id": "SIGNOR-59808",
+            "interaction_type": "binding",
+            "score": 0.928
+          },
+          {
+            "source": "ANGPT1",
+            "target": "TEK",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "SIGNOR 점수 0.808, 기전 binding.",
+            "interaction_type": "binding",
+            "score": 0.808
+          },
+          {
+            "source": "PTPRB",
+            "target": "TEK",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "SIGNOR 점수 0.542, 탈인산화. razuprotafib이 저해하는 VE-PTP 경로.",
+            "interaction_type": "dephosphorylation",
+            "score": 0.542
+          },
+          {
+            "source": "TEK",
+            "target": "PIK3R1",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "SIGNOR 점수 0.555, 기전 binding.",
+            "interaction_type": "binding",
+            "score": 0.555
+          },
+          {
+            "source": "TAL1",
+            "target": "ANGPT2",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "SIGNOR 점수 0.2, 전사 조절. LYL1과 LMO2도 같은 방향(0.2, 0.328).",
+            "interaction_type": "transcriptional regulation",
+            "score": 0.2
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "Tie2 신호 비교 그림. 정상에서는 ANGPT1이 Tie2를 켜 주위세포 피복과 혈관 안정성이 유지되고, 병적 상태(당뇨 망막, 신생혈관 황반변성)에서는 Ang2 증가가 Tie2를 약화시키고 VEGF-A와 함께 누출과 신생혈관을 만든다. 세 약물 접근(Ang2 중화, VEGF와 Ang2 이중, Tie2 직접 작용)의 개입 지점을 함께 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "ANGPT2 기능 상실이 사람에서 림프 질환(우성 원발 림프부종, 양대립에서 태아 수종)을 일으킨다는 독립 보고 두 건이 있고 Open Targets가 LMPHM10 연관을 기재한다. 가계 규모가 작고 안과 질환과는 무관하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S12",
+            "S3"
+          ]
+        },
+        {
+          "text": "수용체 쪽(TEK)에서도 기능 변이가 질환과 인과로 연결된다. 우성 정맥 기형(획득)과 원발 선천 녹내장(저하)이며 Open Targets 점수가 각각 약 0.81과 0.72다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S4",
+            "S13"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "인과 근거는 림프관 질환과 혈관 기형에 있고 치료 적응증인 nAMD, DME와는 다르다. Open Targets 상위 연관에서 nAMD와 DME는 임상 데이터형 점수만 있고 유전 증거 점수는 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 인과 질환은 림프 질환이고 치료 적응증과 다르며, 지지 여부는 indication_support에 따로 적었다. 상은 기능 상실의 독립 재현 두 건에 근거하나 가계 규모가 작아 중으로 볼 여지도 있다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "조회한 Open Targets 상위 연관 10건에서 nAMD와 DME는 임상 데이터형 점수뿐이고 유전 증거가 없다. ANGPT2 기능 상실은 림프 이상이며 치료 적응증의 유전 지지가 아니다. TEK 기능 상실의 선천 녹내장은 Tie2 활성화 접근(V3, razuprotafib 녹내장 시험)의 방향과 일치하는 부분적 단서다.",
+        "source_ids": [
+          "S3",
+          "S13"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "유전적 제거. Angpt2 결손 마우스는 출생 후 망막 혈관 퇴축과 림프관 패턴 형성에 결함을 보이고 Open Targets에 같은 방향의 표현형이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S3"
+          ]
+        },
+        {
+          "text": "약리적 억제. faricimab의 전임상 근거는 마우스 모델에서 VEGF-A와 Ang-2 동시 억제가 단독 억제보다 낫다는 것이다(Regula 2016). 망막 Ang2 과발현은 주위세포 소실을 일으킨다(Hammes 2004).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S9"
+          ]
+        },
+        {
+          "text": "Tie2 직접 작용(V3)은 마우스 OIR과 레이저 CNV 모델에서 MT-101이 aflibercept와 비슷한 효과를 냈고 MT-103은 Ang2 x VEGF 이중특이 대비 효력이 컸다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S26"
+          ],
+          "note": "발명자가 저자이며 독립 재현은 없다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "마우스 Angpt2 결손은 림프 결함이 주된 표현형이고 안과 질환 표현형의 사람 대응은 직접 입증되지 않았다. V3 근거는 단일 연구 그룹이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8",
+            "S26"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(Ang2 차단, 상)의 등급이다. 논문은 초록 수준으로 확인했다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "Ang2 차단 또는 VEGF-A와 Ang2 이중 차단",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "유전적 제거와 약리적 억제가 모두 표현형을 보이고 독립 모델에서 확인됨.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S8",
+                "S10"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "Tie2 직접 작용(MT-103)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "약리적 방식만 확인되었고 단일 연구 그룹의 마우스 모델이다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S26"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "Ang2 차단 또는 VEGF-A와 Ang2 이중 차단"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "Tie2 직접 작용(MT-103)"
+        }
+      }
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "faricimab은 무작위 3상 6건에서 1차 평가변수를 충족했다. TENAYA와 LUCERNE 시력 차이는 0.7자와 0.0자, YOSEMITE와 RHINE는 8주 간격에서 -0.2자와 1.5자, 비열등성 한계 4자였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S42",
+            "S43",
+            "S44",
+            "S45"
+          ]
+        },
+        {
+          "text": "RVO(BALATON, COMINO)에서도 24주 BCVA 변화가 aflibercept와 비열등했다. FDA 승인은 2022-01-28이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S18",
+            "S46",
+            "S47"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "모두 비열등성이고 시력 우월성은 없으며 Ang2 단독 추가(nesvacumab RUBY 2상)는 추가 시력 이득이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S32",
+            "S33"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(VEGF-A와 Ang2 이중 차단 안과, 상)의 등급이다. 이중특이의 근거이며 Ang2 선택적 기여는 분리되지 않았다. 승인은 미국 기준이다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "VEGF-A와 Ang2 이중 차단(안과)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 6건 충족과 FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S14",
+                "S15",
+                "S16",
+                "S18"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "Ang2 또는 Ang1과 Ang2 전신 차단(종양)",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "trebananib 3상 무진행생존 충족(위험비 0.66, 7.2개월 대 5.4개월)이나 승인과 전체생존 이득은 없었다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S34",
+                "S35"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "Tie2 직접 작용 또는 활성화",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "MT-103은 사람 자료가 없고 razuprotafib 무작위 2상 결과는 확인하지 못했다. 확인 전까지 하로 제안한다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S30",
+                "S40"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "VEGF-A와 Ang2 이중 차단(안과)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "Tie2 직접 작용 또는 활성화"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 Angpt2 결손은 림프 기능 이상이 주된 표현형이고 성체 안구 질환 모델과 다르다. 유전적 제거 모델이 약물 차단을 직접 대변하지 못한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S3"
+        ]
+      },
+      {
+        "text": "MT-103 효력 비교는 마우스 OIR과 레이저 CNV 모델이며 사람 Tie2 작용 효과로의 외삽은 입증되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "faricimab과 OLN324의 종간 교차반응성은 이번 조사에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "FDA 비임상 리뷰와 각 약물 논문의 비임상 항에서 확인할 것."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "승인 라벨은 Ang2 농도나 바이오마커에 의한 환자 선별을 요건으로 하지 않는다. 적응증은 질환과 영상 소견으로 정의된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "faricimab의 이중 차단은 비열등성 시력과 투여 간격 연장을 보였으나, Ang2 단독 추가 시험은 이득이 없었다. 두 결과가 같은 약물 계열 안에서 서로 다른 임상이어서 직접 비교가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14",
+          "S32"
+        ],
+        "note": "서로 다른 임상이며 직접 비교가 아니다."
+      },
+      {
+        "text": "trebananib은 Ang1과 Ang2를 모두 막는 약물이어서 Ang2 선택적 근거로 읽으면 안 된다. Tie2 신호는 Ang1이 켜기도 하므로 Ang1 동시 차단은 방향이 반대일 수 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "faricimab의 내구성 이점은 Ang2 차단 때문인가, 약물 농도와 분자 설계 때문인가. 같은 설계의 VEGF 단독 항체와 비교한 시험이 필요하다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "text": "Tie2 직접 작용이 Ang2 중화보다 임상에서 더 나은가. 임상 항체가 없어 답할 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S26"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "VEGF-A x Ang2 이중특이 항체, 안구 내 투여(faricimab, 크로스 맙 형식), 미니바디 형식(OLN324)",
+        "binding_site": "VEGF-A와 Ang2 각각 독립 결합해 두 리간드를 중화(faricimab). OLN324는 VEGF와 Ang2 결합 소형 단백질 형식이며 상세 결합 부위는 미확인",
+        "resistance": "환자 수준 내성 기전 미확인",
+        "assessment": {
+          "text": "승인 모달리티다. 분비 리간드이고 안구 내 국소 투여라 접근성이 높다. 3상 6건과 FDA 승인이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "modality": "항-Ang2 단일특이 항체 또는 Ang1과 Ang2 차단 펩티바디(nesvacumab, trebananib)",
+        "binding_site": "분비 Ang2(trebananib은 Ang1과 Ang2 모두)가 Tie2에 결합하는 부위",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "단독 또는 추가 병용으로 의미 있는 임상 이득을 보이지 못했고 개발이 종료되었다(nesvacumab RUBY 추가 시력 이득 없음, trebananib 전체생존 비유의).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S35"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "Tie2 작용 항체 x VEGF 이중특이(MT-103, 융합 형식)와 VE-PTP 저해 소분자(razuprotafib)",
+        "binding_site": "수용체 Tie2 세포외 도메인(항체). razuprotafib은 수용체가 아니라 탈인산화효소 VE-PTP",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "항체 작용제는 마우스 전임상 단계이고 소분자는 2상까지 진행했으나 결과를 확인하지 못했다. 항체 작용제는 임상 PoC가 없는 가설이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S40"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "Ang2는 내피세포 유래 분비 단백질이고 Tie2는 내피세포와 그 전구세포에 주로 발현하며 태반과 폐에서 발견된다. 정상 혈관 유지와 림프관 기능에 필요하다(결손 마우스 림프 결함, 사람 기능 상실 림프부종). 조직별 단일세포 발현 분포는 이번에 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S8"
+          ],
+          "note": "조직별 발현은 미조회."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "faricimab 라벨은 안내염과 망막박리, 안압 상승, 동맥 혈전색전 잠재 위험, 망막 혈관염과 혈관 폐쇄를 경고한다. 가장 흔한 이상반응은 백내장 15퍼센트와 결막 출혈 8퍼센트다(전체 적응증 통합).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ]
+        },
+        {
+          "text": "trebananib은 위약 대비 부종 64퍼센트 대 28퍼센트, 치료 중단 17퍼센트 대 6퍼센트였고 3등급 이상 복수 11퍼센트 대 8퍼센트였다. 출혈은 오히려 적었다(10퍼센트 대 17퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "안구 내 항-VEGF 계열 전반의 경고(안내염, 망막박리, 안압, 동맥 혈전색전)가 faricimab 라벨에도 적혀 있다. 이중특이로 인한 추가 독성 신호는 라벨 이상반응 표에서 aflibercept와 비슷한 수준이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ],
+          "note": "라벨 Table 1의 faricimab과 aflibercept 비율은 시험 간 직접 비교가 아니다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거는 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "faricimab 6 mg 고정 용량과 투여 간격으로 쓰이며 용량 범위 시험 자료는 이번에 확인하지 않았다."
+      },
+      "toxicity_items": [
+        {
+          "event": "백내장",
+          "rate": "15퍼센트(DME 근거 faricimab 군), 대조 aflibercept DME 12퍼센트",
+          "drug": "faricimab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 Table 1. 안구 내 투여 시험 간 비교가 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "결막 출혈",
+          "rate": "7-8퍼센트(AMD와 DME), RVO는 3퍼센트",
+          "drug": "faricimab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 Table 1.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "부종(전신)",
+          "rate": "64퍼센트(위약 28퍼센트)",
+          "drug": "trebananib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TRINOVA-1 본문. Ang1과 Ang2 모두 차단하는 약물이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "이상반응에 따른 치료 중단",
+          "rate": "17퍼센트(위약 6퍼센트)",
+          "drug": "trebananib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TRINOVA-1 본문.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "nAMD와 DME 합산 환자 수",
+          "value": "4,000만 명 초과(J&J 발표 인용)",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S19"
+          ],
+          "variant_ids": [
+            "V2",
+            "V3"
+          ],
+          "note": "회사 보도자료의 전 세계 합산 환자 수 주장이며 독립 역학 출처를 확인하지 못했다. 추정 산출은 하지 않았다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "faricimab(Vabysmo)",
+          "criterion": "바이오마커 요건 없음. 적응증은 nAMD, DME, RVO 후 황반부종으로 정의",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "OLN324(3상)",
+          "criterion": "미확인. 등록 기준은 이번에 열람하지 않았다",
+          "assay": "미확인",
+          "source_ids": [
+            "S21"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 적응증은 동반진단을 요구하지 않는다. 광간섭단층촬영과 형광 혈관 조영이 질환 평가에 쓰인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S19"
+          ],
+          "note": "출처를 확보하지 못했다. 추정하지 않는다. 확보되면 산출식(질환별 환자 수, 치료 비율, 이중특이 점유율)을 note에 적는다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준일 2026-12-25. 검색: ClinicalTrials.gov query.intr에 OLN324, MT-103, MMT-205, faricimab, trebananib, vanucizumab, nesvacumab, razuprotafib, AKB-9778, rebastinib를 넣었고 query.term에 Ang-2 VEGF bispecific, angiopoietin-2, Tie2 agonist를 넣었다. FDA 승인은 openFDA drugsfda로 확인했다. 연구자 주도 임상은 집계에서 제외했다(faricimab 관련 약 30건 다수). Tie2 키나제 저해제(rebastinib)는 Tie2를 억제하는 약물이어서 제외했다. 중국 등 다른 Ang2 x VEGF 후보(예: GenSci148 1상 NCT07817615는 표적 미확인)는 전수 조사하지 못했다.",
+      "programs": [
+        {
+          "drug": "faricimab(Vabysmo)",
+          "company": "Genentech(Roche)",
+          "modality": "VEGF-A x Ang2 이중특이 항체(안구 내)",
+          "highest_phase": "승인",
+          "indication": "nAMD, DME, RVO 후 황반부종",
+          "status": "FDA 승인(2022-01-28). 라벨 효력일 2026-11-13. 다른 지역 승인은 이번에 확인하지 않았다.",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S42",
+            "S44",
+            "S46"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "approved_regions": [
+            "미국"
+          ],
+          "note": "VEGFA 파일에도 수록되어 있다. 이 파일을 Ang2 쪽 주 항목으로 본다."
+        },
+        {
+          "drug": "OLN324",
+          "company": "Ollin Biosciences(Johnson & Johnson이 인수 발표, 종결 미확인)",
+          "modality": "VEGF-A x Ang2 이중특이 미니바디(안구 내)",
+          "highest_phase": "3상",
+          "indication": "nAMD(aflibercept 또는 ranibizumab 대조), DME(aflibercept 대조)",
+          "status": "3상 4건(NCT07816315, NCT07816289 nAMD, NCT07842016, NCT07841899 DME)이 2026-10과 11월 시작 또는 시작 예정. 1b상(NCT07484074)은 2025-12 완료, 결과 미게시",
+          "source_ids": [
+            "S21",
+            "S22",
+            "S23",
+            "S24",
+            "S25",
+            "S19"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "ClinicalTrials.gov 스폰서는 Ollin이다. 등록 시점과 종결 시점의 스폰서 변경은 확인하지 못했다."
+        },
+        {
+          "drug": "MT-103(MMT-205)",
+          "company": "맵틱스와 큐라클(발명), Memento Medicines(라이선스)",
+          "modality": "Tie2 작용 항체 x VEGF 이중특이(융합)",
+          "highest_phase": "전임상",
+          "indication": "nAMD, DME",
+          "status": "Memento Medicines가 2026-06 시리즈 A 9,300만 달러 조달, 2027 임상 개시 예상(회사 발표)",
+          "source_ids": [
+            "S26",
+            "S30"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "한국 언론은 Ang-2도 억제한다고 서술하나 논문은 Tie2 작용과 VEGF 중화로 기재한다."
+        },
+        {
+          "drug": "razuprotafib(AKB-9778)",
+          "company": "EyePoint(전 Aerpio)",
+          "modality": "VE-PTP 저해 소분자(Tie2 간접 활성화)",
+          "highest_phase": "2상",
+          "indication": "비증식성 당뇨망막병증, 고안압 또는 개방각 녹내장",
+          "status": "2상 TIME-2b(NCT03197870, 2019-02 완료)와 녹내장 2상(NCT04405245, 2020-11 완료). 이후 개발 현황과 결과는 미확인",
+          "source_ids": [
+            "S40",
+            "S41"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "drug": "nesvacumab(REGN910)",
+          "company": "Regeneron",
+          "modality": "항-Ang2 항체(aflibercept 병용)",
+          "highest_phase": "2상",
+          "indication": "DME",
+          "status": "RUBY 2상 완료. aflibercept 대비 추가 시력 이득 없음. 이후 개발은 미확인",
+          "source_ids": [
+            "S32",
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "trebananib(AMG 386)",
+          "company": "Amgen",
+          "modality": "Ang1과 Ang2 차단 펩티바디",
+          "highest_phase": "3상",
+          "indication": "재발 난소암",
+          "status": "TRINOVA-1 3상 무진행생존 충족, 전체생존 비유의. TRINOVA-3 종결. 승인 없음",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S36",
+            "S37"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "vanucizumab(RO5520985)",
+          "company": "Roche",
+          "modality": "VEGF-A x Ang2 이중특이 항체(전신)",
+          "highest_phase": "2상",
+          "indication": "전이성 대장암 1차",
+          "status": "McCAVE 2상(NCT02141295) 종결. bevacizumab 대비 무진행생존 이득 없음",
+          "source_ids": [
+            "S38",
+            "S39"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "faricimab(TENAYA와 LUCERNE, nAMD)",
+        "trial_id": "NCT03823287",
+        "metrics": [
+          {
+            "name": "평균 시력 변화(40, 44, 48주 평균) 차이",
+            "value": "0.7",
+            "unit": "자(ETDRS letters)",
+            "arm": "faricimab 대 aflibercept 2 mg 8주 간격",
+            "population": "nAMD 치료 경험 없음 TENAYA",
+            "trial_id": "NCT03823287",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "ci": "95% CI -1.1 ~ 2.5",
+            "effect_measure": "other",
+            "note": "비열등성 한계 4자. LUCERNE(NCT03823300)는 0.0자(-1.7 ~ 1.8)."
+          },
+          {
+            "name": "평균 시력 변화 faricimab 조정 평균",
+            "value": "5.8",
+            "unit": "자(ETDRS letters)",
+            "arm": "faricimab 최대 16주 간격",
+            "population": "TENAYA",
+            "trial_id": "NCT03823287",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "ci": "95% CI 4.6-7.1",
+            "effect_measure": "other"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안구 이상반응 비율은 faricimab과 aflibercept가 비슷했다(TENAYA 36.3퍼센트 대 38.1퍼센트, LUCERNE 40.2퍼센트 대 36.2퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "faricimab(YOSEMITE와 RHINE, DME)",
+        "trial_id": "NCT03622580",
+        "metrics": [
+          {
+            "name": "1년 평균 시력 변화(48, 52, 56주 평균) 차이, faricimab 8주 간격 대 aflibercept",
+            "value": "-0.2",
+            "unit": "자(ETDRS letters)",
+            "arm": "faricimab 8주 간격 대 aflibercept 8주 간격",
+            "population": "DME YOSEMITE",
+            "trial_id": "NCT03622580",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "ci": "97.52% CI -2.0 ~ 1.6",
+            "effect_measure": "other",
+            "note": "비열등성 한계 4자. RHINE(NCT03622593)은 1.5자(-0.1 ~ 3.2)."
+          },
+          {
+            "name": "faricimab 개인별 간격(PTI) 대 aflibercept 시력 차이",
+            "value": "0.7",
+            "unit": "자(ETDRS letters)",
+            "arm": "faricimab PTI 대 aflibercept 8주 간격",
+            "population": "DME YOSEMITE",
+            "trial_id": "NCT03622580",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "ci": "97.52% CI -1.1 ~ 2.5",
+            "effect_measure": "other",
+            "note": "RHINE은 0.5자(-1.1 ~ 2.1)."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "라벨 통합 안전성 모집단은 faricimab 2,567명(3상 6건)이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "faricimab(BALATON와 COMINO, RVO)",
+        "trial_id": "NCT04740905",
+        "metrics": [
+          {
+            "name": "24주 시력 변화 faricimab 조정 평균(BALATON)",
+            "value": "16.9",
+            "unit": "자(ETDRS letters)",
+            "arm": "faricimab 6 mg 4주 간격 24주",
+            "population": "분지 RVO 황반부종 BALATON",
+            "trial_id": "NCT04740905",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "ci": "95.03% CI 15.7-18.1",
+            "effect_measure": "other",
+            "note": "aflibercept 대조는 17.5자(16.3-18.6). 비열등. COMINO(NCT04740931)는 16.9자 대 17.3자."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안구 이상반응 비율은 BALATON faricimab 16.3퍼센트 대 aflibercept 20.4퍼센트, COMINO 23.0퍼센트 대 27.7퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "nesvacumab + aflibercept(RUBY, DME)",
+        "trial_id": "NCT02712008",
+        "metrics": [
+          {
+            "name": "12주 BCVA 변화(저용량 병용, 고용량 병용, aflibercept)",
+            "value": "6.8, 8.5, 8.8",
+            "unit": "자(ETDRS letters)",
+            "arm": "nesvacumab 3 mg 또는 6 mg + aflibercept 대 aflibercept 2 mg",
+            "population": "DME 302안",
+            "trial_id": "NCT02712008",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ],
+            "effect_measure": "other",
+            "note": "논문 결론은 추가 시력 이득 없음. 중심 망막 두께 감소는 병용군에서 더 컸다(명목 P 값)."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "안전성은 군 간 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "trebananib(TRINOVA-1, 난소암)",
+        "trial_id": "NCT01204749",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "7.2",
+            "unit": "개월",
+            "arm": "trebananib 15 mg/kg + weekly paclitaxel",
+            "population": "재발 상피성 난소암(n=919)",
+            "trial_id": "NCT01204749",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ],
+            "ci": "95% CI 5.8-7.4",
+            "effect_measure": "median",
+            "note": "위약군 5.4개월(4.3-5.5), 위험비 0.66(0.57-0.77)."
+          },
+          {
+            "name": "전체생존 중앙값",
+            "value": "19.3",
+            "unit": "개월",
+            "arm": "trebananib 대 위약",
+            "population": "TRINOVA-1 최종 분석(ITT)",
+            "trial_id": "NCT01204749",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S35"
+            ],
+            "effect_measure": "median",
+            "note": "위약군 18.3개월, 위험비 0.95(0.81-1.11), P=0.52."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "부종 64퍼센트(위약 28퍼센트), 치료 중단 17퍼센트(6퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "vanucizumab(McCAVE, 대장암)",
+        "trial_id": "NCT02141295",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비(vanucizumab 대 bevacizumab)",
+            "value": "1.00",
+            "unit": "해당 없음",
+            "arm": "vanucizumab 2,000 mg + mFOLFOX-6 대 bevacizumab 5 mg/kg",
+            "population": "미치료 전이성 대장암(n=189)",
+            "trial_id": "NCT02141295",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S38"
+            ],
+            "ci": "95% CI 0.64-1.58",
+            "effect_measure": "hazard_ratio"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응은 군 간 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S38"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "aflibercept 2 mg 8주 간격(faricimab 3상 대조군, nAMD와 DME)",
+        "trial_id": "NCT03823287",
+        "metrics": [
+          {
+            "name": "평균 시력 변화(40, 44, 48주 평균)",
+            "value": "5.1",
+            "unit": "자(ETDRS letters)",
+            "arm": "aflibercept 2 mg 8주 간격",
+            "population": "TENAYA nAMD",
+            "trial_id": "NCT03823287",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "ci": "95% CI 3.9-6.4",
+            "effect_measure": "other",
+            "note": "LUCERNE는 6.6자. 승인 항-VEGF 약물 전체 비교는 VEGFA 파일 참조."
+          }
+        ],
+        "source_ids": [
+          "S14",
+          "S42"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "nesvacumab + aflibercept(Regeneron, DME)",
+        "stage_stopped": "2상 RUBY 완료 후 후속 개발 확인되지 않음",
+        "reason": {
+          "text": "aflibercept 대비 추가 시력 이득이 없었다. 해부학 지표(중심 망막 두께)만 병용군에서 더 크게 줄었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        "source_ids": [
+          "S32",
+          "S33"
+        ]
+      },
+      {
+        "program": "vanucizumab(Roche, 대장암)",
+        "stage_stopped": "2상 McCAVE 종결",
+        "reason": {
+          "text": "bevacizumab 대비 무진행생존 위험비 1.00이었고 기저 Ang-2는 예후 인자였으나 치료 효과 예측 인자는 아니었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ]
+        },
+        "source_ids": [
+          "S38",
+          "S39"
+        ]
+      },
+      {
+        "program": "trebananib(Amgen, 난소암)",
+        "stage_stopped": "3상 TRINOVA-1 후 승인 신청 확인되지 않음, TRINOVA-3 종결",
+        "reason": {
+          "text": "무진행생존은 개선했으나 전체생존은 유의하지 않았다(위험비 0.95). 개발 종료 사유 자체는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S37"
+          ]
+        },
+        "source_ids": [
+          "S34",
+          "S35",
+          "S37"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "안과 이중특이 영역은 승인 약물(faricimab)과 대형사 3상(OLN324)이 선점해 후발 진입 여지가 좁다. 후발은 효능 우월성이나 연장 투여(16주를 넘는 간격)를 보여야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S19",
+          "S21"
+        ]
+      },
+      {
+        "text": "Tie2 직접 작용 항체는 임상 진입 전이어서 모달리티 공백이다. 다만 근거가 단일 그룹의 마우스 자료이고 Memento가 2027 임상 개시를 계획하고 있어 선점 여부가 곧 갈린다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S30"
+        ]
+      },
+      {
+        "text": "종양 Ang2 접근은 trebananib과 vanucizumab 모두 승인에 이르지 못해 진입 동기가 약하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S35",
+          "S38"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "OLN324 3상 1차 평가변수(BCVA) 결과(nAMD NCT07816315 예상 1차 완료 2028-12-15)",
+        "why_it_matters": "비열등성이 재현되면 Ang2와 VEGF 이중 차단 모달리티의 두 번째 승인 경로이고, 미니바디 형식의 액 조절 개선 주장이 검증된다.",
+        "expected_date": "2028-12-15(예상)",
+        "source_ids": [
+          "S21",
+          "S19"
+        ]
+      },
+      {
+        "event": "MMT-205(MT-103) 임상 개시와 첫 사람 자료",
+        "why_it_matters": "Tie2 직접 작용이 Ang2 중화보다 낫다는 가설이 사람에서 처음 시험된다.",
+        "expected_date": "2027(회사 예상)",
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Ollin Biosciences",
+        "country": "미국",
+        "stage": "OLN324 3상(Johnson & Johnson이 인수 발표, 종결 미확인)",
+        "funding": {
+          "text": "J&J가 선급 22억 달러에 인수하기로 발표했고 Blackstone Life Sciences가 OLN324 3상 개발을 최대 7.5억 달러로 지원하기로 했다(인수 종결 조건).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        "source_ids": [
+          "S19"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "Memento Medicines",
+        "country": "미국",
+        "stage": "MMT-205(구 MT-103) IND 가능 시험 중",
+        "funding": {
+          "text": "2026-06 시리즈 A 9,300만 달러를 Forbion, RA Capital, Avego BioScience Capital 공동 주도로 조달했다(회사 발표).",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S30"
+          ]
+        },
+        "source_ids": [
+          "S30"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "맵틱스(MabTics)",
+        "country": "한국",
+        "stage": "MT-103 발명 회사(대전)",
+        "funding": {
+          "text": "조달 정보를 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S26",
+          "S27"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "큐라클",
+        "country": "한국",
+        "stage": "MT-103 공동 개발과 수익 배분 50대 50, 맵틱스 지분 19.5퍼센트 보유(보도)",
+        "funding": {
+          "text": "보도에 따른 선급 몫 400만 달러(현금 325만, Memento 지분 75만). 상장 여부는 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S28",
+            "S27"
+          ]
+        },
+        "source_ids": [
+          "S28",
+          "S27"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-11-16",
+        "licensor": "해당 없음(Ollin Biosciences 지분 인수)",
+        "licensee": "Johnson & Johnson",
+        "asset": "Ollin Biosciences 전체와 OLN324(VEGF x Ang2 이중특이 미니바디, 3상)",
+        "upfront": "22억 달러(인수 대가 선급)",
+        "milestones": "규제와 상업 마일스톤 최대 약 11.25억 달러. 별도 계약으로 Blackstone Life Sciences가 OLN324 3상 개발에 총 7.5억 달러를 여러 해에 걸쳐 지급하고 마일스톤과 한 자릿수 로열티를 받을 자격이 있다(인수 종결 조건)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19",
+          "S20"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "선급 22억 + 마일스톤 최대 약 11.25억 = 약 33.25억 달러(작성자 산술, 원문은 합계를 적지 않음)",
+        "date_precision": "day",
+        "note": "원문(J&J 보도자료)에서 확인한 것은 선급 22억 달러와 마일스톤 최대 약 11.25억 달러다. 딜북의 33.25억은 두 금액의 합산값이고 22억은 선급만이다. 합계 표기는 원문에 없고 Bloomberg Government 헤드라인(3.33 billion)이 같은 합산을 보여 준다. Blackstone 7.5억 달러는 개발 자금 지원으로 합산하지 않았다. 종결은 2026 말 예정으로 발표되었고 종결 여부는 확인하지 못했다. 회사 전체 인수이며 OLN324 한 자산만의 가치가 아니다."
+      },
+      {
+        "date": "2026-05(보도 기준 5월 10일 체결, 정확한 일자 미확인)",
+        "licensor": "맵틱스와 큐라클",
+        "licensee": "Memento Medicines",
+        "asset": "MT-103(MMT-205), Tie2 작용 x VEGF 이중특이, 전임상, 전 세계 독점 권리",
+        "upfront": "800만 달러(언론 보도 기준. 큐라클 몫 400만 달러, 현금 325만과 Memento 지분 75만)",
+        "milestones": "개발과 허가 마일스톤 8,225만 달러, 상업화 마일스톤 9억 8,750만 달러(언론 보도 기준). Memento 보도자료는 로열티를 포함한다고만 적고 금액을 적지 않았다",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S28",
+          "S27",
+          "S29",
+          "S30"
+        ],
+        "deal_type": "license",
+        "value_total": "약 10.78억 달러(8 + 82.25 + 987.5 = 1,077.75백만 달러, 작성자 산술. 한국 언론은 10.77억 또는 1조 5,600억 원으로 표기)",
+        "date_precision": "month",
+        "note": "금액 원문(큐라클 공시)을 열람하지 못해 원문 미열람이다. 언론 간 합계가 일치하지 않는다(한국경제는 10억 6,975만, 데일리메디와 데일리팜은 10억 7,775만과 10.77억). 개별 항목의 산술 합은 1,077.75백만 달러다. 큐라클과 맵틱스가 50대 50으로 나눈다는 보도가 있고 일부 기사는 상업화 마일스톤을 로열티로 잘못 표기했다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "특허를 조회하지 못했다. Amass PatentCore는 사용 한도 초과로 거부되는 환경으로 안내되어 조회를 시도하지 않았고 patents는 비워 두었다. 생물학적 제제라 Orange Book은 적용되지 않는다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "OLN324 3상이 aflibercept 대비 비열등성을 못 보이거나 faricimab과 차별되는 효능이나 내구성을 보이지 못하면 Ang2와 VEGF 이중 차단 후발 약물의 가치가 줄어든다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S21"
+        ]
+      },
+      {
+        "text": "Tie2 직접 작용이 사람에서 Ang2 중화 대비 이득이 없거나 Tie2 과활성 위험(TEK 기능 획득이 정맥 기형을 일으킴)이 드러나면 V3 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S2"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "J&J의 Ollin 인수 종결 공시",
+        "expected_date": "2026-12(발표 기준 종결 예정)",
+        "source_ids": [
+          "S19"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "MMT-205(MT-103) IND 신청과 1상 개시",
+        "expected_date": "2027",
+        "source_ids": [
+          "S30"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "OLN324 3상 4건 등록 진행(DME NCT07841899는 등록 전)",
+        "expected_date": "2027",
+        "source_ids": [
+          "S21",
+          "S24"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "faricimab의 내구성과 시력 결과에서 Ang2 차단의 기여는 VEGF 단독 차단과 어떻게 분리되었는가. 비열등성 3상으로 충분한 근거인가.",
+      "OLN324의 1b상 결과(NCT07484074)와 3상 설계(대조군, 투여 간격, 1차 평가변수)는 faricimab과 어떻게 다른가. J&J 인수 후 3상 일정이 유지되는가.",
+      "MT-103(MMT-205)의 Tie2 작용 효과가 Ang2 x VEGF 이중특이 대비 높다는 근거는 독립 그룹에서 재현되었는가. Tie2 과활성 안전성(정맥 기형 유전자 근거)은 평가되었는가.",
+      "약물별 작용 지점(Ang2 중화, VEGF와 Ang2 이중, Tie2 작용)의 귀속은 어떻게 정의했는가. 이중특이의 VEGFA 파일과의 이중 수록은 어떻게 처리하는가.",
+      "razuprotafib 2상 결과와 개발 현황은 어떠한가(NCT03197870, NCT04405245).",
+      "MT-103 딜 금액의 원문(큐라클 공시)과 보도 금액의 차이는 확인되었는가. 선급과 마일스톤 구성은 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "ANGPT2 표적의 임상적 타당성은 입증되었는가.",
+        "answer_logic": {
+          "text": "VEGF-A와 Ang2 이중특이 faricimab이 무작위 3상 6건에서 비열등성을 충족하고 FDA 승인을 받아 이중 차단으로는 입증되었다. 그러나 3상이 비열등성이고 Ang2 단독 추가 시험(nesvacumab, vanucizumab)은 음성이어서 Ang2 차단의 독립 가치는 입증되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S16",
+            "S32",
+            "S38",
+            "S18"
+          ]
+        },
+        "source_ids": [
+          "S14",
+          "S15",
+          "S16",
+          "S32",
+          "S38",
+          "S18"
+        ]
+      },
+      {
+        "question": "Tie2 직접 작용은 Ang2 중화와 어떻게 다른가.",
+        "answer_logic": {
+          "text": "Ang2 중화는 Tie2 길항을 풀어 간접으로 Tie2 신호를 올리고 Tie2 직접 작용은 수용체를 직접 켠다. MT-103 연구진은 직접 작용이 간접 활성화로는 부족하다고 보나 근거는 마우스 모델이며 사람 자료가 없다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "question": "J&J의 Ollin 거래 금액은 얼마인가.",
+        "answer_logic": {
+          "text": "선급 22억 달러와 마일스톤 최대 약 11.25억 달러로 합 33.25억 달러이고 별도로 Blackstone이 3상 개발에 7.5억 달러를 지원한다. 22억은 선급이며 총액이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        "source_ids": [
+          "S19"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "openFDA drugsfda와 label",
+        "type": "승인과 라벨 조회 API",
+        "vendor_or_source": "U.S. FDA",
+        "note": "VABYSMO BLA761235 승인일과 라벨 효력일 확인에 사용했다.",
+        "source_ids": [
+          "S18",
+          "S17"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상 등록 조회",
+        "vendor_or_source": "NIH/NLM",
+        "note": "OLN324 임상 5건과 faricimab, 비교 약물 임상 등록 정보 확인에 사용했다.",
+        "source_ids": [
+          "S21",
+          "S42"
+        ]
+      },
+      {
+        "name": "Open Targets Platform GraphQL",
+        "type": "타깃 연관과 마우스 표현형",
+        "vendor_or_source": "Open Targets",
+        "note": "ANGPT2와 TEK의 연관 질환과 표현형 조회에 사용했다.",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "9204896",
+        "title": "Angiopoietin-2, a natural antagonist for Tie2 that disrupts in vivo angiogenesis(Maisonpierre 1997)",
+        "why": "Ang2가 Tie2 길항 리간드임을 처음 보인 논문이다.",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "12361603",
+        "title": "Angiopoietin-2 is required for postnatal angiogenesis and lymphatic patterning(Gale 2002)",
+        "why": "Angpt2 결손 마우스의 혈관과 림프관 표현형이다.",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "15047628",
+        "title": "Angiopoietin-2 causes pericyte dropout in the normal retina(Hammes 2004)",
+        "why": "망막 Ang2 과발현과 당뇨망막병증의 연결 근거다.",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "27742718",
+        "title": "Targeting key angiogenic pathways with a bispecific CrossMAb optimized for neovascular eye diseases(Regula 2016)",
+        "why": "faricimab의 전임상 설계 근거다.",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "32908006",
+        "title": "Characterization of ANGPT2 mutations associated with primary lymphedema(Leppänen 2020)",
+        "why": "ANGPT2 변이와 사람 림프부종의 인과 근거다.",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "35085502",
+        "title": "TENAYA and LUCERNE: faricimab nAMD 3상(Heier 2022)",
+        "why": "faricimab nAMD 승인 근거 3상이다.",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "35085503",
+        "title": "YOSEMITE and RHINE: faricimab DME 3상(Wykoff 2022)",
+        "why": "faricimab DME 승인 근거 3상이다.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "38280653",
+        "title": "BALATON and COMINO: faricimab RVO 24주 결과(Tadayoni 2024)",
+        "why": "faricimab RVO 적응증 근거 3상이다.",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "35234673",
+        "title": "Nesvacumab plus aflibercept in DME: Phase 2 RUBY(Brown 2022)",
+        "why": "Ang2 단독 추가 시험의 음성 결과다.",
+        "source_ids": [
+          "S32"
+        ]
+      },
+      {
+        "pmid": "42321788",
+        "title": "A novel Tie2xVEGF bispecific antibody fusion(Kwon 2026)",
+        "why": "MT-103의 전임상 근거다. 개발사 소속 저자.",
+        "source_ids": [
+          "S26"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "Ang2 중화(리간드 차단)",
+      "category": "기타",
+      "description": {
+        "text": "분비된 리간드 Ang2에 결합해 수용체 Tie2(TEK) 결합을 막는 접근이다. VEGF 차단을 함께 하지 않는 단독 또는 추가 병용(nesvacumab, trebananib은 Ang1과 Ang2 모두 차단, 종양 개발력)을 포함한다. 종양 약물은 안과와 달리 전신 투여다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S32",
+          "S34",
+          "S7"
+        ]
+      },
+      "modalities": [
+        "항-Ang2 항체(nesvacumab, 개발 종료)",
+        "Ang1과 Ang2 차단 펩티바디(trebananib, 개발 종료)"
+      ],
+      "source_ids": [
+        "S32",
+        "S34",
+        "S7"
+      ],
+      "note": "작용 지점별 분리를 위해 변이 대신 작용 지점을 variants에 두었다. 유전자 변이로 약물 선택이 갈리지 않는다."
+    },
+    {
+      "id": "V2",
+      "name": "VEGF-A와 Ang2 이중 차단(안과 이중특이)",
+      "category": "기타",
+      "description": {
+        "text": "하나의 이중특이 항체로 VEGF-A와 Ang2를 동시에 중화한다. faricimab(승인), OLN324(3상, 미니바디 형식)가 해당한다. 종양용 vanucizumab(VEGF-A x Ang2)은 2상에서 종료되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S19",
+          "S38"
+        ]
+      },
+      "modalities": [
+        "VEGF-A x Ang2 이중특이 항체(안구 내)",
+        "VEGF-A x Ang2 이중특이 항체(전신, 종양, 개발 종료)"
+      ],
+      "source_ids": [
+        "S17",
+        "S19",
+        "S38"
+      ],
+      "note": "VEGF-A 쪽 근거와 안과 경쟁 약물 전체는 VEGFA 파일에 있고, 이 파일은 Ang2 쪽 기여와 이중특이 약물을 다룬다."
+    },
+    {
+      "id": "V3",
+      "name": "Tie2(TEK) 직접 작용 또는 활성화",
+      "category": "기타",
+      "description": {
+        "text": "리간드 Ang2가 아니라 수용체 Tie2를 직접 건드리는 접근이다. MT-103(MMT-205)은 Tie2 작용 항체와 VEGFR1/2 도메인을 융합한 Tie2 x VEGF 이중특이이고, razuprotafib는 Tie2를 탈인산화하는 VE-PTP(PTPRB)를 저해해 Tie2를 간접 활성화하는 소분자다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S30",
+          "S6",
+          "S40"
+        ]
+      },
+      "modalities": [
+        "Tie2 작용 항체 x VEGF 이중특이(MT-103, MMT-205)",
+        "VE-PTP 저해 소분자(razuprotafib, 안약 제형)"
+      ],
+      "source_ids": [
+        "S26",
+        "S30",
+        "S6"
+      ],
+      "note": "수용체 Tie2의 HGNC 기호는 TEK이다. 요청에 따라 TEK 파일은 만들지 않고 이 파일에 담았다. TEK 쪽 유전 근거(정맥 기형, 선천 녹내장)는 인과 질환 항목에 TEK 표기로 적었다."
+    }
+  ]
+}

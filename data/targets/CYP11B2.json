@@ -1,0 +1,3106 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "CYP11B2",
+    "hgnc_id": "HGNC:2592",
+    "approved_name": "cytochrome P450 family 11 subfamily B member 2",
+    "aliases": [
+      "Aldosterone synthase",
+      "CYP11BL",
+      "CPN2",
+      "P-450C18",
+      "P450aldo",
+      "ALDOS",
+      "Cytochrome P450 11B2, mitochondrial"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증을 가르는 아형 구분은 없다. 구분은 아형이 아니라 적응증 집단(고혈압, 원발 알도스테론증과 저레닌 고혈압, CKD, 심부전)에서 생긴다. Open Targets는 단백질 이소형 목록만 주고 아형별 약물 반응 자료는 없다.",
+    "ensembl_gene_id": "ENSG00000179142",
+    "uniprot": [
+      "P19099"
+    ],
+    "locus": "8번 염색체 142,910,424-142,917,943, 역방향(Open Targets 26.12 기준). 근접한 CYP11B1과 서열이 매우 유사하다(단백질 서열 유사성 93%, BrigHTN 논문 서술)",
+    "protein_family": "시토크롬 P450 11B 계열 미토콘드리아 효소(Open Targets 분류 Cytochrome P450 family 11B). 사람 CYP11B1(코르티솔 합성 11β-수산화효소)과 동계"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. lorundrostat 승인은 FDA 원문을 열람하지 못해 unverified로 둔다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "BAXFENDY(baxdrostat)": "2026-08-07",
+      "LOHYPTO(lorundrostat)": "미확인"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-25",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000179142",
+      "title": "Open Targets Platform CYP11B2 타깃 레코드. 데이터 릴리스 26.12 (조회 2026-12-25)",
+      "url": "https://platform.opentargets.org/target/ENSG00000179142",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-193993",
+      "title": "Reactome 경로 Mineralocorticoid biosynthesis (CYP11B2가 11DCORST, CORST, 18HCORST를 순차 산화해 알도스테론 생성). 데이터베이스 버전 99",
+      "url": "https://reactome.org/content/detail/R-HSA-193993",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-5579009",
+      "title": "Reactome 경로 Defective CYP11B2 causes CMO-1 deficiency. 데이터베이스 버전 99",
+      "url": "https://reactome.org/content/detail/R-HSA-5579009",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "fda_label",
+      "value": "NDA219878",
+      "title": "BAXFENDY(baxdrostat) 처방정보. openFDA 라벨 API 조회(effective_time 2026-08-07, version 4). NDA 219878",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219878Orig1s000lbl.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "fda_approval",
+      "value": "NDA219878",
+      "title": "Drugs@FDA(openFDA drugsfda) NDA 219878 BAXFENDY, ORIG-1 승인(AP) 2026-05-15, 신약(Type 1), 우선심사, 신청자 AstraZeneca",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219878Orig1s000ltr.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "nct",
+      "value": "NCT06034743",
+      "title": "BaxHTN: baxdrostat 미조절 및 저항성 고혈압 3상(796명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06034743",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "40888730",
+      "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension. N Engl J Med 2025 (Flack)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40888730/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "36342143",
+      "title": "Phase 2 Trial of Baxdrostat for Treatment-Resistant Hypertension. N Engl J Med 2023 (Freeman, BrigHTN)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36342143/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "41794437",
+      "title": "Effect of baxdrostat on ambulatory blood pressure in patients with resistant hypertension (Bax24): a phase 3, randomised, double-blind, placebo-controlled trial. Lancet 2026 (Azizi)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41794437/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "nct",
+      "value": "NCT06168409",
+      "title": "Bax24: baxdrostat 저항성 고혈압 24시간 활동혈압 3상(218명 등록). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06168409",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "40587141",
+      "title": "Lorundrostat in Participants With Uncontrolled Hypertension and Treatment-Resistant Hypertension: The Launch-HTN Randomized Clinical Trial. JAMA 2025 (Saxena)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40587141/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "nct",
+      "value": "NCT06153693",
+      "title": "Launch-HTN: lorundrostat 미조절 및 저항성 고혈압 3상(1,083명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06153693",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "40267417",
+      "title": "Lorundrostat Efficacy and Safety in Patients with Uncontrolled Hypertension. N Engl J Med 2025 (Laffin, Advance-HTN)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40267417/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "nct",
+      "value": "NCT05769608",
+      "title": "Advance-HTN: lorundrostat 미조절 고혈압 2상(285명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT05769608",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "42778148",
+      "title": "Results from the Phase 2 Explore-CKD Trial of lorundrostat, a novel aldosterone synthase inhibitor, in participants with uncontrolled hypertension, chronic kidney disease, and albuminuria. Kidney Int 2026 (Weir)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42778148/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT06150924",
+      "title": "Explore-CKD: lorundrostat에 SGLT2 억제제 병용, 고혈압과 CKD 2상 교차시험(60명 등록). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06150924",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "company_release",
+      "value": "Mineralys-2026-12-21",
+      "title": "Mineralys Therapeutics 보도자료 2026-12-21, FDA approves Mineralys Therapeutics' Lohypto (lorundrostat) for adults with hypertension not adequately controlled on other antihypertensive medications (BioSpace 재게재본)",
+      "url": "https://www.biospace.com/press-releases/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "press",
+      "value": "drugs.com-lohypto",
+      "title": "Drugs.com Lohypto FDA Approval History (First approved 2026-12-18, 페이지 갱신 2026-12-21). 2차 출처, NDA 번호 미기재",
+      "url": "https://www.drugs.com/history/lohypto.html",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "press",
+      "value": "fiercepharma-lohypto",
+      "title": "Fierce Pharma, Mineralys' Baxfendy challenger Lohypto passes FDA bar, bringing 2nd ASI to blood pressure (2차 출처)",
+      "url": "https://www.fiercepharma.com/pharma/mineralys-baxfendy-challenger-lohypto-passes-fda-bar-bringing-2nd-asi-blood-pressure",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "regulatory",
+      "value": "NDA221027",
+      "title": "FDA 승인서와 라벨 PDF 주소(Lohypto, NDA 221027). 웹 검색 결과 목록에 주소만 확인했고 원문은 열람하지 못했다(원문 미열람)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221027s000lbl.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT07007793",
+      "title": "BaxPA: baxdrostat 원발 알도스테론증 3상(246명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT07007793",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT06268873",
+      "title": "baxdrostat과 dapagliflozin 병용 CKD 진행 3상(2,554명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06268873",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT06742723",
+      "title": "BaxDuo-Pacific: baxdrostat과 dapagliflozin 신장 결과와 심혈관 사망 3상(5,000명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06742723",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT07222917",
+      "title": "BaxDuo-Baltic: baxdrostat과 dapagliflozin CKD 알부민뇨 2b상(222명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT07222917",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT06677060",
+      "title": "Prevent-HF: baxdrostat과 dapagliflozin 심부전 발생과 심혈관 사망 3상(11,300명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06677060",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT06531824",
+      "title": "EASi-KIDNEY: vicadrostat(BI 690517)과 empagliflozin CKD 3상(8,371명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06531824",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT06424288",
+      "title": "EASi-HF Preserved: vicadrostat과 empagliflozin 심부전 3상(6,712명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06424288",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT06935370",
+      "title": "EASi-HF Reduced: vicadrostat과 empagliflozin 심부전 3상(4,200명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06935370",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT07064473",
+      "title": "EASi-PROTKT: vicadrostat과 empagliflozin 3상(11,800명, 제2형 당뇨병, 고혈압, 심혈관 위험). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT07064473",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT05182840",
+      "title": "BI 690517 단독 및 empagliflozin 병용 CKD 2상(714명). ClinicalTrials.gov 레코드와 게시 결과",
+      "url": "https://clinicaltrials.gov/study/NCT05182840",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "38618204",
+      "title": "Safety and efficacy of once-daily dexfadrostat phosphate in patients with primary aldosteronism: a randomised, parallel group, multicentre, phase 2 trial. EClinicalMedicine 2024 (Mulatero)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38618204/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT04007406",
+      "title": "DP13(dexfadrostat) 원발 알도스테론증 2상(35명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT04007406",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "pmid",
+      "value": "20837883",
+      "title": "Aldosterone synthase inhibition with LCI699: a proof-of-concept study in patients with primary aldosteronism. Hypertension 2010 (Amar)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20837883/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "pmid",
+      "value": "1303253",
+      "title": "Hereditary hypertension caused by chimaeric gene duplications and ectopic expression of aldosterone synthase. Nat Genet 1992 (Lifton)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1303253/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "1731223",
+      "title": "A chimaeric 11 beta-hydroxylase/aldosterone synthase gene causes glucocorticoid-remediable aldosteronism and human hypertension. Nature 1992 (Lifton)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1731223/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "21311022",
+      "title": "K+ channel mutations in adrenal aldosterone-producing adenomas and hereditary hypertension. Science 2011 (Choi)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21311022/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "pmid",
+      "value": "23913001",
+      "title": "Somatic and germline CACNA1D calcium channel mutations in aldosterone-producing adenomas and primary aldosteronism. Nat Genet 2013 (Scholl)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23913001/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "pmid",
+      "value": "42992398",
+      "title": "Prevalence of low-renin hypertension: a systematic review and meta-analysis. J Hypertens 2027 (Shah)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42992398/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "42625106",
+      "title": "Baxdrostat: First Approval. Drugs 2026 (Blair)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42625106/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "42307048",
+      "title": "Baxdrostat versus osilodrostat: steroid biosynthesis in human adrenocortical cells. Endocr Connect 2026 (Taki)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42307048/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "fda_label",
+      "value": "ISTURISA",
+      "title": "ISTURISA(osilodrostat) 처방정보. openFDA 라벨 API 조회(effective_time 2025-11-18). CYP11B1 억제 코르티솔 합성 억제제",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:osilodrostat",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "company_release",
+      "value": "AstraZeneca-2023-01-09",
+      "title": "AstraZeneca 보도자료 2023-01-09, AstraZeneca to acquire CinCor Pharma to strengthen cardiorenal pipeline",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2023/astrazeneca-acquire-cincor-for-cardiorenal-asset.html",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "company_release",
+      "value": "Mineralys-2026-06-03",
+      "title": "Mineralys Therapeutics 보도자료 2026-06-03, Repurchase of Royalty Obligations in Tanabe License Agreement and Concurrent Financing",
+      "url": "https://ir.mineralystx.com/news-events/press-releases/detail/104/mineralys-therapeutics-announces-repurchase-of-royalty",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT06336356",
+      "title": "baxdrostat 8주 투여 후 ACTH 자극 코르티솔 예비능 2상(48명). ClinicalTrials.gov 레코드(결과 게시됨, 수치 미열람)",
+      "url": "https://clinicaltrials.gov/study/NCT06336356",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "42853164",
+      "title": "Genetic Association of Aldosterone Synthase Inhibition With Cardiac Structure, Function, and Heart Failure. JACC Heart Fail 2026 (Xiang). 제목 수준 확인, 초록 미열람",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42853164/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT07654140",
+      "title": "SAL0140(Shenzhen Salubris) 미조절 고혈압 2상(252명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT07654140",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT07833098",
+      "title": "VB19055(Zhejiang Yangli) 고혈압 2상(240명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT07833098",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT07152444",
+      "title": "QLS1410(Qilu) 건강인과 경증 본태성 고혈압 1상(78명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT07152444",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S49",
+      "type": "press",
+      "value": "AstraZeneca-CHMP-2026",
+      "title": "AstraZeneca 보도 제목, Baxfendy (baxdrostat) recommended for approval in the EU for the treatment of adults with hypertension. 제목만 확인, 날짜와 본문 미열람",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/baxfendy-recommended-for-approval-in-the-eu.html",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S50",
+      "type": "pmid",
+      "value": "41451765",
+      "title": "Association between CYP11B2 rs1799998 genetic variant with essential hypertension and antihypertensive response. Per Med 2025 (Abdelrazaq). 제목 수준 확인",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41451765/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S51",
+      "type": "pmid",
+      "value": "28692307",
+      "title": "Association of the -344T/C polymorphism in aldosterone synthase gene promoter with left ventricular structure in Chinese Han: A meta-analysis. Clin Exp Hypertens 2017 (Yin). 제목 수준 확인",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28692307/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S52",
+      "type": "pmid",
+      "value": "41426917",
+      "title": "Aldosterone Synthase Deficiency Type I in a Neonate: Diagnostic, Genetic, and Therapeutic Insights From a Novel CYP11B2 Variant. Cureus 2025 (Khalifa). 제목 수준 확인",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41426917/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S53",
+      "type": "nct",
+      "value": "NCT06344104",
+      "title": "BaxAsia: baxdrostat 미조절 및 저항성 고혈압 3상(326명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06344104",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S54",
+      "type": "nct",
+      "value": "NCT05968430",
+      "title": "lorundrostat 장기 공개 연장시험 3상(1,076명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT05968430",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S55",
+      "type": "pmid",
+      "value": "35139664",
+      "title": "Genetics of Primary Aldosteronism. Hypertension 2022 (Scholl). 제목 수준 확인",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35139664/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S56",
+      "type": "nct",
+      "value": "NCT07686120",
+      "title": "BaxNoD: baxdrostat 이뇨제 미사용 중국 미조절 고혈압 3b상(286명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT07686120",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S57",
+      "type": "nct",
+      "value": "NCT06785454",
+      "title": "lorundrostat 폐쇄성 수면무호흡 동반 고혈압 2상(48명). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT06785454",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S58",
+      "type": "nct",
+      "value": "NCT00758524",
+      "title": "LCI699(osilodrostat) 본태성 고혈압 2상(628명, 2009 완료). ClinicalTrials.gov 레코드",
+      "url": "https://clinicaltrials.gov/study/NCT00758524",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 고혈압(두 가지 이상 약제에도 미조절 또는 저항성, 레닌 구분 없음)",
+      "category": "기타",
+      "description": {
+        "text": "baxdrostat와 lorundrostat의 3상 시험은 2제 이상 항고혈압제를 쓰는 미조절 고혈압과 저항성 고혈압 성인을 대상으로 했고 레닌 수치나 원발 알도스테론증 여부로 선별하지 않았다. baxdrostat 승인 적응증도 다른 약제로 조절되지 않는 성인 고혈압이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S6",
+          "S7",
+          "S12",
+          "S11"
+        ],
+        "note": "변이가 아니라 적응증 단위로 나누어 category를 기타로 둔다."
+      },
+      "source_ids": [
+        "S4",
+        "S7",
+        "S11",
+        "S5"
+      ],
+      "biomarker": "선정 기준은 시험별로 다름. BaxHTN은 좌위 SBP 140 이상 170 미만, 2제 이상(이뇨제 포함), eGFR 45 이상, 혈청 칼륨 3.5 이상 5.0 미만(라벨 기재). 레닌 선별 없음",
+      "modalities": [
+        "저분자 경구 알도스테론 합성효소 억제제"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "V2 원발 알도스테론증과 저레닌 고혈압",
+      "category": "기타",
+      "description": {
+        "text": "원발 알도스테론증(PA)은 알도스테론이 레닌과 무관하게 과다 생성되는 질환이고 저레닌 고혈압은 PA 진단 기준을 채우지 않으면서 레닌이 낮은 집단이다. 저레닌 고혈압의 합산 유병률은 고혈압 환자 중 32%(95% CI 28-35%)이고 PA 배제 확인 시험만 보면 27%였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S38"
+        ],
+        "note": "저레닌 정의는 직접 레닌 농도 10 mU/L 미만 또는 혈장 레닌 활성 1 ng/mL/h 미만(메타분석 서술)."
+      },
+      "source_ids": [
+        "S38",
+        "S21",
+        "S31",
+        "S33"
+      ],
+      "prevalence": [
+        {
+          "name": "저레닌 고혈압 합산 유병률",
+          "value": "32",
+          "unit": "%",
+          "population": "고혈압 환자 56개 연구, 13,210명",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "ci": "95% CI 28-35%, I2 94%",
+          "effect_measure": "proportion",
+          "note": "PA 배제 확인 시험으로 한정하면 27%(95% CI 25-29%). 흑인 비율 70% 초과 연구에서는 47%."
+        }
+      ],
+      "biomarker": "레닌 억제와 알도스테론 상승(알도스테론 레닌 비). BaxPA는 8주 SBP와 기저 레닌 이상 환자의 레닌 정상화를 1차 평가변수로 둔다(ClinicalTrials.gov)",
+      "modalities": [
+        "저분자 경구 알도스테론 합성효소 억제제"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "V3 만성 신장병(CKD, 고혈압 동반 또는 알부민뇨)",
+      "category": "기타",
+      "description": {
+        "text": "CKD 시험은 SGLT2 억제제(dapagliflozin 또는 empagliflozin)를 기본으로 두고 알도스테론 합성효소 억제제를 더하는 설계가 많다. 평가변수는 알부민뇨, eGFR 변화, 신장 복합 결과다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S23",
+          "S26",
+          "S30",
+          "S16"
+        ],
+        "note": "승인된 CKD 적응증은 없다."
+      },
+      "source_ids": [
+        "S22",
+        "S23",
+        "S26",
+        "S30",
+        "S16"
+      ],
+      "biomarker": "알부민뇨(UACR)와 eGFR. 시험별 기준은 확인하지 못했다",
+      "modalities": [
+        "저분자 경구 억제제 + SGLT2 억제제 병용"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "V4 심부전(발생 예방과 치료)",
+      "category": "기타",
+      "description": {
+        "text": "baxdrostat는 dapagliflozin 병용으로 심부전 발생과 심혈관 사망 예방 3상(11,300명)을 진행 중이고, vicadrostat는 empagliflozin 병용으로 박출률 보존과 감소 심부전 3상을 진행 중이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S27",
+          "S28"
+        ],
+        "note": "결과 보고된 무작위 자료는 확인하지 못했다."
+      },
+      "source_ids": [
+        "S25",
+        "S27",
+        "S28"
+      ],
+      "biomarker": "미확인",
+      "modalities": [
+        "저분자 경구 억제제 + SGLT2 억제제 병용"
+      ]
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "CYP11B2는 2026년에 baxdrostat가 FDA 승인(2026-05-15, 확인)을 받아 무작위 3상(BaxHTN, Bax24)으로 가설이 입증된 표적이며 lorundrostat도 승인이 보도되었으나 FDA 원문은 미열람이다. 위험은 CYP11B1 교차 억제(코르티솔)가 승인 용량에서는 관찰되지 않은 대신 고칼륨혈증과 저나트륨혈증을 모니터링해야 하는 점이고, 후발 진입 여지는 원발 알도스테론증과 저레닌 고혈압 전용 적응증, CKD와 심부전 결과 시험에 남아 있으나 이 영역은 이미 AstraZeneca, Boehringer Ingelheim의 3상이 선점했다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S4",
+        "S5",
+        "S7",
+        "S9",
+        "S17"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "고칼륨혈증이 계열 대표 이상반응이다. baxdrostat 라벨의 12주 위약 대조 합산에서 고칼륨혈증은 2 mg 10.2%, 1 mg 6.6%, 위약 2.5%이고 고칼륨혈증으로 인한 영구 중단은 2 mg 1.8%(8명), 1 mg 0.6%(2명), 위약 0%였다. 혈청 칼륨 5.5 mEq/L 초과는 12.2%, 6.3%, 0.9%였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "lorundrostat Advance-HTN(2상)에서 칼륨 6.0 mmol/L 초과가 고정 용량군 5%, 용량 조절군 7%, 위약군 0%였다. 3상 Launch-HTN에서 고칼륨혈증으로 인한 중단은 50 mg군 2명(0.37%)이었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S11"
+        ]
+      },
+      {
+        "text": "CYP11B1(코르티솔 합성)과 효소 서열 유사성이 93%여서 선택성이 약물 차별점이다. 비선택 CYP11B1 억제제인 osilodrostat의 라벨에는 저코르티솔혈증과 생명을 위협할 수 있는 부신 기능부전 경고가 있다. baxdrostat 라벨은 ACTH 자극 코르티솔에 영향이 없었다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S41",
+          "S4"
+        ]
+      },
+      {
+        "text": "baxdrostat 위약 대비 eGFR 감소가 2 mg 8.0, 1 mg 7.1 mL/min/1.73 m2였고 라벨은 혈역학적 효과로 해석한다. CKD와 심부전 집단의 장기 안전성은 결과 시험(2027년 이후)에서 확인된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "lorundrostat 승인은 FDA 원문(NDA 221027 라벨과 승인서)을 열람하지 못했다. 승인일은 회사 발표 2026-12-21, 2차 출처 2026-12-18로 어긋나 확정하지 않았다.",
+        "kind": "company",
+        "certainty": "unverified",
+        "source_ids": [
+          "S17",
+          "S18",
+          "S20"
+        ],
+        "note": "원문 미열람. 라벨 수치(이상반응률, 중단율)는 확인하지 못했다."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "lorundrostat(Lohypto) 미국 상업 출시",
+        "expected_date": "2027-01",
+        "basis": "Mineralys 보도자료의 '2027년 1월 초 예상'(회사 주장)",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "EASi-KIDNEY(vicadrostat와 empagliflozin, CKD 3상) 1차 평가 완료(예정)",
+        "expected_date": "2026-12-31",
+        "basis": "ClinicalTrials.gov 예정일. 결과 공개 시점은 확인하지 못함",
+        "source_ids": [
+          "S26"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "BaxPA(baxdrostat 원발 알도스테론증 3상) 1차 평가 완료(예정)",
+        "expected_date": "2027-07-27",
+        "basis": "ClinicalTrials.gov 예정일",
+        "source_ids": [
+          "S21"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "baxdrostat EU 승인 결정(CHMP 권고 이후)",
+        "expected_date": "미확인",
+        "basis": "AstraZeneca 보도 제목에서 CHMP 권고만 확인, 날짜와 EC 결정 미열람",
+        "source_ids": [
+          "S49"
+        ],
+        "certainty": "unverified"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "baxdrostat BaxHTN(무작위 3상, 796명 무작위배정)은 12주 좌위 SBP 1차 평가변수를 충족했다. 위약 보정 차이는 2 mg -9.8 mmHg(95% CI -12.6 ~ -7.0), 1 mg -8.7 mmHg(-11.5 ~ -5.8)이고 Bax24는 24시간 활동 SBP에서 -14.0 mmHg(-17.2 ~ -10.8)였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S9",
+              "S4"
+            ]
+          },
+          {
+            "text": "FDA가 baxdrostat를 NDA 219878로 2026-05-15 승인했다(다른 약제로 조절되지 않는 성인 고혈압, 병용). 독립된 두 번째 약물 lorundrostat도 Launch-HTN(무작위 3상, 1,083명)에서 week 6 위약 보정 SBP -9.1 mmHg(-13.3 ~ -4.9)로 1차 평가변수를 충족했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S4",
+              "S11"
+            ]
+          },
+          {
+            "text": "검증은 혈압 대리 평가변수 기준이다. 라벨은 baxdrostat로 심혈관 사건 위험 감소를 입증한 대조 시험이 없다고 명시하며, CKD와 심부전 결과 시험은 진행 중이어서 이 범위는 하 또는 중으로 보았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S4",
+              "S22",
+              "S25"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "baxdrostat 라벨은 'BAXFENDY로 이 사건들의 위험 감소를 입증한 대조 시험은 없다'고 적는다. CKD, 심부전의 결과 시험은 아직 결과가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "text": "원발 알도스테론증은 3상(BaxPA)이 진행 중이며 확인한 무작위 자료는 dexfadrostat 2상(35명)뿐이다. LCI699 개념증명(14명)은 24시간 SBP -4.1 mmHg였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31",
+              "S33",
+              "S21"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(고혈압의 무작위 3상 충족과 FDA 승인, 상)의 등급이다(2026-12-25 사용자 결정: 축별 규범). 가장 낮은 범위는 심부전(무작위 결과 없음, 하)이다. 인간 유전학 기둥이 상이나 승인 범위가 이미 상이라 보정은 쓰지 않았다. 혈압 대리 평가변수 기준이라는 한계는 note에 남긴다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "고혈압(미조절과 저항성)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "BaxHTN, Bax24, Launch-HTN 무작위 3상 1차 충족, baxdrostat FDA 승인 2026-05-15.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S7",
+                  "S9",
+                  "S11",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "원발 알도스테론증과 저레닌 고혈압",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "dexfadrostat 무작위 2상(35명, ARR과 활동 SBP가 1차 평가변수)이 있으나 결과 수치는 열람하지 못했고 3상 BaxPA는 진행 중이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S31",
+                  "S21"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ],
+            "note": "1차 평가변수 충족 여부는 초록 일부만 확인해 낮은 쪽인 중 이하로 제안한다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 신장병",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "BI 690517 CKD 2상(714명)의 게시 결과에서 단독 10 mg의 UACR 위약 대비 중앙값 차이 -38.5%(95% CI -48.3 ~ -26.8). lorundrostat Explore-CKD 교차시험은 SBP 위약 보정 -7.5 mmHg.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S30",
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ],
+            "note": "알부민뇨 대리 평가변수이며 신장 결과(eGFR 하락, 신부전)는 아직 없다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "심부전",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "심부전 대상 결과 보고된 무작위 자료를 확인하지 못했다. Prevent-HF와 EASi-HF 3상 진행 중.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S25",
+                  "S27",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V4"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "고혈압(미조절과 저항성)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "심부전"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 있다. baxdrostat는 FDA 승인(2026-05-15)이고 lorundrostat 승인은 회사가 2026-12-21 발표했다(FDA 원문 미열람).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S17",
+              "S20"
+            ]
+          },
+          {
+            "text": "3상 진행 중인 경쟁 프로그램이 2개 이상이다. baxdrostat(원발 알도스테론증, CKD, 심부전)와 vicadrostat(BI 690517, CKD, 심부전, 제2형 당뇨병과 심혈관 위험) 모두 3상이고 vicadrostat 3상 4건이 모집 중이거나 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S22",
+              "S23",
+              "S25",
+              "S26",
+              "S27",
+              "S28",
+              "S29"
+            ]
+          },
+          {
+            "text": "2상 이하에서 Salubris SAL0140(2상), Zhejiang Yangli VB19055(2상), Qilu QLS1410(1상), Damian dexfadrostat(2상 완료)가 뒤따른다. 대형 제약사(AstraZeneca, Boehringer Ingelheim)가 CKD와 심부전의 SGLT2 병용 결과 시험을 선점했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S46",
+              "S47",
+              "S48",
+              "S32"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "집계 기준 약물 단위로 센 3상 프로그램은 baxdrostat, lorundrostat, vicadrostat 3개이며, 승인은 고혈압 한정이고 CKD와 심부전은 승인된 약물이 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S17",
+              "S26"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 가장 치열한 범위(고혈압, 상)의 등급이다(2026-12-25 사용자 결정: 축별 규범). 집계 기준일 2026-12-25. 검색: ClinicalTrials.gov API v2 intr=baxdrostat, lorundrostat, vicadrostat, BI-690517, dexfadrostat, 'aldosterone synthase inhibitor'. 연구자 주도 임상(Queen Mary, Porto 등)은 집계에서 제외했다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "고혈압",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 2건(보도 포함) + 3상 경쟁 프로그램 2개 이상(vicadrostat EASi-PROTKT 고혈압 포함 대상).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S17",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "원발 알도스테론증",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 없고 3상 1개(BaxPA), 2상 dexfadrostat와 SAL0140.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S21",
+                  "S32",
+                  "S46"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 신장병",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 없음, 3상 3개 이상(baxdrostat 2건, vicadrostat).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S23",
+                  "S26"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "심부전",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 없음, 3상 3건(baxdrostat Prevent-HF, vicadrostat 2건).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S25",
+                  "S27",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V4"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "고혈압"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "원발 알도스테론증"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "baxdrostat 라벨의 12주 위약 대조 합산(2 mg 441명, 1 mg 333명, 위약 442명)에서 고칼륨혈증 10.2%, 6.6%, 2.5%, 저혈압 3.6%, 2.1%, 0.5%, 저나트륨혈증 3.2%, 2.1%, 0.9%였다. 고칼륨혈증이 영구 중단 사유로 2 mg 1.8%, 1 mg 0.6%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "text": "고위험군(65세 이상, 당뇨, CKD, 칼륨 상승 약물)에서는 1 mg 시작과 칼륨, 나트륨 모니터링이 라벨에 있다. 금기는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "text": "CYP11B1 교차 억제는 승인 용량 범위에서 확인되지 않았다. baxdrostat는 ACTH 자극 코르티솔에 영향이 없었고(최대 360 mg 단회, 2 mg 8주 위약 대조 시험) 인간 부신 세포에서 코르티솔 IC50을 10 μM 이내에 얻지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S40"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "알도스테론 합성효소 억제로 레닌과 DOC(11-deoxycorticosterone)가 오르고, 선택성이 낮은 억제제(LCI699)에서는 ACTH 상승과 ACTH 자극 코르티솔 반응 둔화가 나타났다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ]
+          },
+          {
+            "text": "baxdrostat 2년 랫드 발암성 시험에서 수컷 10 mg/kg/일에 흉선종 증가가 있었다. 랫드에서 baxdrostat 효력이 사람보다 크게 낮아 해석 한계가 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "on-target 독성(고칼륨혈증, 저나트륨혈증)이 모니터링과 용량 조절로 관리되고 라벨에서 확인한 대표 중단 사유인 고칼륨혈증 중단율이 2 mg 1.8%여서 중으로 제안한다. 모든 이상반응 합산 중단율은 라벨 발췌에서 확인하지 못했다. 신장 기능 저하 집단(eGFR 45 미만)과 심부전의 자료는 승인 시험에서 제한적이며, lorundrostat 라벨의 이상반응률은 열람하지 못했다. CKD 환자 대상 장기 결과 시험이 완료되면 재판정이 필요하다."
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "미충족이 명확하다. BaxHTN에서 baxdrostat 2 mg로도 위약 보정 SBP -9.8 mmHg 수준이고 고칼륨혈증 10.2%가 따른다. 원발 알도스테론증과 저레닌 고혈압의 전용 적응증 라벨은 아직 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S4",
+              "S7",
+              "S38"
+            ]
+          },
+          {
+            "text": "주요 경쟁자가 두 축을 선점했다. 승인 약물 2개(AstraZeneca, Mineralys)가 고혈압을 차지하고, CKD와 심부전은 AstraZeneca, Boehringer Ingelheim의 SGLT2 병용 결과 시험이 진행 중이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S5",
+              "S17",
+              "S22",
+              "S25",
+              "S26",
+              "S27"
+            ]
+          },
+          {
+            "text": "남은 여지는 원발 알도스테론증 전용 임상, 이뇨제 미사용 집단(BaxNoD), eGFR 30 미만 같은 라벨 공백, 고칼륨혈증을 줄이는 선택성 또는 조합, 중국과 신흥 시장이다. lorundrostat는 eGFR 30 이상 사용을 회사가 주장한다(원문 미열람).",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S56",
+              "S17"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "lorundrostat 회사 발표는 eGFR 30 이상 사용과 인종 전반의 일관된 효과를 강조해, baxdrostat 대비 라벨 공백이 이미 일부 메워졌다고 주장한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17",
+              "S19"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "기준에 쓰인 모든 지표가 중에 가깝다. 상이려면 비어 있는 적응증이나 모달리티가 2개 이상이어야 하나 원발 알도스테론증도 3상이 진행 중이고 모달리티는 저분자 경구 하나뿐이어서 중으로 제안한다(낮은 쪽 원칙)."
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "CYP11B2(알도스테론 합성효소, P450aldo)는 미토콘드리아 내막의 시토크롬 P450 효소로 코르티코스테론의 18-수산화와 18-산화를 거쳐 알도스테론을 만든다. 부신 사구층에서 주로 발현하며 CYP11B1과 서열 유사성이 93%다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "note": "Reactome 참조 단백질 CYP11B2는 미토콘드리아 내막에 놓인다. 부신 사구층 발현은 Reactome 경로 맥락과 약리 문헌 서술이며 조직 발현 자료는 본 조회에서 열람하지 않았다."
+      },
+      {
+        "text": "Open Targets 표적 분류는 효소, Cytochrome P450, 11B 계열이다. 승인 약물 소분자 유형 tractability는 참이고 고품질 리간드와 리간드 결합 구조가 있다. 항체 tractability는 거짓이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "CYP11B2는 11-deoxycorticosterone(11DCORST)을 corticosterone(CORST)으로, CORST를 18-hydroxycorticosterone(18HCORST)로, 이를 알도스테론으로 세 번 산화한다. 알도스테론은 신장에서 나트륨과 수분 재흡수를 늘려 혈액량과 혈압을 올린다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "text": "Open Targets 마우스 표현형은 52건이며 상위 10건에 뇌하수체 과형성, 부신 비대, 혈중 ACTH 증가, 코르티코스테론 감소, 암컷 불임, 심장 무게 증가가 포함된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "모델 계통, 유전 배경, 약리 억제 여부는 확인하지 못했다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "알도스테론이 레닌과 무관하게 과다해지면 나트륨과 수분 저류, 혈관 기능 이상, 염증, 섬유화가 일어난다(baxdrostat 라벨 작용기전 서술). 원발 알도스테론증에서는 KCNJ5, CACNA1D 같은 채널 변이가 칼슘 신호를 올려 CYP11B2 발현과 알도스테론 생산을 늘린다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S36",
+          "S37"
+        ],
+        "note": "CYP11B2는 이 경로의 효과기이고 변이가 있는 유전자가 아니다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "알도스테론 합성효소 결핍(CMO 결핍, 가족성 저알도스테론증)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "CYP11B2 기능 상실이 열쇠인 질환이다. Open Targets 연관 점수는 CMO II형 결핍 0.77(유전 연관 0.92), 가족성 저알도스테론증 0.56이며 Reactome에 'Defective CYP11B2 causes CMO-1 deficiency' 경로가 있다. 신생아 증례 보고도 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S52"
+          ],
+          "note": "증례 보고는 제목 수준만 확인했다."
+        }
+      },
+      {
+        "name": "글루코코르티코이드 교정 알도스테론증(GRA, 가족성 고알도스테론증 I형)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "CYP11B1 조절 서열과 CYP11B2 암호 서열이 융합된 키메라 유전자가 12개 가계에서 확인되었고 알도스테론 합성효소의 이소성 발현을 일으켜 고혈압을 만든다. Open Targets 연관 점수 0.43.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S1"
+          ]
+        }
+      },
+      {
+        "name": "원발 알도스테론증(알도스테론 생성 선종과 과형성)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "원발 알도스테론증의 구동 변이는 KCNJ5(알도스테론 생성 선종 22건 중 8건), CACNA1D, ATP1A1, ATP2B3, CLCN2 등 상류 유전자다. Open Targets에서 이 질환과 KCNJ5 점수 0.80, CACNA1D 0.78인 반면 CYP11B2는 0.43이다. CYP11B2는 효과기이며 질환 인과 근거는 간접이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S37",
+            "S1",
+            "S55"
+          ],
+          "note": "ATP1A1, ATP2B3, CLCN2는 Open Targets 점수로만 확인했고 원 논문은 열람하지 않았다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "본태성 고혈압(CYP11B2 -344T/C 등 다형성)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "CYP11B2 프로모터 -344T/C(rs1799998)와 고혈압, 좌심실 구조의 연관 보고와 메타분석이 있으나 효과 크기와 재현을 본 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S50",
+            "S51"
+          ],
+          "note": "제목 수준만 확인했다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "미조절 및 저항성 고혈압(다른 약제 병용)",
+        "stage": "승인",
+        "regions": [
+          "미국(baxdrostat, FDA 2026-05-15)",
+          "EU(CHMP 권고 보도 제목만 확인, 승인 미확인)",
+          "미국(lorundrostat 승인 회사 발표 2026-12-21, FDA 원문 미열람)"
+        ],
+        "basis": {
+          "text": "baxdrostat(BAXFENDY) 2 mg 1일 1회(고칼륨혈증과 저나트륨혈증 위험군은 1 mg)가 다른 약제로 조절되지 않는 성인 고혈압에 병용 약제로 승인되었다. lorundrostat(Lohypto) 25 mg과 50 mg은 같은 취지로 승인되었다고 회사가 발표했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S5",
+            "S17"
+          ],
+          "note": "lorundrostat 부분은 회사 주장이며 FDA 원문 미열람, certainty는 사실 부분만 confirmed로 읽는다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "원발 알도스테론증",
+        "stage": "임상",
+        "basis": {
+          "text": "baxdrostat BaxPA 3상(246명, 1차 평가변수 8주 SBP와 레닌 정상화)이 진행 중이다. dexfadrostat 2상 완료, SAL0140 2상 모집 전후. 승인된 PA 전용 적응증은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S32",
+            "S46"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "저레닌 고혈압(PA 진단 기준 미충족)",
+        "stage": "전임상",
+        "basis": {
+          "text": "저레닌 고혈압은 유병률이 크지만(32%) 이 집단을 선별한 알도스테론 합성효소 억제제 무작위 시험은 본 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S38"
+          ],
+          "note": "미확인. 임상 단계로 올리지 않았다."
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "만성 신장병(알부민뇨, 고혈압 동반)",
+        "stage": "임상",
+        "basis": {
+          "text": "baxdrostat와 dapagliflozin 병용 3상 2건(2,554명, 5,000명), vicadrostat와 empagliflozin EASi-KIDNEY 3상(8,371명), lorundrostat Explore-CKD 2상 교차시험 완료.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S23",
+            "S26",
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "심부전(발생 예방과 치료)",
+        "stage": "임상",
+        "basis": {
+          "text": "baxdrostat와 dapagliflozin Prevent-HF 3상(11,300명), vicadrostat와 empagliflozin EASi-HF 3상 2건(6,712명, 4,200명).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S27",
+            "S28"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      },
+      {
+        "name": "폐쇄성 수면무호흡 동반 고혈압",
+        "stage": "임상",
+        "basis": {
+          "text": "lorundrostat 2상(48명)이 있다. 결과 미확인.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "경구 저분자로 알도스테론 합성효소를 억제해 알도스테론을 낮춘다. 핵심 과제는 CYP11B1(코르티솔) 비억제다. baxdrostat 라벨은 알도스테론 합성효소에 대한 효력과 선택성이 11β-수산화효소보다 높다고 기재하고 BrigHTN 논문은 전임상과 1상에서 100:1 선택성을 보고했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S8"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Open Targets 약물 목록은 levoketoconazole(승인, 코르티솔 합성 관련), vicadrostat(3상), lorundrostat(3상), lorundrostat hydrobromide(2상), CFG-920(1/2상) 5건이다. baxdrostat는 목록에 없다(지연 가능). 직접 결합 단백질 상대 목록은 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 경로 4개: Mineralocorticoid biosynthesis(R-HSA-193993), Glucocorticoid biosynthesis(R-HSA-194002), Endogenous sterols(R-HSA-211976), Defective CYP11B2 causes CMO-1 deficiency(R-HSA-5579009).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 52건. 상위 10건은 뇌하수체 과형성, 부신 비대, 황체 소실, ACTH 증가, 암컷 불임, 뇌 무게 증가, 코르티코스테론 감소, 인슐린 감소, 심장 무게 증가, 간 무게 증가다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "표시 범위는 상위 10건이다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "CYP11B2는 부신 스테로이드 합성 효소이며 종양 세포주 의존성 자료는 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "저분자 억제제는 알도스테론을 약 70%(건강인 정상 식이 1.5-2.5 mg 첫 투여 후) 낮추고 혈장 레닌 활성을 올린다. 항체와 올리고뉴클레오타이드는 효소가 부신 미토콘드리아 내막에 있어 접근성이 낮을 것으로 추정한다(Open Targets 항체 tractability 거짓).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S1"
+          ],
+          "note": "저분자 외 모달리티는 임상 근거가 없는 추정이다."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "알도스테론(감소), 11-deoxycorticosterone(DOC, 증가), 레닌(증가), 혈청 칼륨(증가), 혈청 나트륨(감소), ACTH(비선택 억제 시 증가).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S33"
+          ],
+          "note": "DOC 증가는 LCI699 연구(+710%, 1.0 mg 2회 +1,427%)와 baxdrostat 인간 세포 자료(+3.76배)에서 방향이 확인된다."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "혈장 알도스테론과 24시간 소변 알도스테론은 용량 의존적으로 감소하고 혈장 레닌 활성은 증가했다(라벨). 혈청 칼륨, 나트륨, eGFR이 안전성 PD 지표다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "알도스테론 저하에 대한 보상으로 레닌이 오르고(라벨), 선택성이 낮으면 ACTH가 오르며 DOC가 쌓인다(LCI699 원발 알도스테론증 14명에서 ACTH 113% 증가, ACTH 자극 코르티솔 반응 둔화).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S33"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "프로게스테론, 11-deoxycorticosterone → (CYP11B2) corticosterone → 18-hydroxycorticosterone → 알도스테론 → 신장 MR(미네랄코르티코이드 수용체) 활성 → 나트륨과 수분 저류, 칼륨 배설, 혈압 상승. 억제제는 이 마지막 두 단계의 상류에서 알도스테론을 줄인다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S4"
+          ],
+          "note": "MR 하류 신호는 Reactome 경로에서 직접 가져오지 않았고 라벨 서술에 근거한다."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome 경로 R-HSA-193993의 사건 4건을 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다(미조회). MR 하류와 레닌 앙지오텐신 신호는 간선에 넣지 않았다. 간선에 점수는 없다.",
+        "edges": [
+          {
+            "source": "11-deoxycorticosterone(11DCORST)",
+            "target": "corticosterone(CORST)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-194017",
+            "context_dependent": false,
+            "note": "CYP11B2 oxidises 11DCORST to CORST",
+            "interaction_type": "catalysis"
+          },
+          {
+            "source": "corticosterone(CORST)",
+            "target": "18-hydroxycorticosterone(18HCORST)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-193995",
+            "context_dependent": false,
+            "note": "CYP11B2 18-hydroxylates CORST to 18HCORST",
+            "interaction_type": "catalysis"
+          },
+          {
+            "source": "18-hydroxycorticosterone(18HCORST)",
+            "target": "알도스테론(ALDO)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-193965",
+            "context_dependent": false,
+            "note": "CYP11B2 oxidises 18HCORST to ALDO",
+            "interaction_type": "catalysis"
+          },
+          {
+            "source": "CYP21A2",
+            "target": "11-deoxycorticosterone(11DCORST)",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-193964",
+            "context_dependent": false,
+            "note": "CYP21A2 21-hydroxylates PROG(11DCORST의 전구체 생성). 상류 효소이며 CYP11B2의 하류가 아니다",
+            "interaction_type": "catalysis"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상에서는 사구층 CYP11B2가 안지오텐신 II와 칼륨에 반응해 알도스테론을 만들고, 병적 상태(원발 알도스테론증, 저레닌 고혈압)에서는 레닌과 무관하게 과다 생성되어 MR이 과활성화되며, 억제제가 합성 마지막 세 단계를 막는 지점(그리고 CYP11B1을 건드리면 코르티솔이 줄어드는 지점)을 비교하는 그림",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "기능 상실 인과: CYP11B2 결핍은 CMO 결핍으로 가족성 저알도스테론증을 일으킨다(Open Targets 연관 점수 0.77, 유전 연관 0.92). Reactome에 CMO-1 결핍 경로가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S52"
+          ]
+        },
+        {
+          "text": "기능 획득 인과: GRA는 CYP11B1과 CYP11B2의 키메라 유전자(12개 가계)가 알도스테론 합성효소를 이소성으로 발현시켜 고혈압을 일으킨다. 독립된 가계에서 재현된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35"
+          ]
+        },
+        {
+          "text": "원발 알도스테론증은 KCNJ5(알도스테론 생성 선종 22건 중 8건), CACNA1D 등 상류 변이가 알도스테론 생산을 올린다. CYP11B2는 이 변이들의 효과기다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S37",
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "CYP11B2 프로모터 -344T/C 등 흔한 다형성과 본태성 고혈압, 좌심실 구조의 연관은 보고가 엇갈리고 효과 크기가 작아 인과로 쓰지 못한다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S50",
+            "S51"
+          ],
+          "note": "제목 수준 확인. 메타분석의 효과 크기와 이질성은 열람하지 못했다."
+        },
+        {
+          "text": "Open Targets의 CYP11B2 LoF 제약 oe 상한은 1.01로 제약이 없다. 이는 열성 질환 양상(CMO 결핍)과 일치하나 보인자 빈도는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적었다. 체세포 채널 변이는 CYP11B2 자체의 변이가 아니라 상류 구동 변이이므로 PA 인과 근거는 간접으로 보았다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "GRA와 원발 알도스테론증에서 알도스테론 과다가 고혈압을 일으켜 억제 방향과 일치하지만, 미조절 고혈압 전체와 CKD, 심부전에서 CYP11B2 억제를 직접 지지하는 인간 유전 근거는 찾지 못했다(심부전 멘델 무작위화 논문은 제목만 확인).",
+        "source_ids": [
+          "S34",
+          "S35",
+          "S36",
+          "S45"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "유전적 소실과 약리 억제가 모두 질환 표현형을 바꾼다는 근거가 있다. Open Targets 마우스 표현형은 ACTH 증가와 코르티코스테론 감소 등 스테로이드 축 변화를 보인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "baxdrostat는 비임상과 임상 연구에서 알도스테론 농도를 낮추면서 코르티솔 반응에는 영향을 주지 않았다(라벨). 인간 부신 세포에서 baxdrostat의 알도스테론 IC50 0.041 μM, osilodrostat 0.0022 μM, osilodrostat의 코르티솔 IC50 0.196 μM이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S40"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "랫드에서 baxdrostat 효력이 사람보다 크게 낮아 설치류 자료의 해석이 제한된다(라벨).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "독립된 2개 이상 동물 모델에서 약리 억제와 유전적 제거를 모두 확인한 원 논문은 열람하지 못했다. 마우스 표현형 목록과 라벨의 비임상 서술만 확인해 낮은 쪽인 중으로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "고혈압에서 baxdrostat(BaxHTN, Bax24)와 lorundrostat(Launch-HTN)가 무작위 3상 1차 평가변수를 충족했고 baxdrostat는 FDA 승인을 받았다. 독립된 두 약물에서 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9",
+            "S11",
+            "S5"
+          ]
+        },
+        {
+          "text": "원발 알도스테론증 개념증명(LCI699, 14명)은 활동 SBP -4.1 mmHg와 혈장 칼륨 3.27에서 4.03 mmol/L 상승을 보였다. CKD에서 lorundrostat Explore-CKD와 BI 690517 2상이 SBP, UACR을 위약 대비 낮췄다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S15",
+            "S30"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "원발 알도스테론증, CKD, 심부전에서는 신장 또는 심혈관 사건을 평가변수로 한 무작위 결과가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S22",
+            "S25"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(고혈압, 상)의 등급이다(2026-12-25 사용자 결정: 축별 규범). 가장 낮은 범위는 원발 알도스테론증 소규모 시험(중 또는 하)이며 grade_range에 병기한다. 심부전은 임상 자료가 없어 자료 없음으로 대표에서 제외했다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "고혈압",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "BaxHTN, Bax24, Launch-HTN 3상 1차 충족. FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S7",
+                "S9",
+                "S11",
+                "S5"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "원발 알도스테론증",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "LCI699 14명 개념증명(대조군 없는 연속 투여, 위약 1주 휴약)과 dexfadrostat 2상 35명. 3상 BaxPA 결과 대기.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S33",
+                "S31",
+                "S21"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "만성 신장병",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "Explore-CKD 무작위 교차시험(n=59)에서 SBP -7.5 mmHg, BI 690517 2상 UACR 감소.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S15",
+                "S30"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "심부전",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "임상 결과 자료 없음. 3상 진행 중.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S25",
+                "S27",
+                "S28"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V4"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "고혈압"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "원발 알도스테론증"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "랫드에서 baxdrostat 효력이 사람보다 크게 낮아 설치류 독성과 생식 자료의 해석이 제한된다(라벨 비임상 절). 설치류 알도스테론 합성효소와 CYP11B1의 분포가 사람과 달라 약리 모델 재현은 별도 확인이 필요하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ],
+        "note": "설치류 분포 차이는 일반 지식이며 본 조회에서 문헌으로 확인하지 못했다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "랫드 baxdrostat 효력은 사람보다 크게 낮다(라벨). 토끼 태아 체중 감소, 랫드 골격 기형이 높은 노출(사람 용량 29배 초과 노출)에서 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈장 알도스테론, 24시간 소변 알도스테론, 혈장 레닌 활성, 혈청 칼륨, 혈청 나트륨, eGFR, ACTH 자극 코르티솔이 승인 시험의 PD와 안전성 지표다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S44"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "혈압 강하 효과는 위약 대비 약 9에서 14 mmHg로 시험마다 폭이 다르다. 평가 방식(진료실 대 24시간 활동혈압)과 모집단이 달라 직접 비교가 아니다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7",
+          "S9",
+          "S11"
+        ],
+        "note": "시험 간 직접 비교가 아님."
+      },
+      {
+        "text": "Advance-HTN(2상)의 24시간 SBP 위약 보정은 -7.9와 -6.5 mmHg였고 Launch-HTN(3상) week 6 진료실 SBP는 -9.1 mmHg다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S11"
+        ]
+      },
+      {
+        "text": "Explore-CKD 초록에서 UACR 감소 수치가 두 개(30.5%와 25.6%)로 표기되어 위약 보정값 판독이 모호하다. 본 파일에서는 UACR 수치를 확정하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "원발 알도스테론증과 저레닌 고혈압에서 레닌 선별이 효과를 높이는지(BaxPA 결과 대기). 라벨은 레닌 선별을 요구하지 않는다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S21",
+          "S4"
+        ]
+      },
+      {
+        "text": "알도스테론 합성효소 억제가 SGLT2 억제제에 더해 신장과 심혈관 사건을 줄이는지(EASi-KIDNEY, BaxDuo-Pacific, Prevent-HF).",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S26",
+          "S23",
+          "S25"
+        ]
+      },
+      {
+        "text": "고칼륨혈증이 CKD와 고령에서 실제 임상 환경에서 얼마나 자주 치료 중단으로 이어지는지. MR 길항제 대비 이점은 직접 비교 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "저분자 경구 억제제(baxdrostat, BAXFENDY)",
+        "binding_site": "알도스테론 합성효소 활성 부위(미토콘드리아 내막). 1일 1회 1 mg 또는 2 mg",
+        "resistance": "내성 근거 없음. CYP3A 유도제와 병용 시 효과 감소 가능(라벨)",
+        "assessment": {
+          "text": "FDA 승인(2026-05-15). BaxHTN 2 mg 위약 보정 SBP -9.8 mmHg. 라벨은 CYP11B1보다 알도스테론 합성효소에 더 높은 효력과 선택성을 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S4",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "저분자 경구 억제제(lorundrostat, Lohypto)",
+        "binding_site": "알도스테론 합성효소. 50 mg 1일 1회, 위험군 25 mg 시작(회사 발표)",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "승인은 회사가 2026-12-21 발표(FDA 원문 미열람). Launch-HTN 위약 보정 SBP -9.1 mmHg(week 6).",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S17",
+            "S11",
+            "S20"
+          ],
+          "note": "원문 미열람."
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "modality": "저분자 경구 억제제 + SGLT2 억제제 병용(vicadrostat와 empagliflozin 등)",
+        "binding_site": "알도스테론 합성효소 + SGLT2",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "CKD와 심부전 3상이 모집 중이거나 진행 중이다. 2상 CKD에서 단독 10 mg의 UACR 위약 대비 -38.5%(중앙값 차이, 95% CI -48.3 ~ -26.8).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S27",
+            "S28",
+            "S30"
+          ]
+        },
+        "variant_ids": [
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "항체, siRNA, 안티센스 등 비소분자",
+        "binding_site": "해당 없음",
+        "resistance": "해당 없음",
+        "assessment": {
+          "text": "임상 단계 프로그램을 확인하지 못했다. Open Targets 항체 tractability는 거짓이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "부신 사구층에 국한된 발현으로 알려져 있으나 조직 발현 자료(Human Protein Atlas, GTEx)는 본 조회에서 열람하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "미확인"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "알도스테론 저하로 고칼륨혈증, 저나트륨혈증, 저혈압, 신장 기능 일시 저하가 나타난다. baxdrostat 라벨 12주 합산에서 2 mg 고칼륨혈증 10.2%, 저나트륨혈증 3.2%, 저혈압 3.6%, 어지럼 2.9%, 근육 경련 2.9%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        },
+        {
+          "text": "BaxHTN에서 칼륨 6.0 mmol/L 초과는 1 mg 2.3%(6명), 2 mg 3.0%(8명), 위약 0.4%(1명)였다. Bax24에서 확인된 칼륨 6 mmol/L 초과는 baxdrostat 3%(3명), 위약 0명이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "CYP11B1 억제는 코르티솔 저하를 일으킨다. osilodrostat 라벨에는 저코르티솔혈증과 생명을 위협할 수 있는 부신 기능부전, 부신 호르몬 전구체와 안드로겐 상승에 대한 경고가 있다. 알도스테론 합성효소 억제제의 선택성이 안전성 핵심이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S8"
+          ]
+        },
+        {
+          "text": "LCI699 14명 원발 알도스테론증 연구에서 ACTH 자극 코르티솔 반응이 둔화되었고 ACTH가 113% 상승했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "치료역 산출 자료를 확보하지 못했다. baxdrostat는 1 mg에서 고칼륨혈증 6.6%, 2 mg에서 10.2%로 용량 의존적 위험이 있고 효과 차이는 SBP 약 1 mmHg(-8.7 대 -9.8)여서 용량 선택이 위험군 구분에 쓰인다(라벨과 NEJM)."
+      },
+      "toxicity_items": [
+        {
+          "event": "고칼륨혈증",
+          "rate": "baxdrostat 2 mg 10.2%, 1 mg 6.6%, 위약 2.5%(라벨). 영구 중단 2 mg 1.8%, 1 mg 0.6%. lorundrostat Advance-HTN 칼륨 6.0 초과 5%에서 7%(위약 0%)",
+          "drug": "baxdrostat, lorundrostat",
+          "attribution": "on_target",
+          "basis": {
+            "text": "알도스테론 저하로 신장 칼륨 배설이 줄어드는 기전.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "event": "저나트륨혈증",
+          "rate": "baxdrostat 2 mg 3.2%, 1 mg 2.1%, 위약 0.9%. 혈청 나트륨 130 mEq/L 미만 3.7%, 3.3%, 0.9%",
+          "drug": "baxdrostat",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨 W&P 5.2.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "eGFR 감소",
+          "rate": "baxdrostat 위약 보정 평균 -8.0(2 mg), -7.1(1 mg) mL/min/1.73 m2, 12주에 정체, 중단 후 회복",
+          "drug": "baxdrostat",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨은 혈역학적 효과를 시사한다고 기재한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "event": "저코르티솔혈증과 부신 기능부전",
+          "rate": "baxdrostat 라벨에서 ACTH 자극 코르티솔에 영향 없음(수치 미확인). osilodrostat는 경고 항목",
+          "drug": "계열 전반(CYP11B1 교차 억제)",
+          "attribution": "off_target",
+          "basis": {
+            "text": "선택적 억제제에서 승인 용량 범위의 코르티솔 영향은 확인되지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S41",
+              "S44"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "흉선종(랫드 2년 발암성)",
+          "rate": "수컷 10 mg/kg/일에서 증가, 3 mg/kg/일은 영향 없음(사람 2 mg 용량 대비 36배 이상 노출 마진)",
+          "drug": "baxdrostat",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 비임상 독성 절. 사람 관련성은 미확인.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "저레닌 고혈압 합산 유병률",
+          "value": "32",
+          "unit": "%",
+          "population": "고혈압 환자 56개 연구, 13,210명",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "ci": "95% CI 28-35%",
+          "effect_measure": "proportion"
+        },
+        {
+          "name": "저레닌 고혈압 합산 유병률(PA 배제 확인 시험)",
+          "value": "27",
+          "unit": "%",
+          "population": "PA 배제 확인 시험",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "ci": "95% CI 25-29%, I2 0%",
+          "effect_measure": "proportion"
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "baxdrostat BaxHTN(고혈압 V1)",
+          "criterion": "좌위 SBP 140 이상 170 미만, 2제 이상(이뇨제 포함), eGFR 45 이상, 혈청 칼륨 3.5 이상 5.0 미만, 1:1:1 무작위 전 SBP 135 이상",
+          "assay": "진료실 좌위 혈압, 혈청 칼륨, eGFR",
+          "source_ids": [
+            "S4",
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "lorundrostat Launch-HTN(고혈압 V1)",
+          "criterion": "1:2:1 무작위 후 50 mg에서 100 mg 증량 조건: SBP 130 이상, 칼륨 4.8 이하, 나트륨 135 이상, eGFR 45 초과, eGFR 감소 25% 미만",
+          "assay": "자동 진료실 혈압, 혈청 칼륨, 나트륨, eGFR",
+          "source_ids": [
+            "S11"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "baxdrostat BaxPA(원발 알도스테론증 V2)",
+          "criterion": "1차 평가변수에 기저 레닌 이상 환자의 레닌 정상화 8주를 포함",
+          "assay": "혈장 레닌, 알도스테론",
+          "source_ids": [
+            "S21"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "lorundrostat Explore-CKD(CKD V3)",
+          "criterion": "SGLT2 억제제와 RAAS 차단제 안정 사용, 고혈압, CKD, 알부민뇨. 기저 UACR 기하평균 516.8 mg/g, cystatin C eGFR 43",
+          "assay": "자동 진료실 SBP, UACR, eGFR",
+          "source_ids": [
+            "S15"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 시험과 라벨에 동반진단 요구는 없다. 레닌 또는 알도스테론 레닌 비 선별은 BaxPA(PA)에서만 평가변수로 쓰인다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S21"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "population": "미조절 및 저항성 고혈압, PA, CKD, 심부전",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "source_ids": [],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ],
+          "note": "출처 확인 전이라 추정하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준 2026-12-25. 검색: ClinicalTrials.gov API v2 intr=baxdrostat, lorundrostat, vicadrostat, BI-690517, dexfadrostat, osilodrostat, 'aldosterone synthase inhibitor'. 연구자 주도 임상은 note에만 적고 집계에서 제외했다(Queen Mary NCT07800858, Porto NCT08006453, Verma NCT07655362). balcinrenone은 MR 조절제이며 알도스테론 합성효소 억제제가 아니라 제외했다.",
+      "programs": [
+        {
+          "drug": "baxdrostat(BAXFENDY, CIN-107)",
+          "company": "AstraZeneca(CinCor 인수)",
+          "modality": "저분자 경구 알도스테론 합성효소 억제제",
+          "highest_phase": "승인",
+          "indication": "미조절 고혈압 성인",
+          "status": "FDA 승인 2026-05-15(라벨 효력 2026-08-07). EU는 CHMP 권고 보도 제목만 확인. 원발 알도스테론증, CKD, 심부전 3상 진행",
+          "source_ids": [
+            "S5",
+            "S4",
+            "S39",
+            "S49",
+            "S21",
+            "S22",
+            "S23",
+            "S24",
+            "S25",
+            "S53"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ],
+          "line": "병용(2제 이상 이후)",
+          "key_trials": [
+            "NCT06034743",
+            "NCT06168409",
+            "NCT06344104",
+            "NCT07007793",
+            "NCT06268873",
+            "NCT06742723",
+            "NCT07222917",
+            "NCT06677060"
+          ],
+          "note": "CKD와 심부전 3상은 dapagliflozin 병용 설계.",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "lorundrostat(Lohypto, MLS-101)",
+          "company": "Mineralys Therapeutics",
+          "modality": "저분자 경구 알도스테론 합성효소 억제제",
+          "highest_phase": "승인",
+          "indication": "미조절 및 저항성 고혈압 성인",
+          "status": "FDA 승인은 회사가 2026-12-21 발표, 미국 출시 2027년 1월 초 예상(회사). FDA 원문 미열람. 2차 출처의 FDA 승인일은 2026-12-18",
+          "source_ids": [
+            "S17",
+            "S18",
+            "S20",
+            "S11",
+            "S13",
+            "S54"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ],
+          "line": "병용",
+          "key_trials": [
+            "NCT06153693",
+            "NCT05769608",
+            "NCT05968430",
+            "NCT06150924",
+            "NCT06785454"
+          ],
+          "note": "승인 여부와 라벨 내용은 회사 보도자료 기준으로 unverified.",
+          "approved_regions": [
+            "미국(회사 발표, 원문 미열람)"
+          ]
+        },
+        {
+          "drug": "vicadrostat(BI 690517)와 empagliflozin",
+          "company": "Boehringer Ingelheim",
+          "modality": "저분자 경구 알도스테론 합성효소 억제제 + SGLT2 억제제",
+          "highest_phase": "3상",
+          "indication": "CKD, 심부전, 제2형 당뇨병과 심혈관 위험(고혈압 포함)",
+          "status": "3상 4건 모집 중 또는 진행 중. EASi-KIDNEY 1차 평가 완료 예정 2026-12-31",
+          "source_ids": [
+            "S26",
+            "S27",
+            "S28",
+            "S29",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3",
+            "V4"
+          ],
+          "line": "SGLT2 병용",
+          "key_trials": [
+            "NCT06531824",
+            "NCT06424288",
+            "NCT06935370",
+            "NCT07064473",
+            "NCT05182840"
+          ],
+          "note": "결과 미공개."
+        },
+        {
+          "drug": "dexfadrostat phosphate(DP13)",
+          "company": "Damian Pharma",
+          "modality": "저분자 경구 알도스테론 합성효소 억제제",
+          "highest_phase": "2상",
+          "indication": "원발 알도스테론증",
+          "status": "2상 완료(35명)",
+          "source_ids": [
+            "S31",
+            "S32"
+          ],
+          "variant_ids": [
+            "V2"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT04007406"
+          ]
+        },
+        {
+          "drug": "SAL0140",
+          "company": "Shenzhen Salubris Pharmaceuticals",
+          "modality": "저분자 경구 억제제(추정)",
+          "highest_phase": "2상",
+          "indication": "미조절 고혈압, CKD, 원발 알도스테론증",
+          "status": "미조절 고혈압 2상 모집 중, CKD와 PA 2상은 모집 전",
+          "source_ids": [
+            "S46"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT07654140",
+            "NCT07647133",
+            "NCT07646535"
+          ],
+          "note": "NCT07647133과 NCT07646535는 ClinicalTrials.gov 검색 결과 목록에서 확인했고 개별 상세는 열람하지 않았다."
+        },
+        {
+          "drug": "VB19055",
+          "company": "Zhejiang Yangli Pharmaceutical",
+          "modality": "저분자 경구 억제제(추정)",
+          "highest_phase": "2상",
+          "indication": "고혈압(저항성 포함)",
+          "status": "2상 모집 전(시작 예정 2026-09)",
+          "source_ids": [
+            "S47"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT07833098"
+          ]
+        },
+        {
+          "drug": "QLS1410",
+          "company": "Qilu Pharmaceutical",
+          "modality": "저분자 경구 억제제(추정)",
+          "highest_phase": "1상",
+          "indication": "경증 본태성 고혈압",
+          "status": "1상, 시작 예정으로 등록",
+          "source_ids": [
+            "S48"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT07152444"
+          ]
+        },
+        {
+          "drug": "CFG-920",
+          "company": "미확인",
+          "modality": "저분자 경구 억제제(추정)",
+          "highest_phase": "미확인",
+          "indication": "미확인",
+          "status": "Open Targets에 1/2상으로 등재(스키마에 1/2상이 없어 미확인으로 표기). 개발사와 적응증 미확인",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "미확인"
+          ],
+          "note": "highest_phase에 1/2상이 없어 미확인으로 두었다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "baxdrostat",
+        "trial_id": "NCT06034743",
+        "metrics": [
+          {
+            "name": "BaxHTN 12주 좌위 SBP 위약 보정",
+            "value": "-9.8",
+            "unit": "mmHg",
+            "arm": "baxdrostat 2 mg 1일 1회",
+            "population": "미조절 및 저항성 고혈압(n=266, 위약 263 또는 264)",
+            "trial_id": "NCT06034743",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S4",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -12.6 ~ -7.0, P<0.001",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "BaxHTN 12주 좌위 SBP 위약 보정",
+            "value": "-8.7",
+            "unit": "mmHg",
+            "arm": "baxdrostat 1 mg 1일 1회",
+            "population": "미조절 및 저항성 고혈압(n=264)",
+            "trial_id": "NCT06034743",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S4"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -11.5 ~ -5.8, P<0.001",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "BaxHTN 무작위 중단기 SBP 변화 차이(8주)",
+            "value": "-5.1",
+            "unit": "mmHg",
+            "arm": "baxdrostat 2 mg 유지(n=172) 대 위약 전환(n=85)",
+            "population": "공개 24주 이후 재무작위",
+            "trial_id": "NCT06034743",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -8.3 ~ -1.9, P=0.002",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "Bax24 24시간 활동 SBP 위약 보정",
+            "value": "-14.0",
+            "unit": "mmHg",
+            "arm": "baxdrostat 2 mg",
+            "population": "저항성 고혈압(n=217 무작위)",
+            "trial_id": "NCT06168409",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S10"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -17.2 ~ -10.8, P<0.0001",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "note": "평가 방식(24시간 활동혈압)이 BaxHTN(진료실)과 달라 직접 비교가 아니다."
+          },
+          {
+            "name": "BrigHTN(2상) 12주 SBP 위약 보정",
+            "value": "-11.0",
+            "unit": "mmHg",
+            "arm": "baxdrostat 2 mg",
+            "population": "치료저항성 고혈압(n=248 완료)",
+            "trial_id": "NCT04519658",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -16.4 ~ -5.5, P<0.001",
+            "effect_measure": "other",
+            "comparator": "위약"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "라벨 12주 합산에서 고칼륨혈증 2 mg 10.2%, 위약 2.5%. 고칼륨혈증 영구 중단 2 mg 1.8%, 1 mg 0.6%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          },
+          {
+            "text": "BrigHTN에서 칼륨 6.0 mmol/L 이상이 2명이었고 투여 중단 후 재투여에서 재발하지 않았다. 부신 기능부전은 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "lorundrostat",
+        "trial_id": "NCT06153693",
+        "metrics": [
+          {
+            "name": "Launch-HTN week 6 진료실 SBP 위약 보정(50 mg 합산군)",
+            "value": "-9.1",
+            "unit": "mmHg",
+            "arm": "lorundrostat 50 mg(합산 n=808)",
+            "population": "미조절 및 저항성 고혈압(n=1,083)",
+            "trial_id": "NCT06153693",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S12"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -13.3 ~ -4.9, P<0.001",
+            "effect_measure": "other",
+            "comparator": "위약",
+            "note": "합산 50 mg군(증량 가능군 포함) 기준. 회사 발표는 50 mg군 week 6 위약 보정 8.9 mmHg, week 12 11.6 mmHg를 별도로 제시하나 FDA 원문 미열람이라 본 항목에 넣지 않았다."
+          },
+          {
+            "name": "Advance-HTN(2상) 12주 24시간 SBP 위약 보정",
+            "value": "-7.9",
+            "unit": "mmHg",
+            "arm": "lorundrostat 50 mg 고정",
+            "population": "미조절 고혈압(n=285)",
+            "trial_id": "NCT05769608",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S14"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "97.5% CI -13.3 ~ -2.6",
+            "effect_measure": "other",
+            "comparator": "위약"
+          },
+          {
+            "name": "Explore-CKD 진료실 SBP 위약 보정",
+            "value": "-7.5",
+            "unit": "mmHg",
+            "arm": "lorundrostat 25 mg + SGLT2 억제제",
+            "population": "미조절 고혈압, CKD, 알부민뇨(n=59, 교차)",
+            "trial_id": "NCT06150924",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "variant_ids": [
+              "V3"
+            ],
+            "ci": "95% CI -12.3 ~ -2.7",
+            "effect_measure": "other",
+            "comparator": "위약"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "Launch-HTN 50 mg군 중단 사유는 고칼륨혈증 2명(0.37%), 저나트륨혈증 2명(0.37%), 신장 기능 저하 3명(0.56%)이었고 치료 관련 이상반응은 49.9%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          {
+            "text": "Advance-HTN 칼륨 6.0 mmol/L 초과가 고정군 5%, 조절군 7%, 위약군 0%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "BI 690517(vicadrostat) 단독",
+        "trial_id": "NCT05182840",
+        "metrics": [
+          {
+            "name": "14주 UACR 변화율 위약 대비 중앙값 차이",
+            "value": "-38.5",
+            "unit": "%",
+            "arm": "BI 690517 10 mg 단독",
+            "population": "CKD(n=714 무작위, 단독 용량군)",
+            "trial_id": "NCT05182840",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30"
+            ],
+            "variant_ids": [
+              "V3"
+            ],
+            "ci": "95% CI -48.3 ~ -26.8",
+            "effect_measure": "median",
+            "comparator": "위약",
+            "note": "ClinicalTrials.gov 게시 결과. 20 mg -34.3%, 3 mg -15.5%."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "미확인. 게시된 이상반응 수치는 열람하지 않았다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": []
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "기존 항고혈압제 병용(이뇨제 포함 2제 이상)에 MR 길항제(spironolactone, eplerenone) 또는 기타 약제 추가. 알도스테론 합성효소 억제제는 병용 약제로 승인. MR 길항제와의 직접 비교 임상은 확인하지 못했다",
+        "trial_id": "NCT06034743",
+        "metrics": [
+          {
+            "name": "BaxHTN 위약군 12주 SBP 변화",
+            "value": "-5.8",
+            "unit": "mmHg",
+            "arm": "위약 + 배경 요법",
+            "population": "미조절 및 저항성 고혈압(n=263)",
+            "trial_id": "NCT06034743",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S4"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "ci": "95% CI -7.9 ~ -3.8",
+            "effect_measure": "other"
+          }
+        ],
+        "source_ids": [
+          "S4",
+          "S7"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "LCI699(osilodrostat) 본태성 고혈압 개발",
+        "stage_stopped": "2상(NCT00758524 등, 2009년). 고혈압 적응증 승인 기록 없음",
+        "reason": {
+          "text": "openFDA 승인 라벨(ISTURISA)의 적응증은 쿠싱증후군의 내인성 고코르티솔혈증이다. 고혈압 적응증은 없다. 개발 중단 사유는 문서로 확인하지 못했다. 선택성 부족과 코르티솔 영향은 원발 알도스테론증 14명 연구에서 나타났다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S58",
+            "S33"
+          ],
+          "note": "중단 사유는 추정이며 확인하지 못했다."
+        },
+        "source_ids": [
+          "S41",
+          "S58",
+          "S33"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "원발 알도스테론증과 저레닌 고혈압의 전용 적응증은 아직 승인이 없고 BaxPA 결과(2027년 이후)가 기준선이 된다. 레닌 선별 임상을 먼저 읽은 약물이 차별화한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S38"
+        ]
+      },
+      {
+        "text": "CKD와 심부전은 AstraZeneca와 Boehringer Ingelheim의 SGLT2 병용 결과 시험이 2027년부터 2029년까지 결과를 낸다. 늦게 진입하면 결과 시험 규모가 진입 장벽이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22",
+          "S23",
+          "S25",
+          "S26",
+          "S27",
+          "S28"
+        ]
+      },
+      {
+        "text": "중국과 신흥 시장은 SAL0140, VB19055, QLS1410 등이 2상 이하이고 BaxNoD가 중국 이뇨제 미사용 집단을 시험한다. 고칼륨혈증을 줄이는 선택성이나 조합이 차별점이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S46",
+          "S47",
+          "S48",
+          "S56"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "baxdrostat FDA 승인 2026-05-15와 lorundrostat 승인 발표 2026-12-21",
+        "why_it_matters": "계열 첫 두 약물의 승인으로 표적 가설이 규제적으로 입증되었고 후발 진입자는 승인 약물과 라벨 공백(원발 알도스테론증, CKD, 심부전)에서 구분되어야 한다",
+        "expected_date": "2026-05-15",
+        "source_ids": [
+          "S5",
+          "S17"
+        ]
+      },
+      {
+        "event": "EASi-KIDNEY와 BaxDuo-Pacific 등 CKD 결과 시험",
+        "why_it_matters": "SGLT2 병용 신장 결과가 입증되면 계열의 시장이 고혈압에서 CKD로 확장된다. 음성이면 혈압 약물에 머물 수 있다",
+        "expected_date": "2026-12-31 이후",
+        "source_ids": [
+          "S26",
+          "S23"
+        ]
+      },
+      {
+        "event": "Prevent-HF와 EASi-HF 심부전 결과",
+        "why_it_matters": "심부전 예방과 치료 적응증은 가장 큰 잠재 시장이나 결과는 2028년에서 2029년으로 예상된다(ClinicalTrials.gov 예정일)",
+        "expected_date": "2028-05에서 2029-12",
+        "source_ids": [
+          "S25",
+          "S27",
+          "S28"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Damian Pharma(스위스)",
+        "country": "스위스",
+        "stage": "dexfadrostat 원발 알도스테론증 2상 완료",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "미확인"
+        },
+        "source_ids": [
+          "S31",
+          "S32"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Shenzhen Salubris Pharmaceuticals(중국)",
+        "country": "중국",
+        "stage": "SAL0140 2상(고혈압 모집 중, CKD, PA 계획)",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "미확인"
+        },
+        "source_ids": [
+          "S46"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Zhejiang Yangli Pharmaceutical와 Qilu Pharmaceutical(중국)",
+        "country": "중국",
+        "stage": "VB19055 2상 모집 전, QLS1410 1상",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "미확인"
+        },
+        "source_ids": [
+          "S47",
+          "S48"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2023-01-09",
+        "licensor": "CinCor Pharma",
+        "licensee": "AstraZeneca",
+        "asset": "CinCor 전사 인수(baxdrostat 중심, 알도스테론 합성효소 억제제)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S42"
+        ],
+        "deal_type": "acquisition",
+        "date_precision": "day",
+        "upfront": "주당 현금 26달러, 지분가치 약 13억 달러",
+        "milestones": "비양도 CVR 주당 10달러 현금, baxdrostat 제품의 특정 규제 제출 시 지급(제출 조건 세부는 열람하지 못함)",
+        "value_total": "CVR 달성 시 약 18억 달러",
+        "note": "회사 전체 인수이며 baxdrostat가 주 자산이다. 날짜는 발표일이고 종결일은 확인하지 못했다. CVR이 지급되었는지는 확인하지 못했다. 기준 금액은 AstraZeneca 보도자료 기준."
+      },
+      {
+        "date": "2026-06-03",
+        "licensor": "Tanabe Pharma Corporation",
+        "licensee": "Mineralys Therapeutics",
+        "asset": "lorundrostat 로열티 의무 환매(기존 독점 라이선스 하의 로열티 소멸)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S43"
+        ],
+        "deal_type": "other",
+        "date_precision": "day",
+        "upfront": "2억 달러",
+        "milestones": "추가 상업 마일스톤 최대 1억 달러, 기존 상업 마일스톤 총 1.65억 달러(2상 적응증 관련 최대 1,000만 달러 포함). Tanabe 지식재산권은 추후 Mineralys로 양도 예정",
+        "value_total": "미확인",
+        "note": "로열티 환매이며 신규 라이선스가 아니다. 종결 계약은 확정 중이라고 보도자료가 밝혔다. 같은 날 발표된 Pharmakon 최대 5억 달러 대출(종결 시 1억 달러)과 약 1.5억 달러 공모는 거래 금액이 아니라 자금 조달이다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "미조회",
+      "note": "브리프의 환경 전제(Amass와 Firecrawl 한도 소진)에 따라 특허 조회를 시도하지 않았다. Orange Book 등 공개 특허 목록과 청구항은 조회하지 않았다. 자유실시 분석이 아니다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "CKD와 심부전 결과 시험이 음성이면 혈압 약물에 머물러 시장이 병용 보조 요법으로 제한된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22",
+          "S25",
+          "S26"
+        ]
+      },
+      {
+        "text": "실제 처방 환경에서 고칼륨혈증과 저나트륨혈증이 라벨 시험보다 많아 중단이 늘면 MR 길항제(저렴한 일반약)와 경쟁이 어려워진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "text": "선택성이 낮은 후발 약물에서 코르티솔 저하와 부신 기능부전이 보고되면 계열 전반에 규제 경고가 붙을 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S41",
+          "S33"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "lorundrostat 미국 출시(회사 예상)",
+        "expected_date": "2027-01",
+        "source_ids": [
+          "S17"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "EASi-KIDNEY 1차 평가 완료(예정)",
+        "expected_date": "2026-12-31",
+        "source_ids": [
+          "S26"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "BaxPA 1차 평가 완료(예정)",
+        "expected_date": "2027-07-27",
+        "source_ids": [
+          "S21"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "baxdrostat EU 승인 결정",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S49"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "BaxPA 결과에서 레닌 정상화와 SBP 변화가 일반 고혈압 대비 얼마나 큰가(전용 적응증 가능성).",
+      "CKD와 심부전 결과 시험의 고칼륨혈증 관리 설계(칼륨 결합제, 용량 조절)와 중단율은 어떠한가.",
+      "lorundrostat의 FDA 라벨(이상반응률, 중단율, eGFR 30 이상 사용 근거)을 원문으로 확인했는가.",
+      "CYP11B1 선택성 지표(IC50 비)와 ACTH 자극 코르티솔 시험 수치를 약물별로 비교했는가.",
+      "MR 길항제(spironolactone, eplerenone)와의 직접 비교 임상은 있는가.",
+      "특허 만료 시점과 조성물, 용도 특허 구조는 무엇인가(미조회)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "왜 CYP11B1이 같은 계열인데 선택적 억제가 가능한가?",
+        "answer_logic": {
+          "text": "두 효소의 서열 유사성은 93%로 높으나 baxdrostat는 전임상과 1상에서 100:1 선택성을 보였고 라벨에서 ACTH 자극 코르티솔에 영향이 없었다. 인간 부신 세포에서도 코르티솔 IC50을 10 μM 안에서 얻지 못했다. 다만 이 선택성이 모든 후발 약물에 일반화되지는 않으며 osilodrostat(CYP11B1 억제제)는 반대 방향의 위험을 보여준다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8",
+            "S4",
+            "S40",
+            "S41"
+          ]
+        },
+        "source_ids": [
+          "S8",
+          "S4",
+          "S40"
+        ]
+      },
+      {
+        "question": "승인 적응증이 원발 알도스테론증이 아닌 일반 고혈압인 이유는?",
+        "answer_logic": {
+          "text": "baxdrostat 승인 근거는 레닌으로 선별하지 않은 미조절과 저항성 고혈압 3상이다. 원발 알도스테론증 전용 3상(BaxPA)은 진행 중이어서 라벨에 PA 문구가 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S21"
+          ]
+        },
+        "source_ids": [
+          "S4",
+          "S21"
+        ]
+      },
+      {
+        "question": "Open Targets 연관 점수를 성공 확률로 볼 수 있는가?",
+        "answer_logic": {
+          "text": "그렇게 해석하지 않는다. 연관 점수는 근거의 양과 종류를 요약한 값이며 임상 성공 확률이 아니다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "릴리스 26.12. 연관 점수는 임상 성공확률이 아니다. baxdrostat가 약물 목록에 없다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "R-HSA-193993(Mineralocorticoid biosynthesis). 버전 99.",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "36342143",
+        "title": "Phase 2 Trial of Baxdrostat for Treatment-Resistant Hypertension.",
+        "why": "BrigHTN. 93% 서열 유사성과 100:1 선택성 서술, 2 mg 위약 보정 SBP -11.0 mmHg.",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "40888730",
+        "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension.",
+        "why": "BaxHTN 3상. 승인 근거. 위약 보정 SBP -9.8, -8.7 mmHg와 칼륨 6.0 초과 비율.",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "41794437",
+        "title": "Effect of baxdrostat on ambulatory blood pressure in patients with resistant hypertension (Bax24).",
+        "why": "활동혈압 3상, 위약 보정 -14.0 mmHg.",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "40587141",
+        "title": "Lorundrostat in Participants With Uncontrolled Hypertension and Treatment-Resistant Hypertension: The Launch-HTN Randomized Clinical Trial.",
+        "why": "lorundrostat 3상. 중단 사유별 비율.",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "40267417",
+        "title": "Lorundrostat Efficacy and Safety in Patients with Uncontrolled Hypertension.",
+        "why": "Advance-HTN 2상, 칼륨 6.0 초과 5에서 7%.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "42778148",
+        "title": "Results from the Phase 2 Explore-CKD Trial of lorundrostat ... in participants with uncontrolled hypertension, chronic kidney disease, and albuminuria.",
+        "why": "CKD 교차시험. SBP -7.5 mmHg, 중단 3명.",
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "pmid": "20837883",
+        "title": "Aldosterone synthase inhibition with LCI699: a proof-of-concept study in patients with primary aldosteronism.",
+        "why": "원발 알도스테론증 개념증명. 교차 억제로 ACTH 상승, DOC 증가.",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "pmid": "1731223",
+        "title": "A chimaeric 11 beta-hydroxylase/aldosterone synthase gene causes glucocorticoid-remediable aldosteronism and human hypertension.",
+        "why": "GRA 인과 근거(기능 획득 키메라).",
+        "source_ids": [
+          "S35"
+        ]
+      },
+      {
+        "pmid": "21311022",
+        "title": "K+ channel mutations in adrenal aldosterone-producing adenomas and hereditary hypertension.",
+        "why": "원발 알도스테론증 체세포 구동 변이(KCNJ5).",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "pmid": "42992398",
+        "title": "Prevalence of low-renin hypertension: a systematic review and meta-analysis.",
+        "why": "저레닌 고혈압 유병률 32%.",
+        "source_ids": [
+          "S38"
+        ]
+      }
+    ]
+  }
+}

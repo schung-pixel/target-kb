@@ -1,0 +1,3303 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "GPRC5D",
+    "hgnc_id": "HGNC:13310",
+    "approved_name": "G protein-coupled receptor class C group 5 member D",
+    "aliases": [
+      "G protein-coupled receptor family C group 5 member D",
+      "orphan G-protein coupled receptor"
+    ],
+    "isoform_focus": "해당 없음. 임상 약물은 단백질 아형이 아니라 모달리티(이중특이, CAR-T, 삼중특이, ADC)로 갈린다.",
+    "isoforms": [
+      {
+        "name": "UniProt 대표 서열(345 아미노산)",
+        "expression": "형질세포와 악성 형질세포에서 발현하고 피부와 혀의 각질화 조직에서도 발현(TALVEY 라벨 작용기전 항목)",
+        "basis": {
+          "text": "UniProt Q9NZD1은 345 아미노산, 7회 막통과 단백질로 N 말단 1-27이 세포외, C 말단 261-345가 세포질이라고 기재한다. 위 발현 서술은 라벨 기준이며 아형별 발현 차이는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S3"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000111291",
+    "uniprot": [
+      "Q9NZD1"
+    ],
+    "locus": "12번 염색체 12,940,575-12,952,216 (Open Targets 26.12 좌표, 음성 가닥)",
+    "protein_family": "클래스 C 계열 G 단백질 연결 수용체(리간드 미확인의 orphan 수용체). 7회 막통과 세포막 단백질."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. 모달리티별 by_scope를 쓰고 노드 등급은 docs/grading-criteria.md 8항 규범을 따랐다. 삼중특이 자산은 TNFRSF17.json과 일부 겹친다(BCMA 쪽 파일 참조)."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "TALVEY": "2026-12-15"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, GPRC5D는 상호작용자 항목만 있고 경로 사건 없음, 조회일 2026-12-25",
+      "signor": "조회하지 않음(경로 근거가 Reactome에서 확인되지 않아 생략)",
+      "wikipathways": "검색 응답이 오류 페이지여서 확인하지 못함(조회일 2026-12-25)"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "other",
+      "value": "UniProt Q9NZD1",
+      "title": "UniProtKB GPRC5D_HUMAN. 기능, 위상, 조직 특이성",
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZD1.json",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "open_targets",
+      "value": "ENSG00000111291",
+      "title": "Open Targets Platform 26.12, GPRC5D 타깃 페이지(질환 연관, 마우스 표현형, 기능 설명, tractability)",
+      "url": "https://platform.opentargets.org/target/ENSG00000111291",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "fda_label",
+      "value": "71529f93-667f-4562-9cd6-21570ce0ba18",
+      "title": "TALVEY(talquetamab-tgvs) 처방정보. openFDA 라벨 effective_time 2026-12-15",
+      "url": "https://api.fda.gov/drug/label.json?search=id:71529f93-667f-4562-9cd6-21570ce0ba18",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "fda_approval",
+      "value": "BLA761342",
+      "title": "Drugs@FDA BLA 761342 TALVEY 제출 이력(ORIG-1 2023-08-09, SUPPL-22 효능 2026-12-10)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:TALVEY",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "reactome",
+      "value": "GPRC5D",
+      "title": "Reactome ContentService 검색(GPRC5D). 상호작용자 항목(Q9NZD1)만 반환되고 경로 사건은 없음",
+      "url": "https://reactome.org/ContentService/search/query?query=GPRC5D&species=Homo%20sapiens",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "company_release",
+      "value": "2026-09-08",
+      "title": "Bristol Myers Squibb 보도자료(Business Wire 2026-09-08, Finviz 전재본): arlocabtagene autoleucel 등록용 2상 QUINTESSENTIAL 1차 평가변수 충족",
+      "url": "https://finviz.com/news/389366/bristol-myers-squibb-announces-positive-topline-results-from-registrational-phase-2-quintessential-trial-of-the-potential-first-in-class-gprc5d-directed-car-t-cell-therapy-arlocabtagene-autoleucel",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "company_release",
+      "value": "2026-07-23",
+      "title": "Johnson & Johnson 보도자료 2026-07-23: TECVAYLI + TALVEY(MonumenTAL-6) 3상 1차 평가변수 PFS",
+      "url": "https://www.jnj.com/media-center/press-releases/tecvayli-talvey-reduced-the-risk-of-disease-progression-or-death-by-89-and-the-risk-of-death-by-62-in-earlier-line-relapsed-refractory-multiple-myeloma",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "press",
+      "value": "Dealroom 2026-12-08",
+      "title": "Dealroom 2026-12-08 기사(BioWorld 인용): Bravera Bio와 MBS-314 라이선스. 원문 미열람",
+      "url": "https://dealroom.co/news/180060-ex-beone-hematology-chief-raises-171m-strikes-1-195b-china-cancer-deal/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "36507686",
+      "title": "Talquetamab, a T-Cell-Redirecting GPRC5D Bispecific Antibody for Multiple Myeloma. N Engl J Med 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36507686/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "42294841",
+      "title": "Talquetamab-Daratumumab in Relapsed or Refractory Myeloma. N Engl J Med 2026 (MonumenTAL-3)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42294841/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "42561120",
+      "title": "Talquetamab in patients with relapsed/refractory multiple myeloma: 3-year follow-up of the phase 1/2 MonumenTAL-1 study. Blood 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42561120/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "42233419",
+      "title": "Arlocabtagene autoleucel: a GPRC5D-targeted CAR T-cell therapy for heavily pretreated relapsed/refractory multiple myeloma. Blood 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42233419/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "42815880",
+      "title": "Forimtamig, a GPRC5D x CD3 bispecific antibody with a novel 2:1 format, in relapsed/refractory multiple myeloma. Blood Adv 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42815880/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "36170501",
+      "title": "GPRC5D-Targeted CAR T Cells for Myeloma. N Engl J Med 2022 (MCARH109)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36170501/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "39631041",
+      "title": "Phase I Trial of MCARH109, a GPRC5D-Targeted Chimeric Antigen Receptor T-Cell Therapy for Multiple Myeloma. J Clin Oncol 2025 (제목만 확인)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39631041/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "42413007",
+      "title": "Concurrent administration of BCMA and GPRC5D CAR T cells for advanced multiple myeloma. Blood 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42413007/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "39778168",
+      "title": "Talquetamab plus Teclistamab in Relapsed or Refractory Multiple Myeloma. N Engl J Med 2025 (RedirecTT-1)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39778168/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "41358582",
+      "title": "Dual Targeting of Extramedullary Myeloma with Talquetamab and Teclistamab. N Engl J Med 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41358582/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "31270154",
+      "title": "Anti-GPRC5D/CD3 Bispecific T-Cell-Redirecting Antibody for the Treatment of Multiple Myeloma. Mol Cancer Ther 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31270154/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "22591013",
+      "title": "Overexpression of G protein-coupled receptor 5D in the bone marrow is associated with poor prognosis in patients with multiple myeloma. Eur J Clin Invest 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22591013/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "38307865",
+      "title": "GPRC5D as a novel target for the treatment of multiple myeloma: a narrative review. Blood Cancer J 2024 (제목만 확인)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38307865/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT05455320",
+      "title": "MonumenTAL-3, talquetamab + daratumumab (+ pomalidomide) 대 DPd, 3상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05455320",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT06208150",
+      "title": "MonumenTAL-6, talquetamab + pomalidomide 또는 + teclistamab 대 EPd 또는 PVd, 3상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06208150",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT04634552",
+      "title": "MonumenTAL-1 2상, talquetamab",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04634552",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT05552222",
+      "title": "MajesTEC-7, Tec-DR 및 Tal-DR 대 DRd, 신규 진단, 3상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05552222",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT05461209",
+      "title": "MonumenTAL-5, talquetamab 대 belantamab mafodotin, 3상, 철회됨(Business Decision)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05461209",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT06500884",
+      "title": "Talisman, GPRC5D 관련 구강 이상반응 예방 2상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06500884",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT06297226",
+      "title": "QUINTESSENTIAL, arlo-cel(BMS-986393) 등록용 2상 단일군",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06297226",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT06615479",
+      "title": "QUINTESSENTIAL-2, BMS-986393 대 표준요법, 3상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06615479",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT04557150",
+      "title": "forimtamig 1상 단독요법, 완료",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04557150",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT06055075",
+      "title": "forimtamig 병용 1/2상, 조기 종료(스폰서가 개발을 추진하지 않기로 결정)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06055075",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT04555551",
+      "title": "MCARH109 1상, MSK",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04555551",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT05431608",
+      "title": "MCARH109와 MCARH125 병용 1상, MSK",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05431608",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07911748",
+      "title": "MBS314 1/2상(GPRC5D x BCMA x CD3 삼중특이), 모집 전",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07911748",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT07764861",
+      "title": "IBI3003(GPRC5D/BCMA/CD3 삼중특이) + 항CD38 항체 2상, 모집 전",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07764861",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT07751471",
+      "title": "QLS4131(GPRC5D/BCMA/CD3 삼중특이) 신규 진단 AL 아밀로이드증 2상, 모집 전",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07751471",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT06375044",
+      "title": "SIM0500(GPRC5D-BCMA-CD3 삼중특이) 1상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06375044",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT06700395",
+      "title": "TQB2029(GPRC5D x CD3 이중특이) 1상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06700395",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT07185477",
+      "title": "QLS32015(GPRC5D/CD3 이중특이) 가교 치료 연구, 초기 1상, 모집 전",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07185477",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT06106945",
+      "title": "AZD0305(GPRC5D 표적 MMAE ADC) 1/2상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06106945",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT06630806",
+      "title": "SAR446523(항GPRC5D ADCC 강화 단클론항체) 1상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06630806",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT07455851",
+      "title": "REGN17372(GPRC5D x CD28 공자극 이중특이) + linvoseltamab 1/2상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07455851",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT06333509",
+      "title": "CT071(항GPRC5D CAR-T) 1/2상, 모집 전",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06333509",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT06182696",
+      "title": "OriCAR-017(GPRC5D CAR-T) 1/2상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06182696",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT04586426",
+      "title": "RedirecTT-1, talquetamab + teclistamab 1b/2상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04586426",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT07735546",
+      "title": "UB-VV500(BCMA와 GPRC5D 표적 생체 내 CAR-T 유전자 치료) + rapamycin 1상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07735546",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. GPRC5D는 talquetamab이 무작위 3상과 FDA 승인으로 검증한 다발골수종 표적이고, CAR-T(arlo-cel)와 삼중특이는 BCMA 치료 이후와 이중 항원 표적이라는 틈에서 뒤따르는 구도이며, 피부, 손발톱, 구강 on-target 독성이 모달리티 공통 과제다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S3",
+        "S10",
+        "S29"
+      ],
+      "note": "등급과 한 줄 판단은 사용자 확정 전까지 제안이다."
+    },
+    "key_risks": [
+      {
+        "text": "GPRC5D는 형질세포 외에 피부와 혀의 각질화 조직에서 발현해(라벨 작용기전) 구강 독성(80%), 체중 감소(62%), 피부 반응(62%)이 단독요법(MonumenTAL-1, n=339)에서 흔하고 구강 독성은 65%에서 기저 수준으로 회복되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "T 세포 재지향 모달리티는 CRS와 ICANS를 포함한 신경독성 boxed warning과 REMS를 가진다. 병용(MonumenTAL-3, n=550)에서 신경독성은 72%(3-4등급 13%)였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "Arlo-cel의 등록용 2상 결과는 1차 평가변수 충족이라는 발표만 있고 반응률, 안전성 수치는 공개 전이다. 상세 수치는 미확인이다.",
+        "kind": "company",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6"
+        ],
+        "note": "단일군 시험이며 2차 보도(OncLive)는 본문을 열람하지 못했다."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "Arlo-cel QUINTESSENTIAL 상세 결과와 허가 신청 여부 공개",
+        "expected_date": "미확인",
+        "basis": "BMS 발표는 향후 학회 발표를 예고했으나 학회와 일정을 밝히지 않음",
+        "source_ids": [
+          "S6"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "QUINTESSENTIAL-2(arlo-cel 대 표준요법, 3상) 1차 완료",
+        "expected_date": "2027-12-30",
+        "basis": "ClinicalTrials.gov 등록 1차 완료 예정일",
+        "source_ids": [
+          "S29"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "MonumenTAL-6 전체 결과 발표와 규제 제출",
+        "expected_date": "미확인",
+        "basis": "J&J는 향후 주요 학회 발표와 규제기관 공유를 예고했으나 일정을 밝히지 않음",
+        "source_ids": [
+          "S7"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "MBS-314 1/2상 시험 개시",
+        "expected_date": "2026-11 (등록상 개시 예정)",
+        "basis": "NCT07911748 등록 일정(모집 전)",
+        "source_ids": [
+          "S34"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "MonumenTAL-3(NCT05455320, 무작위 3상, n=864)에서 talquetamab + daratumumab + pomalidomide(Tal-DP)와 talquetamab + daratumumab(Tal-D)이 DPd 대비 독립 심사 무진행생존을 개선했다(위험비 0.28과 0.33, 둘 다 P<0.001, 중간 분석, 추적 중앙값 24.6개월).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S10",
+              "S22"
+            ]
+          },
+          {
+            "text": "FDA는 talquetamab을 2023-08-09 최초 승인했고, 효능 보충 신청(supplement 22)이 2026-12-10 승인되었다. 2026-12-15 라벨의 적응증에 MonumenTAL-3 병용이 포함된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4"
+            ],
+            "note": "최초 승인의 유형(가속 또는 정규)은 이번에 확인하지 않았다."
+          },
+          {
+            "text": "J&J는 MonumenTAL-6(NCT06208150, 무작위 3상)에서 talquetamab + teclistamab의 PFS 위험비 0.11, talquetamab + pomalidomide의 위험비 0.27을 보도자료로 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "note": "동료심사 논문이 아닌 회사 보도자료이며 기준 대조군은 EPd 또는 PVd다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "MonumenTAL-3은 개방표지 시험이고 항CD38 불응 환자와 이전 GPRC5D 치료 환자를 제외했으며 항CD38 항체 노출은 12%에 그쳤다(라벨). 결과는 중간 분석이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S10"
+            ]
+          },
+          {
+            "text": "GPRC5D 약물 중 무작위 3상을 충족한 것은 talquetamab 하나이며, 두 번째 3상(MonumenTAL-6)은 같은 약물의 병용이고 회사 발표 단계다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S22",
+              "S23"
+            ]
+          },
+          {
+            "text": "Forimtamig(Roche)는 1상에서 활성을 보였으나 병용 1/2상이 스폰서 결정으로 조기 종료되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13",
+              "S31"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(CD3 이중특이, 상)를 택했다(8항 규범상 예외 아님). 가장 낮은 범위는 하(CAR-T, 삼중특이, 그 밖의 모달리티). 인간 유전학은 자료 없음이라 상향 보정은 하지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "MonumenTAL-3 무작위 3상 1차 평가변수(PFS) 충족과 FDA 승인(supplement 22, 2026-12-10)이 확인된다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S10",
+                  "S22"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T(arlo-cel, MCARH109 등), 다발골수종",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "Arlo-cel은 등록용 단일군 2상에서 1차 평가변수 ORR 충족이 발표되었으나 수치는 미확인이고, 대조군 비교 3상(NCT06615479)은 진행 중이다.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이(MBS-314, IBI3003, QLS4131, SIM0500), 다발골수종",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "삼중특이는 1상 이하 단계로 등록되어 있고 대조군 비교 자료가 없다(MBS-314 1/2상 모집 전, SIM0500 1상).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S34",
+                  "S37"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ADC, ADCC 항체, 공자극 이중특이(AZD0305, SAR446523, REGN17372), 다발골수종",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "AZD0305(1/2상), SAR446523(1상), REGN17372(1/2상)는 등록 단계 정보만 확인했고 대조군 비교 자료가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S40",
+                  "S41",
+                  "S42"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "CAR-T(arlo-cel, MCARH109 등), 다발골수종"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "승인 약물은 talquetamab 1개이며 이 약물의 3상은 MonumenTAL-3(충족), MonumenTAL-6, MajesTEC-7(신규 진단)로 여러 개다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S22",
+              "S23",
+              "S25"
+            ]
+          },
+          {
+            "text": "다른 3상 경쟁은 arlo-cel의 QUINTESSENTIAL-2(NCT06615479) 1개이고, 2상 이하에서 CAR-T, 삼중특이, ADC 등 16개 안팎의 프로그램이 등록되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29",
+              "S34",
+              "S35",
+              "S40"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "상 기준(승인 1개 이상 + 3상 경쟁 2개 이상)의 3상 경쟁을 승인 약물 외 프로그램으로 세면 1개(arlo-cel)이고 같은 약물의 병용 3상까지 세면 2개 이상이라 판단이 갈린다. 낮은 쪽인 중으로 적었다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S23",
+              "S25",
+              "S29"
+            ]
+          },
+          {
+            "text": "Forimtamig(Roche)는 병용 시험이 조기 종료되어 경쟁에서 빠졌다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "제안: 중. 경쟁 강도는 신규 진입자에게 더 불리한 범위를 노드에 두는 규범에 따라 가장 치열한 이중특이 범위를 대표로 했다. 판단이 갈려 낮은 쪽(중)을 택했으며, 같은 약물의 병용 3상을 경쟁으로 세면 상이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1개(talquetamab)와 그 병용 3상 다수. 다른 회사의 3상 이중특이는 확인하지 못했다. TQB2029와 QLS32015는 1상 이하다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S4",
+                  "S23",
+                  "S38",
+                  "S39"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T(arlo-cel, MCARH109 등), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 없고 3상은 arlo-cel 1개. MCARH109, CT071, OriCAR-017 등은 1상 또는 1/2상이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S29",
+                  "S32",
+                  "S43",
+                  "S44"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이(MBS-314, IBI3003, QLS4131, SIM0500), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "삼중특이는 MBS-314(1/2상), IBI3003과 QLS4131(2상, 모집 전), SIM0500(1상) 등 4개 이상이며 최고 단계가 2상이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S34",
+                  "S35",
+                  "S36",
+                  "S37"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ADC, ADCC 항체, 공자극 이중특이(AZD0305, SAR446523, REGN17372), 다발골수종",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "ADC(AZD0305)와 ADCC 항체(SAR446523), 공자극 이중특이(REGN17372)는 1상 또는 1/2상이며 프로그램이 3개 이하다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S40",
+                  "S41",
+                  "S42"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ADC, ADCC 항체, 공자극 이중특이(AZD0305, SAR446523, REGN17372), 다발골수종"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "TALVEY 라벨은 CRS와 ICANS를 포함한 신경독성 boxed warning과 REMS를 두고 단계적 증량과 전처치로 관리한다. 3-4등급 CRS는 단독 1.5%, 병용 0.5%다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "On-target 구강 독성은 흔하나 3등급은 단독 2.1%, 병용 1.6%이고 피부 3등급은 단독 0.3%, 병용 6%다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "MonumenTAL-1 3년 추적에서 용량 감량과 AE 중단은 낮은 수준을 유지했고 talquetamab 관련 사망은 없었으며 운동실조와 균형 장애는 5.3%(4-5등급 없음)였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "구강 독성은 단독에서 65%, 병용에서 40%가 기저 수준으로 회복되지 않았고 병용의 체중 감소는 85%(3등급 10%)였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "text": "Forimtamig 1상(n=171)은 CRS 75.4%, 5등급 AE 6.4%(2건 치료 관련)였고 저자는 GPRC5D 표적 T 세포 접합체의 치료창이 좁다고 평가했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          },
+          {
+            "text": "Arlo-cel 1상(n=84)에서 최고 용량 군의 CRS 사망 1건이 있었고 피부 30%, 손발톱 19%, 구강 32%의 on-target 이상반응이 보고되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "제안: 중. 발현이 피부, 혀 등 각질화 조직에 한정되어 생명 유지 조직 발현은 아니고 독성이 전처치와 용량조절로 관리되나, 구강과 체중 감소의 비회복률과 계열 공통의 CRS와 신경독성이 있어 상은 아니다. 근거가 부족한 삼중특이와 그 밖의 모달리티는 자료 없음으로 두었다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "라벨 기준 CRS, ICANS, 구강, 피부, 체중 감소 이상반응이 관리 가능한 수준이나 비회복 구강 독성이 흔하다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T(arlo-cel, MCARH109 등), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "Arlo-cel 1상은 CRS 82%, ICANS 10%이고 최고 용량에서 CRS 사망 1건이 있었으며 on-target 이상반응은 대부분 1-2등급이었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S12"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이(MBS-314, IBI3003, QLS4131, SIM0500), 다발골수종",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "삼중특이의 사람 안전성 자료는 이번 조회에서 확인하지 못했다(등록 정보만 확인).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S34",
+                  "S37"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ADC, ADCC 항체, 공자극 이중특이(AZD0305, SAR446523, REGN17372), 다발골수종",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "ADC, ADCC 항체, 공자극 이중특이의 사람 안전성 자료는 이번 조회에서 확인하지 못했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S40",
+                  "S41",
+                  "S42"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "BCMA 치료 이후와 BCMA 불응 환자에서 GPRC5D가 다음 표적이다. Arlo-cel 1상은 49%가 이전 BCMA 치료를 받았고 MCARH109는 BCMA 치료 이후 환자 10명 중 7명에서 반응했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S12",
+              "S14"
+            ],
+            "note": "BCMA 이후 효능의 비교 자료는 단일군이다."
+          },
+          {
+            "text": "BCMA와 GPRC5D 이중 항원 표적(삼중특이, 이중 CAR-T)은 항원 소실에 대응하는 접근이나 승인 약물이 없다. 병행 CAR-T 1상은 이중 항원 표적에서도 항원 소실이 내성에 관여할 수 있다고 보고했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S16",
+              "S34"
+            ]
+          },
+          {
+            "text": "구강, 피부, 체중 감소를 줄이는 예방 요법 시험(Talisman)이 진행 중이어서 독성 완화가 후발 주자의 차별점이 될 수 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S27"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "Talquetamab은 이미 승인되었고 병용 3상(MonumenTAL-3, MonumenTAL-6, MajesTEC-7)으로 조기 치료 단계까지 선점을 확대하고 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4",
+              "S22",
+              "S23",
+              "S25"
+            ]
+          },
+          {
+            "text": "삼중특이의 사람 효능 자료가 없어 이중 항원 표적의 우위는 가설이다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S34"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "제안: 중. 미충족(BCMA 이후, 항원 소실, 독성)은 있으나 선도 약물이 승인과 조기 치료 3상으로 선점했다. 모든 범위가 같은 중이라 낮은 쪽 규칙과 노드가 일치한다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "선도 약물 talquetamab이 후기 치료와 조기 치료 병용으로 선점. 남은 공백은 구강과 피부 독성 완화다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S22",
+                  "S27"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "CAR-T(arlo-cel, MCARH109 등), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "BCMA 치료 이후 환자와 1회 투여의 이점이 공백이나 CAR-T는 제조 대기와 림프구 제거가 필요하고 BCMA CAR-T가 이미 승인되어 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S12",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "삼중특이(MBS-314, IBI3003, QLS4131, SIM0500), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "BCMA와 GPRC5D 동시 표적이 공백이나 효능 자료가 없다. 거래와 시험 개시가 이어지는 단계다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S34",
+                  "S35"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "ADC, ADCC 항체, 공자극 이중특이(AZD0305, SAR446523, REGN17372), 다발골수종",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "ADC와 ADCC 항체, 공자극 이중특이는 기전이 다르나 사람 자료가 없어 차별성은 가설이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S40",
+                  "S41",
+                  "S42"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "GPRC5D는 345 아미노산의 7회 막통과 클래스 C 계열 orphan GPCR로, 세포막 단백질이며 N 말단 1-27이 세포외다. 자연 리간드는 확인되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "text": "UniProt 기능 항목은 GPRC5D가 경질 케라틴 발현에 관여하고 모발과 손발톱 발달에 역할을 한다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "정상 기능은 경질 케라틴 발현과 모발, 손발톱 발달이다(UniProt). 이는 talquetamab 계열의 피부, 손발톱, 구강 이상반응과 연결된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S3"
+        ],
+        "note": "독성과의 연결은 라벨의 발현 서술에서 읽은 해석이며 인과는 입증되지 않았다."
+      },
+      {
+        "text": "TALVEY 라벨은 GPRC5D가 다발골수종 세포와 비악성 형질세포 및 피부와 혀의 각질화 조직 상피 세포에 발현한다고 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "골수 GPRC5D 과발현은 다발골수종의 불량 예후와 연관된다고 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20"
+        ],
+        "note": "연관 보고이며 인과 입증은 아니다."
+      },
+      {
+        "text": "GPRC5D는 병의 원인 단백질이 아니라 악성 형질세포에 선택적으로 발현되는 표면 항원으로서 약물 표적이 된다. 신호 기전과 종양 생존 기여는 미확인이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S19",
+          "S21"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "해당 없음(질환 원인 유전자 근거 없음)",
+        "evidence_level": "자료 없음",
+        "basis": {
+          "text": "Open Targets 26.12에서 다발골수종 연관은 clinical_precedence와 europepmc 두 데이터소스로만 구성되고 유전학 데이터소스는 이 질환에서 확인되지 않았다. 흑색종, 음주, 갑상선기능저하증은 GWAS 신호만 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "Open Targets 연관 점수는 임상 성공확률이 아니다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "재발 또는 불응 다발골수종, CD3 이중특이(talquetamab 병용 이전 1회 이상 치료, 단독 이전 4회 이상 치료)",
+        "stage": "승인",
+        "basis": {
+          "text": "TALVEY는 병용(daratumumab hyaluronidase-fihj, pomalidomide 병용 여부 무관)은 이전 1회 이상 치료 후, 단독은 이전 4회 이상 치료 후(프로테아좀 억제제, 면역조절제, 항CD38) 적응증이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "재발 또는 불응 다발골수종, CAR-T(arlo-cel, 4회 이상 치료 후 4계열 노출)",
+        "stage": "임상",
+        "basis": {
+          "text": "QUINTESSENTIAL 등록용 2상(NCT06297226)의 1차 평가변수 충족이 발표되었고 QUINTESSENTIAL-2 3상이 진행 중이다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "재발 또는 불응 다발골수종, 삼중특이(BCMA 동시 표적)",
+        "stage": "임상",
+        "basis": {
+          "text": "MBS-314(1/2상 모집 전), IBI3003(2상 모집 전), SIM0500(1상), QLS4131(2상 모집 전)이 등록되어 있다. BCMA 쪽 서술은 TNFRSF17.json을 참조.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S36",
+            "S37"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "신규 진단 다발골수종 조기 치료(Tal-DR 대 DRd, MajesTEC-7)",
+        "stage": "임상",
+        "basis": {
+          "text": "MajesTEC-7(NCT05552222)은 신규 진단 이식 부적격 환자에서 Tec-DR과 Tal-DR을 DRd와 비교하는 3상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "AL 아밀로이드증(삼중특이 QLS4131, 신규 진단)",
+        "stage": "임상",
+        "basis": {
+          "text": "QLS4131의 신규 진단 AL 아밀로이드증 2상(n=20 예정, 모집 전)이 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "Talquetamab은 CD3과 GPRC5D에 결합해 T 세포가 GPRC5D 발현 세포를 용해하게 한다. 억제나 활성화가 아니라 표적 발현 세포의 제거(재지향 세포독성)다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "text": "CAR-T, 삼중특이, ADC, ADCC 항체도 GPRC5D 발현 세포 제거를 노리며 정상 조직의 각질화 상피 발현이 on-target 독성의 원인이 된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S12",
+          "S13"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "직접 결합 상대로 근거가 강한 자연 리간드는 없다(orphan). 약물 결합체(talquetamab 등)만 확인된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3"
+          ],
+          "note": "Open Targets 상호작용 조회는 이번에 하지 않았다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome 검색(DB 버전 99)에서 GPRC5D는 상호작용자 항목만 반환되고 경로 사건은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ],
+          "note": "SIGNOR는 조회하지 않았고 WikiPathways는 응답 오류로 확인하지 못했다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 26.12의 마우스 표현형은 0건이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "문헌의 마우스 결손 표현형은 확인하지 못했다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "Open Targets isEssential 필드는 false이다. DepMap 세포주별 값은 조회하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "다발골수종 세포주의 GPRC5D 의존성은 미확인."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "T 세포 접합체와 CAR-T는 GPRC5D 발현 세포를 제거하는 접근이라 반응은 항원 밀도와 T 세포 기능에 좌우되고 항원 소실이 내성 후보다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11",
+            "S16"
+          ]
+        },
+        {
+          "text": "삼중특이와 이중 CAR-T는 BCMA와 GPRC5D를 동시에 표적해 한쪽 항원 소실을 보완하려는 설계다. 이중 표적에서도 항원 소실이 내성에 관여할 수 있다고 보고되었다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "해당 없음. 약물이 신호 경로를 조절하지 않고 세포 제거 접근이라 핵심 하류 분자는 T 세포 활성화 사이토카인(CRS 관련)이며 약물별 값은 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "가용성 BCMA 감소와 MRD 음성이 forimtamig 1상에서 PFS 개선과 연관되었다. 이는 GPRC5D 직접 지표가 아니라 반응 지표다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S13"
+          ],
+          "note": "인과가 아닌 연관이다."
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "GPRC5D 항원 소실, T 세포 소진, BCMA 항원 불균일이 내성으로 논의된다. 구체 비율은 이번 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S16",
+            "S21"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "GPRC5D 발현 악성 형질세포에 T 세포 접합체(CD3 x GPRC5D)가 결합한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "T 세포가 활성화되어 사이토카인이 방출되고 표적 세포가 용해된다(CRS가 동반).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome 검색에서 GPRC5D 경로 사건이 확인되지 않았고 SIGNOR는 조회하지 않았으며 WikiPathways는 응답 오류였다. 자동 수집 관계가 없어 edges를 비웠다.",
+        "edges": []
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "GPRC5D 발현 악성 형질세포를 CD3 접합체가 T 세포와 연결해 제거하는 기전과, 각질화 상피 발현에 따른 on-target 독성의 비교 그림(미작성).",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "Open Targets 26.12에서 다발골수종 연관은 clinical_precedence와 europepmc뿐이며 유전학 근거(GWAS 공동국재화, 희귀변이, 체세포 드라이버)는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Open Targets는 흑색종, 음주, 갑상선기능저하증에서 GPRC5D의 GWAS 신호를 보고하나 점수가 낮고 치료 적응증과 무관하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "유전자 단위 점수이며 방향성은 확인되지 않았다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 종양 표면 항원 표적은 유전학 근거가 없는 경우가 많아 이것만으로 하향하지 않았다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "다발골수종 적응증에 유전 근거가 없고 악성 형질세포에 대한 발현 선택성이 표적 선택의 근거다.",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "GPRC5D 양성 골수종 세포에 대해 항GPRC5D/CD3 이중특이 항체가 시험관과 이종이식 모델에서 종양 성장을 억제했고, 정상 조혈 세포와 조혈모세포에는 의미 있는 발현이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        },
+        {
+          "text": "MCARH109 임상 전 연구는 BCMA 항원 탈출 모델에서도 GPRC5D CAR-T의 활성을 보인 것으로 NEJM 논문 서론에 인용된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "Open Targets의 마우스 표현형은 0건이고 DepMap 의존성은 조회하지 못했다. 유전적 제거 모델 근거는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "제안: 중. 약리학적 조절(항체, CAR-T)은 여러 모델에서 확인되나 유전적 제거와 약리 억제가 모두 재현되는 상 기준은 확인하지 못했다. GPRC5D는 병인 단백질이 아니라 표면 항원이라 세포 제거 접근의 전임상 의미를 따로 해석해야 한다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "MonumenTAL-3(NCT05455320, 무작위 3상, n=864)에서 talquetamab + daratumumab + pomalidomide(Tal-DP)와 talquetamab + daratumumab(Tal-D)이 DPd 대비 독립 심사 무진행생존을 개선했다(위험비 0.28과 0.33, 둘 다 P<0.001, 중간 분석, 추적 중앙값 24.6개월).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S10",
+            "S22"
+          ]
+        },
+        {
+          "text": "FDA는 talquetamab을 2023-08-09 최초 승인했고, 효능 보충 신청(supplement 22)이 2026-12-10 승인되었다. 2026-12-15 라벨의 적응증에 MonumenTAL-3 병용이 포함된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "note": "최초 승인의 유형(가속 또는 정규)은 이번에 확인하지 않았다."
+        },
+        {
+          "text": "MonumenTAL-3의 MRD 음성 CR은 Tal-DP 52.3%, Tal-D 46.3%, DPd 15.9%이고 24개월 전체생존 위험비는 0.47과 0.51이었다(중간 분석).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "CAR-T와 삼중특이는 대조군 자료가 없어 임상 PoC가 하 이하다. Arlo-cel은 단일군에서 ORR 87%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        {
+          "text": "MonumenTAL-1 단독요법의 PFS 중앙값은 7.5개월에서 11.2개월로 코호트별 차이가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(CD3 이중특이, 상)이며 가장 낮은 범위(CAR-T 하, 삼중특이 자료 없음 제외)와의 차이는 grade_range에 있다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "MonumenTAL-3(NCT05455320, 무작위 3상, n=864)에서 talquetamab + daratumumab + pomalidomide(Tal-DP)와 talquetamab + daratumumab(Tal-D)이 DPd 대비 독립 심사 무진행생존을 개선했다(위험비 0.28과 0.33, 둘 다 P<0.001, 중간 분석, 추적 중앙값 24.6개월).",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S10",
+                "S22"
+              ]
+            },
+            {
+              "text": "FDA는 talquetamab을 2023-08-09 최초 승인했고, 효능 보충 신청(supplement 22)이 2026-12-10 승인되었다. 2026-12-15 라벨의 적응증에 MonumenTAL-3 병용이 포함된다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S4"
+              ],
+              "note": "최초 승인의 유형(가속 또는 정규)은 이번에 확인하지 않았다."
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "CAR-T(arlo-cel, MCARH109 등), 다발골수종",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "Arlo-cel 1상(n=84)은 ORR 87%, CR 53%, 중앙 PFS 18.3개월(단일군)이며 MCARH109 1상(n=17)은 반응 71%다. 대조군 비교는 없다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S12",
+                "S14"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "삼중특이(MBS-314, IBI3003, QLS4131, SIM0500), 다발골수종",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "삼중특이의 사람 임상 결과는 이번 조회에서 확인하지 못했다.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S34",
+                "S37"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "CAR-T(arlo-cel, MCARH109 등), 다발골수종"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "GPRC5D의 마우스 결손 표현형 자료가 없고(Open Targets 0건) 이종이식 모델은 T 세포 접합체의 사람 CRS와 피부, 구강 독성을 재현하지 못한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S19"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "약물별 종간 교차반응성은 미확인. 동물 독성 자료의 해석 한계를 약물별로 확인해야 한다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "가용성 BCMA 감소와 MRD 음성이 forimtamig 1상에서 PFS 개선과 연관되었다. 약물 효과 PD 마커로 확립되었는지는 미확인이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "Forimtamig는 1상에서 ORR 59.6%의 활성을 보였으나 5등급 AE 6.4%와 좁은 치료창으로 병용 시험이 종료되었다. Talquetamab의 치료창과 대비된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S31"
+        ]
+      },
+      {
+        "text": "MCARH109는 450x10^6 용량에서 4등급 CRS와 ICANS, 3등급 소뇌 장애가 나타나 용량이 낮춰졌다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "GPRC5D 양성 비율과 항원 밀도가 반응을 예측하는지, 이전 BCMA 치료 후 GPRC5D 발현이 어떻게 달라지는지.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "CAR-T 이후 이중특이, 이중특이 이후 CAR-T의 최적 순서와 이중 항원 표적(삼중특이)의 우위가 무작위 자료로 입증될지.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      },
+      {
+        "text": "구강, 피부, 체중 감소 독성의 장기 비회복이 삶의 질과 치료 지속에 미치는 영향과 예방 요법(Talisman)의 효과.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "CD3 이중특이 T 세포 접합체(talquetamab 승인, forimtamig, TQB2029, QLS32015)",
+        "binding_site": "GPRC5D 세포외 영역(N 말단 1-27 등). 약물별 에피토프는 미확인",
+        "resistance": "항원 소실, T 세포 소진",
+        "assessment": {
+          "text": "Talquetamab은 피하 주사 이중특이로 승인되었고 단계적 증량과 전처치, REMS로 CRS와 신경독성을 관리한다. Forimtamig은 2:1 형식이나 치료창이 좁다고 평가되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "CAR-T(arlo-cel, MCARH109, CT071, OriCAR-017)",
+        "binding_site": "GPRC5D 세포외 영역. 약물별 에피토프는 미확인",
+        "resistance": "항원 소실, T 세포 소진",
+        "assessment": {
+          "text": "Arlo-cel 1상은 단일 정맥 주입으로 ORR 87%였고 49%가 이전 BCMA 치료를 받았다. 등록용 2상은 1차 평가변수 충족이 발표되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S12"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "삼중특이(MBS-314, IBI3003, QLS4131, SIM0500)",
+        "binding_site": "GPRC5D, BCMA, CD3 동시 결합. 약물별 구조는 미확인",
+        "resistance": "한쪽 항원 소실을 보완하려는 설계(입증 전)",
+        "assessment": {
+          "text": "이들은 1상 또는 2상 단계이며 모두 BCMA를 함께 표적한다(BCMA 쪽은 TNFRSF17.json 참조).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S36",
+            "S37"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "ADC(AZD0305), ADCC 강화 항체(SAR446523), 공자극 이중특이(REGN17372)",
+        "binding_site": "GPRC5D 세포외 영역. 약물별 에피토프는 미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "AZD0305는 MMAE 기반 ADC, SAR446523은 ADCC 강화 항체, REGN17372는 GPRC5D x CD28 공자극 이중특이(linvoseltamab 병용)로 등록되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S41",
+            "S42"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "TALVEY 라벨은 GPRC5D가 다발골수종 세포, 비악성 형질세포, 피부와 혀의 각질화 조직 상피 세포에 발현한다고 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "항GPRC5D/CD3 항체 연구는 형질세포와 B 세포를 제외한 정상 조혈 세포와 조혈모세포에 의미 있는 발현이 없다고 보고했다. UniProt는 췌장에서 높고 뇌, 심장, 간에서는 검출되지 않는다고 기재한다(2001년 조직 분포 보고 기반).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S19"
+          ],
+          "note": "조직 발현의 단백질 수준 자료는 미확인."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "단독요법(MonumenTAL-1, n=339) 구강 독성 80%(3등급 2.1%), 체중 감소 62%, 피부 반응 62%(3등급 0.3%). 병용(MonumenTAL-3, n=550) 구강 81%, 체중 감소 85%(3등급 10%), 피부 82%(3등급 6%).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "Arlo-cel 1상은 피부 30%, 손발톱 19%, 구강 32%의 on-target 이상반응을 보고했고 모두 1-2등급이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "TALVEY는 CRS와 ICANS 포함 신경독성 boxed warning과 REMS를 가진다. 단독 CRS 76%(3등급 1.5%), 병용 63%, 단독 신경독성 55%(3-4등급 6%), 병용 72%(3-4등급 13%).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "MonumenTAL-3에서 치명적 AE는 Tal-DP 1.8%, Tal-D 4.0%, DPd 4.6%였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "제안: 좁지는 않으나 on-target 독성이 흔하다. Talquetamab은 단계적 증량으로 관리되나 forimtamig은 좁은 치료창으로 평가되었다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S13"
+        ],
+        "note": "약물별 치료역 산출 근거는 미확인."
+      },
+      "toxicity_items": [
+        {
+          "event": "사이토카인 방출 증후군",
+          "rate": "단독 76%(3등급 1.5%), 병용 63%(3등급 0.5%, 4등급 1건)",
+          "drug": "talquetamab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TALVEY 라벨.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "신경독성(ICANS 포함)",
+          "rate": "단독 55%(3-4등급 6%), 병용 72%(3-4등급 13%). ICANS 단독 9%, 병용 2.4%",
+          "drug": "talquetamab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TALVEY 라벨.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "구강 독성(미각 이상, 구강 건조, 연하곤란)",
+          "rate": "단독 80%, 병용 81%. 단독 65%와 병용 40%는 기저로 미회복",
+          "drug": "talquetamab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TALVEY 라벨. GPRC5D의 피부와 혀 각질화 조직 발현과 연결되는 해석이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "체중 감소",
+          "rate": "단독 62%(3등급 2.7%), 병용 85%(3등급 10%)",
+          "drug": "talquetamab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TALVEY 라벨.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "피부 반응과 손발톱 이상",
+          "rate": "피부 단독 62%(3등급 0.3%), 병용 82%(3등급 6%)",
+          "drug": "talquetamab",
+          "attribution": "on_target",
+          "basis": {
+            "text": "TALVEY 라벨.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "운동실조와 균형 장애",
+          "rate": "5.3%(4-5등급 없음), MonumenTAL-1 3년 추적",
+          "drug": "talquetamab",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "Rasche 2026 논문. 귀속은 논문에서 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "사이토카인 방출 증후군",
+          "rate": "82%, 최고 용량에서 CRS 사망 1건",
+          "drug": "arlo-cel",
+          "attribution": "on_target",
+          "basis": {
+            "text": "Bal 2026 논문 1상(n=84).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "ICANS와 기타 신경독성",
+          "rate": "ICANS 10%, 기타 선택 신경독성 12%",
+          "drug": "arlo-cel",
+          "attribution": "on_target",
+          "basis": {
+            "text": "Bal 2026 논문.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "피부, 손발톱, 구강 이상반응",
+          "rate": "피부 30%, 손발톱 19%, 구강 32%(모두 1-2등급)",
+          "drug": "arlo-cel",
+          "attribution": "on_target",
+          "basis": {
+            "text": "Bal 2026 논문.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "사이토카인 방출 증후군",
+          "rate": "75.4%, 5등급 AE 6.4%(2건 치료 관련)",
+          "drug": "forimtamig",
+          "attribution": "on_target",
+          "basis": {
+            "text": "Hasselbalch 2026 논문 1상(n=171).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "GPRC5D 양성 다발골수종 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "다발골수종",
+          "note": "이번 조회에서 1차 출처로 수치를 확인하지 못함. 승인 라벨은 GPRC5D 발현 검사를 요구하지 않음",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "talquetamab(TALVEY)",
+          "criterion": "GPRC5D 발현 검사 요건 없음. 적응증은 이전 치료 이력으로 정의",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S3"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "시험별 모집 기준의 GPRC5D 발현 하한은 미확인."
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "TALVEY 라벨에는 GPRC5D 발현에 대한 동반진단 요건이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "미국 연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "치료 이력 기준 재발 또는 불응 다발골수종",
+          "note": "산출 근거를 확인하지 못해 만들지 않음",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준일 2026-12-25. 약물 단위로 센다. ClinicalTrials.gov의 GPRC5D 검색(83건)과 talquetamab, arlo-cel 검색으로 확인했으며 연구자 주도 시험과 병행 CAR-T 시험 다수는 집계에서 제외했다. 1/2상은 highest_phase에 값이 없어 1상으로 적고 status에 설명한다. 승인 약물은 1개(talquetamab)다.",
+      "programs": [
+        {
+          "drug": "talquetamab (TALVEY)",
+          "company": "Johnson & Johnson(Janssen)",
+          "modality": "GPRC5D x CD3 이중특이",
+          "highest_phase": "승인",
+          "line": "병용 이전 1회 이상, 단독 이전 4회 이상",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT03399799",
+            "NCT04634552",
+            "NCT05455320",
+            "NCT06208150",
+            "NCT05552222"
+          ],
+          "status": "FDA 승인(최초 2023-08-09, 효능 보충 2026-12-10). MonumenTAL-6과 MajesTEC-7 진행",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S22",
+            "S23",
+            "S25"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국 FDA"
+          ]
+        },
+        {
+          "drug": "arlocabtagene autoleucel (arlo-cel, BMS-986393)",
+          "company": "Bristol Myers Squibb(Juno)",
+          "modality": "GPRC5D CAR-T",
+          "highest_phase": "3상",
+          "line": "4회 이상 치료 후, 4계열 노출(2상), 3상은 표준요법 비교",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT06297226",
+            "NCT06615479",
+            "NCT04674813",
+            "NCT06121843"
+          ],
+          "status": "등록용 2상 1차 평가변수(ORR) 충족 발표(2026-09-08, 수치 미확인). 3상 QUINTESSENTIAL-2 모집 중",
+          "source_ids": [
+            "S6",
+            "S12",
+            "S28",
+            "S29"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "forimtamig (RG6234)",
+          "company": "Roche",
+          "modality": "GPRC5D x CD3 이중특이(2:1 형식)",
+          "highest_phase": "1상",
+          "line": "다회 치료 후",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT04557150",
+            "NCT06055075"
+          ],
+          "status": "1상 완료. 병용 1/2상은 스폰서가 개발을 추진하지 않기로 결정해 조기 종료(등록상 종료일 2025-07-08)",
+          "source_ids": [
+            "S13",
+            "S30",
+            "S31"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "MCARH109",
+          "company": "Memorial Sloan Kettering Cancer Center",
+          "modality": "GPRC5D CAR-T",
+          "highest_phase": "1상",
+          "line": "다회 치료 후",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT04555551",
+            "NCT05431608"
+          ],
+          "status": "1상(NEJM 2022, JCO 2025). BCMA CAR-T 병행 1상 보고",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S16",
+            "S32",
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "CT071",
+          "company": "CARsgen Therapeutics",
+          "modality": "GPRC5D CAR-T",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "재발 또는 불응 다발골수종 또는 형질세포 백혈병",
+          "key_trials": [
+            "NCT06333509"
+          ],
+          "status": "1/2상 등록, 모집 전(등록 기준). highest_phase 값에 1/2상이 없어 1상으로 적음",
+          "source_ids": [
+            "S43"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "OriCAR-017",
+          "company": "OriCell Therapeutics",
+          "modality": "GPRC5D CAR-T",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT06182696"
+          ],
+          "status": "1/2상 모집 중. 1/2상 값이 없어 1상으로 적음",
+          "source_ids": [
+            "S44"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "MBS-314",
+          "company": "Mabworks, Kyinno(Bravera Bio에 라이선스)",
+          "modality": "GPRC5D x BCMA x CD3 삼중특이",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT07911748"
+          ],
+          "status": "1/2상 모집 전(2026-11 개시 예정). 거래는 value_and_return 참조. BCMA 쪽 서술은 TNFRSF17.json",
+          "source_ids": [
+            "S8",
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "IBI3003",
+          "company": "Innovent Biologics",
+          "modality": "GPRC5D/BCMA/CD3 삼중특이",
+          "highest_phase": "2상",
+          "line": "1회 이상 치료 후, 항CD38 항체 병용",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT07764861"
+          ],
+          "status": "2상 등록, 모집 전. BCMA 쪽 교차 참조는 TNFRSF17.json",
+          "source_ids": [
+            "S35"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "QLS4131",
+          "company": "Qilu Pharmaceutical",
+          "modality": "GPRC5D/BCMA/CD3 삼중특이",
+          "highest_phase": "2상",
+          "line": "신규 진단(AL 아밀로이드증 시험), 항CD38 병용 시험 별도",
+          "indication": "AL 아밀로이드증과 다발골수종",
+          "key_trials": [
+            "NCT07751471"
+          ],
+          "status": "2상 등록, 모집 전",
+          "source_ids": [
+            "S36"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "SIM0500",
+          "company": "Simcere",
+          "modality": "GPRC5D-BCMA-CD3 삼중특이",
+          "highest_phase": "1상",
+          "line": "다회 치료 후",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT06375044"
+          ],
+          "status": "1상 모집 중",
+          "source_ids": [
+            "S37"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "TQB2029",
+          "company": "Chia Tai Tianqing",
+          "modality": "GPRC5D x CD3 이중특이",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "다발골수종",
+          "key_trials": [
+            "NCT06700395"
+          ],
+          "status": "1상 모집 중",
+          "source_ids": [
+            "S38"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "QLS32015",
+          "company": "Qilu Pharmaceutical",
+          "modality": "GPRC5D x CD3 이중특이",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT07185477"
+          ],
+          "status": "초기 1상 등록(가교 치료 연구). 이전 1상(NCT05920876)은 상태 미확인",
+          "source_ids": [
+            "S39"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "AZD0305",
+          "company": "AstraZeneca",
+          "modality": "GPRC5D 표적 ADC(MMAE)",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "다발골수종",
+          "key_trials": [
+            "NCT06106945"
+          ],
+          "status": "1/2상 모집 중. 단독, elranatamab 병용 모듈",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "SAR446523",
+          "company": "Sanofi",
+          "modality": "항GPRC5D ADCC 강화 단클론항체",
+          "highest_phase": "1상",
+          "line": "다회 치료 후",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT06630806"
+          ],
+          "status": "1상 모집 중",
+          "source_ids": [
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "REGN17372",
+          "company": "Regeneron",
+          "modality": "GPRC5D x CD28 공자극 이중특이(linvoseltamab 병용)",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT07455851"
+          ],
+          "status": "1/2상 모집 중(2026-03 개시)",
+          "source_ids": [
+            "S42"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "UB-VV500",
+          "company": "Umoja Biopharma",
+          "modality": "BCMA와 GPRC5D 표적 생체 내 CAR-T",
+          "highest_phase": "1상",
+          "line": "다회 치료 후",
+          "indication": "재발 또는 불응 다발골수종",
+          "key_trials": [
+            "NCT07735546"
+          ],
+          "status": "1상 모집 중(2026-11 개시). BCMA 쪽 교차 참조는 TNFRSF17.json",
+          "source_ids": [
+            "S46"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "talquetamab (MonumenTAL-3)",
+        "trial_id": "NCT05455320",
+        "metrics": [
+          {
+            "name": "무진행생존 위험비(Tal-DP 대 DPd)",
+            "value": "0.28",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.20-0.40",
+            "arm": "Tal-DP 대 DPd",
+            "population": "이전 1회 이상 치료 재발 또는 불응(n=864 무작위)",
+            "trial_id": "NCT05455320",
+            "source_ids": [
+              "S3",
+              "S10"
+            ],
+            "note": "중간 분석, 추적 중앙값 24.6개월",
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "무진행생존 위험비(Tal-D 대 DPd)",
+            "value": "0.33",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.24-0.46",
+            "arm": "Tal-D 대 DPd",
+            "population": "n=864 무작위",
+            "trial_id": "NCT05455320",
+            "source_ids": [
+              "S3",
+              "S10"
+            ],
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "24개월 무진행생존율",
+            "value": "81.3(Tal-DP), 77.6(Tal-D), 51.2(DPd)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "n=864",
+            "trial_id": "NCT05455320",
+            "source_ids": [
+              "S10"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "완전반응 이상 비율",
+            "value": "71.1(Tal-DP), 69.0(Tal-D), 34.5(DPd)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "n=864",
+            "trial_id": "NCT05455320",
+            "source_ids": [
+              "S10"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "MRD 음성 완전반응",
+            "value": "52.3(Tal-DP), 46.3(Tal-D), 15.9(DPd)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "n=864",
+            "trial_id": "NCT05455320",
+            "source_ids": [
+              "S10"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "24개월 전체생존 위험비(Tal-DP 대 DPd)",
+            "value": "0.47",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "ci": "95% CI 0.30-0.73",
+            "population": "n=864",
+            "trial_id": "NCT05455320",
+            "source_ids": [
+              "S10"
+            ],
+            "note": "Tal-D 대 DPd는 0.51(95% CI 0.33-0.78). 24개월 생존율 89.2, 87.9, 79.1%",
+            "effect_measure": "hazard_ratio",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 이상반응은 Tal-DP 63.0%, Tal-D 52.6%, DPd 53.7%, 치명적 AE는 1.8%, 4.0%, 4.6%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          },
+          {
+            "text": "CRS는 병용 63%(3등급 0.5%), 신경독성 72%(3-4등급 13%), 피부 82%(3등급 6%), 체중 감소 85%(3등급 10%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "talquetamab (MonumenTAL-1 단독)",
+        "trial_id": "NCT04634552",
+        "metrics": [
+          {
+            "name": "전체 반응률(0.4 mg/kg 주 1회)",
+            "value": "73",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI 63.2-81.4",
+            "arm": "talquetamab 0.4 mg/kg 주 1회",
+            "population": "이전 4회 이상 치료(n=100)",
+            "trial_id": "NCT04634552",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "라벨 표 20, 독립 심사",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "반응 지속기간 중앙값(0.4 mg/kg 주 1회)",
+            "value": "9.5",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 6.5-NE",
+            "arm": "talquetamab 0.4 mg/kg 주 1회",
+            "trial_id": "NCT04634552",
+            "source_ids": [
+              "S3"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "3년 추적 전체 반응률",
+            "value": "67-74",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "T 세포 재지향 치료 미경험 두 용량 코호트(n=143, n=154)와 경험 코호트(n=78)",
+            "trial_id": "NCT04634552",
+            "source_ids": [
+              "S11"
+            ],
+            "note": "완전반응 이상 33-42%, PFS 중앙값 7.5, 11.2, 7.7개월, OS 중앙값 34.0개월, 미도달, 28.3개월",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3년 추적 CRS 73-79%(3-4등급 0.6-2.1%), 미각 변화 72-76%, 감염 61-78%(3-4등급 21-26%).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "arlo-cel (1상)",
+        "trial_id": "NCT04674813",
+        "metrics": [
+          {
+            "name": "전체 반응률",
+            "value": "87",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "3회 이상 치료 후, 49% 이전 BCMA 치료(n=84)",
+            "trial_id": "NCT04674813",
+            "source_ids": [
+              "S12"
+            ],
+            "note": "완전반응률 53%, 반응 지속기간 중앙값 18.0개월, 추적 중앙값 16.1개월",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "무진행생존 중앙값",
+            "value": "18.3",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 11.8-21.9",
+            "population": "n=79",
+            "trial_id": "NCT04674813",
+            "source_ids": [
+              "S12"
+            ],
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "1년 전체생존율",
+            "value": "90",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "n=84",
+            "trial_id": "NCT04674813",
+            "source_ids": [
+              "S12"
+            ],
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "CRS 82%, ICANS 10%, 최고 용량에서 CRS 사망 1건, 피부 30%, 손발톱 19%, 구강 32%(1-2등급).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "arlo-cel (QUINTESSENTIAL 등록용 2상)",
+        "trial_id": "NCT06297226",
+        "metrics": [
+          {
+            "name": "전체 반응률(1차 평가변수)",
+            "value": "미확인",
+            "comparability": "single_arm",
+            "certainty": "unverified",
+            "population": "4회 이상 치료, 4계열 노출",
+            "trial_id": "NCT06297226",
+            "note": "BMS는 1차 평가변수 충족을 발표했으나 수치를 공개하지 않음. 2차 보도의 상세 수치는 원문을 열람하지 못해 입력하지 않음",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "BMS는 안전성이 다른 CAR-T와 GPRC5D 표적 치료와 일관된다고만 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "forimtamig (1상)",
+        "trial_id": "NCT04557150",
+        "metrics": [
+          {
+            "name": "전체 반응률",
+            "value": "59.6",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "전체 코호트(n=171)",
+            "trial_id": "NCT04557150",
+            "source_ids": [
+              "S13"
+            ],
+            "note": "최적 용량 0.75/1.5 mg의 단축 증량 71.7%(n=46), 주 1회 47.1%(n=34)",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "CRS 75.4%, 용량제한 독성 11.7%, 5등급 AE 6.4%(2건 치료 관련).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S13"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "MCARH109 (1상)",
+        "trial_id": "NCT04555551",
+        "metrics": [
+          {
+            "name": "반응률",
+            "value": "71",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "n=17(전체 코호트), 이전 BCMA 치료 환자 7/10 반응",
+            "trial_id": "NCT04555551",
+            "source_ids": [
+              "S14"
+            ],
+            "note": "25-150x10^6 용량에서 58%",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "450x10^6 용량에서 4등급 CRS와 ICANS 1명, 3등급 소뇌 장애 2명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "talquetamab + teclistamab (RedirecTT-1 2상, 골수외 질환)",
+        "trial_id": "NCT04586426",
+        "metrics": [
+          {
+            "name": "전체 반응률(진성 골수외 골수종)",
+            "value": "79",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "ci": "95% CI 69-87",
+            "population": "n=90",
+            "trial_id": "NCT04586426",
+            "source_ids": [
+              "S18"
+            ],
+            "note": "12개월 PFS 61%, 12개월 OS 74%",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "전체 반응률(1b상 권고 용량)",
+            "value": "80",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "unit": "%",
+            "population": "권고 2상 용량 n=44",
+            "trial_id": "NCT04586426",
+            "source_ids": [
+              "S17"
+            ],
+            "note": "모든 용량 78%, 3-4등급 감염 64%",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "골수외 2상에서 3-4등급 감염 31%, 10명 사망 중 5명이 감염, 5명이 치료 관련.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S45"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "DPd (daratumumab hyaluronidase + pomalidomide + dexamethasone), 이전 1회 이상 치료 재발",
+        "trial_id": "NCT05455320",
+        "metrics": [
+          {
+            "name": "무진행생존 중앙값",
+            "value": "24",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "unit": "개월",
+            "ci": "95% CI 19-NE",
+            "arm": "DPd",
+            "population": "MonumenTAL-3 대조군(n=290)",
+            "trial_id": "NCT05455320",
+            "source_ids": [
+              "S3"
+            ],
+            "note": "라벨 표 19, 독립 심사",
+            "effect_measure": "median",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S3",
+          "S10"
+        ]
+      },
+      {
+        "regimen": "EPd 또는 PVd(연구자 선택), 이전 1-4회 치료 재발",
+        "trial_id": "NCT06208150",
+        "metrics": [
+          {
+            "name": "수치",
+            "value": "미확인",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "trial_id": "NCT06208150",
+            "note": "J&J 보도자료는 대조군 수치를 공개하지 않음",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S7"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "forimtamig(Roche) 병용 1/2상",
+        "stage_stopped": "1/2상 병용 시험 조기 종료(2025-07-08 종료 등록)",
+        "reason": {
+          "text": "스폰서가 forimtamig 개발을 추진하지 않기로 결정했다고 등록되어 있다. 1상 논문은 ORR 59.6%의 활성과 함께 좁은 치료창, 5등급 AE 6.4%를 보고했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13",
+            "S31"
+          ],
+          "note": "종료 사유를 독성 때문이라고 단정할 근거는 없다."
+        },
+        "source_ids": [
+          "S13",
+          "S31"
+        ]
+      },
+      {
+        "program": "MonumenTAL-5(talquetamab 대 belantamab mafodotin) 3상",
+        "stage_stopped": "등록 전 철회(0명 등록)",
+        "reason": {
+          "text": "ClinicalTrials.gov는 철회 사유를 Business Decision으로 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26"
+          ]
+        },
+        "source_ids": [
+          "S26"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "승인 이중특이와 병용 3상이 후기와 조기 치료를 선점해 이 모달리티의 신규 진입 여지는 좁다. 남은 공백은 BCMA 치료 이후, 항원 소실, 구강, 피부, 체중 감소 독성 완화다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22",
+          "S23",
+          "S25",
+          "S27"
+        ]
+      },
+      {
+        "text": "삼중특이와 이중 CAR-T는 GPRC5D와 BCMA 동시 표적이 공백이나 사람 효능 자료가 없다. 시험 개시와 거래가 최근 이어지는 단계다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S34",
+          "S35",
+          "S37"
+        ]
+      },
+      {
+        "text": "AL 아밀로이드증 같은 형질세포 질환 확장은 소규모 시험 단계다(QLS4131).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "Arlo-cel QUINTESSENTIAL 상세 결과 발표와 허가 신청",
+        "why_it_matters": "GPRC5D CAR-T의 단일군 반응률과 안전성 수치가 공개되면 CAR-T 범위의 가치를 가늠할 수 있다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "event": "QUINTESSENTIAL-2 3상 1차 평가(PFS, MRD 음성 CR)",
+        "why_it_matters": "GPRC5D CAR-T가 표준요법 대비 이점을 무작위로 확인하는 첫 자료다",
+        "expected_date": "2027-12-30(등록상 1차 완료 예정)",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "event": "MonumenTAL-6 전체 결과와 규제 제출",
+        "why_it_matters": "Talquetamab + teclistamab(PFS 위험비 0.11, 회사 발표)이 표준요법 위치를 굳히면 BCMA와 GPRC5D 이중 표적의 임상 가치가 오른다",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S7"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Beijing Mabworks Biotech",
+        "country": "미확인",
+        "stage": "1/2상(MBS-314, 모집 전)",
+        "funding": {
+          "text": "MBS-314를 Bravera Bio에 라이선스했다는 보도가 있다. 자금 조달은 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S8",
+          "S34"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Kyinno",
+        "country": "미확인",
+        "stage": "MBS-314 공동 라이선서(보도 기준)",
+        "funding": {
+          "text": "보도 기준 거래 당사자. 자금 조달은 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S8"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Bravera Bio",
+        "country": "미확인",
+        "stage": "MBS-314 글로벌 권리 보유(보도 기준)",
+        "funding": {
+          "text": "Dealroom 기사 제목에 전 BeOne 혈액 담당 임원이 설립했다는 내용과 조달 금액 언급이 있으나 원문을 열람하지 못해 금액은 입력하지 않는다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S8"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "OriCell Therapeutics",
+        "country": "미확인",
+        "stage": "1/2상(OriCAR-017)",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S44"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Umoja Biopharma",
+        "country": "미확인",
+        "stage": "1상(UB-VV500, 생체 내 CAR-T)",
+        "funding": {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S46"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "미확인(후보 파일은 2026-11-04, Dealroom 기사 게시는 2026-12-08)",
+        "licensor": "Mabworks, Kyinno",
+        "licensee": "Bravera Bio",
+        "asset": "MBS-314(GPRC5D x BCMA x CD3 삼중특이, 후보 보고서는 글로벌 권리)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S8",
+          "S34"
+        ],
+        "note": "Dealroom 기사만 열람했고 당사자 보도자료와 BioWorld 원문은 열람하지 못했다(원문 미열람). 기사는 총액 최대 11.95억 달러로 서술하나 선급과 마일스톤 구성은 확정하지 않아 금액 필드는 비웠다. 같은 거래가 TNFRSF17.json deals에도 기록되어 있으므로 총액을 두 파일 합산 가치로 인용하지 않는다. 후보 보고서가 말한 두 번째 삼중항체 거래는 표적 구성을 확인하지 못해 입력하지 않았다.",
+        "deal_type": "license"
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "특허 조회 도구(Amass)가 사용 한도에 도달해 이번 조사에서 특허를 조회하지 못했다. 특허 항목은 비워 두었다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "MonumenTAL-6의 동료심사 결과가 보도자료 수준에 못 미치거나 치명적 독성이 확인되면 이중특이 조합의 선점 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "text": "QUINTESSENTIAL-2가 표준요법 대비 PFS 이점을 보이지 못하면 CAR-T 범위의 검증이 하에 머문다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29"
+        ]
+      },
+      {
+        "text": "삼중특이가 BCMA 단독 이중특이보다 우월하다는 근거 없이 독성(CRS, 구강, 피부)만 더해지면 이중 항원 표적 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S34"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "QUINTESSENTIAL 상세 결과 학회 발표",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S6"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "MonumenTAL-6 전체 결과 발표",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S7"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "MonumenTAL-1 2상 1차 완료",
+        "expected_date": "2027-06-30",
+        "source_ids": [
+          "S24"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "MBS-314 1/2상 시험 개시",
+        "expected_date": "2026-11",
+        "source_ids": [
+          "S34"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 자산이 승인된 talquetamab 대비 어떤 환자군(차수, BCMA 이전 노출, 항원 소실)에서 우월하다는 근거를 갖는가. 간접 비교라면 대조군 차이를 어떻게 보정했는가.",
+      "구강 독성, 체중 감소, 피부와 손발톱 이상반응의 발생률과 회복률을 약물 단위로 어떻게 줄였고 용량 조절 후 효능이 유지되는가.",
+      "삼중특이 자산이면 BCMA 단독 이중특이와 GPRC5D 단독 이중특이 대비 사람 효능과 안전성 자료가 있는가(BCMA 쪽은 TNFRSF17.json 참조).",
+      "GPRC5D 발현율과 항원 소실 비율, 이전 BCMA 치료 후 발현 변화의 1차 자료가 있는가.",
+      "CAR-T 자산이면 제조 대기 시간, 림프구 제거 화학요법, 외래 투여 가능성과 3상(QUINTESSENTIAL-2) 일정은 어떠한가.",
+      "연구자 주도 병행 CAR-T 시험의 결과가 자산 가치에 미치는 영향과 특허 침해 가능성은 조사되었는가(특허 조회는 이번에 하지 못함)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "GPRC5D 표적의 임상적 타당성은 충분한가.",
+        "answer_logic": {
+          "text": "Talquetamab이 MonumenTAL-3 무작위 3상에서 PFS를 개선하고 FDA 승인을 받았다. 다만 유전적 인과가 아니라 발현 선택성에 근거한 표면 항원 표적이며 승인은 이중특이 한 약물이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S4",
+            "S10"
+          ]
+        },
+        "source_ids": [
+          "S4",
+          "S10"
+        ]
+      },
+      {
+        "question": "안전성의 핵심 위험은 무엇인가.",
+        "answer_logic": {
+          "text": "각질화 조직 발현에 따른 구강, 체중 감소, 피부 이상반응이 흔하고 일부는 회복되지 않는다. T 세포 접합체 계열의 CRS와 신경독성 boxed warning과 REMS도 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "question": "CAR-T와 삼중특이는 이미 검증되었는가.",
+        "answer_logic": {
+          "text": "Arlo-cel은 등록용 2상 1차 평가변수 충족이 발표되었으나 수치는 미확인이고 대조군 비교 3상이 진행 중이다. 삼중특이는 1상 이하다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S29"
+          ]
+        },
+        "source_ids": [
+          "S6",
+          "S29"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "타깃 질환 연관 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "다발골수종 연관은 임상 선례와 문헌에 한정, 마우스 표현형 0건",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "UniProt Q9NZD1",
+        "type": "단백질 데이터베이스",
+        "vendor_or_source": "UniProt",
+        "note": "위상, 조직 특이성, 기능(경질 케라틴 발현)",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "openFDA, Drugs@FDA",
+        "type": "규제 데이터",
+        "vendor_or_source": "FDA",
+        "note": "TALVEY 라벨과 제출 이력",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상시험 등록",
+        "vendor_or_source": "NLM",
+        "note": "GPRC5D 검색 83건과 약물별 검색으로 파이프라인 확인",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "36507686",
+        "title": "Talquetamab, a T-Cell-Redirecting GPRC5D Bispecific Antibody for Multiple Myeloma.",
+        "why": "Talquetamab 1상, 권고 용량과 반응률",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "42294841",
+        "title": "Talquetamab-Daratumumab in Relapsed or Refractory Myeloma.",
+        "why": "MonumenTAL-3 무작위 3상",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "42561120",
+        "title": "Talquetamab in patients with relapsed/refractory multiple myeloma: 3-year follow-up of the phase 1/2 MonumenTAL-1 study.",
+        "why": "3년 추적 효능과 안전성",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "42233419",
+        "title": "Arlocabtagene autoleucel: a GPRC5D-targeted CAR T-cell therapy for heavily pretreated relapsed/refractory multiple myeloma.",
+        "why": "Arlo-cel 1상",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "42815880",
+        "title": "Forimtamig, a GPRC5D x CD3 bispecific antibody with a novel 2:1 format, in relapsed/refractory multiple myeloma.",
+        "why": "좁은 치료창 사례",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "36170501",
+        "title": "GPRC5D-Targeted CAR T Cells for Myeloma.",
+        "why": "GPRC5D CAR-T 최초 임상(MCARH109)",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "31270154",
+        "title": "Anti-GPRC5D/CD3 Bispecific T-Cell-Redirecting Antibody for the Treatment of Multiple Myeloma.",
+        "why": "표적 발현 선택성과 전임상 활성",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "22591013",
+        "title": "Overexpression of G protein-coupled receptor 5D in the bone marrow is associated with poor prognosis in patients with multiple myeloma.",
+        "why": "GPRC5D 발현과 예후",
+        "source_ids": [
+          "S20"
+        ]
+      },
+      {
+        "pmid": "42413007",
+        "title": "Concurrent administration of BCMA and GPRC5D CAR T cells for advanced multiple myeloma.",
+        "why": "이중 항원 CAR-T와 항원 소실",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "pmid": "41358582",
+        "title": "Dual Targeting of Extramedullary Myeloma with Talquetamab and Teclistamab.",
+        "why": "골수외 질환 이중 표적",
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음): GPRC5D 발현 악성 형질세포(다발골수종과 관련 형질세포 질환)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "승인 약물의 적응증은 GPRC5D 발현 검사가 아니라 이전 치료 이력으로 정의된다. 모달리티가 약물과 등급을 가른다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "GPRC5D 양성 다발골수종 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "population": "다발골수종",
+          "note": "이번 조회에서 1차 출처로 확인하지 못함"
+        }
+      ],
+      "biomarker": "승인 적응증은 치료 이력 기준이며 GPRC5D 발현 검사 요건 없음. 시험별 모집 기준의 발현 하한은 미확인.",
+      "modalities": [
+        "CD3 이중특이(talquetamab, forimtamig 등)",
+        "CAR-T(arlo-cel 등)",
+        "삼중특이(MBS-314 등)",
+        "ADC, ADCC 항체, 공자극 이중특이"
+      ],
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ]
+}

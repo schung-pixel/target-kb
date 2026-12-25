@@ -1,0 +1,3682 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "PARP1",
+    "hgnc_id": "HGNC:270",
+    "approved_name": "poly(ADP-ribose) polymerase 1",
+    "aliases": [
+      "ARTD1",
+      "PARP-1",
+      "ADPRT",
+      "ADPRT1",
+      "PARS",
+      "PPOL",
+      "Poly-PARP"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증을 가르는 아형 구분은 없다. 구분은 아형이 아니라 바이오마커 집단(BRCA, HRD, HRR)과 모달리티(1세대 PARP1/2 저해제, PARP1 선택적 저해제)에서 생긴다. Open Targets는 유전자 단위라 아형을 나누지 않는다.",
+    "ensembl_gene_id": "ENSG00000143799",
+    "uniprot": [
+      "P09874"
+    ],
+    "locus": "1번 염색체 226,360,210-226,408,154, 역방향(Open Targets 26.12 기준)",
+    "protein_family": "PARP(ADP-ribosyltransferase) 계열 핵 효소. UniProt P09874(Swiss-Prot). PARP2와 촉매 도메인이 유사해 1세대 약물은 둘 다 저해한다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "Lynparza(olaparib)": "2025-07-10",
+      "ZEJULA(niraparib)": "2026-07-28",
+      "AKEEGA": "2025-12-18",
+      "Rubraca(rucaparib)": "2026-10-16",
+      "Talzenna(talazoparib)": "2026-11-12"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-25",
+      "signor": "미조회(접속하지 못함)",
+      "wikipathways": "미조회(접속하지 못함)"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000143799",
+      "title": "Open Targets Platform PARP1 타깃 레코드. 데이터 릴리스 26.12 (조회 2026-12-25)",
+      "url": "https://platform.opentargets.org/target/ENSG00000143799",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "P09874",
+      "title": "Reactome UniProt P09874(PARP1) 경로 매핑 8건(사람). 데이터베이스 버전 99",
+      "url": "https://reactome.org/content/query?q=P09874",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-5649873",
+      "title": "Reactome 사건 PARP1,PARP2 dimers and FEN1 bind POLB and displace APEX1 from damaged AP site (POLB-Dependent Long Patch Base Excision Repair, R-HSA-110362). 버전 99",
+      "url": "https://reactome.org/content/detail/R-HSA-5649873",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "R-HSA-5687653",
+      "title": "Reactome 사건 PARP1,PARP2 dimers bound to MMEJ sites autoPARylate (HDR through MMEJ, R-HSA-5685939). 버전 99",
+      "url": "https://reactome.org/content/detail/R-HSA-5687653",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "15829966",
+      "title": "Specific killing of BRCA2-deficient tumours with inhibitors of poly(ADP-ribose) polymerase. Nature 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15829966/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "18264088",
+      "title": "Resistance to therapy caused by intragenic deletion in BRCA2. Nature 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18264088/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "35929986",
+      "title": "Preclinical Characterization of AZD5305, A Next-Generation, Highly Selective PARP1 Inhibitor and Trapper. Clin Cancer Res 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35929986/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "39655996",
+      "title": "Discovery of AZD9574, a CNS-penetrant PARP1-selective inhibitor. J Med Chem 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39655996/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "42568603",
+      "title": "From dual inhibition to precision selectivity: next-generation PARP1-selective inhibitors in solid tumors. Front Oncol 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42568603/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "30345884",
+      "title": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer (SOLO1). N Engl J Med 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30345884/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "31562799",
+      "title": "Niraparib in Patients with Newly Diagnosed Advanced Ovarian Cancer (PRIMA). N Engl J Med 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31562799/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "31851799",
+      "title": "Olaparib plus Bevacizumab as First-Line Maintenance in Ovarian Cancer (PAOLA-1). N Engl J Med 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31851799/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "28916367",
+      "title": "Rucaparib maintenance treatment for recurrent ovarian carcinoma after response to platinum therapy (ARIEL3). Lancet 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28916367/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "30110579",
+      "title": "Talazoparib in Patients with Advanced Breast Cancer and a Germline BRCA Mutation (EMBRACA). N Engl J Med 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30110579/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "28578601",
+      "title": "Olaparib for Metastatic Breast Cancer in Patients with a Germline BRCA Mutation (OlympiAD). N Engl J Med 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28578601/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "31157963",
+      "title": "Maintenance Olaparib for Germline BRCA-Mutated Metastatic Pancreatic Cancer (POLO). N Engl J Med 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31157963/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "pmid",
+      "value": "32343890",
+      "title": "Olaparib for Metastatic Castration-Resistant Prostate Cancer (PROfound). N Engl J Med 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32343890/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "37285865",
+      "title": "Talazoparib plus enzalutamide in men with first-line metastatic castration-resistant prostate cancer (TALAPRO-2). Lancet 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37285865/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "36795891",
+      "title": "Rucaparib or Physician's Choice in Metastatic Prostate Cancer (TRITON3). N Engl J Med 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36795891/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "43098296",
+      "title": "Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for mCRPC: final overall survival from TRITON3. Ann Oncol 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098296/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "40328571",
+      "title": "Niraparib and Abiraterone Acetate plus Prednisone in mCRPC: Final Overall Survival Analysis for the Phase 3 MAGNITUDE Trial. Eur Urol Oncol 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40328571/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "39384451",
+      "title": "Efficacy and Safety of Olaparib Plus Abiraterone Versus Placebo Plus Abiraterone in First-line mCRPC by symptom status (PROpel post hoc). Eur Urol Oncol 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39384451/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "pmid",
+      "value": "38750351",
+      "title": "Senaparib as first-line maintenance therapy in advanced ovarian cancer: a randomized phase 3 trial (FLAMES). Nat Med 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38750351/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "pmid",
+      "value": "39945311",
+      "title": "First-In-Human Dose Finding Study of Venadaparib (IDX-1197) in Patients With Advanced Solid Tumors. Cancer Med 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39945311/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "31562800",
+      "title": "Veliparib with First-Line Chemotherapy and as Maintenance Therapy in Ovarian Cancer (VELIA). N Engl J Med 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31562800/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "pmid",
+      "value": "33347814",
+      "title": "MDS and AML in patients treated with PARP inhibitors: a safety meta-analysis of randomised controlled trials and a pharmacovigilance study. Lancet Haematol 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33347814/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "pmid",
+      "value": "40311508",
+      "title": "Risk of secondary MDS and AML following PARP inhibitor treatment for advanced-stage recurrent ovarian cancer. Eur J Cancer 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40311508/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "pmid",
+      "value": "41191357",
+      "title": "PARP Inhibitor Maintenance After First-Line Chemotherapy in Advanced-Stage Epithelial Ovarian Cancer: A Systematic Review and Meta-Analysis. JAMA Netw Open 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41191357/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "pmid",
+      "value": "41979035",
+      "title": "Saruparib in combination with androgen receptor pathway inhibitors in mHSPC: EvoPAR-Prostate01 (design). Future Oncol 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41979035/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "fda_label",
+      "value": "NDA208558",
+      "title": "Lynparza(olaparib) FDA 라벨, openFDA 조회. 라벨 유효일 2025-07-10",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA208558%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "fda_label",
+      "value": "NDA214876",
+      "title": "ZEJULA(niraparib) FDA 라벨, openFDA 조회. 라벨 유효일 2026-07-28",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA214876%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "fda_label",
+      "value": "NDA216793",
+      "title": "AKEEGA(niraparib와 abiraterone acetate) FDA 라벨, openFDA 조회. 라벨 유효일 2025-12-18",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA216793%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "fda_label",
+      "value": "NDA209115",
+      "title": "Rubraca(rucaparib) FDA 라벨, openFDA 조회. 라벨 유효일 2026-10-16",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA209115%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "fda_label",
+      "value": "NDA211651",
+      "title": "Talzenna(talazoparib) FDA 라벨, openFDA 조회. 라벨 유효일 2026-11-12",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA211651%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "fda_approval",
+      "value": "drugsfda",
+      "title": "Drugs@FDA(openFDA drugsfda) 제출 이력. NDA206162, 208558, 208447, 214876, 216793, 209115, 211651, 217439 (조회 2026-12-25)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA208558%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT06120491",
+      "title": "EvoPAR-Prostate01. Saruparib vs placebo with NHA in mCSPC. 3상",
+      "url": "https://clinicaltrials.gov/study/NCT06120491",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT06952803",
+      "title": "Saruparib vs placebo added to RT/ADT, high-risk prostate cancer with BRCA mutation. 3상",
+      "url": "https://clinicaltrials.gov/study/NCT06952803",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT07711002",
+      "title": "Saruparib with physician's choice ARPI in mHSPC after docetaxel or 177Lu-PSMA. 3상",
+      "url": "https://clinicaltrials.gov/study/NCT07711002",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT06380751",
+      "title": "EvoPAR-Breast01. Saruparib plus camizestrant or endocrine therapy vs CDK4/6 inhibitor. 3상",
+      "url": "https://clinicaltrials.gov/study/NCT06380751",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT04644068",
+      "title": "PETRA. AZD5305 monotherapy and combinations in advanced solid malignancies. 1/2상",
+      "url": "https://clinicaltrials.gov/study/NCT04644068",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT05367440",
+      "title": "PETRANHA. AZD5305 with new hormonal agents in metastatic prostate cancer. 1/2상",
+      "url": "https://clinicaltrials.gov/study/NCT05367440",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT05417594",
+      "title": "CERTIS1. AZD9574 in advanced solid malignancies. 1/2상",
+      "url": "https://clinicaltrials.gov/study/NCT05417594",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT03732820",
+      "title": "PROpel. Olaparib plus abiraterone first-line mCRPC. 3상",
+      "url": "https://clinicaltrials.gov/study/NCT03732820",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT03748641",
+      "title": "MAGNITUDE. Niraparib plus abiraterone acetate and prednisone. 3상",
+      "url": "https://clinicaltrials.gov/study/NCT03748641",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT04174716",
+      "title": "VASTUS. IDX-1197 basket in HRR-mutated solid tumors. 1/2상",
+      "url": "https://clinicaltrials.gov/study/NCT04174716",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT04691804",
+      "title": "Fuzuloparib 3상(Jiangsu HengRui). 등록 제목 상세는 CT.gov 참조",
+      "url": "https://clinicaltrials.gov/study/NCT04691804",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT06907043",
+      "title": "EIK1004(IMP1707) PARP1 selective inhibitor in advanced solid tumors. 1/2상",
+      "url": "https://clinicaltrials.gov/study/NCT06907043",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT06253130",
+      "title": "IMP1734 PARP1 selective inhibitor first-in-human. 1/2상",
+      "url": "https://clinicaltrials.gov/study/NCT06253130",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT02470585",
+      "title": "VELIA. Veliparib with carboplatin and paclitaxel and maintenance, ovarian. 3상(TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT02470585",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT02032823",
+      "title": "OlympiA. Adjuvant olaparib, gBRCA HER2-negative high-risk primary breast cancer. 3상",
+      "url": "https://clinicaltrials.gov/study/NCT02032823",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S51",
+      "type": "company_release",
+      "value": "2026-07-31",
+      "title": "IMPACT Therapeutics signs exclusive license agreement with Pharmanovia for senaparib in Europe, Middle East and North Africa, Australia and New Zealand (PR Newswire, 2026-07-31)",
+      "url": "https://www.biospace.com/press-releases/impact-therapeutics-signs-exclusive-license-agreement-with-pharmanovia-for-senaparib-in-europe-middle-east-and-north-africa-australia-and-new-zealand",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S52",
+      "type": "press",
+      "value": "2025-09-08",
+      "title": "일동 아이디언스, 700억 규모 항암신약 수출 계약 (데일리팜, 2025-09-08). 2차 보도, 원문 미열람",
+      "url": "https://dailypharm.com/user/news/2361",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S53",
+      "type": "press",
+      "value": "2025-09-08",
+      "title": "Ildong Pharmaceutical's Idience Signs Anticancer Drug License Agreements in EAEU and GCC Regions (Asia Economy, 2025-09-08). 2차 보도, 원문 미열람",
+      "url": "https://view.asiae.co.kr/en/article/2025090813254830558",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S54",
+      "type": "press",
+      "value": "2025-10-24",
+      "title": "Saruparib plus an ARPI shows activity and tolerability in metastatic prostate cancer (OncLive, 2025-10-24). PETRANHA 데이터 컷오프 2024-10-28",
+      "url": "https://www.onclive.com/view/saruparib-plus-an-arpi-shows-activity-tolerability-in-metastatic-prostate-cancer",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "PARP1은 BRCA와 HRD 양성 난소암, 유방암, 췌장암, 전립선암에서 1세대 저해제 4종이 FDA 승인을 받은 검증된 표적이나, 경쟁이 포화되고 계열 혈액독성과 MDS/AML이 약점이며, 차별화는 PARP1 선택적 저해제(saruparib 3상 4건)의 혈액독성 감소 가설과 거래 대상인 senaparib, venadaparib 같은 후발 1세대 약물의 지역 권리에 달려 있다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S30",
+        "S31",
+        "S33",
+        "S34",
+        "S36",
+        "S51"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "계열 전반의 MDS/AML과 혈액독성이 라벨 경고이며 치명 사례가 있다(olaparib 약 1.2%, rucaparib 1.6%, talazoparib 약 1%).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S33",
+          "S34"
+        ]
+      },
+      {
+        "text": "전립선암에서 전체생존 이점이 확정되지 않았다(TRITON3 BRCA군 위험비 0.91, MAGNITUDE HRR+군 0.931).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S20",
+          "S21"
+        ]
+      },
+      {
+        "text": "PARP1 선택적 저해제는 무작위 3상 결과가 없어 혈액독성 감소와 효능 유지가 사람에서 입증되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S7"
+        ]
+      },
+      {
+        "text": "획득 내성(BRCA 복원 변이)이 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "EvoPAR-Prostate01(saruparib, mCSPC) 1차 평가 완료 예정",
+        "expected_date": "2027-09-30",
+        "basis": "CT.gov 1차 완료 예정일(추정치, 변경 가능)",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "event": "PETRA(saruparib 1/2상) 1차 평가 완료 예정",
+        "expected_date": "2027-05-28",
+        "basis": "CT.gov 1차 완료 예정일",
+        "certainty": "estimate",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "event": "senaparib EU 판매허가 결정(EMA)",
+        "expected_date": "미확인",
+        "basis": "회사 보도에 2025-08 MAA 접수, 2026년 하반기 승인 예상으로 기재. 결과를 이번 조회에서 확인하지 못함",
+        "certainty": "unverified",
+        "source_ids": [
+          "S51"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "PARP1/2 저해제는 BRCA 변이 또는 HRD 양성 난소암(SOLO-1, PRIMA, PAOLA-1), 유방암(OlympiAD, EMBRACA), 췌장암(POLO), 전립선암(PROfound, TRITON3, TALAPRO-2, PROpel, MAGNITUDE)에서 무작위 3상 1차 평가변수를 충족했고 FDA가 승인했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S11",
+              "S12",
+              "S15",
+              "S14",
+              "S16",
+              "S17",
+              "S19",
+              "S18",
+              "S30",
+              "S31",
+              "S33",
+              "S34"
+            ]
+          },
+          {
+            "text": "합성치사의 기전 근거는 BRCA2 결손 세포가 PARP 저해에 예민하다는 전임상 보고와 임상 승인이 일치한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S10"
+            ]
+          },
+          {
+            "text": "PARP1 선택적 저해제의 가설(PARP1 단독 저해로 효능 유지, 혈액독성 감소)은 3상 결과가 없어 이 범위는 하로 두고 앞선 범위를 노드에 둔다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S7",
+              "S36",
+              "S9"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "전립선암에서 전체생존 이점은 일관되지 않았다. TRITON3 최종 분석에서 BRCA군 전체생존 위험비 0.91(95% CI 0.68-1.20), MAGNITUDE 최종 분석에서 HRR+군 0.931(95% CI 0.720-1.203)이었고 교차 투여가 영향을 준다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S21"
+            ]
+          },
+          {
+            "text": "1차 난소암 유지요법 메타분석(RCT 7건, 4,013명)은 PFS 이점은 높은 확실성이나 전체생존 이점은 불확실하다고 보고했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 노드 등급은 범위 중 가장 앞선 범위(1세대 저해제의 BRCA 변이 집단, 상)의 등급이며 가장 낮은 범위(PARP1 선택적 저해제, 하)는 grade_range에 병기한다. 인간 유전학 기둥은 하로 제안해 상향 보정을 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "variant",
+            "scope": "1세대 PARP1/2 저해제, BRCA 변이(V1)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "상",
+            "representative": true,
+            "basis": [
+              {
+                "text": "SOLO-1(olaparib, 진행 위험비 0.30), EMBRACA(talazoparib, 0.54), OlympiAD(olaparib, 0.58), POLO(olaparib, 0.53), TRITON3(rucaparib BRCA군, rPFS 위험비 0.50) 등 무작위 3상 1차 평가변수를 충족했고 FDA 승인이 여러 건 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S10",
+                  "S14",
+                  "S15",
+                  "S16",
+                  "S19",
+                  "S30",
+                  "S34",
+                  "S33"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "1세대 저해제, HRD 양성 BRCA 야생형(V2)",
+            "variant_ids": [
+              "V2"
+            ],
+            "grade": "상",
+            "representative": false,
+            "basis": [
+              {
+                "text": "PRIMA의 HRD 양성군 진행 위험비 0.43, PAOLA-1의 HRD 양성 BRCA 미보유군 0.43이 무작위 3상에서 확인되었고 niraparib와 olaparib와 bevacizumab 병용이 HRD 양성 적응증으로 승인되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S12",
+                  "S31",
+                  "S30"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "1세대 저해제, BRCA 외 HRR 변이(V3)",
+            "variant_ids": [
+              "V3"
+            ],
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "PROfound는 코호트 A에서 rPFS 위험비 0.34로 1차 충족, 전체 집단도 유의했으나 TRITON3의 ATM 탐색 하위군은 위험비 0.95로 이점이 없었다. 유전자별 이질성이 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S19"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "variant",
+            "scope": "1세대 저해제, HRD 음성 또는 비선택(V4)",
+            "variant_ids": [
+              "V4"
+            ],
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "PRIMA 전체 집단 위험비 0.62와 FLAMES 위험비 0.43은 비선택 집단의 PFS 이점을 보이나 전체생존 이점은 확정되지 않았고 상동재조합 정상군의 이점은 메타분석에서 확인되지 않았다. 미국 라벨은 이 집단을 적응증으로 두지 않는다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S23",
+                  "S28",
+                  "S31"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PARP1 선택적 저해제(saruparib 등)",
+            "grade": "하",
+            "representative": false,
+            "basis": [
+              {
+                "text": "saruparib는 단일군 1/2상(PETRANHA, 객관반응률 88.5%(mCSPC)) 자료만 있고 3상 4건이 진행 중이나 무작위 결과는 확인되지 않았다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S41",
+                  "S54",
+                  "S36",
+                  "S37",
+                  "S38",
+                  "S39"
+                ]
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "1세대 PARP1/2 저해제, BRCA 변이(V1)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "PARP1 선택적 저해제(saruparib 등)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "FDA 승인 PARP 저해제가 olaparib, niraparib(AKEEGA 포함), rucaparib, talazoparib 4개 약물이며 중국 NMPA에는 senaparib가 승인되었다(회사 보도).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S31",
+              "S32",
+              "S33",
+              "S34",
+              "S51"
+            ]
+          },
+          {
+            "text": "3상 진행 중인 프로그램이 saruparib(4건), niraparib(AMPLITUDE 등), talazoparib(TALAPRO 계열), fuzuloparib(NCT04691804) 등으로 2개 약물을 넘는다(CT.gov 조회 2026-12-25, 진행 상태 필터).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36",
+              "S37",
+              "S38",
+              "S39",
+              "S46",
+              "S31",
+              "S34"
+            ]
+          },
+          {
+            "text": "대형 제약사(AstraZeneca, GSK, Pfizer, Johnson & Johnson)가 승인 약물과 차세대 약물을 함께 보유한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S30",
+              "S31",
+              "S34",
+              "S32"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "PARP1 선택적 저해제 범위는 승인 약물이 없어 중에 해당한다(3상 saruparib 4건, 모두 AstraZeneca). 경쟁이 한 회사에 집중되어 후발 선택적 저해제는 1/2상 단계다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S36",
+              "S47",
+              "S48"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 노드 등급은 더 치열한 범위(1세대 저해제, 상)의 등급이다. 집계 기준일 2026-12-25, CT.gov 약물명 검색(상태 필터: 모집 중, 활성, 모집 예정), 연구자 주도 임상 제외.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "1세대 PARP1/2 저해제(olaparib, niraparib, rucaparib, talazoparib, senaparib, venadaparib 등)",
+            "grade": "상",
+            "representative": true,
+            "basis": [
+              {
+                "text": "승인 약물 4종(FDA)과 senaparib(NMPA), 3상 진행 프로그램 다수.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S30",
+                  "S31",
+                  "S33",
+                  "S34",
+                  "S51",
+                  "S46"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PARP1 선택적 저해제(saruparib 등)",
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "승인은 없고 saruparib 3상 4건이 진행 중이다. 비AZ 선택적 저해제는 1/2상이다(AZD9574, EIK1004, IMP1734).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S36",
+                  "S37",
+                  "S38",
+                  "S39",
+                  "S42",
+                  "S47",
+                  "S48"
+                ]
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "1세대 PARP1/2 저해제(olaparib, niraparib, rucaparib, talazoparib, senaparib, venadaparib 등)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "PARP1 선택적 저해제(saruparib 등)"
+          }
+        }
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "계열 전반에서 MDS/AML이 라벨 경고 항목이며 치명 사례가 있다. olaparib 2,219명 중 약 1.2%(26명), rucaparib 2,141명 중 1.6%(34명), talazoparib 1,096명 중 약 1%(치명 0.6%), niraparib는 PRIMA HRD 양성군 3.3%(8/245).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S33",
+              "S34",
+              "S31"
+            ]
+          },
+          {
+            "text": "혈액독성이 흔하고 용량을 제한한다. TALAPRO-2에서 3-4등급 빈혈 46%, PRIMA에서 niraparib 3등급 이상 빈혈 31%, 혈소판 감소 28.7%(논문)이며 EMBRACA에서 talazoparib 혈액학적 3-4등급 이상반응이 55%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S11",
+              "S14"
+            ]
+          },
+          {
+            "text": "무작위 메타분석(RCT 18건, 7,307명)에서 PARP 저해제의 MDS/AML 위험은 위약 대비 Peto OR 2.63(95% CI 1.13-6.14)였다. 절대 발생률은 0.73% 대 0.47%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "실제 환자 코호트(11,531명)에서 MDS/AML 절대 위험은 PARP 저해제 군 0.3%(5/1,529), 화학요법 단독 0.1%(10/10,002)로 낮았다(상대위험 2.97).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S27"
+            ]
+          },
+          {
+            "text": "olaparib의 OlympiAD에서 독성에 따른 투여 중단은 4.9%(대조 7.7%)로 10% 미만이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 노드 등급은 범위 중 가장 낮은 범위(1세대 저해제, 하)의 등급이다. 기준표의 하는 계열 전반 중대 독성과 생명 유지 조직(골수) 영향에 해당한다고 판단했으나 독성 중단률이 10% 미만인 시험도 있어 중과 판단이 갈린다(규칙 4에 따라 낮은 쪽). 중대 독성은 on_target(PARP2 관련 가능성), 단일 귀속 확정은 어렵다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "1세대 PARP1/2 저해제(olaparib, niraparib, rucaparib, talazoparib, senaparib, venadaparib 등)",
+            "grade": "하",
+            "representative": true,
+            "basis": [
+              {
+                "text": "MDS/AML 라벨 경고와 3등급 이상 빈혈 31-46%.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S30",
+                  "S31",
+                  "S33",
+                  "S34",
+                  "S18",
+                  "S11"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PARP1 선택적 저해제(saruparib 등)",
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "전임상에서 PARP2 비저해로 혈액독성이 낮음을 보였고(랫드) 단일군 1/2상 자료가 있으나 무작위 안전성과 MDS/AML 장기 자료가 없어 중으로 제안한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S7",
+                  "S41",
+                  "S54",
+                  "S9"
+                ]
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "PARP1 선택적 저해제(saruparib 등)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "1세대 PARP1/2 저해제(olaparib, niraparib, rucaparib, talazoparib, senaparib, venadaparib 등)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "1세대 약물의 미충족은 혈액독성(3등급 이상 빈혈 31-46%), MDS/AML, 전립선암 전체생존 이점 불확실이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S18",
+              "S20",
+              "S30"
+            ]
+          },
+          {
+            "text": "saruparib가 PARP1 선택성으로 혈액독성 감소를 겨냥해 3상 4건(전립선암 3건, 유방암 1건)을 선점해 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36",
+              "S37",
+              "S38",
+              "S39",
+              "S7"
+            ]
+          },
+          {
+            "text": "비어 있는 공백은 PARP 저해제 내성(BRCA 복원 변이 등)과 뇌 전이 및 뇌종양이며, CNS 투과형 AZD9574가 1/2상이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S6",
+              "S8",
+              "S42"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 약물이 난소암 1차 유지요법과 BRCA 변이 집단을 이미 대체로 충족하며, 선도 후발 약물이 AstraZeneca 한 회사에 집중되어 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S10",
+              "S11",
+              "S36"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "제안, 사용자 확정 필요. 노드 등급은 범위 중 가장 낮은 범위(PARP1 선택적 저해제, 중)의 등급이다. 가장 앞선 공백 범위(내성과 CNS)의 등급은 상 후보이나 자료가 1/2상 수준이라 추정으로 표시했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "1세대 PARP1/2 저해제(olaparib, niraparib, rucaparib, talazoparib, senaparib, venadaparib 등)",
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "혈액독성과 MDS/AML이 명확한 미충족이나 saruparib가 이 축을 선점해 진입했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S11",
+                  "S18",
+                  "S36"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "PARP1 선택적 저해제(saruparib 등)",
+            "grade": "중",
+            "representative": true,
+            "basis": [
+              {
+                "text": "미충족(혈액독성)은 명확하나 주요 경쟁자(AstraZeneca)가 3상 4건으로 선점했다. 후발은 CNS 투과성이나 다른 적응증으로 차별화해야 한다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S36",
+                  "S42"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "PARP 저해제 내성 및 CNS 병변(내성 복원 변이, 뇌 전이, 뇌종양)",
+            "grade": "상",
+            "representative": false,
+            "basis": [
+              {
+                "text": "내성 기전(BRCA 복원 변이)은 보고되었으나 승인 약물이 해결하지 못했고, CNS 투과형 PARP1 선택적 약물은 1/2상이다. 자료가 전임상과 초기 임상이라 추정이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S8",
+                  "S42"
+                ]
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "PARP 저해제 내성 및 CNS 병변(내성 복원 변이, 뇌 전이, 뇌종양)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "PARP1 선택적 저해제(saruparib 등)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "PARP1은 DNA 단일가닥 절단 등 손상 부위에 결합해 NAD+를 기질로 자신과 다른 단백질에 ADP-리보스 사슬(PARylation)을 붙이는 핵 효소다. UniProt P09874, 1번 염색체.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "text": "PARP 저해제는 효소 활성 저해와 함께 PARP1을 DNA에 가둬(trapping) 복제 포크를 붕괴시킨다는 기전이 약물 효능의 핵심으로 제시된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7"
+        ],
+        "note": "trapping 개념의 1차 문헌은 이번 조회에서 열람하지 못해 Bryant 2005(복제 포크 붕괴 모델)와 AZD5305 전임상 논문으로 지지한다."
+      },
+      {
+        "text": "같은 계열의 PARP2와 촉매 도메인이 유사해 1세대 약물은 PARP1과 PARP2를 모두 저해한다. saruparib는 PARP1에 PARP2 대비 약 500배 선택적이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S9"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "PARP1은 염기절단복구(BER), 비상동 말단연결 대안 경로(MMEJ), 뉴클레오타이드 절단복구 인식 단계 등 DNA 복구 경로에 참여한다(Reactome 8개 경로).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "text": "PARP1 결손 마우스는 생존 가능하고 번식 가능하며 조기 종양이 생기지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "Open Targets는 PARP1에서 기능상실 변이 불내성에 가까운 제약 지표(lof oe 0.37, 점수 0.99)를 제시한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "BRCA1 또는 BRCA2 결손 종양은 상동재조합 복구가 불가능해 PARP1 저해로 생긴 복제 포크 붕괴를 복구하지 못하고 사멸한다(합성치사). PARP1 변이가 질환의 원인이 아니라 PARP1 의존성이 종양의 취약점이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "text": "획득 내성의 대표 기전은 BRCA2 변이 부위의 결실로 읽기틀이 복원되어 상동재조합 능력이 회복되는 것이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "원인 질환 확인되지 않음(PARP1 변이가 치료 대상 질환의 원인이라는 근거 없음)",
+        "evidence_level": "자료 없음",
+        "basis": {
+          "text": "Open Targets의 PARP1 유전 연관 점수는 클론성 조혈 0.66, 피부 흑색종 0.60 등 약하고 치료 적응증 질환과 직접 연결되지 않는다. 약물 효과는 PARP1 변이가 아니라 BRCA 등 상동재조합 유전자 결손에 따른 합성치사에 의존한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "난소암 1차 유지요법(BRCA 변이 또는 HRD 양성)",
+        "stage": "승인",
+        "basis": {
+          "text": "olaparib(BRCA 변이), olaparib와 bevacizumab 병용과 niraparib(HRD 양성)이 1차 백금 요법 반응 후 유지요법으로 FDA 승인되었다. 근거 SOLO-1, PAOLA-1, PRIMA.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S10",
+            "S12",
+            "S11"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "난소암 1차 유지요법(senaparib, 바이오마커 비선택 포함)",
+        "stage": "승인",
+        "basis": {
+          "text": "senaparib는 2025-01 NMPA가 백금 요법 반응 후 1차 유지요법으로 승인했고 2026-01-01부터 1차 전체 환자 급여라고 회사가 밝혔다. FLAMES 3상에서 BRCA와 상동재조합 상태에 관계없이 PFS 이점(위험비 0.43)을 보였다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S51",
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V4"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "재발 백금감수성 난소암 유지요법(BRCA 변이)",
+        "stage": "승인",
+        "basis": {
+          "text": "olaparib, niraparib(생식세포 BRCA), rucaparib이 백금 반응 후 유지요법으로 승인되었다. ARIEL3에서 rucaparib BRCA 변이군 PFS 중앙값 16.6개월 대 5.4개월.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S33",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "HER2 음성 전이성 유방암(생식세포 BRCA 변이)",
+        "stage": "승인",
+        "basis": {
+          "text": "olaparib(OlympiAD, 위험비 0.58)과 talazoparib(EMBRACA, 위험비 0.54)이 승인되었다. olaparib는 고위험 조기 유방암 보조요법 적응증도 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S34",
+            "S15",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "전이성 췌장 선암 유지요법(생식세포 BRCA 변이)",
+        "stage": "승인",
+        "basis": {
+          "text": "olaparib가 1차 백금 요법 16주 이상 진행하지 않은 환자의 유지요법으로 승인되었다. POLO에서 PFS 위험비 0.53, 전체생존은 차이가 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "전이성 거세저항성 전립선암(BRCA, HRR 변이)",
+        "stage": "승인",
+        "basis": {
+          "text": "olaparib(HRR 변이로 enzalutamide 또는 abiraterone 이후 진행한 경우, 그리고 abiraterone 병용 BRCA 변이), rucaparib(BRCA 변이), niraparib와 abiraterone(BRCA 변이), talazoparib와 enzalutamide(HRR 변이)가 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S33",
+            "S32",
+            "S34",
+            "S17",
+            "S19",
+            "S18",
+            "S43",
+            "S44"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "전이성 거세감수성 전립선암(BRCA2 변이 또는 HRR 변이, ARPI 병용)",
+        "stage": "승인",
+        "basis": {
+          "text": "AKEEGA(BRCA2 변이)와 talazoparib와 enzalutamide(HRR 변이)가 mCSPC로 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "전이성 거세감수성 및 고위험 전립선암(saruparib)",
+        "stage": "임상",
+        "basis": {
+          "text": "saruparib가 EvoPAR-Prostate01(mCSPC, HRRm과 비HRRm 코호트), NCT06952803(고위험, BRCA 변이, RT와 ADT 병용), NCT07711002(docetaxel 또는 177Lu-PSMA 이후 mHSPC)에서 3상 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S37",
+            "S38",
+            "S29"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "name": "호르몬수용체 양성 유방암(saruparib와 camizestrant, 3상)",
+        "stage": "임상",
+        "basis": {
+          "text": "EvoPAR-Breast01(NCT06380751)이 saruparib와 camizestrant 또는 내분비 요법을 CDK4/6 억제제 기반 요법과 비교한다. 바이오마커 기준은 이번 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      },
+      {
+        "name": "위암(venadaparib 병용, 2a상)",
+        "stage": "임상",
+        "basis": {
+          "text": "아이디언스가 한국과 미국에서 위암 병용 요법 2a상을 진행 중이며 3차 치료 위암에 집중한다고 보도되었다(2차 보도).",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S52",
+            "S53"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "억제. 촉매 저해와 DNA trapping으로 BRCA 결손 등 HRD 종양에서 합성치사를 유도한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "text": "PARP1 선택적 저해는 PARP2 저해에 따른 조혈줄기세포 독성을 피하면서 항종양 효능을 유지한다는 가설이다(전임상 근거).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S9"
+        ],
+        "note": "사람에서의 무작위 입증은 없다."
+      },
+      {
+        "text": "전립선암에서는 안드로겐 수용체 신호와 DNA 복구의 상호 의존을 이용해 ARPI와 병용한다. 이 병용의 이득이 HRR 비결손군에도 미치는지는 시험마다 다르다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18",
+          "S36"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Reactome은 PARP1과 PARP2 이합체가 FEN1과 함께 POLB에 결합해 APEX1을 손상 부위에서 밀어내는 사건(장기 패치 BER)을 기재한다. 경로 구성 요소의 직접 결합 상대 목록은 SIGNOR를 조회하지 못해 작성하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt P09874로 매핑한 사람 경로 8건: POLB-Dependent Long Patch BER, HDR through MMEJ (alt-NHEJ), DNA Damage Recognition in GG-NER 등 NER 3건, SUMOylation of DNA damage response and repair proteins, Downregulation of SMAD2/3:SMAD4 transcriptional activity, vRNA Synthesis.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "PARP1 결손 마우스는 생존 가능하고 번식 가능하며 조기 종양이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "미확인. DepMap 의존성 자료를 이번 조회에서 열람하지 못했다. 합성치사 가설상 BRCA 결손 세포주에서 PARP1 의존이 높을 것으로 예상된다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "1세대 PARP1/2 저해제는 BRCA 결손 종양 사멸과 함께 골수 억제(빈혈, 혈소판 감소, 호중구 감소)를 일으킨다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S11",
+            "S18",
+            "S7"
+          ],
+          "note": "PARP2 저해와 혈액독성의 연결은 전임상 가설이다."
+        },
+        {
+          "text": "PARP1 선택적 저해제는 PARP2 비저해로 혈액독성이 낮을 것으로 예상되며 병용 가능성이 넓다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        },
+        {
+          "text": "CNS 투과형 PARP1 선택적 저해제(AZD9574)는 뇌 전이와 뇌종양을 겨냥한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S8",
+            "S42"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "FEN1, POLB, APEX1(장기 패치 BER 복합체 구성 요소)",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "text": "PARP2(이합체 파트너)",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "text": "BRCA1, BRCA2, RAD51(상동재조합 복구, 합성치사의 짝)",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S6"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "종양 조직의 PAR 저해율. venadaparib 1상에서 10 mg/d 이상에서 PAR 저해 90% 이상이 종양 시료로 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24"
+          ]
+        },
+        {
+          "text": "RAD51 초점 형성(상동재조합 기능 회복의 지표)과 BRCA 복원 변이 모니터링(내성)",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S6"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "BRCA2 변이 부위 결실에 따른 읽기틀 복원으로 상동재조합이 회복되어 PARP 저해 내성이 생긴다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        },
+        {
+          "text": "그 외 내성 기전(복제 포크 보호, 약물 유출, PARP1 변이)은 이번 조회에서 1차 문헌을 열람하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 단일가닥 절단 등 DNA 손상을 PARP1이 감지해 PARylation으로 복구 단백질(FEN1, POLB, APEX1 경로)을 불러 모은다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S2"
+          ]
+        },
+        {
+          "text": "2단계. PARP 저해제가 PARP1을 DNA에 가두면 복제 포크가 붕괴하고 상동재조합이 필요해진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "3단계. BRCA1/2 결손 종양은 상동재조합이 불가능해 사멸한다(합성치사). 정상 세포는 복구가 가능하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome ContentService(버전 99) UniProt P09874 경로 8건 중 장기 패치 BER(R-HSA-110362)과 HDR through MMEJ(R-HSA-5685939)의 사건을 사용했다. SIGNOR와 WikiPathways는 접속하지 못해 미조회다. 큐레이션 경로이므로 evidence_level은 상으로 두었다. 같은 사건에 PARP2가 이합체로 함께 기재되어 PARP1 단독 효과가 아니다.",
+        "edges": [
+          {
+            "source": "PARP1",
+            "target": "POLB",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-5649873",
+            "note": "PARP1,PARP2 이합체와 FEN1이 POLB에 결합"
+          },
+          {
+            "source": "PARP1",
+            "target": "FEN1",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-5649873",
+            "note": "같은 사건의 복합체 구성원"
+          },
+          {
+            "source": "PARP1",
+            "target": "APEX1",
+            "effect": "미확인",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-5649873",
+            "note": "복합체가 손상 AP 부위에서 APEX1을 밀어내는 사건. 방향성 표기가 억제인지 확인하지 못함"
+          },
+          {
+            "source": "PARP1",
+            "target": "PARP2",
+            "effect": "결합",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-5687653",
+            "note": "PARP1,PARP2 이합체가 MMEJ 부위에서 자가 PARylation"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "PARP1 정상 복구와 PARP 저해제 작용을 나란히 비교하는 그림. BRCA 정상 세포는 상동재조합으로 복구하고 BRCA 결손 종양은 사멸. 1세대 저해제는 PARP1과 PARP2를 모두 저해하고 PARP1 선택적 저해제는 PARP1만 저해",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "Open Targets의 PARP1 유전 연관 점수는 클론성 조혈 0.66, 피부 흑색종 0.60, 흑색종 0.49, 자궁 평활근종 0.47 등으로 약하며 이들은 치료 적응증이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "PARP1 결손 마우스는 생존 가능하며 사람 PARP1 기능상실 질환은 이번 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "합성치사의 유전학 근거는 PARP1이 아니라 짝 유전자(BRCA1, BRCA2 등)의 인간 변이에 있고, 그 인과는 확립되어 있다. 이 기둥은 PARP1 유전자의 인과만 평가해 낮게 나온다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S6"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 PARP1 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증 지지는 indication_support에 따로 적는다. 판단이 갈려 낮은 쪽인 하로 제안했다(자료 없음과도 가까움).",
+      "indication_support": {
+        "value": "지지",
+        "note": "치료 대상 암의 BRCA1/2 및 HRR 유전자 결손(체세포 또는 생식세포)이 합성치사의 짝으로 확립되어 PARP 저해 적응증을 지지한다. PARP1 자체의 변이가 아니라 짝 유전자의 근거다.",
+        "source_ids": [
+          "S5",
+          "S10",
+          "S14"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "BRCA2 결손 세포가 PARP 저해제에 예민하고 PARP1 결손 마우스는 생존한다는 유전적 및 약리학적 근거(Nature 2005).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5"
+          ]
+        },
+        {
+          "text": "AZD5305는 PARP1 선택성 500배이며 마우스 이종이식과 환자 유래 모델(PDX)에서 olaparib보다 깊은 종양 퇴행을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7"
+          ]
+        },
+        {
+          "text": "BRCA2 결실에 의한 읽기틀 복원이 PARP 저해 내성을 매개함이 세포주와 환자 종양에서 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "PARP2 저해와 혈액독성의 연결은 마우스와 랫드 모델 근거이며 사람에서의 직접 입증은 선택적 저해제 3상 결과를 기다린다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "독립된 2개 이상 모델(세포주, 이종이식, PDX)에서 재현되어 상으로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "무작위 3상에서 1차 평가변수를 충족했고 FDA 승인을 받은 약물이 4종이다(olaparib, niraparib, rucaparib, talazoparib).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S13",
+            "S14",
+            "S30",
+            "S31",
+            "S33",
+            "S34"
+          ]
+        },
+        {
+          "text": "PARP1 선택적 저해제 saruparib는 단일군 1/2상 PETRANHA에서 객관반응률 88.5%(mCSPC 23/26)였으나 대조군 비교 자료는 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S54"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "전립선암의 전체생존은 TRITON3과 MAGNITUDE 최종 분석에서 유의한 이점이 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S21"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(1세대 저해제의 BRCA 변이 집단, 상)의 등급이다. 가장 낮은 범위(PARP1 선택적 저해제, 하)는 grade_range에 병기한다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "1세대 PARP1/2 저해제, BRCA 변이(V1)",
+          "variant_ids": [
+            "V1"
+          ],
+          "grade": "상",
+          "representative": true,
+          "basis": [
+            {
+              "text": "SOLO-1, EMBRACA, POLO 등 무작위 3상 충족과 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S10",
+                "S14",
+                "S16",
+                "S30",
+                "S34"
+              ]
+            }
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "PARP1 선택적 저해제(saruparib 등)",
+          "grade": "하",
+          "representative": false,
+          "basis": [
+            {
+              "text": "단일군 반응률만 있고 3상은 진행 중.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S41",
+                "S54",
+                "S36"
+              ]
+            }
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "1세대 PARP1/2 저해제, BRCA 변이(V1)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "PARP1 선택적 저해제(saruparib 등)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스에서 PARP1 결손은 생존 가능하나 사람 종양의 복구 결손 맥락과 다르다. 혈액독성 예측은 랫드 모델 근거다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "종간 교차반응성 자료를 이번 조회에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S7"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "종양 시료의 PAR 저해율(venadaparib 10 mg/d 이상에서 90% 이상).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "text": "생식세포 또는 종양의 BRCA/HRD 상태와 내성 시 BRCA 복원 변이 모니터링.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "전립선암에서 PFS는 개선되나 전체생존 이점은 시험마다 다르다(교차 투여 영향). PROfound 코호트 A 전체생존 18.5개월 대 15.1개월에서 대조군 81%가 olaparib로 교차했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S20",
+          "S21"
+        ]
+      },
+      {
+        "text": "TRITON3의 ATM 탐색 하위군 rPFS 위험비 0.95로 HRR 유전자 전체에 같은 효과가 있다고 볼 수 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "text": "veliparib는 VELIA에서 BRCA군 PFS 위험비 0.44로 효능 신호가 있었으나 시험이 종료되었고 FDA 라벨은 확인되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S49"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "PARP1 선택적 저해제가 혈액독성을 줄이면서 1세대와 동등한 PFS와 전체생존을 보이는가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S7"
+        ]
+      },
+      {
+        "text": "PARP1 선택적 저해제에서 MDS/AML 위험이 낮은가(장기 추적 필요).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S27"
+        ]
+      },
+      {
+        "text": "HRR 비결손 전립선암에서 PARP 저해제와 ARPI 병용 이득의 기전은 무엇인가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18",
+          "S36"
+        ]
+      },
+      {
+        "text": "획득 내성을 늦추거나 되돌리는 병용이 있는가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "1세대 PARP1/2 촉매 저해 및 trapping 소분자(olaparib, niraparib, rucaparib, talazoparib, senaparib, venadaparib, fuzuloparib)",
+        "binding_site": "NAD+ 결합 촉매 부위. PARP1과 PARP2를 함께 저해",
+        "resistance": "BRCA 복원 변이 등으로 내성(Edwards 2008)",
+        "assessment": {
+          "text": "4종이 FDA 승인을 받았고 senaparib는 NMPA 승인이다. 혈액독성과 MDS/AML이 계열 약점이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S33",
+            "S34",
+            "S51",
+            "S6"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "PARP1 선택적 저해제(saruparib, AZD9574, EIK1004, IMP1734 등)",
+        "binding_site": "PARP1 촉매 부위. saruparib는 PARP2 대비 약 500배 선택적",
+        "resistance": "미확인(임상 내성 자료 없음)",
+        "assessment": {
+          "text": "전임상에서 혈액독성이 낮고 병용이 쉬울 가능성이 있다. 3상 결과가 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S7",
+            "S9",
+            "S36"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "CNS 투과형 PARP1 선택적 저해제(AZD9574)",
+        "binding_site": "PARP1 촉매 부위, 뇌 투과성 개선",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "1/2상(CERTIS1) 모집 중이며 뇌종양과 뇌 전이를 겨냥한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S42"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "PARP1은 거의 모든 조직에서 발현하는 핵 효소로 알려져 있으나 이번 조회에서 조직별 발현 자료(HPA, GTEx)를 열람하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "골수 억제(빈혈, 혈소판 감소, 호중구 감소)가 계열 용량제한 독성이다. 용량 감량이 라벨에 규정된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S11",
+            "S30"
+          ]
+        },
+        {
+          "text": "MDS/AML이 계열 라벨 경고이며 치명 사례가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S33",
+            "S34"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "계열 전반 경고: MDS/AML, 혈액 독성, 폐렴(olaparib), 정맥혈전색전증(olaparib 라벨), 배아태아 독성.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S34"
+          ]
+        },
+        {
+          "text": "MDS/AML 절대 위험은 실제 환자 코호트에서 0.3%로 시험 메타분석 0.73%보다 낮았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S27",
+            "S26"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역 산출 근거는 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "venadaparib 1상은 240 mg/d까지 용량제한독성이 없었고 RP2D 160 mg/d로 정했다(32명). 약물별 노출 한계는 산출하지 않았다."
+      },
+      "toxicity_items": [
+        {
+          "event": "MDS/AML",
+          "drug": "olaparib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 5.1항. 혈액학적 독성을 기저시와 이후 매월 감시.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "rate": "1.2%(26/2219), 라벨 요약에서 다수 치명"
+        },
+        {
+          "event": "MDS/AML",
+          "drug": "niraparib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 항목. 일부 치명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S31"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "rate": "PRIMA HRD 양성군 3.3%(8/245) 대 위약 2.4%(3/125), 추적 6.1년. NOVA gBRCA 군 7%(10/136)"
+        },
+        {
+          "event": "MDS/AML",
+          "drug": "rucaparib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 항목. 일부 치명.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S33"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ],
+          "rate": "1.6%(34/2141), 투여 중 또는 28일 안전성 추적 중 0.7%(14건)"
+        },
+        {
+          "event": "MDS/AML",
+          "drug": "talazoparib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 항목.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S34"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V3"
+          ],
+          "rate": "약 1%(1,096명), 치명 0.6%. 대조군 0.2%"
+        },
+        {
+          "event": "MDS/AML",
+          "drug": "niraparib와 abiraterone(AKEEGA)",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 항목. 치명 사례 포함.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ],
+          "rate": "0.6%(2/347, AMPLITUDE), 0.5%(1/212, MAGNITUDE)"
+        },
+        {
+          "event": "계열 MDS/AML 위험(무작위 시험 메타분석)",
+          "drug": "PARP 저해제 계열",
+          "attribution": "on_target",
+          "basis": {
+            "text": "귀속은 계열 효과로 보나 PARP1 또는 PARP2 어느 쪽 저해 때문인지 분리되지 않았다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S26"
+            ],
+            "note": "PARP1/2 구분은 미해결이므로 on_target(계열)으로 두되 unresolved에 가깝다."
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "rate": "Peto OR 2.63(95% CI 1.13-6.14). 발생률 0.73% 대 0.47%"
+        },
+        {
+          "event": "빈혈 3등급 이상",
+          "drug": "talazoparib와 enzalutamide",
+          "attribution": "on_target",
+          "basis": {
+            "text": "가장 흔한 3-4등급 이상반응.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V3",
+            "V4"
+          ],
+          "rate": "TALAPRO-2에서 46%(185/398)"
+        },
+        {
+          "event": "혈액학적 3-4등급 이상반응",
+          "drug": "talazoparib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "EMBRACA.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ],
+          "rate": "55%(대조 38%), 주로 빈혈"
+        },
+        {
+          "event": "빈혈 3등급 이상, 혈소판 감소, 호중구 감소",
+          "drug": "niraparib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "PRIMA 논문과 라벨의 정의가 달라 수치가 다르다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11",
+              "S31"
+            ]
+          },
+          "variant_ids": [
+            "V2",
+            "V4"
+          ],
+          "rate": "빈혈 31.0%, 혈소판 감소 28.7%, 호중구 감소 12.8%(논문), 라벨 요약은 39%, 31%, 21%"
+        },
+        {
+          "event": "폐렴(pneumonitis)",
+          "drug": "olaparib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 항목.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V3"
+          ],
+          "rate": "1.0%, 일부 치명"
+        },
+        {
+          "event": "3등급 이상 빈혈 50%, 호중구 감소 22%, 혈소판 감소 6%",
+          "drug": "venadaparib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "1상 용량 증량 연구.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24"
+            ]
+          },
+          "variant_ids": [
+            "V4"
+          ],
+          "rate": "1상 32명, 용량제한독성 없음(240 mg/d까지)"
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "PRIMA 무작위 대상 중 HRD 양성 비율",
+          "value": "50.9",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "%",
+          "population": "PRIMA 733명 중 373명",
+          "trial_id": "NCT02655016",
+          "variant_ids": [
+            "V2"
+          ],
+          "effect_measure": "proportion",
+          "note": "단일 임상의 구성비이며 일반 난소암 빈도가 아니다."
+        },
+        {
+          "name": "BRCA 변이 및 HRR 변이 빈도",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1",
+            "V3"
+          ],
+          "note": "암종별 빈도 출처를 확보하지 못했다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "olaparib(Lynparza)",
+          "criterion": "난소암 유지요법은 BRCA 변이(1차) 또는 HRD 양성(bevacizumab 병용). 전립선암은 HRR 변이(단독) 또는 BRCA 변이(abiraterone 병용). 유방암과 췌장암은 생식세포 BRCA 변이",
+          "assay": "FDA 승인 동반진단(제품명은 라벨 요약에서 확인하지 못함)",
+          "source_ids": [
+            "S30"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "program": "niraparib(ZEJULA)와 AKEEGA",
+          "criterion": "난소암 1차는 HRD 양성(BRCA 변이 또는 유전체 불안정성), 재발은 생식세포 BRCA 변이. AKEEGA는 BRCA2 변이 mCSPC, BRCA 변이 mCRPC",
+          "assay": "FDA 허가 동반진단 또는 FDA 승인 검사",
+          "source_ids": [
+            "S31",
+            "S32"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "program": "rucaparib(Rubraca)",
+          "criterion": "BRCA 변이(생식세포 또는 체세포) 재발 난소암, BRCA 변이 mCRPC",
+          "assay": "FDA 승인 동반진단",
+          "source_ids": [
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "talazoparib(Talzenna)",
+          "criterion": "생식세포 BRCA 변이 HER2 음성 유방암, HRR 변이 전립선암(enzalutamide 병용)",
+          "assay": "FDA 허가 동반진단 또는 FDA 허가 검사",
+          "source_ids": [
+            "S34"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "program": "saruparib(EvoPAR-Prostate01)",
+          "criterion": "HRRm 코호트(약 550명 목표)와 비HRRm 코호트(약 1,250명)를 모두 등록",
+          "assay": "전향적으로 정의된 HRR 유전자 변이 검사",
+          "source_ids": [
+            "S29"
+          ],
+          "variant_ids": [
+            "V3",
+            "V4"
+          ],
+          "note": "NCT06952803은 BRCA 변이 고위험 전립선암."
+        },
+        {
+          "program": "senaparib(FLAMES)",
+          "criterion": "바이오마커 비선택(BRCA와 상동재조합 상태 무관)",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S23"
+          ],
+          "variant_ids": [
+            "V4"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "olaparib, niraparib, rucaparib, talazoparib, AKEEGA 라벨은 모두 FDA 승인 또는 허가 동반진단(또는 검사)으로 환자 선택을 요구한다. 제품명은 이번 조회에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S33",
+            "S34",
+            "S32"
+          ]
+        },
+        {
+          "text": "검사법이 달라 HRD 양성 판정 기준이 약물마다 같지 않을 수 있다(점수 기준값 미확인). 결과가 같은 모집단의 수치가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S31",
+            "S30"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "note": "암종별 신규 환자 수와 변이 빈도 출처를 확보하지 못해 산출하지 않았다. 산출식은 암종별 연간 신규 환자 수 x BRCA 또는 HRD 빈도 x 치료 단계 해당 비율."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "CT.gov API v2 약물명 검색(상태: 모집 중, 활성, 모집 예정, 초대 등록)과 3상 필터, openFDA 라벨과 Drugs@FDA 조회(2026-12-25). 대표 약물만 수록했으며 연구자 주도 임상과 병용 시험의 공동 약물은 제외했다. pamiparib, 이외 중국 약물, HRS-1167과 NMS-293 같은 1상 후보는 미조회 또는 미수록. 같은 약물의 여러 임상은 1개 프로그램으로 센다.",
+      "programs": [
+        {
+          "drug": "olaparib(Lynparza)",
+          "company": "AstraZeneca",
+          "modality": "1세대 PARP1/2 저해제(소분자)",
+          "highest_phase": "승인",
+          "indication": "난소암, 유방암, 췌장암, 전립선암(BRCA, HRD, HRR)",
+          "status": "FDA 승인(최초 승인 NDA206162, 2014-12-19). 적응증 8개 이상",
+          "source_ids": [
+            "S30",
+            "S35",
+            "S10",
+            "S12",
+            "S15",
+            "S16",
+            "S17",
+            "S43",
+            "S22",
+            "S50"
+          ],
+          "line": "1차 유지요법에서 전이성까지",
+          "key_trials": [
+            "NCT01844986",
+            "NCT02477644",
+            "NCT02000622",
+            "NCT03732820",
+            "NCT02032823"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "note": "SOLO-1 논문은 AstraZeneca와 Merck의 후원으로 표기되었다.",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "niraparib(ZEJULA)와 AKEEGA",
+          "company": "GSK, Johnson & Johnson(AKEEGA)",
+          "modality": "1세대 PARP1/2 저해제(소분자)",
+          "highest_phase": "승인",
+          "indication": "난소암 1차 HRD 양성, 재발 gBRCA, 전립선암(AKEEGA는 BRCA)",
+          "status": "FDA 승인(niraparib 최초 승인 2017-03-27, AKEEGA 2023-08-11)",
+          "source_ids": [
+            "S31",
+            "S32",
+            "S35",
+            "S11",
+            "S44",
+            "S21"
+          ],
+          "line": "난소암 1차 유지요법, mCRPC 1차, mCSPC",
+          "key_trials": [
+            "NCT02655016",
+            "NCT03748641"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "rucaparib(Rubraca)",
+          "company": "pharmaand GmbH(Drugs@FDA 현재 허가 보유자)",
+          "modality": "1세대 PARP1/2 저해제(소분자)",
+          "highest_phase": "승인",
+          "indication": "재발 난소암 BRCA 유지요법, BRCA mCRPC",
+          "status": "FDA 승인(최초 승인 2016-12-19). 라벨은 BRCA 변이 난소암 유지요법과 mCRPC만 남아 있음",
+          "source_ids": [
+            "S33",
+            "S35",
+            "S13",
+            "S19",
+            "S20"
+          ],
+          "line": "재발 난소암 유지, mCRPC ARPI 이후",
+          "key_trials": [
+            "NCT01968213",
+            "NCT02975934"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "talazoparib(Talzenna)",
+          "company": "Pfizer",
+          "modality": "1세대 PARP1/2 저해제(소분자)",
+          "highest_phase": "승인",
+          "indication": "gBRCA 유방암, HRR 전립선암(enzalutamide 병용)",
+          "status": "FDA 승인(최초 승인 2018-10-16). TALAPRO-2 기반 적응증이 2023-06, 2025-06, 2026-10에 확장",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S14",
+            "S18"
+          ],
+          "line": "유방암 단독, 전립선암 1차 병용",
+          "key_trials": [
+            "NCT01945775",
+            "NCT03395197"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "senaparib(IMP4297)",
+          "company": "IMPACT Therapeutics",
+          "modality": "1세대 PARP1/2 저해제(소분자)",
+          "highest_phase": "승인",
+          "indication": "난소암 1차 유지요법(바이오마커 비선택)",
+          "status": "중국 NMPA 승인(2025-01, 회사 보도). EU MAA 2025-08 접수, 심사 결과 미확인. 미국 임상 계획은 확인하지 못함",
+          "source_ids": [
+            "S51",
+            "S23"
+          ],
+          "line": "1차 유지요법",
+          "key_trials": [
+            "NCT04169997"
+          ],
+          "variant_ids": [
+            "V4",
+            "V1",
+            "V2"
+          ],
+          "note": "FLAMES 3상(404명) 진행 위험비 0.43. 권리: Pharmanovia가 유럽, 중동과 북아프리카, 호주, 뉴질랜드 66개국(2026-07 계약).",
+          "approved_regions": [
+            "중국"
+          ]
+        },
+        {
+          "drug": "venadaparib(IDX-1197)",
+          "company": "아이디언스",
+          "modality": "1세대 PARP1/2 저해제(소분자)",
+          "highest_phase": "2상",
+          "indication": "위암 병용, 고형암 HRR 변이",
+          "status": "1/2상 VASTUS 완료(NCT04174716), 위암 병용 2a상이 진행 중으로 보도됨(2차 보도). 3상은 CT.gov에서 확인되지 않음",
+          "source_ids": [
+            "S24",
+            "S45",
+            "S52",
+            "S53"
+          ],
+          "line": "3차 위암 중심(보도)",
+          "key_trials": [
+            "NCT04174716",
+            "NCT04725994"
+          ],
+          "variant_ids": [
+            "V4"
+          ],
+          "note": "highest_phase는 1/2상이 없어 가까운 2상으로 적었다. 아이디언스 보도의 3상 언급은 원문을 열람하지 못했다. NCT04725994는 CT.gov 조회에서 활성 1/2상으로 확인."
+        },
+        {
+          "drug": "fuzuloparib",
+          "company": "Jiangsu HengRui Medicine",
+          "modality": "1세대 PARP1/2 저해제(소분자)",
+          "highest_phase": "3상",
+          "indication": "mCRPC 1차(abiraterone과 prednisone 병용)",
+          "status": "3상 NCT04691804 활성(모집 종료), 1차 평가 완료 예정 2026-12-31. 중국 승인 여부는 확인하지 못함",
+          "source_ids": [
+            "S46"
+          ],
+          "line": "mCRPC 1차",
+          "key_trials": [
+            "NCT04691804"
+          ],
+          "variant_ids": [
+            "V4"
+          ]
+        },
+        {
+          "drug": "saruparib(AZD5305)",
+          "company": "AstraZeneca",
+          "modality": "PARP1 선택적 저해제(소분자)",
+          "highest_phase": "3상",
+          "indication": "전립선암(mCSPC, 고위험 BRCA, docetaxel 또는 177Lu-PSMA 이후 mHSPC), 유방암",
+          "status": "3상 4건 진행(EvoPAR-Prostate01 2023-11 개시, NCT06952803 2025-08, NCT06380751 2024-08, NCT07711002 2026-09). 승인 없음",
+          "source_ids": [
+            "S36",
+            "S37",
+            "S38",
+            "S39",
+            "S40",
+            "S41"
+          ],
+          "line": "전립선암 호르몬 병용, 유방암 내분비 병용",
+          "key_trials": [
+            "NCT06120491",
+            "NCT06952803",
+            "NCT07711002",
+            "NCT06380751",
+            "NCT04644068",
+            "NCT05367440"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3",
+            "V4"
+          ],
+          "note": "단일군 PETRANHA(NCT05367440)에서 mCSPC 객관반응률 88.5%(23/26)."
+        },
+        {
+          "drug": "AZD9574",
+          "company": "AstraZeneca",
+          "modality": "CNS 투과형 PARP1 선택적 저해제",
+          "highest_phase": "2상",
+          "indication": "진행성 고형암(뇌종양 등)",
+          "status": "1/2상 CERTIS1(NCT05417594) 모집 중. 1차 평가 완료 예정 2028-07",
+          "source_ids": [
+            "S42",
+            "S8"
+          ],
+          "key_trials": [
+            "NCT05417594"
+          ],
+          "variant_ids": [
+            "V4"
+          ],
+          "note": "highest_phase 1/2상 대신 2상으로 적었다."
+        },
+        {
+          "drug": "EIK1004(IMP1707)와 IMP1734",
+          "company": "Eikon Therapeutics",
+          "modality": "PARP1 선택적 저해제(소분자)",
+          "highest_phase": "2상",
+          "indication": "진행성 고형암",
+          "status": "각각 1/2상 모집 중(NCT06907043, NCT06253130)",
+          "source_ids": [
+            "S47",
+            "S48"
+          ],
+          "key_trials": [
+            "NCT06907043",
+            "NCT06253130"
+          ],
+          "variant_ids": [
+            "V4"
+          ],
+          "note": "highest_phase 1/2상 대신 2상. 두 약물의 결과는 확인하지 못함. 약물 단위로는 2개 프로그램이다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "olaparib(SOLO-1, 난소암 1차 유지요법, BRCA 변이)",
+        "trial_id": "NCT01844986",
+        "metrics": [
+          {
+            "name": "진행 또는 사망 위험비",
+            "value": "0.30",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ],
+            "arm": "olaparib 대 위약",
+            "population": "BRCA1/2 변이 진행성 난소암, 백금 요법 반응 후(n=391)",
+            "trial_id": "NCT01844986",
+            "ci": "95% CI 0.23-0.41"
+          },
+          {
+            "name": "3년 무진행 및 생존율",
+            "value": "60 대 27",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ],
+            "unit": "%",
+            "arm": "olaparib 대 위약",
+            "population": "같은 임상",
+            "trial_id": "NCT01844986"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응은 olaparib의 알려진 독성과 일관되었다(논문 초록 기재).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "niraparib(PRIMA, 난소암 1차 유지요법)",
+        "trial_id": "NCT02655016",
+        "metrics": [
+          {
+            "name": "HRD 양성군 PFS 중앙값",
+            "value": "21.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "unit": "개월",
+            "arm": "niraparib",
+            "population": "HRD 양성(373명)",
+            "trial_id": "NCT02655016",
+            "ci": "위험비 0.43(95% CI 0.31-0.59)"
+          },
+          {
+            "name": "HRD 양성군 PFS 중앙값",
+            "value": "10.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "unit": "개월",
+            "arm": "위약",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT02655016"
+          },
+          {
+            "name": "전체 집단 PFS 위험비",
+            "value": "0.62",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ],
+            "arm": "niraparib 대 위약",
+            "population": "무작위 733명",
+            "trial_id": "NCT02655016",
+            "ci": "95% CI 0.50-0.76"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 이상반응 중 빈혈 31.0%, 혈소판 감소 28.7%, 호중구 감소 12.8%. 치료 관련 사망 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S11"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "talazoparib(EMBRACA, 생식세포 BRCA 유방암)",
+        "trial_id": "NCT01945775",
+        "metrics": [
+          {
+            "name": "PFS 중앙값",
+            "value": "8.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "개월",
+            "arm": "talazoparib",
+            "population": "gBRCA HER2 음성 진행성 유방암(n=431 중 287)",
+            "trial_id": "NCT01945775",
+            "ci": "위험비 0.54(95% CI 0.41-0.71)"
+          },
+          {
+            "name": "PFS 중앙값",
+            "value": "5.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "개월",
+            "arm": "의사 선택 단일 화학요법",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT01945775"
+          },
+          {
+            "name": "객관반응률",
+            "value": "62.6 대 27.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "%",
+            "arm": "talazoparib 대 대조",
+            "population": "같은 임상",
+            "trial_id": "NCT01945775"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "혈액학적 3-4등급 이상반응 55%(대조 38%), 주로 빈혈.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "talazoparib와 enzalutamide(TALAPRO-2, 전립선암 1차)",
+        "trial_id": "NCT03395197",
+        "metrics": [
+          {
+            "name": "rPFS 중앙값",
+            "value": "미도달",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "개월",
+            "arm": "talazoparib와 enzalutamide",
+            "population": "mCRPC 1차(n=805)",
+            "trial_id": "NCT03395197",
+            "ci": "위험비 0.63(95% CI 0.51-0.78)"
+          },
+          {
+            "name": "rPFS 중앙값",
+            "value": "21.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "개월",
+            "arm": "위약과 enzalutamide",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT03395197"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3-4등급 빈혈 46%(185/398).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "rucaparib(TRITON3, BRCA mCRPC)",
+        "trial_id": "NCT02975934",
+        "metrics": [
+          {
+            "name": "rPFS 중앙값(BRCA군)",
+            "value": "11.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "개월",
+            "arm": "rucaparib",
+            "population": "BRCA 변이 mCRPC",
+            "trial_id": "NCT02975934",
+            "ci": "위험비 0.50(95% CI 0.36-0.69)"
+          },
+          {
+            "name": "rPFS 중앙값(BRCA군)",
+            "value": "6.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "unit": "개월",
+            "arm": "의사 선택(docetaxel 또는 ARPI)",
+            "population": "같은 임상의 대조군",
+            "trial_id": "NCT02975934"
+          },
+          {
+            "name": "전체생존 위험비(BRCA군)",
+            "value": "0.91",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "arm": "rucaparib 대 의사 선택",
+            "population": "최종 분석, 교차 허용",
+            "trial_id": "NCT02975934",
+            "ci": "95% CI 0.68-1.20"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "장기 추적에서 AML/MDS 발생률 1%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "senaparib(FLAMES, 난소암 1차, 바이오마커 비선택)",
+        "trial_id": "NCT04169997",
+        "metrics": [
+          {
+            "name": "PFS 위험비",
+            "value": "0.43",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "arm": "senaparib 대 위약",
+            "population": "진행성 난소암 백금 반응 후(n=404)",
+            "trial_id": "NCT04169997",
+            "ci": "95% CI 0.32-0.58"
+          },
+          {
+            "name": "PFS 중앙값",
+            "value": "13.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ],
+            "unit": "개월",
+            "arm": "위약",
+            "population": "같은 임상(사전 지정 중간 분석, senaparib군 미도달)",
+            "trial_id": "NCT04169997"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 치료 관련 이상반응 66%(179명) 대 20%(27명).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S23"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "의사 선택 단일 화학요법(capecitabine, eribulin, gemcitabine, vinorelbine), EMBRACA 대조군",
+        "trial_id": "NCT01945775",
+        "metrics": [
+          {
+            "name": "PFS 중앙값",
+            "value": "5.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "unit": "개월",
+            "arm": "대조",
+            "population": "gBRCA 유방암",
+            "trial_id": "NCT01945775"
+          }
+        ],
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "regimen": "enzalutamide와 위약, TALAPRO-2 대조군",
+        "trial_id": "NCT03395197",
+        "metrics": [
+          {
+            "name": "rPFS 중앙값",
+            "value": "21.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "unit": "개월",
+            "arm": "대조",
+            "population": "mCRPC 1차",
+            "trial_id": "NCT03395197"
+          }
+        ],
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "regimen": "백금 요법과 bevacizumab 후 bevacizumab 유지, PAOLA-1 대조군",
+        "trial_id": "NCT02477644",
+        "metrics": [
+          {
+            "name": "PFS 중앙값",
+            "value": "16.6",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "unit": "개월",
+            "arm": "대조(bevacizumab과 위약)",
+            "population": "진행성 난소암 1차",
+            "trial_id": "NCT02477644"
+          }
+        ],
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "veliparib(VELIA, 난소암 1차)",
+        "stage_stopped": "3상 종료(CT.gov 상태 TERMINATED), FDA 라벨 확인되지 않음",
+        "reason": {
+          "text": "VELIA는 BRCA군 PFS 중앙값 34.7개월 대 22.0개월(위험비 0.44)로 1차 평가변수를 충족했으나 시험은 종료 상태이고 openFDA 라벨 조회에서 veliparib가 확인되지 않는다. 개발 중단의 사유는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S49"
+          ],
+          "note": "중단 사유는 회사 공식 자료를 열람하지 못했다."
+        }
+      },
+      {
+        "program": "전립선암 PARP 저해제 전체생존 확증",
+        "stage_stopped": "전체생존 이점 미확정(3상 최종 분석)",
+        "reason": {
+          "text": "TRITON3(BRCA군 전체생존 위험비 0.91)과 MAGNITUDE(HRR+군 0.931)에서 전체생존의 유의한 이점이 없었다. 교차 투여가 영향을 준다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S21"
+          ]
+        }
+      },
+      {
+        "program": "rucaparib TRITON3 ATM 하위군",
+        "stage_stopped": "탐색 분석에서 이점 없음",
+        "reason": {
+          "text": "ATM 하위군 rPFS 위험비 0.95(95% CI 0.59-1.52)로 대조군 대비 이점이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        }
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "승인 약물이 난소암 1차 유지요법과 BRCA 전립선암을 선점해 1세대 후발 진입은 지역 권리(중국, 한국, 중동, 동유럽 등)와 가격 경쟁 위주가 된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30",
+          "S31",
+          "S51"
+        ]
+      },
+      {
+        "text": "차별화 창구는 PARP1 선택적 저해제의 혈액독성 감소와 병용 확장이며 AstraZeneca가 3상 4건으로 선점했다. 비AZ 선택적 저해제는 1/2상이어서 3상 진입까지 시간 차이가 크다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S47",
+          "S48"
+        ]
+      },
+      {
+        "text": "공백은 PARP 저해제 내성, 뇌 전이와 뇌종양, 비HRD 적응증이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S8"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "EvoPAR-Prostate01(saruparib) 1차 결과",
+        "why_it_matters": "PARP1 선택적 저해제의 첫 무작위 3상 결과로 혈액독성 감소와 효능 유지 가설과 비HRRm 환자 확장이 판가름난다.",
+        "expected_date": "1차 평가 완료 예정일 2027-09-30",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "event": "senaparib EU 판매허가 결정",
+        "why_it_matters": "승인되면 Pharmanovia 권리 지역(EU 27개국 외 66개국)에서 중국 외 첫 승인이 되며 계약 마일스톤이 발동한다.",
+        "expected_date": "미확인(회사 보도는 2026년 하반기 승인 예상)",
+        "source_ids": [
+          "S51"
+        ]
+      },
+      {
+        "event": "EvoPAR-Breast01(saruparib와 camizestrant) 결과",
+        "why_it_matters": "PARP1 선택적 저해제가 BRCA 외 호르몬수용체 양성 유방암으로 확장되는지 가른다.",
+        "expected_date": "1차 평가 완료 예정일 2029-12-18",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "event": "PETRA와 CERTIS1 결과(PARP1 선택적 저해제 1/2상)",
+        "why_it_matters": "비AZ 후발 약물과 CNS 투과형 약물의 안전성과 용량 자료가 나오면 차별화 여지 평가가 바뀐다.",
+        "expected_date": "PETRA 2027-05-28, CERTIS1 2028-07-12(CT.gov 1차 완료 예정)",
+        "source_ids": [
+          "S40",
+          "S42"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "IMPACT Therapeutics",
+        "country": "중국",
+        "stage": "senaparib 중국 승인, EU MAA 심사 중(보도)",
+        "funding": {
+          "text": "회사 보도 기준으로 홍콩 거래소(07630.HK) 상장사로 표기되었다. 조달 내역은 확인하지 못했다.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S51"
+          ]
+        },
+        "source_ids": [
+          "S51"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "아이디언스",
+        "country": "한국",
+        "stage": "venadaparib 1/2상 완료, 위암 병용 2a상 진행(보도)",
+        "funding": {
+          "text": "일동제약 계열로 보도되었으나 상장 여부와 조달 내역은 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S53"
+          ]
+        },
+        "source_ids": [
+          "S52",
+          "S53"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Eikon Therapeutics",
+        "country": "미확인",
+        "stage": "PARP1 선택적 저해제 EIK1004와 IMP1734 1/2상",
+        "funding": {
+          "text": "조달 내역은 확인하지 못했다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S47"
+          ]
+        },
+        "source_ids": [
+          "S47",
+          "S48"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-07-31",
+        "licensor": "IMPACT Therapeutics",
+        "licensee": "Pharmanovia",
+        "asset": "senaparib(PARP 저해제) 독점 권리, 유럽연합 27개국, 영국, 노르웨이, 아이슬란드, 스위스, 리히텐슈타인, 호주, 뉴질랜드, 중동과 북아프리카 등 66개국. 적응증은 난소암 1차 유지요법(회사 보도)",
+        "upfront": "금액 미공개(총액에 포함)",
+        "milestones": "근시일 규제 마일스톤과 판매 마일스톤을 밝혔으나 개별 금액은 미공개. 로열티는 순매출 기준 단계별 최대 20% 중반",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S51"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "최대 4억 2,350만 유로(선급금과 마일스톤 포함, 로열티 별도)",
+        "note": "당사자 보도자료 원문(PR Newswire 게시본)에서 확인했다. 후보 보고서는 약 4.9억(출처에 따라 4.79억) 달러로 적었으나 원문 표기는 유로이며 환산하지 않았다. 지역 권리 거래이며 총액이 PARP1 표적 전체의 가치가 아니다."
+      },
+      {
+        "date": "2025-09-08",
+        "licensor": "아이디언스",
+        "licensee": "Lancet(러시아와 EAEU 6개국, 아제르바이잔과 조지아는 옵션)와 Quadri Pharmaceuticals(UAE, 사우디아라비아, 카타르, 쿠웨이트, 바레인, 오만)",
+        "asset": "venadaparib(PARP 저해제) 지역 권리",
+        "upfront": "미공개",
+        "milestones": "개별 금액과 조건 미공개. 상용화 후 매출 연동 로열티(요율 미공개)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S52",
+          "S53"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "value_total": "약 5,000만 달러(선급금과 마일스톤 포함, 보도 기준)",
+        "note": "원문 미열람. 2차 보도(데일리팜, Asia Economy)로만 확인했고 Asia Economy 소제목은 7,000만 달러로 표기해 본문(5,000만 달러, 약 700억 원)과 불일치한다. 계약 체결일은 보도에 없고 발표일(2025-09-08)을 적었다. 두 거래 상대의 개별 금액은 확인하지 못했다. 지역 권리 거래이며 총액이 표적 가치가 아니다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "미조회",
+      "note": "이번 작성에서 특허 DB(Amass PatentCore, FDA Orange Book)를 조회하지 않았다. 물질특허 존속기간과 지역 권리별 특허 지위는 확인하지 못했다. 자유실시 분석이 아니다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "saruparib의 무작위 3상에서 1세대 대비 효능이 낮거나 혈액독성 이점이 없으면 PARP1 선택성 가설이 깨진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S7"
+        ]
+      },
+      {
+        "text": "PARP 저해제의 전체생존 이점이 주요 적응증에서 끝내 확인되지 않으면 사용 범위가 BRCA 집단으로 좁아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S20",
+          "S21",
+          "S28"
+        ]
+      },
+      {
+        "text": "MDS/AML 위험이 선택적 저해제에서도 같으면 안전성 차별화가 사라진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S27"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "EvoPAR-Prostate01 1차 평가 완료 예정",
+        "expected_date": "2027-09-30",
+        "source_ids": [
+          "S36"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "PETRA 1차 평가 완료 예정",
+        "expected_date": "2027-05-28",
+        "source_ids": [
+          "S40"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "fuzuloparib mCRPC 3상 1차 평가 완료 예정",
+        "expected_date": "2026-12-31",
+        "source_ids": [
+          "S46"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "senaparib EMA 결정(회사 보도의 2026년 하반기 예상)",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S51"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "1세대 후발 약물(senaparib, venadaparib 등)의 대조군 비교 자료는 어디까지인가. FLAMES(senaparib)는 3상이나 venadaparib는 1/2상뿐인데 승인 지역과 표시 적응증은 어떻게 다른가.",
+      "PARP1 선택적 저해제의 혈액독성 감소는 무작위 시험에서 확인되었는가. 대상 자산이 saruparib 대비 어떤 차이(선택성, CNS 투과, 병용 자료)를 갖는가.",
+      "MDS/AML 장기 추적 자료가 있는가. 후발 1세대 약물의 계열 독성 관리 계획(용량 감량, 모니터링)은 무엇인가.",
+      "바이오마커 정의(BRCA, HRD 점수 기준, HRR 유전자 목록)와 동반진단 개발 상태, 지역별 허가 검사 차이는 어떠한가.",
+      "전립선암에서 전체생존 이점이 확정되지 않은 상태에서 병용 전략(ARPI, 방사성 의약품)의 근거는 무엇인가.",
+      "획득 내성(BRCA 복원 변이 등)에 대한 후속 치료와 병용 근거는 있는가.",
+      "지역 권리 거래의 마일스톤 구조와 권리 지역의 특허 존속 기간, 현지 약가와 급여 상태는 어떠한가(이번 조사에서 특허는 미확인)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "PARP1 표적의 임상적 타당성이 충분히 입증되었는가.",
+        "answer_logic": {
+          "text": "BRCA 변이 또는 HRD 양성 난소암, 유방암, 췌장암, 전립선암에서 1세대 저해제 4종이 무작위 3상 1차 평가변수를 충족해 FDA 승인을 받았다. 다만 합성치사의 짝은 BRCA 등이며 PARP1 자체의 인간 유전학 근거는 약하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S11",
+            "S14",
+            "S16",
+            "S17",
+            "S30",
+            "S31",
+            "S33",
+            "S34",
+            "S1"
+          ]
+        },
+        "source_ids": [
+          "S10",
+          "S11",
+          "S14"
+        ]
+      },
+      {
+        "question": "경쟁이 포화인가.",
+        "answer_logic": {
+          "text": "1세대는 승인 약물 4종과 3상 다수로 포화다. 차별화는 PARP1 선택적 저해제에 있으나 saruparib가 3상 4건으로 선점했고 후발 선택적 저해제는 1/2상이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S36",
+            "S47"
+          ]
+        },
+        "source_ids": [
+          "S36",
+          "S47"
+        ]
+      },
+      {
+        "question": "가장 큰 안전성 이슈는 무엇인가.",
+        "answer_logic": {
+          "text": "골수 억제와 MDS/AML이 계열 라벨 경고이며 절대 위험은 실제 환자 코호트에서 0.3%, 시험 메타분석에서 0.73%였다. 선택적 저해제의 MDS/AML 장기 자료는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S33",
+            "S34",
+            "S26",
+            "S27"
+          ]
+        },
+        "source_ids": [
+          "S26",
+          "S27"
+        ]
+      },
+      {
+        "question": "국내 연계 자산의 거래는 확인되었는가.",
+        "answer_logic": {
+          "text": "아이디언스의 venadaparib 지역 권리 거래(2025-09-08, 보도 기준 약 5,000만 달러)는 2차 보도로만 확인했다. 원문을 열람하지 못했고 개별 조건은 미공개다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S52",
+            "S53"
+          ]
+        },
+        "source_ids": [
+          "S52",
+          "S53"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "openFDA label API와 drugsfda",
+        "type": "FDA 라벨과 승인 이력",
+        "vendor_or_source": "FDA",
+        "note": "라벨 경고와 승인 이력 확인에 사용",
+        "source_ids": [
+          "S30",
+          "S35"
+        ]
+      },
+      {
+        "name": "Reactome ContentService",
+        "type": "경로 DB",
+        "vendor_or_source": "Reactome",
+        "note": "UniProt P09874 매핑 8개 경로",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "타깃 연관 자료",
+        "vendor_or_source": "Open Targets",
+        "note": "유전 연관과 임상 자료 점수는 임상 성공 확률이 아님",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상 등록 기록",
+        "vendor_or_source": "NLM",
+        "note": "3상 진행 현황 집계",
+        "source_ids": [
+          "S36"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "15829966",
+        "title": "Specific killing of BRCA2-deficient tumours with inhibitors of poly(ADP-ribose) polymerase.",
+        "why": "합성치사 개념의 원형 논문",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "18264088",
+        "title": "Resistance to therapy caused by intragenic deletion in BRCA2.",
+        "why": "BRCA 복원 변이에 의한 내성 기전",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "30345884",
+        "title": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.",
+        "why": "BRCA 변이 난소암 1차 유지요법 3상(SOLO-1)",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "31562799",
+        "title": "Niraparib in Patients with Newly Diagnosed Advanced Ovarian Cancer.",
+        "why": "바이오마커 비선택 포함 1차 유지요법(PRIMA)",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "36795891",
+        "title": "Rucaparib or Physician's Choice in Metastatic Prostate Cancer.",
+        "why": "전립선암 BRCA 3상과 ATM 하위군 이질성(TRITON3)",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "37285865",
+        "title": "Talazoparib plus enzalutamide in men with first-line metastatic castration-resistant prostate cancer (TALAPRO-2).",
+        "why": "HRR 상태와 관계없이 PARP-ARPI 병용 이점과 빈혈 부담",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "pmid": "33347814",
+        "title": "Myelodysplastic syndrome and acute myeloid leukaemia in patients treated with PARP inhibitors: a safety meta-analysis of randomised controlled trials and a retrospective study of the WHO pharmacovigilance database.",
+        "why": "계열 MDS/AML 위험 정량",
+        "source_ids": [
+          "S26"
+        ]
+      },
+      {
+        "pmid": "35929986",
+        "title": "Preclinical Characterization of AZD5305, A Next-Generation, Highly Selective PARP1 Inhibitor and Trapper.",
+        "why": "PARP1 선택적 저해제 가설의 전임상 근거",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "38750351",
+        "title": "Senaparib as first-line maintenance therapy in advanced ovarian cancer: a randomized phase 3 trial.",
+        "why": "후발 1세대 약물의 바이오마커 비선택 3상(FLAMES)",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      {
+        "pmid": "39945311",
+        "title": "First-In-Human Dose Finding Study of Venadaparib (IDX-1197), a Potent and Selective PARP Inhibitor, in Patients With Advanced Solid Tumors.",
+        "why": "국내 후발 약물의 1상 안전성과 PD 자료",
+        "source_ids": [
+          "S24"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 BRCA1/2 변이(생식세포 또는 체세포)",
+      "category": "변이",
+      "description": {
+        "text": "BRCA1 또는 BRCA2의 유해 변이로 상동재조합 복구가 결손된 종양이다. 난소암, 유방암, 췌장암, 전립선암에서 PARP 저해제 승인 적응증의 바이오마커로 쓰인다(생식세포 한정 적응증과 생식세포 또는 체세포 모두 인정하는 적응증이 라벨마다 다르다).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S31",
+          "S33",
+          "S34",
+          "S32"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "BRCA 변이 보유 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "암종별 BRCA 변이 빈도의 출처를 이번 조회에서 확보하지 못했다. 추정하지 않는다."
+        }
+      ],
+      "biomarker": "FDA 승인 동반진단으로 BRCA1/2 유해 변이 확인(라벨별로 생식세포 한정 또는 체세포 포함)",
+      "modalities": [
+        "1세대 PARP1/2 저해제 단독",
+        "PARP 저해제와 ARPI 병용(전립선암)",
+        "PARP1 선택적 저해제(임상)"
+      ],
+      "source_ids": [
+        "S5",
+        "S10",
+        "S14",
+        "S16",
+        "S19",
+        "S30",
+        "S31",
+        "S33",
+        "S34",
+        "S32",
+        "S37"
+      ],
+      "note": "합성치사 가설의 원형 집단이다. 약물 선택 바이오마커는 PARP1 자체가 아니라 상동재조합 복구 유전자다."
+    },
+    {
+      "id": "V2",
+      "name": "V2 HRD 양성, BRCA 야생형(유전체 불안정성)",
+      "category": "기타",
+      "description": {
+        "text": "상동재조합 결손(HRD) 양성은 BRCA 변이 또는 유전체 불안정성으로 정의된다(niraparib와 olaparib와 bevacizumab 병용 라벨의 난소암 1차 유지요법 기준). BRCA 야생형 HRD 양성군의 이점은 PAOLA-1과 PRIMA의 하위군 분석으로 확인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S31",
+          "S30",
+          "S12",
+          "S11"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "PRIMA 무작위 대상 중 HRD 양성 비율",
+          "value": "50.9",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "unit": "%",
+          "population": "PRIMA 무작위 733명 중 373명",
+          "trial_id": "NCT02655016",
+          "variant_ids": [
+            "V2"
+          ],
+          "effect_measure": "proportion",
+          "note": "단일 임상의 집단 구성비이며 일반 난소암의 빈도가 아니다."
+        }
+      ],
+      "biomarker": "유전체 불안정성 점수(FDA 허가 검사). 점수 기준값과 검사 제품명은 라벨에서 확인하지 못함",
+      "modalities": [
+        "1세대 PARP1/2 저해제 단독 또는 bevacizumab 병용"
+      ],
+      "source_ids": [
+        "S31",
+        "S30",
+        "S12",
+        "S11"
+      ],
+      "note": "PAOLA-1에서 HRD 양성 BRCA 미보유군의 진행 위험비는 0.43(95% CI 0.28-0.66)이었다."
+    },
+    {
+      "id": "V3",
+      "name": "V3 BRCA 외 HRR 유전자 변이(전립선암의 ATM, CDK12 등)",
+      "category": "변이",
+      "description": {
+        "text": "전립선암 PARP 저해제 시험은 BRCA1/2 외에 ATM 등 상동재조합 복구 유전자 변이군을 포함한다. PROfound는 코호트 A(BRCA1, BRCA2, ATM)와 코호트 B(12개 다른 유전자)로 나누었고, TRITON3의 ATM 탐색 하위군은 대조군 대비 이점이 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S19",
+          "S30",
+          "S34"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "HRR 변이 보유 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "전립선암 HRR 변이 빈도의 출처를 확보하지 못했다."
+        }
+      ],
+      "biomarker": "FDA 승인 검사로 HRR 유전자 변이 확인(olaparib, talazoparib 라벨). 유전자 목록은 라벨별로 다름",
+      "modalities": [
+        "1세대 PARP1/2 저해제와 ARPI 병용",
+        "PARP1 선택적 저해제와 ARPI 병용(임상)"
+      ],
+      "source_ids": [
+        "S17",
+        "S19",
+        "S30",
+        "S34",
+        "S36"
+      ],
+      "note": "유전자별 효과가 균일하지 않다. ATM 단독 이점은 불분명하다."
+    },
+    {
+      "id": "V4",
+      "name": "V4 HRD 음성 또는 바이오마커 비선택 집단",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "바이오마커로 선택하지 않은 전체 모집단에서도 PFS 이점을 보인 시험이 있다. PRIMA 전체 집단의 진행 위험비 0.62, FLAMES(senaparib)는 BRCA와 상동재조합 상태에 관계없이 이점을 보였다. 다만 미국 라벨의 난소암 1차 유지요법 적응증은 BRCA 변이 또는 HRD 양성으로 제한되며, 상동재조합 정상(proficient)군의 이점은 메타분석에서 확인되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S23",
+          "S28",
+          "S31"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "바이오마커 비선택 집단 비율",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V4"
+          ],
+          "note": "해당 없음에 가까운 정의이며 빈도를 산출하지 않는다."
+        }
+      ],
+      "biomarker": "선택 기준 없음(임상 설계상 전체 모집단 또는 HRD 음성 하위군)",
+      "modalities": [
+        "1세대 PARP1/2 저해제",
+        "ARPI 병용(전립선암)",
+        "PARP1 선택적 저해제(임상, 비HRRm 코호트 포함)"
+      ],
+      "source_ids": [
+        "S11",
+        "S23",
+        "S28",
+        "S31",
+        "S36",
+        "S29"
+      ],
+      "note": "EvoPAR-Prostate01은 HRRm 코호트와 비HRRm 코호트를 따로 둔다."
+    }
+  ]
+}

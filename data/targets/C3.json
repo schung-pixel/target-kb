@@ -1,0 +1,2980 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "C3",
+    "hgnc_id": "HGNC:1318",
+    "approved_name": "complement C3",
+    "aliases": [
+      "Complement C3",
+      "C3a",
+      "C3b",
+      "ASP",
+      "CPAMD1",
+      "ARMD9",
+      "AHUS5"
+    ],
+    "isoform_focus": "해당 없음. 아형이 아니라 적응증(GA, PNH, C3G와 IC-MPGN)과 투여 경로, 모달리티(펩타이드, siRNA, 항체)로 구분한다. Open Targets는 유전자 단위라 아형별 약물 반응 자료가 없다.",
+    "ensembl_gene_id": "ENSG00000125730",
+    "uniprot": [
+      "P01024"
+    ],
+    "locus": "19번 염색체 6,677,704-6,730,562, 역방향(Open Targets 조회 기준)",
+    "protein_family": "보체 C3, C4, C5와 알파2마크로글로불린 계열 분비 단백질(UniProt P01024). 혈장 보체 성분"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "조회 2026-12-25(API 응답에서 릴리스 번호는 확인하지 않음, 지침상 26.12)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "EMPAVELI(pegcetacoplan)": "2026-08-21",
+      "SYFOVRE(pegcetacoplan)": "2025-09-16"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "Open Targets 경로 목록 경유, 조회 2026-12-25(Reactome 원문 미열람)",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000125730",
+      "title": "Open Targets Platform C3 타깃 레코드(연관 질환, 약물, 경로, 마우스 표현형 수 조회)",
+      "url": "https://platform.opentargets.org/target/ENSG00000125730",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "reactome",
+      "value": "R-HSA-173736",
+      "title": "Reactome 경로 Alternative complement activation (Open Targets 경로 목록 경유, 원문 미열람)",
+      "url": "https://reactome.org/content/detail/R-HSA-173736",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "reactome",
+      "value": "R-HSA-174577",
+      "title": "Reactome 경로 Activation of C3 and C5 (Open Targets 경로 목록 경유, 원문 미열람)",
+      "url": "https://reactome.org/content/detail/R-HSA-174577",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "reactome",
+      "value": "R-HSA-977606",
+      "title": "Reactome 경로 Regulation of Complement cascade (Open Targets 경로 목록 경유, 원문 미열람)",
+      "url": "https://reactome.org/content/detail/R-HSA-977606",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "33730455",
+      "title": "Pegcetacoplan versus Eculizumab in Paroxysmal Nocturnal Hemoglobinuria. N Engl J Med 2021 (PEGASUS, Hillmen)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33730455/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "37865470",
+      "title": "Pegcetacoplan for the treatment of geographic atrophy secondary to age-related macular degeneration (OAKS and DERBY). Lancet 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37865470/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "41337715",
+      "title": "Trial of Pegcetacoplan in C3 Glomerulopathy and Immune-Complex MPGN. N Engl J Med 2025 (VALIANT)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41337715/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "17634448",
+      "title": "Complement C3 variant and the risk of age-related macular degeneration. N Engl J Med 2007 (Yates)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17634448/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "18796626",
+      "title": "Mutations in complement C3 predispose to development of atypical hemolytic uremic syndrome. Blood 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18796626/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "8340676",
+      "title": "Hereditary deficiency of C3 in animals and humans. Int Rev Immunol 1993 (Botto)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8340676/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "19264882",
+      "title": "A targeted inhibitor of the alternative complement pathway reduces angiogenesis in a mouse model of age-related macular degeneration. Invest Ophthalmol Vis Sci 2009 (Rohrer)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19264882/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "38223782",
+      "title": "Retinal Vasculitis After Intravitreal Pegcetacoplan: Report From the ASRS ReST Committee. J Vitreoretin Dis 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38223782/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "42627260",
+      "title": "Real-world retinal vasculitis events reported with FDA-approved intravitreal anti-VEGF and complement inhibitor agents: FAERS analysis. Retina 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42627260/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "fda_label",
+      "value": "c23d89e9-b00b-4520-e053-2995a90a95af",
+      "title": "EMPAVELI(pegcetacoplan) 미국 라벨, openFDA 조회 효력일 2026-08-21(PNH, C3G와 IC-MPGN 적응증, 상자 경고 피낭 세균 감염)",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:c23d89e9-b00b-4520-e053-2995a90a95af",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "fda_label",
+      "value": "b4434e61-9ec9-4e0e-bd60-45aaa0a87e64",
+      "title": "SYFOVRE(pegcetacoplan 유리체 주사) 미국 라벨, openFDA 조회 효력일 2025-09-16(GA, OAKS와 DERBY 결과, 이상반응)",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:b4434e61-9ec9-4e0e-bd60-45aaa0a87e64",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "fda_approval",
+      "value": "NDA215014",
+      "title": "Drugs@FDA EMPAVELI NDA 215014. 최초 승인 2021-05-14, 효능 보충 2025-07-28(우선심사, C3G와 IC-MPGN), 2026-08-20(내용 미열람)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA215014",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "fda_approval",
+      "value": "NDA217171",
+      "title": "Drugs@FDA SYFOVRE NDA 217171. 최초 승인 2023-02-17",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA217171",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT03500549",
+      "title": "PEGASUS(APL2-302). pegcetacoplan 대 eculizumab, PNH 3상",
+      "url": "https://clinicaltrials.gov/study/NCT03500549",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT05067127",
+      "title": "VALIANT(APL2-C3G-310). C3G와 IC-MPGN 3상, 무작위 이중맹검 위약 대조",
+      "url": "https://clinicaltrials.gov/study/NCT05067127",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT03525613",
+      "title": "OAKS(APL2-304). GA 3상, sham 대조",
+      "url": "https://clinicaltrials.gov/study/NCT03525613",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT03525600",
+      "title": "DERBY(APL2-303). GA 3상, sham 대조",
+      "url": "https://clinicaltrials.gov/study/NCT03525600",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT04085601",
+      "title": "PRINCE(APL2-308). C5 억제제 미경험 PNH 3상",
+      "url": "https://clinicaltrials.gov/study/NCT04085601",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "company_release",
+      "value": "2026-03-31",
+      "title": "Biogen 보도자료. Biogen to acquire Apellis (2026-03-31). 주당 현금 41달러, 지분가치 약 56억 달러, CVR 별도. 원문 열람",
+      "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-acquire-apellis-enhancing-companys-growth-portfolio",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "company_release",
+      "value": "2026-05-14",
+      "title": "Biogen 보도자료. Biogen completes acquisition of Apellis Pharmaceuticals (2026-05-14). 원문 열람",
+      "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-completes-acquisition-apellis-pharmaceuticals",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "ema",
+      "value": "Syfovre-refusal",
+      "title": "EMA 질의응답 문서. Syfovre(pegcetacoplan) 판매허가 거절, 재심사 후 최종 의견 2024-09-19",
+      "url": "https://www.ema.europa.eu/en/documents/medicine-qa/questions-answers-refusal-marketing-authorisation-syfovre-pegcetacoplan_en.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "ema",
+      "value": "Aspaveli",
+      "title": "EMA EPAR Aspaveli. 판매허가 2021-12-13, 적응증 PNH와 C3G, 원발 IC-MPGN(12세 이상)",
+      "url": "https://www.ema.europa.eu/medicines/human/EPAR/aspaveli",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT05083364",
+      "title": "ARO-C3 1/2상(AROC3-1001). 건강인과 보체 매개 신장 질환(C3G, IgA 신병증)",
+      "url": "https://clinicaltrials.gov/study/NCT05083364",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "company_release",
+      "value": "2025-03-10",
+      "title": "Arrowhead 보도자료. ARO-C3 1/2상 2부 IgA 신병증 톱라인(2025-03-10, 비동료심사)",
+      "url": "https://www.businesswire.com/news/home/20250310327720/en",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT04465955",
+      "title": "CATALINA. NGM621 GA 2상, sham 대조",
+      "url": "https://clinicaltrials.gov/study/NCT04465955",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "company_release",
+      "value": "2022-10-17",
+      "title": "NGM Bio 보도자료. CATALINA 2상 톱라인(2022-10-17), 1차 평가변수 미충족",
+      "url": "https://www.biospace.com/ngm-bio-announces-topline-results-from-the-catalina-phase-2-trial-of-ngm621-in-patients-with-geographic-atrophy-ga-secondary-to-age-related-macular-degeneration",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT03694444",
+      "title": "AMY-101 1/2상, 성인 치은염",
+      "url": "https://clinicaltrials.gov/study/NCT03694444",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT01157065",
+      "title": "AL-78898A(Alcon) 삼출성 AMD 2상. 같은 약물의 NCT01603043 2상은 종료",
+      "url": "https://clinicaltrials.gov/study/NCT01157065",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT06722157",
+      "title": "BI 771716 대 pegcetacoplan, GA 2상, 완료 2026-10-26, 결과 미게시",
+      "url": "https://clinicaltrials.gov/study/NCT06722157",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT06961370",
+      "title": "RO7669330(Roche) GA 1상, 용량제한 이상반응으로 조기 종료",
+      "url": "https://clinicaltrials.gov/study/NCT06961370",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT07213960",
+      "title": "APL2(pegcetacoplan) FSGS 2/3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07213960",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT07898774",
+      "title": "Sobi, 신장이식 후 C3G와 IC-MPGN 재발 예방 pegcetacoplan 3상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07898774",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT04579666",
+      "title": "MERIDIAN. pegcetacoplan ALS 2상, 1차 평가변수 미충족으로 종료",
+      "url": "https://clinicaltrials.gov/study/NCT04579666",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT07215390",
+      "title": "APL-3007과 pegcetacoplan 병용 GA 2상, 모집 중",
+      "url": "https://clinicaltrials.gov/study/NCT07215390",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT05096403",
+      "title": "pegcetacoplan 한랭응집소병 3상(Sobi), 완료, 결과 미확인",
+      "url": "https://clinicaltrials.gov/study/NCT05096403",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "fda_approval",
+      "value": "NDA218276",
+      "title": "Drugs@FDA FABHALTA(iptacopan, factor B) NDA 218276. 최초 승인 2023-12-05, 효능 보충 2025-03-20과 2026-07-16(적응증 문구 미열람)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA218276",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "fda_approval",
+      "value": "NDA217225",
+      "title": "Drugs@FDA IZERVAY(avacincaptad pegol, C5) NDA 217225. 최초 승인 2023-08-04",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA217225",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "fda_approval",
+      "value": "NDA218037",
+      "title": "Drugs@FDA VOYDEYA(danicopan, factor D) NDA 218037. 최초 승인 2024-03-29",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA218037",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "fda_approval",
+      "value": "BLA761108",
+      "title": "Drugs@FDA ULTOMIRIS(ravulizumab, C5) BLA 761108. 최초 승인 2018-12-21",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761108",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "pmid",
+      "value": "42454876",
+      "title": "Expert Opinion: Management of Intraocular Inflammation and Vasculitis After Intravitreal Pegcetacoplan for Geographic Atrophy. Ophthalmic Surg Lasers Imaging Retina 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42454876/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "nct",
+      "value": "NCT05148299",
+      "title": "pegcetacoplan 이식 관련 혈전성 미세혈관병증 2상(Sobi), 완료",
+      "url": "https://clinicaltrials.gov/study/NCT05148299",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "nct",
+      "value": "NCT07020832",
+      "title": "pegcetacoplan 이식 신장 지연 기능 회복 3상, 철회(자원 재배분, 안전성과 효능 무관)",
+      "url": "https://clinicaltrials.gov/study/NCT07020832",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 지도위축(GA, 연령관련 황반변성 이차), 유리체 내 투여",
+      "category": "기타",
+      "description": {
+        "text": "GA는 연령관련 황반변성의 진행 형태로 망막 위축이 확대되는 질환이다. SYFOVRE는 유리체 내 15 mg(0.1 mL)을 월 1회 또는 격월로 투여한다. 아형이 아니라 적응증과 투여 경로로 구분한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S6"
+        ],
+        "note": "C3는 유전자 단위라 변이 구분이 없다. 약물과 안전성이 갈리는 적응증 단위로 variants를 두었다."
+      },
+      "source_ids": [
+        "S15",
+        "S6",
+        "S20",
+        "S21"
+      ],
+      "prevalence": [
+        {
+          "name": "GA 환자 수(전 세계, 한국)",
+          "value": "미확인",
+          "population": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "이번 조회에서 출처를 확인하지 못했다. 추정하지 않았다."
+        }
+      ],
+      "biomarker": "GA 병변이 있는 AMD. 병변 면적 구간 등 상세 선정 기준은 라벨에서 확인하지 못함(OAKS 평균 기저 병변 8.23 mm2)",
+      "modalities": [
+        "환형 펩타이드(pegcetacoplan, 유리체 내)",
+        "항체(NGM621, 개발 중단)",
+        "APL-3007(작용 기전 미확인)"
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "V2 발작성 야간 혈색소뇨(PNH), 전신 투여",
+      "category": "기타",
+      "description": {
+        "text": "PNH는 만성 보체 매개 용혈이 특징인 희귀 후천성 질환이다. C5 억제는 혈관 내 용혈을 조절하나 혈관 외 용혈은 해결하지 못하며, C3를 겨냥하는 pegcetacoplan은 둘 다 억제할 수 있다고 PEGASUS 논문이 설명한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ],
+        "note": "C3는 PNH의 원인 유전자가 아니다. 치료 표적으로서의 구분이다."
+      },
+      "source_ids": [
+        "S5",
+        "S14",
+        "S18",
+        "S22"
+      ],
+      "prevalence": [
+        {
+          "name": "PNH 환자 수(전 세계, 한국)",
+          "value": "미확인",
+          "population": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "이번 조회에서 출처를 확인하지 못했다. 추정하지 않았다."
+        }
+      ],
+      "biomarker": "PEGASUS 선정 기준은 eculizumab 안정 투여 3개월 이상과 혈색소 10.5 g/dL 미만",
+      "modalities": [
+        "환형 펩타이드(pegcetacoplan, 피하 주입)"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "V3 C3 사구체병증(C3G)과 원발 면역복합체 막증식성 사구체신염(IC-MPGN), 전신 투여",
+      "category": "기타",
+      "description": {
+        "text": "C3G와 원발 IC-MPGN은 사구체 C3 침착과 비가역적 신장 손상을 보이는 질환이다. VALIANT는 청소년(12세 이상)과 성인의 자가 신장 및 이식 후 재발 C3G, 자가 신장 IC-MPGN을 포함했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S14"
+        ],
+        "note": "이식 후 재발 IC-MPGN은 라벨상 안전성과 유효성이 확립되지 않았다."
+      },
+      "source_ids": [
+        "S7",
+        "S14",
+        "S19"
+      ],
+      "prevalence": [
+        {
+          "name": "C3G와 IC-MPGN 환자 수(전 세계, 한국)",
+          "value": "미확인",
+          "population": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "이번 조회에서 출처를 확인하지 못했다. 추정하지 않았다."
+        }
+      ],
+      "biomarker": "VALIANT 선정 기준은 생검으로 확인된 C3G 또는 IC-MPGN, 단백뇨 1 g/일 이상, UPCR 1 g/g 이상, eGFR 30 이상(라벨)",
+      "modalities": [
+        "환형 펩타이드(pegcetacoplan, 피하 주입)",
+        "siRNA(ARO-C3, 개발 중)"
+      ]
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요: C3는 PNH, C3G, GA 세 적응증에서 무작위 3상과 FDA 승인으로 가설이 입증된 보체 표적이나, 승인 약물이 pegcetacoplan 하나이고 피낭 세균 감염 상자 경고와 하류 보체 억제제와의 경쟁이 남아, 차별화는 siRNA 같은 새 모달리티와 신장 적응증 확장에서 찾아야 한다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S16",
+        "S17",
+        "S7",
+        "S14"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "상자 경고 피낭 세균 감염. 접종한 환자에서도 치명적 감염이 보고되어 환자 관리 부담이 크다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "text": "GA는 EU에서 판매허가가 거절되었다(기능 이익 미입증, 안전성). 승인 시장이 미국 중심이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S17"
+        ]
+      },
+      {
+        "text": "GA 유리체 내 투여에서 nAMD 전환(12%, 7% 대 3%), 망막 혈관염과 폐쇄가 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S12",
+          "S44"
+        ]
+      },
+      {
+        "text": "Biogen의 인수 가치는 Syfovre 연매출 CVR 임계(15억, 20억 달러)에 일부 걸려 있어 GA 상업 성과가 핵심 변수다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S23"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "Syfovre 연간 순매출 CVR 평가 시작(2027 역년)",
+        "expected_date": "2027-12-31",
+        "basis": "CVR 임계는 2027년부터 2030년 역년 기준(2031년은 대체 조건). 해당 연도 종료 후 확인",
+        "source_ids": [
+          "S23"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "BI 771716 대 pegcetacoplan GA 2상 결과 공개",
+        "expected_date": "미확인",
+        "basis": "ClinicalTrials.gov 완료 2026-10-26, 결과 미게시. 작용 표적은 미확인",
+        "source_ids": [
+          "S33"
+        ],
+        "certainty": "unverified"
+      },
+      {
+        "event": "pegcetacoplan FSGS 2/3상 1차 평가 완료(추정)",
+        "expected_date": "2029-10",
+        "basis": "ClinicalTrials.gov 추정 일정, 모집 중",
+        "source_ids": [
+          "S35"
+        ],
+        "certainty": "estimate"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "pegcetacoplan이 무작위 3상에서 1차 평가변수를 충족하고 미국 승인을 받았다. PNH PEGASUS는 eculizumab 대비 혈색소 변화 3.84 g/dL 차이, C3G VALIANT는 위약 대비 UPCR 68.1% 상대 감소, GA OAKS는 sham 대비 병변 성장 18-22% 감소다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S7",
+              "S6",
+              "S16",
+              "S17"
+            ],
+            "note": "세 시험의 평가변수와 모집단이 달라 직접 비교가 아니다."
+          },
+          {
+            "text": "승인이 세 적응증에 걸쳐 있다. PNH 2021-05-14, GA 2023-02-17, C3G와 IC-MPGN 2025-07-28(FDA).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S17"
+            ]
+          },
+          {
+            "text": "독립된 재현은 같은 약물의 다른 적응증 시험이며, 같은 적응증을 다른 C3 약물로 재현한 근거는 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S29",
+              "S27"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "EMA는 Syfovre가 GA 병변 성장을 늦췄으나 일상 기능 개선을 보이지 못했고 안전성 위험이 이익보다 크다며 판매허가를 거절했다(재심사 후 최종 2024-09-19).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          },
+          {
+            "text": "항 C3 항체 NGM621은 무작위 2상 CATALINA에서 1차 평가변수를 충족하지 못했다(병변 성장 감소 6.3%, 6.5%, 유의하지 않음).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S29"
+            ]
+          },
+          {
+            "text": "pegcetacoplan ALS 2상 MERIDIAN은 1차와 주요 2차 평가변수를 충족하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S37"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 앞선 범위(펩타이드)의 등급이다. 규범상 가설 입증 축은 최고 범위를 택하며 siRNA와 항체 범위는 대조군 자료가 없거나 실패해 하다. 인간 유전학 상향 보정은 쓰지 않았다. 규제 지역 차이를 반영해야 하며 GA는 EU에서 거절되었다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "환형 펩타이드(pegcetacoplan)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 3개 적응증에서 1차 평가변수 충족과 FDA 승인.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S7",
+                  "S6",
+                  "S16",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA(ARO-C3 등)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "ARO-C3는 IgA 신병증 14명 단일군에서 C3 최대 89% 감소와 UPCR 평균 41% 감소를 보고했다. 대조군 비교 자료 없음, 회사 발표.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S28",
+                  "S27"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "항체(NGM621)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "무작위 2상 CATALINA 1차 평가변수 미충족.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S30",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "환형 펩타이드(pegcetacoplan)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "siRNA(ARO-C3 등)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "C3 직접 표적 승인 약물은 pegcetacoplan 1개이며(미국 3개 적응증) 타사 C3 표적 3상 프로그램은 확인되지 않았다. 타사 C3 표적은 ARO-C3 2상, AMY-101 2상, 중단된 NGM621이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S16",
+              "S17",
+              "S27",
+              "S31",
+              "S29"
+            ]
+          },
+          {
+            "text": "같은 적응증에서 C3 하류 보체 억제제가 승인되어 경쟁한다. GA는 avacincaptad pegol(C5), PNH는 eculizumab, ravulizumab(C5), iptacopan(factor B), danicopan(factor D), C3G는 iptacopan(승인 보충 2025-03-20, 적응증 문구 미열람). 표적이 달라 상 기준 집계에는 넣지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S41",
+              "S43",
+              "S40",
+              "S42"
+            ],
+            "note": "경쟁 강도는 표적 단위 집계 규칙을 따랐다. 사업 관점의 실제 경쟁은 이보다 치열하다."
+          },
+          {
+            "text": "pegcetacoplan 자체가 적응증을 넓히고 있다. FSGS 2/3상(NCT07213960), 이식 후 C3G 재발 예방 3상(NCT07898774)이 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S35",
+              "S36"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "상 기준(승인 1개 이상과 3상 경쟁 2개 이상)에서 3상 경쟁 요건을 채우지 못해 중으로 두었으나, 승인 약물이 있고 승인 하류 경쟁자가 많아 판단이 갈린다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S41",
+              "S40"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-25. 검색: ClinicalTrials.gov API v2 intr=pegcetacoplan, ARO-C3, AMY-101, NGM621, AL-78898A와 'C3 inhibitor' 용어 검색, Open Targets C3 약물 목록(pegcetacoplan 승인, AL-78898A와 AMY-101 2상). 3상 경쟁 요건 미충족을 낮은 쪽 원칙(0항 4)으로 처리했다. BI 771716과 RO7669330은 작용 표적을 확인하지 못해 집계에서 제외했다. 연구자 주도 임상은 제외했다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "환형 펩타이드",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1개, 타사 3상 없음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S17",
+                  "S1"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "최고 단계 1/2상(ARO-C3), siRNA 프로그램은 확인된 것이 1개이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S27"
+                ],
+                "note": "APL-3007의 작용 기전은 확인하지 못해 제외했다."
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "항체",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "NGM621 2상 실패, 후속 3상 없음.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S30"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "환형 펩타이드"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "siRNA"
+          }
+        }
+      },
+      "safety": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "EMPAVELI 라벨에 피낭 세균 감염 상자 경고가 있다. S. pneumoniae, N. meningitidis, H. influenzae b 감염이 접종 여부와 무관하게 생명을 위협하거나 치명적일 수 있다. 접종과 항생제 예방이 필요하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          {
+            "text": "PEGASUS에서 16주 이후 32주 개방 기간에 10명이 모두 이상반응으로 중단했다(개방 기간 진입 77명 중 10명, 약 13%로 산출. 10% 미만 기준 초과). 무작위 기간 용혈 악화로 3명이 중단했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S18"
+            ]
+          },
+          {
+            "text": "C3 유전 결핍은 반복 감염과 연관된다. 표적 억제의 on-target 영향으로 해석된다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "VALIANT에서 피낭 세균에 의한 중대 감염은 없었고 pegcetacoplan이 위약보다 이상반응이 많지 않았다. 1명이 COVID-19 폐렴으로 사망했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ]
+          },
+          {
+            "text": "ARO-C3 IgA 신병증 2부(n=14)에서 피낭 세균 감염은 없었다고 회사가 발표했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "가장 낮은 범위 규칙에 따라 전신 투여 범위(PNH, C3G)의 하를 대표로 둔다. 가장 진도가 앞선 GA(유리체 내)는 중이다. 안구 범위에서 nAMD 전환, 망막 혈관염과 폐쇄, 시신경 허혈성 신경병증이 별도 위험이다. 판단이 갈리는 부분은 접종과 예방 항생제로 관리되는 점이나, 중단율 10% 미만을 확인하지 못해 낮은 쪽으로 적었다. siRNA와 항체 범위는 안전성 자료가 부족해 등급을 붙이지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "PNH(전신)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "상자 경고 피낭 세균 감염, PEGASUS 개방 기간 이상반응 중단 10명.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "C3G와 IC-MPGN(전신)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "같은 상자 경고. VALIANT에서 중대 피낭 세균 감염은 없었으나 중단율을 확인하지 못함.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S14",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "GA(유리체 내)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "nAMD 전환 12%(월 1회), 7%(격월), 3%(대조), 시신경 허혈성 신경병증 1.7%(월 1회), 안내염과 망막박리 1% 미만. 망막 혈관염 보고(사후).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S12",
+                  "S44"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "siRNA 및 항체",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "전신 C3 저하가 87% 이상이어도 중대 감염이 없다는 회사 보고(n=14)만 있어 등급을 붙이지 않았다.",
+                "kind": "analysis",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "GA(유리체 내)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "PNH(전신)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "PNH에서 C5 억제(eculizumab, ravulizumab), factor B(iptacopan), factor D(danicopan) 억제가 모두 승인되어 있어 선도 약물이 효능과 투여 편의성을 대체로 충족한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43",
+              "S40",
+              "S42"
+            ]
+          },
+          {
+            "text": "GA에서 pegcetacoplan의 병변 성장 감소는 약 18-22%이며 일상 기능 개선은 입증되지 않았다(EMA). 같은 질환에 C5 약물 avacincaptad pegol이 승인되어 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S25",
+              "S41"
+            ]
+          },
+          {
+            "text": "공백이 남은 곳은 투여 빈도(pegcetacoplan 피하 주 2회, GA 월 1회 또는 격월), 감염 위험 관리, 신장 적응증 확장이다. siRNA는 3개월 이상 간격 투여 가능성을 회사가 제시했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S28",
+              "S14"
+            ],
+            "note": "siRNA 투여 간격은 회사 발표이며 독립 검증이 없다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "C3G와 IC-MPGN에서는 pegcetacoplan의 위약 대비 UPCR 68.1% 상대 감소가 입증되었고 이식 후 재발 예방, FSGS 등 확장 적응증 공백이 남아 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S35",
+              "S36"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "가장 낮은 범위(PNH)를 대표로 둔다. C3G와 GA는 중이다. 모달리티별로는 siRNA의 분기 투여가 유일한 뚜렷한 편의성 차별화 가설이며 사람 근거는 2상 이하이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "PNH",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "C5, factor B, factor D 억제제 승인 4개 이상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S43",
+                  "S40",
+                  "S42"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "C3G와 IC-MPGN",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(재발 예방, 소아 이하)이 있으나 iptacopan이 이미 진입했다(적응증 문구 미열람).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S40",
+                  "S36"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "GA",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "효능 공백(기능 개선 미입증, 병변 18-22% 감소)이 명확하나 C5 약물이 선점했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S6",
+                  "S25",
+                  "S41"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "C3G와 IC-MPGN"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "PNH"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "C3(complement C3)는 알파와 베타 사슬로 이루어진 분비 단백질로 보체 고전, 대체, 렉틴 경로가 모이는 중심 성분이다. C3 전환효소가 자르면 C3a(아나필라톡신)와 C3b(옵소닌, C5 전환효소 구성)가 생긴다. 염색체 19번 6,677,704-6,730,562 역방향이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ],
+        "note": "아미노산 수는 확인하지 않아 적지 않았다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "C3b는 병원체와 항원 표면에 공유 결합해 식작용을 유도하고, 대체 경로에서 factor B와 함께 C5 전환효소를 이룬다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "text": "C3a는 C3AR1에 결합해 비만세포 활성화와 호중구, 대식세포 유도를 일으키는 국소 염증 매개체이며, 절단 산물 acylation stimulating protein은 C5AR2를 통해 지방세포 중성지방 합성에 관여한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "C3 활성화 조절 실패는 C3 침착과 조직 손상으로 이어진다. C3G와 IC-MPGN은 사구체 C3 침착과 비가역적 신장 손상이 특징이며, PNH에서는 C3 억제가 혈관 외 용혈까지 겨냥한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S5"
+        ]
+      },
+      {
+        "text": "C3 유전 변이는 기능 획득이면 비정형 용혈성 요독 증후군을, 기능 상실이면 C3 결핍과 반복 감염을 일으킨다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S10"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "C3 이상을 동반한 비정형 용혈성 요독 증후군(aHUS)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "C3 돌연변이가 aHUS에 취약하게 한다는 보고와 대가족의 기능 획득 변이 보고가 있다. Open Targets 연관 점수 0.80(최상위).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "C3 결핍증(반복 감염)",
+        "evidence_level": "상",
+        "basis": {
+          "text": "유전성 C3 결핍은 사람과 동물에서 감염 취약성과 연관된다. Open Targets 연관 점수 0.77.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "name": "연령관련 황반변성(유전 위험)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "C3 변이가 AMD 위험과 연관된다(NEJM 2007). Open Targets 연관 점수 0.71(AMD).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "지도위축(GA, AMD 이차)",
+        "stage": "승인",
+        "regions": [
+          "미국(FDA 2023-02-17)"
+        ],
+        "basis": {
+          "text": "SYFOVRE가 GA 치료제로 FDA 승인되었다. EU는 재심사 후 거절(최종 2024-09-19).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S17",
+            "S15",
+            "S25"
+          ],
+          "note": "EU 외 지역 승인은 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "발작성 야간 혈색소뇨(PNH)",
+        "stage": "승인",
+        "regions": [
+          "미국(FDA 2021-05-14)",
+          "EU(2021-12-13)"
+        ],
+        "basis": {
+          "text": "EMPAVELI가 성인 PNH 치료제로 FDA 승인되었고 Aspaveli는 EU 판매허가(2021-12-13)를 받았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S14",
+            "S26"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "C3G와 원발 IC-MPGN",
+        "stage": "승인",
+        "regions": [
+          "미국(FDA 2025-07-28)",
+          "EU(적응증 포함, 확장 시점 미확인)"
+        ],
+        "basis": {
+          "text": "EMPAVELI가 12세 이상 C3G 또는 IC-MPGN의 단백뇨와 신기능 소실 감소 적응증으로 승인되었다. Open Targets C3G 연관 점수 0.64.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S14",
+            "S26",
+            "S1"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "FSGS, 이식 후 재발 예방, 기타(CAD, TA-TMA 등)",
+        "stage": "임상",
+        "regions": [
+          "미확인"
+        ],
+        "basis": {
+          "text": "FSGS 2/3상과 C3G 이식 후 재발 예방 3상이 진행 중이다. 한랭응집소병 3상은 완료되었으나 결과를 확인하지 못했다. ALS 2상은 실패했고 DGF 3상은 철회되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S35",
+            "S36",
+            "S39",
+            "S37",
+            "S46"
+          ]
+        },
+        "variant_ids": [
+          "V3",
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "C3 또는 C3b에 결합해 절단과 하류 증폭을 막거나(pegcetacoplan, 환형 펩타이드), 간에서 C3 mRNA를 낮추어(siRNA) 보체 증폭의 중심 고리를 끊는 접근이다. C5 억제와 달리 옵소닌화를 통한 혈관 외 용혈도 억제할 수 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S28"
+        ],
+        "note": "siRNA 부분은 회사 발표 기반이다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "Open Targets 약물 목록은 pegcetacoplan(승인), AL-78898A와 AMY-101(2상) 3개이다. pegcetacoplan은 C3와 C3b를 억제하는 펩타이드이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S7"
+          ],
+          "note": "직접 결합 단백질 상대 목록은 조회하지 않았다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets 경로 목록에 Reactome Alternative complement activation(R-HSA-173736), Activation of C3 and C5(R-HSA-174577), Regulation of Complement cascade(R-HSA-977606) 등이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S4"
+          ],
+          "note": "경로 이름은 Open Targets 경유이며 Reactome 사건 상세는 열람하지 않았다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 126건. 표현형 목록 내용은 이번 조회에서 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "개수만 확인함."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "C3는 분비 단백질이며 종양 세포주 의존성 자료를 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "피하 또는 유리체 내 펩타이드는 C3b 침착을 줄여 혈관 외 용혈, 사구체 C3 침착, GA 병변 성장을 낮추고, siRNA는 간 C3 합성을 줄여 순환 C3를 대폭 낮추는 것으로 보고되었다(ARO-C3 최대 89% 감소, 회사 발표).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S28"
+          ],
+          "note": "시험 간 직접 비교가 아님."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "C3b 형성, C5 전환효소, C5a와 막공격복합체, C3a와 C3AR1 신호이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S3"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "PNH는 혈색소, 망상적혈구, 수혈 회피(PEGASUS), C3G는 UPCR과 eGFR(VALIANT), GA는 FAF 병변 성장률(OAKS, DERBY), siRNA는 C3 농도와 AH50, Wieslab 경로 활성이 쓰였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S6",
+            "S28"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "C3 억제는 하류 C5 이하 경로와 C3a 신호를 함께 낮추나 대체 경로 이외 활성화로 우회하는지는 확인하지 못했다. 보상 기전은 자료를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "미확인"
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "C3 절단(C3 전환효소) → C3b 침착과 옵소닌화, C3a-C3AR1 염증 신호 → C5 전환효소 형성 → C5a와 막공격복합체. pegcetacoplan은 C3 단계를, 비교 약물(C5, factor B, factor D 억제제)은 하류 또는 상류 단계를 겨냥한다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S5"
+          ],
+          "note": "축 구성은 Open Targets 기능 설명과 논문 초록을 직접 정리한 것이다."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome 경로 2개를 Open Targets 목록에서 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다(미조회).",
+        "edges": [
+          {
+            "source": "C3",
+            "target": "대체 보체 경로 증폭",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-173736",
+            "context_dependent": false,
+            "note": "Alternative complement activation"
+          },
+          {
+            "source": "C3b",
+            "target": "C5 활성화",
+            "effect": "활성화",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-174577",
+            "context_dependent": false,
+            "note": "Activation of C3 and C5"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "C3 절단 후 C3b와 C3a가 각각 옵소닌화와 C5 전환효소 형성, C3AR1 염증 신호로 이어지고 pegcetacoplan이 C3 단계를 막는다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "C3 기능 획득 변이가 aHUS 취약성과 연관되고(Blood 2008, 대가족 보고) 유전성 C3 결핍이 감염 취약성과 연관된다. 희귀 변이의 방향이 서로 반대로 질환과 인과를 이룬다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S10"
+          ]
+        },
+        {
+          "text": "C3 R102G 변이가 AMD 위험과 연관된다(NEJM 2007).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "text": "Open Targets 연관 질환 1,652건, aHUS(C3 이상) 0.80, C3 결핍 0.77, AMD 0.71, C3G 0.64. 연관 점수는 임상 성공확률이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "상충 근거 확인되지 않음",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "이번 조회에서 반대 방향 근거를 찾지 않았다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증 지지는 indication_support에 적는다. 논문 본문과 코호트 크기는 초록 수준으로만 확인했다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "GA는 C3 위험 변이 방향과 억제 치료가 일치해 지지, C3G는 보체 과활성 질환이라 부분, PNH는 C3가 원인이 아니고 Open Targets 연관 점수 0.58에 그쳐 유전 지지가 약하다."
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Open Targets에 마우스 표현형 126건이 있으나 내용은 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "대체 보체 경로를 겨냥한 표적 억제제가 마우스 AMD 모델에서 혈관신생을 줄였다(Rohrer 2009). C3 자체 억제가 아니라 대체 경로 억제이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "인간 C3 결핍은 감염 취약성을 일으켜 전신 억제의 한계를 시사한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 제거(Open Targets 개수만)와 약리 억제(대체 경로)의 독립 동물 모델 자료를 본문 수준으로 확인하지 못해 중으로 두었다. 한 방식 또는 단일 모델 기준을 적용했다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "무작위 3상 1차 평가변수 충족 3건과 승인: PEGASUS(혈색소), VALIANT(UPCR), OAKS(GA 병변 성장).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S6",
+            "S16",
+            "S17"
+          ]
+        },
+        {
+          "text": "DERBY도 월 1회와 격월 투여 모두 24개월 병변 성장 17-18% 감소(라벨).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S21"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "PEGASUS의 LDH 비열등성은 입증되지 않았다(NEJM 초록). 이식 후 재발 IC-MPGN의 유효성은 라벨상 확립되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S14"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(펩타이드)의 등급이다. siRNA는 단일군 소규모, 항체는 무작위 2상 실패로 하이다.",
+      "by_scope": [
+        {
+          "scope_type": "modality",
+          "scope": "환형 펩타이드(pegcetacoplan)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "무작위 3상 3건 충족과 FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S5",
+                "S7",
+                "S6",
+                "S16",
+                "S17"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "siRNA(ARO-C3)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "IgA 신병증 14명 단일군 UPCR 평균 41% 감소(24주). 대조군 비교 없음.",
+              "kind": "company",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S28",
+                "S27"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "항체(NGM621)",
+          "grade": "하",
+          "basis": [
+            {
+              "text": "무작위 2상 1차 미충족.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S30",
+                "S29"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "환형 펩타이드(pegcetacoplan)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "siRNA(ARO-C3)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "C3 결핍 마우스와 약리 억제 동물 모델의 한계는 이번 조회에서 확인하지 못했다. 사람 C3 결핍이 감염 취약성을 보이는 점은 마우스 모델이 포착하기 어려울 수 있다(추정)."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "pegcetacoplan과 ARO-C3의 종간 교차반응성 자료는 조회하지 않았다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "혈색소와 망상적혈구(PNH), UPCR과 eGFR(C3G), FAF 병변 면적(GA), C3 농도와 AH50(siRNA)이 쓰였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S7",
+          "S6",
+          "S28"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "GA에서 병변 성장은 줄었으나 EMA는 일상 기능 이익이 입증되지 않았다고 판단했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S6"
+        ]
+      },
+      {
+        "text": "같은 질환에서 항 C3 항체 NGM621은 실패했다(병변 성장 감소 6.3%와 6.5%, 유의하지 않음). 펩타이드와 항체의 결합 방식, 투여 용량과 약동학 차이가 원인인지는 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30",
+          "S29"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "전신 C3 억제 siRNA가 피낭 세균 감염 위험을 접종과 항생제로 감당할 수 있는 수준으로 유지하는지.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "미확인"
+      },
+      {
+        "text": "GA에서 병변 성장 감소가 기능 이익으로 이어지는지(EMA 거절 사유).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25"
+        ],
+        "note": "미확인"
+      },
+      {
+        "text": "C3G 이외 신장 적응증(FSGS, IgA 신병증)에서 C3 억제가 유효한지.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S35",
+          "S28"
+        ],
+        "note": "미확인"
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "환형 펩타이드(pegcetacoplan, PEG 접합)",
+        "binding_site": "C3와 C3b에 결합해 절단과 증폭을 억제. PNH와 C3G는 피하 주입 주 2회(1,080 mg), GA는 유리체 내 15 mg 월 1회 또는 격월",
+        "resistance": "내성 근거 없음. 이상반응(감염, 안구 염증) 관리가 주 한계",
+        "assessment": {
+          "text": "미국 3개 적응증 승인. 혈색소 개선과 UPCR 감소가 대조군 대비 입증되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S15",
+            "S5",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "modality": "siRNA(ARO-C3, 작용 세부 미확인)",
+        "binding_site": "간세포 C3 mRNA 저하. 400 mg 피하, 1일, 29일, 113일 투여(2부)",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "IgA 신병증 14명에서 C3 평균 87% 이상 감소(24주). 회사는 3개월 이하 빈도를 시사. 1/2상 단계.",
+          "kind": "company",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S27"
+          ],
+          "note": "독립 검증이 없다."
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "modality": "항체(NGM621) 및 기타 펩타이드(AMY-101)",
+        "binding_site": "C3 표적 억제. NGM621은 유리체 내 4주 또는 8주 간격(CATALINA)",
+        "resistance": "자료 없음",
+        "assessment": {
+          "text": "NGM621은 GA 2상에서 1차 평가변수를 충족하지 못했다. AMY-101은 치은염 1/2상과 COVID-19 ARDS 2상 정도의 개발이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S29",
+            "S31"
+          ],
+          "note": "AMY-101의 승인 가능성 평가는 자료가 없다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "미확인",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "C3는 혈장에 풍부한 보체 단백질이며 조직별 발현량(HPA, GTEx)은 이번 조회에서 확인하지 못했다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "피낭 세균(S. pneumoniae, N. meningitidis 모든 혈청군, H. influenzae b) 감염이 상자 경고이다. 접종 2주 이상 전 완료, 접종 지연 시 항생제 예방을 요구한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ]
+        },
+        {
+          "text": "C3 유전 결핍은 감염 취약성과 연관되어 on-target 감염 위험을 뒷받침한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "라벨이 보체 억제제 전반의 피낭 세균 감염 위험을 경고한다. 접종자에서도 치명적 감염이 있었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14"
+          ],
+          "note": "C5 억제제 라벨은 열람하지 않았다."
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [],
+        "note": "치료역 산출 자료를 확보하지 못했다."
+      },
+      "toxicity_items": [
+        {
+          "event": "피낭 세균 중대 감염",
+          "drug": "pegcetacoplan",
+          "attribution": "on_target",
+          "rate": "PNH 라벨 중대 이상반응 중 감염 5%(PEGASUS). 치명적 사례는 라벨 문구",
+          "basis": {
+            "text": "라벨 상자 경고와 6.1절.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          "variant_ids": [
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "event": "주사부위와 주입 부위 반응",
+          "drug": "pegcetacoplan",
+          "attribution": "unresolved",
+          "rate": "PNH 가장 흔한 이상반응 중 하나(10% 이상). 정확한 빈도 미확인",
+          "basis": {
+            "text": "라벨 6.1절.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          },
+          "variant_ids": [
+            "V2",
+            "V3"
+          ]
+        },
+        {
+          "event": "용혈 악화에 따른 중단(무작위 기간)",
+          "drug": "pegcetacoplan",
+          "attribution": "unresolved",
+          "rate": "3/41명(PEGASUS 무작위 기간). 개방 기간 이상반응 중단 10명",
+          "basis": {
+            "text": "라벨 14.1절.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "event": "신생혈관성 AMD 또는 맥락막 신생혈관 전환",
+          "drug": "pegcetacoplan(유리체 내)",
+          "attribution": "unresolved",
+          "rate": "월 1회 12%, 격월 7%, 대조 3%(24개월)",
+          "basis": {
+            "text": "SYFOVRE 라벨 5.3절.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "시신경 허혈성 신경병증",
+          "drug": "pegcetacoplan(유리체 내)",
+          "attribution": "unresolved",
+          "rate": "월 1회 1.7%, 격월 0.2%, 대조 0%",
+          "basis": {
+            "text": "SYFOVRE 라벨 6.1절.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "망막 혈관염과 혈관 폐쇄",
+          "drug": "pegcetacoplan(유리체 내)",
+          "attribution": "unresolved",
+          "rate": "사후 보고. 첫 투여에서도 발생해 중증 시력 손상 가능. 빈도 미확인",
+          "basis": {
+            "text": "SYFOVRE 라벨 5.2절, ReST 보고, FAERS 분석.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S12",
+              "S13"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "사망(임상시험 24개월)",
+          "drug": "pegcetacoplan(유리체 내)",
+          "attribution": "unresolved",
+          "rate": "월 1회 6.7%, 격월 3.6%, sham 3.8%",
+          "basis": {
+            "text": "SYFOVRE 라벨은 사망률과 원인이 고령 연구 집단과 일치한다고 기술했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "GA 환자 수",
+          "value": "미확인",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "출처를 확인하지 못해 추정하지 않았다."
+        },
+        {
+          "name": "PNH 환자 수",
+          "value": "미확인",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V2"
+          ],
+          "note": "출처를 확인하지 못해 추정하지 않았다."
+        },
+        {
+          "name": "C3G와 IC-MPGN 환자 수",
+          "value": "미확인",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "출처를 확인하지 못해 추정하지 않았다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "pegcetacoplan PNH(PEGASUS)",
+          "criterion": "eculizumab 안정 투여 3개월 이상, 혈색소 10.5 g/dL 미만",
+          "assay": "혈색소",
+          "source_ids": [
+            "S14",
+            "S18"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "program": "pegcetacoplan C3G와 IC-MPGN(VALIANT)",
+          "criterion": "생검 확인, 단백뇨 1 g/일 이상, UPCR 1 g/g 이상, eGFR 30 이상, 12세 이상, 30 kg 이상",
+          "assay": "신장 생검, 첫 소변 UPCR",
+          "source_ids": [
+            "S14",
+            "S19"
+          ],
+          "variant_ids": [
+            "V3"
+          ]
+        },
+        {
+          "program": "pegcetacoplan GA(OAKS, DERBY)",
+          "criterion": "GA, 중심와 침범 여부 무관. 상세 병변 면적 기준은 라벨에서 확인하지 못함",
+          "assay": "FAF 병변 면적",
+          "source_ids": [
+            "S15",
+            "S20",
+            "S21"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인된 동반진단은 확인하지 못했다. 선정은 임상 지표와 생검 기준이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S15"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "population": "전 세계 및 한국",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "note": "출처 확인 전이라 추정하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준 2026-12-25. 검색: ClinicalTrials.gov API v2 intr=pegcetacoplan, ARO-C3, AMY-101, NGM621, AL-78898A와 'C3 inhibitor' 용어, Open Targets C3 약물 목록. 서로 다른 시험 성적은 직접 비교가 아니다. 하류 보체 약물(C5, factor B, factor D)은 표적이 달라 집계 제외하고 상세는 competition 축 근거에 적었다.",
+      "programs": [
+        {
+          "drug": "pegcetacoplan(EMPAVELI, SYFOVRE, APL-2)",
+          "company": "Apellis(2026-05-14 Biogen 인수 완료). Sobi가 일부 시험 후원(미국 외 권리 범위 미확인)",
+          "modality": "환형 펩타이드(C3, C3b 억제)",
+          "highest_phase": "승인",
+          "indication": "PNH, C3G와 IC-MPGN, GA. 개발: FSGS 2/3상, 이식 후 C3G 재발 예방 3상",
+          "status": "FDA PNH 2021-05-14, GA 2023-02-17, C3G와 IC-MPGN 2025-07-28. EU는 Aspaveli(PNH, C3G)만 승인, Syfovre 거절",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S14",
+            "S15",
+            "S25",
+            "S26",
+            "S35",
+            "S36",
+            "S24",
+            "S45",
+            "S39"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "line": "만성 투여",
+          "key_trials": [
+            "NCT03500549",
+            "NCT05067127",
+            "NCT03525613",
+            "NCT03525600",
+            "NCT07213960",
+            "NCT07898774"
+          ],
+          "approved_regions": [
+            "미국(FDA)",
+            "EU(Aspaveli만)"
+          ],
+          "note": "한랭응집소병 3상(NCT05096403)과 이식 관련 TMA 2상(NCT05148299)은 완료, 결과 미확인. ALS 2상 실패(NCT04579666), DGF 3상 철회(NCT07020832)."
+        },
+        {
+          "drug": "ARO-C3",
+          "company": "Arrowhead",
+          "modality": "siRNA(C3)",
+          "highest_phase": "2상",
+          "indication": "C3G, IgA 신병증(1/2상)",
+          "status": "1/2상 완료(NCT05083364, 62명). 2부 IgA 신병증 14명 결과를 회사가 발표(2025-03-10). 후속 시험은 확인하지 못함",
+          "source_ids": [
+            "S27",
+            "S28"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "line": "만성 투여",
+          "key_trials": [
+            "NCT05083364"
+          ],
+          "note": "1/2상을 가까운 값인 2상으로 적었다."
+        },
+        {
+          "drug": "AMY-101(C3 억제제)",
+          "company": "Amyndas",
+          "modality": "C3 억제제(구조 미확인)",
+          "highest_phase": "2상",
+          "indication": "치은염, COVID-19 ARDS(안과와 신장은 확인하지 못함)",
+          "status": "1/2상 치은염 완료(NCT03694444), ARDS 2상 상태 미확인(NCT04395456)",
+          "source_ids": [
+            "S31",
+            "S1"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "key_trials": [
+            "NCT03694444",
+            "NCT04395456"
+          ],
+          "note": "주요 적응증과 우선순위는 이번 조회로 확인하지 못했다."
+        },
+        {
+          "drug": "NGM621",
+          "company": "NGM Bio",
+          "modality": "항체(C3 표적, 원문 미열람)",
+          "highest_phase": "2상",
+          "indication": "GA",
+          "status": "CATALINA 2상 1차 평가변수 미충족(2022-10-17). 후속 시험 확인되지 않음",
+          "source_ids": [
+            "S29",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04465955"
+          ]
+        },
+        {
+          "drug": "AL-78898A(POT-4)",
+          "company": "Alcon(Potentia 유래)",
+          "modality": "미확인(Open Targets는 C3 표적 2상 약물로 나열)",
+          "highest_phase": "2상",
+          "indication": "삼출성 AMD, GA는 확인하지 못함",
+          "status": "NCT01157065 완료, NCT01603043 종료. 이후 개발 상태 미확인",
+          "source_ids": [
+            "S32",
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT01157065"
+          ],
+          "note": "C3 표적이라는 점은 Open Targets C3 약물 목록(2상)에 근거한다. 구조와 기전 세부는 확인하지 못했다."
+        },
+        {
+          "drug": "APL-3007",
+          "company": "Apellis",
+          "modality": "미확인",
+          "highest_phase": "2상",
+          "indication": "GA(pegcetacoplan과 병용)",
+          "status": "NCT07215390 모집 중, 추정 240명",
+          "source_ids": [
+            "S38"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07215390"
+          ],
+          "note": "작용 표적과 기전을 이번 조회로 확인하지 못해 경쟁 집계에서 제외했다."
+        },
+        {
+          "drug": "BI 771716",
+          "company": "Boehringer Ingelheim",
+          "modality": "미확인",
+          "highest_phase": "2상",
+          "indication": "GA(pegcetacoplan과 직접 비교)",
+          "status": "NCT06722157 완료 2026-10-26, 결과 미게시, 202명",
+          "source_ids": [
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06722157"
+          ],
+          "note": "작용 표적을 확인하지 못해 경쟁 집계에서 제외했다."
+        },
+        {
+          "drug": "RO7669330",
+          "company": "Roche",
+          "modality": "미확인",
+          "highest_phase": "1상",
+          "indication": "GA",
+          "status": "NCT06961370 용량제한 이상반응으로 조기 종료, 27명",
+          "source_ids": [
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06961370"
+          ],
+          "note": "작용 표적을 확인하지 못해 경쟁 집계에서 제외했다."
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "pegcetacoplan(PNH)",
+        "trial_id": "NCT03500549",
+        "metrics": [
+          {
+            "name": "16주 혈색소 변화 pegcetacoplan 대 eculizumab 보정 평균 차이",
+            "value": "3.84",
+            "unit": "g/dL",
+            "arm": "pegcetacoplan 1,080 mg 주 2회",
+            "population": "eculizumab 치료에도 혈색소 10.5 g/dL 미만 PNH(n=80)",
+            "trial_id": "NCT03500549",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S14"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "other",
+            "ci": "95% CI 2.33-5.34",
+            "comparator": "eculizumab"
+          },
+          {
+            "name": "16주 수혈 회피 비율",
+            "value": "85",
+            "unit": "%",
+            "arm": "pegcetacoplan",
+            "population": "PEGASUS(n=41)",
+            "trial_id": "NCT03500549",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S14"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "proportion",
+            "ci": "eculizumab 15%",
+            "comparator": "eculizumab"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "무작위 기간 용혈 악화로 3명이 중단했고 감염이 가장 흔한 중대 이상반응(5%)이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "pegcetacoplan(C3G와 IC-MPGN)",
+        "trial_id": "NCT05067127",
+        "metrics": [
+          {
+            "name": "26주 UPCR 상대 감소 pegcetacoplan 대 위약",
+            "value": "68.1",
+            "unit": "%",
+            "arm": "pegcetacoplan 주 2회",
+            "population": "C3G 또는 IC-MPGN(n=124)",
+            "trial_id": "NCT05067127",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S14"
+            ],
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "other",
+            "ci": "95% CI 57.3-76.2",
+            "comparator": "위약"
+          },
+          {
+            "name": "종합 신장 반응(eGFR 안정과 UPCR 50% 이상 감소)",
+            "value": "49",
+            "unit": "%",
+            "arm": "pegcetacoplan",
+            "population": "VALIANT 2차 평가변수",
+            "trial_id": "NCT05067127",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "proportion",
+            "ci": "위약 3%",
+            "comparator": "위약"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 피낭 세균 감염은 없었다. 1명이 COVID-19 폐렴으로 사망했다. 최다 이상반응은 주입 부위 반응, 발열, 비인두염 등.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S14"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "pegcetacoplan(GA, OAKS)",
+        "trial_id": "NCT03525613",
+        "metrics": [
+          {
+            "name": "24개월 GA 병변 성장 감소 월 1회 대 sham 통합",
+            "value": "21.9",
+            "unit": "%",
+            "arm": "SYFOVRE 월 1회",
+            "population": "GA(OAKS, n=202)",
+            "trial_id": "NCT03525613",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "ci": "기울기 차이 -0.87 mm2(95% CI -1.27 to -0.47)",
+            "comparator": "sham 통합"
+          },
+          {
+            "name": "24개월 GA 병변 성장 감소 격월 대 sham 통합",
+            "value": "18.1",
+            "unit": "%",
+            "arm": "SYFOVRE 격월",
+            "population": "GA(OAKS, n=205)",
+            "trial_id": "NCT03525613",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "ci": "기울기 차이 -0.72 mm2(95% CI -1.10 to -0.33)",
+            "comparator": "sham 통합"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "nAMD 전환 12%와 7%(대조 3%), 안내염과 망막박리 1% 미만, 시신경 허혈성 신경병증 월 1회 1.7%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "pegcetacoplan(GA, DERBY)",
+        "trial_id": "NCT03525600",
+        "metrics": [
+          {
+            "name": "24개월 GA 병변 성장 감소 월 1회 대 sham 통합",
+            "value": "18.1",
+            "unit": "%",
+            "arm": "SYFOVRE 월 1회",
+            "population": "GA(DERBY, n=201)",
+            "trial_id": "NCT03525600",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "ci": "기울기 차이 -0.73 mm2(95% CI -1.14 to -0.31)",
+            "comparator": "sham 통합"
+          },
+          {
+            "name": "24개월 GA 병변 성장 감소 격월 대 sham 통합",
+            "value": "17.4",
+            "unit": "%",
+            "arm": "SYFOVRE 격월",
+            "population": "GA(DERBY, n=201)",
+            "trial_id": "NCT03525600",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "ci": "기울기 차이 -0.70 mm2(95% CI -1.11 to -0.28)",
+            "comparator": "sham 통합"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "OAKS와 같은 통합 안전성 표(839명).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ARO-C3(IgA 신병증 2부)",
+        "trial_id": "NCT05083364",
+        "metrics": [
+          {
+            "name": "순환 C3 최대 평균 감소",
+            "value": "89",
+            "unit": "%",
+            "arm": "ARO-C3 400 mg(1, 29, 113일)",
+            "population": "IgA 신병증 14명",
+            "trial_id": "NCT05083364",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ],
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "other",
+            "note": "회사 발표, 비동료심사."
+          },
+          {
+            "name": "24주 UPCR 평균 감소",
+            "value": "41",
+            "unit": "%",
+            "arm": "ARO-C3 400 mg",
+            "population": "IgA 신병증 14명",
+            "trial_id": "NCT05083364",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ],
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "other",
+            "note": "회사 발표, 단일군."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "중대 이상반응과 이상반응 중단은 없었고 피낭 세균 감염도 없었다고 회사가 보고했다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S28"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "PNH: C5 억제제 eculizumab 정맥 투여(PEGASUS 대조군, 승인 약물 ravulizumab 등)",
+        "trial_id": "NCT03500549",
+        "metrics": [
+          {
+            "name": "eculizumab군 16주 혈색소 보정 평균 변화",
+            "value": "-1.47",
+            "unit": "g/dL",
+            "arm": "eculizumab",
+            "population": "PEGASUS(n=39)",
+            "trial_id": "NCT03500549",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14"
+            ],
+            "variant_ids": [
+              "V2"
+            ],
+            "effect_measure": "other",
+            "comparator": "pegcetacoplan +2.37"
+          }
+        ],
+        "source_ids": [
+          "S14",
+          "S43"
+        ]
+      },
+      {
+        "regimen": "C3G와 IC-MPGN: RAS 억제제와 SGLT2 억제제 기반 지지 치료, 면역억제제(위약 대조군 배경 요법)",
+        "trial_id": "NCT05067127",
+        "metrics": [
+          {
+            "name": "위약군 26주 UPCR 변화(기저 대비 기하평균)",
+            "value": "2.9",
+            "unit": "%",
+            "arm": "위약",
+            "population": "VALIANT 위약군(추정 약 62명)",
+            "trial_id": "NCT05067127",
+            "comparability": "within_trial",
+            "certainty": "estimate",
+            "source_ids": [
+              "S7"
+            ],
+            "variant_ids": [
+              "V3"
+            ],
+            "effect_measure": "other",
+            "note": "위약군 환자 수는 124명 1:1 배정에서 산출한 추정이며 초록은 환자 수를 별도로 제시하지 않았다."
+          }
+        ],
+        "source_ids": [
+          "S7",
+          "S14"
+        ]
+      },
+      {
+        "regimen": "GA: 승인 치료 이전 지연 치료 없음(sham 대조). 현재는 pegcetacoplan과 avacincaptad pegol(C5)",
+        "trial_id": "NCT03525613",
+        "metrics": [
+          {
+            "name": "sham 통합군 24개월 병변 성장률(OAKS)",
+            "value": "3.98",
+            "unit": "mm2",
+            "arm": "sham 통합",
+            "population": "GA(OAKS, n=207)",
+            "trial_id": "NCT03525613",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "effect_measure": "other",
+            "note": "24개월 기울기 평균. 단위는 mm2."
+          }
+        ],
+        "source_ids": [
+          "S15",
+          "S41"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "NGM621(GA)",
+        "stage_stopped": "2상 CATALINA, 후속 개발 확인되지 않음",
+        "reason": {
+          "text": "무작위 이중맹검 sham 대조 2상에서 병변 성장 기울기 감소가 6.3%(4주 간격)와 6.5%(8주 간격)로 유의하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S29"
+          ]
+        },
+        "source_ids": [
+          "S30",
+          "S29"
+        ]
+      },
+      {
+        "program": "pegcetacoplan(ALS)",
+        "stage_stopped": "2상 MERIDIAN, 종료",
+        "reason": {
+          "text": "52주 1차 평가변수와 주요 2차 평가변수를 충족하지 못했다. 안전성은 기존과 일치했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37"
+          ]
+        },
+        "source_ids": [
+          "S37"
+        ]
+      },
+      {
+        "program": "Syfovre EU 판매허가 신청",
+        "stage_stopped": "EMA 재심사 후 거절(2024-09-19)",
+        "reason": {
+          "text": "병변 성장은 늦췄으나 일상 기능 이익이 입증되지 않았고 안구 안전성 위험이 이익보다 크다고 판단했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25"
+          ]
+        },
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "program": "RO7669330(GA)",
+        "stage_stopped": "1상, 조기 종료",
+        "reason": {
+          "text": "용량제한 이상반응이 프로토콜 중지 기준을 충족했다. 약물의 표적은 이번 조회로 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "C3 직접 표적은 pegcetacoplan이 3개 적응증을 선점했다. 후발은 간 표적 siRNA의 투여 간격과 신장 적응증(FSGS 등), GA에서 기능 이익 입증과 안구 안전성 개선으로 차별화해야 한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S28",
+          "S25"
+        ],
+        "note": "추정."
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "Biogen의 Apellis 인수 발표(2026-03-31)와 완료(2026-05-14)",
+        "why_it_matters": "C3 표적의 승인 자산이 대형 제약사 포트폴리오로 이전됨. 가치 일부가 Syfovre 매출 CVR에 연동되어 GA 상업 성과가 변수",
+        "expected_date": "2026-05-14",
+        "source_ids": [
+          "S23",
+          "S24"
+        ]
+      },
+      {
+        "event": "EMPAVELI C3G와 IC-MPGN FDA 승인(2025-07-28)",
+        "why_it_matters": "GA와 PNH 외 신장 적응증 확보. VALIANT 위약 대비 UPCR 68.1% 감소",
+        "expected_date": "2025-07-28",
+        "source_ids": [
+          "S16",
+          "S7"
+        ]
+      },
+      {
+        "event": "Syfovre EU 판매허가 최종 거절(2024-09-19)",
+        "why_it_matters": "GA 시장이 미국 중심으로 한정되어 CVR 임계와 성장 경로에 영향",
+        "expected_date": "2024-09-19",
+        "source_ids": [
+          "S25"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Amyndas Pharmaceuticals",
+        "country": "미확인",
+        "stage": "AMY-101 1/2상 완료(치은염), ARDS 2상 상태 미확인",
+        "funding": {
+          "text": "자금과 상장 여부는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "원문 미열람"
+        },
+        "source_ids": [
+          "S31"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-03-31",
+        "licensor": "Apellis Pharmaceuticals 주주",
+        "licensee": "Biogen",
+        "asset": "Apellis 인수 전체(SYFOVRE, EMPAVELI, 파이프라인). pegcetacoplan이 핵심 자산",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S23",
+          "S24"
+        ],
+        "deal_type": "acquisition",
+        "date_precision": "day",
+        "upfront": "주당 현금 41달러, 지분가치 약 56억 달러(회사 발표 표현 approximately 5.6 billion, 현금 기준)",
+        "milestones": "비양도 CVR 별도. 2027-2030 역년 중 SYFOVRE 연간 전 세계 순매출 15억 달러 도달 시 주당 2달러, 20억 달러 도달 시 추가 2달러. 해당 기간에 모두 못 채우면 2031년 20억 달러 도달 시 주당 4달러. CVR 합계 최대 주당 4달러",
+        "value_total": "현금 약 56억 달러(CVR 제외). CVR 최대 주당 4달러는 별도이며 56억 달러에 포함되지 않음",
+        "note": "회사 전체 인수가이며 C3 타깃 또는 pegcetacoplan 단독 가치가 아니다. 2026-05-14 완료(Apellis는 Nasdaq 상장 폐지). 후보 보고서의 총 약 56억은 주당 현금 기준이며 CVR이 별도라는 주의 표를 따랐다. CVR 총 지급 가능액 환산액은 주식 수를 확인하지 않아 산출하지 않았다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "미조회",
+      "note": "이번 조회에서 특허 데이터베이스(Orange Book, 특허 검색)를 조회하지 않았다. pegcetacoplan은 NDA 약물이므로 Orange Book 등재 특허를 후속으로 확인해야 한다. 자유실시 분석이 아니다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "GA 시장이 기능 이익 입증 요구(EMA 거절 사유)에 막혀 Syfovre 매출이 CVR 임계에 못 미치면 C3 GA 자산 가치가 하락한다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25",
+          "S23"
+        ]
+      },
+      {
+        "text": "전신 C3 억제 siRNA에서 피낭 세균 중대 감염이 나타나면 신규 모달리티의 차별화 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14",
+          "S28"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "BI 771716 대 pegcetacoplan GA 2상 결과 공개",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S33"
+        ]
+      },
+      {
+        "event": "FSGS 2/3상 시작(NCT07213960, 2026-12 시작 표기)",
+        "expected_date": "2026-12",
+        "certainty": "estimate",
+        "source_ids": [
+          "S35"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "GA에서 병변 성장 18-22% 감소가 일상 기능 이익으로 이어진다는 근거를 어떻게 확보할 것인가(EMA 거절 이후).",
+      "전신 C3 억제 약물의 피낭 세균 감염 위험을 접종과 항생제 예방으로 어디까지 낮출 수 있는가.",
+      "ARO-C3 같은 siRNA가 3개월 이상 간격 투여로 pegcetacoplan 대비 효능과 안전성을 유지하는가.",
+      "Biogen CVR 임계(Syfovre 15억, 20억 달러)에 대한 현재 매출 추이는 어떠한가(이번 조회에서 매출 미확인).",
+      "BI 771716과 RO7669330의 작용 표적과 개발 방향은 무엇인가.",
+      "C3G 이외 신장 적응증(FSGS, IgA 신병증)에서 C3 억제의 효과는 입증되는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "왜 C3 표적이 입증된 가설인가?",
+        "answer_logic": {
+          "text": "세 개의 서로 다른 질환에서 무작위 3상 1차 평가변수를 충족하고 FDA 승인을 받았다(PNH, C3G, GA). 다만 모두 한 약물(pegcetacoplan)의 성적이며 동일 표적의 독립 재현은 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S6",
+            "S16",
+            "S17"
+          ],
+          "note": "추정."
+        }
+      },
+      {
+        "question": "감염 위험은 해소 가능한가?",
+        "answer_logic": {
+          "text": "라벨 상자 경고가 있고 접종자에서도 치명적 감염이 있었다. 접종과 항생제 예방으로 관리하나 시험에서 중단율 10% 미만은 확인되지 않아 안전성 축은 하로 제안했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S14",
+            "S18"
+          ],
+          "note": "추정."
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 점수는 임상 성공확률이 아니다. C3 약물 3개(pegcetacoplan, AL-78898A, AMY-101)만 나열한다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "openFDA 라벨과 Drugs@FDA",
+        "type": "승인과 라벨",
+        "vendor_or_source": "FDA",
+        "note": "승인일과 라벨 문구 확인용.",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "name": "ClinicalTrials.gov API v2",
+        "type": "임상 등록",
+        "vendor_or_source": "NIH/NLM",
+        "note": "시험 상태와 일정 확인용.",
+        "source_ids": [
+          "S18",
+          "S19",
+          "S20"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "33730455",
+        "title": "Pegcetacoplan versus Eculizumab in Paroxysmal Nocturnal Hemoglobinuria.",
+        "why": "PEGASUS 3상. 혈색소 3.84 g/dL 차이, 수혈 회피 85% 대 15%(초록 수준 확인). 2024 정정 공지(PMID 38478008)가 있다.",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "37865470",
+        "title": "Pegcetacoplan for the treatment of geographic atrophy secondary to age-related macular degeneration (OAKS and DERBY).",
+        "why": "GA 3상 두 건(제목 수준 확인, 수치는 라벨 근거).",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "41337715",
+        "title": "Trial of Pegcetacoplan in C3 Glomerulopathy and Immune-Complex MPGN.",
+        "why": "VALIANT 3상. UPCR 68.1% 상대 감소, 종합 신장 반응 49% 대 3%(초록 수준 확인).",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "17634448",
+        "title": "Complement C3 variant and the risk of age-related macular degeneration.",
+        "why": "C3 변이와 AMD 위험(제목 수준 확인, 초록 수치 미열람).",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "18796626",
+        "title": "Mutations in complement C3 predispose to development of atypical hemolytic uremic syndrome.",
+        "why": "C3 변이와 aHUS(제목 수준 확인).",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "8340676",
+        "title": "Hereditary deficiency of C3 in animals and humans.",
+        "why": "C3 결핍의 감염 표현형(제목 수준 확인).",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "19264882",
+        "title": "A targeted inhibitor of the alternative complement pathway reduces angiogenesis in a mouse model of age-related macular degeneration.",
+        "why": "대체 경로 억제의 마우스 AMD 모델 근거(제목 수준 확인).",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "38223782",
+        "title": "Retinal Vasculitis After Intravitreal Pegcetacoplan: Report From the ASRS Research and Safety in Therapeutics (ReST) Committee.",
+        "why": "유리체 내 pegcetacoplan 후 망막 혈관염(제목 수준 확인).",
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ]
+  }
+}

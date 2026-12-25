@@ -1,0 +1,4323 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "JAK2",
+    "hgnc_id": "HGNC:6192",
+    "approved_name": "Janus kinase 2",
+    "aliases": [
+      "JTK10",
+      "JAK-2",
+      "Tyrosine-protein kinase JAK2"
+    ],
+    "isoform_focus": "해당 없음. 약물과 적응증은 단백질 아형이 아니라 변이(V617F, 엑손 12, CALR, MPL)와 결합 방식(Type I, Type II, JH2)으로 갈리므로 variants와 by_scope로 나누어 적었다",
+    "isoforms": [
+      {
+        "name": "JAK2 표준 서열(UniProt O60674, 1132 aa)",
+        "transcript": "O60674",
+        "expression": "UniProt는 대부분의 조직에서 보편적으로 발현한다고 기재",
+        "basis": {
+          "text": "UniProt O60674는 FERM(37-380), 비정형 SH2(401-482), 가성키나제 JH2(545-809), 키나제 JH1(849-1124) 도메인을 기재하고 조직 특이성은 대부분의 조직에서 보편 발현이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000096968",
+    "uniprot": [
+      "O60674"
+    ],
+    "locus": "9번 염색체 4,984,390-5,129,950 (GRCh38, 양성 가닥)",
+    "protein_family": "비수용체 티로신 키나제 JAK 계열(JAK1, JAK2, JAK3, TYK2). 가성키나제 도메인(JH2)이 키나제 도메인(JH1)을 억제적으로 조절한다"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "INREBIC": "2026-07-20",
+      "VONJO": "2026-07-30",
+      "OJJAARA": "2026-07-20",
+      "JAKAFI/JAKAFI XR": "2026-05-01 (JAKAFI XR NDA 217180 승인 라벨 기준)"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-25",
+      "signor": "getData(O60674, 사람) 조회일 2026-12-25. 159행 반환(마우스와 약물 행 포함)",
+      "wikipathways": "조회하지 못함(구 API 404). 이번 파일에서 사용하지 않음"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "other",
+      "value": "UniProt O60674",
+      "title": "UniProtKB JAK2 엔트리. 도메인, 조직 특이성, 세포 내 위치, V617 변이 주석",
+      "url": "https://rest.uniprot.org/uniprotkb/O60674.json",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "22375971",
+      "title": "A double-blind, placebo-controlled trial of ruxolitinib for myelofibrosis (COMFORT-I). N Engl J Med 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22375971/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "company_release",
+      "value": "Lilly 보도자료 2026-04-27",
+      "title": "Lilly to acquire Ajax Therapeutics to advance outcomes for patients (AJ1-11095, Type II JAK2 억제제)",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-ajax-therapeutics-advance-outcomes-patients",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "company_release",
+      "value": "Prelude 보도자료 2025-11-04",
+      "title": "Prelude Therapeutics announces exclusive option agreement with Incyte (JAK2 V617F 변이 선택형 JH2 억제제)",
+      "url": "https://investors.preludetx.com/news-releases/news-release-details/prelude-therapeutics-announces-exclusive-option-agreement-incyte",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "nct",
+      "value": "NCT06313593",
+      "title": "INCB160058 in participants with myeloproliferative neoplasms. Phase 1",
+      "url": "https://clinicaltrials.gov/study/NCT06313593",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "nct",
+      "value": "NCT06343805",
+      "title": "Phase 1 study of LY5830966 (AJ1-11095, Type II JAK2 inhibitor) in myelofibrosis. 스폰서 Ajax, Eli Lilly 완전 자회사",
+      "url": "https://clinicaltrials.gov/study/NCT06343805",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "nct",
+      "value": "NCT07469891",
+      "title": "Phase 1 study of PRT12396 in polycythemia vera and myelofibrosis",
+      "url": "https://clinicaltrials.gov/study/NCT07469891",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "fda_label",
+      "value": "INREBIC (fedratinib) openFDA label, 유효일 2026-07-20",
+      "title": "INREBIC 처방정보. 적응증, boxed warning(뇌병증), 경고 및 주의",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:INREBIC&limit=1",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "fda_label",
+      "value": "VONJO (pacritinib) openFDA label, 유효일 2026-07-30",
+      "title": "VONJO 처방정보. 혈소판 50x10^9/L 미만 MF, 가속승인, 경고 및 주의",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VONJO&limit=1",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "fda_label",
+      "value": "OJJAARA (momelotinib) openFDA label, 유효일 2026-07-20",
+      "title": "OJJAARA 처방정보. 빈혈 동반 MF, 경고 및 주의",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:OJJAARA&limit=1",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "regulatory",
+      "value": "openFDA Orange Book 202192, 212327, 208712, 216873",
+      "title": "openFDA Orange Book. JAKAFI 16건, INREBIC 5건, VONJO 3건, OJJAARA 5건의 등재 특허와 독점권",
+      "url": "https://api.fda.gov/drug/orangebook.json?search=products.application_number:202192&limit=1",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "20385788",
+      "title": "CYT387, a novel JAK2 inhibitor, induces hematologic responses and normalizes inflammatory cytokines in murine MPN. Blood 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20385788/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "22820254",
+      "title": "Heterodimeric JAK-STAT activation as a mechanism of persistence to JAK2 inhibitor therapy. Nature 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22820254/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "press",
+      "value": "Fierce Pharma 2026-03-04",
+      "title": "Sanofi strikes $1.5B global licensing deal for Sino Biopharm's first-in-class JAK/ROCK asset (rovadicitinib). 당사자 원문 미열람",
+      "url": "https://fiercepharma.com/pharma/sanofi-strikes-15b-global-licensing-deal-sino-biopharm-first-class-jak-asset",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "22375970",
+      "title": "JAK inhibition with ruxolitinib versus best available therapy for myelofibrosis (COMFORT-II). N Engl J Med 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22375970/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT00952289",
+      "title": "COMFORT-I. Controlled myelofibrosis study with oral JAK inhibitor treatment",
+      "url": "https://clinicaltrials.gov/study/NCT00952289",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT00934544",
+      "title": "COMFORT-II. Controlled myelofibrosis study with oral JAK inhibitor treatment-II",
+      "url": "https://clinicaltrials.gov/study/NCT00934544",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "pmid",
+      "value": "34331348",
+      "title": "Updated results of the placebo-controlled, phase III JAKARTA trial of fedratinib in patients with intermediate-2 or high-risk myelofibrosis. Br J Haematol 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34331348/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "pmid",
+      "value": "36709073",
+      "title": "Momelotinib versus danazol in symptomatic patients with anaemia and myelofibrosis (MOMENTUM). Lancet 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36709073/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "pmid",
+      "value": "29522138",
+      "title": "Pacritinib vs best available therapy, including ruxolitinib, in patients with myelofibrosis (PERSIST-2). JAMA Oncol 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29522138/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "pmid",
+      "value": "25629741",
+      "title": "Ruxolitinib versus standard therapy for the treatment of polycythemia vera (RESPONSE). N Engl J Med 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25629741/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "pmid",
+      "value": "32320566",
+      "title": "Ruxolitinib for glucocorticoid-refractory acute graft-versus-host disease (REACH2). N Engl J Med 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32320566/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT01773187",
+      "title": "PERSIST-1. Pacritinib versus best available therapy in myelofibrosis (상태 TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT01773187",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT02055781",
+      "title": "PERSIST-2. Pacritinib versus best available therapy in myelofibrosis with thrombocytopenia (상태 TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT02055781",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "pmid",
+      "value": "28930494",
+      "title": "SIMPLIFY-1: a phase III randomized trial of momelotinib versus ruxolitinib in JAK inhibitor-naive patients with myelofibrosis. J Clin Oncol 2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28930494/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "fda_approval",
+      "value": "NDA202192",
+      "title": "Drugs@FDA NDA 202192 JAKAFI. ORIG-1 2011-11-16, 효능 보충신청 SUPPL-17 2019-05-24(급성 GVHD 검토 문서 확인), JAKAFI XR NDA 217180 ORIG-1 2026-05-01",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:JAKAFI&limit=3",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "fda_approval",
+      "value": "NDA212327",
+      "title": "Drugs@FDA NDA 212327 INREBIC. ORIG-1 2019-08-16, 우선심사",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:fedratinib&limit=1",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "fda_approval",
+      "value": "NDA208712",
+      "title": "Drugs@FDA NDA 208712 VONJO. ORIG-1 2022-02-28, 우선심사",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:pacritinib&limit=1",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "fda_approval",
+      "value": "NDA216873",
+      "title": "Drugs@FDA NDA 216873 OJJAARA. ORIG-1 2023-09-15, 표준심사",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:momelotinib&limit=1",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT04617028",
+      "title": "Jaktinib (gecacitinib) versus hydroxycarbamide in intermediate-2 or high-risk myelofibrosis. Phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT04617028",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "pmid",
+      "value": "39695117",
+      "title": "Evaluation of gecacitinib vs hydroxyurea in patients with intermediate-2 or high-risk myelofibrosis: final analysis results from a phase 3 trial. Blood Cancer J 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39695117/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "press",
+      "value": "Zelgen 공시 보도 2025-05-29",
+      "title": "Zelgen Pharma gecacitinib approved for myelofibrosis in China. 승인일 본문 미기재, 기사일 2025-05-29",
+      "url": "https://filingreader.com/news-wire/shanghai/2025-05-29/zelgen-pharmas-gecaxitinib-approved-for-myelofibrosis-in-china",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT06682169",
+      "title": "Rovadicitinib versus investigator-selected regimen in third-line and later chronic GVHD. Phase 3",
+      "url": "https://clinicaltrials.gov/study/NCT06682169",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "open_targets",
+      "value": "ENSG00000096968",
+      "title": "Open Targets Platform JAK2 타깃 레코드. 데이터 릴리스 26.12",
+      "url": "https://platform.opentargets.org/target/ENSG00000096968",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "pmid",
+      "value": "20585391",
+      "title": "JAK2 V617F constitutive activation requires JH2 residue F595: a pseudokinase domain target for specific inhibitors. PLoS One 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20585391/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "pmid",
+      "value": "20130243",
+      "title": "Preclinical characterization of the selective JAK1/2 inhibitor INCB018424. Blood 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20130243/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "reactome",
+      "value": "UniProt O60674 pathway mapping",
+      "title": "Reactome ContentService 매핑. UniProt O60674가 속한 사람 경로 39건",
+      "url": "https://reactome.org/ContentService/data/mapping/UniProt/O60674/pathways?species=9606",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "reactome",
+      "value": "R-HSA-983231",
+      "title": "Factors involved in megakaryocyte development and platelet production",
+      "url": "https://reactome.org/content/detail/R-HSA-983231",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "pmid",
+      "value": "15793561",
+      "title": "A unique clonal JAK2 mutation leading to constitutive signalling causes polycythaemia vera. Nature 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15793561/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "pmid",
+      "value": "15781101",
+      "title": "Acquired mutation of the tyrosine kinase JAK2 in human myeloproliferative disorders. Lancet 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15781101/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "pmid",
+      "value": "24325356",
+      "title": "Somatic mutations of calreticulin in myeloproliferative neoplasms. N Engl J Med 2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24325356/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "pmid",
+      "value": "16834459",
+      "title": "MPLW515L is a novel somatic activating mutation in myelofibrosis with myeloid metaplasia. PLoS Med 2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16834459/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "pmid",
+      "value": "15858187",
+      "title": "A gain-of-function mutation of JAK2 in myeloproliferative disorders. N Engl J Med 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15858187/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "pmid",
+      "value": "15837627",
+      "title": "Activating mutation in the tyrosine kinase JAK2 in polycythemia vera, essential thrombocythemia, and myeloid metaplasia with myelofibrosis. Cancer Cell 2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15837627/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "pmid",
+      "value": "17267906",
+      "title": "JAK2 exon 12 mutations in polycythemia vera and idiopathic erythrocytosis. N Engl J Med 2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17267906/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "pmid",
+      "value": "24325359",
+      "title": "Somatic CALR mutations in myeloproliferative neoplasms with nonmutated JAK2. N Engl J Med 2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24325359/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "pmid",
+      "value": "39316992",
+      "title": "Germline genetic variants that predispose to myeloproliferative neoplasms and hereditary myeloproliferative phenotypes. Leuk Res 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39316992/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S48",
+      "type": "pmid",
+      "value": "41226376",
+      "title": "JAK2 46/1 (GGCC) haplotype in oncogenesis, as risk stratifier, and indicator for drug resistance in myeloproliferative neoplasms. Int J Mol Sci 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41226376/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S49",
+      "type": "fda_label",
+      "value": "JAKAFI/JAKAFI XR (ruxolitinib) DailyMed 라벨, NDA 217180 승인 라벨",
+      "title": "JAKAFI/JAKAFI XR 처방정보. MF, PV, 급성 및 만성 GVHD 적응증",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217180Orig1s000lbl.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S50",
+      "type": "nct",
+      "value": "NCT01243944",
+      "title": "RESPONSE. Ruxolitinib in polycythemia vera resistant to or intolerant of hydroxyurea",
+      "url": "https://clinicaltrials.gov/study/NCT01243944",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S51",
+      "type": "pmid",
+      "value": "34260836",
+      "title": "Ruxolitinib for glucocorticoid-refractory chronic graft-versus-host disease (REACH3). N Engl J Med 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34260836/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S52",
+      "type": "company_release",
+      "value": "Incyte 보도자료 2025-11-02",
+      "title": "Incyte announces more than 50 abstracts accepted for the 2025 ASH Annual Meeting (INCB160058 포스터 2건, INCA033989 구연 3건. 제목만 확인, 수치 없음)",
+      "url": "https://www.businesswire.com/news/home/20251102612077/en/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S53",
+      "type": "pmid",
+      "value": "18394554",
+      "title": "Efficacy of TG101348, a selective JAK2 inhibitor, in a murine model of JAK2V617F-induced polycythemia vera. Cancer Cell 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18394554/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S54",
+      "type": "pmid",
+      "value": "26175414",
+      "title": "Activity of the Type II JAK2 inhibitor CHZ868 in B cell acute lymphoblastic leukemia. Cancer Cell 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26175414/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S55",
+      "type": "pmid",
+      "value": "37552106",
+      "title": "Pacritinib is a potent ACVR1 inhibitor with significant anemia benefit in patients with myelofibrosis. Blood Adv 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37552106/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S56",
+      "type": "signor",
+      "value": "O60674",
+      "title": "SIGNOR 2.0 JAK2(O60674) 인과 관계 159행(사람과 마우스 포함)",
+      "url": "https://signor.uniroma2.it/getData.php?id=O60674&organism=9606",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S57",
+      "type": "reactome",
+      "value": "R-HSA-9006335",
+      "title": "Signaling by Erythropoietin",
+      "url": "https://reactome.org/content/detail/R-HSA-9006335",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S58",
+      "type": "reactome",
+      "value": "R-HSA-1059683",
+      "title": "Interleukin-6 signaling",
+      "url": "https://reactome.org/content/detail/R-HSA-1059683",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S59",
+      "type": "reactome",
+      "value": "R-HSA-9027283",
+      "title": "Erythropoietin activates STAT5",
+      "url": "https://reactome.org/content/detail/R-HSA-9027283",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S60",
+      "type": "nct",
+      "value": "NCT01437787",
+      "title": "JAKARTA. Phase III study of SAR302503 (fedratinib) in intermediate-2 and high risk myelofibrosis (상태 TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT01437787",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S61",
+      "type": "pmid",
+      "value": "22829080",
+      "title": "Pacritinib (SB1518), a JAK2/FLT3 inhibitor for the treatment of acute myeloid leukemia. Blood Cancer J 2011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22829080/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S62",
+      "type": "pmid",
+      "value": "41166767",
+      "title": "Allosteric inhibition of JAK2 with lysine-reactive compounds that bind the pseudokinase domain. Eur J Med Chem 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41166767/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S63",
+      "type": "nct",
+      "value": "NCT05020652",
+      "title": "TQ05105 (rovadicitinib) tablets in moderate and high risk myelofibrosis. Phase 2",
+      "url": "https://clinicaltrials.gov/study/NCT05020652",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. JAK2 억제의 임상 검증은 4종 승인으로 끝났고, 남은 가치는 변이 클론을 겨냥하는 JH2 선택형과 Type I 실패 후 Type II 접근에 있으나 두 접근 모두 1상이며 이미 대형사에 선점되었다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "Type II와 JH2 선택형은 1상이고 효능 자료가 공개되지 않았다. 변이 클론 감소가 임상 이득으로 이어지는지가 가설 단계다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "text": "약물마다 다른 독성이 있다. fedratinib 뇌병증 boxed warning, pacritinib 출혈, 계열 전반의 심혈관 사건과 혈전증 경고가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "text": "ruxolitinib 물질 특허의 Orange Book 만료일이 2027-12-24이고 승인 4종이 이미 있어, 차세대 약물은 제네릭 ruxolitinib을 대조군으로 비교될 수 있다. 소송과 합의는 조사하지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "text": "JAK 억제 중 JAK2 V617F 클론은 지속되고 이질이량체 JAK-STAT 활성으로 내성이 생길 수 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12",
+          "S13"
+        ]
+      },
+      {
+        "text": "rovadicitinib은 JAK1/2와 ROCK1/2 이중 저해제라 JAK2 단독 표적 근거로 쓸 수 없고, 적응증과 안전성이 다른 표적에 기대고 있을 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "AJ1-11095(LY5830966) 용량 선택과 개념검증 자료. 회사는 2026년 중 용량 선택, 이후 개념검증 자료를 예상한다고 발표",
+        "expected_date": "2026-12-31",
+        "basis": "Lilly 보도자료의 예상 시점. 공개 여부는 확인하지 못함",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "event": "INCB160058 1상(NCT06313593) 1차 평가 완료 예정",
+        "expected_date": "2028-10-09",
+        "basis": "ClinicalTrials.gov 추정일. 상태 active, not recruiting",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "event": "PRT12396 1상(NCT07469891) 1차 평가 완료 예정",
+        "expected_date": "2028-04-01",
+        "basis": "ClinicalTrials.gov 추정일(2028-04, 일 미지정). 시작일 2026-04-29",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "Type I ATP 경쟁형 범위에서 무작위 3상 1차 평가변수를 충족하고 승인에 이른 약물이 4종이다. COMFORT-I에서 ruxolitinib 비장 용적 35퍼센트 이상 감소율 41.9퍼센트 대 위약 0.7퍼센트, COMFORT-II 48주 28퍼센트 대 0퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S15",
+              "S16",
+              "S17"
+            ]
+          },
+          {
+            "text": "서로 다른 약물로 반복 재현되었다. 위약 대조 JAKARTA(fedratinib, 24주 비장 반응 47퍼센트 대 1퍼센트)와 MOMENTUM(momelotinib 증상 반응 25퍼센트 대 danazol 9퍼센트), 혈소판 감소 MF의 PERSIST-2(pacritinib 18퍼센트 대 3퍼센트)가 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S19",
+              "S20"
+            ],
+            "note": "서로 다른 임상의 수치이며 직접 비교가 아니다."
+          },
+          {
+            "text": "변이 선택성과 무관하게 효과가 확인되었다. 4종 승인 약물의 적응증은 JAK2 변이 보유를 요건으로 하지 않으며 PV의 RESPONSE(복합 평가변수 21퍼센트 대 1퍼센트)와 GVHD의 REACH2(day 28 전체반응 62퍼센트 대 39퍼센트)에서도 충족되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21",
+              "S22",
+              "S8",
+              "S9",
+              "S10"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "pacritinib 적응증은 비장 용적 감소 기반 가속승인이며 확증은 계속 요구된다. PERSIST-1과 PERSIST-2의 ClinicalTrials.gov 상태는 TERMINATED다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S23",
+              "S24"
+            ]
+          },
+          {
+            "text": "차세대 범위인 Type II 억제제와 V617F 선택형 JH2 억제제는 1상뿐이며 대조군 비교 자료가 없다. 임상 근거가 승인된 Type I 약물에서 나온 것이므로 신규 모달리티에는 이전되지 않는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S5",
+              "S7"
+            ]
+          },
+          {
+            "text": "momelotinib의 SIMPLIFY-1은 비장 반응 비열등성을 충족했으나 증상 반응(28.4퍼센트 대 42.2퍼센트) 비열등성은 충족하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "Type I ATP 경쟁형을 기준으로 상(가장 앞선 범위). Type II와 JH2 선택형은 1상이라 임상 PoC 기둥이 자료 없음이며 같은 기준이면 하에 해당한다. 상 판정은 JAK2 단독이 아니라 JAK1/2 저해제 ruxolitinib, 다중 키나제 약물을 포함한 계열 근거임에 유의해야 한다. 인간 유전학(상) 보정은 이미 상이라 쓰지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "Type I ATP 경쟁형 JAK 저해제(MF, PV)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 3상 충족과 FDA 승인 4종.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S2",
+                  "S15",
+                  "S21",
+                  "S18",
+                  "S19"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Type II JAK2 저해제(AJ1-11095)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상 진행 중이며 대조군 비교 자료 없음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S3"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "V617F 선택형 JH2 저해제(INCB160058, PRT12396)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상 진행 중이며 대조군 비교 자료 없음.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "Type I ATP 경쟁형 JAK 저해제(MF, PV)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "Type II JAK2 저해제(AJ1-11095)"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "미국 승인 JAK 저해제가 4종(ruxolitinib 2011-11-16, fedratinib 2019-08-16, pacritinib 2022-02-28, momelotinib 2023-09-15)이고 ruxolitinib은 서방형 JAKAFI XR(2026-05-01)까지 냈다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S26",
+              "S27",
+              "S28",
+              "S29"
+            ]
+          },
+          {
+            "text": "중국에서 gecacitinib(jaktinib) 3상(NCT04617028)이 완료되어 MF 승인 보도가 있고, rovadicitinib은 cGVHD 3상(NCT06682169)이 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S31",
+              "S32",
+              "S33"
+            ]
+          },
+          {
+            "text": "차세대 모달리티도 대형사가 선점했다. Eli Lilly가 Type II 억제제 AJ1-11095(LY5830966)를, Incyte가 V617F 선택형 INCB160058과 Prelude 옵션 계약을 확보했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S5"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "차세대 범위(Type II, JH2 선택형)만 보면 프로그램이 3개 이하이고 최고 단계가 1상이라 경쟁 강도는 하에 해당한다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S6",
+              "S5",
+              "S7"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "신규 진입자에게 더 불리한 범위인 Type I ATP 경쟁형 MF를 대표로 두었다. 이 파일은 JAK2를 표적으로 하는 프로그램만 센다. JAK2 억제와 병용되는 비 JAK2 접근(BET, MDM2, BCL-xL, 변이 CALR 항체 등)은 조사하지 않았다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "Type I ATP 경쟁형(MF, PV, GVHD)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 4종과 3상 경쟁 다수.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S26",
+                  "S29",
+                  "S30",
+                  "S33"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Type II JAK2 저해제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상 프로그램 1개.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "V617F 선택형 JH2 저해제",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "1상 프로그램 2개(Incyte, Prelude).",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S5",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "Type I ATP 경쟁형(MF, PV, GVHD)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "Type II JAK2 저해제"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "JAK2는 거의 모든 조직에 발현하는 효소이고 마우스 표현형에 조혈 이상이 반복해서 나타난다. 임상에서는 빈혈, 혈소판감소 같은 조혈 독성이 가장 흔한 이상반응이며 용량 조절과 수혈로 관리되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S34",
+              "S2",
+              "S15"
+            ]
+          },
+          {
+            "text": "약물마다 독성 양상이 다르다. fedratinib은 Wernicke 뇌병증을 포함한 뇌병증 boxed warning이 있고, pacritinib은 출혈과 QT 연장, momelotinib은 감염과 간독성과 중증 피부 이상반응이 경고 항목이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S9",
+              "S10"
+            ]
+          },
+          {
+            "text": "JAK 계열 약물의 심혈관 사건과 혈전증이 라벨의 경고 및 주의 항목에 올라 있다(fedratinib, pacritinib, momelotinib).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S9",
+              "S10"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "PERSIST-2에서 3/4등급 혈소판감소가 pacritinib군 31퍼센트와 32퍼센트, 대조군 18퍼센트였고 이상반응 중단률은 14퍼센트와 9퍼센트 대 4퍼센트였다. 혈소판이 낮은 환자에서는 표적 독성이 치료역을 좁힌다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "text": "REACH2에서 혈소판감소가 ruxolitinib군 33퍼센트, 대조군 18퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "승인된 Type I 약물 기준이다. fedratinib의 뇌병증 경고가 JAK2 억제 계열 전반의 독성인지는 확인하지 못해 계열 독성으로 판정하지 않았다. 신규 모달리티(Type II, JH2 선택형)의 안전성은 1상 자료가 공개되지 않아 자료 없음이다. JH2 선택형은 변이 클론에 선택적이라 야생형 JAK2의 조혈 독성이 줄 가능성이 가설이나 근거가 없다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "Type I ATP 경쟁형 JAK 저해제(승인 4종)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "예측 가능한 조혈 독성이 있고 용량 조절과 수혈로 관리된다. 약물별 추가 경고(뇌병증, 출혈, 간독성)가 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S2",
+                  "S8",
+                  "S9",
+                  "S10",
+                  "S20"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Type II 및 V617F 선택형 JH2 저해제",
+            "grade": "자료 없음",
+            "basis": [
+              {
+                "text": "공개된 1상 안전성 자료를 확인하지 못했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S6",
+                  "S5",
+                  "S7"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "Type I ATP 경쟁형 JAK 저해제(승인 4종)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "Type I ATP 경쟁형 JAK 저해제(승인 4종)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "승인 약물은 비장과 증상 반응을 이미 충족한다. 빈혈(momelotinib, pacritinib)과 혈소판 감소(pacritinib) 같은 공백도 각각 승인 약물이 선점했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S20",
+              "S10",
+              "S9"
+            ]
+          },
+          {
+            "text": "남은 미충족은 변이 클론 감소와 질병 수식, 내성이나 지속성이다. 비임상에서 JAK2 억제제는 V617F 클론을 완전히 제거하지 못하고 중단 시 MPN이 재발했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12",
+              "S13"
+            ]
+          },
+          {
+            "text": "그 공백을 겨냥한 접근은 이미 대형사가 확보했다. Type II(Lilly, 최대 23억 달러 인수)와 V617F 선택형 JH2(Incyte와 Prelude 옵션, 최대 9.1억 달러)다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S4"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "차세대 접근 둘은 1상이라 효능 우위가 입증되지 않았고, 선점된 접근이라도 변이 선택성, 내성 환자, 병용 설계에는 여지가 남아 있다. 이 범위는 중으로 본다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S6",
+              "S5",
+              "S7"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "추가 Type I ATP 경쟁형 JAK2 저해제(비차별)라는 가장 낮은 범위를 대표로 두었다. 차별화된 모달리티(Type II, JH2 선택형)는 중이며 이미 선점되었다. 판정이 갈릴 수 있어 상위 모델 검토 대상이다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "추가 Type I ATP 경쟁형 JAK2 저해제(차별점 없음)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "비장과 증상, 빈혈, 저혈소판 MF가 승인 약물로 채워져 남은 공백이 적다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S19",
+                  "S20",
+                  "S2"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1",
+              "V2",
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "Type II JAK2 저해제",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "Type I 실패 후 환자를 겨냥하나 Lilly가 선점했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S3",
+                  "S6"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1",
+              "V3"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "V617F 선택형 JH2 저해제",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "변이 클론 선택성이라는 명확한 미충족을 겨냥하나 Incyte가 선점했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S4",
+                  "S5"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "Type II JAK2 저해제"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "추가 Type I ATP 경쟁형 JAK2 저해제(차별점 없음)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "JAK2는 1132 아미노산의 비수용체 티로신 키나제다. N 말단에서 FERM, 비정형 SH2, 가성키나제 JH2(545-809), 키나제 JH1(849-1124) 도메인 순서이며 V617은 JH2에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "JH2는 촉매 활성이 없다고 추정되나 JH1을 음성 조절한다. V617F 활성화에는 JH2의 F595가 필요하다는 보고가 있어 JH2가 약물 표적이 될 수 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S35",
+          "S1"
+        ]
+      },
+      {
+        "text": "같은 JAK 계열은 JAK1, JAK3, TYK2다. ruxolitinib과 momelotinib은 JAK1과 JAK2를 함께 억제한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S12",
+          "S36"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "EPO, TPO, G-CSF 등 조혈 사이토카인 수용체의 신호를 전달한다. Open Targets가 소속 경로로 EPO 신호, 거핵구와 혈소판 생성, G-CSF 신호, IL-6, 인터페론 감마 신호를 제시한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34",
+          "S37",
+          "S38"
+        ]
+      },
+      {
+        "text": "마우스 Jak2 변이체에서 거핵구 분화 이상, 골수 공통전구세포 소실, 수외조혈이 보고되었다(Open Targets 마우스 표현형 51건 중 6건 확인).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S34"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "V617F는 JH2의 억제 기능을 풀어 사이토카인 없이 키나제가 켜지고 JAK-STAT 신호가 항진된다. CALR와 MPL 변이는 JAK2를 간접으로 상시 켠다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39",
+          "S40",
+          "S41",
+          "S42"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "골수증식성 신생물(PV, ET, PMF). JAK2 V617F와 엑손 12 체세포 변이",
+        "evidence_level": "상",
+        "basis": {
+          "text": "V617F가 2005년에 서로 다른 4개 연구진에 의해 PV, ET, 골수섬유증에서 독립적으로 보고되었다. 에리트로포이에틴 독립 콜로니 전부에서 검출되고 마우스에서 적혈구증가증을 일으킨다. 엑손 12 변이도 V617F 음성 PV의 원인으로 별도 보고되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S39",
+            "S43",
+            "S44",
+            "S45"
+          ]
+        }
+      },
+      {
+        "name": "CALR 변이와 MPL 변이 MPN. JAK2는 하류 효과기",
+        "evidence_level": "상",
+        "basis": {
+          "text": "CALR 엑손 9 변이는 JAK2와 MPL 비변이 ET의 67퍼센트, PMF의 88퍼센트에서 검출되었고 STAT5 활성화를 보인다. MPL W515L은 JAK2, STAT3, STAT5 인산화를 상시 켜고 마우스에서 골수섬유화를 일으킨다. 이 변이들의 인과 근거는 CALR와 MPL 유전자의 것이며 JAK2는 신호 전달 단계다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S46",
+            "S42"
+          ],
+          "note": "JAK2 유전자 자체의 인과 근거가 아니라 경로 근거이므로 JAK2 인간 유전학 기둥의 상 판정에는 쓰지 않았다."
+        }
+      },
+      {
+        "name": "MPN 생식세포 소인(JAK2 46/1 하플로타입 등)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "생식세포 변이가 MPN 발병 소인을 준다는 리뷰 2건이 있다. 초록과 효과 크기는 열람하지 못했고 제목 수준의 확인이다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S47",
+            "S48"
+          ]
+        }
+      },
+      {
+        "name": "염증성 장질환(궤양성 대장염, 크론병). 유전 연관",
+        "evidence_level": "중",
+        "basis": {
+          "text": "Open Targets는 JAK2와 궤양성 대장염 연관 점수 0.74(유전 연관 데이터소스 0.83), 크론병 0.69(유전 연관 0.81)를 제공한다. 방향성과 공동국재화는 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ],
+          "note": "GWAS 신호 수준이며 치료 방향(억제)과의 일치는 미확인이다."
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "골수섬유증(일차, PV 후, ET 후). ruxolitinib, fedratinib(중간-2 이상 위험)",
+        "stage": "승인",
+        "basis": {
+          "text": "ruxolitinib은 2011-11-16 최초 승인되었고 COMFORT-I과 II에서 비장 반응을 입증했다. fedratinib은 중간-2 또는 고위험 MF로 2019-08-16 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S2",
+            "S15",
+            "S27",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "혈소판 5만/uL 미만 골수섬유증. pacritinib",
+        "stage": "승인",
+        "basis": {
+          "text": "pacritinib은 혈소판 50x10^9/L 미만 중간 또는 고위험 MF로 2022-02-28 가속승인(비장 용적 감소 기반)을 받았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S28",
+            "S9",
+            "S20"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "빈혈 동반 골수섬유증. momelotinib",
+        "stage": "승인",
+        "basis": {
+          "text": "momelotinib은 빈혈이 있는 중간 또는 고위험 MF로 2023-09-15 승인되었다. MOMENTUM에서 danazol 대비 증상 반응이 우세했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S29",
+            "S10",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "진성적혈구증가증, hydroxyurea 반응 부족 또는 불내성. ruxolitinib",
+        "stage": "승인",
+        "basis": {
+          "text": "ruxolitinib 라벨이 PV 적응증을 포함한다. RESPONSE에서 복합 평가변수(헤마토크릿 조절과 비장 35퍼센트 감소) 21퍼센트 대 1퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S49",
+            "S21",
+            "S50"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "급성(스테로이드 불응)과 만성 이식편대숙주병. ruxolitinib",
+        "stage": "승인",
+        "basis": {
+          "text": "ruxolitinib 라벨은 12세 이상 스테로이드 불응 급성 GVHD와 1~2차 전신 치료 실패 후 만성 GVHD를 포함한다. 이는 JAK2 변이와 무관한 JAK1/2 면역 신호 적응증이며 JAK2 단독 표적 근거가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S49",
+            "S22",
+            "S51"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ],
+        "regions": [
+          "미국"
+        ]
+      },
+      {
+        "name": "골수섬유증. gecacitinib(jaktinib)",
+        "stage": "승인",
+        "basis": {
+          "text": "Zelgen의 gecacitinib이 중국에서 MF로 승인되었다는 공시 보도가 있다. 3상(hydroxycarbamide 대조)이 완료되었다. 승인일은 기사에 명시되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S32",
+            "S30",
+            "S31"
+          ],
+          "note": "NMPA 원문 미열람. 보도 기준."
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "regions": [
+          "중국"
+        ]
+      },
+      {
+        "name": "본태성 혈소판증가증. V617F 선택형 JH2 억제제 임상 코호트",
+        "stage": "임상",
+        "basis": {
+          "text": "INCB160058은 MF, PV, ET 대상 ASH 2025 포스터 제목이 있다(제목만 확인). 3종 승인 약물의 라벨은 ET를 포함하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S52",
+            "S5"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "골수섬유증, Type I JAK2 저해제 실패 후. AJ1-11095(LY5830966, Type II)",
+        "stage": "임상",
+        "basis": {
+          "text": "1상(NCT06343805)이 Type I JAK2 저해제 치료 후 MF, JAK2 저해제 미치료 MF, 고위험 불응성 PV를 대상으로 한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S3"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "name": "PV와 MF, JAK2 V617F 양성. PRT12396, INCB160058",
+        "stage": "임상",
+        "basis": {
+          "text": "PRT12396 1상(NCT07469891)은 JAK2 V617 변이 문서화를, INCB160058 1상(NCT06313593)은 지역 검사실의 JAK2V617F 확인을 등록 조건으로 둔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S5"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "만성 이식편대숙주병 3차 이상. rovadicitinib(JAK/ROCK 이중)",
+        "stage": "임상",
+        "basis": {
+          "text": "rovadicitinib(TQ05105) 3상(NCT06682169)이 ruxolitinib 노출 후 3차 이상 만성 GVHD를 대상으로 진행 중이다. JAK1/2와 ROCK1/2를 함께 저해하는 약물이라 JAK2 단독 표적이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S33",
+            "S14"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "Type I ATP 경쟁형 억제: JAK2의 활성 형태 ATP 결합 부위를 막아 STAT 인산화를 줄인다. 승인 4종이 이 방식이다. Lilly 발표는 승인된 JAK2 억제제가 모두 Type I 형태에 결합한다고 기술한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S36",
+          "S53"
+        ]
+      },
+      {
+        "text": "Type II 억제: JAK2의 비활성 형태를 안정화한다. 전임상에서 CHZ868이 Type I 억제제가 효과 없는 B-ALL에서 활성을 보였다. 임상 약물은 AJ1-11095다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S54",
+          "S3"
+        ]
+      },
+      {
+        "text": "V617F 선택형 JH2 억제: 변이가 있는 JH2의 \"깊은 주머니\"에 결합해 변이 JAK2를 선택적으로 억제한다. 회사는 야생형 JAK2를 보존하는 것이 목표라고 설명한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S35"
+        ],
+        "note": "야생형 JAK2 보존 효과는 회사 주장이며 임상 확인이 없다."
+      },
+      {
+        "text": "다중 표적 접근: ACVR1(ALK2) 억제는 헵시딘 감소를 통한 빈혈 개선 가설로 momelotinib과 pacritinib의 차별점이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S55",
+          "S19"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(2026-12-25 조회)는 JAK2의 직접 기질로 STAT5A(0.873), STAT5B(0.872), STAT3(0.828), EPOR(0.821)을, 음성 조절자로 SOCS1(0.805), SOCS3(0.806), PTPN1(0.807), SH2B3(0.662), CBL(0.605)을 기재한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56"
+          ],
+          "note": "괄호의 수치는 SIGNOR 관계 점수이며 근거 수준 지표이지 효능 지표가 아니다."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome이 UniProt O60674에 매핑하는 사람 경로는 39건이다. 대표로 에리트로포이에틴 신호(R-HSA-9006335), IL-6 신호(R-HSA-1059683), 거핵구 발달과 혈소판 생성(R-HSA-983231), 인터페론 감마 신호, IL-23 신호가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S57",
+            "S58",
+            "S38"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 51건 중 6건을 확인했다. 백혈구와 단핵구 증가, 거핵구 분화 이상, 공통 골수전구세포 소실, 수외조혈, 적혈구 생성 이상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ],
+          "note": "배아 치사 여부는 이번 조회에서 확인하지 않았다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "DepMap 의존성 조회는 하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "note": "JAK2 의존성은 사이토카인 의존 세포주(Ba/F3 등)와 V617F 양성 세포주에서 논문으로 확인되나 DepMap 수치는 집계하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "Type I 억제는 STAT 인산화를 낮춰 비장과 증상을 개선하나 V617F 클론은 남는다. 마우스 MPN에서 momelotinib은 대립유전자 부담을 줄였으나 중단 시 재발했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S2"
+          ]
+        },
+        {
+          "text": "Type II 억제는 Type I 억제제에 내성 또는 지속성을 보이는 클론에도 활성을 보일 수 있다는 가설이며 1상 단계다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S54",
+            "S3",
+            "S6"
+          ]
+        },
+        {
+          "text": "V617F 선택형 JH2 억제는 변이 클론에 선택적으로 작용해 클론 감소와 질병 수식을 기대하는 가설이며 임상 자료가 공개되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4",
+            "S5"
+          ]
+        },
+        {
+          "text": "JAK2 분해제와 JAK2 siRNA는 이번에 조사하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "estimate"
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "STAT5A와 STAT5B. 에리트로포이에틴과 TPO 신호의 핵심 전사 인자다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S59"
+          ]
+        },
+        {
+          "text": "STAT3. IL-6 계열 사이토카인 신호의 전사 인자이며 Tyr705 인산화가 JAK2의 기질이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56"
+          ]
+        },
+        {
+          "text": "EPOR 수용체 티로신. JAK2가 인산화해 하류 STAT 결합 자리를 만든다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56"
+          ]
+        },
+        {
+          "text": "PRMT5와 EZH2. SIGNOR가 JAK2의 인산화로 활성이 낮아지는 후성 조절 효소로 기재한 기질이다. MPN에서의 의미는 확인하지 않았으며 방향 해석에 주의가 필요하다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56"
+          ],
+          "note": "SIGNOR 점수 PRMT5 0.706, EZH2 0.522. 질환 맥락 자료는 확인하지 않았다."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "STAT5와 STAT3 인산화(pSTAT5, pSTAT3). 전임상에서 JAK2 억제의 약력학 지표로 쓰였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53"
+          ],
+          "note": "Wernig는 유세포 분석으로 pSTAT5 억제를 in vivo에서 측정했다."
+        },
+        {
+          "text": "JAK2 V617F 대립유전자 부담(VAF)은 변이 선택형 약물의 약력학과 효능 지표 후보다. 승인 약물에서는 일관된 감소가 확인되지 않았다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S12",
+            "S13"
+          ]
+        },
+        {
+          "text": "ACVR1 하류 SMAD 신호와 헵시딘은 빈혈 관련 약력학 지표다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S55"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "JAK2 억제 중 JAK2, JAK1, TYK2가 이질이량체로 활성화되어 JAK2 억제제에도 신호가 유지되는 지속성이 보고되었다. 억제제를 끊으면 JAK2 활성이 회복된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S13"
+          ]
+        },
+        {
+          "text": "마우스 MPN에서 CYT387 중단 시 JAK2 V617F 세포가 지속되어 MPN이 재발했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        {
+          "text": "Type I 억제제는 CRLF2 재배열 B-ALL에서 JAK2 과인산화를 유도해 효과가 제한되었고 Type II CHZ868이 이를 극복했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. EPO, TPO, G-CSF 같은 사이토카인이 수용체에 결합하면 수용체에 미리 결합한 JAK2가 서로를 인산화해 켜진다. 정상에서는 JH2 가성키나제 도메인이 JH1 활성을 억제적으로 조절한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S57",
+            "S56",
+            "S1"
+          ]
+        },
+        {
+          "text": "2단계. 활성 JAK2가 수용체 티로신과 STAT5, STAT3를 인산화해 STAT가 핵으로 이동하고 증식과 생존 유전자를 켠다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S59"
+          ]
+        },
+        {
+          "text": "3단계. SOCS1, SOCS3, PTPN1, SH2B3, CBL이 음성 되먹임으로 JAK2를 끈다. 병적 상태에서는 V617F, CALR, MPL 변이가 사이토카인 없이 이 축을 상시 켠다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S56",
+            "S41",
+            "S42",
+            "S39"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "SIGNOR(O60674 관계 159행 중 대표 항목과 약물 1건), Reactome(UniProt 매핑 39개 경로 중 EPO와 STAT5)에서 생성했다. evidence_level은 SIGNOR 관계 점수가 0.7 이상이면 상, 0.4 이상 0.7 미만이면 중, 0.4 미만이면 하로 작성자가 임의 변환했고(스키마에 변환 기준이 없다), Reactome은 큐레이션 경로로 보고 상으로 두었다. 마우스(10090)로 기재된 SH2B3 항목은 context_dependent로 표시했다. 인산화 자리 단위 중복 행은 대표 하나로 합쳤다. WikiPathways는 조회하지 못했다.",
+        "edges": [
+          {
+            "source": "JAK2",
+            "target": "STAT5A",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "티로신 인산화. SIGNOR 점수 0.873",
+            "db_id": "SIGNOR-249507"
+          },
+          {
+            "source": "JAK2",
+            "target": "STAT5B",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "SIGNOR 점수 0.872",
+            "db_id": "SIGNOR-56894"
+          },
+          {
+            "source": "JAK2",
+            "target": "STAT3",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr705 인산화. SIGNOR 점수 0.828",
+            "db_id": "SIGNOR-236463"
+          },
+          {
+            "source": "JAK2",
+            "target": "EPOR",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "수용체 티로신 인산화. SIGNOR 점수 0.821",
+            "db_id": "SIGNOR-251349"
+          },
+          {
+            "source": "LEPR",
+            "target": "JAK2",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "SIGNOR 점수 0.785",
+            "db_id": "SIGNOR-263491"
+          },
+          {
+            "source": "SOCS1",
+            "target": "JAK2",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "유비퀴틴화로 불안정화. SIGNOR 점수 0.805",
+            "db_id": "SIGNOR-118407"
+          },
+          {
+            "source": "SOCS3",
+            "target": "JAK2",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "결합해 활성 억제. SIGNOR 점수 0.806",
+            "db_id": "SIGNOR-255329"
+          },
+          {
+            "source": "PTPN1",
+            "target": "JAK2",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "탈인산화. SIGNOR 점수 0.807",
+            "db_id": "SIGNOR-248405"
+          },
+          {
+            "source": "SH2B3",
+            "target": "JAK2",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": true,
+            "note": "결합해 활성 억제. SIGNOR 점수 0.662, 기재 종이 마우스(10090)라 맥락 의존으로 표시",
+            "db_id": "SIGNOR-260075"
+          },
+          {
+            "source": "CBL",
+            "target": "JAK2",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "유비퀴틴화로 불안정화. SIGNOR 점수 0.605",
+            "db_id": "SIGNOR-278538"
+          },
+          {
+            "source": "JAK2",
+            "target": "PRMT5",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr297 인산화. SIGNOR 점수 0.706",
+            "db_id": "SIGNOR-171994"
+          },
+          {
+            "source": "JAK2",
+            "target": "EZH2",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "Tyr641 인산화. SIGNOR 점수 0.522",
+            "db_id": "SIGNOR-202711"
+          },
+          {
+            "source": "ruxolitinib",
+            "target": "JAK2",
+            "effect": "억제",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "화학 저해. SIGNOR 점수 0.8",
+            "db_id": "SIGNOR-206670"
+          },
+          {
+            "source": "에리트로포이에틴 신호",
+            "target": "STAT5 (JAK2 경유)",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "reactome",
+            "context_dependent": false,
+            "note": "Reactome Erythropoietin activates STAT5. 경로 소속 확인이며 개별 반응 방향은 확인하지 않음",
+            "db_id": "R-HSA-9027283"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 상태에서는 수용체 결합 후 JAK2 활성이 JH2와 SOCS, PTPN1 되먹임으로 조절되고, 병적 상태에서는 V617F, CALR, MPL 변이가 사이토카인 없이 JAK2-STAT5 축을 켠다. Type I(활성형), Type II(비활성형), JH2 선택형 억제제의 작용 지점을 함께 표시",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "V617F가 체세포 획득 기능 변이로 PV, ET, 골수섬유증과 인과로 연결되고 서로 다른 4개 연구진이 2005년에 독립 재현했다(PV 97퍼센트, 71/73). 엑손 12 변이가 V617F 음성 PV를 추가로 설명한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S39",
+            "S43",
+            "S44",
+            "S45"
+          ]
+        },
+        {
+          "text": "Open Targets 연관 상위가 진성적혈구증가증(0.82), 일차 골수섬유증(0.76)이며 유전 연관, 체세포 변이, 임상 데이터소스가 모두 높다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        },
+        {
+          "text": "Open Targets 유전자 제약 지표에서 기능 상실 상한 oe 0.74로 중등도 제약이다. 사람에서 JAK2 기능 상실 질환은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "인과 근거는 대부분 체세포 획득 기능 변이이며 억제 방향의 생식세포 유전 근거(기능 상실 보호 변이 등)는 확인하지 못했다. 염증성 장질환의 GWAS 신호는 방향이 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 체세포 드라이버로서는 상이며 기준의 상 정의(희귀변이 획득 기능이 인과, 독립 재현)를 충족한다. 상향 1단계 보정에 쓰는 것은 이 등급이나 검증 수준이 이미 상이라 쓰지 않았다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "MPN 체세포 JAK2 V617F와 엑손 12 변이",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "독립 재현된 체세포 획득 기능 변이.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S40",
+                "S39",
+                "S43",
+                "S44",
+                "S45"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "염증성 장질환 GWAS 연관",
+          "grade": "중",
+          "basis": [
+            {
+              "text": "게놈 수준 연관 신호이나 방향은 미확인.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S34"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "MPN 체세포 JAK2 V617F와 엑손 12 변이"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "염증성 장질환 GWAS 연관"
+        }
+      },
+      "indication_support": {
+        "value": "지지",
+        "note": "체세포 JAK2 V617F가 치료 대상 질환(PV, ET, PMF)의 드라이버로 확립되어 억제 적응증을 지지한다. GVHD 적응증은 유전 근거와 무관하다.",
+        "source_ids": [
+          "S40",
+          "S39",
+          "S43",
+          "S44"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "V617F를 발현시킨 마우스 골수이식 모델에서 JAK2 억제가 적혈구용적과 비장종대를 줄였다. TG101348(fedratinib)은 JAK2 IC50 약 3 nM이며 INCB018424는 V617F 양성 Ba/F3 세포 IC50 127 nM, PV 환자 유래 적혈구 콜로니 IC50 67 nM(정상 400 nM 초과)이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53",
+            "S36"
+          ]
+        },
+        {
+          "text": "CYT387은 마우스 MPN에서 백혈구, 헤마토크릿, 비장을 정상화했다. 같은 질환 모델에 약물 계열 3가지가 반복 재현되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S53",
+            "S36"
+          ]
+        },
+        {
+          "text": "Type II 억제제 CHZ868이 Type I이 효과 없는 CRLF2 B-ALL의 사람 및 마우스 모델에서 생존을 개선했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S54"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "전임상에서도 억제제 중단 시 MPN이 재발했고 V617F 세포가 지속되었으며, JAK-STAT 이질이량체 활성으로 내성이 생겼다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 기능 획득(변이 발현 모델)과 약리 억제가 모두 표현형을 바꾸고 3개 이상 독립 모델에서 재현되어 상으로 제안한다. 유전적 제거(Jak2 결손)의 표현형은 이번 조회에서 일부만 확인했다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "무작위 3상에서 1차 평가변수를 충족했다. COMFORT-I(비장 반응 41.9퍼센트 대 0.7퍼센트, 사망 위험비 0.50), COMFORT-II(48주 28퍼센트 대 0퍼센트), RESPONSE(21퍼센트 대 1퍼센트), REACH2(62퍼센트 대 39퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S15",
+            "S21",
+            "S22"
+          ],
+          "note": "서로 다른 임상의 수치로 직접 비교가 아니다."
+        },
+        {
+          "text": "fedratinib(JAKARTA), momelotinib(MOMENTUM), pacritinib(PERSIST-2)도 무작위 대조 3상에서 평가변수를 충족해 약물 간 독립 재현이 이루어졌다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S19",
+            "S20"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "V617F 선택형과 Type II는 임상 효능 자료가 공개되지 않았다. 승인 약물의 근거는 JAK2 단독이 아닌 JAK1/2 또는 다중 키나제 억제 약물의 것이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S6",
+            "S7"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "Type I ATP 경쟁형 약물 기준이며 가장 앞선 범위다. 승인 약물이 JAK2 단독 선택적이 아니므로 JAK2 단독 억제의 PoC로 보려면 fedratinib(JAK2 선택형 설계, 약 3 nM)의 JAKARTA가 가장 가깝다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "골수섬유증(Type I ATP 경쟁형)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "COMFORT-I, COMFORT-II, JAKARTA, MOMENTUM, PERSIST-2 무작위 3상.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S2",
+                "S15",
+                "S18",
+                "S19",
+                "S20"
+              ]
+            }
+          ],
+          "representative": true,
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "진성적혈구증가증(ruxolitinib)",
+          "grade": "상",
+          "basis": [
+            {
+              "text": "RESPONSE 무작위 3상.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S21"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "scope_type": "modality",
+          "scope": "Type II와 V617F 선택형 JH2",
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "공개된 임상 효능 자료 없음.",
+              "kind": "analysis",
+              "certainty": "estimate",
+              "source_ids": [
+                "S6",
+                "S5",
+                "S7"
+              ]
+            }
+          ],
+          "representative": false,
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "골수섬유증(Type I ATP 경쟁형)"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "진성적혈구증가증(ruxolitinib)"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "V617F 마우스 모델은 골수이식이나 knock-in 모델이며 사람 MPN의 클론 진화, 병용 변이, 장기 경과를 재현하지 못한다. 억제제 중단 후 재발은 마우스에서도 보고되어 질병 수식 약물의 평가가 어렵다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12",
+          "S53"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "약물의 종간 결합 선택성과 JAK2 서열 보존도는 이번 조회에서 확인하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "FDA 비임상 리뷰 문서와 각 약물 논문의 비임상 항에서 확인할 것. TG101348과 INCB018424이 마우스 V617F 모델에서 효과를 보였다는 점만 확인했다."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "pSTAT5와 pSTAT3가 전임상 약력학 지표였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S53",
+          "S36"
+        ]
+      },
+      {
+        "text": "ACVR1 하류 SMAD 신호와 헵시딘 억제가 pacritinib의 빈혈 기전 지표로 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S55"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "momelotinib은 JAK1/2 약물임에도 SIMPLIFY-1에서 증상 비열등성을 충족하지 못했고, MOMENTUM에서는 danazol 대비 증상 반응이 우세했다. 대조군과 모집단(JAK 저해제 미치료 대 치료 후)이 달라 직접 비교가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S25",
+          "S19"
+        ]
+      },
+      {
+        "text": "fedratinib은 3상 JAKARTA에서 효능을 보였으나 ClinicalTrials.gov 상태가 TERMINATED이고 라벨에 뇌병증 boxed warning이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S18",
+          "S60",
+          "S8"
+        ]
+      },
+      {
+        "text": "pacritinib의 PERSIST 시험 2건이 모두 TERMINATED이나 이후 가속승인을 받았다. 승인 근거는 비장 용적 감소다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S23",
+          "S24",
+          "S9"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "V617F 선택형 약물이 클론 감소와 질병 수식을 일으켜 생존이나 섬유화 진행을 바꾸는가. 현재 임상 효능 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "text": "Type II 억제가 Type I 억제 실패 환자에서 의미 있는 반응을 만드는가. 1상 용량 선택 단계다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S6",
+          "S3"
+        ]
+      },
+      {
+        "text": "CALR 변이와 MPL 변이 MPN에서 JAK2 선택형(JH2)이 효과를 보일 수 있는가. JH2 선택형은 V617F 양성 환자만 등록한다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S7",
+          "S5"
+        ]
+      },
+      {
+        "text": "승인 JAK 약물 간 효능 차이가 JAK2 선택성의 차이인지 ACVR1, IRAK1, FLT3 등 부가 표적의 차이인지 직접 비교 자료가 없다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S55",
+          "S61"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "ruxolitinib (JAKAFI, JAKAFI XR). JAK1과 JAK2 이중 저해, Type I",
+        "binding_site": "JH1 키나제 도메인 ATP 결합 부위(활성 형태)",
+        "resistance": "JAK2 V617F 클론이 지속되고 JAK1, JAK2, TYK2 이질이량체 활성으로 지속성이 생길 수 있다(전임상)",
+        "assessment": {
+          "text": "JAK1과 JAK2를 함께 억제한다. 선택성 차이의 기준점이며 ACVR1 IC50이 1000 nM 초과로 ACVR1은 억제하지 않는다. 승인 근거가 가장 많고 MF, PV, 급성과 만성 GVHD 적응증을 가진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S55",
+            "S49"
+          ],
+          "note": "IC50는 서로 다른 논문의 측정이라 약물 간 직접 비교가 아니다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "fedratinib (INREBIC). JAK2 선택 설계, Type I",
+        "binding_site": "JH1 키나제 도메인 ATP 결합 부위",
+        "resistance": "라벨 내성 기전은 확인하지 않음",
+        "assessment": {
+          "text": "JAK2 선택 억제제로 개발되었고(JAK2 IC50 약 3 nM, Wernig) JAKARTA에서 JAK 저해제 미치료 MF의 24주 비장 반응 47퍼센트(위약 1퍼센트)였다. ACVR1 IC50은 273 nM로 보고되었다. 뇌병증 boxed warning이 있고 FLT3나 BRD4 같은 추가 표적은 이번에 원문으로 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S53",
+            "S18",
+            "S55",
+            "S8"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "pacritinib (VONJO). JAK2와 FLT3와 IRAK1, ACVR1 억제, Type I",
+        "binding_site": "JH1 키나제 도메인 ATP 결합 부위",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "JAK2/FLT3 억제제(Hart)이며 JAK2/IRAK1 억제제로도 기술된다. ACVR1 IC50이 16.7 nM로 momelotinib(52.5), fedratinib(273), ruxolitinib(1000 초과)보다 강력하다. 혈소판 5만/uL 미만 MF에서 가속승인을 받았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S61",
+            "S55",
+            "S9"
+          ],
+          "note": "IC50는 한 논문(회사 연구진 포함)의 측정이다."
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "momelotinib (OJJAARA). JAK1과 JAK2와 ACVR1 억제, Type I",
+        "binding_site": "JH1 키나제 도메인 ATP 결합 부위, ACVR1 키나제",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "JAK1, JAK2, TYK2를 저 나노몰에서 억제하고 추가 표적이 적다고 보고되었다(Tyner). ACVR1 억제로 헵시딘을 낮춰 빈혈을 개선하는 가설이다. MOMENTUM에서 JAK 저해제 치료 후 빈혈 MF의 증상 반응 25퍼센트(danazol 9퍼센트)였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S55",
+            "S19",
+            "S10"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "Type II JAK2 저해제 (AJ1-11095, LY5830966)",
+        "binding_site": "JAK2 비활성 형태 안정화(Type I과 다른 구조)",
+        "resistance": "Type I 억제제 실패 후 환자를 겨냥. 내성 기전 자료 없음",
+        "assessment": {
+          "text": "승인된 JAK2 억제제와 다른 JAK2 구조를 겨냥하는 1상 경구 약물이다. 전임상 개념은 CHZ868이 B-ALL에서 보였다. MF 임상 효능 자료는 공개되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S54",
+            "S6"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "modality": "V617F 선택형 JH2 저해제 (INCB160058, PRT12396)",
+        "binding_site": "변이 JH2 가성키나제 도메인의 깊은 주머니",
+        "resistance": "JH2 선택형의 내성 기전은 자료 없음. V617F 음성(CALR, MPL) MPN에는 적용 불가",
+        "assessment": {
+          "text": "V617F 양성 환자만 등록하는 1상 2건이 있고 Prelude는 JH2 깊은 주머니 결합을 설명한다. 야생형 JAK2 보존은 가설이다. JH2 결합 화합물의 구조 연구가 계속 보고된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4",
+            "S7",
+            "S5",
+            "S62",
+            "S35"
+          ],
+          "note": "회사 설명은 보도자료 기준."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "JAK/ROCK 이중 저해제 (rovadicitinib, TQ05105)",
+        "binding_site": "JAK1/2와 ROCK1/2 키나제",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "JAK1/2-STAT3/5와 ROCK1/2를 함께 억제하는 약물이라 JAK2 단독 표적이 아니다. 임상 근거(중국 MF 승인 보도, cGVHD 3상)는 이중 저해의 결과이며 JAK2 단독 억제의 근거로 쓰지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S33",
+            "S63"
+          ]
+        },
+        "variant_ids": [
+          "V5"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 JAK2가 대부분의 조직에서 보편적으로 발현한다고 기재한다. 조직별 정량은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "마우스 표현형이 조혈계(적혈구, 거핵구, 골수전구세포)에 집중한다. 에리트로포이에틴과 트롬보포이에틴 신호가 JAK2에 의존해 빈혈과 혈소판감소가 표적 독성으로 예상된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S57",
+            "S38"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "COMFORT-I에서 빈혈과 혈소판감소가 가장 흔한 이상반응이었으나 약물 중단은 각 1명이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "PERSIST-2에서 3/4등급 혈소판감소가 pacritinib군 31퍼센트와 32퍼센트, 대조군 18퍼센트, 빈혈은 27퍼센트와 22퍼센트 대 14퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20"
+          ]
+        },
+        {
+          "text": "MOMENTUM에서 3등급 이상 빈혈이 momelotinib군 61퍼센트, danazol군 75퍼센트였고 혈소판감소는 28퍼센트 대 26퍼센트였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S19"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "fedratinib 라벨은 Wernicke를 포함한 뇌병증 boxed warning과 빈혈, 혈소판감소, 위장관, 간, 아밀라제와 리파제, 포도막염, MACE, 혈전증 경고를 둔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "text": "pacritinib 라벨은 출혈, 설사, 혈소판감소, QT 연장, MACE, 혈전증, 이차 악성종양을 경고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        },
+        {
+          "text": "momelotinib 라벨은 감염과 B형간염 재활성화, 혈소판감소와 호중구감소, 간독성, 중증 피부 이상반응, MACE, 혈전증을 경고한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "치료역은 산출하지 못했다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "혈소판이 낮은 환자에서 조혈 독성이 투여 용량을 제한한다는 정성 근거만 있다(PERSIST-2). 비율이나 노출 한계는 계산하지 않았다."
+      },
+      "toxicity_items": [
+        {
+          "event": "3/4등급 혈소판감소",
+          "rate": "31퍼센트(1일 1회군), 32퍼센트(1일 2회군) 대 대조군 18퍼센트",
+          "drug": "pacritinib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "PERSIST-2 중 혈소판 10만/uL 이하 MF 대상 보고. 귀속은 JAK2의 TPO 신호 억제로 해석한 것이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "event": "3등급 이상 빈혈",
+          "rate": "61퍼센트(momelotinib) 대 75퍼센트(danazol)",
+          "drug": "momelotinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "MOMENTUM 보고. 질환 자체의 빈혈이 섞여 약물 귀속은 구분하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "event": "혈소판감소",
+          "rate": "33퍼센트 대 18퍼센트(대조군)",
+          "drug": "ruxolitinib",
+          "attribution": "on_target",
+          "basis": {
+            "text": "REACH2 이상반응 보고. 귀속은 JAK2의 TPO 신호 억제로 해석한 것이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          },
+          "variant_ids": [
+            "V5"
+          ]
+        },
+        {
+          "event": "뇌병증(Wernicke 포함)",
+          "rate": "미확인",
+          "drug": "fedratinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 boxed warning. 발생률과 기전은 이번에 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "event": "출혈",
+          "rate": "미확인",
+          "drug": "pacritinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고 및 주의 1번 항목.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "JAK2 V617F 보유율. PV",
+          "value": "97",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "PV 환자 73명 중 71명",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "numerator": "71",
+          "denominator": "73",
+          "note": "2005년 소규모 초기 코호트이며 인구 기반 빈도가 아니다."
+        },
+        {
+          "name": "JAK2 V617F 보유율. ET",
+          "value": "57",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "ET 환자 51명 중 29명",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "numerator": "29",
+          "denominator": "51",
+          "note": "소규모 초기 코호트."
+        },
+        {
+          "name": "JAK2 V617F 보유율. 특발 골수섬유증",
+          "value": "50",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "환자 16명 중 8명",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "numerator": "8",
+          "denominator": "16",
+          "note": "표본이 매우 작다."
+        },
+        {
+          "name": "CALR 변이 보유율. JAK2와 MPL 비변이 ET",
+          "value": "67",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "JAK2와 MPL 비변이 ET",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "전체 ET가 아니라 JAK2와 MPL 비변이 하위군 내 비율이다. PV에서는 검출되지 않았다."
+        },
+        {
+          "name": "CALR 변이 보유율. JAK2와 MPL 비변이 PMF",
+          "value": "88",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "JAK2와 MPL 비변이 PMF",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41"
+          ],
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "전체 PMF가 아니라 하위군 내 비율이다."
+        },
+        {
+          "name": "MPL W515L 보유율. V617F 음성 골수섬유증",
+          "value": "9",
+          "unit": "퍼센트",
+          "arm": "해당 없음",
+          "population": "V617F 음성 골수섬유증 45명 중 4명",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S42"
+          ],
+          "variant_ids": [
+            "V4"
+          ],
+          "numerator": "4",
+          "denominator": "45",
+          "note": "소규모 초기 코호트."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "ruxolitinib (JAKAFI)",
+          "criterion": "JAK2 변이 요건 없음. MF는 중간 또는 고위험, PV는 hydroxyurea 반응 부족 또는 불내성",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S49"
+          ],
+          "note": "COMFORT 시험은 변이 보유와 무관하게 등록했다.",
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "program": "fedratinib (INREBIC)",
+          "criterion": "JAK2 변이 요건 없음. 중간-2 또는 고위험 MF",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S8"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "program": "pacritinib (VONJO)",
+          "criterion": "JAK2 변이 요건 없음. 중간 또는 고위험 MF와 혈소판 50x10^9/L 미만",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S9"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "program": "momelotinib (OJJAARA)",
+          "criterion": "JAK2 변이 요건 없음. 중간 또는 고위험 MF와 빈혈",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S10"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "program": "AJ1-11095 (LY5830966, Type II)",
+          "criterion": "JAK2 변이 상태 무관. Type I JAK2 저해제 실패 또는 재발",
+          "assay": "해당 없음",
+          "source_ids": [
+            "S6"
+          ],
+          "note": "ClinicalTrials.gov 등록 기준. 일부 코호트는 JAK2 저해제 미치료 MF이다.",
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "program": "INCB160058",
+          "criterion": "JAK2V617F 변이 문서화(지역 검사실)",
+          "assay": "지역 검사실 변이 검사",
+          "source_ids": [
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "PRT12396",
+          "criterion": "JAK2 V617 변이 문서화",
+          "assay": "미확인",
+          "source_ids": [
+            "S7"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 JAK 저해제 4종은 라벨상 변이 검사를 요건으로 두지 않는다. V617F 선택형 약물은 변이 검사가 선별 조건이다. FDA 승인 동반진단 여부는 이번에 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S8",
+            "S9",
+            "S10",
+            "S5",
+            "S7"
+          ],
+          "note": "동반진단 제품명 미확인."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 대상 환자 수",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "MF, PV, ET 및 변이별",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "산출하려면 질환별 연간 환자 수와 변이 빈도를 곱해야 하나 환자 수 출처를 이번에 확보하지 못했다. 추정하지 않는다. 확보 시 산출식(질환별 환자 수 x 변이 빈도 x 치료 차수 해당 비율)을 함께 적을 것."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "JAK2를 표적으로 하거나 JAK2가 주 표적군에 속하는 소분자만 센다. 승인 4종은 모두 Type I이며 선택성이 다르다. ruxolitinib은 JAK1/2, fedratinib은 JAK2 선택 설계, pacritinib은 JAK2/FLT3/IRAK1과 ACVR1, momelotinib은 JAK1/2와 ACVR1이다(약물 간 IC50는 서로 다른 논문의 측정이라 직접 비교가 아니다). rovadicitinib은 JAK/ROCK 이중 저해제라 JAK2 단독 표적이 아니다. 중국과 기타 지역의 JAK 저해제(예: flonoltinib 등)는 ClinicalTrials.gov 검색에서 확인하지 못했거나 조사하지 않았다. 변이 CALR 항체 INCA033989는 JAK2를 표적으로 하지 않아 포함하지 않았다.",
+      "programs": [
+        {
+          "drug": "ruxolitinib (JAKAFI, JAKAFI XR)",
+          "company": "Incyte",
+          "modality": "JAK1/2 Type I ATP 경쟁형 소분자",
+          "highest_phase": "승인",
+          "line": "MF, PV 2차, GVHD",
+          "indication": "MF, PV, 급성과 만성 GVHD",
+          "key_trials": [
+            "NCT00952289",
+            "NCT00934544",
+            "NCT01243944",
+            "NCT02913261",
+            "NCT03112603"
+          ],
+          "status": "FDA 승인(NDA 202192, 2011-11-16). 서방형 JAKAFI XR 승인(NDA 217180, 2026-05-01)",
+          "source_ids": [
+            "S26",
+            "S49",
+            "S2",
+            "S21",
+            "S22"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5"
+          ],
+          "approved_regions": [
+            "미국"
+          ],
+          "note": "REACH 시험의 후원사 표기는 Novartis다. 미국 외 권리 보유자는 이번에 확인하지 않았다."
+        },
+        {
+          "drug": "fedratinib (INREBIC)",
+          "company": "Bristol Myers Squibb",
+          "modality": "JAK2 선택 설계 Type I ATP 경쟁형 소분자",
+          "highest_phase": "승인",
+          "line": "MF 1차 또는 2차",
+          "indication": "중간-2 또는 고위험 MF",
+          "key_trials": [
+            "NCT01437787"
+          ],
+          "status": "FDA 승인(NDA 212327, 2019-08-16). boxed warning(뇌병증)",
+          "source_ids": [
+            "S27",
+            "S8",
+            "S18"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "pacritinib (VONJO)",
+          "company": "Sobi",
+          "modality": "JAK2, FLT3, IRAK1, ACVR1 Type I ATP 경쟁형 소분자",
+          "highest_phase": "승인",
+          "line": "혈소판 5만/uL 미만 MF",
+          "indication": "중간 또는 고위험 MF, 혈소판 50x10^9/L 미만",
+          "key_trials": [
+            "NCT01773187",
+            "NCT02055781"
+          ],
+          "status": "FDA 가속승인(NDA 208712, 2022-02-28). 확증 시험 조건",
+          "source_ids": [
+            "S28",
+            "S9",
+            "S20"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "momelotinib (OJJAARA)",
+          "company": "GSK",
+          "modality": "JAK1, JAK2, ACVR1 Type I ATP 경쟁형 소분자",
+          "highest_phase": "승인",
+          "line": "빈혈 동반 MF",
+          "indication": "중간 또는 고위험 MF, 빈혈 동반",
+          "key_trials": [
+            "NCT04173494",
+            "NCT01969838"
+          ],
+          "status": "FDA 승인(NDA 216873, 2023-09-15)",
+          "source_ids": [
+            "S29",
+            "S10",
+            "S19"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ],
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "gecacitinib (jaktinib)",
+          "company": "Suzhou Zelgen Biopharmaceuticals",
+          "modality": "JAK 저해제(Type 분류 미확인)",
+          "highest_phase": "승인",
+          "line": "JAK 저해제 미치료 MF",
+          "indication": "중간-2 또는 고위험 MF",
+          "key_trials": [
+            "NCT04617028"
+          ],
+          "status": "중국 승인 보도(2025-05-29 기사). 3상 완료, hydroxycarbamide 대조",
+          "source_ids": [
+            "S32",
+            "S30",
+            "S31"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ],
+          "approved_regions": [
+            "중국"
+          ],
+          "note": "NMPA 원문 미열람. 결합 방식과 선택성은 확인하지 않았다."
+        },
+        {
+          "drug": "rovadicitinib (TQ05105)",
+          "company": "Chia Tai Tianqing(Sino Biopharm 계열)",
+          "modality": "JAK1/2와 ROCK1/2 이중 저해(JAK2 단독 아님)",
+          "highest_phase": "승인",
+          "line": "MF(중국), 만성 GVHD 3차 이상",
+          "indication": "MF, 만성 GVHD",
+          "key_trials": [
+            "NCT05020652",
+            "NCT06300320",
+            "NCT06682169"
+          ],
+          "status": "Fierce 보도 기준 중국 MF 승인(2026-02). cGVHD 3상 진행 중, Sanofi와 글로벌 라이선스",
+          "source_ids": [
+            "S14",
+            "S33",
+            "S63"
+          ],
+          "variant_ids": [
+            "V5",
+            "V1"
+          ],
+          "approved_regions": [
+            "중국"
+          ],
+          "note": "이 약물은 JAK2 단독 표적이 아니므로 JAK2 표적 가치의 근거로 쓰지 않는다. 중국 승인은 당사자 원문 미열람."
+        },
+        {
+          "drug": "AJ1-11095 (LY5830966)",
+          "company": "Eli Lilly(인수한 Ajax Therapeutics)",
+          "modality": "Type II JAK2 저해제",
+          "highest_phase": "1상",
+          "line": "Type I JAK2 저해제 실패 후 MF",
+          "indication": "MF, 고위험 PV",
+          "key_trials": [
+            "NCT06343805"
+          ],
+          "status": "1상 모집 중. 용량 선택과 개념검증을 2026년 중 예상(회사)",
+          "source_ids": [
+            "S3",
+            "S6"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "drug": "INCB160058",
+          "company": "Incyte",
+          "modality": "JAK2 V617F 선택형 JH2 저해제",
+          "highest_phase": "1상",
+          "line": "JAK2V617F 양성 MPN",
+          "indication": "MF, PV, ET",
+          "key_trials": [
+            "NCT06313593"
+          ],
+          "status": "1상 active, not recruiting. ASH 2025에 포스터 제목 2건",
+          "source_ids": [
+            "S5",
+            "S52"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "PRT12396",
+          "company": "Prelude Therapeutics",
+          "modality": "JAK2 V617F 선택형 JH2 저해제",
+          "highest_phase": "1상",
+          "line": "JAK2 V617 양성 PV와 MF",
+          "indication": "PV, MF",
+          "key_trials": [
+            "NCT07469891"
+          ],
+          "status": "1상 모집 중(시작 2026-04-29). Incyte 옵션 계약 대상 여부는 보도자료에 명시되지 않음",
+          "source_ids": [
+            "S7",
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "ruxolitinib (COMFORT-I, MF)",
+        "trial_id": "NCT00952289",
+        "metrics": [
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(24주)",
+            "value": "41.9",
+            "unit": "퍼센트",
+            "arm": "ruxolitinib",
+            "population": "중간-2 또는 고위험 MF(155명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "trial_id": "NCT00952289"
+          },
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(24주)",
+            "value": "0.7",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "같은 임상(154명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "trial_id": "NCT00952289"
+          },
+          {
+            "name": "사망 위험비",
+            "value": "0.50",
+            "unit": "위험비",
+            "arm": "ruxolitinib 대 위약",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ],
+            "trial_id": "NCT00952289",
+            "ci": "95% CI 0.25-0.98"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "빈혈과 혈소판감소가 가장 흔했고 중단은 각 1명이었다. 이상반응 중단률은 11.0퍼센트 대 10.6퍼센트였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ruxolitinib (COMFORT-II, MF)",
+        "trial_id": "NCT00934544",
+        "metrics": [
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(48주)",
+            "value": "28",
+            "unit": "퍼센트",
+            "arm": "ruxolitinib",
+            "population": "중간-2 또는 고위험 MF(219명 중)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "trial_id": "NCT00934544"
+          },
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(48주)",
+            "value": "0",
+            "unit": "퍼센트",
+            "arm": "최선의 가용 치료",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "trial_id": "NCT00934544"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 혈액 이상은 혈소판감소와 빈혈이 가장 흔했으며 용량 조절, 중단, 수혈로 관리되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ruxolitinib (RESPONSE, PV)",
+        "trial_id": "NCT01243944",
+        "metrics": [
+          {
+            "name": "복합 평가변수(헤마토크릿 조절과 비장 35퍼센트 감소, 32주)",
+            "value": "21",
+            "unit": "퍼센트",
+            "arm": "ruxolitinib",
+            "population": "hydroxyurea 부적응 PV(110명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "trial_id": "NCT01243944",
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          },
+          {
+            "name": "복합 평가변수(헤마토크릿 조절과 비장 35퍼센트 감소, 32주)",
+            "value": "1",
+            "unit": "퍼센트",
+            "arm": "표준 치료",
+            "population": "같은 임상(112명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "trial_id": "NCT01243944",
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 수치는 초록에서 확인하지 않았다. 미확인.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S21"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "fedratinib 400 mg (JAKARTA, MF)",
+        "trial_id": "NCT01437787",
+        "metrics": [
+          {
+            "name": "비장 용적 반응율(24주)",
+            "value": "47",
+            "unit": "퍼센트",
+            "arm": "fedratinib 400 mg",
+            "population": "JAK 저해제 미치료 중간-2 또는 고위험 MF",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "trial_id": "NCT01437787"
+          },
+          {
+            "name": "비장 용적 반응율(24주)",
+            "value": "1",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "trial_id": "NCT01437787"
+          },
+          {
+            "name": "증상 반응율(24주)",
+            "value": "40",
+            "unit": "퍼센트",
+            "arm": "fedratinib 400 mg",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "trial_id": "NCT01437787"
+          },
+          {
+            "name": "증상 반응율(24주)",
+            "value": "9",
+            "unit": "퍼센트",
+            "arm": "위약",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ],
+            "trial_id": "NCT01437787"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "설사, 구역, 빈혈, 구토가 흔했고 400 mg군에서 Wernicke 뇌병증은 없었다고 보고되었다. 라벨에는 뇌병증 boxed warning이 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "pacritinib (PERSIST-2, MF 혈소판 감소)",
+        "trial_id": "NCT02055781",
+        "metrics": [
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(24주, 두 군 합산)",
+            "value": "18",
+            "unit": "퍼센트",
+            "arm": "pacritinib",
+            "population": "혈소판 10만/uL 이하 MF",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "trial_id": "NCT02055781"
+          },
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(24주)",
+            "value": "3",
+            "unit": "퍼센트",
+            "arm": "최선의 가용 치료",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "trial_id": "NCT02055781"
+          },
+          {
+            "name": "증상 50퍼센트 이상 감소율(1일 2회군)",
+            "value": "32",
+            "unit": "퍼센트",
+            "arm": "pacritinib 200 mg 1일 2회",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "trial_id": "NCT02055781"
+          },
+          {
+            "name": "증상 50퍼센트 이상 감소율",
+            "value": "14",
+            "unit": "퍼센트",
+            "arm": "최선의 가용 치료",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "trial_id": "NCT02055781"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3/4등급 혈소판감소 31퍼센트와 32퍼센트(대조군 18퍼센트), 이상반응 중단 14퍼센트와 9퍼센트(대조군 4퍼센트).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "momelotinib (MOMENTUM, 빈혈 MF)",
+        "trial_id": "NCT04173494",
+        "metrics": [
+          {
+            "name": "증상 50퍼센트 이상 감소율(24주)",
+            "value": "25",
+            "unit": "퍼센트",
+            "arm": "momelotinib",
+            "population": "JAK 저해제 노출 후 빈혈 MF(130명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "trial_id": "NCT04173494",
+            "ci": "차이 16퍼센트포인트, 95% CI 6-26"
+          },
+          {
+            "name": "증상 50퍼센트 이상 감소율(24주)",
+            "value": "9",
+            "unit": "퍼센트",
+            "arm": "danazol",
+            "population": "같은 임상(65명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "trial_id": "NCT04173494"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "3등급 이상 빈혈 61퍼센트 대 75퍼센트, 혈소판감소 28퍼센트 대 26퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "momelotinib 대 ruxolitinib (SIMPLIFY-1)",
+        "trial_id": "NCT01969838",
+        "metrics": [
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(24주)",
+            "value": "26.5",
+            "unit": "퍼센트",
+            "arm": "momelotinib",
+            "population": "JAK 저해제 미치료 MF",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "trial_id": "NCT01969838"
+          },
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(24주)",
+            "value": "29",
+            "unit": "퍼센트",
+            "arm": "ruxolitinib",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "trial_id": "NCT01969838"
+          },
+          {
+            "name": "증상 50퍼센트 이상 감소율",
+            "value": "28.4",
+            "unit": "퍼센트",
+            "arm": "momelotinib",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "trial_id": "NCT01969838"
+          },
+          {
+            "name": "증상 50퍼센트 이상 감소율",
+            "value": "42.2",
+            "unit": "퍼센트",
+            "arm": "ruxolitinib",
+            "population": "같은 임상",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "trial_id": "NCT01969838"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 수치는 확인하지 않았다. 미확인.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S25"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "ruxolitinib (REACH2, 급성 GVHD)",
+        "trial_id": "NCT02913261",
+        "metrics": [
+          {
+            "name": "day 28 전체 반응률",
+            "value": "62",
+            "unit": "퍼센트",
+            "arm": "ruxolitinib",
+            "population": "스테로이드 불응 급성 GVHD(154명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "trial_id": "NCT02913261",
+            "ci": "오즈비 2.64, 95% CI 1.65-4.22",
+            "variant_ids": [
+              "V5"
+            ]
+          },
+          {
+            "name": "day 28 전체 반응률",
+            "value": "39",
+            "unit": "퍼센트",
+            "arm": "연구자 선택 요법",
+            "population": "같은 임상(155명)",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "trial_id": "NCT02913261",
+            "variant_ids": [
+              "V5"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "혈소판감소 33퍼센트 대 18퍼센트, 빈혈 30퍼센트 대 28퍼센트, 거대세포바이러스 감염 26퍼센트 대 21퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "최선의 가용 치료(COMFORT-II 대조군)",
+        "trial_id": "NCT00934544",
+        "metrics": [
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(48주)",
+            "value": "0",
+            "unit": "퍼센트",
+            "arm": "최선의 가용 치료",
+            "population": "MF",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15"
+            ],
+            "trial_id": "NCT00934544"
+          }
+        ],
+        "source_ids": [
+          "S15"
+        ]
+      },
+      {
+        "regimen": "danazol(MOMENTUM 대조군, JAK 저해제 노출 후 빈혈 MF)",
+        "trial_id": "NCT04173494",
+        "metrics": [
+          {
+            "name": "증상 50퍼센트 이상 감소율(24주)",
+            "value": "9",
+            "unit": "퍼센트",
+            "arm": "danazol",
+            "population": "빈혈 MF",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "trial_id": "NCT04173494"
+          }
+        ],
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "regimen": "ruxolitinib(SIMPLIFY-1 대조군, JAK 저해제 미치료 MF)",
+        "trial_id": "NCT01969838",
+        "metrics": [
+          {
+            "name": "비장 용적 35퍼센트 이상 감소율(24주)",
+            "value": "29",
+            "unit": "퍼센트",
+            "arm": "ruxolitinib",
+            "population": "MF",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25"
+            ],
+            "trial_id": "NCT01969838"
+          }
+        ],
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "regimen": "표준 치료(RESPONSE 대조군, PV)",
+        "trial_id": "NCT01243944",
+        "metrics": [
+          {
+            "name": "복합 평가변수(32주)",
+            "value": "1",
+            "unit": "퍼센트",
+            "arm": "표준 치료",
+            "population": "hydroxyurea 부적응 PV",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S21"
+            ],
+            "trial_id": "NCT01243944",
+            "variant_ids": [
+              "V1",
+              "V2"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S21"
+        ]
+      },
+      {
+        "regimen": "hydroxycarbamide(gecacitinib 3상 대조군)",
+        "trial_id": "NCT04617028",
+        "metrics": [
+          {
+            "name": "수치",
+            "value": "미확인",
+            "unit": "해당 없음",
+            "arm": "hydroxycarbamide",
+            "population": "중간-2 또는 고위험 MF",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [],
+            "trial_id": "NCT04617028"
+          }
+        ],
+        "source_ids": [
+          "S30"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "fedratinib JAKARTA 시험(NCT01437787)",
+        "stage_stopped": "3상 TERMINATED 상태",
+        "reason": {
+          "text": "ClinicalTrials.gov 상태가 TERMINATED이고 승인된 INREBIC 라벨에는 Wernicke 뇌병증을 포함한 boxed warning이 있다. 중단 사유와 시점은 이번에 원문으로 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S60",
+            "S8"
+          ]
+        },
+        "source_ids": [
+          "S60",
+          "S8"
+        ]
+      },
+      {
+        "program": "pacritinib PERSIST-1과 PERSIST-2",
+        "stage_stopped": "3상 TERMINATED 상태. 이후 가속승인",
+        "reason": {
+          "text": "두 시험의 ClinicalTrials.gov 상태가 TERMINATED이나 PERSIST-2 자료로 2022-02-28 가속승인을 받았다. 승인은 비장 용적 감소에 근거하며 확증 시험이 조건이다. 중단 사유는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23",
+            "S24",
+            "S9",
+            "S28"
+          ]
+        },
+        "source_ids": [
+          "S23",
+          "S24",
+          "S9"
+        ]
+      },
+      {
+        "program": "momelotinib 대 ruxolitinib SIMPLIFY-1(JAK 저해제 미치료 MF)",
+        "stage_stopped": "3상 부분 미충족(증상 비열등성)",
+        "reason": {
+          "text": "비장 반응 비열등성은 충족했으나 증상 50퍼센트 이상 감소율 28.4퍼센트 대 42.2퍼센트로 증상 비열등성은 충족하지 못했다. 이후 JAK 저해제 치료 후 빈혈 MF(MOMENTUM)로 방향을 잡아 승인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S19",
+            "S29"
+          ]
+        },
+        "source_ids": [
+          "S25"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "Type I 범위는 승인 약물이 빈혈, 저혈소판, 비장 반응을 나누어 선점해 신규 Type I 진입 여지가 좁다. ruxolitinib 물질 특허 만료일(2027-12-24)과 제네릭 진입에 따라 대조군의 가격과 위상이 바뀔 수 있다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S29",
+          "S28"
+        ]
+      },
+      {
+        "text": "Type II와 V617F 선택형 JH2는 최고 단계가 1상이고 프로그램 3개로 아직 열려 있으나 Lilly와 Incyte가 선점했다. 남은 진입 방식은 CALR와 MPL 변이 MPN, 질병 수식 병용, 비 MPN 적응증이며 모두 가설이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S5",
+          "S7",
+          "S6"
+        ]
+      },
+      {
+        "text": "JAK2 분해제, 항체, 핵산 모달리티는 조사하지 않았다. 미확인.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "AJ1-11095(LY5830966) 용량 선택과 개념검증 자료",
+        "why_it_matters": "Type II JAK2 억제가 Type I 실패 MF에서 활성을 보이는지 첫 임상 신호다. 최대 23억 달러 인수의 근거가 검증되는 시점이다",
+        "expected_date": "2026년 중 예상(회사). 공개 여부 미확인",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "event": "INCB160058과 PRT12396 1상 효능 자료",
+        "why_it_matters": "V617F 선택형 JH2 억제가 변이 클론 감소와 질병 수식으로 이어지는지 판가름한다. Incyte의 옵션 행사 판단이 걸려 있다",
+        "expected_date": "1차 평가 완료 예정 2028-04(PRT12396), 2028-10(INCB160058)",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "event": "ruxolitinib 물질 특허 Orange Book 만료",
+        "why_it_matters": "제네릭 진입이 가능해지면 MF 시장의 대조군 가격이 바뀌고 차세대 약물의 가치가 달라진다. 소송과 합의는 조사하지 않았다",
+        "expected_date": "2027-12-24(DS와 DP 표시 특허)",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "event": "rovadicitinib cGVHD 3상(NCT06682169) 1차 평가 완료",
+        "why_it_matters": "JAK/ROCK 이중 저해가 ruxolitinib 노출 후 cGVHD에서 이길 수 있는지 판가름한다. JAK2 단독 표적 가치는 아니다",
+        "expected_date": "2029-10(추정)",
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Prelude Therapeutics",
+        "country": "미국",
+        "stage": "JH2 선택형 PRT12396 1상, Incyte 옵션 계약",
+        "funding": {
+          "text": "Incyte로부터 선급 3,500만 달러와 지분투자 2,500만 달러를 받는 옵션 계약(2025-11-04). 상장 여부는 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        },
+        "source_ids": [
+          "S4",
+          "S7"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Ajax Therapeutics",
+        "country": "미확인",
+        "stage": "Type II AJ1-11095 1상. Eli Lilly 완전 자회사",
+        "funding": {
+          "text": "Eli Lilly가 최대 23억 달러 규모로 인수를 발표했다(2026-04-27).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S6"
+        ],
+        "listing": "비상장"
+      },
+      {
+        "company": "Suzhou Zelgen Biopharmaceuticals",
+        "country": "중국",
+        "stage": "gecacitinib 중국 승인, 3상 완료",
+        "funding": {
+          "text": "조달 내역은 확인하지 않았다. 미확인.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S32"
+          ]
+        },
+        "source_ids": [
+          "S32",
+          "S30"
+        ],
+        "listing": "상장"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-04-27",
+        "licensor": "해당 없음(인수 대상 Ajax Therapeutics 주주)",
+        "licensee": "Eli Lilly",
+        "asset": "AJ1-11095(LY5830966). Type II JAK2 저해제, 1상",
+        "upfront": "미공개(보도자료는 선급을 합산액에 포함해 기재)",
+        "milestones": "임상과 허가 마일스톤 지급(세부 미공개)",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ],
+        "note": "당사자 보도자료 확인. 합산 최대 23억 달러(선급 포함 현금). 선급액 미공개. 보도자료는 Hart-Scott-Rodino 심사 등 통상 종결 조건을 기재했고, ClinicalTrials.gov의 스폰서 표기가 Eli Lilly 완전 자회사여서 종결된 것으로 보이나 종결 발표 원문은 확인하지 못했다. Ajax 전체 인수이며 가치가 다른 자산에 속할 수 있다.",
+        "deal_type": "acquisition",
+        "value_total": "최대 23억 달러",
+        "date_precision": "day"
+      },
+      {
+        "date": "2025-11-04",
+        "licensor": "Prelude Therapeutics",
+        "licensee": "Incyte",
+        "asset": "JAK2V617F 선택형 JH2 억제제 프로그램(전임상 후보 라이브러리 포함)",
+        "upfront": "선급 3,500만 달러와 별도 지분투자 2,500만 달러(비의결권 보통주 625만주, 주당 4.00달러, 종결 시)",
+        "milestones": "옵션 행사가 1억 달러, 임상과 허가 마일스톤 최대 7.75억 달러, 글로벌 순매출에 대한 한 자릿수 로열티",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ],
+        "note": "당사자 보도자료 확인. 합산 최대 9.1억 달러(로열티 제외, 지분투자 별도). 옵션 계약이며 옵션 행사 여부는 확인하지 못했다. 보도자료에 프로그램 코드명이 없어 PRT12396이 대상 자산인지는 미확인이다. Incyte는 별도로 INCB160058 1상을 진행 중이다.",
+        "deal_type": "option",
+        "value_total": "최대 9.1억 달러(로열티 제외)",
+        "date_precision": "day"
+      },
+      {
+        "date": "2026-03-04",
+        "licensor": "Chia Tai Tianqing(Sino Biopharm 계열)",
+        "licensee": "Sanofi",
+        "asset": "rovadicitinib(TQ05105). JAK/ROCK 이중 저해제, 글로벌 권리",
+        "upfront": "1.35억 달러(보도 기준)",
+        "milestones": "개발, 허가, 판매 마일스톤 최대 13.95억 달러와 이중 자릿수 이하 단계별 로열티(보도 기준)",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S14"
+        ],
+        "note": "당사자 원문 미열람, 보도 기준이라 terms_disclosed false로 표시했다. 합산 15.3억 달러. 핵심 적응증은 만성 GVHD로 보도되었다. rovadicitinib은 JAK2 단독 표적이 아니므로 이 금액을 JAK2 표적 가치로 읽으면 안 된다.",
+        "deal_type": "license",
+        "value_total": "최대 15.3억 달러(보도 기준)",
+        "date_precision": "day"
+      }
+    ],
+    "patents": [
+      {
+        "number_or_family": "US 7598257, US 8415362, US 8722693",
+        "holder": "NDA 보유자 Incyte(특허권자 미확인)",
+        "subject": "ruxolitinib(JAKAFI) Orange Book 등재 물질과 제품 특허",
+        "expiry": "2027-12-24, 2027-12-24, 2028-06-12 (소아 독점권 가산 2028-06-24, 2028-12-12 별도 등재)",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ],
+        "note": "NDA 202192의 등재 특허 16건 중 DS와 DP 표시 3건. 독점권 ODE-373은 2028-09-22. 청구항, 소송, 제네릭 합의는 확인하지 않았다."
+      },
+      {
+        "number_or_family": "US 7528143, US 7825246",
+        "holder": "NDA 보유자 Bristol Myers Squibb(특허권자 미확인)",
+        "subject": "fedratinib(INREBIC) Orange Book 등재 물질 특허",
+        "expiry": "2031-11-16, 2026-12-16",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ],
+        "note": "NDA 212327의 등재 특허 5건 중 DS 표시 2건. US 7825246은 조회일 기준 거의 만료. 제품 및 용도 특허는 2028-06-30부터 2039-09-24. 청구항은 확인하지 않았다."
+      },
+      {
+        "number_or_family": "US 8153632, US 8980873",
+        "holder": "NDA 보유자 Sobi(특허권자 미확인)",
+        "subject": "pacritinib(VONJO) Orange Book 등재 물질과 제품 특허",
+        "expiry": "2029-01-17, 2030-03-25",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ],
+        "note": "NDA 208712의 등재 특허 3건. NCE 독점권은 2027-02-28, 희귀의약품 독점권 ODE-397은 2029-02-28."
+      },
+      {
+        "number_or_family": "US 8486941, US RE48285",
+        "holder": "NDA 보유자 GSK(특허권자 미확인)",
+        "subject": "momelotinib(OJJAARA) Orange Book 등재 물질과 제품 특허",
+        "expiry": "2035-01-03, 2035-06-11",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ],
+        "note": "NDA 216873의 등재 특허 5건 중 DS와 DP 표시 2건. NCE 독점권 2028-09-15, ODE-441 2030-09-15."
+      }
+    ],
+    "patents_status": {
+      "status": "조회함",
+      "note": "2026-12-25 openFDA Orange Book에서 승인 4종(NDA 202192, 212327, 208712, 216873)의 등재 특허와 독점권을 조회했다. 미승인 후보(AJ1-11095, INCB160058, PRT12396)와 JH2 선택형 특허 패밀리, 청구항, 소송, 자유실시 분석은 조회하지 않았다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "V617F 선택형 JH2 억제제가 Type I 약물 대비 임상 이득(생존, 섬유화 진행, 클론 감소) 없이 1상에서 멈추면 변이 선택성 가설이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S5",
+          "S7"
+        ]
+      },
+      {
+        "text": "Type II 억제가 Type I 실패 환자에서 의미 있는 반응이나 안전성 우위를 보이지 못하면 대형사 인수의 근거가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S3"
+        ]
+      },
+      {
+        "text": "JAK 저해제 계열의 독성(조혈, 심혈관, 혈전, 감염) 경고가 라벨에 있어, 신규 약물이 이를 줄이지 못하면 차별성이 없다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S8",
+          "S9",
+          "S10"
+        ]
+      },
+      {
+        "text": "CALR와 MPL 변이 MPN에서 JAK2 선택형(JH2)이 쓸 수 없고 변이 CALR 같은 다른 표적이 이 환자군을 선점하면 JAK2 선택형의 대상 환자가 V617F 양성군으로 제한된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S7",
+          "S5",
+          "S52"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "AJ1-11095 개념검증 자료(회사 예상 2026년 중, 공개 여부 미확인)",
+        "expected_date": "2026-12-31",
+        "certainty": "unverified",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "event": "VONJO NCE 독점권 만료(Orange Book)",
+        "expected_date": "2027-02-28",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "event": "JAKAFI 물질과 제품 특허(US 7598257, 8415362) Orange Book 만료",
+        "expected_date": "2027-12-24",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "대상 자산이 어느 모달리티(Type I, Type II, JH2 선택형)이고 승인 4종 대비 어떤 결합 방식 또는 선택성 차이가 있는가. JAK2 단독 선택인지 JAK1, ACVR1, FLT3, ROCK 등 부가 표적이 있는가.",
+      "대상 자산이 어느 변이(V617F, 엑손 12, CALR, MPL)에서 어떤 대조군 대비 자료를 갖고 있는가. 변이 선택형이라면 V617F 음성 환자는 어떻게 다루는가.",
+      "변이 대립유전자 부담 감소가 임상 이득(생존, 섬유화, 혈전)과 연결된다는 근거가 있는가. 승인 약물에서 일관되지 않은 지표를 평가변수로 쓰고 있지는 않은가.",
+      "Type I JAK2 저해제 실패, 지속성, 내성 환자를 어떻게 정의하고 선별하는가. Type II나 JH2 선택형의 반응이 Type I 반응과 구분되는가.",
+      "빈혈과 혈소판감소 같은 표적 독성이 승인 약물(momelotinib, pacritinib)보다 개선되는가. 야생형 JAK2 보존이 실제로 조혈 독성을 줄이는가.",
+      "ruxolitinib 물질 특허 만료(Orange Book 2027-12-24)와 제네릭 진입 후 대조군 설정과 가격 가정은 어떻게 되는가.",
+      "rovadicitinib 같은 JAK/ROCK 이중 저해제와 JAK2 단독 표적 자산의 근거를 어떻게 구분해 평가했는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "JAK2 표적의 임상적 타당성이 충분히 입증되었다고 볼 수 있는가.",
+        "answer_logic": {
+          "text": "승인 JAK 저해제 4종이 무작위 3상에서 1차 평가변수를 충족했고(COMFORT-I, JAKARTA, PERSIST-2, MOMENTUM) 서로 다른 약물로 재현되었다. 다만 근거는 JAK1/2 또는 다중 키나제 억제 약물의 것이며 변이 선택형과 Type II는 1상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S18",
+            "S20",
+            "S19",
+            "S6",
+            "S5"
+          ]
+        },
+        "source_ids": [
+          "S2",
+          "S18",
+          "S20",
+          "S19"
+        ]
+      },
+      {
+        "question": "승인된 4종의 표적 선택성 차이는 무엇인가.",
+        "answer_logic": {
+          "text": "ruxolitinib은 JAK1과 JAK2를 억제하고 ACVR1은 거의 억제하지 않는다. fedratinib은 JAK2 선택 설계이며 ACVR1 IC50 273 nM이다. momelotinib은 JAK1, JAK2에 ACVR1(52.5 nM)을 더하고, pacritinib은 JAK2와 FLT3, IRAK1에 ACVR1(16.7 nM)을 더한다. IC50는 한 논문(Oh)의 값이며 임상 효능 차이가 선택성 차이로 설명되는지는 직접 비교가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S36",
+            "S53",
+            "S12",
+            "S61",
+            "S55"
+          ]
+        },
+        "source_ids": [
+          "S55",
+          "S53",
+          "S12",
+          "S36",
+          "S61"
+        ]
+      },
+      {
+        "question": "차세대 JAK2 접근(Type II, JH2 선택형)에서 최근 거래는 무엇이고 그 금액이 JAK2 표적 가치를 뜻하는가.",
+        "answer_logic": {
+          "text": "Eli Lilly의 Ajax 인수(최대 23억 달러, 2026-04-27)와 Incyte와 Prelude 옵션 계약(선급 3,500만 달러, 최대 9.1억 달러, 2025-11-04)은 당사자 보도자료로 확인했다. 금액은 마일스톤 합산이고 Ajax 인수는 회사 전체이며 JAK2 한 자산의 가치가 아니다. Sanofi와 Chia Tai Tianqing의 rovadicitinib 계약(최대 15.3억 달러, 보도)은 JAK/ROCK 이중 저해제로 JAK2 단독 표적이 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S4",
+            "S14"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S4",
+          "S14"
+        ]
+      },
+      {
+        "question": "JAK2 변이 선택형은 V617F 외 환자도 치료할 수 있는가.",
+        "answer_logic": {
+          "text": "JH2 선택형 1상 2건은 V617F 양성만 등록한다. CALR와 MPL 변이 MPN은 JAK2 자체가 아니라 상류 수용체와 샤페론 변이로 JAK2를 켜므로 변이 선택형의 적용 범위 밖이며, 승인 Type I 약물은 변이와 무관하게 적용된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S7",
+            "S41",
+            "S42"
+          ]
+        },
+        "source_ids": [
+          "S5",
+          "S7",
+          "S41"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "JAK2 V617F 대립유전자 특이 PCR과 서열 분석",
+        "type": "변이 검출 검사",
+        "vendor_or_source": "Baxter 2005",
+        "note": "2005년 발견 논문이 쓴 방법이다. 임상 현재 사용 검사와 FDA 승인 여부는 확인하지 않았다.",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "name": "JAK2 V617F 양성 Ba/F3 세포",
+        "type": "세포 모델",
+        "vendor_or_source": "Quintas-Cardama 2010",
+        "note": "억제제 IC50 측정 모델.",
+        "source_ids": [
+          "S36"
+        ]
+      },
+      {
+        "name": "JAK2 V617F 마우스 MPN 모델(골수이식)",
+        "type": "동물 모델",
+        "vendor_or_source": "Wernig 2008, Tyner 2010",
+        "note": "헤마토크릿, 비장, 대립유전자 부담 평가.",
+        "source_ids": [
+          "S53",
+          "S12"
+        ]
+      },
+      {
+        "name": "ACVR1 억제 SMAD와 헵시딘 분석",
+        "type": "약력학 분석",
+        "vendor_or_source": "Oh 2023",
+        "note": "빈혈 기전 지표.",
+        "source_ids": [
+          "S55"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "15781101",
+        "title": "JAK2 V617F 체세포 변이 발견(Baxter, Lancet 2005)",
+        "why": "MPN 드라이버 변이 발견과 PV 97퍼센트 보고.",
+        "source_ids": [
+          "S40"
+        ]
+      },
+      {
+        "pmid": "15793561",
+        "title": "PV의 JAK2 변이와 마우스 적혈구증가증(James, Nature 2005)",
+        "why": "독립 재현과 마우스 모델.",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "pmid": "24325356",
+        "title": "CALR 변이 발견(Klampfl, NEJM 2013)",
+        "why": "V617F 음성 MPN의 CALR 비율.",
+        "source_ids": [
+          "S41"
+        ]
+      },
+      {
+        "pmid": "22375971",
+        "title": "COMFORT-I ruxolitinib 위약 대조 3상(Verstovsek, NEJM 2012)",
+        "why": "JAK 억제의 첫 무작위 3상 근거.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "36709073",
+        "title": "MOMENTUM momelotinib 대 danazol(Verstovsek, Lancet 2023)",
+        "why": "빈혈 MF에서 ACVR1 억제 차별화의 3상 근거.",
+        "source_ids": [
+          "S19"
+        ]
+      },
+      {
+        "pmid": "37552106",
+        "title": "Pacritinib ACVR1 억제와 빈혈(Oh, Blood Adv 2023)",
+        "why": "승인 4종의 ACVR1 억제 효력 비교.",
+        "source_ids": [
+          "S55"
+        ]
+      },
+      {
+        "pmid": "22820254",
+        "title": "JAK2 억제제 지속성의 이질이량체 활성(Koppikar, Nature 2012)",
+        "why": "Type I 지속성과 내성 기전.",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "26175414",
+        "title": "Type II JAK2 억제제 CHZ868(Wu, Cancer Cell 2015)",
+        "why": "Type II 접근의 전임상 개념 증명.",
+        "source_ids": [
+          "S54"
+        ]
+      },
+      {
+        "pmid": "20585391",
+        "title": "JAK2 V617F 활성화의 JH2 F595 의존(Dusa, PLoS One 2010)",
+        "why": "JH2 선택형 접근의 구조 배경.",
+        "source_ids": [
+          "S35"
+        ]
+      },
+      {
+        "pmid": "32320566",
+        "title": "REACH2 ruxolitinib 급성 GVHD(Zeiser, NEJM 2020)",
+        "why": "비 MPN 적응증의 3상 근거.",
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "JAK2 V617F",
+      "category": "변이",
+      "description": {
+        "text": "JH2 가성키나제 도메인의 Val617Phe 체세포 획득 기능 변이다. 진성적혈구증가증(PV)에서 대부분, 본태성 혈소판증가증(ET)과 일차 골수섬유증(PMF)에서 약 절반에서 보고되었다. 승인된 JAK 저해제 4종은 이 변이 보유 여부를 적응증 조건으로 두지 않는다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S40",
+          "S39",
+          "S1",
+          "S8"
+        ]
+      },
+      "source_ids": [
+        "S40",
+        "S39",
+        "S43",
+        "S44",
+        "S1",
+        "S35",
+        "S5",
+        "S7",
+        "S4"
+      ],
+      "modalities": [
+        "Type I ATP 경쟁형 JAK 저해제(승인 4종)",
+        "Type II JAK2 저해제",
+        "V617F 선택형 JH2 저해제"
+      ],
+      "note": "빈도는 druggability.indication_and_selection.prevalence와 biomarker_criteria에 적었다. 승인 약물은 변이 검사를 요건으로 두지 않고 V617F 선택형 임상은 필수다."
+    },
+    {
+      "id": "V2",
+      "name": "JAK2 엑손 12 변이",
+      "category": "변이",
+      "description": {
+        "text": "V617F 음성 PV에서 보고된 JAK2 엑손 12의 체세포 획득 기능 변이군이며 K539L이 포함된다. 단독 적혈구증가증 양상이 특징이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      "source_ids": [
+        "S45"
+      ],
+      "modalities": [
+        "Type I ATP 경쟁형 JAK 저해제(승인 4종)"
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "CALR 엑손 9 변이(JAK2 비변이 MPN)",
+      "category": "변이",
+      "description": {
+        "text": "JAK2와 MPL 비변이 ET와 PMF의 다수에서 발견되는 칼레티쿨린 프레임이동 변이다. JAK2 자체가 돌연변이는 아니지만 JAK-STAT 신호가 하류에서 켜져 JAK 저해제의 적응 범위에 포함된다. 변이 CALR을 겨냥하는 항체는 별도 모달리티이며 이 파일의 JAK2 저해 범위 밖이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41",
+          "S46"
+        ]
+      },
+      "source_ids": [
+        "S41",
+        "S46",
+        "S52"
+      ],
+      "modalities": [
+        "Type I ATP 경쟁형 JAK 저해제(승인 4종)",
+        "Type II JAK2 저해제"
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "MPL W515 변이",
+      "category": "변이",
+      "description": {
+        "text": "트롬보포이에틴 수용체 막횡단 도메인의 W515L 체세포 변이로 JAK2, STAT3, STAT5 인산화를 상시 켠다. V617F 음성 골수섬유증에서 보고되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S42"
+        ]
+      },
+      "source_ids": [
+        "S42"
+      ],
+      "modalities": [
+        "Type I ATP 경쟁형 JAK 저해제(승인 4종)"
+      ]
+    },
+    {
+      "id": "V5",
+      "name": "JAK2 비변이, 비 MPN 맥락(이식편대숙주병 등 면역 신호)",
+      "category": "기타",
+      "description": {
+        "text": "종양 변이가 아니라 사이토카인 수용체 신호의 JAK1 및 JAK2 의존성에 근거한 적응증이다. ruxolitinib이 급성 및 만성 이식편대숙주병(GVHD)에서 3상 충족과 승인을 받았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S51",
+          "S49"
+        ]
+      },
+      "source_ids": [
+        "S22",
+        "S51",
+        "S49",
+        "S33",
+        "S14"
+      ],
+      "modalities": [
+        "JAK1/2 저해제(ruxolitinib)",
+        "JAK/ROCK 이중 저해제(rovadicitinib)"
+      ]
+    }
+  ]
+}
