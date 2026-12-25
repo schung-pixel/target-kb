@@ -442,10 +442,20 @@
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "BAFF 리간드 표적 전체"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "SLE와 루푸스 신염"
+          }
+        }
       },
       "safety": {
-        "grade": "중",
+        "grade": "하",
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
         "rationale": [
@@ -478,7 +488,7 @@
             ]
           }
         ],
-        "note": "가장 진도가 앞선 모달리티(belimumab, BAFF 단독 중화) 기준 중이다. TACI-Fc 이중 억제는 용량 의존 면역억제 위험이 더 커 하에 가까울 수 있다. 치료 중단율 10퍼센트 미만 여부(중 기준)는 이번 조사에서 확인하지 못했다. 판단이 갈리므로 상위 모델 검토 필요.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(TACI-Fc 이중 억제(atacicept, telitacicept), 하)의 등급이며, 가장 앞선 범위(BAFF 단독 중화(belimumab), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 진도가 앞선 모달리티(belimumab, BAFF 단독 중화) 기준 중이다. TACI-Fc 이중 억제는 용량 의존 면역억제 위험이 더 커 하에 가까울 수 있다. 치료 중단율 10퍼센트 미만 여부(중 기준)는 이번 조사에서 확인하지 못했다. 판단이 갈리므로 상위 모델 검토 필요.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -495,7 +505,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
@@ -516,13 +526,23 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ],
             "note": "IgAN 3상에서는 중대 독성 신호가 두드러지지 않아 중일 수 있다. 낮은 쪽 표기."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "BAFF 단독 중화(belimumab)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "TACI-Fc 이중 억제(atacicept, telitacicept)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1148,7 +1168,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "유전자와 질환의 인과 근거이며 적응증 지지는 아니다. 단일 코호트 중심이라 상 후보이나 중으로 낮췄다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 유전자와 질환의 인과 근거이며 적응증 지지는 아니다. 단일 코호트 중심이라 상 후보이나 중으로 낮췄다.",
+      "indication_support": {
+        "value": "지지",
+        "note": "기능 획득 변이가 다발성경화증과 SLE 위험을 높여 BAFF 차단 방향과 일치한다. 단일 코호트 중심이다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1288,7 +1312,17 @@
             "V1"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "SLE와 루푸스 신염"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "중증근무력증"
+        }
+      }
     },
     "animal_model_limits": [
       {

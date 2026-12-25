@@ -927,7 +927,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "무작위 3상 NAVIGATOR에서 tezepelumab 210 mg Q4W의 연간 천식 악화율이 0.93, 위약 2.10이었다(비율비 0.44, 95% CI 0.37-0.53).",
@@ -971,7 +971,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "추가 규칙(대표 범위=가장 낮은 등급)에 따라 AD(하)를 대표로 둔다. 가장 앞선(승인) 범위인 중증 천식과 CRSwNP는 상이다. 인간 유전학은 중이라 상향 보정을 적용하지 않았다. COPD는 3상 진행 중, EoE는 회사 발표 3상 충족(수치와 논문 없음)이라 중으로 제안한다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(중증 천식(승인), 상)의 등급이며, 가장 낮은 범위(COPD, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선(승인) 범위인 중증 천식과 CRSwNP는 상이다. 인간 유전학은 중이라 상향 보정을 적용하지 않았다.",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -988,7 +988,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "승인 범위, 3상 위약 대조와 장기 연장 DESTINATION 존재"
           },
           {
@@ -1060,7 +1060,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "대표 범위(가장 낮은 등급)"
           }
         ],
@@ -1170,7 +1170,17 @@
             "representative": false,
             "note": "승인 없음, 3상 1개 이상"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "단일 TSLP 또는 TSLP 수용체 차단 항체"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "TSLP 병용 이중 또는 다중특이"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1254,7 +1264,17 @@
             "representative": true,
             "note": "대표 범위(낮은 쪽)"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "단일 TSLP 항체 Q4W(승인, tezepelumab)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "장기지속 항체(Q12W 이상)와 TSLP 병용 이중특이"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1360,7 +1380,17 @@
             "representative": false,
             "note": "3상 후발이 선점"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "장기지속 TSLP 항체(Q12W 이상)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "단일 Q4W TSLP 항체(신규 진입)"
+          }
+        }
       }
     }
   },
@@ -1873,7 +1903,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인간 유전학 기둥은 유전자와 질환의 인과 확정이 아니라 적응증 지지 수준이다. GWAS 수준 연관이라 중으로 제안한다. 상 후보이나 공동국재화와 멘델 무작위화 방향성을 확인하지 못해 낮은 쪽(중)을 택했다. 상향 보정은 적용하지 않았다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 인간 유전학 기둥은 유전자와 질환의 인과 확정이 아니라 적응증 지지 수준이다. GWAS 수준 연관이라 중으로 제안한다. 상 후보이나 공동국재화와 멘델 무작위화 방향성을 확인하지 못해 낮은 쪽(중)을 택했다. 상향 보정은 적용하지 않았다.",
+      "indication_support": {
+        "value": "지지",
+        "note": "천식, CRSwNP, 알레르기 비염에서 유전 연관 점수가 높다. 공동국재화와 방향성은 확인하지 못했다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1913,7 +1947,7 @@
       "note": "유전적 제거와 약리학적 억제 근거가 모두 있으나 독립 2개 이상 모델과 환자 유래 모델의 재현은 논문 본문으로 확인하지 못해 중으로 제안한다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "무작위 3상 NAVIGATOR(천식, 1차 평가변수 충족)와 WAYPOINT(CRSwNP, 비용종 점수와 비폐색 점수 유의 개선)가 있고 FDA가 승인했다.",
@@ -1947,7 +1981,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "추가 규칙에 따라 범위 중 가장 낮은 등급(AD, COPD 하)을 대표로 둔다. 가장 앞선(승인) 범위는 천식과 CRSwNP이며 상이다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(중증 천식, 상)의 등급이며, 가장 낮은 범위(COPD, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선(승인) 범위는 천식과 CRSwNP이며 상이다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1965,7 +1999,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "note": "승인 범위"
         },
         {
@@ -2017,7 +2051,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "note": "대표 범위. 3상 진행 중"
         },
         {
@@ -2038,7 +2072,17 @@
           "representative": false,
           "note": "단독 요법 효능 미달"
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "중증 천식"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "COPD"
+        }
+      }
     },
     "animal_model_limits": [
       {

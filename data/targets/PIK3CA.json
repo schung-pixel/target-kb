@@ -787,7 +787,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "알파 선택 억제는 무작위 3상에서 PIK3CA 변이 HR 양성 HER2 음성 유방암에 검증되었다. SOLAR-1에서 변이 코호트 PFS 중앙값 11.0개월 대 5.7개월(위험비 0.65), INAVO120에서 15.0개월 대 7.3개월(위험비 0.43)이었다.",
@@ -840,7 +840,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "범위별 등급이 갈린다. 승인된 알파 선택 억제(유방암)는 상이고 대표 범위는 가장 낮은 변이 선택 모달리티(하)다. 가장 앞선 승인 범위의 등급은 상이다. 인간 유전학 기둥이 PROS에서 상이므로 1단계 상향 보정은 적용할 수 있으나 대표 범위가 대조군 자료가 없는 모달리티라 하향 쪽 판단을 유지했다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(알파 선택 억제제(alpelisib, inavolisib), 유방암, 상)의 등급이며, 가장 낮은 범위(변이 선택 알로스테릭 억제제(zovegalisib, tersolisib, SNV4818), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 범위별 등급이 갈린다. 가장 앞선 승인 범위의 등급은 상이다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -859,7 +859,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1",
               "V2"
@@ -883,7 +883,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1",
               "V2"
@@ -1040,7 +1040,17 @@
               "V4"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "알파 선택 억제제, PIK3CA 변이 유방암"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "변이 선택 알로스테릭 억제제"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -1159,7 +1169,17 @@
             ],
             "note": "자료 없음 범위는 대표로 두지 않는다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "inavolisib"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "alpelisib(PI3Kα 선택, 변이 비선택)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1273,7 +1293,17 @@
               "V4"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "변이 선택 알로스테릭 억제제"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "알파 선택 비변이 선택 억제제, 유방암"
+          }
+        }
       }
     }
   },
@@ -1865,7 +1895,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "PROS와 거대뇌 증후군의 인과 근거가 독립 연구에서 재현되었다. CLOVES 6명 전원의 접합 후 PIK3CA 변이(Kurek 2012)와 MCAP, MPPH의 새로 생긴 생식세포와 접합 후 변이(Rivière 2012)가 보고되었다. Open Targets 연관 점수는 MCAP 0.85, CLOVES 0.80이다.",
@@ -1899,7 +1929,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 가장 낮은 체세포 드라이버(중)다. 질환 인과로서의 PROS는 상이다. 인간 유전학 기둥을 질환 인과로 볼지 적응증 지지로 볼지는 기준 5-1이 정해야 한다. Open Targets 점수는 근거량 요약이며 임상 성공확률이 아니다.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 질환 인과로서의 PROS는 상이다. 인간 유전학 기둥을 질환 인과로 볼지 적응증 지지로 볼지는 기준 5-1이 정해야 한다. Open Targets 점수는 근거량 요약이며 임상 성공확률이 아니다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1916,7 +1946,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V4"
           ],
@@ -1937,7 +1967,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1",
             "V2",
@@ -1945,7 +1975,21 @@
           ],
           "note": "Cancer Gene Census 등재 여부를 확인하지 못해 상위 근거로 올리지 않았다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "PROS와 거대뇌 증후군(생식세포와 접합 후 활성화 변이)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "암 체세포 드라이버(핫스팟)"
+        }
+      },
+      "indication_support": {
+        "value": "지지",
+        "note": "체세포 핫스팟 변이가 유방암 등 치료 대상 암종의 드라이버로 확립되어 알파 선택 억제 적응증을 지지한다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1985,7 +2029,7 @@
       "note": "유전적 제거(결실)는 배아 치사로 종양 표현형 개선을 직접 보여주지 못하고, 약리 억제 자료는 여러 모델과 환자 유래 반응(PROS)이 있다. 판단이 갈려 낮은 쪽인 중으로 적었다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "알파 선택 억제는 PIK3CA 변이 유방암에서 무작위 3상으로 검증되었다(SOLAR-1, INAVO120). 승인은 2건이다.",
@@ -2021,7 +2065,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 가장 낮은 PROS와 변이 선택 모달리티(하)다. 가장 앞선 승인 범위(유방암 알파 선택 억제)의 등급은 상이다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(알파 선택 억제제, 유방암, 상)의 등급이며, 가장 낮은 범위(PROS, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 승인 범위(유방암 알파 선택 억제)의 등급은 상이다.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -2040,7 +2084,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1",
             "V2",
@@ -2061,7 +2105,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V4"
           ]
@@ -2088,7 +2132,17 @@
             "V2"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "알파 선택 억제제, 유방암"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "PROS"
+        }
+      }
     },
     "animal_model_limits": [
       {

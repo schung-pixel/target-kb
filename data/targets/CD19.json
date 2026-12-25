@@ -1082,7 +1082,17 @@
             "representative": false,
             "note": "프로그램 수가 많아 하 기준 경계. 낮은 쪽 선택."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "혈액암(승인 9종 중 8종)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "동종 CAR-T와 in vivo CAR-T(자가면역)"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -1198,7 +1208,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "비접합 항체, ADC, B세포 고갈 항체(tafasitamab, loncastuximab tesirine, inebilizumab)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "자가 CAR-T(혈액암과 자가면역 공통, 승인 5종)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1306,7 +1326,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "자가면역"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "혈액암"
+          }
+        }
       }
     }
   },
@@ -1846,7 +1876,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "기능 상실 변이로 인한 CD19 결핍(CVID3)이 보고되었다. Open Targets 점수 0.67. 이는 B세포 면역결핍의 인과 근거이나 CD19 표적 치료의 적응증(혈액암, 자가면역)을 지지하지 않는다.",
@@ -1879,7 +1909,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "유전자와 질환의 인과(CVID3)는 있으나 치료 적응증 지지는 없다. 하로 제안하며 상이나 중으로 올릴 근거가 없다. 종양 표면 항원은 유전학 근거가 없는 경우가 흔해 이것만으로 검증 수준을 내리지 않았다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 유전자와 질환의 인과(CVID3)는 있으나 치료 적응증 지지는 없다. 하로 제안하며 상이나 중으로 올릴 근거가 없다. 종양 표면 항원은 유전학 근거가 없는 경우가 흔해 이것만으로 검증 수준을 내리지 않았다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "혈액암과 자가면역 적응증을 지지하는 유전 근거는 확인하지 못했다. CVID3는 인과이나 적응증이 다르다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -2038,7 +2072,17 @@
           ],
           "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "혈액암"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "자가면역: 자가 CAR-T"
+        }
+      }
     },
     "animal_model_limits": [
       {

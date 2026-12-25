@@ -962,7 +962,17 @@
               "V2"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "HAE 예방 (장기 예방)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "HAE 급성 발작 치료"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1082,7 +1092,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "modality",
@@ -1099,9 +1109,19 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "항체 (lanadelumab)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "단백질 억제제 (ecallantide)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1232,7 +1252,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "HAE 예방"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "HAE 급성 발작 치료"
+          }
+        }
       }
     }
   },
@@ -1781,7 +1811,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "KLKB1 이중대립 기능 상실이 선천성 prekallikrein 결핍을 일으키고 문헌 111명 코호트가 분석되었다. Open Targets 유전적 연관 점수는 prekallikrein 결핍 0.83, 정맥 혈전색전증 0.78이다.",
@@ -1814,7 +1844,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인간 유전학 기둥은 질병 인과가 아니라 표적 안전성 지지에 가깝다(노드 note). 경로 유전자(SERPING1, F12)는 상 수준이나 KLKB1 직접 근거가 아니므로 상향하지 않았다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 인간 유전학 기둥은 질병 인과가 아니라 표적 안전성 지지에 가깝다(노드 note). 경로 유전자(SERPING1, F12)는 상 수준이나 KLKB1 직접 근거가 아니므로 상향하지 않았다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "유전성 혈관부종의 인과 유전자는 SERPING1과 F12이며 KLKB1 직접 근거가 아니다. prekallikrein 결핍의 경미한 표현형은 안전성 쪽 지지다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1946,7 +1980,17 @@
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "HAE 1형과 2형"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "HAE 1형과 2형"
+        }
+      }
     },
     "animal_model_limits": [
       {

@@ -140,7 +140,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "소세포폐암 2차에서 B7-H3 ADC 2종이 서로 독립된 무작위 3상에서 1차 평가변수(전체생존)를 충족했다. risvutatug rezetecan은 중앙값 18.5개월 대 10.3개월(위험비 0.46, 95% CI 0.35-0.62), tambotatug pelitecan은 13.3개월 대 9.4개월(위험비 0.46, 95% CI 0.35-0.62)이다.",
@@ -194,7 +194,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "범위별로 갈린다. 가장 앞선 범위(소세포폐암 ADC)는 상 후보(2개 무작위 3상, 단 승인 없음, 중국 한정)이며 이 등급은 note에만 적고 대표로 쓰지 않았다. 공통 지침 추가 규칙에 따라 범위 중 가장 낮은 등급을 대표로 두었다(전립선암 ADC, CAR-T, T세포 인게이저, 항체가 같은 하). 규칙 7에 따라 ADC는 표적 기여 분리가 안 되어 낮은 쪽을 택했다. 사용자 확정 필요.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(ADC, 소세포폐암 2차(토포이소머라제 I 페이로드), 상)의 등급이며, 가장 낮은 범위(전립선암(mCRPC, ADC), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 범위별로 갈린다. 사용자 확정 필요.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -211,7 +211,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ],
@@ -252,7 +252,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -493,7 +493,17 @@
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "소세포폐암(ADC)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "CAR-T"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -605,7 +615,17 @@
             ],
             "note": "국소 투여 자료이며 전신 투여 B7-H3 CAR-T의 정상조직 독성은 확인하지 못했다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "ADC, 토포이소머라제 I 페이로드(ifinatamab deruxtecan, risvutatug rezetecan, tambotatug pelitecan)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ADC, DNA 알킬화 페이로드(vobramitamab duocarmazine)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -743,7 +763,17 @@
               "V2"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "전립선암(mCRPC, ADC)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "소세포폐암 2차 이후(ADC)"
+          }
+        }
       }
     }
   },
@@ -1277,7 +1307,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "유전자와 질환의 인과 근거는 확인하지 못했다. 체세포 드라이버 분류(Cancer Gene Census)도 확인하지 못했다. 종양 표면 항원 표적은 유전학 근거가 없는 경우가 일반적이므로 이것만으로 검증 수준을 낮추지 않는다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 유전자와 질환의 인과 근거는 확인하지 못했다. 체세포 드라이버 분류(Cancer Gene Census)도 확인하지 못했다. 종양 표면 항원 표적은 유전학 근거가 없는 경우가 일반적이므로 이것만으로 검증 수준을 낮추지 않는다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "종양 표면 항원 표적으로 적응증 지지 유전 근거를 찾지 못했다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1332,7 +1366,7 @@
       "note": "유전적 제거(결손 마우스)는 기능 서술이고 치료 표현형 개선 근거가 아니며, 효과는 약리학적(ADC, CAR-T) 방식 중심이다. 표적 조절 자체보다 전달형 모달리티의 효능 근거라 중으로 제안했다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "소세포폐암 2차 ADC는 독립된 무작위 3상 2건이 양성이어서 상 기준을 충족하는 범위다.",
@@ -1366,7 +1400,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "공통 지침 추가 규칙에 따라 범위 중 가장 낮은 등급(하)을 대표로 두었다. 가장 앞선 범위(소세포폐암 ADC)는 상이다. 대표 범위로 전립선암을 지정한 것은 복수의 하 범위 중 선택이다. 사용자 확정 필요.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(ADC, 소세포폐암 2차, 상)의 등급이며, 가장 낮은 범위(전립선암(ADC), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(소세포폐암 ADC)는 상이다. 사용자 확정 필요.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -1383,7 +1417,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ],
@@ -1423,7 +1457,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ]
@@ -1469,7 +1503,17 @@
             "V1"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "ADC, 소세포폐암 2차"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "전립선암(ADC)"
+        }
+      }
     },
     "animal_model_limits": [
       {

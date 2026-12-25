@@ -818,7 +818,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "177Lu-PSMA-617은 무작위 3상 3건(VISION, PSMAfore, PSMAddition)에서 1차 평가변수를 충족하고 FDA 승인을 받아 상에 해당한다.",
@@ -857,7 +857,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "가장 앞선 범위(177Lu RLT, 승인)의 등급은 상이다. 규칙 8에 따라 범위 중 가장 낮은 등급(ADC, 하)을 대표로 두었다. 상 대 하의 판단이 갈리므로 사용자 확정 시 대표 범위 선택을 다시 검토해야 한다. TheraP와 PSMAfore에서 OS 개선은 확인되지 않았고 VISION만 OS 개선을 보였다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(177Lu 방사성리간드(Pluvicto), 상)의 등급이며, 가장 낮은 범위(225Ac 알파 방사성리간드, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(177Lu RLT, 승인)의 등급은 상이다. TheraP와 PSMAfore에서 OS 개선은 확인되지 않았고 VISION만 OS 개선을 보였다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -877,7 +877,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1",
               "V2"
@@ -941,7 +941,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -1127,7 +1127,17 @@
             ],
             "note": "프로그램이 2개 이하라는 하 기준과 2상 3개 이상이라는 중 기준 사이의 공백이다. 낮은 쪽인 하로 적었다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "177Lu 방사성리간드"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ADC, CAR-T, TCE"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -1242,7 +1252,17 @@
             ],
             "note": "자료 없음 범위는 대표로 두지 않는다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "177Lu 방사성리간드(Pluvicto)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "T세포 인게이저(acapatamab)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1337,7 +1357,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "225Ac 알파 방사성리간드"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "PSMA 양성 전이성 전립선암의 177Lu RLT"
+          }
+        }
       }
     }
   },
@@ -1729,7 +1759,11 @@
           ]
         }
       ],
-      "note": "기둥 정의: 유전자와 질환의 인과를 묻는지 치료 적응증에 대한 유전학 지지를 묻는지 기준에 없다. 이 파일은 둘 다 자료 없음으로 적었다. 종양 표면 항원 표적은 유전학 근거가 없는 경우가 일반적이므로 이것만으로 하향하지 않는다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 기둥 정의: 유전자와 질환의 인과를 묻는지 치료 적응증에 대한 유전학 지지를 묻는지 기준에 없다. 이 파일은 둘 다 자료 없음으로 적었다. 종양 표면 항원 표적은 유전학 근거가 없는 경우가 일반적이므로 이것만으로 하향하지 않는다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "전립선암 적응증을 지지하는 유전 근거를 찾지 못했다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1768,7 +1802,7 @@
       "note": "전임상 문헌(모델별 이종이식, 환자 유래 모델)은 보완하지 않았다. 유전적 제거와 약리학적 억제가 모두 개선을 보이는 상 기준에 맞지 않아 중으로 두었다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
       "rationale": [
@@ -1807,7 +1841,7 @@
           ]
         }
       ],
-      "note": "가장 앞선 범위(177Lu RLT)의 등급은 상이다. 규칙 8에 따라 가장 낮은 범위(ADC, 하)를 대표로 두었다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(177Lu 방사성리간드, 상)의 등급이며, 가장 낮은 범위(225Ac 알파 방사성리간드, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(177Lu RLT)의 등급은 상이다.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -1826,7 +1860,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1",
             "V2"
@@ -1867,7 +1901,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ]
@@ -1911,7 +1945,17 @@
             "V1"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "177Lu 방사성리간드"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "225Ac 알파 방사성리간드"
+        }
+      }
     },
     "animal_model_limits": [
       {

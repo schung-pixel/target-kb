@@ -716,7 +716,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "FCS에서 olezarsen BALANCE(80 mg, 공복 TG 6개월 -43.5%p, 95% CI -69.1 ~ -17.9)와 plozasiran PALISADE(중앙값 -80% 대 -17%)가 무작위 3상 1차 평가변수를 충족했고 FDA가 각각 2024-12-19, 2025-11-18 승인했다.",
@@ -771,7 +771,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "가장 앞선 범위(FCS의 TG 저하, sHTG의 TG 저하)의 등급은 상이다. 인간 유전학 기둥이 상이나 승인 범위가 이미 상이라 보정은 쓰지 않았다. 심혈관 사건 감소는 자료 없음 범위로 대표에서 제외했다. 급성췌장염은 1차 평가변수가 아니어서 중으로 두고 대표로 지정했다(규칙 8, 낮은 쪽).",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(FCS의 TG 저하, 상)의 등급이며, 가장 낮은 범위(급성췌장염 위험 감소(sHTG와 FCS), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(FCS의 TG 저하, sHTG의 TG 저하)의 등급은 상이다. 인간 유전학 기둥이 상이나 승인 범위가 이미 상이라 보정은 쓰지 않았다. 심혈관 사건 감소는 자료 없음 범위로 대표에서 제외했다.",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -790,7 +790,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -831,7 +831,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1",
               "V2"
@@ -936,7 +936,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -956,7 +956,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V2"
             ]
@@ -981,7 +981,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "FCS"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "중등도 HTG 고심혈관위험"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1048,7 +1058,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "modality",
@@ -1064,7 +1074,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "modality",
@@ -1083,7 +1093,17 @@
             "representative": false,
             "note": "자료 없음 범위는 대표로 두지 않는다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "안티센스(olezarsen, GalNAc 접합)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "안티센스(olezarsen, GalNAc 접합)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1201,7 +1221,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "sHTG(급성췌장염 위험 포함)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "FCS"
+          }
+        }
       }
     }
   },
@@ -1623,7 +1653,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "이 기둥은 유전자와 질환의 인과(생식세포 기능상실과 관상동맥 질환 보호)를 지지하며 FCS와 sHTG 적응증 자체의 인과(APOC3는 FCS의 원인이 아님)를 뜻하지 않는다. 인간 유전학 상 후보로 PMID 24941081, 24941082, 19074352, 29348120을 제목으로 확인했고 초록 수치는 24941081, 24941082만 직접 읽었다. 사용자 확정이 필요하다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 이 기둥은 유전자와 질환의 인과(생식세포 기능상실과 관상동맥 질환 보호)를 지지하며 FCS와 sHTG 적응증 자체의 인과(APOC3는 FCS의 원인이 아님)를 뜻하지 않는다. 인간 유전학 상 후보로 PMID 24941081, 24941082, 19074352, 29348120을 제목으로 확인했고 초록 수치는 24941081, 24941082만 직접 읽었다. 사용자 확정이 필요하다.",
+      "indication_support": {
+        "value": "지지",
+        "note": "기능상실 변이가 TG와 관상동맥 질환 위험을 함께 낮춰 TG 저하 적응증과 방향이 일치한다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1661,7 +1695,7 @@
       "note": "마우스 결손 자료는 Open Targets 표현형 목록만 확인했고 원 논문과 약리학적 억제의 독립 동물 모델 재현은 확인하지 못했다. 사람 임상이 앞서 있어 전임상 의존도는 낮다."
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "무작위 3상 1차 평가변수 충족: BALANCE(FCS), PALISADE(FCS), CORE, CORE2, SHASTA-3, SHASTA-4(sHTG). FDA 승인 olezarsen(2건), plozasiran(1건).",
@@ -1699,7 +1733,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 가장 낮은 범위인 급성췌장염 감소(중)다. 가장 앞선 범위(FCS와 sHTG의 TG 저하)는 상이다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(FCS와 sHTG의 TG 저하, 상)의 등급이며, 가장 낮은 범위(급성췌장염 위험 감소, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(FCS와 sHTG의 TG 저하)는 상이다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1719,7 +1753,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1",
             "V2"
@@ -1740,7 +1774,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1",
             "V2"
@@ -1766,7 +1800,17 @@
           ],
           "note": "자료 없음 범위는 대표로 두지 않는다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "FCS와 sHTG의 TG 저하"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "급성췌장염 위험 감소"
+        }
+      }
     },
     "animal_model_limits": [
       {

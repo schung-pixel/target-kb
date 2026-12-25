@@ -749,7 +749,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "항체 모달리티(정맥, 피하)는 다발골수종에서 무작위 3상 다수가 1차 평가변수를 충족했고 FDA 승인이 있어 상에 해당한다. 예: POLLUX 무진행생존 위험비 0.37, MAIA 30개월 무진행생존 70.6% 대 55.6%(위험비 0.56), PERSEUS 48개월 84.3% 대 67.7%(위험비 0.42).",
@@ -802,7 +802,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "지침(낮은 쪽 대표)을 문자 그대로 적용했다. 항체 다발골수종만 보면 상이다. 인간 유전학 상향 보정은 쓰지 않았다(유전학 자료 없음). 상위 모델이 대표 범위를 다시 정해야 한다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(항체 정맥투여(daratumumab, isatuximab), 다발골수종, 상)의 등급이며, 가장 낮은 범위(삼중특이 T세포 인게이저(ISB 2001, CD38 x BCMA x CD3), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 항체 다발골수종만 보면 상이다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -825,7 +825,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "모달리티 범위이므로 변이 id는 붙이지 않았다."
           },
           {
@@ -884,7 +884,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1",
               "V3"
@@ -904,7 +904,7 @@
         }
       },
       "competition": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "항체 모달리티에는 FDA 승인 약물이 있다. daratumumab 정맥(2015-11-16), SARCLISA(2020-03-02), DARZALEX FASPRO(2020-05-01), SARCLISA ESCENA(2026-07-09)이다.",
@@ -960,7 +960,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "경쟁 축은 상이 불리한 방향이라 '낮은 쪽 대표' 규칙이 사업적으로 낙관적인 값을 고르게 된다. 항체 다발골수종 기준 상이 현실에 가깝다. 상위 모델 검토 필요. 집계 기준일 2026-12-24, 쿼리는 ClinicalTrials.gov intervention 기준 daratumumab, isatuximab, felzartamab, mezagitamab, CM313, ISB 2001이다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(항체 정맥투여, 다발골수종, 상)의 등급이며, 가장 낮은 범위(삼중특이 T세포 인게이저(ISB 2001), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 항체 다발골수종 기준 상이 현실에 가깝다. 상위 모델 검토 필요. 집계 기준일 2026-12-24, 쿼리는 ClinicalTrials.gov intervention 기준 daratumumab, isatuximab, felzartamab, mezagitamab, CM313, ISB 2001이다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -979,7 +979,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "modality",
@@ -1035,14 +1035,24 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1",
               "V3"
             ],
             "note": "'낮은 쪽' 규칙을 경쟁 축에 적용하면 경쟁이 약하다는 쪽이 대표가 되어 사업적으로 낙관적인 방향이다. 스키마 문제로 노트에 적었다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "항체 정맥투여, 다발골수종"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "삼중특이 T세포 인게이저(ISB 2001)"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1185,7 +1195,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "항체 정맥투여(daratumumab, isatuximab)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "항체 정맥투여(daratumumab, isatuximab)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1300,7 +1320,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "자가면역과 이식 거부 확장 항체(V2)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "항체 정맥 및 피하투여, 다발골수종"
+          }
+        }
       }
     }
   },
@@ -1880,7 +1910,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "유전자와 질환의 인과가 아니라 적응증 지지 관점에서 평가했고 적응증 쪽 유전학 근거가 없어 자료 없음으로 적었다. 상향 보정은 쓰지 않았다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 유전자와 질환의 인과가 아니라 적응증 지지 관점에서 평가했고 적응증 쪽 유전학 근거가 없어 자료 없음으로 적었다. 상향 보정은 쓰지 않았다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "다발골수종과 자가면역 적응증에 유전 근거가 없다. 파킨슨병 GWAS 신호는 적응증과 무관하다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1927,7 +1961,7 @@
       "note": "약리학적 근거는 풍부하나 유전적 제거 근거가 질환 개선 방향이 아니므로 중으로 적었다. 자가면역 적응증의 전임상 모델 근거는 이 조회에서 확인하지 못했다."
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "항체 다발골수종은 무작위 3상 다수와 승인으로 상 수준이다.",
@@ -1970,7 +2004,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 낮은 쪽인 felzartamab 자가면역 확장(중)으로 지정했다. 항체 다발골수종만 보면 상이다. ISB 2001은 자료 없음이라 대표에서 제외했다. 상위 모델 검토 필요.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(항체 정맥투여, 다발골수종, 상)의 등급이며, 가장 낮은 범위(felzartamab 등 자가면역 확장 항체(V2), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 항체 다발골수종만 보면 상이다. ISB 2001은 자료 없음이라 대표에서 제외했다. 상위 모델 검토 필요.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -1993,7 +2027,7 @@
               ]
             }
           ],
-          "representative": false
+          "representative": true
         },
         {
           "scope_type": "modality",
@@ -2028,7 +2062,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V2"
           ],
@@ -2054,7 +2088,17 @@
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "항체 정맥투여, 다발골수종"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "felzartamab 등 자가면역 확장 항체(V2)"
+        }
+      }
     },
     "animal_model_limits": [
       {

@@ -881,7 +881,7 @@
         "note": "집계 기준일 2026-12-24. 쿼리는 ClinicalTrials.gov API v2의 DLL3 약물명 검색이다. 연구자 주도 임상(예: NCT06816394 TAURUS, NCT06788938)은 집계에서 제외했다. gocatamig 3상은 상태가 모집 전이라 보수적으로 세면 3상 프로그램은 3개이며 등급은 같다."
       },
       "safety": {
-        "grade": "중",
+        "grade": "하",
         "rationale": [
           {
             "text": "tarlatamab 라벨 통합 안전성 집단(473명)에서 사이토카인 방출 증후군 57퍼센트(1등급 39, 2등급 15, 3등급 1.7, 4등급 0.2퍼센트), 신경독성 65퍼센트(3등급 이상 7퍼센트, 치명 0.2퍼센트), ICANS에 합당한 징후 10퍼센트이다. 상자 경고가 있다.",
@@ -931,7 +931,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "판정 기준 3절에 따라 가장 진도가 앞선 모달리티(T세포 인게이저)를 대표로 두었다. 안전성은 상이 좋은 쪽이다. 독성 기여가 표적, 약물 구조, T세포 활성화 중 무엇인지 분리되지 않아 상위 모델 검토 필요.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(ADC(rovalpituzumab tesirine, PBD 페이로드), 하)의 등급이며, 가장 앞선 범위(T세포 인게이저(tarlatamab), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 안전성은 상이 좋은 쪽이다. 독성 기여가 표적, 약물 구조, T세포 활성화 중 무엇인지 분리되지 않아 상위 모델 검토 필요.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -948,7 +948,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "modality",
@@ -965,10 +965,20 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "후속 ADC ZL-1310은 1상에서 3등급 이상 치료 관련 이상반응 20퍼센트(회사 발표)이며 3상 자료는 없다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "T세포 인게이저(tarlatamab)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ADC(rovalpituzumab tesirine, PBD 페이로드)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1519,7 +1529,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "자료 없음",
+      "grade": "상",
       "rationale": [
         {
           "text": "생식세포 DLL3 양대립 기능 상실이 상염색체 열성 척추 늑골 이형성증(SCDO1)을 일으키며 3개 가족에서 변이가 확인되고(PMID 10742114) 이후 가족성 변이 가계가 보고되었다(PMID 15200511). 유전자와 질환의 인과는 확립되어 있다.",
@@ -1566,7 +1576,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인간 유전학 기둥은 유전자와 질환의 인과(척추 늑골 이형성증, 상)와 암 적응증 지지(자료 없음)가 갈려 by_scope로 나누고, 암 적응증 쪽을 대표로 두었다(낮은 쪽). 이 기둥은 질환 인과의 강도가 아니라 DLL3 표적 암 치료 가설을 뒷받침하는지를 보도록 해석했으며 상위 모델 검토 필요. 생식세포 인과와 암 치료 가설을 혼동하지 않도록 구분했다.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1584,7 +1594,7 @@
               ]
             }
           ],
-          "representative": false
+          "representative": true
         },
         {
           "scope_type": "indication",
@@ -1600,9 +1610,23 @@
               ]
             }
           ],
-          "representative": true
+          "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "척추 늑골 이형성증(SCDO1)의 생식세포 기능 상실 인과"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "척추 늑골 이형성증(SCDO1)의 생식세포 기능 상실 인과"
+        }
+      },
+      "indication_support": {
+        "value": "없음",
+        "note": "소세포폐암과 신경내분비 종양 적응증을 지지하는 유전 근거가 없다. SCDO1은 인과이나 적응증이 다르다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1770,7 +1794,17 @@
           ],
           "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "T세포 인게이저(tarlatamab)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "ADC"
+        }
+      }
     },
     "animal_model_limits": [
       {

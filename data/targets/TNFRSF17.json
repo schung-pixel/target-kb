@@ -824,7 +824,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "BCMA 직접 표적 약물이 무작위 3상 1차 평가변수를 충족하고 FDA 승인을 받은 모달리티가 CAR-T와 이중특이로 두 개 있다(KarMMa-3, CARTITUDE-4, MajesTEC-3, MajesTEC-9).",
@@ -886,7 +886,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "제안: 중. 다발골수종 CAR-T와 이중특이는 상이나, 전달형 ADC 규칙에 따라 낮은 쪽(ADC 중)을 다발골수종 대표 범위로 두었다. 자가면역은 별도 적응증 범위로 분리했고 대표 범위에 넣지 않았다(자가면역 이중특이는 하). 이 대표 선정 방식은 사용자 판단이 필요하다. 인간 유전학은 자료 없음이라 상향 보정을 쓰지 않았다. 규제 지역은 미국 FDA 기준이며 EU, 일본, 중국 승인은 이번에 확인하지 못했다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(CAR-T(ide-cel, cilta-cel), 다발골수종, 상)의 등급이며, 가장 낮은 범위(자가면역 BCMA x CD3 이중특이와 삼중특이, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 자가면역은 별도 적응증 범위로 분리했고 대표 범위에 넣지 않았다(자가면역 이중특이는 하). 이 대표 선정 방식은 사용자 판단이 필요하다. 인간 유전학은 자료 없음이라 상향 보정을 쓰지 않았다. 규제 지역은 미국 FDA 기준이며 EU, 일본, 중국 승인은 이번에 확인하지 못했다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -905,7 +905,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -949,7 +949,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -1011,7 +1011,7 @@
         }
       },
       "competition": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "FDA 승인 BCMA 표적 약물이 7개다(ide-cel 2021, cilta-cel 2022, teclistamab 2022, elranatamab 2023, linvoseltamab 2025, belantamab 2025 재승인, anito-cel 2026).",
@@ -1075,7 +1075,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "제안: 중(대표는 ADC 다발골수종). CAR-T와 이중특이는 상 기준을 명확히 충족한다. 대표 범위를 낮은 쪽으로 정하는 규칙을 그대로 적용하면 노드 등급이 실제 시장 인상(다발골수종은 포화)보다 낮아지므로 사용자 판단이 필요하다. 집계 기준일 2026-12-24, 약물 단위, 연구자 주도 시험 제외. 검색: ClinicalTrials.gov 약물명 질의와 FDA 승인 목록. 보조 지표: 대형 제약사 모두 보유, 선도 약물의 치료 차수 선점은 teclistamab 1차 재발(MajesTEC-3), cilta-cel 2차(CARTITUDE-4), 동반진단 없음.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(CAR-T, 다발골수종, 상)의 등급이며, 가장 낮은 범위(ADC, 다발골수종, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 제안: 중(대표는 ADC 다발골수종). CAR-T와 이중특이는 상 기준을 명확히 충족한다. 집계 기준일 2026-12-24, 약물 단위, 연구자 주도 시험 제외. 검색: ClinicalTrials.gov 약물명 질의와 FDA 승인 목록. 보조 지표: 대형 제약사 모두 보유, 선도 약물의 치료 차수 선점은 teclistamab 1차 재발(MajesTEC-3), cilta-cel 2차(CARTITUDE-4), 동반진단 없음.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -1097,7 +1097,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -1142,7 +1142,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -1170,7 +1170,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "CAR-T, 다발골수종"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "ADC, 다발골수종"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1244,7 +1254,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -1286,12 +1296,22 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "CAR-T, 다발골수종"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "CAR-T, 다발골수종"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1361,7 +1381,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -1403,7 +1423,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
@@ -1430,7 +1450,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "자가면역"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "CAR-T, 다발골수종"
+          }
+        }
       }
     }
   },
@@ -1942,7 +1972,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "제안: 자료 없음. 유전자와 질환의 인과가 아니라 발현 선택성에 근거한 표면 항원 표적이다. 인간 BCMA 결핍 사례는 이번 조회에서 확인하지 못했다. 종양 표면 항원 표적이라 유전학 근거 부재만으로 검증 수준을 내리지 않았다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 제안: 자료 없음. 유전자와 질환의 인과가 아니라 발현 선택성에 근거한 표면 항원 표적이다. 인간 BCMA 결핍 사례는 이번 조회에서 확인하지 못했다. 종양 표면 항원 표적이라 유전학 근거 부재만으로 검증 수준을 내리지 않았다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "다발골수종 적응증에 유전 근거가 없고 발현 선택성이 표적 선택의 근거다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1980,7 +2014,7 @@
       "note": "제안: 중. 유전적 제거 근거(마우스 형질세포 소실)는 있으나 악성 형질세포 모델에서 유전적 제거와 약리 억제가 모두 확인된 독립 모델 자료는 이번에 열람하지 않았다. 판단이 갈려 낮은 쪽으로 적음."
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "CAR-T(KarMMa-3, CARTITUDE-4)와 이중특이(MajesTEC-3, MajesTEC-9) 무작위 3상이 1차 평가변수를 충족하고 FDA 승인을 받았다.",
@@ -2032,7 +2066,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "제안: 중(대표 범위 ADC 중). 다발골수종 CAR-T와 이중특이는 상이다. 규칙 7에 따라 ADC를 별도 범위로 두고 낮은 쪽을 대표로 했다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(CAR-T, 다발골수종, 상)의 등급이며, 가장 낮은 범위(자가면역 이중특이와 삼중특이, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 제안: 중(대표 범위 ADC 중). 다발골수종 CAR-T와 이중특이는 상이다.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -2051,7 +2085,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ]
@@ -2093,7 +2127,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ]
@@ -2139,7 +2173,17 @@
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "CAR-T, 다발골수종"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "자가면역 이중특이와 삼중특이"
+        }
+      }
     },
     "animal_model_limits": [
       {

@@ -855,7 +855,17 @@
             "representative": false,
             "note": "승인 없음"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "단일 IL-13 중화 항체"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "TSLP 또는 IL-4 병용 다중특이(IL-13 포함)"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1519,7 +1529,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인간 유전학 기둥은 유전자와 질환의 인과 확정이 아니라 적응증 지지 수준이다. GWAS 유의 연관이므로 중으로 제안한다. 상향 보정은 적용하지 않았다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 인간 유전학 기둥은 유전자와 질환의 인과 확정이 아니라 적응증 지지 수준이다. GWAS 유의 연관이므로 중으로 제안한다. 상향 보정은 적용하지 않았다.",
+      "indication_support": {
+        "value": "지지",
+        "note": "아토피 습진과 천식에서 게놈 수준 연관이 있고 R130Q의 IgE 증가 방향이 중화 기전과 일치한다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1650,7 +1664,17 @@
           ],
           "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "아토피 피부염"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "천식"
+        }
+      }
     },
     "animal_model_limits": [
       {
