@@ -632,15 +632,15 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "grade_range": {
           "highest": {
             "grade": "상",
-            "scope": "SSA 말단비대증, GEP-NET 항증식과 증상, 177Lu-DOTATATE, paltusotine 말단비대증(승인)"
+            "scope": "펩타이드 아날로그(octreotide, lanreotide) 말단비대증, 카르시노이드 증후군"
           },
           "lowest": {
             "grade": "중",
-            "scope": "승인 전 177Lu-edotreotide와 225Ac 알파 리간드"
+            "scope": "177Lu-edotreotide(승인 전)"
           }
         },
         "rationale": [
@@ -691,7 +691,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "모달리티와 적응증으로 갈린다. 가장 앞선(승인) 범위는 상이고 노드 grade는 대표(가장 낮은) 범위인 중이다. 제안이며 사용자 확정 필요.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(펩타이드 아날로그(octreotide, lanreotide) 말단비대증, 카르시노이드 증후군, 상)의 등급이며, 가장 낮은 범위(177Lu-edotreotide(승인 전), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 모달리티와 적응증으로 갈린다. 제안이며 사용자 확정 필요.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -709,7 +709,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "승인과 3상 근거. 유전적 보정 없음",
             "variant_ids": [
               "V2",
@@ -808,7 +808,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "대표 범위(가장 낮은 범위). 승인 전, 보도 수준",
             "variant_ids": [
               "V1",
@@ -891,7 +891,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "성숙 시장. 제네릭 현황은 미확인"
           },
           {
@@ -929,7 +929,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "대표 범위(더 치열한 범위)"
           },
           {
@@ -968,7 +968,17 @@
             "representative": false,
             "note": "ACTION-1 충족 보도(제목)로 승인 시 상 후보"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "펩타이드 아날로그"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "경구 비펩타이드 SSTR2 작용제"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1029,7 +1039,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "계열 독성(혈당)은 SSTR5와 SSTR2 모두 관여 가능, 분리 미확인"
           },
           {
@@ -1063,7 +1073,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "대표 범위. 이차 악성종양 장기 위험이 있어 판단이 갈리면 낮은 쪽 하 가능"
           },
           {
@@ -1100,7 +1110,17 @@
             "representative": false,
             "note": "원문 미열람. 대표로 두지 않음"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "SSTR PET 진단"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "펩타이드 아날로그"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1230,7 +1250,17 @@
             "representative": false,
             "note": "해당 없음"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "경구 비펩타이드 SSTR2 작용제"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "펩타이드 아날로그"
+          }
+        }
       }
     }
   },
@@ -1684,7 +1714,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "치료 표적 중심 타깃이며 약물로 입증되어 유전학 상향 보정은 쓰지 않았다. 유전학 조회 한계로 자료 없음을 제안"
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 치료 표적 중심 타깃이며 약물로 입증되어 유전학 상향 보정은 쓰지 않았다. 유전학 조회 한계로 자료 없음을 제안",
+      "indication_support": {
+        "value": "없음",
+        "note": "말단비대증과 GEP-NET 적응증을 지지하는 유전 근거를 조회에서 확인하지 못했다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1712,7 +1746,7 @@
       "note": "사람 임상이 확립되어 전임상 비중이 낮다. 읽은 근거가 적어 낮은 쪽(중). 제안"
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "무작위 3상으로 승인된 범위가 많다(CLARINET, NETTER-1, NETTER-2, paltusotine 말단비대증 2건).",
@@ -1743,7 +1777,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "가장 앞선 승인 범위는 상이다. 대표는 가장 낮은 범위(중). 제안",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(말단비대증, GEP-NET, 카르시노이드 증후군 증상(승인 모달리티), 상)의 등급이며, 가장 낮은 범위(승인 전 177Lu-edotreotide와 225Ac 알파 리간드, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 승인 범위는 상이다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1761,7 +1795,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "note": "가장 앞선 범위",
           "variant_ids": [
             "V1",
@@ -1785,14 +1819,24 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "note": "대표(가장 낮은 범위)",
           "variant_ids": [
             "V1",
             "V5"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "말단비대증, GEP-NET, 카르시노이드 증후군 증상(승인 모달리티)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "승인 전 177Lu-edotreotide와 225Ac 알파 리간드"
+        }
+      }
     },
     "animal_model_limits": [
       {

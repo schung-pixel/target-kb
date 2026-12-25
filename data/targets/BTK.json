@@ -1470,10 +1470,20 @@
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "공유결합 억제제, 혈액암"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "면역성 신장질환"
+          }
+        }
       },
       "safety": {
-        "grade": "중",
+        "grade": "하",
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
         "rationale": [
@@ -1530,7 +1540,7 @@
             ]
           }
         ],
-        "note": "진도가 가장 앞선 모달리티(공유결합 억제제) 기준으로 중을 제안하나 판단이 갈린다. 이상반응 중단율이 10%를 넘고 간독성이 계열 경고로 확산되어 하로 낮출 근거도 있다(상위 모델 검토 필요). 심방세동과 출혈의 on-target 대 off-target 귀속은 미해결이라 toxicity_items에서 unresolved로 두었다. 낮은 쪽은 by_scope에 적었다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(분해제(tacabrutideg), 하)의 등급이며, 가장 앞선 범위(공유결합 억제제, 혈액암, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 진도가 가장 앞선 모달리티(공유결합 억제제) 기준으로 중을 제안하나 판단이 갈린다. 이상반응 중단율이 10%를 넘고 간독성이 계열 경고로 확산되어 하로 낮출 근거도 있다(상위 모델 검토 필요). 심방세동과 출혈의 on-target 대 off-target 귀속은 미해결이라 toxicity_items에서 unresolved로 두었다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -1547,7 +1557,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
@@ -1586,7 +1596,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1",
               "V2",
@@ -1636,10 +1646,20 @@
             ],
             "note": "귀속(on-target 여부)이 미해결이다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "공유결합 억제제, 혈액암"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "분해제(tacabrutideg)"
+          }
+        }
       },
       "differentiation": {
-        "grade": "중",
+        "grade": "하",
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
         "rationale": [
@@ -1679,7 +1699,7 @@
             ]
           }
         ],
-        "note": "진도가 가장 앞선 혈액암 기준으로 중을 제안한다. 미충족은 명확하나 경쟁자가 같은 축에 들어와 있다. 낮은 쪽 선택 사유는 아래 by_scope에 적었다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(만성 자발성 두드러기와 면역혈소판감소증, 하)의 등급이며, 가장 앞선 범위(면역성 신장질환과 기타 신규 면역 적응증, 상)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 진도가 가장 앞선 혈액암 기준으로 중을 제안한다. 미충족은 명확하나 경쟁자가 같은 축에 들어와 있다. 낮은 쪽 선택 사유는 아래 by_scope에 적었다.",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -1697,7 +1717,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1",
               "V2"
@@ -1762,7 +1782,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -1788,7 +1808,17 @@
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "면역성 신장질환과 기타 신규 면역 적응증"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "만성 자발성 두드러기와 면역혈소판감소증"
+          }
+        }
       }
     }
   },
@@ -2492,7 +2522,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "하",
+      "grade": "상",
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
       "rationale": [
@@ -2527,7 +2557,7 @@
           ]
         }
       ],
-      "note": "v1.1 규칙에 따라 유전자와 질환의 인과(XLA 생식세포 기능 상실, 상)와 적응증 지지(하)를 by_scope로 나누고 대표는 낮은 쪽인 적응증 지지로 두었다. 검증 수준 축의 상향 보정에는 쓰지 않았다.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 검증 수준 축의 상향 보정에는 쓰지 않았다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -2544,7 +2574,7 @@
               ]
             }
           ],
-          "representative": false
+          "representative": true
         },
         {
           "scope_type": "indication",
@@ -2561,9 +2591,23 @@
               ]
             }
           ],
-          "representative": true
+          "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "XLA(생식세포 기능 상실, 인과)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "치료 적응증 지지(CLL, MCL, 자가면역, MS 등)"
+        }
+      },
+      "indication_support": {
+        "value": "없음",
+        "note": "치료 적응증(CLL, MCL, 자가면역)을 직접 지지하는 인간 유전학은 확인되지 않았다. XLA는 인과이나 적응증이 다르다."
+      }
     },
     "preclinical": {
       "grade": "상",
@@ -2738,7 +2782,17 @@
             "V4"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "공유결합 억제제, 혈액암"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "분해제와 비C481 변이"
+        }
+      }
     },
     "animal_model_limits": [
       {

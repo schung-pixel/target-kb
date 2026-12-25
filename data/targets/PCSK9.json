@@ -803,7 +803,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "evolocumab FOURIER(27,564명)에서 1차 평가변수 위험비 0.85(95% CI 0.79-0.92), alirocumab ODYSSEY OUTCOMES(18,924명)에서 0.85(0.78-0.93)로 독립된 두 3상이 충족했고 FDA 승인되었다.",
@@ -847,7 +847,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표 범위는 가장 낮은 범위(유전자 편집, 백신: 단일군 또는 위약 대비 1상만)로 규칙에 따라 하로 제안한다. 가장 앞선 범위(단클론 항체)는 상이다: 승인 약물 2개(evolocumab, alirocumab)가 독립된 3상 3건(FOURIER, ODYSSEY OUTCOMES, VESALIUS-CV)에서 1차 평가변수를 충족했다. 표적 가설 자체는 상 수준으로 입증되었으므로 표적 전체의 하는 모달리티 미성숙을 뜻하며 상위 모델 검토가 필요하다. 인간 유전학 기둥이 상이어서 보정 상향 여지가 있으나 이미 상 범위에서 충족해 사용하지 않았다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(단클론 항체와 결합 단백질(evolocumab, alirocumab, lerodalcibep), 상)의 등급이며, 가장 낮은 범위(유전자 편집(VERVE-102, VERVE-101), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(단클론 항체)는 상이다: 승인 약물 2개(evolocumab, alirocumab)가 독립된 3상 3건(FOURIER, ODYSSEY OUTCOMES, VESALIUS-CV)에서 1차 평가변수를 충족했다. 인간 유전학 기둥이 상이어서 보정 상향 여지가 있으나 이미 상 범위에서 충족해 사용하지 않았다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -865,7 +865,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "가장 앞선(승인) 범위의 등급."
           },
           {
@@ -919,7 +919,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "단일군 개방 시험이므로 하."
           },
           {
@@ -1781,7 +1781,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "유전자와 질환의 인과(생식세포 기능획득과 기능상실의 양방향)이며 치료 가설 지지로도 임상 3상에서 확인되었다. 인과(질환 원인)와 적응증 지지가 일치한 드문 경우다.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 유전자와 질환의 인과(생식세포 기능획득과 기능상실의 양방향)이며 치료 가설 지지로도 임상 3상에서 확인되었다. 인과(질환 원인)와 적응증 지지가 일치한 드문 경우다.",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -1833,6 +1833,10 @@
           "grade": "상",
           "scope": "기능획득 변이(상염색체 우성 고콜레스테롤혈증 3형)"
         }
+      },
+      "indication_support": {
+        "value": "지지",
+        "note": "기능상실 변이가 LDL-C와 관상동맥 질환 위험을 함께 낮추고 멘델 무작위화가 방향을 뒷받침한다. 인과와 적응증 지지가 일치한 사례다."
       }
     },
     "preclinical": {
@@ -1879,7 +1883,7 @@
       "note": "독립된 마우스 유전 모델, 마우스 과발현, 영장류 약리 및 편집 연구가 일치해 상으로 제안한다. 이후 사람 3상이 확인했다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "단클론 항체는 3상 3건에서 사건 감소가 입증되었다(FOURIER HR 0.85, ODYSSEY OUTCOMES 0.85, VESALIUS-CV 0.75).",
@@ -1921,7 +1925,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 가장 낮은 유전자 편집과 백신(하)이다. 가장 앞선 범위(항체)의 등급은 상이다. 사용자 검토에서 대표 범위 규칙 적용이 의도에 맞는지 확인이 필요하다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(단클론 항체, 상)의 등급이며, 가장 낮은 범위(유전자 편집, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(항체)의 등급은 상이다.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -1939,7 +1943,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "note": "가장 앞선(승인) 범위."
         },
         {
@@ -1973,7 +1977,7 @@
               ]
             }
           ],
-          "representative": true
+          "representative": false
         },
         {
           "scope_type": "modality",
