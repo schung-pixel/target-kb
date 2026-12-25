@@ -45,8 +45,8 @@ select{padding:10px;border:1px solid var(--rule);border-radius:10px;background:#
 .card .sym{font-weight:700;font-size:18px}
 .card .nm{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:2px 0 10px}
 .mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.mini div span.l{display:block;font-size:10px;color:var(--mut)}
-.card .rg{font-size:11px;color:var(--mut);margin-top:8px}
+.mini div span.l{display:block;font-size:12px;color:var(--mut)}
+.card .rg{font-size:12px;color:var(--mut);margin-top:8px}
 .tbw{overflow-x:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
 table{border-collapse:collapse;width:100%}
 .tbw table{min-width:560px}
@@ -70,7 +70,7 @@ section.sec h2 .no{color:var(--acc);margin-right:8px}
 .box .l{font-size:12px;color:var(--mut)}
 .judg{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
 .st{margin:6px 0;line-height:1.7}
-.tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:5px;margin-right:5px;border:1px solid var(--rule);color:var(--mut);background:#fff;vertical-align:1px}
+.tag{display:inline-block;font-size:12px;padding:0 6px;border-radius:5px;margin-right:5px;border:1px solid var(--rule);color:var(--mut);background:#fff;vertical-align:1px}
 .tag.u{background:#fff3d6;border-color:#e2c98a;color:#4a3b10}
 .tag.e{background:#eef2f8;border-color:#9db3d1;color:#14233a}
 .src{font-size:11px;color:var(--acc);text-decoration:none;margin-left:3px;white-space:nowrap}
@@ -84,10 +84,63 @@ summary{cursor:pointer;font-weight:700;font-size:14px;min-height:28px}
 .tabs{display:none}
 .empty{color:var(--mut);font-style:italic}
 .back{display:inline-block;margin:4px 0 8px;text-decoration:none;font-size:14px;padding:8px 0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.seg button:focus-visible{outline-offset:-4px}.seg button[aria-pressed=true]:focus-visible{outline-color:#fff}
+h1[tabindex="-1"]:focus{outline:none}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;z-index:30;background:#fff;padding:12px;border-radius:8px}
+.chip{min-height:44px}
+.btn{min-height:44px;min-width:44px;padding:8px 14px;border:1px solid var(--rule);border-radius:10px;background:#fff;font-size:14px}
+.btn:disabled{color:#6b6963;cursor:default}
+.back{display:inline-flex;align-items:center;min-height:44px;min-width:44px;margin:0}
+.tools{position:sticky;top:0;z-index:6;background:var(--bg);margin-top:10px;border-bottom:1px solid var(--rule)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:8px}
+.find{display:flex;gap:8px;align-items:center;padding:8px 0}
+.find input{flex:1 1 0;min-width:0;min-height:44px;padding:8px 12px;border:1px solid var(--rule);border-radius:10px;background:#fff;font:inherit;font-size:16px}
+.find .n{font-size:13px;color:var(--mut);white-space:nowrap}
+.find .n:empty{display:none}
+.nav{top:76px}
+.nav a{display:flex;align-items:center;justify-content:space-between;min-height:44px}
+.hit{font-size:12px;font-weight:700;background:#ffe08a;color:#3d2f00;border-radius:999px;padding:0 7px;margin-left:6px}
+.pn{display:flex;gap:8px;padding:8px 4px 0}.pn a{justify-content:center;flex:1}
+section.sec{scroll-margin-top:72px}
+mark{background:#ffe08a;color:inherit;padding:0;border-radius:2px;scroll-margin:150px 0 80px}
+mark.cur{background:#ffb627;outline:2px solid #6b4b00}
+.fold{border:0;background:none;padding:0;margin:14px 0 0}
+.fold>summary{display:flex;align-items:center;gap:8px;min-height:44px;list-style:none}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::before{content:"▸";color:var(--mut);width:14px;flex:none}
+.fold[open]>summary::before{content:"▾"}
+.fold>summary h3{margin:0}
+.fold>summary .hint{font-size:12px;font-weight:400;color:var(--mut)}
+.fold[open]>summary .hint{display:none}
+details:not(.fold)>summary{min-height:44px;line-height:44px}
+details:not(.fold){padding-top:0;padding-bottom:0}details:not(.fold)[open]{padding-bottom:10px}
+.st,.judg{max-width:60em}
+.src{display:inline-flex;align-items:center;justify-content:center;min-width:28px;min-height:24px;border:0;background:none;padding:0 1px;font-size:12px;color:var(--acc);text-decoration:underline;vertical-align:baseline}
+dialog{width:min(520px,calc(100vw - 24px));max-height:80vh;border:1px solid var(--rule);border-radius:14px;padding:18px;color:var(--ink)}
+dialog::backdrop{background:rgba(20,30,50,.45)}
+dialog h2{font-size:18px;margin:0 0 8px}
+dialog .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+dialog .act a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.mx{overflow:auto;max-height:max(360px,calc(100vh - 24px))}
+.mx th button{min-height:44px;min-width:44px;cursor:pointer}
+.mx th select{min-height:44px;min-width:64px;padding:4px;font-size:13px;display:block;margin:0 auto}
+.mx thead tr:nth-child(2) th{top:61px}
+.mx thead th{height:61px}
+.mx td a{display:flex;align-items:center;gap:6px;min-height:44px;text-decoration:none;color:inherit}
+.mx td{vertical-align:middle;padding-top:2px;padding-bottom:2px}
+.tbw:not(.mx) td a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.foot{margin-top:28px;font-size:12px;color:var(--mut)}
+@media (min-width:900px){.tools .tabs{display:none}}
 @media (max-width:899px){
   .wrap{padding:14px 14px 60px}
   .nav{display:none}
-  .tabs{display:flex;overflow-x:auto;gap:0;background:#fff;border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:5;margin:12px -14px 0;padding:0 8px}
+  .tabs{display:flex;overflow-x:auto;background:#fff;border-bottom:1px solid var(--rule);margin:0 -14px;padding:0 8px}
+  .tools{margin:10px -14px 0;padding:0 14px}
+  .find{gap:6px}.find .btn{padding:8px 0}
+  .acts{justify-content:flex-start}
+  .src{min-width:44px;min-height:44px}
+  section.sec{scroll-margin-top:0}
   .tabs button{flex:0 0 auto;border:0;background:none;padding:12px 12px;font-size:14px;color:var(--mut);border-bottom:2px solid transparent;min-height:44px}
   .tabs button[aria-selected=true]{color:var(--acc);border-bottom-color:var(--acc);font-weight:700}
   body.m section.sec{display:none;border:0}
@@ -95,12 +148,38 @@ summary{cursor:pointer;font-weight:700;font-size:14px;min-height:28px}
   .kv{grid-template-columns:100px minmax(0,1fr)}
   h1{font-size:26px}
 }
+@media (max-width:599px){
+  .tbw:not(.mx){border:0;background:none}
+  .tbw:not(.mx) table,.tbw:not(.mx) tbody,.tbw:not(.mx) tr,.tbw:not(.mx) td{display:block;min-width:0;width:100%}
+  .tbw:not(.mx) thead{display:none}
+  .tbw:not(.mx) tr{background:#fff;border:1px solid var(--rule);border-radius:10px;margin-bottom:8px;padding:6px 0}
+  .tbw:not(.mx) td{border:0;padding:3px 12px}
+  .tbw:not(.mx) td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut)}
+  .tbw:not(.mx) td:empty{display:none}
+  .mx th:first-child,.mx td:first-child{max-width:132px;white-space:normal}
+  .mx td a{flex-wrap:wrap;gap:0}
+}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wrap{max-width:none;padding:0}
+  .tools,.acts,.nav,.back,.foot,.skip,dialog,.bar,.chips{display:none!important}
+  body.m section.sec,section.sec{display:block!important;padding:14px 0}
+  .src{min-width:0;min-height:0;text-decoration:none}
+  details{border:0;padding:0}
+  .tbw{overflow:visible;border:0}.tbw table,.mx table{min-width:0;font-size:9pt}
+  .mx{max-height:none}.mx th,.mx td,th{position:static!important;white-space:normal}
+  .box,tr,.st{break-inside:avoid}h2,h3,summary{break-after:avoid}
+}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#app" id="skip">본문으로 건너뛰기</a>
 <div class="banner">등급과 한 줄 판단은 모두 제안이며 사용자 확정 전 상태(초안)입니다. 조회 전용 화면입니다.</div>
-<div class="wrap" id="app" aria-live="polite"></div>
+<main class="wrap" id="app" tabindex="-1"></main>
+<div class="wrap foot" id="off" role="status" style="padding-top:0;margin-top:-48px"></div>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
 <script>
 "use strict";
 const AX=[["v","검증 수준","상=높음"],["c","경쟁 강도","상=치열"],["sf","안전성","상=양호"],["df","차별화 여지","상=여지 큼"]];
@@ -113,7 +192,12 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const gcls=g=>g==="상"||g==="중"||g==="하"?"g-"+g:"g-none";
 const pill=(g,lg)=>`<span class="pill ${gcls(g)}${lg?" lg":""}">${esc(g)}</span>`;
-function chips(ids){return (ids||[]).map(i=>{const s=SRC[i];return s&&s.url?`<a class="src" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.title)}">[${esc(i)}]</a>`:`<span class="src" title="${esc(s&&s.title||"")}">[${esc(i)}]</span>`}).join("")}
+function chips(ids){return (ids||[]).map(i=>`<button type="button" class="src" data-src="${esc(i)}" aria-haspopup="dialog" aria-label="출처 ${esc(i)} 보기">[${esc(i)}]</button>`).join("")}
+function showSrc(id){
+  const x=SRC[id]||{},d=$("#dlg");
+  d.innerHTML=`<h2 id="dlgt">출처 ${esc(id)}</h2><p>${esc(x.title||"출처 정보가 없습니다.")}</p><dl class="kv"><dt>유형</dt><dd>${esc(x.type||"미확인")}</dd><dt>식별자</dt><dd>${esc(x.value||"미확인")}</dd><dt>조회일</dt><dd>${esc(x.accessed||"미확인")}</dd></dl><div class="act">${x.url?`<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">원문 열기 (새 창)</a>`:""}<button type="button" class="btn" data-close>닫기</button></div>`;
+  d.showModal();
+}
 const KIND={fact:"사실",company:"회사 발표",analysis:"분석"};
 function st(x){
   if(x==null)return"";
@@ -203,28 +287,108 @@ function secs(d){
   return out;
 }
 let mq=window.matchMedia("(max-width:899px)");
-function showSec(i,scroll){
-  document.querySelectorAll("section.sec").forEach((e,j)=>e.classList.toggle("act",j===i));
-  document.querySelectorAll(".tabs button").forEach((e,j)=>e.setAttribute("aria-selected",j===i));
-  document.querySelectorAll(".nav a").forEach((e,j)=>e.classList.toggle("on",j===i));
-  if(mq.matches){window.scrollTo(0,0)}else if(scroll){document.getElementById("s"+i).scrollIntoView({behavior:"smooth",block:"start"})}
+let HITS=[],HI=-1,OPEN0=null,SEQ=0,HOMEY=0;
+const secsEl=()=>[...document.querySelectorAll("section.sec")];
+const activeSec=()=>Math.max(secsEl().findIndex(e=>e.classList.contains("act")),0);
+function markSec(i){
+  secsEl().forEach((e,j)=>e.classList.toggle("act",j===i));
+  document.querySelectorAll(".tabs button").forEach((e,j)=>{e.setAttribute("aria-selected",j===i);e.tabIndex=j===i?0:-1;if(j===i&&mq.matches){const t=e.parentNode;t.scrollLeft=e.offsetLeft-t.offsetLeft-(t.clientWidth-e.offsetWidth)/2}});
+  document.querySelectorAll(".nav a[data-i]").forEach((e,j)=>{e.classList.toggle("on",j===i);if(j===i)e.setAttribute("aria-current","location");else e.removeAttribute("aria-current")});
 }
+function showSec(i,scroll){
+  markSec(i);
+  const t=$(".tools");
+  if(mq.matches){if(scroll!==null&&t){const y=t.previousElementSibling.getBoundingClientRect().bottom+window.scrollY+10;if(window.scrollY>y)window.scrollTo(0,y)}}
+  else if(scroll){document.getElementById("s"+i).scrollIntoView({block:"start"})}
+}
+window.addEventListener("scroll",()=>{
+  if(mq.matches||!document.querySelector("section.sec"))return;
+  let i=0;secsEl().forEach((e,j)=>{if(e.getBoundingClientRect().top<140)i=j});
+  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)i=SEC.length-1;
+  if(i!==activeSec())markSec(i);
+},{passive:true});
+function enhance(root){
+  // 표: 좁은 화면에서 항목명 표시
+  root.querySelectorAll(".tbw table").forEach(t=>{const h=[...t.querySelectorAll("th")].map(x=>x.textContent);t.querySelectorAll("tbody tr").forEach(tr=>[...tr.children].forEach((td,i)=>td.dataset.l=h[i]||""))});
+  // 소제목 단위 접기. 긴 묶음은 닫힌 상태로 시작
+  root.querySelectorAll("section.sec").forEach((sec,si)=>{
+    [...sec.querySelectorAll(":scope>h3")].forEach(h=>{
+      const d=document.createElement("details");d.className="fold";
+      const sm=document.createElement("summary");const body=document.createElement("div");
+      h.before(d);let n=h.nextSibling;
+      while(n&&n.nodeName!=="H3"){const nx=n.nextSibling;body.appendChild(n);n=nx}
+      sm.appendChild(h);d.append(sm,body);
+      const len=body.textContent.length;
+      d.open=si===0||len<=1800;
+      if(!d.open)sm.insertAdjacentHTML("beforeend",`<span class="hint">긴 내용, 눌러서 펼치기</span>`);
+    });
+  });
+}
+function clearMarks(){
+  document.querySelectorAll("section.sec mark").forEach(m=>{const p=m.parentNode;m.replaceWith(document.createTextNode(m.textContent));p.normalize()});
+  document.querySelectorAll(".hit").forEach(e=>e.remove());HITS=[];HI=-1;
+}
+function find(q){
+  clearMarks();q=q.trim().toLowerCase();
+  const all=[...document.querySelectorAll(".main details")];
+  if(OPEN0){all.forEach((d,i)=>d.open=OPEN0[i]);OPEN0=null}
+  const info=$("#fn"),pv=$("#fp"),nx=$("#fx");
+  if(q.length<2){info.textContent=q?"2자 이상":"";pv.disabled=nx.disabled=true;return}
+  OPEN0=all.map(d=>d.open);
+  secsEl().forEach((sec,si)=>{
+    const w=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT),nodes=[];
+    while(w.nextNode())if(w.currentNode.data.toLowerCase().includes(q)&&!w.currentNode.parentElement.closest(".hint,h2"))nodes.push(w.currentNode);
+    const before=HITS.length;
+    nodes.forEach(node=>{let t=node,i;while(HITS.length<500&&(i=t.data.toLowerCase().indexOf(q))>=0){const m=t.splitText(i);t=m.splitText(q.length);const mk=document.createElement("mark");m.replaceWith(mk);mk.appendChild(m);HITS.push({el:mk,sec:si})}});
+    const c=HITS.length-before;
+    if(c)document.querySelectorAll(`.tabs button[data-i="${si}"],.nav a[data-i="${si}"]`).forEach(e=>e.insertAdjacentHTML("beforeend",`<span class="hit">${c}</span>`));
+  });
+  pv.disabled=nx.disabled=!HITS.length;
+  if(HITS.length)go(0);else info.textContent="일치 없음";
+}
+function go(i){
+  if(!HITS.length)return;
+  if(HITS[HI])HITS[HI].el.classList.remove("cur");
+  HI=(i+HITS.length)%HITS.length;const h=HITS[HI];h.el.classList.add("cur");
+  for(let d=h.el.closest("details");d;d=d.parentElement.closest("details"))d.open=true;
+  markSec(h.sec);h.el.scrollIntoView({block:"center",inline:"nearest"});
+  $("#fn").textContent=`${HI+1} / ${HITS.length}${HITS.length>=500?"+":""}`;
+}
+function setAll(open){document.querySelectorAll(".main details").forEach(d=>d.open=open)}
 async function detail(sym){
-  const app=$("#app");app.innerHTML=`<div class="muted">불러오는 중</div>`;
-  let d;try{const r=await fetch("data/targets/"+encodeURIComponent(sym)+".json");if(!r.ok)throw 0;d=await r.json()}catch(e){app.innerHTML=`<a class="back" href="#/">‹ 목록</a><p>${esc(sym)} 자료를 불러오지 못했습니다.</p>`;return}
-  document.title=sym+" - Target KB";SRC={};d.sources.forEach(s=>SRC[s.id]=s);
+  const app=$("#app"),seq=++SEQ;app.innerHTML=`<div class="muted" role="status">불러오는 중</div>`;
+  let d;try{const r=await fetch("data/targets/"+encodeURIComponent(sym)+".json");if(!r.ok)throw 0;d=await r.json()}catch(e){if(seq===SEQ)app.innerHTML=`<a class="back" href="#/">‹ 목록</a><p role="alert">${esc(sym)} 자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.</p>`;return}
+  if(seq!==SEQ)return;
+  document.title=sym+" - Target KB";SRC={};d.sources.forEach(s=>SRC[s.id]=s);HITS=[];HI=-1;OPEN0=null;
   const ss=secs(d);
   const i=IDX.targets.findIndex(t=>t.s===sym);const pv=IDX.targets[i-1],nx=IDX.targets[i+1];
   app.innerHTML=`<a class="back" href="#/">‹ 목록</a>
-  <div class="top" style="justify-content:flex-start"><h1>${esc(sym)}</h1><span class="muted">${esc(d.target.approved_name)}</span><span class="tag">${esc(d.review.status)} / 미확정</span></div>
+  <div class="top" style="justify-content:flex-start"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted">${esc(d.target.approved_name)}</span><span class="tag">${esc(d.review.status)} / 미확정</span></div>
   <div class="sub">별칭 ${esc((d.target.aliases||[]).join(", "))}. ${esc(d.target.hgnc_id)}, UniProt ${esc((d.target.uniprot||[]).join(", "))}</div>
-  <div class="tabs" role="tablist">${SEC.map((n,j)=>`<button role="tab" data-i="${j}" aria-selected="false">${n}</button>`).join("")}</div>
-  <div class="dtl"><nav class="nav" aria-label="절 이동">${SEC.map((n,j)=>`<a href="#/t/${esc(sym)}" data-i="${j}">${j+1}. ${n}</a>`).join("")}<div style="padding:8px 12px;font-size:12px">${pv?`<a href="#/t/${esc(pv.s)}">‹ ${esc(pv.s)}</a> `:""}${nx?`<a href="#/t/${esc(nx.s)}">${esc(nx.s)} ›</a>`:""}</div></nav>
-  <main class="main">${ss.map((h,j)=>`<section class="sec" id="s${j}"><h2><span class="no">${j+1}</span>${SEC[j]}</h2>${h}</section>`).join("")}</main></div>`;
-  app.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>showSec(+b.dataset.i,false));
-  app.querySelectorAll(".nav a[data-i]").forEach(a=>a.onclick=e=>{e.preventDefault();showSec(+a.dataset.i,true)});
-  document.body.classList.toggle("m",mq.matches);showSec(0,false);window.scrollTo(0,0);
+  <div class="tools"><div class="tabs" role="tablist" aria-label="절">${SEC.map((n,j)=>`<button role="tab" id="tb${j}" aria-controls="s${j}" data-i="${j}" aria-selected="false">${n}</button>`).join("")}</div>
+  <div class="find" role="search"><input type="search" id="fq" placeholder="이 타깃 안에서 검색" aria-label="이 타깃의 전체 절에서 검색" autocomplete="off"><span class="n" id="fn" role="status"></span><button type="button" class="btn" id="fp" aria-label="이전 검색 결과" disabled>▲</button><button type="button" class="btn" id="fx" aria-label="다음 검색 결과" disabled>▼</button></div></div>
+  <div class="acts"><button type="button" class="btn" id="ex">모두 펼치기</button><button type="button" class="btn" id="co">모두 접기</button><button type="button" class="btn" id="pr">인쇄</button></div>
+  <div class="dtl"><nav class="nav" aria-label="절 이동">${SEC.map((n,j)=>`<a href="#s${j}" data-i="${j}"><span>${j+1}. ${n}</span></a>`).join("")}<div class="pn">${pv?`<a href="#/t/${esc(pv.s)}">‹ ${esc(pv.s)}</a>`:""}${nx?`<a href="#/t/${esc(nx.s)}">${esc(nx.s)} ›</a>`:""}</div></nav>
+  <div class="main">${ss.map((h,j)=>`<section class="sec" id="s${j}" aria-label="${SEC[j]}"><h2><span class="no">${j+1}</span>${SEC[j]}</h2>${h}</section>`).join("")}</div></div>`;
+  enhance(app);
+  const tabs=[...app.querySelectorAll(".tabs button")];
+  tabs.forEach((b,j)=>{b.onclick=()=>showSec(j,false);b.onkeydown=e=>{const n={ArrowRight:j+1,ArrowLeft:j-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();const k=(n+tabs.length)%tabs.length;showSec(k,false);tabs[k].focus()}});
+  app.querySelectorAll(".nav a[data-i]").forEach(a=>a.onclick=e=>{e.preventDefault();const j=+a.dataset.i;showSec(j,true);const h=document.querySelector(`#s${j} h2`);h.tabIndex=-1;h.focus({preventScroll:true})});
+  let tm;const fq=$("#fq");
+  fq.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>find(fq.value),200)};
+  fq.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();if(HITS.length)go(HI+(e.shiftKey?-1:1));else find(fq.value)}else if(e.key==="Escape"){fq.value="";find("")}};
+  $("#fp").onclick=()=>go(HI-1);$("#fx").onclick=()=>go(HI+1);
+  $("#ex").onclick=()=>setAll(true);$("#co").onclick=()=>setAll(false);$("#pr").onclick=()=>window.print();
+  document.body.classList.toggle("m",mq.matches);showSec(0,null);window.scrollTo(0,0);$("h1").focus({preventScroll:true});
 }
+let PRINT=null;
+window.addEventListener("beforeprint",()=>{if(PRINT)return;const a=[...document.querySelectorAll("details")];PRINT=a.map(d=>[d,d.open]);a.forEach(d=>d.open=true)});
+window.addEventListener("afterprint",()=>{(PRINT||[]).forEach(([d,o])=>d.open=o);PRINT=null});
+document.addEventListener("click",e=>{
+  const c=e.target.closest("[data-src]");if(c){showSrc(c.dataset.src);return}
+  if(e.target.closest("[data-close]")||e.target===$("#dlg"))$("#dlg").close();
+});
+$("#skip").onclick=e=>{e.preventDefault();$("#app").focus()};
 function filtered(){
   let a=IDX.targets.filter(t=>{
     const q=F.q.trim().toLowerCase();
@@ -235,44 +399,62 @@ function filtered(){
   if(F.sort!=="s")a=a.slice().sort((x,y)=>(rank[x[F.sort]]??3)-(rank[y[F.sort]]??3)||x.s.localeCompare(y.s));
   return a;
 }
+const GR=["상","중","하","자료 없음"];
+const COLS=[["s","타깃"],["v","검증 수준"],["vr","검증 범위"],["c","경쟁 강도"],["sf","안전성"],["df","차별화 여지"],["g","인간 유전학"],["p","전임상"],["pc","임상 PoC"]];
+const SORTABLE=["s","v","c","sf","df"];
 function home(){
-  document.title="Target KB";
+  ++SEQ;document.title="Target KB";
   const app=$("#app");
   const mkChips=[["v","상","검증 수준 상"],["c","상","경쟁 강도 상"],["sf","상","안전성 상"],["df","상","차별화 여지 상"],["ap","ap","승인 약물 있음"]];
-  app.innerHTML=`<div class="top"><h1>Target KB</h1><span class="muted" id="cnt"></span></div>
+  app.innerHTML=`<div class="top"><h1>Target KB</h1><span class="muted" id="cnt" role="status"></span></div>
   <div class="bar"><input type="search" id="q" placeholder="HGNC 기호 또는 이름 검색" aria-label="검색" value="${esc(F.q)}">
   <select id="so" aria-label="정렬"><option value="s">정렬: 기호순</option><option value="v">검증 수준 높은 순</option><option value="c">경쟁 강도 높은 순</option><option value="sf">안전성 좋은 순</option><option value="df">차별화 여지 큰 순</option></select>
   <div class="seg" role="group" aria-label="보기"><button data-v="cards" aria-pressed="${F.v==="cards"}">카드</button><button data-v="matrix" aria-pressed="${F.v==="matrix"}">비교표</button></div></div>
-  <div class="chips">${mkChips.map(([k,g,l])=>`<button class="chip" data-k="${k}" data-g="${g}" aria-pressed="${F.f[k]===g}">${l}</button>`).join("")}</div><div id="res"></div>`;
+  <div class="chips">${mkChips.map(([k,g,l])=>`<button class="chip" data-k="${k}" data-g="${g}">${l}</button>`).join("")}<button class="chip" id="rst">필터 초기화</button></div><div id="res"></div>`;
   $("#so").value=F.sort;
   $("#q").oninput=e=>{F.q=e.target.value;res()};
   $("#so").onchange=e=>{F.sort=e.target.value;res()};
-  app.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{F.v=b.dataset.v;home()});
-  app.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(F.f[k]===b.dataset.g)delete F.f[k];else F.f[k]=b.dataset.g;b.setAttribute("aria-pressed",F.f[k]===b.dataset.g);res()});
+  app.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{F.v=b.dataset.v;app.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));res()});
+  app.querySelectorAll(".chip[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(F.f[k]===b.dataset.g)delete F.f[k];else F.f[k]=b.dataset.g;res()});
+  $("#rst").onclick=()=>{F.f={};F.q="";$("#q").value="";res()};
   res();
 }
 function res(){
   const a=filtered();$("#cnt").textContent=`${a.length} / ${IDX.count}개 타깃`;
-  const r=$("#res");
-  if(!a.length){r.innerHTML=`<p class="muted">조건에 맞는 타깃이 없습니다.</p>`;return}
+  document.querySelectorAll(".chip[data-k]").forEach(b=>b.setAttribute("aria-pressed",F.f[b.dataset.k]===b.dataset.g));
+  const r=$("#res"),none=`<p class="muted">조건에 맞는 타깃이 없습니다.</p>`;
   if(F.v==="cards"){
-    r.innerHTML=`<div class="grid">${a.map(t=>`<a class="card" href="#/t/${esc(t.s)}"><div class="sym">${esc(t.s)}</div><div class="nm">${esc(t.n)}</div><div class="mini">${AX.map(([k,l])=>`<div><span class="l">${l}</span>${pill(t[k])}</div>`).join("")}</div><div class="rg">${t.vr?`검증 범위 ${t.vr[0]} ~ ${t.vr[1]}`:"검증 범위 단일"}</div></a>`).join("")}</div>`;
-  }else{
-    const hd=[["s","타깃"],["v","검증 수준"],["vr","검증 범위"],["c","경쟁 강도"],["sf","안전성"],["df","차별화 여지"],["g","인간 유전학"],["p","전임상"],["pc","임상 PoC"]];
-    r.innerHTML=`<div class="sub" style="margin-bottom:8px">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 행을 누르면 상세로 이동합니다.</div><div class="tbw mx"><table><thead><tr>${hd.map(([k,l])=>`<th>${["s","v","c","sf","df"].includes(k)?`<button data-s="${k}">${l}</button>`:l}</th>`).join("")}</tr></thead><tbody>${a.map(t=>`<tr class="row" tabindex="0" data-s="${esc(t.s)}"><td><b>${esc(t.s)}</b> <span class="sub">${esc(t.n.length>26?t.n.slice(0,26)+"…":t.n)}</span></td><td>${pill(t.v)}</td><td>${t.vr?pill(t.vr[0])+" ~ "+pill(t.vr[1]):'<span class="sub">단일</span>'}</td><td>${pill(t.c)}</td><td>${pill(t.sf)}</td><td>${pill(t.df)}</td><td>${pill(t.g)}</td><td>${pill(t.p)}</td><td>${pill(t.pc)}</td></tr>`).join("")}</tbody></table></div>`;
-    r.querySelectorAll("tr.row").forEach(tr=>{tr.onclick=()=>location.hash="#/t/"+tr.dataset.s;tr.onkeydown=e=>{if(e.key==="Enter")location.hash="#/t/"+tr.dataset.s}});
-    r.querySelectorAll("th button").forEach(b=>b.onclick=()=>{F.sort=b.dataset.s;$("#so").value=F.sort;res()});
+    r.innerHTML=a.length?`<div class="grid">${a.map(t=>`<a class="card" data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><div class="sym">${esc(t.s)}</div><div class="nm">${esc(t.n)}</div><div class="mini">${AX.map(([k,l])=>`<div><span class="l">${l}</span>${pill(t[k])}</div>`).join("")}</div><div class="rg">${t.vr?`검증 범위 ${t.vr[0]} ~ ${t.vr[1]}`:"검증 범위 단일"}</div></a>`).join("")}</div>`:none;
+    return;
   }
+  const old=r.querySelector(".mx"),sx=old?old.scrollLeft:0,foc=document.activeElement&&document.activeElement.dataset.fk;
+  const sel=(k,l)=>["s","vr"].includes(k)?"":`<select data-f="${k}" data-fk="f-${k}" aria-label="${l} 필터"><option value="">전체</option>${GR.filter(g=>IDX.targets.some(t=>t[k]===g)).map(g=>`<option${F.f[k]===g?" selected":""}>${g}</option>`).join("")}</select>`;
+  r.innerHTML=`<div class="sub" style="margin-bottom:8px">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 열 제목 아래에서 등급별로 거를 수 있습니다.</div><div class="tbw mx" tabindex="0" role="region" aria-label="타깃 비교표"><table><thead><tr>${COLS.map(([k,l])=>`<th scope="col"${F.sort===k?` aria-sort="${k==="s"?"ascending":"descending"}"`:""}>${SORTABLE.includes(k)?`<button data-s="${k}" data-fk="s-${k}">${l}${F.sort===k?" ▾":""}</button>`:l}</th>`).join("")}</tr><tr>${COLS.map(([k,l])=>k==="s"?`<th><span class="sub">필터</span></th>`:`<th>${sel(k,l)}</th>`).join("")}</tr></thead><tbody>${a.map(t=>`<tr class="row" data-s="${esc(t.s)}"><td><a data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><b>${esc(t.s)}</b> <span class="sub">${esc(t.n.length>26?t.n.slice(0,26)+"…":t.n)}</span></a></td><td>${pill(t.v)}</td><td>${t.vr?pill(t.vr[0])+" ~ "+pill(t.vr[1]):'<span class="sub">단일</span>'}</td><td>${pill(t.c)}</td><td>${pill(t.sf)}</td><td>${pill(t.df)}</td><td>${pill(t.g)}</td><td>${pill(t.p)}</td><td>${pill(t.pc)}</td></tr>`).join("")}</tbody></table>${a.length?"":none}</div>`;
+  r.querySelector(".mx").scrollLeft=sx;
+  r.querySelectorAll("tr.row").forEach(tr=>tr.onclick=e=>{if(!e.target.closest("a"))location.hash="#/t/"+tr.dataset.s});
+  r.querySelectorAll("th button").forEach(b=>b.onclick=()=>{F.sort=b.dataset.s;$("#so").value=F.sort;res()});
+  r.querySelectorAll("th select").forEach(x=>x.onchange=()=>{if(x.value)F.f[x.dataset.f]=x.value;else delete F.f[x.dataset.f];res()});
+  if(foc){const e=r.querySelector(`[data-fk="${foc}"]`);if(e)e.focus({preventScroll:true})}
 }
 async function route(){
-  if(!IDX){try{IDX=await (await fetch("data/index.json")).json()}catch(e){$("#app").innerHTML="<p>자료를 불러오지 못했습니다.</p>";return}}
+  if(!IDX){try{const r=await fetch("data/index.json");if(!r.ok)throw 0;IDX=await r.json()}catch(e){$("#app").innerHTML=`<p role="alert">자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.</p>`;return}}
+  if($("#dlg").open)$("#dlg").close();
   const m=location.hash.match(/^#\/t\/([^/?]+)/);
-  if(m)detail(decodeURIComponent(m[1]));else home();
+  if(m){if($("#res"))HOMEY=window.scrollY;const sym=decodeURIComponent(m[1]);CUR=sym;await detail(sym)}
+  else{home();if(CUR){window.scrollTo(0,HOMEY);const e=document.querySelector(`#res a[data-s="${CSS.escape(CUR)}"]`);if(e)e.focus({preventScroll:true})}}
 }
 window.addEventListener("hashchange",route);
-mq.addEventListener("change",()=>{document.body.classList.toggle("m",mq.matches);if(document.querySelector("section.sec")){const i=[...document.querySelectorAll("section.sec")].findIndex(e=>e.classList.contains("act"));showSec(Math.max(i,0),false)}});
-route();
-if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+mq.addEventListener("change",()=>{document.body.classList.toggle("m",mq.matches);if(document.querySelector("section.sec")){const i=[...document.querySelectorAll("section.sec")].findIndex(e=>e.classList.contains("act"));showSec(Math.max(i,0),null)}});
+const CACHE="tkb-v2";
+async function saveAll(){
+  if(!IDX||!("caches" in window))return;
+  const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;
+  const q=IDX.targets.map(t=>"data/targets/"+encodeURIComponent(t.s)+".json");
+  await Promise.all(Array.from({length:4},async()=>{while(i<q.length){const u=q[i++];try{if(navigator.onLine){const r=await fetch(u,{cache:"no-cache"});if(r.ok){await c.put(u,r);n++;continue}}if(await c.match(u))n++}catch(e){if(await c.match(u))n++}}}));
+  el.textContent=`오프라인 저장 ${n} / ${q.length}개`;
+}
+const ready=route();
+if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){navigator.serviceWorker.register("sw.js").then(()=>navigator.serviceWorker.ready).then(()=>ready).then(saveAll).catch(()=>{})}
 </script>
 </body>
 </html>
