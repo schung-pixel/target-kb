@@ -214,7 +214,10 @@ downstream_signaling
 ### 2-6. `validity` — 3. 타깃의 타당성
 
 ```
-human_genetics      pillar_grade
+human_genetics      pillar_grade + indication_support
+                    grade는 유전자와 질환의 인과만 가리킨다(2026-12-25 사용자 결정).
+                    indication_support {value(지지|부분|없음|미확인), note, source_ids?}
+                    치료 적응증을 지지하는 유전 근거는 여기에 적는다.
 preclinical         pillar_grade
 clinical_poc        pillar_grade
 animal_model_limits statement 배열

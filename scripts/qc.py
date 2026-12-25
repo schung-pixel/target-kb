@@ -8,7 +8,8 @@
     python3 scripts/qc.py --json                     결과를 JSON으로 출력
 
 점검 항목
-    0. v1.1: 변이 목록과 변이 참조, 범위별 등급(by_scope)의 대표 1개와 grade 일치
+    0. v1.1: 변이 목록과 변이 참조, 범위별 등급(by_scope)의 대표 1개와 grade 일치,
+       grade_range 병기와 축별 노드 규범(2026-12-25)
     1. JSON 파싱과 스키마 검증(jsonschema가 있으면 사용, 없으면 필수 키만 확인)
     2. 필수 항목 누락, 빈 문자열, null
     3. HGNC 기호 중복과 파일명 불일치
@@ -313,33 +314,38 @@ def check_variants(data: dict, filename: str, findings: list[Finding]) -> None:
     for name in ("human_genetics", "preclinical", "clinical_poc"):
         if isinstance((data.get("validity") or {}).get(name), dict):
             grade_nodes.append((f"$.validity.{name}", data["validity"][name]))
+    rank = {"하": 0, "중": 1, "상": 2}
+    high_axes = ("validation_level", "competition", "preclinical", "clinical_poc")
     for path, node in grade_nodes:
         scopes = node.get("by_scope")
         if not scopes:
             continue
-        if path.endswith(".validation_level"):
-            rank = {"하": 0, "중": 1, "상": 2}
-            graded = [s for s in scopes if s.get("grade") in rank]
-            gr = node.get("grade_range")
+        graded = [s for s in scopes if s.get("grade") in rank]
+        gr = node.get("grade_range")
+        if graded:
             if not gr:
-                findings.append(Finding("error", filename, f"{path}", "검증 수준에 by_scope가 있으면 grade_range(최고와 최저 범위)가 필요함"))
-            elif graded:
+                findings.append(Finding("error", filename, f"{path}", "by_scope가 있으면 grade_range(최고와 최저 범위)가 필요함"))
+            else:
                 hi = max(rank[s["grade"]] for s in graded)
                 lo = min(rank[s["grade"]] for s in graded)
-                if rank.get(gr["highest"]["grade"]) != hi or rank.get(gr["lowest"]["grade"]) != lo:
-                    findings.append(Finding("error", filename, f"{path}.grade_range", "grade_range가 by_scope의 최고, 최저 등급과 다름"))
-                if node.get("grade") in rank and not (lo <= rank[node["grade"]] <= hi):
-                    findings.append(Finding("error", filename, f"{path}.grade", "grade가 grade_range 밖에 있음"))
-            for s in scopes:
-                if s.get("scope_type") == "variant" and not s.get("variant_ids"):
-                    findings.append(Finding("error", filename, f"{path}.by_scope", f"variant 범위인데 variant_ids가 없음: {s.get('scope')}"))
-            continue
+                if rank.get(gr.get("highest", {}).get("grade")) != hi or rank.get(gr.get("lowest", {}).get("grade")) != lo:
+                    findings.append(Finding("error", filename, f"{path}.grade_range", "grade_range가 by_scope의 최고, 최저 등급과 다름(자료 없음은 제외)"))
         reps = [s for s in scopes if s.get("representative") is True]
         if len(reps) != 1:
             findings.append(Finding("error", filename, f"{path}.by_scope", f"representative가 정확히 1개여야 함(현재 {len(reps)}개)"))
         elif reps[0].get("grade") != node.get("grade"):
             findings.append(Finding("error", filename, f"{path}.by_scope",
                                     f"대표 범위 등급({reps[0].get('grade')})과 grade({node.get('grade')})가 다름"))
+        elif graded and gr and not path.endswith("human_genetics"):
+            # 인간 유전학 기둥의 grade는 유전자와 질환의 인과이며(2026-12-25 사용자 결정) 적응증 지지는
+            # indication_support에 따로 적는다. 인과 기준 등급이 범위의 최고와 다를 수 있어 규범 검사에서 제외한다.
+            # 2026-12-25 사용자 결정: 축별 규범. 가설 입증을 묻는 축은 가장 앞선 범위,
+            # 위험을 묻는 축은 가장 낮은 범위(경쟁 강도는 가장 치열한 범위)를 노드에 둔다.
+            axis = path.rsplit(".", 1)[-1]
+            want = gr["highest"]["grade"] if axis in high_axes else gr["lowest"]["grade"]
+            if node.get("grade") in rank and node["grade"] != want and not str(node.get("note", "")).startswith("노드 등급은 범위 중"):
+                findings.append(Finding("error", filename, f"{path}.grade",
+                                        f"축별 규범과 다름(기대 {want}, 현재 {node['grade']}). 예외는 note 첫 문장에 근거를 적을 것"))
         for s in scopes:
             if s.get("scope_type") == "variant" and not s.get("variant_ids"):
                 findings.append(Finding("error", filename, f"{path}.by_scope", f"variant 범위인데 variant_ids가 없음: {s.get('scope')}"))

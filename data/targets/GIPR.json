@@ -666,7 +666,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "작용 방향은 검증 완료 수준이다. tirzepatide가 SURMOUNT-1에서 72주 체중 변화 -15.0%에서 -20.9%(위약 -3.1%)로 1차 평가변수를 충족했고 SURPASS-2와 SURMOUNT-5에서 semaglutide 대비 우월했으며 FDA 승인(Mounjaro 2022-05-13, Zepbound 2023-11-08)을 받았다.",
@@ -718,7 +718,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표 범위는 길항 방향 중이다. 작용 방향은 상이므로 사용자 판단이 필요하다. 인간 유전학 상향 보정은 쓰지 않았다(유전학 방향이 작용 방향과 반대).",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(GIPR 작용(이중 또는 삼중 작용제), 상)의 등급이며, 가장 낮은 범위(GIPR 길항(항체-펩타이드 접합체), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 대표 범위는 길항 방향 중이다. 작용 방향은 상이므로 사용자 판단이 필요하다. 인간 유전학 상향 보정은 쓰지 않았다(유전학 방향이 작용 방향과 반대).",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -738,7 +738,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "modality",
@@ -756,7 +756,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "낮은 쪽을 대표로 두었다."
           }
         ],
@@ -863,7 +863,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "GIPR 작용(이중 또는 삼중 작용제)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "GIPR 길항(항체-펩타이드 접합체)"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -950,7 +960,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "GIPR 작용(이중 또는 삼중 작용제)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "GIPR 작용(이중 또는 삼중 작용제)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1007,7 +1027,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "modality",
@@ -1024,9 +1044,19 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "GIPR 작용(이중 또는 삼중 작용제)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "GIPR 작용(이중 또는 삼중 작용제)"
+          }
+        }
       }
     }
   },
@@ -1633,7 +1663,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인간 유전학 기둥은 생식세포 인과가 아니라 집단 수준 GWAS와 코딩 변이의 연관(적응증 지지)이다. 방향성은 멘델 무작위화로 뒷받침되나 그 방향이 길항 쪽이다. 상 기준을 길항 방향만 충족하므로 낮은 쪽 중을 대표로 둔다. 사용자 판단 필요.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 인간 유전학 기둥은 생식세포 인과가 아니라 집단 수준 GWAS와 코딩 변이의 연관(적응증 지지)이다. 방향성은 멘델 무작위화로 뒷받침되나 그 방향이 길항 쪽이다. 상 기준을 길항 방향만 충족하므로 낮은 쪽 중을 대표로 둔다. 사용자 판단 필요.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -1671,7 +1701,21 @@
           "representative": true,
           "note": "낮은 쪽을 대표로 두었다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "GIPR 길항(항체-펩타이드 접합체)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "GIPR 작용(이중 또는 삼중 작용제)"
+        }
+      },
+      "indication_support": {
+        "value": "부분",
+        "note": "기능 저하 변이가 체질량지수를 낮춰 길항 방향을 지지하나, 임상에서 앞선 모달리티는 작용제여서 방향이 갈린다."
+      }
     },
     "preclinical": {
       "grade": "상",
@@ -1719,7 +1763,7 @@
       "note": "두 방향 모두 독립 모델과 영장류 자료가 있어 상으로 적었다. 어느 방향의 기전이 사람에 맞는지는 임상 PoC 기둥과 열린 질문에 있다."
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "작용 방향: tirzepatide 무작위 3상 다수 충족과 승인(SURMOUNT-1 72주 -15.0%, -19.5%, -20.9% 대 위약 -3.1%, SURMOUNT-5에서 semaglutide 대비 -20.2% 대 -13.7%).",
@@ -1762,7 +1806,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "작용 방향은 상, 길항 방향은 중이다. 낮은 쪽인 중을 대표로 둔다. GIPR 단독 모달리티는 임상 자료가 없어 범위에서 제외하고 열린 질문으로 적었다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(GIPR 작용(이중 또는 삼중 작용제), 상)의 등급이며, 가장 낮은 범위(GIPR 길항(항체-펩타이드 접합체), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 작용 방향은 상, 길항 방향은 중이다. GIPR 단독 모달리티는 임상 자료가 없어 범위에서 제외하고 열린 질문으로 적었다.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -1780,7 +1824,7 @@
               ]
             }
           ],
-          "representative": false
+          "representative": true
         },
         {
           "scope_type": "modality",
@@ -1797,10 +1841,20 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "note": "낮은 쪽을 대표로 두었다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "GIPR 작용(이중 또는 삼중 작용제)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "GIPR 길항(항체-펩타이드 접합체)"
+        }
+      }
     },
     "animal_model_limits": [
       {

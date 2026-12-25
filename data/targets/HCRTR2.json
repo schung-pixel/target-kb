@@ -740,7 +740,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "기면증 1형은 무작위 3상 2건(NCT06470828, NCT06505031)에서 사전 설정 1차 평가변수(MWT 평균 수면 잠복기)를 충족했고 FDA 승인(2026-08-05), NMPA 승인(2026-07-23), 일본 승인이 있다. 독립된 다른 분자(alixorexton)의 2상도 충족했다.",
@@ -797,7 +797,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표 범위는 가장 낮은 특발성 과다수면증(중, 2상 회사 발표). 가장 앞선 승인 범위인 기면증 1형은 상(3상 2건 충족, 승인 3개 지역)이다. 인간 유전학 보정은 하지 않았다. 기면증 2형과 특발성 과다수면증은 판단이 갈려 낮은 쪽인 중으로 제안한다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(기면증 1형, 상)의 등급이며, 가장 낮은 범위(기면증 2형, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 인간 유전학 보정은 하지 않았다.",
         "by_scope": [
           {
             "scope_type": "variant",
@@ -814,7 +814,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -854,7 +854,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V3"
             ]
@@ -987,7 +987,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "기면증 1형"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "기면증 2형"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1148,7 +1158,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "기면증 2형"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "기면증 1형"
+          }
+        }
       }
     }
   },
@@ -1708,7 +1728,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 자료가 있는 범위 중 가장 낮은 기면증 2형(하). 기면증 1형은 리간드 소실의 인과가 강해 상 후보이나 이는 HCRT 경로 근거이고 HCRTR2 유전자 인과가 아니다. 이 점을 상위 모델이 판단해야 한다. 특발성 과다수면증은 자료 없음.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 대표 범위는 자료가 있는 범위 중 가장 낮은 기면증 2형(하). 기면증 1형은 리간드 소실의 인과가 강해 상 후보이나 이는 HCRT 경로 근거이고 HCRTR2 유전자 인과가 아니다. 이 점을 상위 모델이 판단해야 한다. 특발성 과다수면증은 자료 없음.",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -1772,10 +1792,24 @@
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "기면증 1형(리간드 HCRT 소실 기준)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "기면증 2형"
+        }
+      },
+      "indication_support": {
+        "value": "부분",
+        "note": "기면증 1형의 오렉신 소실 인과는 작용제 방향을 지지하나 이는 리간드 경로 근거이고 HCRTR2 유전자 인과가 아니다."
+      }
     },
     "preclinical": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "유전적 제거와 약리적 작용 모두 있다. Hcrtr2 결손 마우스와 오렉신 결손 마우스는 구별되는 기면증 표현형을 보이고, 선택적 OX2R 작용제(danavorexton, ARN-776)는 오렉신 결핍 마우스 모델에서 증상을 개선했다.",
@@ -1818,7 +1852,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "기면증 1형 범위는 상 기준(유전적 제거와 약리 모두, 독립 모델 2개 이상)에 해당한다. 기면증 2형과 특발성 과다수면증은 동물 모델이 없어 중으로 낮은 쪽을 대표로 제안한다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(기면증 1형, 상)의 등급이며, 가장 낮은 범위(기면증 2형과 특발성 과다수면증, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 기면증 1형 범위는 상 기준(유전적 제거와 약리 모두, 독립 모델 2개 이상)에 해당한다.",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -1836,7 +1870,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ]
@@ -1855,16 +1889,26 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V2",
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "기면증 1형"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "기면증 2형과 특발성 과다수면증"
+        }
+      }
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "기면증 1형은 무작위 3상 2건(FirstLight, RadiantLight) 1차 평가변수 충족과 승인이 있다. 1 mg과 2 mg 하루 2회에서 MWT 차이 13.83분과 17.20분(FirstLight), 20.09분(RadiantLight 2 mg).",
@@ -1908,7 +1952,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 가장 낮은 기면증 2형과 특발성 과다수면증(중). 기면증 1형은 상(승인, 독립 재현).",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(기면증 1형, 상)의 등급이며, 가장 낮은 범위(기면증 2형, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범).",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -1926,7 +1970,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ]
@@ -1946,7 +1990,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V2"
           ]
@@ -1970,7 +2014,17 @@
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "기면증 1형"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "기면증 2형"
+        }
+      }
     },
     "animal_model_limits": [
       {

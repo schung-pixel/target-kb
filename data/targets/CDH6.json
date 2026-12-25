@@ -752,7 +752,17 @@
             ],
             "note": "프로그램 수 3개로 하 기준과 경계라 판단이 갈린다. 대표 범위로 쓰지 않았다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "난소암 ADC"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "신세포암"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -853,7 +863,17 @@
             ],
             "note": "on-target인지 페이로드 또는 항체 고유 독성인지 미해결이라 낮은 쪽을 대표로 두었다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "DXd ADC (R-DXd), 가장 앞선 범위"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "CDH6 ADC 계열 전반(HKT288 신경독성 미해결 포함)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -958,7 +978,17 @@
             ],
             "note": "상 후보지만 기술 위험을 반영하지 않은 형식 판정이다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "비 ADC 모달리티(T 세포 인게이저, CAR-T)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "난소암 ADC 후발"
+          }
+        }
       }
     }
   },
@@ -1358,7 +1388,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "종양 표면 항원 표적이라 유전학 인과 근거가 없는 것은 일반적이며 이를 이유로 다른 기둥을 낮추지 않는다. 유전자와 질환의 인과가 아니라 적응증 지지 관점에서도 자료 없음이다."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 종양 표면 항원 표적이라 유전학 인과 근거가 없는 것은 일반적이며 이를 이유로 다른 기둥을 낮추지 않는다. 유전자와 질환의 인과가 아니라 적응증 지지 관점에서도 자료 없음이다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "암 적응증을 지지하는 유전 근거를 찾지 못했다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1509,7 +1543,17 @@
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "하",
+          "scope": "백금저항성 난소암 ADC"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "백금저항성 난소암 ADC"
+        }
+      }
     },
     "animal_model_limits": [
       {

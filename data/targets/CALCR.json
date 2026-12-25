@@ -829,7 +829,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "아밀린 수용체 작용제를 포함한 병용(CagriSema, GLEMWAY)이 무작위 3상 REDEFINE 1과 2에서 1차 평가변수를 충족하고 2026-12-17 FDA 승인을 받았다. 68주 체중 변화 -20.4%(semaglutide -14.9%, cagrilintide -11.3%, 위약 -2.8%).",
@@ -882,7 +882,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표 범위는 단독 아밀린 작용제 계열(2상, 중)이다. 가장 앞선 범위인 CagriSema 병용(승인)과 pramlintide(승인)는 상이지만, 이 표적의 가설(아밀린 수용체 활성이 단독으로 체중을 줄인다)을 직접 시험하는 단독 3상은 결과 전이어서 낮은 쪽인 중을 대표로 둔다. 최고 앞선 범위의 등급은 상이다. 병용 효과에서 아밀린 몫을 분리할 수 없다는 점은 상위 모델 검토 필요.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(cagrilintide와 semaglutide 병용(GLEMWAY), 상)의 등급이며, 가장 낮은 범위(단독 아밀린 수용체 작용제(cagrilintide, eloralintide, petrelintide, AZD6234), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 대표 범위는 단독 아밀린 작용제 계열(2상, 중)이다. 최고 앞선 범위의 등급은 상이다. 병용 효과에서 아밀린 몫을 분리할 수 없다는 점은 상위 모델 검토 필요.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -900,7 +900,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -921,7 +921,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ],
@@ -1044,7 +1044,17 @@
             ],
             "note": "상세 3상 현황은 일부만 확인했다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "주사 아밀린 수용체 작용제(단독과 병용)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "경구 및 월 1회 이하 아밀린 제형"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1709,7 +1719,11 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인과(유전자와 질환) 근거가 아니라 적응증 지지 근거에 가까운 연관 보고 수준이다. 이 표적의 가치는 유전학이 아니라 약리 PoC에서 나온다. 중으로 올릴 가능성(게놈 수준 유의 신호 확인 시)은 열어 둔다. 상위 모델 검토 필요."
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 인과(유전자와 질환) 근거가 아니라 적응증 지지 근거에 가까운 연관 보고 수준이다. 이 표적의 가치는 유전학이 아니라 약리 PoC에서 나온다. 중으로 올릴 가능성(게놈 수준 유의 신호 확인 시)은 열어 둔다. 상위 모델 검토 필요.",
+      "indication_support": {
+        "value": "부분",
+        "note": "Open Targets 연관 점수 외에 변이 단위 근거와 방향성을 확인하지 못했다. 이 표적의 근거는 유전학이 아니라 약리 PoC에서 나온다."
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1755,7 +1769,7 @@
       "note": "유전적 결손과 약리 활성화는 있으나 작용제 가설 특성상 기준의 \"유전적 제거와 약리 억제\" 쌍이 그대로 맞지 않는다. 독립 모델은 마우스, 쥐, 원숭이로 여러 종이지만 낮은 쪽인 중으로 둔다."
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "CagriSema는 REDEFINE 1에서 68주 체중 -20.4%(위약 -2.8%), REDEFINE 2에서 -13.9%(위약 -3.1%)를 보이고 FDA 승인을 받았다(FDA 라벨).",
@@ -1788,7 +1802,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 단독 아밀린 계열(2상, 중)이다. 가장 앞선 범위(병용 승인, 당뇨 보조 pramlintide 승인)는 상이다. 병용 효과의 아밀린 기여는 REDEFINE 1에서 병용이 semaglutide 단독을 능가한 점으로 뒷받침되나 단독 3상은 진행 중이다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(cagrilintide와 semaglutide 병용(CagriSema, 비만과 2형 당뇨 동반 비만), 상)의 등급이며, 가장 낮은 범위(아밀린 수용체 선택적 또는 이중 작용제 단독(eloralintide, petrelintide, cagrilintide 단독 2상), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 대표 범위는 단독 아밀린 계열(2상, 중)이다. 가장 앞선 범위(병용 승인, 당뇨 보조 pramlintide 승인)는 상이다. 병용 효과의 아밀린 기여는 REDEFINE 1에서 병용이 semaglutide 단독을 능가한 점으로 뒷받침되나 단독 3상은 진행 중이다.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -1806,7 +1820,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ],
@@ -1829,7 +1843,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ],
@@ -1856,7 +1870,17 @@
           ],
           "note": "승인으로 확인하고 상으로 둔다. 개별 3상 수치는 미확인이다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "cagrilintide와 semaglutide 병용(CagriSema, 비만과 2형 당뇨 동반 비만)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "아밀린 수용체 선택적 또는 이중 작용제 단독(eloralintide, petrelintide, cagrilintide 단독 2상)"
+        }
+      }
     },
     "animal_model_limits": [
       {
