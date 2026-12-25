@@ -1,0 +1,2597 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "ATP4A",
+    "hgnc_id": "HGNC:819",
+    "approved_name": "ATPase H+/K+ transporting subunit alpha",
+    "aliases": [
+      "ATP6A",
+      "gastric H,K-ATPase alpha subunit",
+      "proton pump",
+      "위 양성자 펌프",
+      "H+/K+ ATPase"
+    ],
+    "isoform_focus": "해당 없음. 약물 구분은 아형이 아니라 억제 기전(PPI의 산 활성화 후 공유결합 대 P-CAB의 칼륨 경쟁 가역 결합)과 약물별 적응증이다.",
+    "ensembl_gene_id": "ENSG00000105675",
+    "uniprot": [
+      "P20648"
+    ],
+    "locus": "19번 염색체 35,549,339-35,563,658, 역방향(Open Targets 26.12 기준)",
+    "protein_family": "P-type ATPase 계열의 위 H+/K+ 교환 ATPase 알파 촉매 소단위(UniProt P20648). 베타 소단위 ATP4B와 복합체를 이룬다(Reactome)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "4개 축 등급, 타당성 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태다. 사용자 확정이 필요하다. 약물 단위 서술 중심 파일이며 PPI는 이 표적의 기존 모달리티로 함께 정리했다."
+  },
+  "data_versions": {
+    "open_targets": "26.12 (조회 2026-12-25)",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "VOQUEZNA": "2026-07-16"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 데이터베이스 버전 99, 조회일 2026-12-25",
+      "signor": "미조회",
+      "wikipathways": "미조회"
+    }
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "ATP4A는 위 벽세포 정단막의 H+/K+ ATPase 촉매 소단위로 구분할 변이나 아형이 없다. 구분은 억제 기전과 약물, 적응증 단위로 한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "biomarker": "해당 없음. 선정은 내시경 소견(LA 등급), 증상 일기, H. pylori 검사 기준이다",
+      "modalities": [
+        "P-CAB 소분자(칼륨 경쟁, 가역 결합)",
+        "PPI 소분자(산 활성화 후 공유결합)"
+      ],
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "ATP4A는 PPI로 입증된 표적이며 P-CAB(vonoprazan 미국 승인, tegoprazan 허가신청 보도)이 같은 표적을 더 빠르고 가역적으로 억제한다. 경쟁은 치열하고 차별화 여지는 지역 판권과 비 GERD 적응증에 남아 있다. 제안, 사용자 확정 필요.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S2",
+        "S37",
+        "S38"
+      ],
+      "note": "사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "tegoprazan의 미국 승인 여부와 시점은 FDA 원문으로 확인되지 않았다. 회사는 2027-01 승인 결정을 예상한다고 밝혔다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S37"
+        ],
+        "note": "PDUFA 목표일은 미확인."
+      },
+      {
+        "text": "장기 투여 시 고가스트린혈증과 설치류 위 신경내분비 종양 소견, PPI 계열 경고(골절, 비타민 B12, 저마그네슘혈증, 위저선 용종)가 라벨에 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "국산 P-CAB의 해외 가치는 판권 계약에 의존하며 Fuji Pharma 계약 조건은 원문 확인 전이다. Menarini 계약 총액은 선급금과 마일스톤 구분 없이 공개됐다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S39"
+        ],
+        "note": "판권 계약 총액은 확정 매출이 아니다."
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "tegoprazan 미국 FDA 결정(회사 예상)",
+        "expected_date": "2027-01",
+        "basis": "Sebela 보도자료의 미국 승인 예상 시점. PDUFA 목표일은 확인하지 못했다",
+        "source_ids": [
+          "S36",
+          "S37"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "vonoprazan 신화학물질(NCE) 독점권 만료(Orange Book)",
+        "expected_date": "2027-05-03",
+        "basis": "Orange Book 독점권 기록",
+        "source_ids": [
+          "S4"
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "event": "vonoprazan 에피소드성 속쓰림(NERD) 3상 진행",
+        "expected_date": "미확인",
+        "basis": "NCT07752407 모집 중, 완료일은 확인하지 못했다",
+        "source_ids": [
+          "S20"
+        ],
+        "certainty": "unverified"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "vonoprazan은 무작위 이중맹검 3상에서 lansoprazole 대비 미란성 식도염 치유 비열등성(2주 또는 8주 치유 93% 대 85%, 차이 8%p, 95% CI 4.5-12.2)을 충족해 FDA 승인을 받았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S6",
+              "S17",
+              "S3"
+            ]
+          },
+          {
+            "text": "비미란성 역류질환에서 vonoprazan 10 mg은 위약 대비 24시간 속쓰림 없는 날 비율이 LS 평균 45% 대 28%(차이 17%p, 95% CI 12-22, p<0.001)로 우월했다. 이 적응증은 FDA 라벨에 수록됐다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S7",
+              "S18"
+            ]
+          },
+          {
+            "text": "PPI 계열이 같은 표적을 수십 년간 억제해 승인 약물로 쓰이며(Open Targets 약물 27건 중 승인 단계 다수), 타깃 가설은 모달리티와 무관하게 입증됐다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S15"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 근거 3상은 대부분 PPI 대비 비열등성 설계라 P-CAB의 PPI 대비 임상적 우위는 중증 식도염(LA C/D) 하위군에 한정된다. 비미란성 역류질환에서는 PPI 대조 3상이 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S6"
+            ]
+          },
+          {
+            "text": "한국 등 일부 지역 시험에서 tegoprazan과 esomeprazole의 8주 누적 치유율은 모두 98.9%로 같았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "인간 유전학이 근거 없음이라 상향 보정은 하지 않았다. 효과가 입증된 기전은 PPI와 P-CAB 모두 같은 표적의 억제이므로 모달리티별로 등급이 갈리지 않아 by_scope를 쓰지 않았다."
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 미국에서만 vonoprazan 1건(EE 2023-11-01, NERD 2024-07-17 라벨 보충)이며 H. pylori 병용 패키지는 2022-05-03 승인됐다. PPI 계열(omeprazole 등)은 수십 년 전 승인된 일반 의약품이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S2",
+              "S1"
+            ]
+          },
+          {
+            "text": "3상 이상의 P-CAB 경쟁 프로그램이 tegoprazan(미국 NDA 제출 보도, 3상 완료), zastaprazan(3상 다수), fexuprazan(한국과 중국 3상, 위궤양 3상 모집 전), linaprazan glurate(3상 완료 보도), keverprazan(중국 승인 후 연구자 주도 3상)로 2개를 넘는다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S29",
+              "S27",
+              "S32",
+              "S11"
+            ]
+          },
+          {
+            "text": "한국에서는 tegoprazan, fexuprazan, zastaprazan 3개 국산 P-CAB이 이미 시판되어 적응증 대결이 진행 중이다(식약처 원문 미열람).",
+            "kind": "company",
+            "certainty": "unverified",
+            "source_ids": [
+              "S42"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "미국의 P-CAB 승인 약물은 1건뿐이고 두 번째 약물(tegoprazan)의 승인 여부는 미확정이어서, 미국만 보면 P-CAB 내 경쟁은 아직 초기다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S37",
+              "S36"
+            ],
+            "note": "Sebela는 2027-01 승인 결정을 예상했다고 밝혔으나 FDA 원문 미확인."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-25. 연구자 주도 임상은 집계에서 제외했다. PPI와 P-CAB 모두 상이어서 어느 쪽을 대표로 두어도 등급은 같다. 신규 P-CAB 진입자 관점에서 P-CAB 범위를 대표로 둔다.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "PPI 계열(공유결합, 일반 의약품 다수)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "Open Targets 약물 목록에 omeprazole, esomeprazole, lansoprazole, rabeprazole, dexlansoprazole, pantoprazole과 염 형태가 최대 임상 단계 4상 또는 승인으로 올라 있다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "P-CAB 계열(칼륨 경쟁, 가역)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "미국 승인 1건(vonoprazan)에 더해 3상 이상 경쟁 프로그램이 2개를 넘는다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S24",
+                  "S29",
+                  "S32"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "PPI 계열"
+          },
+          "lowest": {
+            "grade": "상",
+            "scope": "P-CAB 계열"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "표적은 위 벽세포에 국한된 비필수 조직 발현이다. 마우스 Atp4a 결손은 무산증과 고가스트린혈증을 보이나 전신 전해질과 산염기 상태는 정상이었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S14",
+              "S1"
+            ]
+          },
+          {
+            "text": "vonoprazan 라벨은 위 악성종양 은폐, 급성 세뇨관간질 신염, C. difficile 설사, 골절, 비타민 B12 결핍, 저마그네슘혈증, 위저선 용종 경고를 둔다. 이상반응에 따른 H. pylori 병용 요법 중단율은 0.9%에서 2.3%였다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          {
+            "text": "설치류 24개월 발암성 시험에서 위 신경내분비세포 증식과 종양이 가스트린 상승과 함께 관찰됐고, 임상에서 평균 가스트린은 상승했다가 10 mg 유지 중단 후 4주 내 정상으로 돌아왔다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "장기 투여(1년 이상)의 사람 위 신경내분비 병변과 고가스트린혈증 영향을 보여주는 자료는 이번 조회에서 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S2"
+            ],
+            "note": "미확인. 라벨은 PPI 장기 사용 관찰연구를 근거로 경고를 두고 있다."
+          },
+          {
+            "text": "tegoprazan 미국 3상에서 중대 이상반응은 약 2%로 활성 대조군과 비슷했다고 회사가 밝혔다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "중대한 on-target 독성이 용량 제한이 되지는 않아 상 가능성도 있으나 계열 전체의 장기 안전 경고(PPI 관찰연구 근거 포함)와 설치류 종양 소견 때문에 낮은 쪽인 중으로 제안한다(판정 규칙 0-4)."
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "미국 GERD(EE, NERD) 영역에서 vonoprazan이 승인됐고 tegoprazan이 허가신청 단계여서 효능, 투여 편의성(1일 1회, 식사 무관) 공백이 대부분 메워졌다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S37"
+            ]
+          },
+          {
+            "text": "남은 공백은 중증 식도염(LA C/D) 우월성의 후속 입증, PPI 반응 불충분 환자, 비 GERD 적응증(항혈전 환자 위장관 합병증 예방, 호산구성 식도염)이며 모두 시험이 진행 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6",
+              "S34",
+              "S21"
+            ]
+          },
+          {
+            "text": "H. pylori 제균에서 clarithromycin 내성 균주에 vonoprazan 병용이 lansoprazole 병용보다 우월했으나 이는 이미 승인 약물의 선점 영역이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8",
+              "S2"
+            ],
+            "note": "산출 근거: 내성 균주 제균률 66%와 70% 대 32%(PHALCON-HP)."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "한국, 일본, 유럽, 중국 등 지역 판권과 다른 투여 지역에서는 국가별 승인 공백이 남아 있어 지역 단위 진입 여지는 있다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S38",
+              "S39"
+            ],
+            "note": "유럽에는 승인된 P-CAB이 없다는 것이 Menarini 보도자료의 주장이다."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "가장 낮은 범위(미국 GERD 후발 P-CAB)를 대표로 둔다. 확장 적응증과 유럽 시장은 중으로 제안한다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "미국 GERD(EE, NERD) 후발 P-CAB",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "vonoprazan이 EE, NERD, H. pylori 적응증을 모두 승인받았고 tegoprazan이 EE와 NERD 허가신청 단계다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S2",
+                  "S36"
+                ]
+              }
+            ],
+            "representative": true,
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "유럽 신규 시장, 항혈전 환자 위장관 보호, 호산구성 식도염 등 확장 적응증",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "Menarini 보도자료는 유럽에서 시판 중인 산 억제제가 PPI뿐이라고 주장한다. 항혈전 환자 보호 3상 3건은 연구자 주도로 진행 중이다.",
+                "kind": "company",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S38"
+                ],
+                "note": "유럽 승인 P-CAB이 없다는 서술은 회사 주장이며 EMA 원문은 미열람."
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "유럽 신규 시장, 항혈전 환자 위장관 보호, 호산구성 식도염 등 확장 적응증"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "미국 GERD(EE, NERD) 후발 P-CAB"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "ATP4A는 위 벽세포 정단막에 있는 H+/K+ ATPase의 촉매 알파 소단위(UniProt P20648)로, 다회 막통과 단백질이다. 베타 소단위 ATP4B와 복합체로 작용한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "text": "2018년 결정 구조 보고가 위 양성자 펌프와 억제제의 결합 구조를 제시했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13"
+        ],
+        "note": "제목 수준 확인, 초록과 결합 부위 세부는 열람하지 않았다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "ATP를 쓰며 H+를 위 내강으로 내보내고 K+를 세포 안으로 들여 위액을 pH 1 수준으로 산성화한다. 수송 주기는 일시적 인산화와 E1에서 E2로의 구조 전환과 연결된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "마우스에서 알파 소단위를 결손시키면 무산증과 고가스트린혈증이 생기고 벽세포 분비막 구조가 이상해지며 위 점막에 섬모 화생이 나타나나 동물은 건강해 보였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "위산은 위식도 역류, 소화성 궤양, H. pylori 항생제 효능에 필요조건으로 작용한다. 병의 원인은 ATP4A 변이가 아니라 위산 노출이며 표적은 위산 분비를 줄이는 수단이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S1"
+        ],
+        "note": "Open Targets 연관 점수의 최상위 질환(GERD, 위궤양, 십이지장궤양)은 모두 임상 데이터 유형 기반이다."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "자가면역 위염(벽세포 자가항원 연관)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets에서 자가면역 위염과 ATP4A의 연관은 문헌 유형으로만 있고(문헌 점수 0.14) 유전 연관은 없다. ATP4A 변이가 질환을 일으킨다는 근거는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "Open Targets 연관 점수는 임상 성공확률이 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "미란성 식도염의 치유와 치유 유지",
+        "stage": "승인",
+        "regions": [
+          "미국(vonoprazan, 2023-11-01)",
+          "한국(tegoprazan, fexuprazan, zastaprazan; 보도 수준)",
+          "중국(keverprazan, 역류성 식도염)"
+        ],
+        "basis": {
+          "text": "vonoprazan은 미란성 식도염 치유(20 mg 8주)와 유지(10 mg 6개월까지)로 2023-11-01 FDA 승인됐다. 한국 3종 국산 P-CAB과 중국 keverprazan(역류성 식도염과 십이지장궤양, 2023)의 승인은 각각 보도와 총설 수준으로 확인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S11",
+            "S42"
+          ],
+          "note": "한국 승인 날짜와 중국 상세는 원문 미확인. Open Targets와 별개로 FDA 라벨과 승인 이력으로 재확인했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "비미란성 위식도역류질환의 속쓰림 완화",
+        "stage": "승인",
+        "regions": [
+          "미국(vonoprazan, 라벨 보충 2024-07-17)"
+        ],
+        "basis": {
+          "text": "vonoprazan 10 mg 1일 1회 4주가 비미란성 역류질환 속쓰림 완화로 라벨에 수록됐다(Drugs@FDA 라벨 보충 2024-07-17). tegoprazan(50, 100 mg)은 미국 3상에서 위약 대비 우월했고 NDA 제출이 보도됐다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S24",
+            "S36"
+          ],
+          "note": "NERD 승인 시점은 라벨 보충 이력과 현 라벨의 적응증으로 연결한 것이며 승인서 원문은 열람하지 않았다. tegoprazan의 미국 허가 상태는 unverified."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "H. pylori 감염 제균(항생제 병용)",
+        "stage": "승인",
+        "regions": [
+          "미국(vonoprazan 병용 패키지, 2022-05-03)"
+        ],
+        "basis": {
+          "text": "vonoprazan 병용 3제와 2제 요법이 2022-05-03 FDA 승인됐다(Voquezna Triple Pak, Dual Pak). 3상에서 lansoprazole 3제 요법 대비 비열등성과 clarithromycin 내성 균주에서의 우월성이 확인됐다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S8",
+            "S19"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "위궤양과 십이지장궤양",
+        "stage": "승인",
+        "regions": [
+          "중국(keverprazan, 십이지장궤양)",
+          "한국(zastaprazan 위궤양, 보도 수준)"
+        ],
+        "basis": {
+          "text": "keverprazan 20 mg의 십이지장궤양 6주 치유율은 lansoprazole 30 mg과 비슷했다(94.4% 대 93.3%). 미국 승인은 없으며 vonoprazan의 위궤양과 십이지장궤양 3상(Takeda)은 등록상 완료이나 결과는 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S22",
+            "S23",
+            "S11"
+          ],
+          "note": "미국은 이 적응증이 없다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "항혈전 치료 환자의 상부 위장관 합병증 예방",
+        "stage": "임상",
+        "regions": [
+          "한국(연구자 주도 3상 진행)"
+        ],
+        "basis": {
+          "text": "tegoprazan(한양대학교구리병원 NCT07687706, 목표 1,524명), zastaprazan(서울아산병원 NCT07730840), 급성 심근경색 환자 대상 P-CAB 3상(삼성서울병원 NCT07467213)이 연구자 주도로 모집 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S44"
+          ],
+          "note": "연구자 주도라 경쟁 집계에서 제외했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "호산구성 식도염",
+        "stage": "임상",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "vonoprazan 20 mg 대 위약의 2상(NCT06851559)이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "위 벽세포 H+/K+ ATPase의 억제로 위산 분비를 줄인다. P-CAB(vonoprazan 등)은 K+ 결합 부위를 경쟁해 비공유, 가역적으로 결합하고 산 활성화가 필요 없으며 활성 펌프에 결합한다. 라벨은 vonoprazan을 위 양성자 펌프 억제제의 한 유형으로 분류하는 문구도 쓴다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S5"
+        ]
+      },
+      {
+        "text": "PPI는 전구약물로 산에서 활성화된 뒤 펌프의 시스테인에 공유결합해 비가역적으로 억제하므로 활성 펌프만 차단하고 식사 시간에 영향을 받는다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15",
+          "S5"
+        ],
+        "note": "공유결합 설명은 리뷰 제목과 Reactome 사건명(ATP4A:ATP4B binds PPIs) 수준으로만 확인했다. 라벨은 P-CAB의 비공유, 가역 결합과 산 활성화 불필요를 명시한다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "직접 결합 상대는 ATP4B(베타 소단위, 복합체 형성)이며 Reactome이 ATP4A:ATP4B 복합체와 PPI 결합 사건을 수록한다. Open Targets 소분자 약물 27건은 PPI, P-CAB 계열이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S1"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets 경로는 Ion transport by P-type ATPases(R-HSA-936837) 1개이며 하위에 ATP4A:ATP4B exchanges K+ for H+(R-HSA-9727198)와 ATP4A:ATP4B binds PPIs(R-HSA-9727188)가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S5"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 38건. 상위에 헤마토크릿 감소, 빈혈, 비장 비대, 위 형태 이상이 있다. 별도 문헌에서 Atp4a 결손 마우스는 무산증, 고가스트린혈증, 섬모 화생을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S14"
+          ],
+          "note": "표시 범위는 상위 10건이다."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "ATP4A는 위 벽세포 특이 단백질이며 종양 세포주 의존성 자료를 조회하지 않았다."
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "P-CAB는 산 활성화 없이 발현 후 곧바로 억제해 단일 용량에서 2-3시간 내 pH 상승이 시작되고 4일에 정상 상태에 이른다(vonoprazan 20 mg 7일차 위 pH>4 유지 시간 85%, 건강인 9명). PPI는 활성 펌프만 억제해 효과 발현이 느리다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "모달리티 간 직접 비교 시험이 아닌 설명이다. 건강인 n=9의 PD 값이다."
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "위 내강 pH 상승, 혈청 가스트린 상승(벽세포 억제의 되먹임), 위 신경내분비세포 증식(설치류), 펩신 활성 저하, 항생제 흡수와 안정성 개선(H. pylori 병용).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S1"
+          ],
+          "note": "가스트린과 신경내분비세포는 라벨에 근거하며 펩신과 항생제 효과는 해석이다."
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "24시간 위 내 pH와 pH>4 유지 비율, 혈청 가스트린이 쓰였다. 임상 평가변수는 내시경 치유와 24시간 속쓰림 없는 날 비율이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S17"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "벽세포 억제 시 가스트린이 상승해 펌프 발현과 위 신경내분비세포에 보상 신호가 가해진다. 중단 시 위산 반동 과분비 여부는 이번 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S14"
+          ],
+          "note": "반동성 과분비는 미확인."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "벽세포 정단막 ATP4A:ATP4B 활성(H+ 내보내고 K+ 들임) → 위 내강 산성화 → 위식도 역류, 궤양, 병원체 생존 환경. 억제제(PPI, P-CAB) → pH 상승 → 가스트린 되먹임 상승.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S5",
+            "S2"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "Reactome 사건 2건을 직접 정리했다. SIGNOR와 WikiPathways는 조회하지 않았다(미조회). 가스트린 되먹임은 라벨 근거로 core_axis에만 적었다.",
+        "edges": [
+          {
+            "source": "ATP4A",
+            "target": "ATP4B",
+            "effect": "결합",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-9727198",
+            "context_dependent": false,
+            "note": "ATP4A:ATP4B exchanges K+ for H+",
+            "interaction_type": "complex formation"
+          },
+          {
+            "source": "PPI(전구약물)",
+            "target": "ATP4A",
+            "effect": "억제",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "db_id": "R-HSA-9727188",
+            "context_dependent": false,
+            "note": "ATP4A:ATP4B binds PPIs",
+            "interaction_type": "binding"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상에서는 벽세포 ATP4A:ATP4B가 H+를 내보내 위산을 만들고, 병적 역류와 궤양에서는 산 노출이 조직 손상을 일으키며, PPI는 산 활성화 후 공유결합, P-CAB는 K+ 경쟁으로 펌프를 억제한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "자료 없음",
+      "rationale": [
+        {
+          "text": "Open Targets에서 ATP4A의 유전 연관 점수는 담석증, 간내담즙정체 등 산 관련 질환과 무관한 항목에서 0.03-0.18 수준으로 낮고, GERD와 궤양의 연관은 모두 임상 데이터 유형이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "ATP4A는 자가면역 위염의 벽세포 자가항원으로 알려져 있으나 유전 변이 인과 근거는 이번 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "문헌 점수 0.14만 확인."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다. 승인 약물이 유전 근거 없이 개발됐으므로 이 기둥의 부재가 표적의 가치를 낮추지 않는다. 적응증 지지는 따로 적었다.",
+      "indication_support": {
+        "value": "없음",
+        "note": "위산 관련 질환(GERD, 궤양)에서 ATP4A 변이가 위험을 바꾼다는 인간 유전 근거를 찾지 못했다.",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "Atp4a 결손 마우스는 무산증과 고가스트린혈증을 보이며 같은 표현형을 약리학적 억제(PPI, P-CAB)가 사람에서 재현한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S2"
+          ]
+        },
+        {
+          "text": "vonoprazan은 설치류에서 위 신경내분비세포 증식과 종양을 일으켰고 이는 산 억제와 가스트린 상승과 연관됐다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "질환 모델(역류성 식도염 등) 동물의 약효 자료는 열람하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S14"
+          ],
+          "note": "미확인. 사람 임상이 앞서 있어 전임상 등급은 임상 PoC에 영향을 주지 않는다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 결손 자료와 약리 억제 자료는 있으나 질환 모델 약효를 확인하지 못해 중으로 제안한다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "무작위 3상 1차 평가변수 충족과 FDA 승인: PHALCON-EE(치유와 유지), NERD 위약 대조 3상, H. pylori 3상.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S7",
+            "S8",
+            "S3"
+          ]
+        },
+        {
+          "text": "독립 개발사의 재현: tegoprazan(한국 EE 3상 8주 치유 98.9%로 esomeprazole과 같음, 미국 NERD 3상 위약 대비 우월), fexuprazan(중국 EE 3상 비열등), keverprazan(DU 3상 비열등).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S24",
+            "S10",
+            "S12"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "한국과 중국 3상은 PPI 대비 비열등성 설계이며 P-CAB의 우월성은 미국 3상의 중증 식도염 하위군(LA C/D)에서만 확인됐다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S9",
+            "S10"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "한 표적에 승인 약물과 다국적 독립 3상 재현이 있어 상이다. 서로 다른 임상의 수치는 직접 비교할 수 없다."
+    },
+    "animal_model_limits": [
+      {
+        "text": "설치류 위 신경내분비세포 증식은 사람에서의 의미가 라벨에서 별도 평가되어 있지 않아 종간 해석에 한계가 있다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "사람 임상에서의 종양 발생 자료는 열람하지 않았다."
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "종간 교차반응성 비교 자료는 조회하지 않았다. 소분자 억제제로 마우스와 래트 약리 모델이 쓰였다는 점만 라벨 비임상 항목에서 확인했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "위 내 pH와 pH>4 유지 비율, 혈청 가스트린이 PD 지표다. vonoprazan 20 mg 7일차 pH>4 유지 85.2%(20시간), 10 mg 60.2%(14시간, 건강인 각 9명).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "건강인 단일군 PD 값이다."
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "tegoprazan 한국 3상은 esomeprazole과 8주 누적 치유율이 같았으나(98.9%) vonoprazan 미국 3상은 lansoprazole 대비 우월(92.9% 대 84.6%)이었다. 서로 다른 임상의 직접 비교는 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S9",
+          "S6"
+        ],
+        "note": "cross_trial_not_comparable"
+      },
+      {
+        "text": "fexuprazan 대 esomeprazole 3상 중 1건(J Clin Med 2024)이 철회됐다. 이 파일은 철회 논문을 근거로 쓰지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S10"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "장기 투여(1년 이상) 안전성과 위 신경내분비 병변 위험, 중단 후 반동 과분비.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "미확인."
+      },
+      {
+        "text": "P-CAB가 PPI 대비 비미란성 역류질환, PPI 불응 환자, 항혈전 환자 합병증 예방에서 임상적 우위를 보이는가.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S34"
+        ],
+        "note": "NCT07687706 등 진행 중."
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "P-CAB 소분자(vonoprazan, tegoprazan, fexuprazan, zastaprazan, keverprazan, linaprazan glurate)",
+        "binding_site": "H+/K+ ATPase의 K+ 경쟁 결합 부위, 비공유, 가역 결합. 산 활성화 불필요, 경구 1일 1회(vonoprazan 10 mg 또는 20 mg)",
+        "resistance": "내성 근거 없음. 약물 상호작용(rilpivirine 병용 금기)과 위 pH 의존 약물 흡수에 주의",
+        "assessment": {
+          "text": "FDA 승인(vonoprazan). 3상에서 lansoprazole 대비 EE 치유 비열등과 중증 식도염 우월, 위약 대비 NERD 속쓰림 개선이 확인됐다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S6",
+            "S7"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "modality": "PPI 소분자(omeprazole, esomeprazole, lansoprazole, rabeprazole, dexlansoprazole, pantoprazole)",
+        "binding_site": "산에서 활성화된 뒤 펌프에 공유결합(비가역), 식전 투여와 활성 펌프 의존",
+        "resistance": "PPI 불응과 CYP2C19 의존 약동학은 이번 조회에서 확인하지 못했다",
+        "assessment": {
+          "text": "Open Targets에서 승인 단계 PPI가 다수이며 이 표적의 표준 치료다. 활성 펌프만 차단하는 특성은 Reactome과 문헌 제목 수준으로 확인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S5",
+            "S15"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "위 벽세포 정단막에 발현하는 조직 특이 단백질이다(UniProt 세포 내 위치: 정단 세포막). 조직별 발현량(HPA, GTEx)은 조회하지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "가스트린 상승이 약리학적으로 예상되는 on-target 효과다. EE 유지 시험에서 vonoprazan 10 mg 중 평균 가스트린이 계속 높았고 중단 후 4주 내 정상으로 돌아왔다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "설치류 24개월 시험에서 가스트린 상승과 위 신경내분비세포 증식, 종양(래트도 5 mg/kg/day 이상)이 관찰됐다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "PPI 관찰연구에 근거한 경고가 vonoprazan 라벨에도 있다: C. difficile 설사, 골절, 비타민 B12 결핍, 저마그네슘혈증, 위저선 용종. 급성 세뇨관간질 신염과 중증 피부 이상반응은 약물 자체의 보고다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S2"
+        ],
+        "note": "치료역 산출 자료를 확보하지 못했다. vonoprazan 높은 용량군은 EE, NERD에서 10 mg 대비 추가 이득이 없었다(라벨)."
+      },
+      "toxicity_items": [
+        {
+          "event": "혈청 가스트린 상승",
+          "rate": "EE 20 mg과 NERD 10 mg에서 평균 상승 지속. 10 mg 유지 중단 후 4주 내 정상",
+          "drug": "vonoprazan",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨 약력학 항목.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "위 신경내분비세포 증식과 종양(설치류)",
+          "rate": "마우스 6 mg/kg/day 이상 수컷, 래트도 5 mg/kg/day 이상(노출비 0.4-0.6배 MRHD)",
+          "drug": "vonoprazan",
+          "attribution": "on_target",
+          "basis": {
+            "text": "라벨 비임상 발암성 항목. 산 억제와 가스트린 상승에 연관된다고 기술.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "위장관 이상반응(위염, 설사, 복부 팽만, 복통, 구역)",
+          "rate": "EE 치유기 각 2-3%(lansoprazole과 비슷)",
+          "drug": "vonoprazan",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "PHALCON-EE 치유기 이상반응 표.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "이상반응으로 인한 H. pylori 병용 요법 중단",
+          "rate": "2.3%(3제), 0.9%(2제) 대 1.2%(lansoprazole 3제)",
+          "drug": "vonoprazan 병용",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "PHALCON-HP 이상반응 중단 표.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S19"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "급성 세뇨관간질 신염",
+          "rate": "빈도 미확인",
+          "drug": "vonoprazan",
+          "attribution": "off_target",
+          "basis": {
+            "text": "라벨 경고 5.2.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "중대 이상반응(약 2%)과 개별 이상반응(약 3%)",
+          "rate": "약 2%와 약 3%(활성 대조 또는 위약과 비슷)",
+          "drug": "tegoprazan",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "TRIUMpH 전체 안전성 요약(회사 보도자료).",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "GERD 유병률",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "unit": "%",
+          "population": "전 세계 및 한국",
+          "note": "본 파일에서 출처를 확인하지 못했다. 추정하지 않았다."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "vonoprazan EE(PHALCON-EE)",
+          "criterion": "내시경으로 확인된 미란성 식도염(LA A-D). H. pylori 양성과 Barrett 식도 또는 이형성 제외",
+          "assay": "내시경(중앙 판독)",
+          "source_ids": [
+            "S2",
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "vonoprazan NERD",
+          "criterion": "지난 6개월 이상 속쓰림, 선별 직전 7일 중 4일 이상 속쓰림, 내시경에서 미란 없음, H. pylori 음성",
+          "assay": "전자 일기, 내시경, 13C 요소 호기 검사",
+          "source_ids": [
+            "S2",
+            "S18"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "vonoprazan H. pylori(PHALCON-HP)",
+          "criterion": "치료 경험 없는 H. pylori 양성(13C UBT와 내시경 배양 또는 조직검사), 소화불량 2주 이상, 소화성 궤양 등 임상 조건 1개 이상",
+          "assay": "13C 요소 호기 검사, 내시경 배양 또는 조직검사",
+          "source_ids": [
+            "S2",
+            "S19"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "tegoprazan NERD(TRIUMpH-NERD)",
+          "criterion": "증상성 NERD 성인",
+          "assay": "일기 기반 24시간 속쓰림 없는 날, 내시경",
+          "source_ids": [
+            "S24",
+            "S36"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인된 동반진단은 없다. 선정은 내시경 소견과 증상 일기, H. pylori 검사이며 clarithromycin 내성 여부가 병용 요법 선택에 영향을 준다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S2",
+            "S8"
+          ],
+          "note": "프로그램별 기준이 다르므로 반응률을 직접 비교하지 않는다."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "치료 대상 환자 수 추정",
+          "value": "미확인",
+          "comparability": "single_arm",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "unit": "명",
+          "population": "전 세계 및 한국",
+          "note": "출처 확인 전이라 추정하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준 2026-12-25. 검색: ClinicalTrials.gov API v2 intr=tegoprazan, fexuprazan OR DWP14012, keverprazan, zastaprazan OR JP-1366, linaprazan, vonoprazan와 sponsor 질의(Braintree, Cinclus, Phathom). 연구자 주도 임상은 제외하고 note에만 적었다. Open Targets 26.12 약물 27건 중 상위 10건만 조회했다.",
+      "programs": [
+        {
+          "drug": "vonoprazan (VOQUEZNA, TAK-438)",
+          "company": "Phathom Pharmaceuticals(미국), Takeda(일본 등 임상 후원)",
+          "modality": "P-CAB 소분자",
+          "highest_phase": "승인",
+          "indication": "EE 치유와 유지, NERD 속쓰림, H. pylori 병용",
+          "status": "FDA: H. pylori 병용 패키지 2022-05-03, EE 2023-11-01, NERD 라벨 보충 2024-07-17(Drugs@FDA 라벨 보충 이력과 현 라벨의 적응증으로 추정). 라벨 효력 2026-07-16. NCE 독점권 2027-05-03.",
+          "source_ids": [
+            "S2",
+            "S3",
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT04124926",
+            "NCT05195528",
+            "NCT04167670",
+            "NCT07752407",
+            "NCT03050359",
+            "NCT03050307",
+            "NCT06851559"
+          ],
+          "note": "일본 승인과 시판 시점은 2차 보도(뉴스웨이: 다케캡 2015-02 출시)만 확인했고 원문은 미확인이다.",
+          "approved_regions": [
+            "미국"
+          ],
+          "line": "1차"
+        },
+        {
+          "drug": "tegoprazan (K-CAB, BLI5100, CJ-12420)",
+          "company": "HK이노엔(한국), Sebela(미국 허가신청 주체로 보도), Menarini(유럽), Fuji Pharma(일본), Shandong Luoxin(중국 3상)",
+          "modality": "P-CAB 소분자",
+          "highest_phase": "승인",
+          "indication": "EE 치유와 유지, NERD, 위궤양 등(한국), H. pylori 병용 3상",
+          "status": "한국 등 26개국 승인, 24개국 출시(회사 발표). 미국은 NDA 제출(2026-01)이 보도됐고 승인 결정은 2027-01 예상(회사). FDA 원문 미확인.",
+          "source_ids": [
+            "S38",
+            "S36",
+            "S37",
+            "S9",
+            "S24",
+            "S25",
+            "S26"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05587322",
+            "NCT05587309",
+            "NCT03006874",
+            "NCT04022096",
+            "NCT03498456",
+            "NCT05577468"
+          ],
+          "note": "미국 시험의 후원자는 Braintree Laboratories이며 Sebela의 NDA 제출은 회사 보도자료 기준이다. 미국 허가 상태는 unverified.",
+          "approved_regions": [
+            "한국(회사 발표)",
+            "그 밖의 25개국 포함 총 26개국(회사 발표)"
+          ],
+          "line": "1차"
+        },
+        {
+          "drug": "fexuprazan (DWP14012, 펙수클루)",
+          "company": "대웅제약",
+          "modality": "P-CAB 소분자",
+          "highest_phase": "승인",
+          "indication": "EE 치유와 유지, NSAID 궤양 예방, 위염(한국)",
+          "status": "한국 시판 보도(국산 신약 34호). 중국 EE 3상 완료. 위궤양 3상(NCT07730138) 모집 전.",
+          "source_ids": [
+            "S42",
+            "S10",
+            "S27",
+            "S28"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05813561",
+            "NCT07730138",
+            "NCT07746518"
+          ],
+          "note": "식약처 허가 원문은 미열람이다. 이 약물의 철회된 3상 논문(PMID 38892973)은 근거에서 제외했다.",
+          "approved_regions": [
+            "한국(보도 수준)"
+          ],
+          "line": "1차"
+        },
+        {
+          "drug": "zastaprazan (JP-1366, 자큐보)",
+          "company": "온코닉테라퓨틱스(제일약품 자회사로 보도), Livzon(중국 3상)",
+          "modality": "P-CAB 소분자",
+          "highest_phase": "승인",
+          "indication": "EE, 위궤양(한국), NERD와 유지요법 3상 준비",
+          "status": "한국 2024-04 EE 승인과 위궤양 추가 보도(국산 신약 37호). 중국 EE 3상 모집 중.",
+          "source_ids": [
+            "S42",
+            "S29",
+            "S30",
+            "S31"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT05443984",
+            "NCT05448001",
+            "NCT06850480",
+            "NCT07160790",
+            "NCT07732075"
+          ],
+          "note": "식약처 허가 원문은 미열람이다.",
+          "approved_regions": [
+            "한국(보도 수준)"
+          ],
+          "line": "1차"
+        },
+        {
+          "drug": "keverprazan (Jiangsu Carephar)",
+          "company": "Jiangsu Carephar Pharmaceuticals",
+          "modality": "P-CAB 소분자",
+          "highest_phase": "승인",
+          "indication": "역류성 식도염, 십이지장궤양(중국)",
+          "status": "중국 2023 최초 승인(총설 확인). 연구자 주도 H. pylori 제균 3상이 진행 중이다.",
+          "source_ids": [
+            "S11",
+            "S12"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT06734260"
+          ],
+          "note": "NCT06734260은 연구자 주도라 집계에서 제외했다.",
+          "approved_regions": [
+            "중국"
+          ],
+          "line": "1차"
+        },
+        {
+          "drug": "linaprazan glurate (X842)",
+          "company": "Cinclus Pharma Holding AB",
+          "modality": "P-CAB 소분자(전구약물)",
+          "highest_phase": "3상",
+          "indication": "EE",
+          "status": "3상 HEEALING1 완료, 회사가 주 평가변수 충족을 발표(2026-12 보도 제목 수준). 유지요법 3상은 등록 0명으로 철회됐다.",
+          "source_ids": [
+            "S32",
+            "S43",
+            "S33"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "key_trials": [
+            "NCT07037875",
+            "NCT07313774"
+          ],
+          "note": "회사 보도 본문과 수치는 열람하지 않았다.",
+          "line": "1차"
+        },
+        {
+          "drug": "PPI 계열(omeprazole, esomeprazole, lansoprazole, rabeprazole, dexlansoprazole, pantoprazole)",
+          "company": "다수(일반 의약품 포함)",
+          "modality": "PPI 소분자(공유결합)",
+          "highest_phase": "승인",
+          "indication": "산 관련 질환 전반",
+          "status": "Open Targets 최대 임상 단계 4상 또는 승인.",
+          "source_ids": [
+            "S1"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "약물 단위 경쟁 집계에서는 계열 1건으로 센다.",
+          "line": "1차"
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "vonoprazan",
+        "trial_id": "NCT04124926",
+        "metrics": [
+          {
+            "name": "EE 치유율(2주 또는 8주)",
+            "value": "93",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "vonoprazan 20 mg 1일 1회",
+            "population": "EE 1,024명(PHALCON-EE)",
+            "trial_id": "NCT04124926",
+            "ci": "차이 8%p, 95% CI 4.5-12.2",
+            "note": "비열등성 충족. 논문 수치 92.9% 대 84.6%.",
+            "effect_measure": "proportion",
+            "comparator": "lansoprazole 30 mg 85%"
+          },
+          {
+            "name": "LA C/D 치유율(2주)",
+            "value": "70",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "vonoprazan 20 mg",
+            "population": "LA C/D 하위군 351명",
+            "trial_id": "NCT04124926",
+            "ci": "차이 18%p, 95% CI 7.4-27.4",
+            "effect_measure": "proportion",
+            "comparator": "lansoprazole 30 mg 53%"
+          },
+          {
+            "name": "치유 유지율(24주, 전 등급)",
+            "value": "79",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "vonoprazan 10 mg",
+            "population": "치유된 EE 587명",
+            "trial_id": "NCT04124926",
+            "ci": "차이 7%p, 95% CI 0.2-14.1",
+            "effect_measure": "proportion",
+            "comparator": "lansoprazole 15 mg 72%"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응(2% 이상): 위염, 설사, 복부 팽만, 복통, 구역. 라벨은 이 시험이 비교 주장을 뒷받침하도록 설계되지 않았다고 밝힌다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "vonoprazan",
+        "trial_id": "NCT05195528",
+        "metrics": [
+          {
+            "name": "24시간 속쓰림 없는 날 비율(4주, LS 평균)",
+            "value": "45",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S7"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "vonoprazan 10 mg",
+            "population": "NERD 515명(위약 대조 비교군)",
+            "trial_id": "NCT05195528",
+            "ci": "차이 17%p, 95% CI 12-22, p<0.001",
+            "effect_measure": "other",
+            "comparator": "위약 28%"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "NERD 이상반응(2% 이상): 복통, 변비, 설사, 구역, 요로 감염.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "vonoprazan",
+        "trial_id": "NCT04167670",
+        "metrics": [
+          {
+            "name": "H. pylori 제균율(전체 무작위 환자)",
+            "value": "81",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S8"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "vonoprazan 3제",
+            "population": "H. pylori 양성 273명",
+            "trial_id": "NCT04167670",
+            "ci": "차이 12%p, 95% CI 5.7-18.8",
+            "effect_measure": "proportion",
+            "comparator": "lansoprazole 3제 69%"
+          },
+          {
+            "name": "clarithromycin 내성 균주 제균율",
+            "value": "66",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S8"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "vonoprazan 3제",
+            "population": "내성 균주 48명",
+            "trial_id": "NCT04167670",
+            "ci": "차이 34%p, 95% CI 17.7-48.1",
+            "effect_measure": "proportion",
+            "comparator": "lansoprazole 3제 32%"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 중단 2.3%(3제), 0.9%(2제), 1.2%(lansoprazole 3제).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tegoprazan",
+        "trial_id": "NCT05587322",
+        "metrics": [
+          {
+            "name": "24시간 속쓰림 없는 날 비율(4주, LS 평균)",
+            "value": "30.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S36"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "tegoprazan 100 mg",
+            "population": "NERD 약 780명(등록 788명, TRIUMpH-NERD)",
+            "trial_id": "NCT05587322",
+            "ci": "100 mg 대 위약 차이 12.8%p(95% CI 7.71-17.91), 50 mg 대 위약 8.9%p(3.84-14.08)",
+            "note": "ClinicalTrials.gov 결과 게시값. 같은 시험 내 비교.",
+            "effect_measure": "other",
+            "comparator": "위약 17.3%, 50 mg 26.2%"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "전체 TRIUMpH에서 개별 이상반응 약 3%, 중대 이상반응 약 2%로 활성 대조군 또는 위약과 비슷했다고 회사가 밝혔다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S36"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "tegoprazan",
+        "trial_id": "NCT03006874",
+        "metrics": [
+          {
+            "name": "EE 8주 누적 치유율(한국)",
+            "value": "98.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S26"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "tegoprazan 50 mg와 100 mg 각각",
+            "population": "한국 EE 환자 302명",
+            "trial_id": "NCT03006874",
+            "ci": "논문 수치 91/92와 90/91",
+            "note": "NCT 번호는 환자 수 302명과 시험 제목으로 연결했다.",
+            "effect_measure": "proportion",
+            "comparator": "esomeprazole 40 mg 98.9%(87/88)"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 발생은 군 간 비슷했고 내약성이 좋았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "fexuprazan",
+        "trial_id": "NCT05813561",
+        "metrics": [
+          {
+            "name": "EE 8주 치유율(FAS)",
+            "value": "88.5",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10",
+              "S27"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "fexuprazan 40 mg",
+            "population": "중국 EE 환자 332명",
+            "trial_id": "NCT05813561",
+            "ci": "PPS 97.3%(145/149)",
+            "effect_measure": "proportion",
+            "comparator": "esomeprazole 40 mg 89.0%"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "약물 관련 이상반응 19.4% 대 19.6%(esomeprazole).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "keverprazan",
+        "trial_id": "미확인",
+        "metrics": [
+          {
+            "name": "십이지장궤양 6주 치유율(FAS)",
+            "value": "94.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "keverprazan 20 mg",
+            "population": "중국 십이지장궤양 환자 360명",
+            "trial_id": "미확인",
+            "ci": "차이 1.2%p, 95% CI -4.0에서 6.5",
+            "note": "논문 초록에 NCT 번호가 없어 trial_id를 미확인으로 둔다.",
+            "effect_measure": "proportion",
+            "comparator": "lansoprazole 30 mg 93.3%"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "치료 관련 이상반응 발생은 군 간 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S12"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "PPI(lansoprazole 30 mg 1일 1회가 PHALCON-EE 대조군)",
+        "trial_id": "NCT04124926",
+        "metrics": [
+          {
+            "name": "PPI 대조군 EE 치유율(2주 또는 8주)",
+            "value": "85",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S6"
+            ],
+            "variant_ids": [
+              "V1"
+            ],
+            "unit": "%",
+            "arm": "lansoprazole 30 mg",
+            "population": "EE 510명",
+            "trial_id": "NCT04124926",
+            "effect_measure": "proportion"
+          }
+        ],
+        "source_ids": [
+          "S2",
+          "S6"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "linaprazan glurate 유지요법 3상(NCT07313774)",
+        "stage_stopped": "3상 철회, 등록 0명",
+        "reason": {
+          "text": "철회 사유는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S33"
+          ],
+          "note": "미확인. 같은 개발사의 치유 3상(NCT07037875)은 완료됐다."
+        },
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "미국 GERD는 승인 P-CAB 1건과 허가신청 1건이 선점해 후발 진입 여지가 좁다. 남은 창은 유럽(P-CAB 승인 없음, Menarini 주장), 일본(Fuji Pharma 개발 단계), 항혈전 환자 위장관 보호와 호산구성 식도염 같은 확장 적응증이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S38",
+          "S39",
+          "S34",
+          "S21"
+        ],
+        "note": "일본 개발 단계는 2차 보도 수준이다."
+      },
+      {
+        "text": "PPI와 비교한 임상적 우위는 중증 식도염(LA C/D)과 clarithromycin 내성 H. pylori 병용에서 가장 분명해 해당 하위집단 근거가 협상력의 핵심이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S6",
+          "S8"
+        ],
+        "note": "산출 근거: PHALCON-EE LA C/D 2주 치유 70% 대 53%, PHALCON-HP 내성 균주 66% 대 32%."
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "tegoprazan 미국 FDA 결정(회사 예상 2027-01)",
+        "why_it_matters": "미국에서 두 번째 P-CAB이 승인되면 vonoprazan의 단독 지위가 끝나고 한국산 P-CAB의 첫 미국 승인이 된다. 승인 실패 시 해외 판권 계약의 가치 평가가 달라진다.",
+        "expected_date": "2027-01",
+        "source_ids": [
+          "S36",
+          "S37"
+        ]
+      },
+      {
+        "event": "HK이노엔과 Menarini의 유럽 47개국 판권 계약(2026-12-17)",
+        "why_it_matters": "유럽에서 P-CAB 최초 승인을 목표로 하는 첫 대형 판권 계약이다. 규제 신청과 승인이 다음 단계다.",
+        "expected_date": "2026-12-17",
+        "source_ids": [
+          "S38"
+        ]
+      },
+      {
+        "event": "vonoprazan NERD 라벨 보충 승인(2024-07-17)과 NCE 독점권 만료(2027-05-03)",
+        "why_it_matters": "NERD 승인으로 적응증이 EE와 H. pylori를 넘어섰다. NCE 독점권 만료 후 후발 제품 진입 구도가 달라질 수 있다.",
+        "expected_date": "2027-05-03",
+        "source_ids": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Sebela Pharmaceuticals",
+        "country": "미국",
+        "stage": "tegoprazan 미국 NDA 제출(2026-01, 회사 보도)",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "원문 미열람."
+        },
+        "source_ids": [
+          "S36",
+          "S37"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Cinclus Pharma Holding AB",
+        "country": "스웨덴",
+        "stage": "linaprazan glurate 3상 HEEALING1 완료(회사 발표)",
+        "funding": {
+          "text": "상장 여부와 자금은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "원문 미열람."
+        },
+        "source_ids": [
+          "S32",
+          "S43"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "온코닉테라퓨틱스",
+        "country": "한국",
+        "stage": "zastaprazan 한국 시판(보도), NERD, 유지요법 3상 준비",
+        "funding": {
+          "text": "제일약품 자회사로 보도됐으나 상장 여부는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "원문 미열람."
+        },
+        "source_ids": [
+          "S42",
+          "S29"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-12-17",
+        "licensor": "HK이노엔",
+        "licensee": "Menarini",
+        "asset": "tegoprazan 유럽, 튀르키예, 일부 독립국가연합 47개국 독점 판권",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S38"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "미공개",
+        "milestones": "미공개",
+        "value_total": "계약 총액 약 5.3억 유로(회사 발표). 선급금, 마일스톤, 로열티 구분은 공개되지 않음",
+        "note": "총액만 공개됐으며 확정 매출이 아니다. 국내 2차 보도(헤럴드경제)는 약 7,631억 원으로 환산했으나 원문을 열람하지 않아 이 파일은 유로 값만 쓴다. 후보 파일의 약 7,631억 원은 유로 총액의 환산값으로 보이며 환율은 확인하지 못했다."
+      },
+      {
+        "date": "2026-12-15",
+        "licensor": "HK이노엔",
+        "licensee": "Fuji Pharma",
+        "asset": "tegoprazan 일본 공동개발과 독점 라이선스",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S39",
+          "S40",
+          "S41"
+        ],
+        "deal_type": "license",
+        "date_precision": "day",
+        "upfront": "미공개",
+        "milestones": "승인과 판매 실적에 따른 마일스톤, 매출 연동 로열티(금액 미공개)",
+        "value_total": "미공개",
+        "note": "원문 미열람. Fuji Pharma와 HK이노엔 원문 대신 일본어와 한국어 보도로 확인했고 금액은 두 보도 모두 비공개다. 일본 개발은 Fuji Pharma가 주도하고 HK이노엔은 자료 제공과 제품 공급을 맡는 구조로 보도됐다. 일본 원개발사와의 지분 관계는 2차 보도뿐이라 적지 않았다."
+      }
+    ],
+    "patents": [
+      {
+        "number_or_family": "US 7977488",
+        "holder": "NDA 보유자 Phathom Pharmaceuticals(특허권자 미확인)",
+        "subject": "VOQUEZNA Orange Book 등재 원료물질 특허",
+        "expiry": "2030-04-10",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ],
+        "note": "청구항, 특허기간 연장, 소송 상태는 확인하지 못했다."
+      },
+      {
+        "number_or_family": "US 9186411",
+        "holder": "NDA 보유자 Phathom Pharmaceuticals(특허권자 미확인)",
+        "subject": "VOQUEZNA Orange Book 등재 제품 특허",
+        "expiry": "2030-08-11",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ],
+        "note": "NDA 215151의 등재 특허 2건 중 늦은 만료일. 독점권: NCE 2027-05-03, I-948 2027-07-17, GAIN 2032-05-03(H. pylori 적응증 관련 패키지 NDA)."
+      }
+    ],
+    "patents_status": {
+      "status": "조회함",
+      "note": "2026-12-25 FDA Orange Book에서 vonoprazan(NDA 215151, 215152, 215153)을 조회했다. tegoprazan 등 미국 미승인 약물의 특허, 한국, 일본, 유럽, 중국 특허와 물질 특허 연장은 조회하지 않았다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "tegoprazan 미국 허가가 지연되거나 불허되면 P-CAB 후발 약물의 미국 진입이 vonoprazan 독점으로 남고 한국산 약물의 해외 가치 평가가 낮아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S36",
+          "S37"
+        ],
+        "note": "FDA 원문 미확인."
+      },
+      {
+        "text": "장기 안전성(고가스트린혈증, 신경내분비 병변)에서 P-CAB 고유 신호가 나오면 PPI 대비 이점이 상쇄된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "text": "항혈전 환자 보호 등 확장 적응증 시험이 PPI 대비 이득을 보이지 못하면 GERD 외 성장 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S34",
+          "S35"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "tegoprazan 미국 FDA 결정(회사 예상)",
+        "expected_date": "2027-01",
+        "source_ids": [
+          "S36"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "vonoprazan NCE 독점권 만료",
+        "expected_date": "2027-05-03",
+        "source_ids": [
+          "S4"
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "event": "vonoprazan I-948 신규 적응증 독점권 만료",
+        "expected_date": "2027-07-17",
+        "source_ids": [
+          "S4"
+        ],
+        "certainty": "confirmed"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "tegoprazan의 FDA 제출 원문과 승인 결정 일정(PDUFA 목표일)은 무엇인가, Sebela와 HK이노엔의 미국 계약 조건은 무엇인가.",
+      "Menarini 계약의 선급금, 마일스톤, 로열티와 EU 규제 신청 계획은 무엇인가.",
+      "Fuji Pharma 계약의 원문과 일본 임상 단계는 어디까지인가.",
+      "P-CAB 장기 투여(1년 이상) 후 가스트린과 위 신경내분비 병변의 사람 자료는 무엇인가.",
+      "P-CAB가 PPI 불응 환자와 비미란성 역류질환에서 PPI 대비 우위를 보이는가.",
+      "항혈전 환자 위장관 보호(NCT07687706, NCT07730840, NCT07467213) 시험의 일정과 가치는 무엇인가.",
+      "국산 P-CAB 3종의 식약처 허가 원문과 적응증 차이는 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "P-CAB와 PPI는 같은 표적인가, 다른 약인가.",
+        "answer_logic": {
+          "text": "같은 표적(ATP4A)이지만 기전이 다르다. P-CAB는 K+ 경쟁으로 비공유, 가역 결합하며 산 활성화가 필요 없고, PPI는 산 활성화 후 공유결합하는 전구약물이다. vonoprazan 라벨은 이를 위 양성자 펌프 억제제의 한 유형으로 부른다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S5",
+            "S15"
+          ],
+          "note": "PPI 공유결합은 리뷰 제목 수준으로 확인."
+        },
+        "source_ids": [
+          "S2",
+          "S5"
+        ]
+      },
+      {
+        "question": "미국에서 P-CAB는 몇 개가 승인됐고 한국산은 어디까지 왔나.",
+        "answer_logic": {
+          "text": "FDA 승인은 vonoprazan 1건(2022-05-03 패키지, 2023-11-01 EE, 2024-07-17 NERD)이다. tegoprazan은 2026-01 NDA 제출이 회사 보도로 확인되나 FDA 원문은 미확인이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S36",
+            "S37"
+          ],
+          "note": "tegoprazan 미국 허가 상태는 unverified."
+        },
+        "source_ids": [
+          "S3",
+          "S36"
+        ]
+      },
+      {
+        "question": "HK이노엔 거래는 어디까지 확인됐나.",
+        "answer_logic": {
+          "text": "Menarini 계약은 당사자 보도자료(PR Newswire 재게재본)로 총액 약 5.3억 유로까지 확인했다. Fuji Pharma 계약은 일본어와 한국어 보도로만 확인했고 금액은 비공개다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S38",
+            "S39"
+          ],
+          "note": "Fuji 계약은 unverified."
+        },
+        "source_ids": [
+          "S38",
+          "S39"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform",
+        "type": "표적 연관 및 약물 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "릴리스 26.12. 연관 점수는 임상 성공확률이 아니다. 약물 27건 중 상위 10건만 조회했다.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Reactome",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "ATP4A 관련 사건 2건만 사용했다.",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "36228734",
+        "title": "Vonoprazan Versus Lansoprazole for Healing and Maintenance of Healing of Erosive Esophagitis: A Randomized Trial",
+        "why": "P-CAB의 EE 치유와 유지, 중증 식도염 우월성을 보인 미국 3상(PHALCON-EE).",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "38750866",
+        "title": "Vonoprazan is Efficacious for Treatment of Heartburn in Non-erosive Reflux Disease: A Randomized Trial",
+        "why": "위약 대조 NERD 3상. 24시간 속쓰림 없는 날 45% 대 28%.",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "35679950",
+        "title": "Vonoprazan Triple and Dual Therapy for Helicobacter pylori Infection in the United States and Europe: Randomized Clinical Trial",
+        "why": "clarithromycin 내성 균주에서 lansoprazole 병용보다 우월한 제균율.",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "30843245",
+        "title": "Randomised phase 3 trial: tegoprazan, a novel potassium-competitive acid blocker, vs. esomeprazole in patients with erosive oesophagitis",
+        "why": "한국산 P-CAB tegoprazan의 EE 3상(8주 치유 98.9%로 esomeprazole과 같음).",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "38251791",
+        "title": "The efficacy and safety of fexuprazan in treating erosive esophagitis: a phase III, randomized, double-blind, multicenter study",
+        "why": "대웅제약 fexuprazan의 중국 EE 3상 비열등성.",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "37074491",
+        "title": "Keverprazan Hydrochloride: First Approval",
+        "why": "중국 최초 승인 P-CAB keverprazan의 승인 요약.",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "37235793",
+        "title": "Efficacy and Safety of Keverprazan Compared With Lansoprazole in the Treatment of Duodenal Ulcer: A Phase III Trial",
+        "why": "십이지장궤양 3상 비열등성.",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "29618813",
+        "title": "Crystal structures of the gastric proton pump",
+        "why": "위 양성자 펌프의 결정 구조(제목 수준 확인, 초록 미열람).",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "10764766",
+        "title": "Stomachs of mice lacking the gastric H,K-ATPase alpha-subunit have achlorhydria, abnormal parietal cells, and ciliated metaplasia",
+        "why": "유전적 결손의 표현형 근거.",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "pmid": "19006606",
+        "title": "Pharmacology of proton pump inhibitors",
+        "why": "PPI의 기전 총설(제목 수준 확인, 초록 미열람).",
+        "source_ids": [
+          "S15"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "open_targets",
+      "value": "ENSG00000105675",
+      "title": "Open Targets Platform ATP4A 타깃 레코드. 데이터 릴리스 26.12 (조회 2026-12-25)",
+      "url": "https://platform.opentargets.org/target/ENSG00000105675",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "fda_label",
+      "value": "NDA 215151",
+      "title": "openFDA 약물 라벨 VOQUEZNA(vonoprazan) NDA 215151, 라벨 효력 2026-07-16",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.application_number:NDA215151",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "fda_approval",
+      "value": "NDA 215151, 215152, 215153",
+      "title": "Drugs@FDA(openFDA drugsfda) vonoprazan NDA 승인 이력",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:vonoprazan",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "patent",
+      "value": "NDA 215151",
+      "title": "FDA Orange Book, NDA 215151(VOQUEZNA) 특허와 독점권 정보",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=215151",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "reactome",
+      "value": "R-HSA-9727198, R-HSA-9727188",
+      "title": "Reactome 사건: ATP4A:ATP4B exchanges K+ for H+, ATP4A:ATP4B binds PPIs (상위 경로 R-HSA-936837, 데이터베이스 버전 99)",
+      "url": "https://reactome.org/content/detail/R-HSA-9727198",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "36228734",
+      "title": "Laine L. Vonoprazan Versus Lansoprazole for Healing and Maintenance of Healing of Erosive Esophagitis: A Randomized Trial. Gastroenterology 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36228734/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "38750866",
+      "title": "Laine L. Vonoprazan is Efficacious for Treatment of Heartburn in Non-erosive Reflux Disease: A Randomized Trial. Clin Gastroenterol Hepatol 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38750866/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "35679950",
+      "title": "Chey WD. Vonoprazan Triple and Dual Therapy for Helicobacter pylori Infection in the United States and Europe: Randomized Clinical Trial. Gastroenterology 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35679950/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "30843245",
+      "title": "Lee KJ. Randomised phase 3 trial: tegoprazan vs. esomeprazole in patients with erosive oesophagitis. Aliment Pharmacol Ther 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30843245/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "38251791",
+      "title": "Zhuang Q. The efficacy and safety of fexuprazan in treating erosive esophagitis: a phase III, randomized, double-blind, multicenter study. J Gastroenterol Hepatol 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38251791/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "37074491",
+      "title": "Kang C. Keverprazan Hydrochloride: First Approval. Drugs 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37074491/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "37235793",
+      "title": "Tan ND. Efficacy and Safety of Keverprazan Compared With Lansoprazole in the Treatment of Duodenal Ulcer: A Phase III Trial. Clin Transl Gastroenterol 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37235793/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "29618813",
+      "title": "Abe K. Crystal structures of the gastric proton pump. Nature 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29618813/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "10764766",
+      "title": "Spicer Z. Stomachs of mice lacking the gastric H,K-ATPase alpha-subunit have achlorhydria, abnormal parietal cells, and ciliated metaplasia. J Biol Chem 2000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10764766/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "19006606",
+      "title": "Shin JM. Pharmacology of proton pump inhibitors. Curr Gastroenterol Rep 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19006606/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "pmid",
+      "value": "38892973",
+      "title": "RETRACTED: A Phase III Head-to-Head Study to Compare the Efficacy and Safety of Fexuprazan and Esomeprazole in Treating Patients with Erosive Esophagitis. J Clin Med 2024 (철회 논문, 근거로 쓰지 않음)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38892973/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT04124926",
+      "title": "Efficacy and Safety of Vonoprazan Compared to Lansoprazole in Participants With Erosive Esophagitis (Phathom, 3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT04124926",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT05195528",
+      "title": "Vonoprazan Compared to Placebo for Relief of Heartburn in NERD (Phathom, 3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05195528",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT04167670",
+      "title": "Vonoprazan Compared to Lansoprazole in H. pylori Infection (Phathom, 3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT04167670",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT07752407",
+      "title": "Vonoprazan 10 mg vs placebo for episodic heartburn in NERD (Phathom, 3상, 모집 중)",
+      "url": "https://clinicaltrials.gov/study/NCT07752407",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT06851559",
+      "title": "Vonoprazan 20 mg vs placebo in eosinophilic esophagitis (Phathom, 2상)",
+      "url": "https://clinicaltrials.gov/study/NCT06851559",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT03050359",
+      "title": "Vonoprazan vs lansoprazole in duodenal ulcer (Takeda, 3상, 완료, 결과 미열람)",
+      "url": "https://clinicaltrials.gov/study/NCT03050359",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT03050307",
+      "title": "Vonoprazan vs lansoprazole in gastric ulcer (Takeda, 3상, 완료, 결과 미열람)",
+      "url": "https://clinicaltrials.gov/study/NCT03050307",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT05587322",
+      "title": "TRIUMpH NERD: BLI5100(tegoprazan) in non-erosive reflux disease (Braintree, 3상, 완료, 결과 게시)",
+      "url": "https://clinicaltrials.gov/study/NCT05587322",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT05587309",
+      "title": "TRIUMpH EE: BLI5100(tegoprazan) in erosive esophagitis (Braintree, 3상, 완료, 결과 미게시)",
+      "url": "https://clinicaltrials.gov/study/NCT05587309",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT03006874",
+      "title": "CJ-12420(tegoprazan) in erosive esophagitis (HK이노엔, 3상, 완료, n=302)",
+      "url": "https://clinicaltrials.gov/study/NCT03006874",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT05813561",
+      "title": "DWP14012(fexuprazan) in Chinese patients with reflux esophagitis (대웅제약, 3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05813561",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT07730138",
+      "title": "DWP14012 in gastric ulcer (대웅제약, 3상, 모집 전)",
+      "url": "https://clinicaltrials.gov/study/NCT07730138",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT05443984",
+      "title": "JP-1366(zastaprazan) 20 mg vs esomeprazole 40 mg in erosive esophagitis (온코닉테라퓨틱스, 3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05443984",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT05448001",
+      "title": "JP-1366 in gastric ulcer (온코닉테라퓨틱스, 3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT05448001",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT06850480",
+      "title": "JP-1366 in reflux esophagitis in China (Livzon, 3상, 모집 중)",
+      "url": "https://clinicaltrials.gov/study/NCT06850480",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT07037875",
+      "title": "Linaprazan glurate vs lansoprazole in erosive esophagitis (Cinclus, 3상, 완료)",
+      "url": "https://clinicaltrials.gov/study/NCT07037875",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT07313774",
+      "title": "Linaprazan glurate vs lansoprazole maintenance (Cinclus, 3상, 철회, 등록 0명)",
+      "url": "https://clinicaltrials.gov/study/NCT07313774",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07687706",
+      "title": "Tegoprazan GI complication prevention in ischemic stroke on antiplatelet therapy (한양대학교구리병원, 3상, 모집 중)",
+      "url": "https://clinicaltrials.gov/study/NCT07687706",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT07730840",
+      "title": "Zastaprazan upper GI bleeding prevention in ischemic stroke (서울아산병원, 3상, 모집 중)",
+      "url": "https://clinicaltrials.gov/study/NCT07730840",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "company_release",
+      "value": "Sebela ACG 2026 보도자료",
+      "title": "Sebela Pharmaceuticals ACG 2026 보도자료(TRIUMpH 결과, NDA 제출, 미국 승인 2027-01 예상)",
+      "url": "https://www.sebelapharma.com/assets/media/ACG2026_pressrelease_vfinal_approved.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "press",
+      "value": "Patient Care Online",
+      "title": "Sebela Submits NDA for Tegoprazan for GERD, Seeking Approval for NERD and Erosive Esophagitis (2차 보도)",
+      "url": "https://www.patientcareonline.com/view/sebela-submits-nda-for-tegoprazan-for-gerd-seeking-approval-for-nerd-and-erosive-esophagitis",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "company_release",
+      "value": "HK inno.N and Menarini 보도자료 2026-12-17",
+      "title": "HK inno.N and Menarini Group Sign Licensing Agreement for Tegoprazan ... 47 Countries Across Europe, Turkey, and Selected CIS Countries (PR Newswire 재게재본 열람)",
+      "url": "https://www.prnewswire.com/news-releases/hk-innon-and-menarini-group-sign-licensing-agreement-for-tegoprazan-a-novel-gastroesophageal-reflux-medicine-to-be-commercialized-in-47-countries-across-europe-turkey-and-selected-cis-countries-302970694.html",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "press",
+      "value": "Zaikei 2026-12-16",
+      "title": "富士製薬工業 胃酸分泌抑制剤「テゴプラザン」の国内独占的ライセンス契約を締結 (일본 보도, 후지제약 발표 재게재로 보이나 원문 미열람)",
+      "url": "https://www.zaikei.co.jp/article/20261216/882558.html",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "press",
+      "value": "파이낸셜뉴스 2026-12-15",
+      "title": "HK이노엔 케이캡, 일본 진출 추진, 후지파마와 공동개발 계약 (2차 보도)",
+      "url": "https://www.fnnews.com/news/202612151028167330",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "press",
+      "value": "뉴스웨이 2026-12-16",
+      "title": "HK이노엔 케이캡, 원개발국 일본선 이제 2상, 11년 공백의 배경 (2차 보도, 일부 서술은 제목과 본문이 다름)",
+      "url": "https://newsway.co.kr/news/view?ud=2026121612475130658",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "press",
+      "value": "메디파나뉴스 2025-10-25",
+      "title": "P-CAB 국산 신약 케이캡, 펙수클루, 자큐보, 적응증 대결 지속 (2차 보도, 식약처 원문 미열람)",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=400706",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "press",
+      "value": "Inderes 2026-12-01",
+      "title": "Cinclus Pharma Announces Positive Results from Phase III HEEALING1 Study of Linaprazan Glurate in Erosive GERD (검색 결과 제목 수준 확인, 본문 미열람)",
+      "url": "https://www.inderes.fi/en/releases/cinclus-pharma-announces-positive-results-from-phase-iii-heealing1-study-of-linaprazan-glurate-in-erosive-gerd",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "nct",
+      "value": "NCT07467213",
+      "title": "Routine P-CAB vs guideline-directed GI protection in acute myocardial infarction (삼성서울병원, 3상, 모집 중, n=5000)",
+      "url": "https://clinicaltrials.gov/study/NCT07467213",
+      "accessed": "2026-12-25"
+    }
+  ]
+}

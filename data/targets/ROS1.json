@@ -1,0 +1,2967 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "ROS1",
+    "hgnc_id": "HGNC:10261",
+    "approved_name": "ROS proto-oncogene 1, receptor tyrosine kinase",
+    "aliases": [
+      "MCF3",
+      "ROS",
+      "c-ros-1",
+      "c-Ros"
+    ],
+    "isoform_focus": "해당 없음. 단백질 아형이 아니라 융합 유전자와 내성 변이로 나눈다.",
+    "isoforms": [
+      {
+        "name": "표준 아형(2347 아미노산)",
+        "transcript": "P08922",
+        "expression": "미확인(UniProt는 뇌 발현과 신경교종에서 증가를 기재)",
+        "basis": {
+          "text": "UniProt P08922 표준 서열 길이는 2347 아미노산이며 단일 통과 제1형 막단백질로 기재된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000047936",
+    "uniprot": [
+      "P08922"
+    ],
+    "locus": "6번 염색체 117,287,353-117,425,946(GRCh38, 역방향 가닥, Open Targets 26.12)",
+    "protein_family": "수용체 티로신 키나아제. 정상 리간드로 NELL2가 UniProt에 기재된다. 세부 계열 분류는 이번 조회에서 확인하지 못했다."
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "3차 작성. 등급과 한 줄 판단은 제안이며 사용자 확정이 필요하다. GSK의 Nuvalent 인수와 Eisai의 taletrectinib 거래는 원문을 열람하지 못해 unverified로 두었다. zidesamtinib 승인(NDA 220185, 2026-07-22)은 Drugs@FDA(openFDA drugsfda)로 확인했다. 특허는 조회하지 않았다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "JIDEYTRO": "2026-11-01",
+      "IBTROZI": "2026-09-21",
+      "AUGTYRO": "2024-06-13",
+      "ROZLYTREK": "2026-11-13",
+      "XALKORI": "2026-10-29"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "UniProt P08922 매핑 조회일 2026-12-25, 경로 없음(404)",
+      "signor": "getData.php P08922 조회일 2026-12-25, ROS1 관여 5행",
+      "wikipathways": "미조회"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "18083107",
+      "title": "Global survey of phosphotyrosine signaling identifies oncogenic kinases in lung cancer (Rikova, Cell 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18083107/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "22215748",
+      "title": "ROS1 rearrangements define a unique molecular class of lung cancers (Bergethon, J Clin Oncol 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22215748/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "25264305",
+      "title": "Crizotinib in ROS1-rearranged non-small-cell lung cancer (Shaw, N Engl J Med 2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25264305/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "23724914",
+      "title": "Acquired resistance to crizotinib from a mutation in CD74-ROS1 (Awad, N Engl J Med 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23724914/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "29596029",
+      "title": "Phase II Study of Crizotinib in East Asian Patients With ROS1-Positive Advanced NSCLC (Wu, J Clin Oncol 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29596029/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "31838015",
+      "title": "Entrectinib in ROS1 fusion-positive NSCLC: integrated analysis of three phase 1-2 trials (Drilon, Lancet Oncol 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31838015/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "38197815",
+      "title": "Repotrectinib in ROS1 Fusion-Positive Non-Small-Cell Lung Cancer (Drilon, N Engl J Med 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38197815/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "38822758",
+      "title": "Efficacy and Safety of Taletrectinib in Chinese Patients With ROS1+ NSCLC: The Phase II TRUST-I Study (Li, J Clin Oncol 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38822758/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "40179330",
+      "title": "Taletrectinib in ROS1+ Non-Small Cell Lung Cancer: TRUST (Perol, J Clin Oncol 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40179330/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "40299789",
+      "title": "Zidesamtinib Selective Targeting of Diverse ROS1 Drug-Resistant Mutations (Tangpeerachaikul, Mol Cancer Ther 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40299789/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "29333528",
+      "title": "Patterns of Metastatic Spread and Mechanisms of Resistance to Crizotinib in ROS1-Positive NSCLC (Gainor, JCO Precis Oncol 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29333528/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "32269053",
+      "title": "Repotrectinib Exhibits Potent Antitumor Activity in Treatment-Naive and Solvent-Front-Mutant ROS1-Rearranged NSCLC (Yun, Clin Cancer Res 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32269053/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "39117775",
+      "title": "TKI type switching overcomes ROS1 L2086F in ROS1 fusion-positive cancers (Thawani, NPJ Precis Oncol 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39117775/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "42832369",
+      "title": "Type II ROS1 Inhibition Overcomes Type I Inhibitor Resistance in ROS1 Fusion-Positive Lung Cancers: A Phase II Trial of Cabozantinib (Rubio-Perez, Clin Cancer Res 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42832369/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "pmid",
+      "value": "24154728",
+      "title": "Mouse model of intrahepatic cholangiocarcinoma validates FIG-ROS as a potent fusion oncogene and therapeutic target (Saborowski, PNAS 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24154728/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "fda_label",
+      "value": "JIDEYTRO",
+      "title": "JIDEYTRO (zidesamtinib) 처방정보, openFDA label API, 효력일 2026-11-01",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220185s000lbl.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "fda_label",
+      "value": "IBTROZI",
+      "title": "IBTROZI (taletrectinib) 처방정보, openFDA label API, 효력일 2026-09-21",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22taletrectinib%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "fda_label",
+      "value": "AUGTYRO",
+      "title": "AUGTYRO (repotrectinib) 처방정보, openFDA label API, 효력일 2024-06-13",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22repotrectinib%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "fda_label",
+      "value": "ROZLYTREK",
+      "title": "ROZLYTREK (entrectinib) 처방정보, openFDA label API, 효력일 2026-11-13",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22entrectinib%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "fda_label",
+      "value": "XALKORI",
+      "title": "XALKORI (crizotinib) 처방정보, openFDA label API, 효력일 2026-10-29",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22crizotinib%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "fda_approval",
+      "value": "NDA220185",
+      "title": "Drugs@FDA NDA 220185 JIDEYTRO 최초 승인 2026-07-22(승인서한 2026-07-24)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220185Orig1s000ltr.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "fda_approval",
+      "value": "NDA219713",
+      "title": "Drugs@FDA NDA 219713 IBTROZI 최초 승인 2025-06-11(openFDA drugsfda API로 확인)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219713%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "fda_approval",
+      "value": "NDA218213",
+      "title": "Drugs@FDA NDA 218213 AUGTYRO 최초 승인 2023-11-15(openFDA drugsfda API로 확인)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA218213%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "fda_approval",
+      "value": "NDA212725",
+      "title": "Drugs@FDA NDA 212725 ROZLYTREK 최초 승인 2019-08-15(openFDA drugsfda API로 확인)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA212725%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "fda_approval",
+      "value": "NDA202570",
+      "title": "Drugs@FDA NDA 202570 XALKORI 최초 승인 2011-08-26, 효능 보충신청 16번(ROS1 추가) 2016-03-11(openFDA drugsfda API로 확인)",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA202570%22",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT05118789",
+      "title": "ARROS-1: zidesamtinib 1/2상 단일군(ROS1 재배열 NSCLC 등)",
+      "url": "https://clinicaltrials.gov/study/NCT05118789",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT03093116",
+      "title": "TRIDENT-1: repotrectinib 1/2상 단일군",
+      "url": "https://clinicaltrials.gov/study/NCT03093116",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT04395677",
+      "title": "TRUST-I: taletrectinib 2상 단일군(중국)",
+      "url": "https://clinicaltrials.gov/study/NCT04395677",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT04919811",
+      "title": "TRUST-II: taletrectinib 2상 단일군(글로벌)",
+      "url": "https://clinicaltrials.gov/study/NCT04919811",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT06140836",
+      "title": "TRIDENT-3: repotrectinib 대 crizotinib 3상(ROS1 TKI 미치료)",
+      "url": "https://clinicaltrials.gov/study/NCT06140836",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT06564324",
+      "title": "taletrectinib 대 표준요법 3상(ROS1 양성, 1차)",
+      "url": "https://clinicaltrials.gov/study/NCT06564324",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT07154706",
+      "title": "TRUST-IV: taletrectinib 대 위약 수술 후 보조요법 3상",
+      "url": "https://clinicaltrials.gov/study/NCT07154706",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT07154368",
+      "title": "JYP0322 대 백금 이중요법 3상(ROS1 TKI 치료 후)",
+      "url": "https://clinicaltrials.gov/study/NCT07154368",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07816380",
+      "title": "JYP0322 대 crizotinib 3상(ROS1 TKI 미치료)",
+      "url": "https://clinicaltrials.gov/study/NCT07816380",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT06128148",
+      "title": "JYP0322 1상(ROS1 융합 고형암)",
+      "url": "https://clinicaltrials.gov/study/NCT06128148",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT00585195",
+      "title": "PROFILE 1001: crizotinib 1상 확장 코호트(ROS1 코호트 포함)",
+      "url": "https://clinicaltrials.gov/study/NCT00585195",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT02568267",
+      "title": "STARTRK-2: entrectinib 2상 바스켓",
+      "url": "https://clinicaltrials.gov/study/NCT02568267",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT03972189",
+      "title": "TQ-B3101 2상(ROS1 양성 NSCLC, 상태 미상)",
+      "url": "https://clinicaltrials.gov/study/NCT03972189",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "nct",
+      "value": "NCT04237805",
+      "title": "SAF-189s(foritinib) 1/2상(상태 미상)",
+      "url": "https://clinicaltrials.gov/study/NCT04237805",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "nct",
+      "value": "NCT04996121",
+      "title": "XZP-5955 1/2상(NTRK 또는 ROS1 융합 고형암)",
+      "url": "https://clinicaltrials.gov/study/NCT04996121",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "nct",
+      "value": "NCT07912268",
+      "title": "SIM0518 1상(ALK 또는 ROS1 양성 NSCLC, 모집 전)",
+      "url": "https://clinicaltrials.gov/study/NCT07912268",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "nct",
+      "value": "NCT01945021",
+      "title": "crizotinib 2상(동아시아 ROS1 양성 ALK 음성 NSCLC)",
+      "url": "https://clinicaltrials.gov/study/NCT01945021",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "nct",
+      "value": "NCT04641754",
+      "title": "WX-0593(iruplinalkib) 2상(ALK 또는 ROS1 양성 NSCLC, 상태 미상)",
+      "url": "https://clinicaltrials.gov/study/NCT04641754",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "open_targets",
+      "value": "ENSG00000047936",
+      "title": "Open Targets Platform 26.12, ROS1(ENSG00000047936) 타깃 조회",
+      "url": "https://platform.opentargets.org/target/ENSG00000047936",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "other",
+      "value": "P08922",
+      "title": "UniProtKB P08922(ROS1_HUMAN) 항목과 HGNC:10261 교차참조",
+      "url": "https://rest.uniprot.org/uniprotkb/P08922.json",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "signor",
+      "value": "P08922",
+      "title": "SIGNOR getData.php P08922 조회 5행(PTPN1과 PTPN6의 ROS1 탈인산화, PMID 17416557)",
+      "url": "https://signor.uniroma2.it/getData.php?id=P08922&organism=9606",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "company_release",
+      "value": "GSK-Nuvalent",
+      "title": "GSK, Nuvalent 인수 합의 보도자료(2026-06-09 표기, 원문 미열람)",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-nuvalent-inc/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S48",
+      "type": "press",
+      "value": "Eisai-Nuvation",
+      "title": "Nuvation Bio와 Eisai, taletrectinib 유럽과 미국, 중국, 일본 외 지역 독점 라이선스 보도자료(검색 결과 제목만 확인, 원문 미열람)",
+      "url": "https://www.businesswire.com/news/home/20260109887615/en",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT02186821",
+      "title": "SIGNATURE: ceritinib 2상(ALK 또는 ROS1 이상, 종료)",
+      "url": "https://clinicaltrials.gov/study/NCT02186821",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "ROS1은 융합 구동 NSCLC에서 TKI 5종이 승인되고 3상 대조 시험이 시작된 성숙한 표적이다. 새로 들어갈 여지는 1차 치료가 아니라 type I 약물 교차내성(L2086F 등)과 비폐암 영역에 좁게 남아 있다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "note": "제안, 사용자 확정 필요"
+    },
+    "key_risks": [
+      {
+        "text": "1차 치료 승인 약물이 4개이고 단일군 반응률이 79-90퍼센트 수준이어서, 신규 진입자가 보일 효능 우위의 여지가 작다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S17",
+          "S18",
+          "S19",
+          "S20"
+        ]
+      },
+      {
+        "text": "무작위 대조 3상 결과가 아직 없다. TRIDENT-3(repotrectinib 대 crizotinib)의 1차 평가변수 자료 확보 예정일은 2027-03-15로 등록되어 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "text": "type I 약물 공통 내성인 L2086F가 보고되었고 cabozantinib 같은 다중 키나아제 type II 억제제는 독성으로 용량 감소가 필요했다(7명 모두 용량 감소).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S13",
+          "S14"
+        ]
+      },
+      {
+        "text": "GSK의 Nuvalent 인수 금액은 ALK 약물 neladalkib을 포함한 회사 전체 가치이며 ROS1 표적의 가치가 아니다. 원문은 열람하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S47"
+        ],
+        "note": "후보 보고서 기재 내용이며 원문 미열람"
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "TRIDENT-3(NCT06140836) repotrectinib 대 crizotinib 1차 평가변수(BICR 무진행생존) 자료",
+        "expected_date": "2027-03(등록상 1차 완료 예정일 2027-03-15)",
+        "basis": "ClinicalTrials.gov 등록 기록. 실제 발표일은 아님",
+        "source_ids": [
+          "S30"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "ARROS-1(NCT05118789) zidesamtinib 1차 완료 예정(TKI 미치료 코호트 확장 판단 근거)",
+        "expected_date": "2027-12-31",
+        "basis": "ClinicalTrials.gov 등록 기록",
+        "source_ids": [
+          "S26"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "GSK의 Nuvalent 인수 종결",
+        "expected_date": "미확인",
+        "basis": "종결 조건과 일정은 원문을 열람하지 못함",
+        "source_ids": [
+          "S47"
+        ],
+        "certainty": "unverified"
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "ROS1 TKI 5종의 승인 근거는 모두 단일군 반응률이다. crizotinib 66퍼센트(IRR), entrectinib 74퍼센트, repotrectinib 79퍼센트(TKI 미치료), taletrectinib 90퍼센트와 87퍼센트, zidesamtinib 44퍼센트(TKI 치료 후).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20",
+              "S19",
+              "S18",
+              "S17",
+              "S16"
+            ]
+          },
+          {
+            "text": "무작위 대조 3상(TRIDENT-3, taletrectinib 3상, JYP0322 3상)은 진행 중이거나 모집 전이어서 1차 평가변수 결과가 없다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S31",
+              "S34"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "단일군이어도 반응이 크고 오래 지속되며(repotrectinib 중앙 반응 지속 34.1개월, 중앙 무진행생존 35.7개월), 5개 약물이 규제 승인되어 가설이 임상적으로 널리 받아들여졌다. 기준표의 엄격한 적용은 가설 입증 정도를 낮게 평가할 수 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S18"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 기준표를 그대로 적용한 값이다. 무작위 3상이 없어 하이지만 승인 5개와 큰 반응 크기를 고려하면 사용자가 중 이상을 검토할 수 있다. 판단이 갈려 낮은 쪽을 택했다. 인간 유전학 기둥이 중이므로 상향 보정은 적용하지 않았다(상일 때만)."
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "승인 약물이 5개다. crizotinib(2016-03-11, ROS1 추가), entrectinib(2019-08-15), repotrectinib(2023-11-15), taletrectinib(2025-06-11), zidesamtinib(2026-07-22, ROS1 TKI 치료 후).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S25",
+              "S24",
+              "S23",
+              "S22",
+              "S21"
+            ]
+          },
+          {
+            "text": "3상 경쟁 프로그램이 3개 약물에서 진행 또는 예정이다. repotrectinib(TRIDENT-3), taletrectinib(3상 2건), JYP0322(3상 2건, 모집 전).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S30",
+              "S31",
+              "S32",
+              "S33",
+              "S34"
+            ]
+          },
+          {
+            "text": "대형 제약사 보유(Pfizer, Roche 계열 Genentech, Bristol Myers Squibb)와 GSK의 Nuvalent 인수 합의가 있어 상업적 경쟁이 치열하다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S47",
+              "S18",
+              "S19",
+              "S20"
+            ],
+            "note": "인수 합의는 원문 미열람"
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 약물 중 zidesamtinib은 TKI 치료 후만 적응증이어서 1차 치료 경쟁에서는 아직 빠져 있다. 연구자 주도 임상과 중국 내 2상은 집계에서 제외했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-25. 검색은 ClinicalTrials.gov API(ROS1 AND NSCLC, taletrectinib, repotrectinib, zidesamtinib, JYP0322 등 약물명)와 openFDA 라벨로 했다. JYP0322 3상 2건은 아직 모집 전이다. 대표 범위는 가장 치열한 1차 치료 범위다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "ROS1 TKI 미치료 NSCLC(1차)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "승인 4개 약물과 3상 3개 약물.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S18",
+                  "S19",
+                  "S20",
+                  "S30",
+                  "S31",
+                  "S34"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "indication",
+            "scope": "ROS1 TKI 치료 후 NSCLC(내성 변이 포함)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인은 repotrectinib과 zidesamtinib이며 3상은 JYP0322 1건(모집 전)뿐이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S18",
+                  "S33"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "ROS1 융합 비폐암 고형암",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "ROS1 비폐암 승인 약물이 없고 확인한 3상이 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S18"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "ROS1 TKI 미치료 NSCLC(1차)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ROS1 융합 비폐암 고형암"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "repotrectinib은 CNS 이상반응이 77퍼센트(3-4등급 4.5퍼센트), 어지럼 65퍼센트이고 영구 중단은 7퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          },
+          {
+            "text": "taletrectinib은 ALT 상승 85퍼센트(3-4등급 13퍼센트), AST 88퍼센트(10퍼센트)이고 이상반응 영구 중단은 7퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          {
+            "text": "zidesamtinib은 CNS 이상반응 25퍼센트(3-4등급 2.5퍼센트), 영구 중단 2.3퍼센트다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "entrectinib은 울혈성 심부전 3.4퍼센트와 인지장애 27퍼센트가 라벨에 있다. 계열 공통으로 QTc 연장, 간질성 폐질환, 골절, CPK 상승이 경고에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19",
+              "S16",
+              "S17",
+              "S18"
+            ]
+          },
+          {
+            "text": "ROS1 정상조직 발현은 제한적이라고 보이나(UniProt은 뇌 발현만 기재, 마우스 결손은 수컷 불임) 사람에서 on-target 독성 분리는 확인하지 못했다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S45",
+              "S44"
+            ],
+            "note": "TRK 억제에 기인한다는 CNS 독성 설명은 S10의 가설이며 임상 확인 아님"
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "치료 중단율이 10퍼센트 미만이고 용량 조절로 관리되어 중으로 제안한다. 약물별 독성 양상이 다르나 등급이 갈리지 않아 by_scope는 쓰지 않았다. 상 후보는 zidesamtinib이나 자료가 단일군이고 추적이 짧다(6개월 이상 노출 44퍼센트)."
+      },
+      "differentiation": {
+        "grade": "하",
+        "rationale": [
+          {
+            "text": "1차 치료에서 승인 약물의 단일군 ORR이 74-90퍼센트이고 TKI 미치료 환자의 중앙 무진행생존이 repotrectinib 35.7개월, taletrectinib 45.6개월로 길다. 남은 효능 공백이 작다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7",
+              "S9",
+              "S19",
+              "S17"
+            ]
+          },
+          {
+            "text": "TKI 치료 후 환자는 ORR이 38-62퍼센트로 낮아 공백이 있으나 repotrectinib, taletrectinib, zidesamtinib이 이미 이 범위에 들어와 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S17",
+              "S16"
+            ]
+          },
+          {
+            "text": "type I 약물 공통 내성(L2086F)에는 선택적 type II 억제제나 다른 모달리티가 아직 없다. 현재 근거는 cabozantinib 7명 2상(ORR 43퍼센트, 중앙 무진행생존 4.5개월)이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S13",
+              "S14"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "1차 치료 범위에서 TRK 선택성 차이로 인한 신경계 독성 공백을 줄인 약물(zidesamtinib 2.3퍼센트 중단)이 이미 등장해 안전성 차별화 여지도 줄었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 1차 치료 범위(하)다. 판단이 갈리면 낮은 쪽을 택했다. 가장 높은 범위(L2086F 등 type I 교차내성)는 상 후보이며 근거가 7명 2상과 전임상이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "ROS1 TKI 미치료 NSCLC(1차)",
+            "grade": "하",
+            "basis": [
+              {
+                "text": "효능, 안전성, 경구 투여 편의성 모두 승인 약물이 대체로 충족한다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S17",
+                  "S18",
+                  "S19"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "indication",
+            "scope": "ROS1 TKI 치료 후 NSCLC(G2032R 포함)",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족(ORR 38-62퍼센트)은 명확하나 승인 약물 2개와 3상 후보가 이미 선점했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16",
+                  "S18",
+                  "S17"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "variant",
+            "scope": "type I 약물 교차내성(L2086F 등)",
+            "grade": "상",
+            "basis": [
+              {
+                "text": "type I 약물 전반에 내성이고 type II는 다중 키나아제 독성 부담이며 선택적 약물과 비경구 모달리티가 비어 있다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S13",
+                  "S14"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V4"
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "ROS1 융합 비폐암 고형암",
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 근거가 적고 환자 수가 작다. 승인 적응증이 없다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S15"
+                ]
+              }
+            ],
+            "representative": false,
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "type I 약물 교차내성(L2086F 등)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ROS1 TKI 미치료 NSCLC(1차)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "ROS1은 단일 통과 제1형 막단백질인 수용체 티로신 키나아제이며 2347 아미노산이다. UniProt는 NELL2를 내인성 리간드로 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "text": "NSCLC에서는 CD74-ROS1 같은 융합으로 키나아제 도메인이 파트너 유전자의 조절 아래 구성적으로 활성화된다. Shaw 2014는 30개 종양에서 파트너 7개(기존 5개, 신규 2개)를 확인했고 융합 유형과 crizotinib 반응 사이에 상관이 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "UniProt는 정상 기능으로 부고환 상피 분화와 근위 부고환 상피의 영역화를 기재한다. 마우스 결손에서 수컷 불임과 부고환 이상이 보고된다(Open Targets 마우스 표현형 12건).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45",
+          "S44"
+        ],
+        "note": "사람에서의 정상 기능과 결손 표현형은 확인하지 못했다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "융합 ROS1은 PI3K-mTOR, STAT3, MAPK, VAV3 등 증식과 생존 신호를 켠다고 UniProt가 기재한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S45"
+        ]
+      },
+      {
+        "text": "Rikova 2007은 인산 티로신 단백체로 NSCLC 41개 세포주와 150개 이상 종양에서 ALK와 ROS 융합 단백질을 새 구동 키나아제로 확인했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "ROS1 융합 폐선암(체세포 구동)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "체세포 ROS1 융합이 폐선암의 구동 변이이며 FISH 선별에서 1.7퍼센트였다. 생식세포 인과 근거는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S1"
+          ],
+          "note": "evidence_level은 질병 원인 근거 수준이며 Cancer Gene Census 분류는 직접 확인하지 못했다. Open Targets 점수는 확률이 아니다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "ROS1 융합 간내 담관암(마우스 모델 근거)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "FIG-ROS 융합이 마우스 담관암 발생을 가속하고 이를 끄면 확립된 종양이 줄었다. 사람 담관암의 빈도와 임상 근거는 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "ROS1 양성 NSCLC, TKI 미치료(crizotinib, entrectinib, repotrectinib, taletrectinib)",
+        "stage": "승인",
+        "basis": {
+          "text": "FDA 승인 날짜는 crizotinib 2016-03-11(ROS1 추가), entrectinib 2019-08-15, repotrectinib 2023-11-15, taletrectinib 2025-06-11이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S25",
+            "S24",
+            "S23",
+            "S22",
+            "S20",
+            "S19",
+            "S18",
+            "S17"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ],
+        "regions": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "ROS1 양성 NSCLC, 선행 ROS1 TKI 치료 후(zidesamtinib)",
+        "stage": "승인",
+        "basis": {
+          "text": "zidesamtinib은 선행 ROS1 TKI 치료를 받은 국소 진행 또는 전이성 ROS1 양성 NSCLC 성인에게 FDA가 2026-07-22 승인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S21",
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V3",
+          "V4"
+        ],
+        "regions": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "ROS1 융합 비폐암 고형암",
+        "stage": "임상",
+        "basis": {
+          "text": "ARROS-1은 NSCLC 외 고형암을 포함하며 승인 적응증은 아직 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S26",
+            "S16"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "ATP 경쟁 소분자 TKI로 ROS1 키나아제를 억제한다. 1세대(crizotinib)는 ALK, MET도 억제하고, 차세대(repotrectinib, taletrectinib, zidesamtinib)는 G2032R 같은 용매 앞쪽 변이를 피하도록 설계되었다. zidesamtinib은 TRK 억제를 피하는 ROS1 선택성이 설계 목표다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S10",
+          "S12"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR는 PTPN1과 PTPN6(SHP-1)이 ROS1을 탈인산화해 활성을 낮추는 연결을 기재한다(Tyr2115 부위, PMID 17416557 근거).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S46"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets와 Reactome(UniProt 매핑 404)에서 ROS1에 연결된 경로를 찾지 못했다. 자료 없음.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44"
+          ],
+          "note": "WikiPathways는 조회하지 않았다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형 12건이며 수정 장애, 수컷 불임, 부고환 형태 이상, 정자 운동성 저하 등이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44"
+          ]
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "HCC78(ROS1 융합) 세포주가 crizotinib에 감수성을 보였다. DepMap 의존성 자료는 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "note": "DepMap 미조회"
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "ROS1 TKI는 융합 구동 종양의 증식 신호를 줄여 객관 반응을 만든다. 항체나 분해 모달리티는 이번에 임상 자료를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "UniProt 기재 하류 분자는 PTPN11(SHP2), STAT3, VAV3, AKT1, MAPK1, MAPK3, IRS1, PLCG2이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "전용 PD 마커 출처를 확인하지 못했다. 종양 반응, 두개내 반응, 순환 종양 DNA의 융합 변이 비율을 후보로 생각할 수 있다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "crizotinib 진행 후 재생검 17검체 중 ROS1 내성 변이는 53퍼센트였고 나머지는 ROS1 비의존 기전으로 추정된다. cabozantinib 2상에서 MET 과발현과 MET D1228N이 내성 기전으로 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S14"
+          ],
+          "note": "비의존 기전의 구체 분포는 S11 초록에서 확인하지 못했다."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "NELL2 등 리간드나 융합으로 ROS1 키나아제가 활성화된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        },
+        {
+          "text": "PTPN11, STAT3, PI3K-AKT, MAPK 신호가 증식, 생존, 형태 변화로 이어진다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "edges": [
+          {
+            "source": "PTPN1",
+            "target": "ROS1",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "탈인산화(Tyr2115), PMID 17416557"
+          },
+          {
+            "source": "PTPN6",
+            "target": "ROS1",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "note": "탈인산화(Tyr2115), PMID 17416557"
+          }
+        ],
+        "note": "SIGNOR 5행(PTPN1 3행, PTPN6 2행, 모두 ROS1 방향 억제)만 반영했다. ROS1에서 나가는 연결(PTPN11, STAT3 등)은 UniProt 기능 기재에만 있고 db 허용값이 아니라 edges에 넣지 못했다. Reactome에는 ROS1 경로가 없다. 스키마 문제로 노트에 기록했다."
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상 부고환 상피의 NELL2 의존 신호와, 융합으로 구성적 활성화된 ROS1이 PI3K-AKT, STAT3, MAPK를 켜는 상태를 나란히 비교한다. TKI 결합 부위와 G2032R, L2086F 내성 변이의 위치를 함께 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "체세포 ROS1 융합이 폐선암의 구동 변이다. Rikova 2007이 구동 키나아제로 확인했고 Bergethon 2012가 임상 특성(젊음, 비흡연, 선암)을 정의했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "text": "마우스 모델에서 FIG-ROS 융합이 담관암을 일으키고 억제하면 종양이 줄었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "생식세포 변이나 GWAS 근거는 확인하지 못했다. Open Targets 신생물 연관의 유전 연관 데이터유형 점수는 0.24로 낮다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44"
+          ],
+          "note": "Open Targets 점수는 임상 성공확률이 아니다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 체세포 구동 변이이며 Cancer Gene Census 분류는 직접 확인하지 못해 중으로 제안한다. 치료 적응증 지지는 indication_support에 적었다.",
+      "indication_support": {
+        "value": "지지",
+        "note": "치료 대상 폐암의 구동 융합이므로 ROS1 억제 적응증을 직접 지지한다.",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "약리 억제: 환자 유래 모델과 xenograft에서 repotrectinib이 ROS1 융합과 G2032R 모델의 성장을 억제하고 뇌 전이 모델에서 두개내 활성을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        {
+          "text": "zidesamtinib은 1,500개 이상 ROS1 변이 풀에서 내성 발생이 1퍼센트 이하였고, 두개내 G2032R xenograft에서 repotrectinib과 taletrectinib보다 지속적인 반응을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ]
+        },
+        {
+          "text": "유전적 기능 억제: 마우스 담관암 모델에서 FIG-ROS를 끄면 확립된 종양에 항종양 효과가 있었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "약물 비교 전임상 자료의 상당수는 개발사와 연관된 연구일 수 있으며 임상 효능 우위로 이어졌는지는 무작위 비교로 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S10"
+          ],
+          "note": "저자 소속은 초록에서 확인하지 못했다."
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "유전적 기능 억제와 약리 억제가 모두 있고 환자 유래 모델이 있어 상으로 제안하나, 독립 재현의 폭은 사용자 판단이 필요하다. 중이 될 수도 있다."
+    },
+    "clinical_poc": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "승인 5개 약물의 근거가 모두 단일군이다. TKI 미치료에서 ORR은 crizotinib 66퍼센트, entrectinib 74퍼센트, repotrectinib 79퍼센트, taletrectinib 90퍼센트와 87퍼센트다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S19",
+            "S18",
+            "S17"
+          ]
+        },
+        {
+          "text": "TKI 치료 후 ORR은 repotrectinib 38퍼센트, taletrectinib 52퍼센트와 62퍼센트, zidesamtinib 44퍼센트다. G2032R 환자 반응은 repotrectinib 10/17, zidesamtinib 14/26이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S17",
+            "S16"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "반응률이 높고 오래 지속되며 두개내 반응도 보고되어 임상 효과의 크기는 크다. 다만 대조군 비교가 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S7",
+            "S9"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "기준표 적용 결과 하다. 무작위 3상(TRIDENT-3 등)이 완료되면 상향 가능하다. 사용자 판단이 필요하다."
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스 ROS1 결손은 수컷 불임을 보여 정상 생리의 일부는 사람과 겹칠 수 있으나, 종양 모델의 두개내 활성이 사람 뇌 전이 반응으로 이어지는 정도는 임상 두개내 ORR로 확인해야 한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44",
+          "S12"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "마우스 ROS1 결손 표현형이 보고되며(Open Targets) TKI의 종간 교차반응성 자료는 이번에 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44"
+        ],
+        "note": "교차반응 미확인"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "전용 PD 마커 출처를 확인하지 못했다. 임상 반응과 두개내 반응이 현재의 실질 평가변수다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "TKI 치료 후 반응률은 약물과 시험마다 38-62퍼센트로 갈리며 환자군(선행 약물, 변이 보유율)이 달라 직접 비교가 아니다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S7",
+          "S17",
+          "S16"
+        ],
+        "note": "cross-trial 비교"
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "무작위 시험에서 4개 승인 약물 간 1차 치료 우열이 가려질 것인가. L2086F 같은 type I 교차내성을 겪지 않는 약물이 가능한가.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S14"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "소분자 type I ROS1 TKI(crizotinib, entrectinib, repotrectinib, taletrectinib, zidesamtinib)",
+        "binding_site": "키나아제 도메인 ATP 부위",
+        "resistance": "G2032R은 차세대 약물이 활성을 보이며 L2086F는 type I 약물 공통 내성이다.",
+        "assessment": {
+          "text": "Open Targets는 소분자 승인 약물, 고품질 리간드, 리간드 포함 구조를 인정한다(고품질 포켓은 아님).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V3",
+          "V4"
+        ]
+      },
+      {
+        "modality": "소분자 type II ROS1 TKI(cabozantinib 등 다중 키나아제)",
+        "binding_site": "type II 결합(DFG-out)",
+        "resistance": "L2086F에 활성이 있으나 MET 과발현과 MET D1228N으로 내성이 생겼다.",
+        "assessment": {
+          "text": "cabozantinib 2상 7명에서 ORR 43퍼센트, 중앙 무진행생존 4.5개월이며 3등급 이상 독성이 57퍼센트다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S13"
+          ]
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "UniProt는 뇌에서 발현하며 신경교종에서 증가한다고 기재한다. 마우스에서는 부고환 상피 기능이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S44"
+          ],
+          "note": "사람 정상조직 IHC 자료는 조회하지 않았다."
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "ROS1에 한정된 on-target 독성은 사람에서 분리되지 않았다. 마우스 결손은 수컷 불임이어서 남성 생식력 영향 가능성이 있으나 라벨에서 확인하지 못했다. 라벨 경고에는 배아태아독성이 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S16"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "계열 경고에는 CNS 이상반응(어지럼, 운동실조, 인지장애), QTc 연장, 간질성 폐질환, 골절, CPK 상승, 고요산혈증, 간독성이 포함된다. 약물별로 분포가 다르다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S17",
+            "S18",
+            "S19"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "정량 치료역 산출 근거를 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "note": "약물별 감량과 중단율은 toxicity_items에 적었다."
+      },
+      "toxicity_items": [
+        {
+          "event": "CNS 이상반응(어지럼, 운동실조, 인지장애)",
+          "rate": "77퍼센트(3-4등급 4.5퍼센트), 어지럼 65퍼센트",
+          "drug": "repotrectinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "TRIDENT-1 426명. 어지럼으로 용량 중단 9퍼센트, 감량 11퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          },
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "event": "간 효소 상승(ALT, AST)",
+          "rate": "ALT 85퍼센트(3-4등급 13퍼센트), AST 88퍼센트(10퍼센트)",
+          "drug": "taletrectinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "352명 통합 안전성. AST와 ALT 상승 각각의 영구 중단은 0.3퍼센트이고 전체 이상반응 중단은 7퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "CNS 이상반응(어지럼, 운동실조, 인지, 정신)",
+          "rate": "25퍼센트(3-4등급 2.5퍼센트), 어지럼 12퍼센트",
+          "drug": "zidesamtinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "446명 통합 안전성. 이상반응 영구 중단 2.3퍼센트, 용량 중단 30퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          "variant_ids": [
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "event": "울혈성 심부전과 인지장애",
+          "rate": "심부전 3.4퍼센트(3등급 2.3퍼센트), 인지장애 27퍼센트",
+          "drug": "entrectinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "355명 임상시험 통합.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "치명적 간독성",
+          "rate": "0.1퍼센트(NSCLC 1,719명)",
+          "drug": "crizotinib",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 경고. 이상반응으로 인한 치료 중단 8퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "ROS1 재배열 빈도(NSCLC, FISH)",
+          "value": "1.7",
+          "unit": "퍼센트",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "effect_measure": "proportion",
+          "population": "NSCLC 1,073례 중 18례",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "단일 기관 선별 코호트. 이후 문헌은 1-2퍼센트로 요약한다(S5, S11).",
+          "numerator": "18",
+          "denominator": "1073"
+        },
+        {
+          "name": "진단 시 뇌 전이 비율(ROS1 양성)",
+          "value": "19.4",
+          "unit": "퍼센트",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "effect_measure": "proportion",
+          "population": "ROS1 양성 39명(ALK 양성 196명은 39.1퍼센트)",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "5년 누적 뇌 전이 발생은 ROS1 34퍼센트, ALK 73퍼센트로 보고되었다."
+        },
+        {
+          "name": "crizotinib 진행 후 재생검에서 G2032R 비율",
+          "value": "41",
+          "unit": "퍼센트",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "effect_measure": "proportion",
+          "population": "crizotinib 진행 ROS1 양성 NSCLC 재생검 17검체",
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "소규모 단일 기관 보고."
+        },
+        {
+          "name": "crizotinib 진행 후 재생검에서 ROS1 내성 변이 비율(전체)",
+          "value": "53",
+          "unit": "퍼센트",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "effect_measure": "proportion",
+          "population": "재생검 17검체",
+          "variant_ids": [
+            "V3",
+            "V4"
+          ],
+          "note": "G2032R 41퍼센트, D2033N 6퍼센트, S1986F 6퍼센트."
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "crizotinib, entrectinib",
+          "criterion": "ROS1 양성(FDA 승인 검사로 확인)",
+          "assay": "FDA 승인 검사(제품명 미확인). PROFILE 1001은 FISH에서 50개 이상 핵 중 15퍼센트 이상 재배열",
+          "source_ids": [
+            "S20",
+            "S19"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "repotrectinib",
+          "criterion": "ROS1 양성. 임상은 국소 검사실 NGS 51퍼센트, FISH 26퍼센트, PCR 23퍼센트이고 FISH 양성은 중앙 NGS로 확인",
+          "assay": "국소 NGS, PCR, FISH",
+          "source_ids": [
+            "S18"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ]
+        },
+        {
+          "program": "taletrectinib",
+          "criterion": "ROS1 융합 양성(국소 검사실)",
+          "assay": "NGS, PCR, FISH, IHC",
+          "source_ids": [
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "zidesamtinib",
+          "criterion": "ROS1 양성(국소 검사실)과 선행 ROS1 TKI 치료",
+          "assay": "NGS, PCR, FISH",
+          "source_ids": [
+            "S16"
+          ],
+          "variant_ids": [
+            "V3",
+            "V4"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "crizotinib과 entrectinib 라벨은 FDA 승인 검사로 ROS1 양성을 확인한다고 적는다. 나머지 3개 약물 라벨의 동반진단 지정은 이번에 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S19",
+            "S18",
+            "S17",
+            "S16"
+          ],
+          "note": "검사 방법과 판정 기준은 약물마다 다르다."
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 ROS1 양성 NSCLC 환자 수",
+          "value": "미확인",
+          "unit": "명",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "effect_measure": "count",
+          "population": "전 세계 또는 미국",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "빈도 1-2퍼센트(S2, S11)와 NSCLC 신규 환자 수 출처를 이번에 확인하지 못해 산출하지 않았다."
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준일 2026-12-25. 검색: ClinicalTrials.gov API 약물명과 ROS1 AND NSCLC 조건 검색(interventional), openFDA 라벨과 drugsfda. 연구자 주도 임상과 변이 비특이 다중 키나아제 약물(cabozantinib, lorlatinib의 ROS1 적응외 사용)은 프로그램 집계에서 제외했다. lorlatinib의 ROS1 승인 여부는 확인하지 못했다. 'highest_phase'에 1/2상이 없어 가장 가까운 값을 썼다.",
+      "programs": [
+        {
+          "drug": "crizotinib (XALKORI)",
+          "company": "Pfizer",
+          "modality": "소분자 ALK, ROS1, MET TKI",
+          "highest_phase": "승인",
+          "line": "1차와 이후",
+          "indication": "ROS1 양성 전이성 NSCLC",
+          "key_trials": [
+            "NCT00585195",
+            "NCT01945021"
+          ],
+          "status": "FDA ROS1 적응증 추가 2016-03-11(최초 승인 2011-08-26은 ALK). 라벨 효력 2026-10-29. 중국 승인은 미확인",
+          "source_ids": [
+            "S25",
+            "S20",
+            "S3",
+            "S5"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "FDA"
+          ]
+        },
+        {
+          "drug": "entrectinib (ROZLYTREK)",
+          "company": "Genentech(Roche)",
+          "modality": "소분자 ROS1, TRK, ALK TKI",
+          "highest_phase": "승인",
+          "line": "1차와 이후(ROS1 TKI 미치료 대상 분석)",
+          "indication": "ROS1 양성 전이성 NSCLC",
+          "key_trials": [
+            "NCT02097810",
+            "NCT02568267"
+          ],
+          "status": "FDA 승인 2019-08-15, 라벨 효력 2026-11-13. 다른 지역 승인은 미확인",
+          "source_ids": [
+            "S24",
+            "S19",
+            "S6"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "approved_regions": [
+            "FDA"
+          ]
+        },
+        {
+          "drug": "repotrectinib (AUGTYRO)",
+          "company": "Bristol Myers Squibb(Turning Point Therapeutics 인수)",
+          "modality": "소분자 macrocyclic ROS1, TRK, ALK TKI",
+          "highest_phase": "승인",
+          "line": "1차와 TKI 치료 후",
+          "indication": "ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT03093116",
+            "NCT06140836"
+          ],
+          "status": "FDA 승인 2023-11-15, 라벨 효력 2024-06-13. TRIDENT-3(대 crizotinib) 3상 진행 중, 1차 평가변수 자료 2027-03 예정. 한국 시판후조사 등록(NCT07599007)이 있으나 한국 승인 여부는 미확인",
+          "source_ids": [
+            "S23",
+            "S18",
+            "S7",
+            "S30"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3",
+            "V4"
+          ],
+          "approved_regions": [
+            "FDA"
+          ]
+        },
+        {
+          "drug": "taletrectinib (IBTROZI)",
+          "company": "Nuvation Bio",
+          "modality": "소분자 ROS1 TKI",
+          "highest_phase": "승인",
+          "line": "1차와 TKI 치료 후",
+          "indication": "ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT04395677",
+            "NCT04919811",
+            "NCT06564324",
+            "NCT07154706"
+          ],
+          "status": "FDA 승인 2025-06-11, 라벨 효력 2026-09-21. 3상(대 표준요법) 모집 중, TRUST-IV 보조요법 3상 모집 중. 중국 승인은 미확인",
+          "source_ids": [
+            "S22",
+            "S17",
+            "S8",
+            "S9",
+            "S31",
+            "S32"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3"
+          ],
+          "approved_regions": [
+            "FDA"
+          ]
+        },
+        {
+          "drug": "zidesamtinib (JIDEYTRO, NVL-520)",
+          "company": "Nuvalent(GSK 인수 합의, 원문 미열람)",
+          "modality": "소분자 macrocyclic ROS1 선택 TKI(TRK 비억제 설계)",
+          "highest_phase": "승인",
+          "line": "TKI 치료 후만(1차는 적응증 아님)",
+          "indication": "선행 ROS1 TKI를 받은 ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT05118789"
+          ],
+          "status": "FDA 승인 2026-07-22(NDA 220185, 희귀의약품, 표준 심사, 신약). 라벨 효력 2026-11-01. TKI 미치료 코호트 결과는 라벨에 없음",
+          "source_ids": [
+            "S21",
+            "S16",
+            "S26"
+          ],
+          "variant_ids": [
+            "V3",
+            "V4"
+          ],
+          "approved_regions": [
+            "FDA"
+          ]
+        },
+        {
+          "drug": "JYP0322",
+          "company": "Guangzhou JOYO Pharma",
+          "modality": "소분자 ROS1 TKI",
+          "highest_phase": "3상",
+          "line": "1차, TKI 치료 후",
+          "indication": "ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT07154368",
+            "NCT07816380",
+            "NCT06128148"
+          ],
+          "status": "3상 2건(대 백금 이중요법, 대 crizotinib) 모두 모집 전. 1상 모집 중",
+          "source_ids": [
+            "S33",
+            "S34",
+            "S35"
+          ],
+          "variant_ids": [
+            "V1",
+            "V3",
+            "V4"
+          ]
+        },
+        {
+          "drug": "TQ-B3101",
+          "company": "Chia Tai Tianqing",
+          "modality": "소분자 ALK, ROS1 TKI",
+          "highest_phase": "2상",
+          "line": "TKI 치료 후 포함",
+          "indication": "ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT03972189"
+          ],
+          "status": "2상 등록 상태 미상(UNKNOWN). 약물 일반명 연결은 Open Targets 약물 목록과 이름 대응으로 추정",
+          "source_ids": [
+            "S38",
+            "S44"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "foritinib (SAF-189s)",
+          "company": "Fosun Pharma",
+          "modality": "소분자 ALK, ROS1 TKI",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "ALK 또는 ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT04237805"
+          ],
+          "status": "1/2상 등록 상태 미상(UNKNOWN). 가장 가까운 값으로 2상으로 적음",
+          "source_ids": [
+            "S39"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "iruplinalkib (WX-0593)",
+          "company": "Qilu Pharmaceutical",
+          "modality": "소분자 ALK, ROS1 TKI",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "ALK 또는 ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT04641754"
+          ],
+          "status": "2상 등록 상태 미상(UNKNOWN). Open Targets에 2상으로 기재",
+          "source_ids": [
+            "S43",
+            "S44"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "XZP-5955",
+          "company": "Xuanzhu Biopharmaceutical",
+          "modality": "소분자 TKI",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "NTRK 또는 ROS1 융합 고형암",
+          "key_trials": [
+            "NCT04996121"
+          ],
+          "status": "1/2상 모집 중. 가장 가까운 값으로 2상으로 적음",
+          "source_ids": [
+            "S40"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ]
+        },
+        {
+          "drug": "SIM0518",
+          "company": "Jiangsu Simcere Pharmaceutical",
+          "modality": "소분자 TKI",
+          "highest_phase": "1상",
+          "line": "미확인",
+          "indication": "ALK 또는 ROS1 양성 NSCLC",
+          "key_trials": [
+            "NCT07912268"
+          ],
+          "status": "1상 모집 전(2026-11 예정)",
+          "source_ids": [
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "repotrectinib",
+        "trial_id": "NCT03093116",
+        "metrics": [
+          {
+            "name": "객관 반응률(TKI 미치료)",
+            "value": "79",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S7"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 68-88",
+            "arm": "repotrectinib 160 mg",
+            "population": "ROS1 TKI 미치료 71명(BICR)",
+            "trial_id": "NCT03093116",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관 반응률(1개 TKI 치료 후)",
+            "value": "38",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S7"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 25-52",
+            "arm": "repotrectinib",
+            "population": "1개 ROS1 TKI 치료 56명",
+            "trial_id": "NCT03093116",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "중앙 무진행생존(TKI 미치료)",
+            "value": "35.7",
+            "unit": "개월",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "median",
+            "ci": "95% CI 27.4-NE",
+            "arm": "repotrectinib",
+            "population": "TKI 미치료 71명",
+            "trial_id": "NCT03093116",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "중앙 무진행생존(1개 TKI 치료 후)",
+            "value": "9.0",
+            "unit": "개월",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "median",
+            "ci": "95% CI 6.8-19.6",
+            "arm": "repotrectinib",
+            "population": "1개 TKI 치료 56명",
+            "trial_id": "NCT03093116",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "G2032R 환자 반응",
+            "value": "10",
+            "unit": "명 중 17명",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S7"
+            ],
+            "effect_measure": "count",
+            "ci": "59퍼센트, 95% CI 33-82",
+            "arm": "repotrectinib",
+            "population": "G2032R 보유 17명",
+            "trial_id": "NCT03093116",
+            "variant_ids": [
+              "V3"
+            ],
+            "numerator": "10",
+            "denominator": "17"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "어지럼 65퍼센트, CNS 이상반응 77퍼센트, 영구 중단 7퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "taletrectinib",
+        "trial_id": "NCT04395677",
+        "metrics": [
+          {
+            "name": "객관 반응률(TKI 미치료, TRUST-I)",
+            "value": "90",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 83-95",
+            "arm": "taletrectinib 600 mg",
+            "population": "TKI 미치료 103명(BICR)",
+            "trial_id": "NCT04395677",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관 반응률(TKI 미치료, TRUST-II)",
+            "value": "87",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 75-95",
+            "arm": "taletrectinib 600 mg",
+            "population": "TKI 미치료 54명",
+            "trial_id": "NCT04919811",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "객관 반응률(TKI 치료 후, TRUST-I)",
+            "value": "52",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 39-64",
+            "arm": "taletrectinib",
+            "population": "TKI 치료 후 66명(전원 crizotinib 치료)",
+            "trial_id": "NCT04395677",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "객관 반응률(TKI 치료 후, TRUST-II)",
+            "value": "62",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 46-75",
+            "arm": "taletrectinib",
+            "population": "TKI 치료 후 47명",
+            "trial_id": "NCT04919811",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "중앙 무진행생존(TKI 미치료, 통합)",
+            "value": "45.6",
+            "unit": "개월",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "effect_measure": "median",
+            "arm": "taletrectinib",
+            "population": "TKI 미치료 160명, 2024-06-07 기준",
+            "trial_id": "NCT04395677",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "TRUST-I과 TRUST-II 통합 논문 값. 라벨의 표본 157명과 다르다."
+          },
+          {
+            "name": "G2032R 환자 반응",
+            "value": "8",
+            "unit": "명 중 13명",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "effect_measure": "count",
+            "ci": "61.5퍼센트",
+            "arm": "taletrectinib",
+            "population": "G2032R 보유 13명",
+            "trial_id": "NCT04395677",
+            "variant_ids": [
+              "V3"
+            ],
+            "numerator": "8",
+            "denominator": "13"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "ALT 85퍼센트, AST 88퍼센트(3-4등급 13퍼센트와 10퍼센트), 이상반응 중단 7퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S17"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "zidesamtinib",
+        "trial_id": "NCT05118789",
+        "metrics": [
+          {
+            "name": "객관 반응률(선행 ROS1 TKI 치료 후)",
+            "value": "44",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 34-53",
+            "arm": "zidesamtinib 100 mg",
+            "population": "선행 ROS1 TKI 치료 117명(BICR)",
+            "trial_id": "NCT05118789",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "객관 반응률(1개 TKI 치료 후)",
+            "value": "49",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 36-63",
+            "arm": "zidesamtinib",
+            "population": "1개 선행 TKI 59명",
+            "trial_id": "NCT05118789",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "객관 반응률(2개 이상 TKI 치료 후)",
+            "value": "38",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 26-52",
+            "arm": "zidesamtinib",
+            "population": "2개 이상 선행 TKI 58명",
+            "trial_id": "NCT05118789",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "두개내 객관 반응률",
+            "value": "48",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 34-63",
+            "arm": "zidesamtinib",
+            "population": "측정 가능한 뇌 전이 50명",
+            "trial_id": "NCT05118789",
+            "variant_ids": [
+              "V3",
+              "V4"
+            ]
+          },
+          {
+            "name": "G2032R 환자 반응",
+            "value": "14",
+            "unit": "명 중 26명",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "effect_measure": "count",
+            "ci": "54퍼센트",
+            "arm": "zidesamtinib",
+            "population": "G2032R 보유 26명",
+            "trial_id": "NCT05118789",
+            "variant_ids": [
+              "V3"
+            ],
+            "numerator": "14",
+            "denominator": "26"
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "CNS 이상반응 25퍼센트, 이상반응 영구 중단 2.3퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "crizotinib",
+        "trial_id": "NCT00585195",
+        "metrics": [
+          {
+            "name": "객관 반응률(IRR)",
+            "value": "66",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 51-79",
+            "arm": "crizotinib 250 mg 1일 2회",
+            "population": "ROS1 양성 50명(RECIST 1.0)",
+            "trial_id": "NCT00585195",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "중앙 무진행생존(논문)",
+            "value": "19.2",
+            "unit": "개월",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "effect_measure": "median",
+            "ci": "95% CI 14.4-NE",
+            "arm": "crizotinib",
+            "population": "ROS1 양성 50명",
+            "trial_id": "NCT00585195",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "논문의 ORR은 72퍼센트로 라벨(IRR 66퍼센트)과 평가 방식이 다르다."
+          },
+          {
+            "name": "중앙 무진행생존(동아시아)",
+            "value": "15.9",
+            "unit": "개월",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "effect_measure": "median",
+            "ci": "95% CI 12.9-24.0",
+            "arm": "crizotinib",
+            "population": "ROS1 양성 127명",
+            "trial_id": "NCT01945021",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "치명적 간독성 0.1퍼센트, 시각 이상, 서맥, QT 연장이 라벨 경고에 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "entrectinib",
+        "trial_id": "NCT02568267",
+        "metrics": [
+          {
+            "name": "객관 반응률(라벨)",
+            "value": "74",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 64-83",
+            "arm": "entrectinib",
+            "population": "ROS1 TKI 미치료 92명(BICR)",
+            "trial_id": "NCT02568267",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "중앙 반응 지속 기간(논문)",
+            "value": "24.6",
+            "unit": "개월",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S6"
+            ],
+            "effect_measure": "median",
+            "ci": "95% CI 11.4-34.8",
+            "arm": "entrectinib 600 mg 이상",
+            "population": "효능 평가 53명",
+            "trial_id": "NCT02568267",
+            "variant_ids": [
+              "V1"
+            ],
+            "note": "논문 ORR은 77퍼센트이며 라벨 분석 집단과 자료 시점이 다르다."
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "울혈성 심부전 3.4퍼센트, 인지장애 27퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "crizotinib(TRIDENT-3와 JYP0322 3상의 1차 대조군, 승인 1세대 약물)",
+        "trial_id": "NCT00585195",
+        "metrics": [
+          {
+            "name": "객관 반응률(IRR)",
+            "value": "66",
+            "unit": "퍼센트",
+            "comparability": "single_arm",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S20"
+            ],
+            "effect_measure": "rate",
+            "ci": "95% CI 51-79",
+            "arm": "crizotinib",
+            "population": "ROS1 양성 50명",
+            "trial_id": "NCT00585195",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S20",
+          "S30",
+          "S34"
+        ]
+      },
+      {
+        "regimen": "백금 기반 이중요법(JYP0322 3상의 TKI 치료 후 대조군)",
+        "trial_id": "NCT07154368",
+        "metrics": [
+          {
+            "name": "대조군 성적",
+            "value": "미확인",
+            "unit": "미확인",
+            "comparability": "cross_trial_not_comparable",
+            "certainty": "unverified",
+            "source_ids": [],
+            "effect_measure": "other",
+            "population": "미확인",
+            "trial_id": "NCT07154368",
+            "note": "모집 전 시험으로 성적이 없고 ROS1 양성 환자에서의 이중요법 성적은 이번에 확인하지 못했다."
+          }
+        ],
+        "source_ids": [
+          "S33"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "ceritinib(SIGNATURE, NCT02186821)",
+        "stage_stopped": "2상 종료(TERMINATED)",
+        "reason": {
+          "text": "등록 기록에 종료로 표시되어 있으며 사유는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S49"
+          ],
+          "note": "종료 사유 미확인"
+        },
+        "source_ids": [
+          "S49"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "1차 치료는 승인 4개 약물과 3상 대조 시험이 겹쳐 신규 진입 여지가 작다. 진입 가능 영역은 (1) type I 교차내성 L2086F를 선택적으로 치료하는 약물, (2) 비폐암 ROS1 융합, (3) 무작위 자료로 1차 우위를 보일 수 있는 약물이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S30"
+        ]
+      },
+      {
+        "text": "TKI 치료 후 ORR이 38-62퍼센트로 공백이 있으나 3개 승인 약물과 JYP0322 3상이 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18",
+          "S33"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "TRIDENT-3 결과(repotrectinib 대 crizotinib, 1차 평가변수 무진행생존)",
+        "why_it_matters": "ROS1에서 처음으로 무작위 대조 3상이 나오는 시점이며 검증 수준 등급이 바뀔 수 있다.",
+        "expected_date": "2027-03(등록 예정일)",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "event": "taletrectinib 3상(NCT06564324)과 보조요법 3상 TRUST-IV",
+        "why_it_matters": "1차와 수술 후 적응증으로 시장 확대 가능성을 가른다.",
+        "expected_date": "2029(등록상 1차 완료 예정 2029-01과 2030-08)",
+        "source_ids": [
+          "S31",
+          "S32"
+        ]
+      },
+      {
+        "event": "GSK의 Nuvalent 인수 종결과 zidesamtinib 상업 출시",
+        "why_it_matters": "대형 제약사 보유 약물이 늘어 상업 경쟁이 달라진다. 인수 금액은 회사 전체 가치다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S47"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Nuvalent",
+        "country": "미국",
+        "stage": "zidesamtinib 승인(2026-07-22), ALK 약물 neladalkib 개발",
+        "funding": {
+          "text": "GSK가 인수하기로 합의했다는 후보 보고서 기재가 있으나 원문을 열람하지 못했다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S47"
+          ]
+        },
+        "source_ids": [
+          "S47",
+          "S21"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "Nuvation Bio",
+        "country": "미국",
+        "stage": "taletrectinib 승인(2025-06-11)과 3상 진행",
+        "funding": {
+          "text": "조달 내역은 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S22"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "Guangzhou JOYO Pharma",
+        "country": "중국",
+        "stage": "JYP0322 3상 2건 모집 전",
+        "funding": {
+          "text": "조달 내역과 상장 여부를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        },
+        "source_ids": [
+          "S33",
+          "S34"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-06-09",
+        "licensor": "Nuvalent(피인수 회사)",
+        "licensee": "GSK",
+        "asset": "Nuvalent 전체 지분(zidesamtinib와 ALK 약물 neladalkib 포함)",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S47"
+        ],
+        "deal_type": "acquisition",
+        "date_precision": "day",
+        "note": "후보 보고서는 지분가치 약 106억을 기재했으나 원문을 열람하지 못해 금액을 옮기지 않았다. 이 값은 ROS1 약물만의 가치가 아니라 ALK 저해제 neladalkib을 포함한 회사 전체 지분가치이므로 ROS1 타깃의 가치로 해석하면 안 된다. 원문 미열람."
+      },
+      {
+        "date": "2026-01",
+        "licensor": "Nuvation Bio",
+        "licensee": "Eisai",
+        "asset": "taletrectinib(유럽과 미국, 중국, 일본을 제외한 추가 국가 독점 권리)",
+        "upfront": "미확인",
+        "milestones": "미확인",
+        "terms_disclosed": false,
+        "certainty": "unverified",
+        "source_ids": [
+          "S48"
+        ],
+        "deal_type": "license",
+        "date_precision": "month",
+        "note": "검색 결과 제목으로 계약 범위와 월을 확인했다. 후보 보고서는 선급 6,000만, 총 2.3억을 기재했고 2차 매체 제목도 2.3억을 표기하나 원문을 열람하지 못해 금액을 옮기지 않았다. 원문 미열람. 단일 자산 지역 라이선스이며 ROS1 타깃 전체의 가치가 아니다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "미조회",
+      "note": "특허는 이번 작성에서 조회하지 않았다. Orange Book 등재 특허, 약물별 물질 특허, 내성 변이 청구항은 확인하지 않았다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "TRIDENT-3에서 repotrectinib이 crizotinib 대비 무진행생존 우위를 보이지 못하면 차세대 약물의 1차 우위 논리가 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S30"
+        ]
+      },
+      {
+        "text": "L2086F 같은 type I 교차내성이 차세대 약물의 임상적 내성 기전으로 흔해지면 현재 승인 약물군의 TKI 치료 후 효과가 제한된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S13",
+          "S14"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "TRIDENT-3 1차 평가변수 완료(등록 예정)",
+        "expected_date": "2027-03-15",
+        "source_ids": [
+          "S30"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "JYP0322 3상 NCT07816380 시험 개시(등록 예정)",
+        "expected_date": "2026-10-30(등록 기재 개시 예정일이 이미 지났으나 상태는 모집 전)",
+        "source_ids": [
+          "S34"
+        ],
+        "certainty": "unverified"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "TRIDENT-3 결과가 나오기 전에 승인 약물 4개의 1차 치료 우열을 가릴 근거가 있는가.",
+      "L2086F 등 type I 교차내성의 임상 빈도는 얼마이며 선택적 type II 약물의 개발 사례가 있는가.",
+      "zidesamtinib의 TKI 미치료 코호트 결과와 1차 적응증 확대 계획은 무엇인가.",
+      "비폐암 ROS1 융합(담관암, 교모세포종, 소아 종양)의 빈도와 임상 반응은 얼마인가.",
+      "각 약물의 신경계 독성(어지럼, 운동실조)이 삶의 질과 치료 지속에 미치는 영향을 비교한 자료가 있는가.",
+      "taletrectinib의 간독성(ALT 상승 85퍼센트)이 장기 치료 지속성에 미치는 영향은 무엇인가.",
+      "GSK 인수 금액에서 ROS1 약물이 차지하는 비중은 얼마인가(원문 확인 필요)."
+    ],
+    "exchange_qa": [
+      {
+        "question": "ROS1 가설은 임상적으로 입증되었는가.",
+        "answer_logic": {
+          "text": "5개 약물이 단일군 반응률로 FDA 승인되었고 반응 크기와 지속 기간이 크다. 무작위 대조 3상 결과는 아직 없어 기준표상 하이나 사용자 판단 여지가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S20",
+            "S19",
+            "S18",
+            "S17",
+            "S16",
+            "S30"
+          ]
+        }
+      },
+      {
+        "question": "GSK의 Nuvalent 인수 금액은 ROS1 가치를 보여주는가.",
+        "answer_logic": {
+          "text": "보여주지 않는다. 금액은 ALK 약물 neladalkib을 포함한 회사 전체 지분가치로 후보 보고서에 기재되었고 원문은 열람하지 못했다.",
+          "kind": "company",
+          "certainty": "unverified",
+          "source_ids": [
+            "S47"
+          ]
+        }
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Open Targets Platform 26.12",
+        "type": "데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "ROS1 연관 질환 569건, 약물과 임상 후보 7건(zidesamtinib은 목록에 없음)",
+        "source_ids": [
+          "S44"
+        ]
+      },
+      {
+        "name": "SIGNOR",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "ROS1 관여 5행(탈인산화)",
+        "source_ids": [
+          "S46"
+        ]
+      },
+      {
+        "name": "UniProt P08922",
+        "type": "단백질 데이터베이스",
+        "vendor_or_source": "UniProt",
+        "note": "기능, 조직 특이성, HGNC 교차참조",
+        "source_ids": [
+          "S45"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "18083107",
+        "title": "Global survey of phosphotyrosine signaling identifies oncogenic kinases in lung cancer",
+        "why": "ROS 융합을 NSCLC 구동 키나아제로 처음 확인",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "pmid": "22215748",
+        "title": "ROS1 rearrangements define a unique molecular class of lung cancers",
+        "why": "빈도 1.7퍼센트와 임상 특성",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "pmid": "25264305",
+        "title": "Crizotinib in ROS1-rearranged non-small-cell lung cancer",
+        "why": "crizotinib 1상 확장 코호트, ORR 72퍼센트",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "23724914",
+        "title": "Acquired resistance to crizotinib from a mutation in CD74-ROS1",
+        "why": "G2032R 내성 최초 보고",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "31838015",
+        "title": "Entrectinib in ROS1 fusion-positive NSCLC: integrated analysis of three phase 1-2 trials",
+        "why": "entrectinib 통합 분석",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "38197815",
+        "title": "Repotrectinib in ROS1 Fusion-Positive NSCLC",
+        "why": "TRIDENT-1, G2032R 반응 포함",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "40179330",
+        "title": "Taletrectinib in ROS1+ NSCLC: TRUST",
+        "why": "TRUST-I과 II 통합",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "40299789",
+        "title": "Zidesamtinib Selective Targeting of Diverse ROS1 Drug-Resistant Mutations",
+        "why": "선택성과 내성 변이 전임상",
+        "source_ids": [
+          "S10"
+        ]
+      },
+      {
+        "pmid": "39117775",
+        "title": "TKI type switching overcomes ROS1 L2086F in ROS1 fusion-positive cancers",
+        "why": "type I 교차내성 L2086F",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "42832369",
+        "title": "Type II ROS1 Inhibition Overcomes Type I Inhibitor Resistance: A Phase II Trial of Cabozantinib",
+        "why": "zidesamtinib 포함 선행 치료 환자에서 cabozantinib 반응",
+        "source_ids": [
+          "S14"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "ROS1 융합 NSCLC, ROS1 TKI 미치료(1차)",
+      "category": "융합",
+      "description": {
+        "text": "CD74-ROS1 등 ROS1 키나아제 도메인이 보존된 융합이 폐선암의 구동 변이로 작용한다. FISH 선별 1,073례 중 18례(1.7퍼센트)에서 ROS1 재배열이 보고되었고 환자는 젊고 비흡연자가 많았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S1"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "ROS1 재배열 빈도(NSCLC, FISH)",
+          "value": "1.7",
+          "unit": "퍼센트",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2"
+          ],
+          "effect_measure": "proportion",
+          "population": "NSCLC 1,073례 중 18례",
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "단일 기관 선별 코호트. 이후 문헌은 1-2퍼센트로 요약한다(S5, S11).",
+          "numerator": "18",
+          "denominator": "1073"
+        }
+      ],
+      "biomarker": "crizotinib과 entrectinib 라벨은 FDA 승인 검사로 확인한 ROS1 양성을 적고, repotrectinib, taletrectinib, zidesamtinib 임상은 국소 검사실의 NGS, PCR, FISH(taletrectinib은 IHC 포함)로 확인했다.",
+      "modalities": [
+        "소분자 ROS1 TKI"
+      ],
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S18",
+        "S17",
+        "S19",
+        "S20",
+        "S28",
+        "S29",
+        "S36",
+        "S37",
+        "S42"
+      ],
+      "note": "V1은 승인 5개 약물이 모두 적응증을 가진 범위다. zidesamtinib 라벨은 선행 ROS1 TKI 치료 환자만 대상으로 한다."
+    },
+    {
+      "id": "V2",
+      "name": "ROS1 융합 비폐암 고형암(담관암, 교모세포종, 소아 종양 등)",
+      "category": "융합",
+      "description": {
+        "text": "ROS1 융합은 폐암 외 종양에서도 보고된다. 마우스 간내 담관암 모델에서 FIG-ROS 융합이 종양 발생을 가속하고 이를 끄면 확립된 종양에 항종양 효과가 있었다. 승인 적응증은 NSCLC에만 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S15",
+          "S18"
+        ]
+      },
+      "modalities": [
+        "소분자 ROS1 TKI"
+      ],
+      "source_ids": [
+        "S15",
+        "S16",
+        "S27"
+      ],
+      "note": "zidesamtinib 안전성 집단 446명 중 14명, repotrectinib 안전성 집단 426명 중 NTRK와 기타 고형암이 포함되나 ROS1 비폐암의 반응률은 이번 조사에서 확인하지 못했다. 빈도 수치는 확인하지 못했다."
+    },
+    {
+      "id": "V3",
+      "name": "ROS1 G2032R(용매 앞쪽 내성 변이)",
+      "category": "변이",
+      "description": {
+        "text": "ROS1 키나아제 도메인의 G2032R은 crizotinib 내성 환자에서 처음 보고되었고(CD74-ROS1, 모든 전이 부위에서 같은 변이), 게이트키퍼는 아니나 입체 장애로 약물 결합을 막는다. crizotinib 진행 후 재생검 16명 17검체 중 G2032R이 41퍼센트로 가장 흔한 내성 변이였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S11"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "crizotinib 진행 후 재생검에서 G2032R 비율",
+          "value": "41",
+          "unit": "퍼센트",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11"
+          ],
+          "effect_measure": "proportion",
+          "population": "crizotinib 진행 ROS1 양성 NSCLC 17검체",
+          "variant_ids": [
+            "V3"
+          ],
+          "note": "분모는 검체 수이며 환자 수와 다를 수 있다. 소규모 단일 기관 보고."
+        }
+      ],
+      "biomarker": "라벨은 G2032R 환자의 반응을 별도로 적는다. 재생검 NGS로 확인한 변이이며 별도 동반진단은 라벨에서 확인하지 못했다.",
+      "modalities": [
+        "소분자 ROS1 TKI(macrocyclic 포함)"
+      ],
+      "source_ids": [
+        "S4",
+        "S11",
+        "S7",
+        "S9",
+        "S16",
+        "S10"
+      ],
+      "note": "crizotinib과 entrectinib이 이 변이에 활성이 낮다는 점은 Tangpeerachaikul(S10)과 Yun(S12)의 전임상 비교에서 간접 확인했다."
+    },
+    {
+      "id": "V4",
+      "name": "기타 ROS1 키나아제 도메인 내성 변이(D2033N, S1986F/Y, L2026M, F2004C/V, G1957A, L2086F)",
+      "category": "변이",
+      "description": {
+        "text": "G2032R 외에도 D2033N, S1986F/Y, 게이트키퍼 L2026M, F2004C/V, G1957A 등이 보고된다. L2086F는 crizotinib, entrectinib, taletrectinib, lorlatinib, repotrectinib 같은 type I TKI에 내성이고 type II TKI(cabozantinib)에 감수성을 보였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S11",
+          "S18",
+          "S16",
+          "S13"
+        ]
+      },
+      "modalities": [
+        "type I ROS1 TKI",
+        "type II ROS1 TKI(cabozantinib, 다중 키나아제)"
+      ],
+      "source_ids": [
+        "S11",
+        "S13",
+        "S14",
+        "S16",
+        "S18"
+      ],
+      "note": "zidesamtinib 선행 치료 환자에서도 cabozantinib 2상에 등록된 사례가 있어(S14) 새 약물에도 내성 변이가 나타남을 시사하나 변이 내역은 초록에서 일부만 확인했다."
+    }
+  ]
+}

@@ -1,0 +1,3080 @@
+{
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "F11",
+    "hgnc_id": "HGNC:3529",
+    "approved_name": "coagulation factor XI",
+    "aliases": [
+      "FXI",
+      "PTA",
+      "Plasma thromboplastin antecedent",
+      "Coagulation factor XI",
+      "FXIa(활성형)",
+      "Factor XIa"
+    ],
+    "isoform_focus": "해당 없음. 순환 효소 전구체(FXI 지모겐)와 활성형(FXIa)의 구분이 있을 뿐 약물 선택을 가르는 아형 구분은 없다. 분류 단위는 변이가 아니라 적응증과 모달리티다.",
+    "isoforms": [
+      {
+        "name": "FXI 지모겐과 활성형 FXIa",
+        "expression": "분비 혈장 단백질. 접촉 활성화(FXIIa)나 트롬빈으로 FXIa가 되고 FXIa는 FIX를 활성화한다.",
+        "basis": {
+          "text": "SIGNOR(P03951)에 F12가 F11을 절단해 활성화하는 연결(점수 0.517)과 F11이 F9를 활성화하는 연결(0.507)이 있다. FDA 라벨 작용 기전 항목은 트롬빈이 FXI를 활성화하는 양성 되먹임이 혈전 증폭에 기여한다고 기술한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S1"
+          ],
+          "note": "약물 선택에 영향을 주는 아형 구분은 확인하지 못했다. Open Targets에 Ensembl 단백질이 다수 나열되나 임상 구분과 무관하다."
+        }
+      }
+    ],
+    "ensembl_gene_id": "ENSG00000088926",
+    "uniprot": [
+      "P03951"
+    ],
+    "locus": "4번 염색체, 186,260,159-186,291,745 정방향(Open Targets 26.12 게놈 좌표)",
+    "protein_family": "트립신 계열 세린 프로테아제(응고 FXI). 접촉 경로(내인 경로) 효소 전구체"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-25",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 4개 축 등급, 타당성 세 기둥 등급, 한 줄 판단은 근거와 함께 제안만 한 상태이며 사용자 확정이 필요하다. asundexian 승인은 Drugs@FDA와 openFDA 라벨로, milvexian 결과와 Novartis 인수 조건은 원문 보도자료로 확인했다. 특허는 조회하지 않았다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-25",
+    "fda_label_effective": {
+      "Sunharbo": "2026-11-09"
+    },
+    "pubmed_searched": "2026-12-25",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-25, Open Targets 연결 경로 4건 존재 확인",
+      "signor": "getData.php P03951 조회일 2026-12-25. F11 관여 행 6건",
+      "wikipathways": "조회하지 않음. 연결 생성에 쓰지 않음"
+    }
+  },
+  "summary": {
+    "one_line_judgment": {
+      "text": "제안, 사용자 확정 필요. F11(FXI)은 뇌졸중 2차 예방에서 asundexian이 3상 충족과 FDA 승인을 얻어 검증됐으나, 같은 기전의 milvexian은 같은 적응증 3상에서 1차 평가변수를 충족하지 못했고 심방세동은 asundexian 3상이 실패해, 가설이 약물과 적응증 단위로 갈린다. 승인 1건과 3상 약물 4개가 겹쳐 신규 진입 여지는 좁고 2027년 1분기 milvexian 심방세동 결과가 계열의 향방을 정한다.",
+      "kind": "analysis",
+      "certainty": "unverified",
+      "source_ids": [
+        "S2",
+        "S39",
+        "S5",
+        "S18"
+      ]
+    },
+    "key_risks": [
+      {
+        "text": "milvexian LIBREXIA-AF 결과(2027년 1분기 예정)가 음성이면 asundexian OCEANIC-AF 실패와 함께 심방세동 범위의 경구 FXIa 억제 가설이 약해진다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39",
+          "S5",
+          "S18"
+        ]
+      },
+      {
+        "text": "같은 기전의 약물이 같은 적응증에서 승인과 실패로 갈린 원인(용량과 노출, 환자 구성, 우연)은 아직 설명되지 않았다. LIBREXIA-STROKE 상세 결과가 공개되어야 판단할 수 있다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S39",
+          "S3"
+        ]
+      },
+      {
+        "text": "승인 약물 라벨에 투여 초기 90일, 75세 초과, DAPT 병용에서 위약보다 높은 주요 출혈 수치가 있다. 실사용에서 안전성 신호가 확인되면 안전성 축이 내려갈 수 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "text": "Regeneron이 항체 두 종으로 3상 9건을 동시에 진행해 심방세동, VTE, 암 관련 혈전, PAD, 뇌졸중에서 선점 경쟁이 심하다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S32",
+          "S30",
+          "S34",
+          "S37",
+          "S38"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "milvexian LIBREXIA-AF(NCT05757869) 1차 결과",
+        "expected_date": "2027-03-31",
+        "basis": "J&J 발표문에 2027년 1분기 결과 예상으로 적힘. 일자는 분기 말로 둔 추정치",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39",
+          "S18"
+        ]
+      },
+      {
+        "event": "milvexian LIBREXIA-STROKE 상세 결과 학회 공개",
+        "expected_date": "미확인",
+        "basis": "J&J는 향후 의학 학회에서 공개한다고만 밝혔고 일자는 없음",
+        "certainty": "unverified",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "event": "abelacimab LILAC-TIMI 76(NCT05712200) 1차 평가 완료",
+        "expected_date": "2027-12-30",
+        "basis": "ClinicalTrials.gov 주 평가 완료 예정일",
+        "certainty": "estimate",
+        "source_ids": [
+          "S20"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "뇌졸중 2차 예방에서 FXIa 억제제 asundexian 50 mg 하루 한 번이 무작위 3상 OCEANIC-STROKE(n=12,327)의 1차 평가변수 허혈성 뇌졸중을 충족했다(6.2퍼센트 대 8.4퍼센트, cause-specific HR 0.74, 95% CI 0.65-0.84). FDA가 2026-11-09 NDA 221291로 승인했다(제품명 Sunharbo).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1",
+              "S2",
+              "S15"
+            ]
+          },
+          {
+            "text": "같은 시험에서 주요 출혈은 위약과 비슷했다(1.9퍼센트 대 1.7퍼센트, HR 1.10, 95% CI 0.85-1.44).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ]
+          },
+          {
+            "text": "무릎 관절 전치환술 VTE 예방에서는 FXI 표적 항체, 소분자, 안티센스가 서로 다른 무작위 2상에서 에녹사파린 대비 비열등, 우월 또는 사전 기준 달성을 보였다(abelacimab 150 mg 4퍼센트 대 22퍼센트, FXI 안티센스 300 mg 4퍼센트 대 30퍼센트). 3상 결과는 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9",
+              "S11",
+              "S7"
+            ],
+            "note": "서로 다른 시험의 수치이며 직접 비교가 아니다."
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "같은 기전의 milvexian은 같은 적응증(비심인성 뇌졸중 또는 고위험 TIA 2차 예방) 3상 LIBREXIA-STROKE(NCT05702034, n=12,523 등록)에서 1차 평가변수를 충족하지 못했다고 J&J가 2026-12-14에 발표했다. 상세 결과는 이후 학회에서 공개 예정이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S39",
+              "S17"
+            ],
+            "note": "J&J 회사 발표 원문을 열람했다. 동료심사 논문은 아직 없다."
+          },
+          {
+            "text": "심방세동에서 asundexian은 3상 OCEANIC-AF가 조기 종료되었고 뇌졸중 또는 전신 색전증이 apixaban보다 많았다(1.3퍼센트 대 0.4퍼센트, HR 3.79, 95% CI 2.46-5.83). milvexian은 급성 관상동맥 증후군 3상 LIBREXIA-ACS가 무용성으로 중단되었다(1차 평가변수 HR 1.05, 95% CI 0.91-1.21).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S40",
+              "S19"
+            ],
+            "note": "LIBREXIA-ACS 수치는 ESC 보도자료 원문 기준이며 논문 PMID는 확인하지 못했다."
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "뇌졸중 2차 예방 범위의 asundexian 승인이 근거다. 같은 기전의 milvexian이 같은 적응증에서 실패했으므로 독립 재현이 아니라 단일 3상과 승인에 기댄 상이다. 약물 개별 성적이 아니라 가설 입증을 묻는 축이어서 가장 앞선 범위를 노드에 두었다. 심방세동과 암 관련 혈전 범위는 하다. 인간 유전학 상향 보정은 쓰지 않았다. 사용자 판단 필요.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "비심인성 허혈성 뇌졸중 또는 고위험 TIA 2차 예방(항혈소판제 병용), 소분자 asundexian",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "상",
+            "representative": true,
+            "basis": [
+              {
+                "text": "무작위 3상 1차 평가변수 충족과 FDA 승인(2026-11-09).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S3",
+                  "S2",
+                  "S1"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "정형외과 수술 후 VTE 예방(무릎 관절 전치환술)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "항체, 소분자, 안티센스 모달리티 다수가 무작위 2상에서 에녹사파린 대비 우월, 비열등 또는 사전 기준 달성을 보였으나 3상 결과는 미확인이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9",
+                  "S11",
+                  "S7",
+                  "S10"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "심방세동 뇌졸중 예방",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "하",
+            "representative": false,
+            "basis": [
+              {
+                "text": "asundexian 3상은 apixaban보다 뇌졸중 또는 전신 색전증이 많아 조기 종료되었다. abelacimab은 2상에서 출혈을 평가했을 뿐 효능 대조 자료가 없다. milvexian 3상 결과는 2027년 1분기 예정이다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S5",
+                  "S8",
+                  "S39"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "암 관련 혈전(치료와 재발 예방)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "하",
+            "representative": false,
+            "basis": [
+              {
+                "text": "abelacimab의 3상 ASTER와 MAGNOLIA는 스폰서 결정으로 종료되었고 결과 공개 자료를 확인하지 못했다. 효능 대조 자료가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S21",
+                  "S22"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "급성 관상동맥 증후군 이차 예방",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "하",
+            "representative": false,
+            "basis": [
+              {
+                "text": "milvexian 3상이 무용성으로 중단되었다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S40",
+                  "S19"
+                ]
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "비심인성 허혈성 뇌졸중 또는 고위험 TIA 2차 예방(항혈소판제 병용), 소분자 asundexian"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "심방세동 뇌졸중 예방"
+          }
+        }
+      },
+      "competition": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "FDA 승인 FXIa 약물이 1건이다: asundexian(Sunharbo, 2026-11-09, 비심인성 뇌졸중 또는 고위험 TIA 2차 예방).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S1"
+            ]
+          },
+          {
+            "text": "승인 외 3상 프로그램이 4개다: milvexian(LIBREXIA-AF 진행), abelacimab(LILAC 모집 중, Novartis 신규 3상 모집 전), cenvacibart(REGN7508, Regeneron 3상 9건), REGN9933(병용 3상 3건 포함).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S18",
+              "S20",
+              "S23",
+              "S30",
+              "S32",
+              "S33",
+              "S34"
+            ]
+          },
+          {
+            "text": "대형 제약사가 모두 진입했다: Bayer, Johnson & Johnson과 Bristol Myers Squibb(milvexian 공동 개발 관계, 계약 조건 미확인), Novartis, Regeneron.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S2",
+              "S39",
+              "S41",
+              "S29"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "뇌졸중 범위에 한정하면 승인 1건과 진행 중 3상 경쟁은 cenvacibart 단독이다(NCT07876492, 모집 전). milvexian 3상은 결과 발표로 종료되었다. 적응증별로는 중에 해당하는 범위가 많다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S38",
+              "S39"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "집계 기준일 2026-12-25. 프로그램은 약물 단위로 세었고 연구자 주도 임상(gruticibart 2상)은 제외했다. 3상 프로그램 4개는 임상 건수가 아니라 약물 기준이다(REGN9933은 cenvacibart 병용 3상으로만 확인). 모달리티별 등급 분리는 하지 않았다. 후발 진입자에게 불리한 쪽(상)을 노드에 두었다."
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "asundexian 라벨은 금기 없음, 박스 경고 없음이고 가장 흔한 이상반응은 설사다. OCEANIC-STROKE의 ISTH 주요 출혈은 100인년당 1.6 대 1.5(HR 1.1, 95% CI 0.8-1.4)다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1",
+              "S3"
+            ]
+          },
+          {
+            "text": "그러나 투여 후 90일 이내 주요 출혈은 100인년당 4.5 대 3.1(HR 1.46, 95% CI 0.99-2.16), 75세 초과 2.6 대 1.7, 이중 항혈소판제(DAPT) 병용 예정군 1.9 대 1.5로 위약보다 높은 부분집단이 있다. 라벨은 수술 24시간 전 중단, 혈전용해 후 24시간 보류를 권고한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "부분집단 신뢰구간이 넓고 사전 지정 여부는 확인하지 못했다."
+          },
+          {
+            "text": "AZALEA(2상, 항체 abelacimab)는 rivaroxaban 대비 주요 또는 임상적으로 의미 있는 비주요 출혈이 낮아 조기 종료되었다(100인년당 3.2와 2.6 대 8.4, HR 0.38과 0.31). 위약 대조 자료는 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "약리학적 억제의 장기 안전성 3상 자료는 뇌졸중 2차 예방에 한정되고 항혈소판제 병용, 고령, 투여 초기 구간의 신호가 남아 있다. FXI 결핍 환자의 출혈 표현형 상세는 본 조회에서 확인하지 않았다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S14",
+              "S1"
+            ]
+          },
+          {
+            "text": "milvexian LIBREXIA-ACS의 주요 안전성 평가변수(BARC 3c 또는 5, 두개내, 치명적 출혈)는 양 군 0.3퍼센트였고 LIBREXIA-STROKE에서 주요 출혈 증가가 없었다는 것은 J&J 발표(회사 주장)다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40",
+              "S39"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위(고위험 부분집단)로 두었다. 가장 앞선 범위(승인 약물 전체 집단)는 상이다. 사용자 판단 필요.",
+        "by_scope": [
+          {
+            "scope_type": "modality",
+            "scope": "경구 소분자(asundexian 승인 라벨 집단)",
+            "grade": "상",
+            "representative": false,
+            "basis": [
+              {
+                "text": "주요 출혈이 위약과 비슷했고(HR 1.10) 금기와 박스 경고가 없다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1",
+                  "S3"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "modality",
+            "scope": "피하 또는 정맥 항체(abelacimab, cenvacibart)",
+            "grade": "상",
+            "representative": false,
+            "basis": [
+              {
+                "text": "abelacimab AZALEA에서 rivaroxaban 대비 출혈이 낮았고 Regeneron 2상은 보고된 범위에서 주요 출혈이나 임상적으로 의미 있는 비주요 출혈이 없었다고 회사가 발표했다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S43"
+                ],
+                "note": "Regeneron 수치는 회사 주장이며 표본이 작다."
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "뇌졸중 2차 예방의 고위험 부분집단(투여 90일 이내, 75세 초과, DAPT 병용)",
+            "grade": "중",
+            "representative": true,
+            "basis": [
+              {
+                "text": "90일 이내 주요 출혈 4.5 대 3.1/100인년(HR 1.46), 75세 초과 2.6 대 1.7, DAPT 병용 1.9 대 1.5.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S1"
+                ],
+                "note": "관리 가능성과 전체 중단율은 라벨에서 확인하지 못했다."
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "경구 소분자(asundexian 승인 라벨 집단)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "뇌졸중 2차 예방의 고위험 부분집단(투여 90일 이내, 75세 초과, DAPT 병용)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "뇌졸중 2차 예방은 asundexian이 승인으로 선점했고 신규 진입 여지는 투여 편의(항체의 낮은 투여 빈도), 고령과 DAPT 병용군 출혈 감소에 한정된다. 후발 경쟁자는 cenvacibart 3상(모집 전) 정도다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S3",
+              "S38"
+            ]
+          },
+          {
+            "text": "심방세동은 DOAC의 출혈 부담이라는 미충족이 명확하나 경구 FXIa 억제제의 3상이 실패했고, 항체 3종(abelacimab, cenvacibart, REGN9933)과 milvexian이 3상 진행 중이다. milvexian 결과(2027년 1분기 예정)가 계열 전반의 향방을 가른다.",
+            "kind": "analysis",
+            "certainty": "unverified",
+            "source_ids": [
+              "S5",
+              "S18",
+              "S20",
+              "S32",
+              "S39"
+            ]
+          },
+          {
+            "text": "암 관련 혈전은 GI와 GU 암에서 출혈 부담이 큰 미충족 영역이다. abelacimab의 3상 2건이 종료되었고 Regeneron이 예방과 치료 3상을 시작했다. 승인 FXI 약물은 없다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S21",
+              "S22",
+              "S34",
+              "S35"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "FXI 표적 약물이 이미 Regeneron 3상 9건 등으로 같은 적응증(심방세동, 정형외과 VTE 예방, 암 관련 혈전)에 겹쳐 진입한다. 승인 약물이 없는 적응증도 선도 후보가 다수 대기 중이다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S32",
+              "S30",
+              "S34",
+              "S20"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-25",
+        "confirmed_by_user": false,
+        "note": "노드 등급은 범위 중 가장 낮은 범위로 두었다. 세 범위 모두 중이라 등급이 갈리지 않았다. 심방세동 범위를 대표로 두었다. 사용자 판단 필요.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "비심인성 뇌졸중 2차 예방",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "미충족은 남아 있으나 asundexian이 승인으로 선점했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S2"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "심방세동 뇌졸중 예방",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "중",
+            "representative": true,
+            "basis": [
+              {
+                "text": "출혈 부담이라는 미충족이 명확하고 항체와 소분자 3상이 선점 경쟁 중이다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S20",
+                  "S18",
+                  "S32"
+                ]
+              }
+            ]
+          },
+          {
+            "scope_type": "indication",
+            "scope": "암 관련 혈전",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "중",
+            "representative": false,
+            "basis": [
+              {
+                "text": "미충족이 명확하나 Regeneron이 3상으로 선점을 시작했다.",
+                "kind": "analysis",
+                "certainty": "estimate",
+                "source_ids": [
+                  "S34",
+                  "S35"
+                ]
+              }
+            ]
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "심방세동 뇌졸중 예방"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "심방세동 뇌졸중 예방"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "F11은 응고 인자 XI(FXI, plasma thromboplastin antecedent)를 암호화한다. 분비 혈장 단백질이며 UniProt P03951, Open Targets 26.12 기준 Ensembl 단백질 다수와 신호 펩타이드가 예측된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44",
+          "S48"
+        ]
+      },
+      {
+        "text": "Open Targets는 F11에 대해 항체 모달리티 Advanced Clinical, 소분자 Advanced Clinical과 High-Quality Ligand, 올리고뉴클레오티드 Approved Drug로 tractability를 표시한다. 표적 약물 후보 7건에 asundexian 승인은 반영되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44"
+        ],
+        "note": "Open Targets 데이터 릴리스 26.12가 2026-11-09 승인보다 앞서거나 매핑이 누락된 것으로 보이며 원인은 확인하지 못했다."
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "FXI 활성형(FXIa)은 FIX를 활성화해 트롬빈 생성을 증폭하고 트롬빈이 FXI를 되먹임으로 활성화해 혈전 안정화에 기여한다. 이 증폭 단계는 지혈보다 병적 혈전에 더 기여한다는 가정이 치료 가설이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S48"
+        ]
+      },
+      {
+        "text": "선천성 FXI 중증 결핍 환자는 허혈성 뇌졸중(115명 중 1건 관찰, 기대 8.56건)과 심부정맥 혈전증(219명 중 0건, 기대 4.68건)이 적었으나 심근경색은 기대 수준(19건)이었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S12",
+          "S13"
+        ],
+        "note": "이스라엘 단일 연구군의 관찰 자료이며 인구 기반 추정치와 비교했다."
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "혈관 손상 부위와 병적 혈전 형성에서 접촉 경로와 트롬빈 되먹임이 FXIa 생성을 늘려 혈전을 키운다. FXIa 차단은 트롬빈 생성 증폭을 줄이되 조직 인자 매개 초기 지혈은 유지한다는 가설이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S14"
+        ]
+      },
+      {
+        "text": "정맥 혈전과 뇌졸중, 심방세동 색전의 기여 정도는 다르다. 심방세동 3상 결과가 음성이었다는 점은 심방 내 정체 혈전에서 FXI 기여가 작거나 투여 농도가 부족했을 가능성을 모두 남긴다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "선천성 FXI 결핍",
+        "evidence_level": "상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "Open Targets 26.12 F11과 factor XI deficiency 연관 점수 0.85, congenital factor XI deficiency 0.77. F11 기능 상실 변이가 원인이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S14"
+          ]
+        }
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "비심인성 허혈성 뇌졸중 또는 고위험 TIA 2차 예방",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "asundexian(Sunharbo) 50 mg 하루 한 번이 항혈소판제와 병용해 2026-11-09 FDA 승인되었다(NIHSS 15 이하).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S2"
+          ],
+          "note": "미국 외 승인은 본 조회에서 확인하지 않았다."
+        }
+      },
+      {
+        "name": "심방세동 뇌졸중과 전신 색전 예방",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "milvexian(LIBREXIA-AF), abelacimab(LILAC, Novartis 신규 3상), cenvacibart 병용 3상이 진행 중이다. asundexian 3상은 조기 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S18",
+            "S20",
+            "S23",
+            "S32",
+            "S5"
+          ]
+        }
+      },
+      {
+        "name": "암 관련 혈전(예방, 치료, 재발 예방)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "cenvacibart 3상 2건(예방 NCT07410117, 치료 NCT07493304)이 모집 중이고 abelacimab의 ASTER와 MAGNOLIA는 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S34",
+            "S35",
+            "S21",
+            "S22"
+          ]
+        }
+      },
+      {
+        "name": "정형외과 수술 후 VTE 예방",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "cenvacibart 3상 2건(대 apixaban과 enoxaparin, 대 ASA)이 모집 중이다. 항체, 안티센스, 소분자의 무작위 2상에서 에녹사파린 대비 효능이 확인되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S30",
+            "S31",
+            "S9",
+            "S11"
+          ]
+        }
+      },
+      {
+        "name": "말초동맥질환, 급성 관상동맥 증후군(2차 예방)",
+        "stage": "임상",
+        "variant_ids": [
+          "V1"
+        ],
+        "basis": {
+          "text": "PAD는 cenvacibart와 REGN9933 3상(NCT07318610) 모집 중이다. 급성 관상동맥 증후군은 milvexian 3상이 무용성으로 중단되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S40",
+            "S19"
+          ],
+          "note": "ACS는 시도 실패로 임상 단계가 아닌 실패 범위다."
+        }
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "활성 FXIa의 효소 활성을 소분자(asundexian, milvexian)나 항체(cenvacibart의 촉매 도메인 결합)로 막거나, 지모겐의 활성화를 항체(abelacimab, REGN9933 A2 도메인)로 막거나, 간에서 F11 mRNA를 줄이는 안티센스(fesomersen)로 FXI 합성을 낮춘다. 목표는 지혈을 크게 해치지 않으면서 병적 혈전 증폭을 줄이는 것이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S8",
+          "S43",
+          "S11",
+          "S25"
+        ],
+        "note": "모달리티별 결합 부위는 각 출처의 기술에 따랐다."
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR(P03951) 6행: F12가 F11 절단 활성화(0.517), SERPINC1(antithrombin)이 F11 억제(0.674), F11이 F9 활성화(0.507), F11이 GPIb-IX-V 복합체에 결합(0.514), F11이 HGF를 두 부위에서 절단(0.307).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48"
+          ]
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Open Targets가 연결한 Reactome 경로 4건: Defective F9 activation(R-HSA-9673221), Regulation of clotting cascade(R-HSA-9769739), Amplification and propagation of coagulation cascade(R-HSA-9769743), FXIIa와 PKa-dependent activation of coagulation pathway(R-HSA-9935598).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S45",
+            "S46",
+            "S47",
+            "S44"
+          ],
+          "note": "R-HSA-9673221은 ContentService 조회로 존재를 확인했으나 별도 출처로 만들지 않았다."
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets의 F11 마우스 표현형은 이번 조회에서 질의하지 않았다. Salomon 2008은 FXI 완전 결핍 마우스가 허혈성 뇌졸중에서 보호되고 과도한 출혈이 없다고 서술한다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S12"
+          ],
+          "note": "마우스 표현형 목록 확인 필요."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "자료 없음. F11은 간에서 합성되는 혈장 효소로 암세포주 의존성 자료는 조회하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S44"
+          ]
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "소분자 활성 부위 억제(asundexian, milvexian): 경구, 하루 1회 또는 2회. 지속적 억제 깊이가 효능과 출혈의 균형을 정한다. asundexian 50 mg은 PACIFIC-AF에서 FXIa 활성을 트로프 92퍼센트 억제했다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S1"
+          ]
+        },
+        {
+          "text": "항체(abelacimab, cenvacibart, REGN9933, osocimab): 월 단위 주사 또는 정맥 투여로 FXI 농도를 크게 낮춘다. abelacimab 150 mg은 3개월 시점 유리 FXI를 중앙값 99퍼센트 줄였다.",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "text": "안티센스(fesomersen 등): 간 합성을 줄여 효과가 느리게 나타나고 오래 지속된다. FXI 안티센스 300 mg은 정형외과 수술 후 VTE를 4퍼센트로 줄였다(에녹사파린 30퍼센트).",
+          "kind": "analysis",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S25"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "F12 활성화 - F11(FXIIa가 FXI를 절단) - F9 활성화 - 트롬빈 생성 증폭. SIGNOR 0.517과 0.507, Reactome R-HSA-9935598.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S45"
+          ]
+        },
+        {
+          "text": "트롬빈 - FXI 되먹임 활성화로 혈전 증폭과 안정화. 라벨 작용 기전 항목 기술.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "SERPINC1(antithrombin)이 FXIa를 억제하는 음성 조절. SIGNOR 0.674.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "FXIa 활성 억제율이 소분자의 PD 지표로 쓰였다(PACIFIC-AF asundexian 50 mg 트로프 92퍼센트, 피크 94퍼센트). 항체는 유리 FXI 농도 감소가 쓰였다(abelacimab 150 mg 중앙값 99퍼센트).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S8"
+          ]
+        },
+        {
+          "text": "aPTT 연장은 FXI 억제의 PD 후보이나 임상 효능과의 관계를 본 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S14"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "FXI를 막아도 조직 인자 경로(FVIIa, FXa)로 초기 트롬빈 생성은 남는다. 이 점이 출혈이 적은 이유로 설명되나 같은 이유로 FXa 억제제 대비 효능이 낮을 수 있다. OCEANIC-AF에서 asundexian이 apixaban보다 뇌졸중 또는 전신 색전이 많았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "1단계. 접촉 활성화: FXIIa가 FXI를 절단해 FXIa를 만들고, 트롬빈도 FXI를 되먹임으로 활성화한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S1"
+          ]
+        },
+        {
+          "text": "2단계. FXIa가 FIX를 활성화해 FXa와 트롬빈 생성을 증폭한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S48",
+            "S45"
+          ]
+        },
+        {
+          "text": "3단계. 증폭된 트롬빈이 피브린 혈전을 키우고 안정화한다. FXI 차단은 이 증폭을 줄이되 조직 인자 경로의 초기 지혈은 남긴다는 것이 가설이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "note": "3단계 일부는 Reactome 경로 설명과 라벨 기술에 의존한 정리다."
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-25",
+        "note": "SIGNOR(P03951)에서 F11 관련 6행을 가져왔다. Reactome은 Open Targets가 연결한 경로 4건의 존재를 확인했으나 F11 반응 단위의 연결은 생성하지 않았다. WikiPathways는 조회하지 않아 연결을 만들지 않았다. evidence_level은 SIGNOR 점수 0.7 이상 상, 0.4에서 0.7 중, 0.4 미만 하로 환산한 임시 규칙이다.",
+        "edges": [
+          {
+            "source": "F12",
+            "target": "F11",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-263519",
+            "score": 0.517,
+            "interaction_type": "cleavage"
+          },
+          {
+            "source": "SERPINC1",
+            "target": "F11",
+            "effect": "억제",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-264137",
+            "score": 0.674,
+            "interaction_type": "cleavage"
+          },
+          {
+            "source": "F11",
+            "target": "F9",
+            "effect": "활성화",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "score": 0.507
+          },
+          {
+            "source": "F11",
+            "target": "GPIb-IX-V complex",
+            "effect": "결합",
+            "evidence_level": "중",
+            "db": "signor",
+            "context_dependent": false,
+            "score": 0.514,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "F11",
+            "target": "HGF",
+            "effect": "활성화",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": false,
+            "score": 0.307,
+            "interaction_type": "cleavage Arg494"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상에서는 FXIIa와 트롬빈이 FXI를 활성화해 FIX와 트롬빈 생성을 증폭하고, 병적 혈전에서는 이 증폭이 혈전을 키우는 모습을 나란히 비교한다. 소분자와 항체는 FXIa 또는 지모겐, 안티센스는 F11 mRNA를 차단하는 지점을 함께 표시한다. 조직 인자 경로가 남는 지점도 표시한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "F11 기능 상실 변이가 선천성 FXI 결핍을 일으킨다. Open Targets 26.12 연관 점수는 factor XI deficiency 0.85, congenital factor XI deficiency 0.77, venous thromboembolism 0.61, deep vein thrombosis 0.54, ischemic stroke 0.50이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S14"
+          ],
+          "note": "Open Targets 점수는 연관 근거의 강도이며 임상 성공확률이 아니다."
+        },
+        {
+          "text": "중증 FXI 결핍(활성 15 U/dL 미만) 환자에서 허혈성 뇌졸중이 기대보다 적고(115명 중 1건, 기대 8.56건, P=.003), 심부정맥 혈전증이 관찰되지 않았다(219명 중 0건, 기대 4.68건). 심근경색은 기대 수준이었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13"
+          ],
+          "note": "이스라엘 단일 연구군, 인구 기반 비교, 관찰 연구."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "자료는 소규모 관찰 코호트이고 한 연구군에서 나왔다. 멘델 무작위화나 공동국재화 확인은 본 조회에서 하지 않았다. 심근경색은 보호되지 않았다. 심방세동 색전에서 FXI 결핍의 영향은 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S12",
+            "S13"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "등급은 유전자와 질환의 인과(F11 결손과 FXI 결핍)를 가리킨다. 치료 적응증 지지는 indication_support에 따로 적었다. 결핍 환자의 출혈 표현형 정도는 본 조회에서 상세 확인하지 못했다.",
+      "indication_support": {
+        "value": "부분",
+        "note": "결핍 환자의 뇌졸중과 정맥 혈전 보호는 억제 방향과 일치하나 관찰 코호트 수준이고 공동국재화는 미확인이며, 심방세동 적응증은 유전 근거도 3상도 음성이다.",
+        "source_ids": [
+          "S12",
+          "S13"
+        ]
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "F11 결손 마우스는 허혈성 뇌졸중에서 보호되고 과도한 출혈이 없다고 서술된다(Salomon 2008). 약리학적 억제의 동물 자료는 본 조회에서 원문을 열람하지 않았다.",
+          "kind": "fact",
+          "certainty": "estimate",
+          "source_ids": [
+            "S12"
+          ]
+        },
+        {
+          "text": "사람 약리학적 억제는 PD로 확인되었다(asundexian 50 mg FXIa 활성 억제 트로프 92퍼센트, abelacimab 150 mg 유리 FXI 중앙값 99퍼센트 감소).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S6",
+            "S8"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "동물 모델에서의 약리학적 재현을 독립 모델별로 확인하지 못해 상 기준(유전과 약리 모두, 2개 이상 모델)을 충족한다고 적지 않았다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S12"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "낮은 쪽으로 적었다. 임상 PoC가 이미 승인에 이르러 전임상 자료의 한계가 가설 평가를 바꾸지는 않는다. 사용자 판단 필요."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "asundexian OCEANIC-STROKE 3상 1차 평가변수 충족과 FDA 승인(2026-11-09).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S2"
+          ]
+        },
+        {
+          "text": "무릎 관절 전치환술 VTE 예방에서 abelacimab(ANT-005), FXI 안티센스, milvexian, osocimab(FOXTROT, 사전 투여군)이 서로 다른 무작위 2상에서 에녹사파린 대비 비열등, 우월 또는 사전 기준 달성을 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9",
+            "S11",
+            "S7",
+            "S10"
+          ],
+          "note": "서로 다른 시험이며 직접 비교가 아니다."
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "같은 기전의 milvexian LIBREXIA-STROKE는 같은 적응증에서 1차 평가변수를 충족하지 못했다. asundexian OCEANIC-AF와 milvexian LIBREXIA-ACS도 음성이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S5",
+            "S40"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-25",
+      "confirmed_by_user": false,
+      "note": "뇌졸중 2차 예방 범위가 가장 앞선 범위라 노드에 두었다. 같은 적응증의 milvexian 음성 때문에 독립 재현은 없다. 사용자 판단 필요.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "비심인성 뇌졸중 2차 예방(소분자 asundexian)",
+          "variant_ids": [
+            "V1"
+          ],
+          "grade": "상",
+          "representative": true,
+          "basis": [
+            {
+              "text": "3상 충족과 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S3",
+                "S2"
+              ]
+            }
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "정형외과 수술 후 VTE 예방(항체, 안티센스, 소분자)",
+          "variant_ids": [
+            "V1"
+          ],
+          "grade": "중",
+          "representative": false,
+          "basis": [
+            {
+              "text": "무작위 2상 충족, 3상 미확인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S9",
+                "S11",
+                "S7"
+              ]
+            }
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "심방세동 뇌졸중 예방",
+          "variant_ids": [
+            "V1"
+          ],
+          "grade": "하",
+          "representative": false,
+          "basis": [
+            {
+              "text": "asundexian 3상 음성, 항체는 효능 자료 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S5",
+                "S8"
+              ]
+            }
+          ]
+        },
+        {
+          "scope_type": "indication",
+          "scope": "암 관련 혈전",
+          "variant_ids": [
+            "V1"
+          ],
+          "grade": "하",
+          "representative": false,
+          "basis": [
+            {
+              "text": "3상 종료, 효능 자료 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S21",
+                "S22"
+              ]
+            }
+          ]
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "비심인성 뇌졸중 2차 예방(소분자 asundexian)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "심방세동 뇌졸중 예방"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "마우스와 사람의 응고계 차이, 혈전 모델의 임상 외삽 한계가 있다. 본 조회에서 동물 약리 자료의 원문을 열람하지 않았다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "미확인. 각 약물의 종간 교차반응성은 본 조회에서 확인하지 않았다. 항체는 종 특이성이 높아 동물 독성 자료 해석에 한계가 생길 수 있다.",
+        "kind": "analysis",
+        "certainty": "unverified"
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "FXIa 활성 억제율(소분자), 유리 FXI 농도(항체)가 PD 지표로 쓰였다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S6",
+          "S8"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "같은 FXIa 억제 기전의 두 소분자가 같은 적응증(비심인성 뇌졸중 또는 고위험 TIA 2차 예방) 3상에서 한 달 간격으로 승인과 1차 평가변수 미충족으로 갈렸다. asundexian 50 mg 하루 한 번은 허혈성 뇌졸중 HR 0.74로 2026-11-09 승인되었고, milvexian 25 mg 하루 두 번은 LIBREXIA-STROKE가 2026-12-14 J&J 발표로 1차 평가변수를 충족하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S3",
+          "S2",
+          "S39"
+        ],
+        "note": "두 시험의 설계(등록 12,327명과 12,523명, 항혈소판제 병용)는 유사하나 환자 구성과 노출은 직접 비교하지 않았다. milvexian 상세 결과는 미공개다."
+      },
+      {
+        "text": "가능한 설명은 용량과 FXIa 억제 깊이 차이, 환자 구성 차이(milvexian 상세 미공개), 우연이다. 어느 것이 맞는지 확인하지 못했다. 판단은 사용자가 정한다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S39",
+          "S3"
+        ]
+      },
+      {
+        "text": "asundexian은 뇌졸중 2차 예방에서 성공했지만 심방세동 3상 OCEANIC-AF는 apixaban 대비 열등으로 조기 종료되었다. 같은 약물의 같은 용량(50 mg)이 적응증에 따라 결과가 갈렸다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S5",
+          "S3"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "LIBREXIA-AF(milvexian 대 apixaban)와 LILAC(abelacimab)가 심방세동에서 FXI 억제가 DOAC을 대체할 수 있음을 보일지 미확인이다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S18",
+          "S20"
+        ]
+      },
+      {
+        "text": "항체 모달리티(월 1회)가 소분자와 같은 억제 깊이로 효능을 보일지, cenvacibart와 REGN9933의 3상 9건이 판가름한다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S32",
+          "S38"
+        ]
+      },
+      {
+        "text": "암 관련 혈전에서 FXI 억제의 효능 자료가 없고 abelacimab 3상 종료 사유가 원문에서 확인되지 않았다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S21",
+          "S22",
+          "S42"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "경구 소분자 활성 부위 억제제 (asundexian, milvexian)",
+        "binding_site": "FXIa 촉매 활성 부위. 혈장 표적이라 세포 투과 불필요",
+        "resistance": "내성 기전 확인되지 않음. asundexian은 CES1과 CYP3A4로 대사되며 P-gp 기질이고 P-gp 억제로 digoxin 노출이 늘어난다.",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "asundexian이 2026-11-09 승인되었고 milvexian은 뇌졸중 3상 음성, 심방세동 3상 결과 대기 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S39",
+            "S18"
+          ]
+        }
+      },
+      {
+        "modality": "항체 (abelacimab, cenvacibart, REGN9933, osocimab)",
+        "binding_site": "abelacimab은 비활성 FXI(지모겐)에 결합해 활성화를 막는다. cenvacibart(REGN7508)는 촉매 도메인, REGN9933은 A2 도메인에 결합한다고 Regeneron이 기술한다.",
+        "resistance": "내성 기전 확인되지 않음. 면역원성 자료는 본 조회에서 확인하지 않았다.",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "abelacimab AZALEA는 rivaroxaban 대비 출혈이 낮았고(HR 0.38) cenvacibart는 Regeneron 2상에서 VTE 7.1퍼센트 대 20.6퍼센트(에녹사파린)였다. 승인된 FXI 항체는 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S43"
+          ],
+          "note": "Regeneron 수치는 회사 발표이며 개방 표지, 표본이 작다."
+        }
+      },
+      {
+        "modality": "안티센스 올리고뉴클레오티드 (fesomersen, FXI-ASO)",
+        "binding_site": "F11 mRNA, 간 합성 감소",
+        "resistance": "내성 기전 확인되지 않음",
+        "variant_ids": [
+          "V1"
+        ],
+        "assessment": {
+          "text": "FXI 안티센스 300 mg는 무릎 관절 전치환술 VTE를 4퍼센트로 줄였다(에녹사파린 30퍼센트, 2상). fesomersen 투석 환자 2상 NCT04534114는 완료되었으나 결과를 열람하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S25"
+          ]
+        }
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "분비 혈장 단백질이며 조직 발현 분포는 본 조회에서 확인하지 않았다. 일반적으로 간에서 합성된다고 알려져 있으나 출처를 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified"
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "출혈이 주된 on-target 위험이다. asundexian 라벨은 수술 24시간 전 중단, 혈전용해 후 24시간 보류, 임신과 분만 시 신생아 출혈 모니터링을 기술한다. 중등도 이상 간 장애(Child-Pugh B와 C)는 권고하지 않는다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "OCEANIC-STROKE에서 투여 90일 이내 주요 출혈이 위약보다 높았다(4.5 대 3.1/100인년, HR 1.46, 95% CI 0.99-2.16).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "계열 전반의 치명적 독성은 확인되지 않았다. 주요 출혈 증가가 FXI 억제제 3상(asundexian OCEANIC-STROKE)에서 위약 대비 유의하지 않았다. milvexian 주요 출혈 무증가는 J&J 발표다. 계열 약물이 항혈소판제와 병용될 때의 출혈이 공통 우려다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S3",
+            "S39",
+            "S1"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 노출 대비 효능과 출혈의 정량적 치료역은 확보하지 못했다. 용량 반응은 asundexian 2상(PACIFIC-AF 20 mg와 50 mg)과 3상 50 mg으로 이어졌고 milvexian 2상(AXIOMATIC-TKR)에서 25에서 200 mg 하루 두 번 용량 의존이 있었다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S6",
+          "S7"
+        ],
+        "note": "치료역 수치는 만들지 않았다."
+      },
+      "toxicity_items": [
+        {
+          "event": "주요 출혈(ISTH, 전체 집단)",
+          "rate": "1.9퍼센트 대 위약 1.7퍼센트(HR 1.10, 95% CI 0.85-1.44)",
+          "drug": "asundexian 50 mg",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "OCEANIC-STROKE 3상, 중앙값 14.2개월 투여.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ]
+          }
+        },
+        {
+          "event": "주요 출혈(투여 90일 이내)",
+          "rate": "100인년당 4.5 대 위약 3.1(HR 1.46, 95% CI 0.99-2.16)",
+          "drug": "asundexian 50 mg",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨 6.1항. 75세 초과는 2.6 대 1.7, DAPT 병용 예정군은 1.9 대 1.5.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ]
+          }
+        },
+        {
+          "event": "설사",
+          "rate": ">3퍼센트(가장 흔한 이상반응)",
+          "drug": "asundexian 50 mg",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "라벨이 가장 흔한 이상반응으로 기술. 구체 수치는 라벨 표에서 확인하지 못했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "note": "기전 귀속은 확인하지 못했다."
+          }
+        },
+        {
+          "event": "주요 또는 임상적으로 의미 있는 비주요 출혈",
+          "rate": "100인년당 3.2(150 mg)와 2.6(90 mg) 대 rivaroxaban 8.4",
+          "drug": "abelacimab",
+          "attribution": "on_target",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "AZALEA 2상 조기 종료. 활성 대조(rivaroxaban)와의 비교이며 위약 대비가 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        },
+        {
+          "event": "뇌졸중 또는 전신 색전 증가(효능 부족)",
+          "rate": "1.3퍼센트 대 apixaban 0.4퍼센트(HR 3.79, 95% CI 2.46-5.83)",
+          "drug": "asundexian 50 mg(심방세동)",
+          "attribution": "unresolved",
+          "variant_ids": [
+            "V1"
+          ],
+          "basis": {
+            "text": "OCEANIC-AF 3상이 독립 자료감시위원회 권고로 조기 종료되었다. 안전성 문제가 아니라 효능 열세다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "note": "독성이 아니라 효능 신호를 같은 표에 둔 것은 중단 사유 기록을 위한 것이다."
+          }
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "비심인성 허혈성 뇌졸중 또는 고위험 TIA 연간 발생 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S44"
+          ],
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "일반 인구",
+          "note": "유병률 자료를 본 조회에서 수집하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "심방세동 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S44"
+          ],
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "일반 인구",
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "name": "암 관련 혈전 발생률",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S44"
+          ],
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "암 환자",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "asundexian (Sunharbo)",
+          "criterion": "최근 비심인성 허혈성 뇌졸중(NIHSS 15 이하) 또는 고위험 TIA(ABCD2 6 이상), 72시간 이내 무작위 배정. 비열공성 경색, 뇌혈관 죽상경화 영상, 죽상경화 질환 병력 중 1개 이상. 심방세동과 기타 심인성 색전원은 제외",
+          "assay": "임상 진단과 뇌영상. 별도 검사 요건 없음",
+          "source_ids": [
+            "S1",
+            "S4"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "abelacimab (LILAC-TIMI 76)",
+          "criterion": "경구 항응고제가 부적합하다고 판단된 고위험 심방세동 환자",
+          "assay": "임상 판단. 별도 검사 요건 없음",
+          "source_ids": [
+            "S20"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "cenvacibart (REGN7508)",
+          "criterion": "적응증별로 다르다(심방세동, 정형외과 VTE 예방, 암 관련 혈전, PAD, 뇌졸중)",
+          "assay": "임상 진단. 별도 검사 요건 없음",
+          "source_ids": [
+            "S32",
+            "S30",
+            "S34",
+            "S37",
+            "S38"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "동반진단 요건은 라벨과 등록 정보에서 확인되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "뇌졸중 2차 예방 적용 환자 수",
+          "value": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [
+            "S1"
+          ],
+          "unit": "해당 없음",
+          "arm": "해당 없음",
+          "population": "미국",
+          "note": "산출 근거 자료를 수집하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-25",
+      "note": "집계 기준 2026-12-25. 검색: ClinicalTrials.gov API v2 질의어 asundexian, milvexian, abelacimab, osocimab, fesomersen, frunexian, gruticibart, SHR2285, REGN7508 OR REGN9933(3상 필터 포함), factor XIa inhibitor; openFDA drugsfda와 label(NDA221291); Open Targets 26.12 drugAndClinicalCandidates 7건(asundexian, cenvacibart, REGN9933 누락). 프로그램은 약물 단위, 연구자 주도 임상(gruticibart NCT07498517 OHSU 2상)은 제외했다. 미조회: 중국 등 미등록 프로그램, EMA와 일본 승인 현황.",
+      "programs": [
+        {
+          "drug": "asundexian (Sunharbo)",
+          "company": "Bayer",
+          "modality": "경구 소분자 FXIa 억제",
+          "highest_phase": "승인",
+          "line": "2차 예방",
+          "indication": "비심인성 허혈성 뇌졸중 또는 고위험 TIA 2차 예방(항혈소판제 병용)",
+          "key_trials": [
+            "NCT05686070",
+            "NCT05643573"
+          ],
+          "status": "FDA 승인 2026-11-09(NDA 221291, 우선심사). 라벨 효력 2026-11-09. 심방세동 OCEANIC-AF는 조기 종료",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S15",
+            "S16"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Open Targets 26.12는 승인으로 반영하지 않았다.",
+          "approved_regions": [
+            "미국"
+          ]
+        },
+        {
+          "drug": "milvexian",
+          "company": "Johnson & Johnson와 Bristol Myers Squibb",
+          "modality": "경구 소분자 FXIa 억제",
+          "highest_phase": "3상",
+          "line": "1차",
+          "indication": "심방세동 뇌졸중 예방(대 apixaban), 뇌졸중 2차 예방 3상 음성, ACS 3상 중단",
+          "key_trials": [
+            "NCT05757869",
+            "NCT05702034",
+            "NCT05754957"
+          ],
+          "status": "LIBREXIA-AF 진행(결과 2027년 1분기 예정), LIBREXIA-STROKE 1차 평가변수 미충족(2026-12-14), LIBREXIA-ACS 무용성 중단",
+          "source_ids": [
+            "S18",
+            "S17",
+            "S19",
+            "S39",
+            "S40"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Bristol Myers Squibb의 공동 개발 관계와 계약 조건은 본 조회에서 확인하지 못했다. CT.gov 스폰서는 Janssen Research and Development이다."
+        },
+        {
+          "drug": "abelacimab",
+          "company": "Novartis(Anthos Therapeutics 인수)",
+          "modality": "항체, FXI 지모겐 결합",
+          "highest_phase": "3상",
+          "line": "2차",
+          "indication": "심방세동(경구 항응고제 부적합), 암 관련 혈전은 종료",
+          "key_trials": [
+            "NCT05712200",
+            "NCT07739888",
+            "NCT05171049",
+            "NCT05171075",
+            "NCT04755283"
+          ],
+          "status": "LILAC-TIMI 76 모집 중(주 평가 2027-12-30), Novartis 신규 3상 모집 전. ASTER, MAGNOLIA는 스폰서 결정으로 종료",
+          "source_ids": [
+            "S20",
+            "S23",
+            "S21",
+            "S22",
+            "S8",
+            "S41"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "cenvacibart (REGN7508)",
+          "company": "Regeneron",
+          "modality": "항체, FXIa 촉매 도메인",
+          "highest_phase": "3상",
+          "line": "미확인",
+          "indication": "정형외과 VTE 예방, 심방세동, 암 관련 혈전 예방과 치료, 뇌졸중 2차 예방, PAD",
+          "key_trials": [
+            "NCT07015905",
+            "NCT07213778",
+            "NCT07626411",
+            "NCT07410117",
+            "NCT07493304",
+            "NCT07876492",
+            "NCT07318610"
+          ],
+          "status": "3상 다수 모집 중. 2상 ROXI-VTE-II에서 VTE 7.1퍼센트 대 에녹사파린 17.2퍼센트(회사 발표)",
+          "source_ids": [
+            "S43",
+            "S30",
+            "S31",
+            "S32",
+            "S34",
+            "S35",
+            "S38",
+            "S37",
+            "S29"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "NCT07876492는 모집 전이다."
+        },
+        {
+          "drug": "REGN9933",
+          "company": "Regeneron",
+          "modality": "항체, FXI A2 도메인",
+          "highest_phase": "3상",
+          "line": "미확인",
+          "indication": "심방세동(경구 항응고제 부적합), VTE 예방, PAD(cenvacibart 병용)",
+          "key_trials": [
+            "NCT07430956",
+            "NCT07697599",
+            "NCT07318610"
+          ],
+          "status": "병용 3상 3건 모집 중. 2상 ROXI-VTE-I에서 VTE 17.2퍼센트 대 에녹사파린 22.2퍼센트, 차이 -3.5퍼센트(95% CI -12.7 - 5.7, 유의하지 않음, 회사 발표)",
+          "source_ids": [
+            "S43",
+            "S33",
+            "S36",
+            "S37"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "단독 3상 여부는 확인하지 못했다."
+        },
+        {
+          "drug": "osocimab",
+          "company": "Bayer",
+          "modality": "항체, FXIa 결합",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "정형외과 VTE 예방, 말기 신부전 투석 환자",
+          "key_trials": [
+            "NCT03276143",
+            "NCT04523220"
+          ],
+          "status": "FOXTROT 2상(2020) 후 투석 환자 2상 NCT04523220 완료. 후속 3상은 확인하지 못했다",
+          "source_ids": [
+            "S10",
+            "S26"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "drug": "fesomersen (BAY2976217)",
+          "company": "Bayer(Ionis 기원)",
+          "modality": "안티센스(FXI-LICA)",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "말기 신부전 투석 환자의 심혈관 사건",
+          "key_trials": [
+            "NCT04534114",
+            "NCT01713361"
+          ],
+          "status": "2상 NCT04534114 완료, 결과 미열람. 이전 FXI-ASO(IONIS-FXIRx) 정형외과 2상 완료",
+          "source_ids": [
+            "S25",
+            "S11",
+            "S24"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "Ionis와의 계약 관계는 본 조회에서 확인하지 않았다."
+        },
+        {
+          "drug": "SHR2285",
+          "company": "Jiangsu Hengrui Pharmaceuticals",
+          "modality": "경구 소분자 FXIa 억제",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "미확인",
+          "key_trials": [
+            "NCT05203705"
+          ],
+          "status": "2상 NCT05203705 TERMINATED, 종료 사유 미확인",
+          "source_ids": [
+            "S27"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "note": "CT.gov 스폰서명은 Shanghai Hengrui Pharmaceutical이다."
+        },
+        {
+          "drug": "frunexian (EP-7041)",
+          "company": "eXIthera Pharmaceuticals",
+          "modality": "정맥 소분자 FXIa 억제",
+          "highest_phase": "2상",
+          "line": "미확인",
+          "indication": "COVID-19 ICU 혈전 예방",
+          "key_trials": [
+            "NCT05040776"
+          ],
+          "status": "2상 NCT05040776 WITHDRAWN",
+          "source_ids": [
+            "S28"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "asundexian",
+        "trial_id": "NCT05686070",
+        "metrics": [
+          {
+            "name": "허혈성 뇌졸중(1차 평가변수) 발생률",
+            "value": "6.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ],
+            "unit": "퍼센트",
+            "arm": "asundexian 50 mg + 항혈소판제 (n=6,162)",
+            "population": "비심인성 뇌졸중 또는 고위험 TIA, 72시간 이내, 중앙값 14.2개월",
+            "trial_id": "NCT05686070",
+            "ci": "HR 0.74, 95% CI 0.65-0.84",
+            "effect_measure": "proportion",
+            "comparator": "위약 8.4퍼센트 (n=6,165)",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "주요 출혈(1차 안전성 평가변수)",
+            "value": "1.9",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "unit": "퍼센트",
+            "arm": "asundexian 50 mg",
+            "population": "같은 집단",
+            "trial_id": "NCT05686070",
+            "ci": "HR 1.10, 95% CI 0.85-1.44",
+            "effect_measure": "proportion",
+            "comparator": "위약 1.7퍼센트",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "심혈관 사망, 심근경색, 뇌졸중 복합(핵심 2차)",
+            "value": "9.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S1"
+            ],
+            "unit": "퍼센트",
+            "arm": "asundexian 50 mg",
+            "population": "같은 집단",
+            "trial_id": "NCT05686070",
+            "ci": "HR 0.83, 95% CI 0.74-0.92",
+            "note": "심근경색 단독은 1.2퍼센트 대 1.0퍼센트(HR 1.21, 95% CI 0.86-1.70), 전체 사망 4.0퍼센트 대 4.1퍼센트.",
+            "effect_measure": "proportion",
+            "comparator": "위약 11.1퍼센트",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "가장 흔한 이상반응은 설사. 이상반응 발생 69.3퍼센트 대 70.1퍼센트, 중대 이상반응 19.2퍼센트 대 19.5퍼센트.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3",
+              "S1"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "asundexian",
+        "trial_id": "NCT05643573",
+        "metrics": [
+          {
+            "name": "뇌졸중 또는 전신 색전",
+            "value": "1.3",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "arm": "asundexian 50 mg (n=98 사건)",
+            "population": "심방세동 고위험, n=14,810",
+            "trial_id": "NCT05643573",
+            "ci": "HR 3.79, 95% CI 2.46-5.83",
+            "note": "비열등성 실패와 조기 종료.",
+            "effect_measure": "proportion",
+            "comparator": "apixaban 0.4퍼센트 (26 사건)",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "주요 출혈",
+            "value": "0.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "arm": "asundexian 50 mg (17명)",
+            "population": "같은 집단",
+            "trial_id": "NCT05643573",
+            "ci": "HR 0.32, 95% CI 0.18-0.55",
+            "effect_measure": "proportion",
+            "comparator": "apixaban 0.7퍼센트 (53명)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "효능 열세로 독립 자료감시위원회 권고에 따라 조기 종료되었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5",
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "milvexian",
+        "trial_id": "NCT05754957",
+        "metrics": [
+          {
+            "name": "심혈관 사망, 심근경색, 허혈성 뇌졸중(1차)",
+            "value": "5.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40"
+            ],
+            "unit": "퍼센트",
+            "arm": "milvexian 25 mg 하루 두 번 + 항혈소판제",
+            "population": "급성 관상동맥 증후군 7일 이내, n=14,194",
+            "trial_id": "NCT05754957",
+            "ci": "HR 1.05, 95% CI 0.91-1.21, P=0.50",
+            "note": "ESC 보도자료 원문 기준. 중앙값 추적 10개월, 사전 계획된 중간 분석에서 무용성 중단.",
+            "effect_measure": "proportion",
+            "comparator": "위약 5.1퍼센트",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "주요 안전성 평가변수(BARC 3c 또는 5, 두개내, 치명적 출혈) 양 군 0.3퍼센트(HR 1.04, 95% CI 0.58-1.87).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S40"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "milvexian",
+        "trial_id": "NCT05702034",
+        "metrics": [
+          {
+            "name": "허혈성 뇌졸중(1차)",
+            "value": "미확인",
+            "comparability": "within_trial",
+            "certainty": "unverified",
+            "source_ids": [
+              "S39"
+            ],
+            "unit": "해당 없음",
+            "arm": "milvexian 25 mg 하루 두 번",
+            "population": "비심인성 뇌졸중 또는 고위험 TIA, 12,523명 등록",
+            "trial_id": "NCT05702034",
+            "note": "J&J는 뇌졸중 감소가 수치상 있었으나 우월성을 입증하지 못했다고 발표했고 수치는 공개하지 않았다.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "J&J 발표: 이상반응이 위약과 비슷하고 주요 출혈 증가가 없었다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S39"
+            ],
+            "note": "회사 주장이며 상세 자료는 향후 학회에서 공개 예정."
+          }
+        ]
+      },
+      {
+        "drug": "abelacimab",
+        "trial_id": "NCT04755283",
+        "metrics": [
+          {
+            "name": "주요 또는 임상적으로 의미 있는 비주요 출혈(1차)",
+            "value": "3.2",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ],
+            "unit": "100인년당 사건",
+            "arm": "abelacimab 150 mg 월 1회",
+            "population": "심방세동 중등도에서 고위험, n=1,287",
+            "trial_id": "NCT04755283",
+            "ci": "HR 0.38, 95% CI 0.24-0.60",
+            "note": "abelacimab 90 mg은 2.6 (HR 0.31, 95% CI 0.19-0.51). 조기 종료.",
+            "effect_measure": "rate",
+            "comparator": "rivaroxaban 20 mg 8.4",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 발생률과 중증도가 세 군 사이 비슷했다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "cenvacibart (REGN7508)",
+        "trial_id": "NCT06454630",
+        "metrics": [
+          {
+            "name": "VTE 발생률(ROXI-VTE-II, REGN7508Cat)",
+            "value": "7.1",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ],
+            "unit": "퍼센트",
+            "arm": "REGN7508Cat (8/113)",
+            "population": "무릎 관절 전치환술, 개방 표지 2상",
+            "trial_id": "NCT06454630",
+            "note": "회사 발표 수치. 합산(ROXI-VTE-I와 II) 7.1퍼센트 대 20.6퍼센트, 차이 -13.6퍼센트(95% CI -21.1에서 -6.0).",
+            "effect_measure": "proportion",
+            "comparator": "에녹사파린 17.2퍼센트 (10/58)",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "Regeneron 발표: 주요 출혈과 임상적으로 의미 있는 비주요 출혈이 어느 군에서도 없었다.",
+            "kind": "company",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S43"
+            ],
+            "note": "표본이 작고 개방 표지다."
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "apixaban 5 mg 또는 2.5 mg 하루 두 번(심방세동 DOAC 기준)",
+        "trial_id": "NCT05643573",
+        "source_ids": [
+          "S5"
+        ],
+        "metrics": [
+          {
+            "name": "뇌졸중 또는 전신 색전",
+            "value": "0.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S5"
+            ],
+            "unit": "퍼센트",
+            "arm": "apixaban (26 사건)",
+            "population": "OCEANIC-AF 대조군",
+            "trial_id": "NCT05643573",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      },
+      {
+        "regimen": "항혈소판제 단독(뇌졸중 2차 예방 현행 표준, 위약 병용 대조군)",
+        "trial_id": "NCT05686070",
+        "source_ids": [
+          "S3"
+        ],
+        "metrics": [
+          {
+            "name": "허혈성 뇌졸중",
+            "value": "8.4",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S3"
+            ],
+            "unit": "퍼센트",
+            "arm": "위약 + 항혈소판제 (n=6,165)",
+            "population": "OCEANIC-STROKE 대조군",
+            "trial_id": "NCT05686070",
+            "effect_measure": "proportion",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "asundexian OCEANIC-AF(NCT05643573)",
+        "stage_stopped": "3상",
+        "reason": {
+          "text": "심방세동에서 apixaban 대비 뇌졸중 또는 전신 색전 HR 3.79로 열세, 독립 자료감시위원회 권고로 조기 종료되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S5",
+            "S16"
+          ]
+        },
+        "source_ids": [
+          "S5",
+          "S16"
+        ]
+      },
+      {
+        "program": "milvexian LIBREXIA-ACS(NCT05754957)",
+        "stage_stopped": "3상",
+        "reason": {
+          "text": "사전 계획된 중간 분석에서 무용성으로 중단되었다(1차 평가변수 HR 1.05).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S40",
+            "S19"
+          ],
+          "note": "ESC 보도자료 기준."
+        },
+        "source_ids": [
+          "S40",
+          "S19"
+        ]
+      },
+      {
+        "program": "milvexian LIBREXIA-STROKE(NCT05702034)",
+        "stage_stopped": "3상",
+        "reason": {
+          "text": "J&J는 2026-12-14에 1차 평가변수(재발 뇌졸중 감소)를 충족하지 못했다고 발표했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S39",
+            "S17"
+          ],
+          "note": "회사 발표 원문, 상세 결과 미공개."
+        },
+        "source_ids": [
+          "S39",
+          "S17"
+        ]
+      },
+      {
+        "program": "abelacimab ASTER(NCT05171049)와 MAGNOLIA(NCT05171075)",
+        "stage_stopped": "3상",
+        "reason": {
+          "text": "ClinicalTrials.gov에 스폰서 결정으로 종료(각각 2026-02-04, 2026-04-10 완료일)로 기재되었다. Fierce Biotech는 데이터 검토에서 apixaban을 이기지 못할 가능성이 제기되었다고 보도했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S21",
+            "S22",
+            "S42"
+          ],
+          "note": "종료 사유는 2차 보도이며 Novartis 원문은 열람하지 못했다. 결과 공개 자료는 확인하지 못했다."
+        },
+        "source_ids": [
+          "S21",
+          "S22",
+          "S42"
+        ]
+      },
+      {
+        "program": "SHR2285 NCT05203705, frunexian NCT05040776",
+        "stage_stopped": "2상",
+        "reason": {
+          "text": "ClinicalTrials.gov에 각각 TERMINATED, WITHDRAWN으로 기재된다. 종료 사유는 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S27",
+            "S28"
+          ]
+        },
+        "source_ids": [
+          "S27",
+          "S28"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "뇌졸중 2차 예방은 asundexian 승인으로 선점되어 신규 진입 여지가 좁다. 승인 근거의 장기 안전성과 milvexian 실패 원인 규명이 경쟁 구도를 가른다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S2",
+          "S39"
+        ]
+      },
+      {
+        "text": "심방세동은 asundexian 실패와 milvexian, abelacimab, cenvacibart 3상이 맞물려 2027년 1분기 milvexian 결과 이후에 진입 판단이 가능해진다. 항체 모달리티의 월 1회 투여는 소분자 대비 차별 지점이다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S18",
+          "S20",
+          "S32",
+          "S5"
+        ]
+      },
+      {
+        "text": "암 관련 혈전은 abelacimab이 빠졌고 Regeneron 3상이 시작되어 비어 있는 범위가 줄었다. 승인 FXI 약물은 없다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S21",
+          "S34",
+          "S35"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "milvexian LIBREXIA-AF 결과(2027년 1분기 예정)",
+        "why_it_matters": "심방세동에서 경구 FXIa 억제가 apixaban 대비 효능과 출혈을 어떻게 가르는지 결정한다. 음성이면 asundexian OCEANIC-AF와 함께 계열의 심방세동 가치가 약해지고, 양성이면 최대 적응증이 열린다.",
+        "expected_date": "2027-03-31(추정)",
+        "source_ids": [
+          "S39",
+          "S18"
+        ]
+      },
+      {
+        "event": "abelacimab LILAC-TIMI 76 결과",
+        "why_it_matters": "경구 항응고제 부적합 심방세동에서 항체 모달리티의 첫 3상 효능 자료다. Fierce Biotech는 Novartis가 2028년 허가 신청을 계획한다고 보도했다(2차 보도).",
+        "expected_date": "2027-12-30 이후(주 평가 완료 예정)",
+        "source_ids": [
+          "S20",
+          "S41",
+          "S42"
+        ]
+      },
+      {
+        "event": "Sunharbo 시판 후 안전성과 판매 시작",
+        "why_it_matters": "실사용에서 고령과 DAPT 병용 출혈 신호가 확인되면 안전성 축과 후발 약물 가치가 달라진다.",
+        "expected_date": "미확인",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "eXIthera Pharmaceuticals",
+        "country": "미확인",
+        "stage": "frunexian(EP-7041) 정맥 소분자 FXIa 억제제, COVID-19 ICU 2상 철회",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S28"
+          ]
+        },
+        "source_ids": [
+          "S28"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2025-02-11",
+        "licensor": "Anthos Therapeutics 주주(인수 대상)",
+        "licensee": "Novartis",
+        "asset": "Anthos 전사 인수(abelacimab 포함)",
+        "upfront": "USD 925 million(종결 시 지급, 통상 조정 대상)",
+        "milestones": "규제와 매출 마일스톤 최대 USD 2.15 billion",
+        "terms_disclosed": true,
+        "certainty": "confirmed",
+        "source_ids": [
+          "S41"
+        ],
+        "deal_type": "acquisition",
+        "value_total": "최대 USD 3.075 billion(선급 9.25억 + 마일스톤 최대 21.5억)",
+        "date_precision": "day",
+        "note": "Novartis 보도자료 원문을 열람했다. 후보 파일의 선급 9.25억과 총 최대 30.75억은 원문 합산과 일치했다. 회사 전체 인수이며 이 금액을 F11 타깃의 가치로 쓰지 않는다. 종결은 원문에서 2025년 상반기 예상으로 적혀 있고 종결 확인 문서는 열람하지 못했다. 이후 ASTER와 MAGNOLIA가 종료되어 마일스톤 지급 가능성이 달라졌다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "미조회",
+      "note": "Amass와 Firecrawl 한도 소진 안내에 따라 특허를 조회하지 않았다. 승인 약물 asundexian의 Orange Book 등재 특허를 포함해 특허 정보는 비어 있다. 자유실시 분석이 아니다."
+    },
+    "thesis_breakers": [
+      {
+        "text": "milvexian LIBREXIA-AF가 apixaban 대비 효능에서 음성이면 경구 FXIa 억제의 심방세동 가설이 약해진다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S39",
+          "S18",
+          "S5"
+        ]
+      },
+      {
+        "text": "milvexian LIBREXIA-STROKE 상세 결과가 asundexian 효과를 환자 구성이나 우연으로 설명하게 되면 승인 근거의 재현성 의문이 커진다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S39",
+          "S3"
+        ]
+      },
+      {
+        "text": "실사용에서 승인 약물의 출혈이 라벨 3상 수준을 넘으면 계열 안전성 가설이 흔들린다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "milvexian LIBREXIA-AF 1차 결과",
+        "expected_date": "2027-03-31",
+        "certainty": "estimate",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "event": "milvexian LIBREXIA-STROKE 상세 발표(학회 미정)",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S39"
+        ]
+      },
+      {
+        "event": "Sunharbo 미국 출시와 라벨 갱신",
+        "expected_date": "미확인",
+        "certainty": "unverified",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "같은 FXIa 억제 기전에서 asundexian은 성공하고 milvexian은 실패한 원인이 용량과 노출, 환자 구성, 우연 중 무엇인지 LIBREXIA-STROKE 상세 자료로 설명되었는가.",
+      "심방세동에서 asundexian이 열세였던 원인이 억제 깊이 부족인지 기전 한계인지, 항체 모달리티의 3상에서 달라질 근거가 있는가.",
+      "대상 자산이 뇌졸중, 심방세동, 암 관련 혈전, 정형외과 VTE 예방 중 어느 범위를 노리는지, 범위별 근거 수준(상, 중, 하)을 구분해 평가했는가.",
+      "승인 약물 Sunharbo 라벨의 고위험 부분집단 출혈(투여 90일, 75세 초과, DAPT 병용)을 후발 약물이 어떻게 줄일 수 있는가.",
+      "Regeneron이 3상 9건으로 선점한 적응증에서 신규 자산이 이길 근거(투여 간격, 출혈, 효능)는 무엇이고 시험 간 직접 비교 수치로 주장하지 않았는가.",
+      "abelacimab ASTER와 MAGNOLIA 종료 사유가 효능 부족인지 전략 변경인지 Novartis 원문으로 확인했는가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "F11은 임상적으로 검증된 표적인가.",
+        "answer_logic": {
+          "text": "부분적으로 그렇다. 뇌졸중 2차 예방에서 asundexian이 무작위 3상 1차 평가변수를 충족하고 FDA 승인을 받았다. 그러나 같은 기전의 milvexian은 같은 적응증 3상에서 1차 평가변수를 충족하지 못했고 심방세동 3상(asundexian)은 실패했다. 적응증과 약물 단위로 판단해야 한다. 시험 간 수치는 직접 비교가 아니다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S3",
+            "S2",
+            "S39",
+            "S5"
+          ]
+        },
+        "source_ids": [
+          "S3",
+          "S2",
+          "S39",
+          "S5"
+        ]
+      },
+      {
+        "question": "Novartis의 Anthos 인수 금액은 abelacimab의 가치인가.",
+        "answer_logic": {
+          "text": "아니다. 선급 9.25억 달러와 마일스톤 최대 21.5억 달러(총 최대 30.75억 달러)는 Anthos 전사 인수 조건이다. 이후 암 관련 혈전 3상 2건이 종료되어 마일스톤 지급 가능성은 달라졌다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41",
+            "S21",
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S41",
+          "S21",
+          "S22"
+        ]
+      },
+      {
+        "question": "FXI 결핍 환자 자료가 안전성을 보장하는가.",
+        "answer_logic": {
+          "text": "보장하지 않는다. 중증 결핍 환자의 허혈성 뇌졸중과 정맥 혈전 감소가 관찰되었으나 단일 연구군의 소규모 관찰 자료이고 출혈 표현형의 상세는 확인하지 못했다. 약물 투여 시 고위험 부분집단 출혈은 라벨에 기재되어 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S12",
+            "S13",
+            "S1"
+          ]
+        },
+        "source_ids": [
+          "S12",
+          "S13",
+          "S1"
+        ]
+      },
+      {
+        "question": "Open Targets 연관 점수를 임상 성공확률로 쓸 수 있는가.",
+        "answer_logic": {
+          "text": "쓸 수 없다. Open Targets 점수는 연관 근거의 강도다. 이 문서에서 asundexian 승인은 Open Targets가 아닌 FDA 원문으로 확인했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S44",
+            "S2"
+          ]
+        },
+        "source_ids": [
+          "S44",
+          "S2"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "Drugs@FDA NDA 221291(asundexian, Sunharbo)",
+        "type": "규제 문서",
+        "vendor_or_source": "FDA",
+        "note": "승인서한, 라벨, 승인 패키지(리뷰 문서 포함)가 게시되어 있다.",
+        "source_ids": [
+          "S2",
+          "S1"
+        ]
+      },
+      {
+        "name": "SIGNOR P03951 (F11)",
+        "type": "신호 연결 데이터베이스",
+        "vendor_or_source": "SIGNOR",
+        "note": "F11 관련 6행.",
+        "source_ids": [
+          "S48"
+        ]
+      },
+      {
+        "name": "Reactome R-HSA-9935598, R-HSA-9769743, R-HSA-9769739",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "Open Targets가 연결한 응고 경로.",
+        "source_ids": [
+          "S45",
+          "S46",
+          "S47"
+        ]
+      },
+      {
+        "name": "Open Targets Platform 26.12 F11",
+        "type": "표적 통합 데이터베이스",
+        "vendor_or_source": "Open Targets",
+        "note": "연관 질환 296건, tractability, 약물 후보 7건. 승인 약물 반영 누락이 있다.",
+        "source_ids": [
+          "S44"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "41985132",
+        "title": "Asundexian for Secondary Stroke Prevention (OCEANIC-STROKE)",
+        "why": "승인 근거 3상. 허혈성 뇌졸중 HR 0.74",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "pmid": "39225267",
+        "title": "Asundexian versus Apixaban in Patients with Atrial Fibrillation (OCEANIC-AF)",
+        "why": "같은 약물의 심방세동 3상 실패",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "pmid": "39842011",
+        "title": "Abelacimab versus Rivaroxaban in Patients with Atrial Fibrillation (AZALEA-TIMI 71)",
+        "why": "항체 모달리티의 출혈 감소 2상",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "35385695",
+        "title": "PACIFIC-AF, asundexian 용량 탐색 2상",
+        "why": "FXIa 억제율과 소분자 용량 근거",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "34780683",
+        "title": "Milvexian for the Prevention of Venous Thromboembolism (AXIOMATIC-TKR)",
+        "why": "milvexian 용량 반응과 VTE 2상",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "25482425",
+        "title": "Factor XI antisense oligonucleotide for prevention of venous thrombosis",
+        "why": "FXI 감소 가설의 첫 임상 증거(안티센스)",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "34297496",
+        "title": "Abelacimab for Prevention of Venous Thromboembolism (ANT-005 TKA)",
+        "why": "항체의 VTE 예방 2상",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "18268095",
+        "title": "Reduced incidence of ischemic stroke in patients with severe factor XI deficiency",
+        "why": "인간 유전학 근거(뇌졸중)",
+        "source_ids": [
+          "S12"
+        ]
+      },
+      {
+        "pmid": "21057700",
+        "title": "Patients with severe factor XI deficiency have a reduced incidence of deep-vein thrombosis",
+        "why": "인간 유전학 근거(정맥 혈전)",
+        "source_ids": [
+          "S13"
+        ]
+      },
+      {
+        "pmid": "31935028",
+        "title": "Effect of Osocimab in Preventing VTE Among Patients Undergoing Knee Arthroplasty (FOXTROT)",
+        "why": "osocimab 2상과 항체 모달리티 선행 연구",
+        "source_ids": [
+          "S10"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "V1 전체(구분 없음)",
+      "category": "전체(구분 없음)",
+      "description": {
+        "text": "F11은 약물 선택을 가르는 변이 구분이 없다. 약물과 적응증 구분은 variants가 아니라 by_scope(모달리티, 적응증)로 적었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S44",
+          "S1"
+        ]
+      },
+      "biomarker": "별도 바이오마커 선별 없음. 임상 진단과 영상 기준으로 선별한다.",
+      "modalities": [
+        "경구 소분자",
+        "항체",
+        "안티센스"
+      ],
+      "source_ids": [
+        "S44",
+        "S1",
+        "S3"
+      ],
+      "note": "FXI 결핍은 약물 대상이 아니라 인간 유전학 근거이며 변이로 분리하지 않았다."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "type": "fda_label",
+      "value": "NDA221291",
+      "title": "Sunharbo (asundexian) 처방정보 라벨, openFDA 효력일 2026-11-09, 승인 패키지 게시 2026-12-03",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221291Orig1s000lbl.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S2",
+      "type": "fda_approval",
+      "value": "NDA221291",
+      "title": "Drugs@FDA NDA 221291 asundexian(Sunharbo, Bayer HealthCare) 승인서한, 제출 상태 승인일 2026-11-09, 우선심사, Type 1 신규 분자 물질",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221291Orig1s000ltr.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "41985132",
+      "title": "Asundexian for Secondary Stroke Prevention (OCEANIC-STROKE, N Engl J Med 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41985132/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "41614533",
+      "title": "Rationale, design and baseline characteristics of participants in the OCEANIC-STROKE trial of FXIa inhibition (Eur Stroke J 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41614533/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "39225267",
+      "title": "Asundexian versus Apixaban in Patients with Atrial Fibrillation (OCEANIC-AF, N Engl J Med 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39225267/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "35385695",
+      "title": "Safety of the oral factor XIa inhibitor asundexian compared with apixaban in patients with atrial fibrillation (PACIFIC-AF, Lancet 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35385695/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "34780683",
+      "title": "Milvexian for the Prevention of Venous Thromboembolism (AXIOMATIC-TKR, N Engl J Med 2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34780683/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "39842011",
+      "title": "Abelacimab versus Rivaroxaban in Patients with Atrial Fibrillation (AZALEA-TIMI 71, N Engl J Med 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39842011/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "34297496",
+      "title": "Abelacimab for Prevention of Venous Thromboembolism (ANT-005 TKA, N Engl J Med 2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34297496/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "31935028",
+      "title": "Effect of Osocimab in Preventing Venous Thromboembolism Among Patients Undergoing Knee Arthroplasty: The FOXTROT Randomized Clinical Trial (JAMA 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31935028/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "25482425",
+      "title": "Factor XI antisense oligonucleotide for prevention of venous thrombosis (N Engl J Med 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25482425/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "18268095",
+      "title": "Reduced incidence of ischemic stroke in patients with severe factor XI deficiency (Blood 2008)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18268095/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "21057700",
+      "title": "Patients with severe factor XI deficiency have a reduced incidence of deep-vein thrombosis (Thromb Haemost 2011)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21057700/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "19630775",
+      "title": "Factor XI deficiency in humans (J Thromb Haemost 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19630775/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S15",
+      "type": "nct",
+      "value": "NCT05686070",
+      "title": "A Study to Test Asundexian for Preventing a Stroke Caused by a Clot in Participants After an Acute Ischemic Stroke or High-risk TIA (OCEANIC-STROKE)",
+      "url": "https://clinicaltrials.gov/study/NCT05686070",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S16",
+      "type": "nct",
+      "value": "NCT05643573",
+      "title": "A Study to Learn How Well the Study Treatment Asundexian Works and How Safe it is Compared to Apixaban to Prevent Stroke in AF (OCEANIC-AF), 상태 TERMINATED",
+      "url": "https://clinicaltrials.gov/study/NCT05643573",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT05702034",
+      "title": "A Study of Milvexian in Participants After an Acute Ischemic Stroke or High-Risk Transient Ischemic Attack (LIBREXIA-STROKE), 상태 COMPLETED",
+      "url": "https://clinicaltrials.gov/study/NCT05702034",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT05757869",
+      "title": "A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation (LIBREXIA-AF), 상태 ACTIVE_NOT_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05757869",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT05754957",
+      "title": "A Study of Milvexian in Participants After a Recent Acute Coronary Syndrome (LIBREXIA-ACS), 상태 COMPLETED",
+      "url": "https://clinicaltrials.gov/study/NCT05754957",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT05712200",
+      "title": "Study to evaLuate the effIcacy and Safety of abeLacimab in High-risk Patients With Atrial Fibrillation Who Have been deemed unsuitable for Oral anticoagulation (LILAC-TIMI 76), 상태 RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT05712200",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT05171049",
+      "title": "A Study Comparing Abelacimab to Apixaban in the Treatment of Cancer-associated VTE (ASTER), 상태 TERMINATED, 중단 사유 Sponsor decision",
+      "url": "https://clinicaltrials.gov/study/NCT05171049",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT05171075",
+      "title": "A Study Comparing Abelacimab to Dalteparin in the Treatment of Gastrointestinal/Genitourinary Cancer and Associated VTE (MAGNOLIA), 상태 TERMINATED, 중단 사유 Sponsor decision",
+      "url": "https://clinicaltrials.gov/study/NCT05171075",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT07739888",
+      "title": "Study to Evaluate the efficacy and Safety of Abelacimab in High-risk Patients With Atrial Fibrillation Who Have Been Deemed Unsuitable for Oral Anticoagulation (Novartis), 상태 NOT_YET_RECRUITING",
+      "url": "https://clinicaltrials.gov/study/NCT07739888",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT01713361",
+      "title": "Active Comparator-Controlled Study to Assess Safety and Efficacy of ISIS-FXIRx in Total Knee Arthroplasty",
+      "url": "https://clinicaltrials.gov/study/NCT01713361",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT04534114",
+      "title": "Factor XI LICA to Reduce Events Such as Heart Attack and Stroke in Patients Whose Kidneys Are no Longer Able to Work as They Should and Require Dialysis (fesomersen, BAY2976217, 2상 COMPLETED)",
+      "url": "https://clinicaltrials.gov/study/NCT04534114",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT04523220",
+      "title": "Study to Investigate the Safety of a Drug Called Osocimab at Low and High Doses in Adult Patients With Kidney Failure Requiring Regular Hemodialysis (2상 COMPLETED)",
+      "url": "https://clinicaltrials.gov/study/NCT04523220",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT05203705",
+      "title": "Clinical Study on the Efficacy and Safety of Multiple Oral Administrations of SHR2285 (2상 TERMINATED)",
+      "url": "https://clinicaltrials.gov/study/NCT05203705",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT05040776",
+      "title": "COVID-19 ThromboprophylaXis Study of Novel FXIa Inhibitor Frunexian (EP-7041) in ICU (2상 WITHDRAWN)",
+      "url": "https://clinicaltrials.gov/study/NCT05040776",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT06454630",
+      "title": "A Trial to Learn How Well REGN7508 Works for Preventing Blood Clots After a Knee Replacement in Adult Participants (2상 COMPLETED)",
+      "url": "https://clinicaltrials.gov/study/NCT06454630",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT07015905",
+      "title": "REGN7508 Versus Apixaban and Enoxaparin for Thromboprophylaxis After Total Knee Arthroplasty in Adults (3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07015905",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT07213778",
+      "title": "REGN7508 Versus Acetylsalicylic Acid (ASA) for Venous Thromboprophylaxis After Total Knee Arthroplasty (3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07213778",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT07626411",
+      "title": "Stroke and Systemic Embolism Prevention in Adult Participants With Atrial Fibrillation (REGN7508 vs apixaban, 3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07626411",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT07430956",
+      "title": "Stroke and Systemic Embolism Prevention in Adult Participants With Atrial Fibrillation for Whom Oral Anticoagulation is Unsuitable (REGN7508, REGN9933, 3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07430956",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07410117",
+      "title": "REGN7508 in Adult Participants for Prevention of Cancer-Associated Thrombosis (3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07410117",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT07493304",
+      "title": "Treatment and Secondary Prevention of Venous Thromboembolism (VTE) in Adult Participants With Solid and Hematologic Malignancies (cenvacibart vs apixaban, 3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07493304",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT07697599",
+      "title": "Venous Thromboembolism (VTE) Prophylaxis With REGN7508 and REGN9933 in Adult and Adolescent Participants (3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07697599",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S37",
+      "type": "nct",
+      "value": "NCT07318610",
+      "title": "Reducing Adverse Vascular Outcomes With Factor XI Inhibition in Adult Participants With Peripheral Artery Disease (3상 RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07318610",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S38",
+      "type": "nct",
+      "value": "NCT07876492",
+      "title": "A Study to Evaluate Cenvacibart (REGN7508) for Secondary Stroke Prevention in Adult Participants (3상 NOT_YET_RECRUITING)",
+      "url": "https://clinicaltrials.gov/study/NCT07876492",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S39",
+      "type": "company_release",
+      "value": "2026-12-14",
+      "title": "Johnson & Johnson, Update on LIBREXIA STROKE trial (2026-12-14), 원문 열람",
+      "url": "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S40",
+      "type": "press",
+      "value": "2026-08-29",
+      "title": "European Society of Cardiology 보도자료, Milvexian did not reduce cardiovascular events in the LIBREXIA ACS trial (ESC Congress 2026, N Engl J Med 동시 게재), 원문 열람",
+      "url": "https://escardio.org/news/press/press-releases/milvexian-did-not-reduce-cardiovascular-events-in-the-librexia-acs-trial/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S41",
+      "type": "company_release",
+      "value": "2025-02-11",
+      "title": "Novartis, agreement to acquire Anthos Therapeutics for USD 925 million upfront (2025-02-11), 원문 열람",
+      "url": "https://www.novartis.com/news/media-releases/novartis-bolsters-late-stage-cardiovascular-pipeline-agreement-acquire-anthos-therapeutics-usd-925-million-upfront",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S42",
+      "type": "press",
+      "value": "2026-04-22",
+      "title": "Fierce Biotech, Novartis narrows focus for anticoagulant after failure to best Eliquis in phase 3 trial (2026-04-22), 2차 보도, 원문 열람",
+      "url": "https://www.fiercebiotech.com/biotech/novartis-narrows-focus-anticoagulant-once-anchored-anthos-spinout",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S43",
+      "type": "company_release",
+      "value": "2025-11-08",
+      "title": "Regeneron, Phase 2 trials demonstrating antithrombotic effect of two novel Regeneron factor XI antibodies presented at AHA 2025 and published in The Lancet (2025-11-08), 원문 열람",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/phase-2-trials-demonstrating-antithrombotic-effect-two-novel",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S44",
+      "type": "open_targets",
+      "value": "ENSG00000088926",
+      "title": "Open Targets Platform 26.12, F11 (ENSG00000088926)",
+      "url": "https://platform.opentargets.org/target/ENSG00000088926",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S45",
+      "type": "reactome",
+      "value": "R-HSA-9935598",
+      "title": "Reactome, FXIIa, PKa-dependent activation of coagulation pathway (R-HSA-9935598), Open Targets 연결 경로",
+      "url": "https://reactome.org/content/detail/R-HSA-9935598",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S46",
+      "type": "reactome",
+      "value": "R-HSA-9769743",
+      "title": "Reactome, Amplification and propagation of coagulation cascade (R-HSA-9769743), Open Targets 연결 경로",
+      "url": "https://reactome.org/content/detail/R-HSA-9769743",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "reactome",
+      "value": "R-HSA-9769739",
+      "title": "Reactome, Regulation of clotting cascade (R-HSA-9769739), Open Targets 연결 경로",
+      "url": "https://reactome.org/content/detail/R-HSA-9769739",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "S48",
+      "type": "signor",
+      "value": "P03951",
+      "title": "SIGNOR getData P03951 (F11), 관여 행 6건, 조회 2026-12-25",
+      "url": "https://signor.uniroma2.it/getData.php?id=P03951&organism=9606",
+      "accessed": "2026-12-25"
+    }
+  ]
+}
