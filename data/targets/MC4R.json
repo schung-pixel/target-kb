@@ -479,7 +479,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "단일군 공개 3상이 승인 근거인 범위(POMC/PCSK1, LEPR)는 기준상 하다. POMC/PCSK1 1년 시점 10% 이상 체중 감소 8/10명(80%), LEPR 5/11명(46%).",
@@ -531,7 +531,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "가장 앞선(승인) 범위인 후천성 HO는 상, BBS는 중, 단일군 승인 범위(POMC/PCSK1, LEPR)와 EMANATE 범위는 하로 제안한다. 규칙 8에 따라 가장 낮은 범위를 대표로 두었다. MC4R 이형접합(V4)은 직접 작용제 자료가 없어 대표에서 제외했다. BBS의 52주 10% 평가변수는 공개 기간 단일군 분석이라 중으로 낮춰 적었다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(후천성 HO(V6), 상)의 등급이며, 가장 낮은 범위(POMC/PCSK1 및 LEPR 결핍(V1, V2), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선(승인) 범위인 후천성 HO는 상, BBS는 중, 단일군 승인 범위(POMC/PCSK1, LEPR)와 EMANATE 범위는 하로 제안한다. MC4R 이형접합(V4)은 직접 작용제 자료가 없어 대표에서 제외했다. BBS의 52주 10% 평가변수는 공개 기간 단일군 분석이라 중으로 낮춰 적었다.",
         "by_scope": [
           {
             "scope_type": "variant",
@@ -549,7 +549,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V6"
             ]
@@ -609,7 +609,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V5"
             ],
@@ -643,7 +643,7 @@
           },
           "lowest": {
             "grade": "하",
-            "scope": "POMC/PCSK1 및 LEPR 결핍(V1, V2), 그 밖의 경로 결함(V5)"
+            "scope": "POMC/PCSK1 및 LEPR 결핍(V1, V2)"
           }
         }
       },
@@ -744,7 +744,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "후천성 HO(V6)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "후천성 HO(V6)"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -832,7 +842,17 @@
             "representative": false,
             "note": "자료 없음 범위는 대표로 두지 않는다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "주사 펩타이드 작용제(setmelanotide)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "주사 펩타이드 작용제(setmelanotide)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1507,7 +1527,7 @@
       "note": "유전적 제거 근거는 있으나 약리적 작용제의 전임상 논문을 수집하지 못해 중으로 제안한다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "후천성 HO 무작위 3상에서 위약 대비 52주 BMI -18.40%(라벨)로 상이다. 단일군 공개 3상인 POMC/PCSK1, LEPR은 하, 이형접합 EMANATE는 음성이다.",
@@ -1532,7 +1552,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 가장 낮은 범위(V1, V2 단일군 승인 범위)를 두었다. 가장 앞선 승인 범위인 후천성 HO는 상이다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(후천성 HO(V6), 상)의 등급이며, 가장 낮은 범위(POMC/PCSK1, LEPR 결핍(V1, V2), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 승인 범위인 후천성 HO는 상이다.",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -1549,7 +1569,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V6"
           ]
@@ -1588,7 +1608,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1",
             "V2"
@@ -1640,7 +1660,7 @@
         },
         "lowest": {
           "grade": "하",
-          "scope": "POMC/PCSK1, LEPR 결핍(V1, V2), 이형접합 및 기타 경로 변이(V5)"
+          "scope": "POMC/PCSK1, LEPR 결핍(V1, V2)"
         }
       }
     },

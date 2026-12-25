@@ -679,7 +679,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "TED에서는 teprotumumab이 무작위 이중맹검 2상(NCT01868997)과 독립된 3상 OPTIC(NCT03298867)에서 연속 충족했고, 라벨의 근거 연구로 FDA 승인(2020-01-21)을 받았다. 라벨 기준 proptosis responder rate는 연구 1에서 71% 대 20%, 연구 2에서 83% 대 10%였다.",
@@ -747,7 +747,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표 범위는 판단이 갈릴 때 낮은 쪽을 택한다는 규칙에 따라 종양 용도의 하로 두었다. TED 범위만 보면 상이다. 인간 유전학 기둥의 상향 보정은 쓰지 않았다(유전학 근거는 적응증 지지가 아니라 생식세포 인과다).",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(갑상선 안병증(TED, 활동성과 만성), 상)의 등급이며, 가장 낮은 범위(고형암(NSCLC, 췌장암, 대장암, 육종, 부신피질암), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). TED 범위만 보면 상이다. 인간 유전학 기둥의 상향 보정은 쓰지 않았다(유전학 근거는 적응증 지지가 아니라 생식세포 인과다).",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -766,7 +766,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "indication",
@@ -786,7 +786,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "종양 용도의 대조군 비교 자료는 있으나 표적 가설은 지지되지 않았다. 등급 정의에 음성 무작위 결과 칸이 없어 하로 제안."
           },
           {
@@ -923,10 +923,20 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "갑상선 안병증(TED)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "고형암"
+          }
+        }
       },
       "safety": {
-        "grade": "중",
+        "grade": "하",
         "rationale": [
           {
             "text": "TED 승인 약물 라벨에 경고와 주의가 있다. TEPEZZA는 합산 연구에서 청력 장애 10% 대 0%, 고혈당 10% 대 1%, 근육 경련 25% 대 7%였고, LUMVOA는 청력 장애 15% 대 6%, 고혈당 13% 대 5%, 근육 경련 40% 대 7%였다. 두 라벨 모두 염증성 장질환 악화, 청력 손상(영구적일 수 있음), 뇌병증을 경고한다. 상자 경고는 없다.",
@@ -981,7 +991,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "독성에 따른 치료 중단율이 10% 미만인지는 이번 조회에서 라벨의 중단율로 확인하지 못해 기준 충족 여부가 갈린다. 규칙상 낮은 쪽은 하이나, 상자 경고가 없고 라벨상 관리 가능한 독성으로 서술되어 중으로 제안했다. 셔틀 용도는 안전성 자료가 없어 by_scope에 적었으며 대표는 TED(중)다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(혈뇌장벽 전달 수용체, 하)의 등급이며, 가장 앞선 범위(갑상선 안병증(TED), 단기 정맥 투여, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 독성에 따른 치료 중단율이 10% 미만인지는 이번 조회에서 라벨의 중단율로 확인하지 못해 기준 충족 여부가 갈린다. 규칙상 낮은 쪽은 하이나, 상자 경고가 없고 라벨상 관리 가능한 독성으로 서술되어 중으로 제안했다. 셔틀 용도는 안전성 자료가 없어 by_scope에 적었으며 대표는 TED(중)다.",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -998,7 +1008,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "indication",
@@ -1032,10 +1042,20 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "자료 없음에 가깝다. 축 등급에 자료 없음이 없어 하로 잠정 제안."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "갑상선 안병증(TED), 단기 정맥 투여"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "혈뇌장벽 전달 수용체"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1151,7 +1171,17 @@
             "representative": false,
             "note": "상 가능성이 있으나 임상 근거 부족으로 낮은 쪽 중."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "갑상선 안병증(TED)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "고형암"
+          }
+        }
       }
     }
   },
@@ -1776,7 +1806,17 @@
           ],
           "representative": true
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "IGF1 저항성 성장 지연(생식세포 기능 상실, 유전자와 질환의 인과)"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "IGF1 저항성 성장 지연(생식세포 기능 상실, 유전자와 질환의 인과)"
+        }
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1826,7 +1866,7 @@
       "note": "유전적 제거와 약리 억제 모두 근거는 있으나 독립 모델 재현은 이번 조회에서 확인하지 못해 중으로 제안. 셔틀 용도의 전임상(Grabody-B 마우스 파킨슨병 모델)은 임상 PoC 절과 modality_fit에 적었다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "TED는 무작위 3상 충족과 승인으로 상이다(teprotumumab, veligrotug).",
@@ -1871,7 +1911,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "범위별로 상, 하, 하다. 낮은 쪽을 대표로 둔다는 규칙에 따라 하.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(TED, 상)의 등급이며, 가장 낮은 범위(고형암, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 범위별로 상, 하, 하다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1888,7 +1928,7 @@
               ]
             }
           ],
-          "representative": false
+          "representative": true
         },
         {
           "scope_type": "indication",
@@ -1909,7 +1949,7 @@
               ]
             }
           ],
-          "representative": true
+          "representative": false
         },
         {
           "scope_type": "modality",
@@ -1927,7 +1967,17 @@
           ],
           "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "TED"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "고형암"
+        }
+      }
     },
     "animal_model_limits": [
       {

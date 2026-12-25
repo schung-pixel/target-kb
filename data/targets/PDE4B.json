@@ -739,7 +739,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "PDE4B 선호 억제 nerandomilast는 무작위 3상 FIBRONEER-IPF와 FIBRONEER-ILD에서 52주 FVC 변화 1차 평가변수를 충족했고(18mg군 대 위약 차 68.8ml와 67.2ml) FDA 승인을 받았다.",
@@ -788,7 +788,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "아형별 귀속이 갈리면 낮은 쪽으로 적었다. PDE4B 선호 경구 억제는 상 후보이나 PDE4B 귀속 불확실성 때문에 대표는 중이다. 사용자 확정이 필요하다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(PDE4B 선호 경구 억제(nerandomilast), 상)의 등급이며, 가장 낮은 범위(PDE3/4 이중 흡입 억제(ensifentrine 등), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 아형별 귀속이 갈리면 낮은 쪽으로 적었다. PDE4B 선호 경구 억제는 상 후보이나 PDE4B 귀속 불확실성 때문에 대표는 중이다. 사용자 확정이 필요하다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -807,7 +807,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ],
@@ -830,7 +830,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V2"
             ],
@@ -870,7 +870,7 @@
         }
       },
       "competition": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "승인 약물은 4개다: nerandomilast(2025-10-07), ensifentrine(2024-06-26), roflumilast, apremilast. 본 조회에서 PDE4B 선호 약물 중 3상 경쟁 프로그램은 nerandomilast 자체뿐이다.",
@@ -909,7 +909,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "집계 기준일 2026-12-24, ClinicalTrials.gov 약물명 검색(nerandomilast, ensifentrine, TQC3721, HRS-9821, HSK39004, tanimilast, orismilast)과 FDA 승인 조회. 대형 제약사 보유: Boehringer Ingelheim, GSK, AstraZeneca, Merck Sharp & Dohme, Amgen. 모달리티별로 갈려 낮은 쪽(PDE4B 선호 경구, 중)을 대표로 했다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(PDE3/4 이중 흡입 억제, 상)의 등급이며, 가장 낮은 범위(PDE4B 선호 경구 억제, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범).",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -926,7 +926,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
@@ -947,7 +947,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V2"
             ]
@@ -973,7 +973,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "PDE3/4 이중 흡입 억제"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "PDE4B 선호 경구 억제"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1079,7 +1089,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "PDE3/4 이중 흡입 억제(ensifentrine)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "PDE4B 선호 경구 억제(nerandomilast)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1166,7 +1186,17 @@
             ],
             "note": "판단이 갈려 중으로 적되 하 가능성을 검토 항목으로 남긴다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "PDE4B 선호 경구(섬유증)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "PDE4B 선호 경구(섬유증)"
+          }
+        }
       }
     }
   },
@@ -1692,7 +1722,17 @@
             "V3"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "하",
+          "scope": "정신질환(조현병, 우울증)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "정신질환(조현병, 우울증)"
+        }
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1809,7 +1849,17 @@
           ],
           "note": "대표 등급과 같아 대표는 V1로 둠."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "PDE4B 선호 경구(IPF, PPF)"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "PDE4B 선호 경구(IPF, PPF)"
+        }
+      }
     },
     "animal_model_limits": [
       {

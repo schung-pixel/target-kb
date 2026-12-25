@@ -1029,7 +1029,7 @@
         "note": "집계 규칙을 지켜 약물 단위로 세었고 연구자 주도 임상은 제외했다. 상은 경쟁이 치열하다는 뜻이다. 쿼리와 기준일은 competition.pipeline.note에 있다."
       },
       "safety": {
-        "grade": "중",
+        "grade": "하",
         "rationale": [
           {
             "text": "정상 심장에서의 on-target 독성이 라벨에 박스 경고로 들어 있다. trastuzumab은 증상성 심근 기능 이상이 병용 치료군에서 비투여군보다 4-6배 높고 안트라사이클린 병용 시 위험이 가장 크다. 평가와 중단 규칙으로 관리한다.",
@@ -1082,7 +1082,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "가장 진도가 앞선 모달리티인 항체 기준으로 중을 제안했다. ADC 기준으로 보면 간질성 폐질환 때문에 하에 가깝고, 변이 선택적 TKI는 야생형 EGFR 억제 부담이 적어 보이나 대조 자료가 없다. 판단이 갈려 낮은 쪽 후보까지 함께 적었다. 안전성 축은 상이 좋은 쪽이다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(항체약물접합체(간질성 폐질환), 하)의 등급이며, 가장 앞선 범위(단클론항체(심근병증 박스 경고, 관리 가능), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 진도가 앞선 모달리티인 항체 기준으로 중을 제안했다. ADC 기준으로 보면 간질성 폐질환 때문에 하에 가깝고, 변이 선택적 TKI는 야생형 EGFR 억제 부담이 적어 보이나 대조 자료가 없다. 판단이 갈려 낮은 쪽 후보까지 함께 적었다. 안전성 축은 상이 좋은 쪽이다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -1100,7 +1100,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "modality",
@@ -1118,9 +1118,19 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "단클론항체(심근병증 박스 경고, 관리 가능)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "항체약물접합체(간질성 폐질환)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -2244,7 +2254,17 @@
             "V4"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "증폭 또는 과발현"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "TKD 활성 변이"
+        }
+      }
     },
     "animal_model_limits": [
       {

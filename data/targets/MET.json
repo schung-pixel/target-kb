@@ -827,7 +827,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "MET 엑손 14 skipping capmatinib(GEOMETRY mono-1)과 tepotinib(VISION)은 단일군 반응률(미치료 68퍼센트, 57퍼센트)로 FDA 가속승인 후 정규 승인되었으나 무작위 대조 자료가 없다.",
@@ -872,7 +872,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표 범위는 가장 낮은 하(엑손 14 skipping, 과발현, 융합, 1차 증폭). 가장 앞선 범위(V5 EGFR TKI 내성 MET 증폭 병용)는 상이며 FDA 승인은 NDA 제출 단계, 중국 NMPA는 승인(2025-06).",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(EGFR TKI 내성 MET 증폭 또는 과발현, 상)의 등급이며, 가장 낮은 범위(MET 엑손 14 skipping, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범).",
         "by_scope": [
           {
             "scope_type": "variant",
@@ -892,7 +892,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -976,7 +976,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V5"
             ]
@@ -1107,7 +1107,17 @@
               "V5"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "MET 엑손 14 skipping"
+          },
+          "lowest": {
+            "grade": "상",
+            "scope": "MET 엑손 14 skipping"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -1207,7 +1217,17 @@
             "representative": false,
             "note": "개발 중단을 부른 사건이지만 attribution(on-target 여부)은 미해결이다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "소분자 MET TKI(capmatinib, tepotinib)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ADC(teliso-V)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1333,7 +1353,17 @@
             ],
             "note": "빈도와 근거가 얇아 상은 잠정이다."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "MET 융합과 1차 증폭"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "MET 엑손 14 skipping"
+          }
+        }
       }
     }
   },
@@ -2199,7 +2229,17 @@
           ],
           "representative": true
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "생식세포 MET 활성화 변이(유전성 유두상 신세포암)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "체세포 드라이버(엑손 14 skipping, 증폭)"
+        }
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -2244,7 +2284,7 @@
       "note": "유전적 제거와 약리 억제를 함께 보여주는 원문을 확인하지 못해 중으로 두었다. 상 후보이며 사용자 판단 필요."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "엑손 14 skipping은 GEOMETRY mono-1과 VISION 단일군 반응률(미치료 68퍼센트, 57퍼센트)이 근거다.",
@@ -2290,7 +2330,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표는 가장 낮은 하(엑손 14 skipping, 과발현, 융합). 가장 앞선 범위(V5 EGFR TKI 내성 MET 증폭)는 상.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(EGFR TKI 내성 MET 증폭 또는 과발현, 상)의 등급이며, 가장 낮은 범위(MET 엑손 14 skipping, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범).",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -2307,7 +2347,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ]
@@ -2369,12 +2409,22 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V5"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "EGFR TKI 내성 MET 증폭 또는 과발현"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "MET 엑손 14 skipping"
+        }
+      }
     },
     "animal_model_limits": [
       {

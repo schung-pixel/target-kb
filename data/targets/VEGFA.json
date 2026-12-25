@@ -817,7 +817,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "종양 기존 모달리티. bevacizumab이 무작위 3상에서 사전 설정된 평가변수를 충족했고(AVF2107g 전체생존 위험비 0.66, E4599 전체생존 위험비 0.79, IMbrave150 전체생존 위험비 0.58) FDA 승인(2004-02-26)을 받았다.",
@@ -877,7 +877,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "판단이 갈려 낮은 쪽(중)을 대표로 둔다. 종양과 안과 기존 모달리티는 상이다. 이중특이의 상 기준 중 '승인으로 확인'은 NMPA 승인이 있으나 한 나라에만 있으며, '독립된 두 번째 3상 재현'은 같은 개발사 임상이어서 독립 재현으로 보기 어렵다고 판단했다. 사용자 확정 필요.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(기존 항-VEGF 단일특이(종양 정맥 투여), 상)의 등급이며, 가장 낮은 범위(PD-(L)1 x VEGF 이중특이(종양), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 종양과 안과 기존 모달리티는 상이다. 이중특이의 상 기준 중 '승인으로 확인'은 NMPA 승인이 있으나 한 나라에만 있으며, '독립된 두 번째 3상 재현'은 같은 개발사 임상이어서 독립 재현으로 보기 어렵다고 판단했다. 사용자 확정 필요.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -898,7 +898,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -944,7 +944,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -1031,7 +1031,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -1075,12 +1075,22 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "기존 항-VEGF 단일특이(종양 정맥 투여)"
+          },
+          "lowest": {
+            "grade": "상",
+            "scope": "기존 항-VEGF 단일특이(종양 정맥 투여)"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1150,7 +1160,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ],
@@ -1194,12 +1204,22 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "기존 항-VEGF 안구 내 투여(안과, VEGF-A와 Ang-2 이중특이 faricimab 포함)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "기존 항-VEGF 단일특이(종양 정맥 투여)"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1315,7 +1335,17 @@
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "기존 항-VEGF 안구 내 투여(안과, VEGF-A와 Ang-2 이중특이 faricimab 포함)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "기존 항-VEGF 단일특이(종양 정맥 투여)"
+          }
+        }
       }
     }
   },
@@ -1964,7 +1994,7 @@
       "note": "유전적 제거와 약리 억제가 모두 표현형을 개선하고 독립 모델에서 재현되었다. 다만 개별 논문은 초록 수준에서만 확인했다."
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "종양 기존 모달리티와 안과 기존 모달리티는 무작위 3상 충족과 FDA 승인으로 상이다.",
@@ -2005,7 +2035,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표 범위는 이중특이(중)다. 판단이 갈려 낮은 쪽을 택했다. 사용자 확정 필요.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(기존 항-VEGF 단일특이(종양 정맥 투여), 상)의 등급이며, 가장 낮은 범위(PD-(L)1 x VEGF 이중특이(종양), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 대표 범위는 이중특이(중)다. 판단이 갈려 낮은 쪽을 택했다. 사용자 확정 필요.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -2024,7 +2054,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ]
@@ -2069,12 +2099,22 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "기존 항-VEGF 단일특이(종양 정맥 투여)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "PD-(L)1 x VEGF 이중특이(종양)"
+        }
+      }
     },
     "animal_model_limits": [
       {

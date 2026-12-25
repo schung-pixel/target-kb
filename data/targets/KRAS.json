@@ -1039,10 +1039,20 @@
               "V2"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "KRAS 변이 전체"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "G12D"
+          }
+        }
       },
       "safety": {
-        "grade": "중",
+        "grade": "하",
         "rationale": [
           {
             "text": "G12C 선택형 약물의 독성은 관리 가능한 수준이다. sotorasib은 간독성 27퍼센트(3등급 이상 16퍼센트)와 간질성 폐질환 2.2퍼센트가 경고 항목이고, adagrasib은 오심, 설사, 구토 89퍼센트(3등급 9퍼센트)와 QTc 연장이 경고 항목이며 CodeBreaK 200에서 3등급 이상 치료 관련 이상반응은 sotorasib 33퍼센트, docetaxel 40퍼센트였다.",
@@ -1095,7 +1105,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "가장 진도가 앞선 모달리티인 G12C 공유결합 소분자 기준으로 중이다. 다중 RAS(ON) 억제제는 독성이 더 넓어 하에 가까울 수 있으나 치료 중단율이 낮아 중으로 제안한다. 판단이 갈리는 지점이다. 분해제는 주입 관련 반응 80퍼센트(setidegrasib 1상)로 양상이 다르다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(다중 RAS(ON) 억제제, 하)의 등급이며, 가장 앞선 범위(G12C 선택형 공유결합 소분자, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 진도가 앞선 모달리티인 G12C 공유결합 소분자 기준으로 중이다. 판단이 갈리는 지점이다. 분해제는 주입 관련 반응 80퍼센트(setidegrasib 1상)로 양상이 다르다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -1113,7 +1123,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ]
@@ -1134,7 +1144,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1",
               "V2",
@@ -1142,10 +1152,20 @@
               "V4"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "G12C 선택형 공유결합 소분자"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "다중 RAS(ON) 억제제"
+          }
+        }
       },
       "differentiation": {
-        "grade": "중",
+        "grade": "하",
         "rationale": [
           {
             "text": "미충족은 명확하다. G12C NSCLC 2차 치료의 무진행생존이 5.5개월에서 5.6개월 수준이었고(Krascendo 1에서 divarasib 9.8개월로 개선), G12D 선택형 약물 효능은 췌장암 3상 이전이며, 대장암 G12C 병용은 KRYSTAL-10 실패와 CodeBreaK 300 전체생존 불확실이 남았다.",
@@ -1198,7 +1218,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "변이와 암종별로 갈려 하나의 등급이 어색한 축이다. G12C NSCLC만 보면 하에 가깝고, 비G12 변이와 비췌장암 RAS 변이만 보면 상에 가깝다. 판단이 갈려 낮은 쪽에 가까운 중으로 제안한다. 신규 진입 관점에서 상이 좋은 쪽이다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(G12C(NSCLC), 하)의 등급이며, 가장 앞선 범위(비G12 변이, 상)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 변이와 암종별로 갈려 하나의 등급이 어색한 축이다. G12C NSCLC만 보면 하에 가깝고, 비G12 변이와 비췌장암 RAS 변이만 보면 상에 가깝다. 신규 진입 관점에서 상이 좋은 쪽이다.",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -1216,7 +1236,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "variant",
@@ -1234,7 +1254,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -1260,7 +1280,17 @@
               "V4"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "비G12 변이"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "G12C(NSCLC)"
+          }
+        }
       }
     }
   },
@@ -2084,7 +2114,17 @@
             "V4"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "생식세포 RASopathy(Noonan 증후군 등)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "체세포 드라이버"
+        }
+      }
     },
     "preclinical": {
       "grade": "상",
@@ -2239,7 +2279,17 @@
             "V4"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "G12C"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "G12D"
+        }
+      }
     },
     "animal_model_limits": [
       {

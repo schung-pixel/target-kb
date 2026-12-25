@@ -293,7 +293,7 @@
         }
       },
       "competition": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "APRIL 선택 항체 범위는 FDA 승인 1건(sibeprenlimab)과 3상 1개(zigakibart BEYOND, 2027-08 1차 평가 완료 예정)이며, 2상 이하 약물은 MIL116, CLYM116 등이 있다.",
@@ -337,7 +337,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "집계 기준일 2026-12-24. 쿼리는 ClinicalTrials.gov의 IgA 신병증 조건과 각 약물명 검색. IgA 신병증 외 개발(루푸스, 중증근무력증, 막성 신병증 등)은 집계하지 않았다. 대표 범위는 판단이 갈릴 때 낮은 쪽 규칙을 적용했다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(BAFF/APRIL 이중 억제 융합단백질, 상)의 등급이며, 가장 낮은 범위(APRIL 선택 단일클론항체, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 집계 기준일 2026-12-24. 쿼리는 ClinicalTrials.gov의 IgA 신병증 조건과 각 약물명 검색. IgA 신병증 외 개발(루푸스, 중증근무력증, 막성 신병증 등)은 집계하지 않았다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -356,7 +356,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1"
             ],
@@ -378,13 +378,23 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ],
             "note": "모달리티 합산 시 상 기준 충족."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "BAFF/APRIL 이중 억제 융합단백질"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "APRIL 선택 단일클론항체"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -531,7 +541,17 @@
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "IgA 신병증 외 항체 매개 질환"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "IgA 신병증"
+          }
+        }
       }
     }
   },
@@ -1107,7 +1127,17 @@
           ],
           "note": "이 범위의 등급은 대표가 아니다. 대표는 IgA 신병증으로 두되 상위 모델에서 확인이 필요하다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "IgA 신병증"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "IgA 신병증"
+        }
+      }
     },
     "animal_model_limits": [
       {

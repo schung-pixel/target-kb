@@ -972,7 +972,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "제안, 사용자 확정 필요. 대표 범위는 APP 발현 억제(하). 가장 앞선 승인 범위(항 Aβ 항체)의 등급은 상이다(무작위 3상 2건 충족, FDA 외 EU, 일본, 중국, 한국 승인). BACE1 억제와 BBB 셔틀 항체도 하이다. 항체의 효과가 'APP 타깃' 가설인지 'Aβ 응집체 제거' 가설인지는 분리되지 않으므로 승인 범위의 상이 APP 발현 억제로 확장되지 않는다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(BACE1과 γ-secretase 억제(APP 가공 억제 소분자), 하)의 등급이며, 가장 앞선 범위(항 Aβ 항체(응집 Aβ 표적, lecanemab과 donanemab), 상)는 grade_range에 병기한다. 항체의 효과가 'APP 타깃' 가설인지 'Aβ 응집체 제거' 가설인지는 분리되지 않으므로 승인 범위의 상이 APP 발현 억제로 확장되지 않는다. 노드 등급은 2026-12-25 축별 규범의 예외로 가장 낮은 범위에 둔다. 가장 앞선 범위가 표적을 직접 조절하지 않는 하류, 간접 또는 대리 평가변수 근거여서, 이를 범위에서 제외할지에 대한 사용자 판단(검토 보고서 2절 a)을 기다린다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -1013,7 +1013,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ]
@@ -1033,7 +1033,7 @@
                 "note": "2상 cAPPricorn-1(CAA)은 결과 미공개."
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1",
               "V2",
@@ -1065,11 +1065,11 @@
         "grade_range": {
           "highest": {
             "grade": "상",
-            "scope": "항 Aβ 항체"
+            "scope": "항 Aβ 항체(응집 Aβ 표적, lecanemab과 donanemab)"
           },
           "lowest": {
             "grade": "하",
-            "scope": "APP 발현 억제, BACE1 억제, BBB 셔틀 항체"
+            "scope": "BACE1과 γ-secretase 억제(APP 가공 억제 소분자)"
           }
         }
       },
@@ -1207,7 +1207,17 @@
               "V1"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "항 Aβ 항체(IV와 피하 포함)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "APP 발현 억제(siRNA, ASO)"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -1334,7 +1344,17 @@
             ],
             "note": "맹검 합산 자료라 용량별 비교 불가."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "항 Aβ 항체"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "BACE1과 γ-secretase 억제"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1389,7 +1409,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1",
               "V5"
@@ -1432,7 +1452,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V1",
               "V2",
@@ -1440,7 +1460,17 @@
             ],
             "note": "대표 범위."
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "항 Aβ 항체"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "항 Aβ 항체"
+          }
+        }
       }
     }
   },
@@ -2168,7 +2198,17 @@
           ],
           "note": "대표 범위."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "우성 유전 조기발병 AD(APP 변이와 중복, 인과)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "Down 증후군 연관 AD"
+        }
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -2255,7 +2295,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "제안, 사용자 확정 필요. 대표 범위는 APP 발현 억제(하). 가장 앞선 승인 범위(항 Aβ 항체)의 등급은 상이다. 승인된 항체의 근거가 타깃 APP 저감 가설 전체로 일반화되지 않는다.",
+      "note": "노드 등급은 범위 중 가장 낮은 범위(BACE1 억제, 하)의 등급이며, 가장 앞선 범위(항 Aβ 항체, 상)는 grade_range에 병기한다. 승인된 항체의 근거가 타깃 APP 저감 가설 전체로 일반화되지 않는다. 노드 등급은 2026-12-25 축별 규범의 예외로 가장 낮은 범위에 둔다. 가장 앞선 범위가 표적을 직접 조절하지 않는 하류, 간접 또는 대리 평가변수 근거여서, 이를 범위에서 제외할지에 대한 사용자 판단(검토 보고서 2절 a)을 기다린다.",
       "by_scope": [
         {
           "scope_type": "modality",
@@ -2295,7 +2335,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ]
@@ -2314,7 +2354,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1",
             "V2",
@@ -2343,7 +2383,17 @@
             "V5"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "항 Aβ 항체"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "BACE1 억제"
+        }
+      }
     },
     "animal_model_limits": [
       {

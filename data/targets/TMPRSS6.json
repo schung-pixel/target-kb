@@ -428,7 +428,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "중",
         "rationale": [
           {
             "text": "PV에서 TMPRSS6 억제제의 대조 비교 자료는 divesiran 2상(이중맹검 위약 대조, 반응 88퍼센트 대 19퍼센트, 회사 발표 2차 보도)뿐이고 3상은 진행 중(sapablursen INTREPID, NCT07429266)이다.",
@@ -481,7 +481,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표는 가장 낮은 범위인 베타 지중해빈혈(하). 가장 앞선 PV 범위는 중으로 제안한다(2상, 이중맹검 위약 대조 결과가 2차 보도 수준). 3상 결과 전에는 상이 아니다. 인간 유전학 상향 보정은 인과가 약리 효과 증명이 아니라서 적용하지 않았다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(PV(사혈 의존), 중)의 등급이며, 가장 낮은 범위(베타 지중해빈혈(NTDT), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 인간 유전학 상향 보정은 인과가 약리 효과 증명이 아니라서 적용하지 않았다.",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -498,7 +498,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1"
             ],
@@ -519,7 +519,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V2"
             ],
@@ -665,7 +665,17 @@
               "V3"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "TMPRSS6 직접 억제 PV(안티센스, siRNA)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "베타 지중해빈혈"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1205,7 +1215,17 @@
           ],
           "note": "자료 없음 범위는 대표가 아니다. 적응증 지지는 마우스 유전학(Hfe 결핍, th3 교배)이며 사람 근거가 아니다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "TMPRSS6 기능상실 IRIDA와 GWAS 철 지표(인과, 방향성)"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "TMPRSS6 기능상실 IRIDA와 GWAS 철 지표(인과, 방향성)"
+        }
+      }
     },
     "preclinical": {
       "grade": "상",
@@ -1302,10 +1322,20 @@
           ],
           "note": "자료 없음 범위는 대표가 아니다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "베타 지중해빈혈, 혈색소증 마우스"
+        },
+        "lowest": {
+          "grade": "상",
+          "scope": "베타 지중해빈혈, 혈색소증 마우스"
+        }
+      }
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "중",
       "rationale": [
         {
           "text": "sapablursen NTDT 2a상(n=29)은 혈색소 상승과 간 철 감소 평가변수를 충족하지 못했다.",
@@ -1346,7 +1376,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "대표는 가장 낮은 범위인 베타 지중해빈혈(하). PV는 중(이중맹검 위약 대조 2상, 2차 보도). 혈색소증은 자료 없음. 3상 결과 전에는 상이 아니다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(PV(divesiran 이중맹검 2상, sapablursen 2a상), 중)의 등급이며, 가장 낮은 범위(베타 지중해빈혈 NTDT(sapablursen 2a상), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범).",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1362,7 +1392,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ],
@@ -1382,7 +1412,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V2"
           ]
@@ -1407,7 +1437,17 @@
           ],
           "note": "자료 없음 범위는 대표가 아니다."
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "중",
+          "scope": "PV(divesiran 이중맹검 2상, sapablursen 2a상)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "베타 지중해빈혈 NTDT(sapablursen 2a상)"
+        }
+      }
     },
     "animal_model_limits": [
       {

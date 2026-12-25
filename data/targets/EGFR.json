@@ -964,7 +964,7 @@
         "note": "집계는 약물 단위이며 연구자 주도 임상은 제외했다. 기준일 2026-12-24. 대형 제약사 보유(AstraZeneca, Johnson & Johnson 계열 Janssen, Bristol Myers Squibb, Genmab, Amgen, Eli Lilly)가 확인되어 사업 관점에서 가장 불리한 경쟁 구도다."
       },
       "safety": {
-        "grade": "중",
+        "grade": "하",
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
         "rationale": [
@@ -999,7 +999,7 @@
             ]
           }
         ],
-        "note": "가장 진도가 앞선 모달리티인 3세대 TKI(osimertinib) 기준으로 중으로 적었다. 이중항체 병용과 항체 단독은 중단율 10퍼센트 안팎 또는 박스 경고가 있어 하에 가깝다. 판단이 갈리므로 낮은 쪽을 고려할 수 있다. 안전성 축은 상이 좋은 쪽이다.",
+        "note": "노드 등급은 범위 중 가장 낮은 범위(항체 단독과 이중항체 병용(cetuximab, panitumumab, amivantamab + lazertinib), 하)의 등급이며, 가장 앞선 범위(3세대 TKI(osimertinib), 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 진도가 앞선 모달리티인 3세대 TKI(osimertinib) 기준으로 중으로 적었다. 이중항체 병용과 항체 단독은 중단율 10퍼센트 안팎 또는 박스 경고가 있어 하에 가깝다. 판단이 갈리므로 낮은 쪽을 고려할 수 있다. 안전성 축은 상이 좋은 쪽이다.",
         "by_scope": [
           {
             "scope_type": "modality",
@@ -1017,7 +1017,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "modality",
@@ -1035,9 +1035,19 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "3세대 TKI(osimertinib)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "항체 단독과 이중항체 병용(cetuximab, panitumumab, amivantamab + lazertinib)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1976,7 +1986,17 @@
             "V1"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "생식세포 기능 상실(NISBD2)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "체세포 드라이버(활성화 변이)"
+        }
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -2133,7 +2153,17 @@
             "V6"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "감작 변이"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "야생형 EGFR 발현 또는 과발현"
+        }
+      }
     },
     "animal_model_limits": [
       {

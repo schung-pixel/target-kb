@@ -1045,7 +1045,17 @@
               "V2"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "비선택 PRMT5 억제제"
+          }
+        }
       },
       "safety": {
         "grade": "하",
@@ -1141,7 +1151,17 @@
               "V2"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "비선택 PRMT5 억제제"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1235,7 +1255,17 @@
               "V2"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "MTA-cooperative PRMT5 억제제 (MTAP 결손)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "비선택 PRMT5 억제제"
+          }
+        }
       }
     }
   },
@@ -1731,7 +1761,7 @@
       "note": "인간 유전학 기둥은 PRMT5 자체의 유전자-질환 인과 기준으로 자료 없음이다. MTAP 결손의 체세포 빈도는 적응증 지지로 variants와 prevalence에 적었다(규칙 7)."
     },
     "preclinical": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "MTAP 결손의 PRMT5 의존성은 독립 유전체 스크린 2건(Kryukov, Mavrakis)과 MAT2A/PRMT5/RIOK1 축 연구(Marjon)에서 재현되었고, MTA가 PRMT5를 억제함이 확인되었다.",
@@ -1776,7 +1806,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "범위별로 MTAP 결손은 상, 비결손(선택성 근거 약함)은 중. 규칙에 따라 낮은 쪽을 대표로 둔다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(MTAP 결손 종양, 상)의 등급이며, 가장 낮은 범위(MTAP 비결손 종양과 정상 조직, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범).",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -1795,7 +1825,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ]
@@ -1816,12 +1846,22 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V2"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "MTAP 결손 종양"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "MTAP 비결손 종양과 정상 조직"
+        }
+      }
     },
     "clinical_poc": {
       "grade": "하",
@@ -1903,7 +1943,17 @@
             "V2"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "하",
+          "scope": "MTAP 결손(MTA-cooperative 억제제)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "MTAP 결손(MTA-cooperative 억제제)"
+        }
+      }
     },
     "animal_model_limits": [
       {

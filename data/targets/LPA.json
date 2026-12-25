@@ -802,7 +802,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "modality",
@@ -824,7 +824,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "modality",
@@ -844,7 +844,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "안티센스(pelacarsen)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "안티센스(pelacarsen)"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -954,7 +964,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "안티센스(pelacarsen)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "siRNA"
+          }
+        }
       },
       "differentiation": {
         "grade": "하",
@@ -1056,7 +1076,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "siRNA"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "안티센스(pelacarsen)"
+          }
+        }
       }
     }
   },
@@ -1526,7 +1556,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "임상 사건에서 음성이므로 하로 제안한다. 대리 평가변수(Lp(a) 농도)는 상 수준이어서 범위별로 나눴다. 대표는 낮은 쪽인 임상 사건 범위. 후속 3상 3개 중 하나라도 양성이면 중 이상으로 재평가한다.",
+      "note": "노드 등급은 범위 중 가장 낮은 범위(주요 심혈관 사건 감소(2차 예방, 안티센스 3상), 하)의 등급이며, 가장 앞선 범위(Lp(a) 농도 저하(대리 평가변수), 상)는 grade_range에 병기한다. 임상 사건에서 음성이므로 하로 제안한다. 대리 평가변수(Lp(a) 농도)는 상 수준이어서 범위별로 나눴다. 노드 등급은 2026-12-25 축별 규범의 예외로 가장 낮은 범위에 둔다. 가장 앞선 범위가 표적을 직접 조절하지 않는 하류, 간접 또는 대리 평가변수 근거여서, 이를 범위에서 제외할지에 대한 사용자 판단(검토 보고서 2절 a)을 기다린다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1582,7 +1612,17 @@
           ],
           "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "Lp(a) 농도 저하(대리 평가변수)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "주요 심혈관 사건 감소(2차 예방, 안티센스 3상)"
+        }
+      }
     },
     "animal_model_limits": [
       {

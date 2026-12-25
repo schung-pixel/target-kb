@@ -611,7 +611,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "중",
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
         "rationale": [
@@ -655,7 +655,7 @@
             ]
           }
         ],
-        "note": "가장 앞선 범위(NRG1 융합, 승인) 등급은 하(단일군 가속승인). 가장 높은 범위는 HER3 발현 ADC로 중. ADC는 효과가 표적인지 페이로드인지 분리되지 않아 별도 범위로 적었다. 단일군 승인을 중으로 올릴 근거(무작위 대조)는 확인하지 못했다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(HER3 발현 구간, HER3 ADC(patritumab deruxtecan)의 EGFR 변이 NSCLC 후속 치료, 중)의 등급이며, 가장 낮은 범위(NRG1 융합, zenocutuzumab(HER2xHER3 이중특이 항체) 가속승인, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(NRG1 융합, 승인) 등급은 하(단일군 가속승인). 가장 높은 범위는 HER3 발현 ADC로 중. ADC는 효과가 표적인지 페이로드인지 분리되지 않아 별도 범위로 적었다. 단일군 승인을 중으로 올릴 근거(무작위 대조)는 확인하지 못했다.",
         "by_scope": [
           {
             "scope_type": "variant",
@@ -675,7 +675,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "ADC여서 효과가 HER3 발현 때문인지 토포이소머라아제 I 페이로드 때문인지 분리되지 않는다(대조는 백금 화학요법). 재현과 승인이 없어 상이 아니고 중으로 둔다."
           },
           {
@@ -697,7 +697,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "기준표상 단일군 반응만 있으면 하다. 승인 범위이므로 가장 앞선 범위지만 등급은 하로 적는다."
           },
           {
@@ -725,11 +725,11 @@
         "grade_range": {
           "highest": {
             "grade": "중",
-            "scope": "HER3 발현 구간, HER3 ADC의 EGFR 변이 NSCLC 후속 치료"
+            "scope": "HER3 발현 구간, HER3 ADC(patritumab deruxtecan)의 EGFR 변이 NSCLC 후속 치료"
           },
           "lowest": {
             "grade": "하",
-            "scope": "NRG1 융합 단일군 가속승인, ERBB3 활성 변이"
+            "scope": "NRG1 융합, zenocutuzumab(HER2xHER3 이중특이 항체) 가속승인"
           }
         }
       },
@@ -848,7 +848,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "HER3 발현 구간 ADC와 이중특이 ADC"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "ERBB3 활성 변이"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -927,7 +937,17 @@
             ],
             "representative": true
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "HER2xHER3 이중특이 항체(zenocutuzumab)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "HER3 ADC(patritumab deruxtecan)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -996,7 +1016,7 @@
                 ]
               }
             ],
-            "representative": false
+            "representative": true
           },
           {
             "scope_type": "variant",
@@ -1017,7 +1037,7 @@
                 ]
               }
             ],
-            "representative": true
+            "representative": false
           },
           {
             "scope_type": "variant",
@@ -1038,7 +1058,17 @@
             ],
             "representative": false
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "NRG1 융합"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "NRG1 융합"
+          }
+        }
       }
     }
   },
@@ -1866,7 +1896,17 @@
           ],
           "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "생식세포 열성 기능상실 발달 질환(LCCS2, VSCN1)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "NRG1 융합(체세포 드라이버)"
+        }
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -1912,7 +1952,7 @@
       "note": "약리학적 억제는 환자 유래 모델을 포함해 확인되지만, 유전적 제거 근거는 DepMap과 결손 마우스의 발달 표현형(질환 개선이 아님)에 한정되어 상 기준(유전적 제거와 약리학적 억제가 모두 표현형 개선)을 채우지 못해 중으로 둔다. 사용 가능한 PD 마커는 확립되지 않았다."
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "중",
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
       "rationale": [
@@ -1945,7 +1985,7 @@
           ]
         }
       ],
-      "note": "임상 PoC 기둥은 가장 낮은 범위인 하를 대표로 둔다. HER3 발현 ADC의 무작위 3상(무진행생존 충족)은 범위별로 중이다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(HER3 발현 구간 ADC(EGFR 변이 NSCLC 후속), 중)의 등급이며, 가장 낮은 범위(NRG1 융합(단일군 승인), 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). HER3 발현 ADC의 무작위 3상(무진행생존 충족)은 범위별로 중이다.",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -1965,7 +2005,7 @@
               ]
             }
           ],
-          "representative": true
+          "representative": false
         },
         {
           "scope_type": "variant",
@@ -1984,7 +2024,7 @@
               ]
             }
           ],
-          "representative": false
+          "representative": true
         },
         {
           "scope_type": "variant",
@@ -2005,7 +2045,17 @@
           ],
           "representative": false
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "중",
+          "scope": "HER3 발현 구간 ADC(EGFR 변이 NSCLC 후속)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "NRG1 융합(단일군 승인)"
+        }
+      }
     },
     "animal_model_limits": [
       {

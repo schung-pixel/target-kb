@@ -757,7 +757,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "상",
         "rationale": [
           {
             "text": "GIST는 imatinib(2상), sunitinib(3상 위약 대조, 진행까지 시간 27.3 대 6.4주), regorafenib(GRID, PFS 4.8 대 0.9개월), ripretinib(INVICTUS, 6.3 대 1.0개월), bezuclastinib 병용(PEAK, 16.5 대 9.2개월)으로 무작위 3상 충족과 승인이 확인된다.",
@@ -811,7 +811,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "대표 범위는 가장 낮은 하(KIT 발현 고형암 ADC)다. 가장 앞선 GIST 범위는 상, 전신 비만세포증과 야생형 KIT 억제는 중이다. SM은 무작위 2상과 승인이 있으나 3상이 아니어서 낮은 쪽인 중으로 적었다.",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(GIST(imatinib 이후 포함), 상)의 등급이며, 가장 낮은 범위(KIT 발현 고형암 ADC, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 GIST 범위는 상, 전신 비만세포증과 야생형 KIT 억제는 중이다. SM은 무작위 2상과 승인이 있으나 3상이 아니어서 낮은 쪽인 중으로 적었다.",
         "by_scope": [
           {
             "scope_type": "variant",
@@ -830,7 +830,7 @@
                 ]
               }
             ],
-            "representative": false,
+            "representative": true,
             "variant_ids": [
               "V1",
               "V2",
@@ -893,7 +893,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "variant_ids": [
               "V7"
             ]
@@ -1049,7 +1049,17 @@
               "V7"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "GIST"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "KIT 발현 고형암 ADC"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1140,7 +1150,17 @@
               "V6"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "KIT 저해 TKI(GIST, SM)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "KIT 저해 TKI(GIST, SM)"
+          }
+        }
       },
       "differentiation": {
         "grade": "중",
@@ -1273,7 +1293,17 @@
               "V7"
             ]
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "KIT 발현 고형암 ADC"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "GIST"
+          }
+        }
       }
     }
   },
@@ -1993,7 +2023,17 @@
             "V5"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "생식세포 기능 상실(piebaldism)"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "체세포 드라이버(GIST 엑손 9와 11)"
+        }
+      }
     },
     "preclinical": {
       "grade": "중",
@@ -2032,7 +2072,7 @@
       "note": "유전적 제거와 약리 억제가 모두 있어 상 후보이나 독립 2개 이상 모델 확인을 초록에서 하지 못해 낮은 쪽인 중으로 적었다."
     },
     "clinical_poc": {
-      "grade": "중",
+      "grade": "상",
       "rationale": [
         {
           "text": "GIST 무작위 3상 다수(sunitinib, GRID, INVICTUS, PEAK)에서 1차 평가변수를 충족했고 승인되었다.",
@@ -2069,7 +2109,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "가장 앞선 GIST 범위는 상이다. SM과 야생형 KIT 범위는 3상이 아니어서 중이며 대표로 두었다. KIT ADC는 임상 자료 없음이라 대표 범위에서 제외했다.",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(GIST, 상)의 등급이며, 가장 낮은 범위(전신 비만세포증 D816V, 중)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 GIST 범위는 상이다.",
       "by_scope": [
         {
           "scope_type": "variant",
@@ -2088,7 +2128,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1",
             "V2",
@@ -2112,7 +2152,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V5"
           ]
@@ -2156,7 +2196,17 @@
             "V7"
           ]
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "GIST"
+        },
+        "lowest": {
+          "grade": "중",
+          "scope": "전신 비만세포증 D816V"
+        }
+      }
     },
     "animal_model_limits": [
       {

@@ -1,3089 +1,3139 @@
 {
- "schema_version": "1.1",
- "target": {
-  "hgnc_symbol": "SCN10A",
-  "hgnc_id": "HGNC:10582",
-  "approved_name": "sodium voltage-gated channel alpha subunit 10",
-  "aliases": [
-   "NaV1.8",
-   "PN3",
-   "SNS",
-   "hPN3",
-   "FEPS2",
-   "sensory neuron sodium channel",
-   "Peripheral nerve sodium channel 3"
-  ],
-  "isoform_focus": "해당 없음. 약물 선택에 영향을 주는 아형 구분을 확인하지 못했다.",
-  "isoforms": [
-   {
-    "name": "NaV1.8 알파 소단위(Q9Y5Y9)",
-    "expression": "말초 감각 신경(DRG 신경세포 등)에서 발현하는 테트로도톡신 저항성 전압의존 나트륨 채널. 라벨과 Open Targets 기술.",
-    "basis": {
-     "text": "라벨은 NaV1.8이 DRG를 포함한 말초 감각 신경에서 발현해 통증 신호를 전달한다고 기술하고, Open Targets는 테트로도톡신 저항성 채널로 분류한다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S16",
-      "S37"
-     ]
-    }
-   }
-  ],
-  "ensembl_gene_id": "ENSG00000185313",
-  "uniprot": [
-   "Q9Y5Y9"
-  ],
-  "locus": "3번 염색체 38,696,802-38,816,286 (- 가닥, Open Targets 26.12 좌표)",
-  "protein_family": "전압의존 나트륨 채널 알파 소단위(Open Targets 분류: Ion channel, Voltage-gated ion channel, Voltage-gated sodium channel)"
- },
- "review": {
-  "status": "초안",
-  "last_reviewed": "2026-12-24",
-  "grades_confirmed_by_user": false,
-  "one_line_confirmed_by_user": false,
-  "note": "구조 검증 깊이로 작성했다. 등급과 한 줄 판단은 제안이며 사용자 확정이 필요하다. 적응증 단위 구분(급성통증, DPN, 요통 방사통)으로 by_scope를 썼다. 딜 원문과 VX-993, 요천추 신경근병증 결과는 원문 미열람이다."
- },
- "data_versions": {
-  "open_targets": "26.12",
-  "clinicaltrials_gov_accessed": "2026-12-24",
-  "fda_label_effective": {
-   "JOURNAVX": "2026-10-02"
-  },
-  "pubmed_searched": "2026-12-24",
-  "pathway_db": {
-   "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99",
-   "signor": "getData.php Q9Y5Y9 조회일 2026-12-24, 관여 행 중 2건 수록",
-   "wikipathways": "조회하지 않음"
-  }
- },
- "sources": [
-  {
-   "id": "S1",
-   "type": "pmid",
-   "value": "23115331",
-   "title": "Gain-of-function Nav1.8 mutations in painful neuropathy (Faber, PNAS 2012)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23115331/"
-  },
-  {
-   "id": "S2",
-   "type": "pmid",
-   "value": "23986244",
-   "title": "Small-fiber neuropathy Nav1.8 mutation I1706V shifts activation and increases DRG excitability (Huang, J Neurosci 2013)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/23986244/"
-  },
-  {
-   "id": "S3",
-   "type": "pmid",
-   "value": "24006052",
-   "title": "The G1662S NaV1.8 mutation in small fibre neuropathy (Han, JNNP 2014)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/24006052/"
-  },
-  {
-   "id": "S4",
-   "type": "pmid",
-   "value": "42909906",
-   "title": "NaV1.7, 1.8 and 1.9 mutations linked to painful channelopathies have no pain phenotype in UK Biobank (Brain Commun 2026)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42909906/"
-  },
-  {
-   "id": "S5",
-   "type": "pmid",
-   "value": "38999942",
-   "title": "Genetic Analysis of SCN11A, SCN10A, and SCN9A in Familial Episodic Pain Syndrome in Japan (Int J Mol Sci 2024)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/38999942/"
-  },
-  {
-   "id": "S6",
-   "type": "pmid",
-   "value": "25691686",
-   "title": "Common and rare variants in SCN10A modulate the risk of atrial fibrillation (Jabbari, Circ Cardiovasc Genet 2015)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/25691686/"
-  },
-  {
-   "id": "S7",
-   "type": "pmid",
-   "value": "37530822",
-   "title": "Selective Inhibition of NaV1.8 with VX-548 for Acute Pain (Jones, NEJM 2023)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37530822/"
-  },
-  {
-   "id": "S8",
-   "type": "pmid",
-   "value": "40117446",
-   "title": "Suzetrigine, a Nonopioid NaV1.8 Inhibitor for Moderate-to-severe Acute Pain: Two Phase 3 Randomized Clinical Trials (Bertoch, Anesthesiology 2025)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40117446/"
-  },
-  {
-   "id": "S9",
-   "type": "pmid",
-   "value": "42526026",
-   "title": "Phase 2b Trial of a NaV1.8 Inhibitor for Acute Pain (Singla, NEJM 2026; LTG-001)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42526026/"
-  },
-  {
-   "id": "S10",
-   "type": "pmid",
-   "value": "42290196",
-   "title": "Phase I study of highly selective NaV1.8 inhibitor JKN2306 in healthy Chinese subjects (Pharmacol Res Perspect 2026)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42290196/"
-  },
-  {
-   "id": "S11",
-   "type": "pmid",
-   "value": "17483457",
-   "title": "A-803467, a potent and selective Nav1.8 sodium channel blocker, attenuates neuropathic and inflammatory pain in the rat (Jarvis, PNAS 2007)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/17483457/"
-  },
-  {
-   "id": "S12",
-   "type": "pmid",
-   "value": "18089840",
-   "title": "A-803467 attenuates spinal neuronal activity in neuropathic rats (McGaraughty, J Pharmacol Exp Ther 2008)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18089840/"
-  },
-  {
-   "id": "S13",
-   "type": "pmid",
-   "value": "37373335",
-   "title": "NaV1.8-induced atrial arrhythmogenic triggers in a human SCN10A knock-out stem cell model (Hartmann, Int J Mol Sci 2023)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37373335/"
-  },
-  {
-   "id": "S14",
-   "type": "pmid",
-   "value": "43186783",
-   "title": "Cold pressor test as a pharmacodynamic biomarker for NaV1.8 inhibitor development (Singla, J Pain 2026)",
-   "accessed": "2026-12-24",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43186783/"
-  },
-  {
-   "id": "S15",
-   "type": "fda_approval",
-   "value": "NDA219209",
-   "title": "Drugs@FDA (openFDA drugsfda) JOURNAVX NDA219209: ORIG-1 승인 2025-01-30(우선심사, 신규 분자 물질), SUPPL-9 2026-01-23",
-   "accessed": "2026-12-24",
-   "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22JOURNAVX%22"
-  },
-  {
-   "id": "S16",
-   "type": "fda_label",
-   "value": "JOURNAVX 라벨 v10 (Vertex, set_id f0976da4-1d20-4517-945c-b60ed2f41c12)",
-   "title": "JOURNAVX(suzetrigine) 처방정보, 라벨 효력일 2026-10-02(openFDA label)",
-   "accessed": "2026-12-24",
-   "url": "https://api.fda.gov/drug/label.json?search=set_id:%22f0976da4-1d20-4517-945c-b60ed2f41c12%22"
-  },
-  {
-   "id": "S17",
-   "type": "nct",
-   "value": "NCT05558410",
-   "title": "3상 복부성형술 후 급성통증, suzetrigine 대 위약 대 HB/APAP (완료)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT05558410"
-  },
-  {
-   "id": "S18",
-   "type": "nct",
-   "value": "NCT05553366",
-   "title": "3상 건막류절제술 후 급성통증, suzetrigine 대 위약 대 HB/APAP (완료)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT05553366"
-  },
-  {
-   "id": "S19",
-   "type": "nct",
-   "value": "NCT05661734",
-   "title": "3상 단일군 급성통증 안전성(258명, 완료)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT05661734"
-  },
-  {
-   "id": "S20",
-   "type": "nct",
-   "value": "NCT05034952",
-   "title": "2상 복부성형술 후 급성통증 VX-548 (완료, NEJM 2023 포함)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT05034952"
-  },
-  {
-   "id": "S21",
-   "type": "nct",
-   "value": "NCT04977336",
-   "title": "2상 건막류절제술 후 급성통증 VX-548 용량탐색 (완료, NEJM 2023 포함)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT04977336"
-  },
-  {
-   "id": "S22",
-   "type": "nct",
-   "value": "NCT05660538",
-   "title": "2상 통증성 당뇨병성 말초신경병증 VX-548, 프레가발린 대조 용량탐색 (완료, 결과 게시)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT05660538"
-  },
-  {
-   "id": "S23",
-   "type": "nct",
-   "value": "NCT06176196",
-   "title": "2상 통증성 요천추 신경근병증 VX-548 위약대조 (완료, 결과 미게시)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT06176196"
-  },
-  {
-   "id": "S24",
-   "type": "nct",
-   "value": "NCT06628908",
-   "title": "3상 DPN 통증 suzetrigine 대 프레가발린 및 위약 (모집 중, 1100명 예정)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT06628908"
-  },
-  {
-   "id": "S25",
-   "type": "nct",
-   "value": "NCT07231419",
-   "title": "3상 DPN 통증 suzetrigine 대 위약 (모집 종료, 진행 중, 770명)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT07231419"
-  },
-  {
-   "id": "S26",
-   "type": "nct",
-   "value": "NCT06696443",
-   "title": "3상 DPN 통증 suzetrigine 장기 안전성 공개 라벨 (진행 중, 455명)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT06696443"
-  },
-  {
-   "id": "S27",
-   "type": "nct",
-   "value": "NCT06619847",
-   "title": "2상 건막류절제술 후 급성통증 VX-993 (완료, 367명, 결과 미게시)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT06619847"
-  },
-  {
-   "id": "S28",
-   "type": "nct",
-   "value": "NCT06619860",
-   "title": "2상 DPN 통증 VX-993, 프레가발린 대조 (모집 중)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT06619860"
-  },
-  {
-   "id": "S29",
-   "type": "nct",
-   "value": "NCT08003021",
-   "title": "3상 LTG-001 건막류절제술 후 급성통증, 위약 및 옥시코돈/APAP 대조 (모집 중, 시작 예정 2026-11-30)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT08003021"
-  },
-  {
-   "id": "S30",
-   "type": "nct",
-   "value": "NCT07102459",
-   "title": "2상b LTG-001 복부성형술 후 급성통증 (완료, NEJM 2026)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT07102459"
-  },
-  {
-   "id": "S31",
-   "type": "nct",
-   "value": "NCT06774625",
-   "title": "2상 LTG-001 사랑니 발치 후 급성통증 (완료)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT06774625"
-  },
-  {
-   "id": "S32",
-   "type": "nct",
-   "value": "NCT07533786",
-   "title": "2상 HSK55718 주사제 복부수술 후 통증 (모집 중, 하이사이 사). NaV1.8 표적 여부는 CT.gov에 기재 없음",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT07533786"
-  },
-  {
-   "id": "S33",
-   "type": "nct",
-   "value": "NCT07551739",
-   "title": "2상 HSK55718 주사제 정형외과 수술 후 통증 (모집 예정). NaV1.8 표적 여부는 CT.gov에 기재 없음",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT07551739"
-  },
-  {
-   "id": "S34",
-   "type": "nct",
-   "value": "NCT07956559",
-   "title": "1상 KR25102 정제, 급성통증 NaV1.8 표적(CT.gov 요약), 건강인 (시작 예정 2026-12-31)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT07956559"
-  },
-  {
-   "id": "S35",
-   "type": "nct",
-   "value": "NCT05818852",
-   "title": "1상 VX-548의 QT/QTc 영향 평가 (완료)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT05818852"
-  },
-  {
-   "id": "S36",
-   "type": "nct",
-   "value": "NCT06420765",
-   "title": "1상 NaV1.8 억제 미세신경기록 연구 (VX-150, VX-548, VX-993, 완료)",
-   "accessed": "2026-12-24",
-   "url": "https://clinicaltrials.gov/study/NCT06420765"
-  },
-  {
-   "id": "S37",
-   "type": "open_targets",
-   "value": "ENSG00000185313",
-   "title": "Open Targets Platform 26.12 SCN10A (목표 정보, 연관 질환, 마우스 표현형, 유전 제약, 안전성)",
-   "accessed": "2026-12-24",
-   "url": "https://platform.opentargets.org/target/ENSG00000185313"
-  },
-  {
-   "id": "S38",
-   "type": "reactome",
-   "value": "R-HSA-5576892",
-   "title": "Reactome Phase 0 - rapid depolarisation (데이터베이스 버전 99, Open Targets dbXrefs 경유)",
-   "accessed": "2026-12-24",
-   "url": "https://reactome.org/content/detail/R-HSA-5576892"
-  },
-  {
-   "id": "S39",
-   "type": "reactome",
-   "value": "R-HSA-445095",
-   "title": "Reactome Interaction between L1 and Ankyrins (데이터베이스 버전 99, Open Targets dbXrefs 경유)",
-   "accessed": "2026-12-24",
-   "url": "https://reactome.org/content/detail/R-HSA-445095"
-  },
-  {
-   "id": "S40",
-   "type": "signor",
-   "value": "SIGNOR-253408",
-   "title": "SIGNOR SCN10A(Q9Y5Y9) 에서 sodium(1+), up-regulates quantity, 점수 0.8",
-   "accessed": "2026-12-24",
-   "url": "https://signor.uniroma2.it/"
-  },
-  {
-   "id": "S41",
-   "type": "signor",
-   "value": "SIGNOR-253442",
-   "title": "SIGNOR FGF11 에서 SCN10A, down-regulates activity(결합), 점수 0.2",
-   "accessed": "2026-12-24",
-   "url": "https://signor.uniroma2.it/"
-  },
-  {
-   "id": "S42",
-   "type": "press",
-   "value": "Fierce Biotech 2025 VX-993",
-   "title": "Vertex drops aspiring Journavx follower in acute pain after complete phase 2 failure (Fierce Biotech 제목 수준 확인, 본문 미열람)",
-   "accessed": "2026-12-24",
-   "url": "https://www.fiercebiotech.com/biotech/vertex-drops-journavx-follower-acute-pain-after-complete-phase-2-failure"
-  },
-  {
-   "id": "S43",
-   "type": "press",
-   "value": "NeurologyLive VX-993",
-   "title": "NaV1.8 pain signal inhibitor VX-993 fails to show efficacy in phase 2 trial in acute pain (NeurologyLive 제목 수준 확인, 본문 미열람)",
-   "accessed": "2026-12-24",
-   "url": "https://www.neurologylive.com/view/nav1-8-pain-signal-inhibitor-vx-993-fails-show-efficacy-phase-2-trial-acute-pain"
-  },
-  {
-   "id": "S44",
-   "type": "press",
-   "value": "Fierce Biotech AbbVie-Haisco",
-   "title": "AbbVie inks $745M deal with Chinese biotech Haisco for two acute pain assets (Fierce Biotech 제목 수준 확인, 본문 미열람. 주소 슬러그는 715)",
-   "accessed": "2026-12-24",
-   "url": "https://www.fiercebiotech.com/biotech/abbvie-inks-715m-deal-chinese-biotech-haisco-two-acute-pain-assets"
-  },
-  {
-   "id": "S45",
-   "type": "press",
-   "value": "BioWorld AbbVie-Haisco",
-   "title": "AbbVie nabs two NaV1.8 pain projects from Haisco in $745M deal (BioWorld 제목 수준 확인, 본문 미열람)",
-   "accessed": "2026-12-24",
-   "url": "https://www.bioworld.com/articles/730297-abbvie-nabs-two-nav18-pain-projects-from-haisco-in-745m-deal"
-  },
-  {
-   "id": "S46",
-   "type": "press",
-   "value": "Pharm Exec AbbVie-Haisco 2026-04-14",
-   "title": "Haisco enters $745 million exclusive license agreement with AbbVie (Pharm Exec, 2026-04-14 표기, 제목 수준 확인, 본문 미열람)",
-   "accessed": "2026-12-24",
-   "url": "https://www.pharmexec.com/view/haisco-enters-745-million-exclusive-license-agreement-abbvie"
-  },
-  {
-   "id": "S47",
-   "type": "press",
-   "value": "BioSpace AbbVie-Haisco",
-   "title": "AbbVie enters world of pain in up to $715M deal with China's Haisco (BioSpace 제목 수준 확인, 본문 미열람, 금액이 다른 매체와 상이)",
-   "accessed": "2026-12-24",
-   "url": "https://www.biospace.com/business/abbvie-enters-world-of-pain-in-up-to-715m-deal-with-chinas-haisco"
-  },
-  {
-   "id": "S48",
-   "type": "press",
-   "value": "Vertex LSR 2상 보도자료 2024-12-18",
-   "title": "Vertex Announces Results From Phase 2 Study of Suzetrigine for the Treatment of Painful Lumbosacral Radiculopathy (BusinessWire 2024-12-18, 제목 수준 확인, 본문 미열람)",
-   "accessed": "2026-12-24",
-   "url": "https://www.businesswire.com/news/home/20241218007731/en/Vertex-Announces-Results-From-Phase-2-Study-of-Suzetrigine-for-the-Treatment-of-Painful-Lumbosacral-Radiculopathy"
-  },
-  {
-   "id": "S49",
-   "type": "press",
-   "value": "Scrip LSR",
-   "title": "Vertex's Suzetrigine Disappoints In Phase II Pain Study, But Phase III Planning Under Way (Scrip 제목 수준 확인, 본문 미열람)",
-   "accessed": "2026-12-24",
-   "url": "https://insights.citeline.com/scrip/r-and-d/clinical-trials/vertexs-suzetrigine-disappoints-in-phase-ii-pain-study-but-phase-iii-planning-under-way-OQYGIDKBANASPPLABK3AU4Q5IM/link-DUYP5VHPIJFOPHASZNJGJ7GADM"
-  },
-  {
-   "id": "S50",
-   "type": "press",
-   "value": "TipRanks LSR",
-   "title": "Vertex Pharma's suzetrigine meets phase 2 primary endpoint in radiculopathy (TipRanks 제목 수준 확인, 본문 미열람, Scrip 제목과 상충)",
-   "accessed": "2026-12-24",
-   "url": "https://www.tipranks.com/news/the-fly/vertex-pharmas-suzetrigine-meets-phase-2-primary-endpoint-in-radiculopathy"
-  },
-  {
-   "id": "S51",
-   "type": "press",
-   "value": "Latigo 2026 2분기 실적",
-   "title": "Latigo Biotherapeutics Reports Second Quarter 2026 Financial Results and Recent Business Highlights (finviz 제목 수준 확인, 본문 미열람)",
-   "accessed": "2026-12-24",
-   "url": "https://finviz.com/news/388845/latigo-biotherapeutics-reports-second-quarter-2026-financial-results-and-recent-business-highlights"
-  }
- ],
- "summary": {
-  "one_line_judgment": {
-   "text": "SCN10A(NaV1.8)는 급성통증에서 3상 2건과 FDA 승인(suzetrigine)으로 검증되었으나 HB/APAP 대비 우월성은 없고, 신경병증성 통증(DPN)과 요통 방사통은 위약 대비 입증 전이라 가치는 DPN 3상 결과(2027년 상반기 추정)에 달려 있다.",
-   "kind": "analysis",
-   "certainty": "unverified",
-   "source_ids": [
-    "S8",
-    "S15",
-    "S22",
-    "S24"
-   ],
-   "note": "제안, 사용자 확정 필요. 확정 전까지 certainty는 unverified."
-  },
-  "key_risks": [
-   {
-    "text": "DPN 2상에서 suzetrigine 3개 용량이 프레가발린과 거의 같은 변화(-2.09에서 -2.26)를 보였고 위약군이 없어 3상 성공이 확정되지 않았다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S22"
+  "schema_version": "1.1",
+  "target": {
+    "hgnc_symbol": "SCN10A",
+    "hgnc_id": "HGNC:10582",
+    "approved_name": "sodium voltage-gated channel alpha subunit 10",
+    "aliases": [
+      "NaV1.8",
+      "PN3",
+      "SNS",
+      "hPN3",
+      "FEPS2",
+      "sensory neuron sodium channel",
+      "Peripheral nerve sodium channel 3"
     ],
-    "note": "다른 임상 간 직접 비교 아님."
-   },
-   {
-    "text": "후발 약물의 급성통증 경쟁이 빠르게 형성되고 있다(LTG-001 3상 진입, Haisco 자산 AbbVie 라이선스 보도).",
-    "kind": "fact",
-    "certainty": "unverified",
-    "source_ids": [
-     "S29",
-     "S44"
-    ]
-   },
-   {
-    "text": "만성 사용 장기 안전성(54주 공개 라벨)과 CYP3A 상호작용 부담. 심장 NaV1.8은 SCN10A GWAS 신호로 이론적 우려가 있다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S26",
-     "S16",
-     "S37"
-    ]
-   },
-   {
-    "text": "유전적 근거가 약하다. UK Biobank에서 보고된 기능획득 변이의 통증 표현형이 없었다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S4"
-    ]
-   }
-  ],
-  "next_catalysts": [
-   {
-    "event": "suzetrigine DPN 3상 NCT07231419(위약 대조) 주 평가 완료",
-    "expected_date": "2027-04-06",
-    "basis": "CT.gov 추정 완료일(2026-12-21 갱신). 결과 발표 시점은 별개.",
-    "certainty": "estimate",
-    "source_ids": [
-     "S25"
-    ]
-   },
-   {
-    "event": "suzetrigine DPN 3상 NCT06628908(위약 및 프레가발린 대조) 주 평가 완료",
-    "expected_date": "2027-05-31",
-    "basis": "CT.gov 추정 완료일(2026-10-15 갱신).",
-    "certainty": "estimate",
-    "source_ids": [
-     "S24"
-    ]
-   },
-   {
-    "event": "LTG-001 급성통증 3상(NCT08003021) 주 평가 완료",
-    "expected_date": "2027-07-03",
-    "basis": "CT.gov 추정 완료일, 시작 예정 2026-11-30.",
-    "certainty": "estimate",
-    "source_ids": [
-     "S29"
-    ]
-   }
-  ],
-  "axes": {
-   "validation_level": {
-    "grade": "하",
-    "rationale": [
-     {
-      "text": "대표 범위를 가장 낮은 DPN 통증(하)으로 둔다. 같은 표적에서 급성통증은 3상 2건 충족과 FDA 승인으로 상이다.",
-      "kind": "analysis",
-      "certainty": "estimate",
-      "source_ids": [
-       "S8",
-       "S22"
-      ]
-     },
-     {
-      "text": "급성통증: SPID48 위약 대비 LS 평균 차이 48.4(95% CI 33.6 to 63.1, 복부성형술)와 29.3(95% CI 14.0 to 44.6, 건막류절제술).",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S8",
-       "S16"
-      ]
-     },
-     {
-      "text": "DPN 2상은 위약군이 없고 용량 간 구분이 없었다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S22"
-      ]
-     }
+    "isoform_focus": "해당 없음. 약물 선택에 영향을 주는 아형 구분을 확인하지 못했다.",
+    "isoforms": [
+      {
+        "name": "NaV1.8 알파 소단위(Q9Y5Y9)",
+        "expression": "말초 감각 신경(DRG 신경세포 등)에서 발현하는 테트로도톡신 저항성 전압의존 나트륨 채널. 라벨과 Open Targets 기술.",
+        "basis": {
+          "text": "라벨은 NaV1.8이 DRG를 포함한 말초 감각 신경에서 발현해 통증 신호를 전달한다고 기술하고, Open Targets는 테트로도톡신 저항성 채널로 분류한다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S37"
+          ]
+        }
+      }
     ],
-    "counter_evidence": [
-     {
-      "text": "두 3상 모두 HB/APAP 대비 우월성(주요 2차 평가변수)에 실패했고 건막류절제술에서는 SPID48이 HB/APAP보다 낮았다(-20.2, 95% CI -32.7 to -7.7, 라벨).",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S8",
-       "S16"
-      ]
-     },
-     {
-      "text": "UK Biobank에서 NaV1.8 기능획득 변이 보유자는 만성통증과 신경병증성 통증 위험이 증가하지 않았다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S4"
-      ]
-     }
+    "ensembl_gene_id": "ENSG00000185313",
+    "uniprot": [
+      "Q9Y5Y9"
     ],
-    "assessed_on": "2026-12-24",
-    "confirmed_by_user": false,
-    "grade_range": {
-     "highest": {
-      "grade": "상",
-      "scope": "급성통증(수술 후)"
-     },
-     "lowest": {
-      "grade": "하",
-      "scope": "DPN 통증"
-     }
+    "locus": "3번 염색체 38,696,802-38,816,286 (- 가닥, Open Targets 26.12 좌표)",
+    "protein_family": "전압의존 나트륨 채널 알파 소단위(Open Targets 분류: Ion channel, Voltage-gated ion channel, Voltage-gated sodium channel)"
+  },
+  "review": {
+    "status": "초안",
+    "last_reviewed": "2026-12-24",
+    "grades_confirmed_by_user": false,
+    "one_line_confirmed_by_user": false,
+    "note": "구조 검증 깊이로 작성했다. 등급과 한 줄 판단은 제안이며 사용자 확정이 필요하다. 적응증 단위 구분(급성통증, DPN, 요통 방사통)으로 by_scope를 썼다. 딜 원문과 VX-993, 요천추 신경근병증 결과는 원문 미열람이다."
+  },
+  "data_versions": {
+    "open_targets": "26.12",
+    "clinicaltrials_gov_accessed": "2026-12-24",
+    "fda_label_effective": {
+      "JOURNAVX": "2026-10-02"
     },
-    "note": "가장 앞선 범위(급성통증, 승인)의 등급은 상이다. 규칙 8에 따라 가장 낮은 범위(DPN 통증, 요천추 신경근병증)를 대표로 둔다. 요천추 신경근병증은 결과가 확인되지 않은 것이지 자료 없음이 아니라서 대표 후보에 포함했다. 인간 유전학 기둥이 하라 상향 보정은 없다.",
-    "by_scope": [
-     {
-      "scope_type": "indication",
-      "scope": "급성통증(수술 후)",
-      "variant_ids": [
-       "V1"
-      ],
-      "grade": "상",
-      "basis": [
-       {
-        "text": "무작위 이중맹검 3상 2건에서 1차 평가변수(SPID48 대 위약) 충족, FDA 승인(2025-01-30). LTG-001이 같은 표적에서 2상b 위약 대비 유의한 SPID48 개선(NEJM 2026)을 보여 독립 재현에 해당한다.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S8",
-         "S15",
-         "S9"
-        ]
-       }
-      ],
-      "representative": false,
-      "note": "승인 범위. 단 HB/APAP 대비 우월성은 두 시험 모두 입증하지 못했다."
-     },
-     {
-      "scope_type": "indication",
-      "scope": "DPN 통증",
-      "variant_ids": [
-       "V2"
-      ],
-      "grade": "하",
-      "basis": [
-       {
-        "text": "2상(NCT05660538)은 프레가발린 대조 용량탐색이었고 위약군이 없으며, 12주 통증 변화 LS 평균이 저용량 -2.18, 중용량 -2.11, 고용량 -2.26, 프레가발린 -2.09로 군 간 차이가 작았다. 3상 3건은 결과 미게시.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S22",
-         "S24"
-        ]
-       }
-      ],
-      "representative": true,
-      "note": "위약 대비 1차 평가변수 충족 자료가 없어 하로 둔다. 낮은 쪽 대표."
-     },
-     {
-      "scope_type": "indication",
-      "scope": "통증성 요천추 신경근병증(요통 방사통)",
-      "variant_ids": [
-       "V3"
-      ],
-      "grade": "하",
-      "basis": [
-       {
-        "text": "위약 대조 2상(NCT06176196, 218명)이 완료되었으나 CT.gov에 결과가 없다. 회사 보도 제목은 매체별로 상충(Scrip: 실망, TipRanks: 1차 평가변수 충족)하며 본문은 열람하지 못했다.",
-        "kind": "fact",
-        "certainty": "unverified",
-        "source_ids": [
-         "S23",
-         "S49",
-         "S50"
-        ]
-       }
-      ],
-      "representative": false,
-      "note": "충족 여부가 확인되지 않아 하로 둔다."
-     }
-    ]
-   },
-   "competition": {
-    "grade": "중",
-    "rationale": [
-     {
-      "text": "급성통증: 승인 약물 1개(suzetrigine, 2025-01-30)와 3상 경쟁 프로그램 1개(LTG-001, NCT08003021, 2026-11-30 시작 예정, 모집 중 표기).",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S15",
-       "S29"
-      ]
-     },
-     {
-      "text": "DPN 통증: 승인 약물 없음, 3상은 suzetrigine 3건뿐(약물 단위 1개). VX-993은 2상(NCT06619860).",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S24",
-       "S25",
-       "S28"
-      ]
-     },
-     {
-      "text": "Haisco의 NaV1.8 자산 2종은 AbbVie에 라이선스(2026-04 보도), 중국 2상 시험이 진행 중이나 표적 확인은 보도 제목 수준이다.",
-      "kind": "fact",
+    "pubmed_searched": "2026-12-24",
+    "pathway_db": {
+      "reactome": "ContentService 조회일 2026-12-24, 데이터베이스 버전 99",
+      "signor": "getData.php Q9Y5Y9 조회일 2026-12-24, 관여 행 중 2건 수록",
+      "wikipathways": "조회하지 않음"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "pmid",
+      "value": "23115331",
+      "title": "Gain-of-function Nav1.8 mutations in painful neuropathy (Faber, PNAS 2012)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23115331/"
+    },
+    {
+      "id": "S2",
+      "type": "pmid",
+      "value": "23986244",
+      "title": "Small-fiber neuropathy Nav1.8 mutation I1706V shifts activation and increases DRG excitability (Huang, J Neurosci 2013)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23986244/"
+    },
+    {
+      "id": "S3",
+      "type": "pmid",
+      "value": "24006052",
+      "title": "The G1662S NaV1.8 mutation in small fibre neuropathy (Han, JNNP 2014)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24006052/"
+    },
+    {
+      "id": "S4",
+      "type": "pmid",
+      "value": "42909906",
+      "title": "NaV1.7, 1.8 and 1.9 mutations linked to painful channelopathies have no pain phenotype in UK Biobank (Brain Commun 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42909906/"
+    },
+    {
+      "id": "S5",
+      "type": "pmid",
+      "value": "38999942",
+      "title": "Genetic Analysis of SCN11A, SCN10A, and SCN9A in Familial Episodic Pain Syndrome in Japan (Int J Mol Sci 2024)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38999942/"
+    },
+    {
+      "id": "S6",
+      "type": "pmid",
+      "value": "25691686",
+      "title": "Common and rare variants in SCN10A modulate the risk of atrial fibrillation (Jabbari, Circ Cardiovasc Genet 2015)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25691686/"
+    },
+    {
+      "id": "S7",
+      "type": "pmid",
+      "value": "37530822",
+      "title": "Selective Inhibition of NaV1.8 with VX-548 for Acute Pain (Jones, NEJM 2023)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37530822/"
+    },
+    {
+      "id": "S8",
+      "type": "pmid",
+      "value": "40117446",
+      "title": "Suzetrigine, a Nonopioid NaV1.8 Inhibitor for Moderate-to-severe Acute Pain: Two Phase 3 Randomized Clinical Trials (Bertoch, Anesthesiology 2025)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40117446/"
+    },
+    {
+      "id": "S9",
+      "type": "pmid",
+      "value": "42526026",
+      "title": "Phase 2b Trial of a NaV1.8 Inhibitor for Acute Pain (Singla, NEJM 2026; LTG-001)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42526026/"
+    },
+    {
+      "id": "S10",
+      "type": "pmid",
+      "value": "42290196",
+      "title": "Phase I study of highly selective NaV1.8 inhibitor JKN2306 in healthy Chinese subjects (Pharmacol Res Perspect 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42290196/"
+    },
+    {
+      "id": "S11",
+      "type": "pmid",
+      "value": "17483457",
+      "title": "A-803467, a potent and selective Nav1.8 sodium channel blocker, attenuates neuropathic and inflammatory pain in the rat (Jarvis, PNAS 2007)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17483457/"
+    },
+    {
+      "id": "S12",
+      "type": "pmid",
+      "value": "18089840",
+      "title": "A-803467 attenuates spinal neuronal activity in neuropathic rats (McGaraughty, J Pharmacol Exp Ther 2008)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18089840/"
+    },
+    {
+      "id": "S13",
+      "type": "pmid",
+      "value": "37373335",
+      "title": "NaV1.8-induced atrial arrhythmogenic triggers in a human SCN10A knock-out stem cell model (Hartmann, Int J Mol Sci 2023)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37373335/"
+    },
+    {
+      "id": "S14",
+      "type": "pmid",
+      "value": "43186783",
+      "title": "Cold pressor test as a pharmacodynamic biomarker for NaV1.8 inhibitor development (Singla, J Pain 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186783/"
+    },
+    {
+      "id": "S15",
+      "type": "fda_approval",
+      "value": "NDA219209",
+      "title": "Drugs@FDA (openFDA drugsfda) JOURNAVX NDA219209: ORIG-1 승인 2025-01-30(우선심사, 신규 분자 물질), SUPPL-9 2026-01-23",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22JOURNAVX%22"
+    },
+    {
+      "id": "S16",
+      "type": "fda_label",
+      "value": "JOURNAVX 라벨 v10 (Vertex, set_id f0976da4-1d20-4517-945c-b60ed2f41c12)",
+      "title": "JOURNAVX(suzetrigine) 처방정보, 라벨 효력일 2026-10-02(openFDA label)",
+      "accessed": "2026-12-24",
+      "url": "https://api.fda.gov/drug/label.json?search=set_id:%22f0976da4-1d20-4517-945c-b60ed2f41c12%22"
+    },
+    {
+      "id": "S17",
+      "type": "nct",
+      "value": "NCT05558410",
+      "title": "3상 복부성형술 후 급성통증, suzetrigine 대 위약 대 HB/APAP (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05558410"
+    },
+    {
+      "id": "S18",
+      "type": "nct",
+      "value": "NCT05553366",
+      "title": "3상 건막류절제술 후 급성통증, suzetrigine 대 위약 대 HB/APAP (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05553366"
+    },
+    {
+      "id": "S19",
+      "type": "nct",
+      "value": "NCT05661734",
+      "title": "3상 단일군 급성통증 안전성(258명, 완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05661734"
+    },
+    {
+      "id": "S20",
+      "type": "nct",
+      "value": "NCT05034952",
+      "title": "2상 복부성형술 후 급성통증 VX-548 (완료, NEJM 2023 포함)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05034952"
+    },
+    {
+      "id": "S21",
+      "type": "nct",
+      "value": "NCT04977336",
+      "title": "2상 건막류절제술 후 급성통증 VX-548 용량탐색 (완료, NEJM 2023 포함)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT04977336"
+    },
+    {
+      "id": "S22",
+      "type": "nct",
+      "value": "NCT05660538",
+      "title": "2상 통증성 당뇨병성 말초신경병증 VX-548, 프레가발린 대조 용량탐색 (완료, 결과 게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05660538"
+    },
+    {
+      "id": "S23",
+      "type": "nct",
+      "value": "NCT06176196",
+      "title": "2상 통증성 요천추 신경근병증 VX-548 위약대조 (완료, 결과 미게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06176196"
+    },
+    {
+      "id": "S24",
+      "type": "nct",
+      "value": "NCT06628908",
+      "title": "3상 DPN 통증 suzetrigine 대 프레가발린 및 위약 (모집 중, 1100명 예정)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06628908"
+    },
+    {
+      "id": "S25",
+      "type": "nct",
+      "value": "NCT07231419",
+      "title": "3상 DPN 통증 suzetrigine 대 위약 (모집 종료, 진행 중, 770명)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07231419"
+    },
+    {
+      "id": "S26",
+      "type": "nct",
+      "value": "NCT06696443",
+      "title": "3상 DPN 통증 suzetrigine 장기 안전성 공개 라벨 (진행 중, 455명)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06696443"
+    },
+    {
+      "id": "S27",
+      "type": "nct",
+      "value": "NCT06619847",
+      "title": "2상 건막류절제술 후 급성통증 VX-993 (완료, 367명, 결과 미게시)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06619847"
+    },
+    {
+      "id": "S28",
+      "type": "nct",
+      "value": "NCT06619860",
+      "title": "2상 DPN 통증 VX-993, 프레가발린 대조 (모집 중)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06619860"
+    },
+    {
+      "id": "S29",
+      "type": "nct",
+      "value": "NCT08003021",
+      "title": "3상 LTG-001 건막류절제술 후 급성통증, 위약 및 옥시코돈/APAP 대조 (모집 중, 시작 예정 2026-11-30)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT08003021"
+    },
+    {
+      "id": "S30",
+      "type": "nct",
+      "value": "NCT07102459",
+      "title": "2상b LTG-001 복부성형술 후 급성통증 (완료, NEJM 2026)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07102459"
+    },
+    {
+      "id": "S31",
+      "type": "nct",
+      "value": "NCT06774625",
+      "title": "2상 LTG-001 사랑니 발치 후 급성통증 (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06774625"
+    },
+    {
+      "id": "S32",
+      "type": "nct",
+      "value": "NCT07533786",
+      "title": "2상 HSK55718 주사제 복부수술 후 통증 (모집 중, 하이사이 사). NaV1.8 표적 여부는 CT.gov에 기재 없음",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07533786"
+    },
+    {
+      "id": "S33",
+      "type": "nct",
+      "value": "NCT07551739",
+      "title": "2상 HSK55718 주사제 정형외과 수술 후 통증 (모집 예정). NaV1.8 표적 여부는 CT.gov에 기재 없음",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07551739"
+    },
+    {
+      "id": "S34",
+      "type": "nct",
+      "value": "NCT07956559",
+      "title": "1상 KR25102 정제, 급성통증 NaV1.8 표적(CT.gov 요약), 건강인 (시작 예정 2026-12-31)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT07956559"
+    },
+    {
+      "id": "S35",
+      "type": "nct",
+      "value": "NCT05818852",
+      "title": "1상 VX-548의 QT/QTc 영향 평가 (완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT05818852"
+    },
+    {
+      "id": "S36",
+      "type": "nct",
+      "value": "NCT06420765",
+      "title": "1상 NaV1.8 억제 미세신경기록 연구 (VX-150, VX-548, VX-993, 완료)",
+      "accessed": "2026-12-24",
+      "url": "https://clinicaltrials.gov/study/NCT06420765"
+    },
+    {
+      "id": "S37",
+      "type": "open_targets",
+      "value": "ENSG00000185313",
+      "title": "Open Targets Platform 26.12 SCN10A (목표 정보, 연관 질환, 마우스 표현형, 유전 제약, 안전성)",
+      "accessed": "2026-12-24",
+      "url": "https://platform.opentargets.org/target/ENSG00000185313"
+    },
+    {
+      "id": "S38",
+      "type": "reactome",
+      "value": "R-HSA-5576892",
+      "title": "Reactome Phase 0 - rapid depolarisation (데이터베이스 버전 99, Open Targets dbXrefs 경유)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-5576892"
+    },
+    {
+      "id": "S39",
+      "type": "reactome",
+      "value": "R-HSA-445095",
+      "title": "Reactome Interaction between L1 and Ankyrins (데이터베이스 버전 99, Open Targets dbXrefs 경유)",
+      "accessed": "2026-12-24",
+      "url": "https://reactome.org/content/detail/R-HSA-445095"
+    },
+    {
+      "id": "S40",
+      "type": "signor",
+      "value": "SIGNOR-253408",
+      "title": "SIGNOR SCN10A(Q9Y5Y9) 에서 sodium(1+), up-regulates quantity, 점수 0.8",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/"
+    },
+    {
+      "id": "S41",
+      "type": "signor",
+      "value": "SIGNOR-253442",
+      "title": "SIGNOR FGF11 에서 SCN10A, down-regulates activity(결합), 점수 0.2",
+      "accessed": "2026-12-24",
+      "url": "https://signor.uniroma2.it/"
+    },
+    {
+      "id": "S42",
+      "type": "press",
+      "value": "Fierce Biotech 2025 VX-993",
+      "title": "Vertex drops aspiring Journavx follower in acute pain after complete phase 2 failure (Fierce Biotech 제목 수준 확인, 본문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/vertex-drops-journavx-follower-acute-pain-after-complete-phase-2-failure"
+    },
+    {
+      "id": "S43",
+      "type": "press",
+      "value": "NeurologyLive VX-993",
+      "title": "NaV1.8 pain signal inhibitor VX-993 fails to show efficacy in phase 2 trial in acute pain (NeurologyLive 제목 수준 확인, 본문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://www.neurologylive.com/view/nav1-8-pain-signal-inhibitor-vx-993-fails-show-efficacy-phase-2-trial-acute-pain"
+    },
+    {
+      "id": "S44",
+      "type": "press",
+      "value": "Fierce Biotech AbbVie-Haisco",
+      "title": "AbbVie inks $745M deal with Chinese biotech Haisco for two acute pain assets (Fierce Biotech 제목 수준 확인, 본문 미열람. 주소 슬러그는 715)",
+      "accessed": "2026-12-24",
+      "url": "https://www.fiercebiotech.com/biotech/abbvie-inks-715m-deal-chinese-biotech-haisco-two-acute-pain-assets"
+    },
+    {
+      "id": "S45",
+      "type": "press",
+      "value": "BioWorld AbbVie-Haisco",
+      "title": "AbbVie nabs two NaV1.8 pain projects from Haisco in $745M deal (BioWorld 제목 수준 확인, 본문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://www.bioworld.com/articles/730297-abbvie-nabs-two-nav18-pain-projects-from-haisco-in-745m-deal"
+    },
+    {
+      "id": "S46",
+      "type": "press",
+      "value": "Pharm Exec AbbVie-Haisco 2026-04-14",
+      "title": "Haisco enters $745 million exclusive license agreement with AbbVie (Pharm Exec, 2026-04-14 표기, 제목 수준 확인, 본문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://www.pharmexec.com/view/haisco-enters-745-million-exclusive-license-agreement-abbvie"
+    },
+    {
+      "id": "S47",
+      "type": "press",
+      "value": "BioSpace AbbVie-Haisco",
+      "title": "AbbVie enters world of pain in up to $715M deal with China's Haisco (BioSpace 제목 수준 확인, 본문 미열람, 금액이 다른 매체와 상이)",
+      "accessed": "2026-12-24",
+      "url": "https://www.biospace.com/business/abbvie-enters-world-of-pain-in-up-to-715m-deal-with-chinas-haisco"
+    },
+    {
+      "id": "S48",
+      "type": "press",
+      "value": "Vertex LSR 2상 보도자료 2024-12-18",
+      "title": "Vertex Announces Results From Phase 2 Study of Suzetrigine for the Treatment of Painful Lumbosacral Radiculopathy (BusinessWire 2024-12-18, 제목 수준 확인, 본문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20241218007731/en/Vertex-Announces-Results-From-Phase-2-Study-of-Suzetrigine-for-the-Treatment-of-Painful-Lumbosacral-Radiculopathy"
+    },
+    {
+      "id": "S49",
+      "type": "press",
+      "value": "Scrip LSR",
+      "title": "Vertex's Suzetrigine Disappoints In Phase II Pain Study, But Phase III Planning Under Way (Scrip 제목 수준 확인, 본문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://insights.citeline.com/scrip/r-and-d/clinical-trials/vertexs-suzetrigine-disappoints-in-phase-ii-pain-study-but-phase-iii-planning-under-way-OQYGIDKBANASPPLABK3AU4Q5IM/link-DUYP5VHPIJFOPHASZNJGJ7GADM"
+    },
+    {
+      "id": "S50",
+      "type": "press",
+      "value": "TipRanks LSR",
+      "title": "Vertex Pharma's suzetrigine meets phase 2 primary endpoint in radiculopathy (TipRanks 제목 수준 확인, 본문 미열람, Scrip 제목과 상충)",
+      "accessed": "2026-12-24",
+      "url": "https://www.tipranks.com/news/the-fly/vertex-pharmas-suzetrigine-meets-phase-2-primary-endpoint-in-radiculopathy"
+    },
+    {
+      "id": "S51",
+      "type": "press",
+      "value": "Latigo 2026 2분기 실적",
+      "title": "Latigo Biotherapeutics Reports Second Quarter 2026 Financial Results and Recent Business Highlights (finviz 제목 수준 확인, 본문 미열람)",
+      "accessed": "2026-12-24",
+      "url": "https://finviz.com/news/388845/latigo-biotherapeutics-reports-second-quarter-2026-financial-results-and-recent-business-highlights"
+    }
+  ],
+  "summary": {
+    "one_line_judgment": {
+      "text": "SCN10A(NaV1.8)는 급성통증에서 3상 2건과 FDA 승인(suzetrigine)으로 검증되었으나 HB/APAP 대비 우월성은 없고, 신경병증성 통증(DPN)과 요통 방사통은 위약 대비 입증 전이라 가치는 DPN 3상 결과(2027년 상반기 추정)에 달려 있다.",
+      "kind": "analysis",
       "certainty": "unverified",
       "source_ids": [
-       "S44",
-       "S32"
-      ]
-     }
-    ],
-    "counter_evidence": [
-     {
-      "text": "승인 약물 1개에 3상 경쟁 프로그램이 1개라 상 기준(3상 경쟁 2개 이상)에는 미달한다. 기준 충족 여부가 갈려 낮은 쪽(중)으로 적었다.",
-      "kind": "analysis",
-      "certainty": "estimate",
-      "source_ids": [
-       "S15",
-       "S29"
-      ]
-     },
-     {
-      "text": "VX-993은 급성통증 2상 실패 보도 이후 개발이 중단되었다고 보도되어 경쟁자가 1개 줄었다.",
-      "kind": "fact",
-      "certainty": "unverified",
-      "source_ids": [
-       "S42",
-       "S43"
-      ]
-     }
-    ],
-    "assessed_on": "2026-12-24",
-    "confirmed_by_user": false,
-    "note": "집계 기준 2026-12-24. 같은 약물의 여러 임상은 1개로 셌다. 연구자 주도 임상(suzetrigine 4상 다수)은 제외했다. 질의: CT.gov API v2 query.intr=suzetrigine, query.term=VX-993, LTG-001, NaV1.8 inhibitor. 대표는 신규 진입자에게 더 불리한(더 치열한) 범위로 급성통증(중)을 택했다. DPN 통증도 중(승인 없음, 3상 1개 약물), 요천추 신경근병증은 하(2상 1개 약물)다. 승인 범위(급성통증)의 등급은 중이다.",
-    "by_scope": [
-     {
-      "scope_type": "indication",
-      "scope": "급성통증(수술 후)",
-      "variant_ids": [
-       "V1"
-      ],
-      "grade": "중",
-      "basis": [
-       {
-        "text": "승인 1개(suzetrigine)와 3상 경쟁 1개(LTG-001). 상 기준의 3상 경쟁 2개에 미달.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S15",
-         "S29"
-        ]
-       }
-      ],
-      "representative": true
-     },
-     {
-      "scope_type": "indication",
-      "scope": "DPN 통증",
-      "variant_ids": [
-       "V2"
-      ],
-      "grade": "중",
-      "basis": [
-       {
-        "text": "승인 없음. suzetrigine 3상 3건(약물 1개), VX-993 2상.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S24",
-         "S25",
-         "S28"
-        ]
-       }
-      ],
-      "representative": false
-     },
-     {
-      "scope_type": "indication",
-      "scope": "통증성 요천추 신경근병증(요통 방사통)",
-      "variant_ids": [
-       "V3"
-      ],
-      "grade": "하",
-      "basis": [
-       {
-        "text": "최고 단계 2상(suzetrigine 1개 약물), 경쟁 프로그램 없음(확인한 범위).",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S23"
-        ]
-       }
-      ],
-      "representative": false
-     }
-    ]
-   },
-   "safety": {
-    "grade": "중",
-    "rationale": [
-     {
-      "text": "급성 사용(최대 48시간 시험)에서 이상반응에 의한 투약 중단 0.6%(위약 0.2%), 흔한 이상반응은 가려움 2.1%, 근육 경련 1.3%, CPK 증가 1.1%, 발진 1.1%. 박스형 경고 없음.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ]
-     },
-     {
-      "text": "강한 CYP3A 억제제 병용 금기, 중등도 억제제는 감량, suzetrigine은 CYP3A 유도제여서 병용 약물과 일부 호르몬 피임제에 영향을 준다. 중등도 간 장애는 감량, 중증은 회피.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ]
-     },
-     {
-      "text": "라벨의 급성 사용은 14일을 넘는 연구가 없다. 만성 DPN 장기 안전성은 3상 공개 라벨(NCT06696443, 455명, 54주)이 진행 중이라 미확인.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16",
-       "S26"
-      ]
-     }
-    ],
-    "counter_evidence": [
-     {
-      "text": "NaV1.8은 심근에서도 보고되며(SCN10A GWAS는 심방세동과 연관, Open Targets 점수 0.70) 승인 용량 2배 노출에서 임상적으로 유의한 QTc 연장은 없었다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16",
-       "S37",
-       "S13"
-      ]
-     },
-     {
-      "text": "Open Targets safetyLiabilities는 ClinPGx의 위장관 독성 1건뿐이고 SCN10A LoF 제약 oe는 0.95로 LoF 내성 신호가 약하다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S37"
-      ]
-     }
-    ],
-    "assessed_on": "2026-12-24",
-    "confirmed_by_user": false,
-    "note": "가장 낮은 범위인 만성 사용(DPN, 요천추 신경근병증)을 중으로 두었다. 급성 사용 범위는 상으로 제안한다(승인 라벨). 만성 장기 자료가 미확인이라는 이유로 낮추었다.",
-    "by_scope": [
-     {
-      "scope_type": "indication",
-      "scope": "급성통증(수술 후, 승인 라벨, 최대 14일 연구 없음)",
-      "variant_ids": [
-       "V1"
-      ],
-      "grade": "상",
-      "basis": [
-       {
-        "text": "이상반응 중단 0.6%, 박스형 경고 없음, QTc 연장 없음(2배 노출).",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S16"
-        ]
-       }
-      ],
-      "representative": false
-     },
-     {
-      "scope_type": "indication",
-      "scope": "만성 사용(DPN 통증, 요천추 신경근병증)",
-      "variant_ids": [
-       "V2",
-       "V3"
-      ],
-      "grade": "중",
-      "basis": [
-       {
-        "text": "장기 사용 안전성은 3상 공개 라벨 결과 대기, CYP3A 상호작용 부담.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S26",
-         "S16"
-        ]
-       }
-      ],
-      "representative": true
-     },
-     {
-      "scope_type": "modality",
-      "scope": "후발 NaV1.8 억제제(LTG-001)",
-      "variant_ids": [
-       "V1"
-      ],
-      "grade": "중",
-      "basis": [
-       {
-        "text": "LTG-001 고용량에서 발열 7% 대 2%, 전실신 6% 대 1%.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S9"
-        ]
-       }
-      ],
-      "representative": false
-     }
-    ]
-   },
-   "differentiation": {
-    "grade": "중",
-    "rationale": [
-     {
-      "text": "미충족: 급성통증에서 suzetrigine이 HB/APAP 대비 우월성을 입증하지 못했고 건막류절제술 시험에서 SPID48이 HB/APAP보다 낮았다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S8",
-       "S16"
-      ]
-     },
-     {
-      "text": "LTG-001 2상b 고용량이 SPID48 위약 대비 62.08 차이와 오피오이드 구조 요법 감소(11.00 MME 대 18.35 MME)를 보였으나 suzetrigine과 직접 비교는 아니다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S9"
-      ]
-     },
-     {
-      "text": "DPN은 승인된 NaV1.8 억제제가 없고 suzetrigine이 3상으로 선점하고 있다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S24",
-       "S25"
-      ]
-     }
-    ],
-    "counter_evidence": [
-     {
-      "text": "suzetrigine이 승인되어 급성통증의 비오피오이드 경구 NaV1.8 공백을 채웠고 LTG-001이 3상에 들어와 후발 여지가 좁다.",
-      "kind": "analysis",
-      "certainty": "estimate",
-      "source_ids": [
-       "S15",
-       "S29"
-      ]
-     }
-    ],
-    "assessed_on": "2026-12-24",
-    "confirmed_by_user": false,
-    "note": "선점 상황 때문에 상 기준(비어 있는 적응증이나 모달리티 2개 이상)은 충족하지 못했다. 대표는 가장 낮은 범위로 같은 중이다. 모달리티 공백(주사제, 국소)은 확인하지 못했다(Haisco HSK55718은 주사제 시험이나 NaV1.8 표적 확인 불가).",
-    "by_scope": [
-     {
-      "scope_type": "indication",
-      "scope": "급성통증(수술 후)",
-      "variant_ids": [
-       "V1"
-      ],
-      "grade": "중",
-      "basis": [
-       {
-        "text": "승인 약물이 선점했고 후발 LTG-001이 3상에 진입.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S15",
-         "S29"
-        ]
-       }
-      ],
-      "representative": true
-     },
-     {
-      "scope_type": "indication",
-      "scope": "DPN 통증",
-      "variant_ids": [
-       "V2"
-      ],
-      "grade": "중",
-      "basis": [
-       {
-        "text": "미충족은 명확하나 suzetrigine 3상이 선점.",
-        "kind": "fact",
-        "certainty": "confirmed",
-        "source_ids": [
-         "S24",
-         "S25"
-        ]
-       }
-      ],
-      "representative": false
-     },
-     {
-      "scope_type": "indication",
-      "scope": "통증성 요천추 신경근병증(요통 방사통)",
-      "variant_ids": [
-       "V3"
-      ],
-      "grade": "중",
-      "basis": [
-       {
-        "text": "승인약 없고 후발 3상 없음, 단 2상 결과가 불확실.",
-        "kind": "fact",
-        "certainty": "unverified",
-        "source_ids": [
-         "S23",
-         "S49"
-        ]
-       }
-      ],
-      "representative": false
-     }
-    ]
-   }
-  }
- },
- "target_understanding": {
-  "identity": [
-   {
-    "text": "SCN10A는 NaV1.8을 암호화하는 전압의존 나트륨 채널 알파 소단위로, 테트로도톡신 저항성이며 말초 감각 신경(DRG)에서 통증 신호 전달에 관여한다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S37",
-     "S16"
-    ]
-   },
-   {
-    "text": "PDB 구조(7WE4, 7WEL, 9DBK 등)와 승인 소분자가 있어 구조 기반 설계가 가능하다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S37"
-    ]
-   }
-  ],
-  "physiological_role": [
-   {
-    "text": "활동전위 상승을 이끄는 나트륨 전류를 생성하고, 라벨은 suzetrigine이 NaV1.8을 차단해 통증 신호의 척수와 뇌 전달을 억제한다고 설명한다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S16"
-    ]
-   },
-   {
-    "text": "마우스 Scn10a 결손에서 열과 기계 침해수용 이상과 활동전위 발화 장애가 보고된다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S37"
-    ]
-   }
-  ],
-  "pathologic_mechanism": [
-   {
-    "text": "기능획득 변이가 활성화 문턱을 낮추거나 불활성화를 방해해 DRG 신경세포를 과흥분시킨다(I1706V 활성화 과분극 이동, G1662S 빠른 불활성화 약화).",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S2",
-     "S3",
-     "S1"
-    ]
-   },
-   {
-    "text": "DPN에서는 NaV1.8 발현 또는 기능 변화가 말초 감작에 기여한다는 가설이 있으나 본 조회에서 인간 근거를 확인하지 못했다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S22"
-    ],
-    "note": "가설 수준."
-   }
-  ],
-  "causal_diseases": [
-   {
-    "name": "가족성 삽화성 통증 증후군 2형(FEPS2, Open Targets 연관)",
-    "evidence_level": "하",
-    "basis": {
-     "text": "Open Targets는 FEPS2와 SCN10A 연관 점수 0.71을 제시하며 근거는 유전 DB(Genomics England, UniProt 변이, EVA)다. 일본 FEPS 코호트 분석은 SCN11A 중심이다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S37",
-      "S5"
-     ],
-     "note": "재현이 약해 하로 적었다."
-    },
-    "variant_ids": [
-     "V4"
-    ]
-   },
-   {
-    "name": "통증성 소섬유 신경병증(Nav1.8 기능획득 변이 보유 아집단)",
-    "evidence_level": "하",
-    "basis": {
-     "text": "104명 중 9명에서 변이를 보고했으나 병원성 확정은 일부이고 UK Biobank에서 통증 표현형이 없었다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S1",
-      "S4"
-     ],
-     "note": "인과 확립 아님."
-    },
-    "variant_ids": [
-     "V4"
-    ]
-   },
-   {
-    "name": "심방세동과 심장 전도(안전성 쪽 연관)",
-    "evidence_level": "중",
-    "basis": {
-     "text": "SCN10A는 심방세동 GWAS 신호(Open Targets 점수 0.70)와 연관되며 공통과 희귀 변이가 위험을 조절한다는 보고가 있다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S37",
-      "S6"
-     ],
-     "note": "약물 적응증이 아니라 안전성 쪽 근거."
-    },
-    "variant_ids": [
-     "V4"
-    ]
-   }
-  ],
-  "therapeutic_indications": [
-   {
-    "name": "성인 중등도에서 중증 급성통증(수술 후 통증 포함)",
-    "stage": "승인",
-    "regions": [
-     "미국"
-    ],
-    "basis": {
-     "text": "FDA가 suzetrigine(JOURNAVX)을 2025-01-30 승인했다. 라벨 적응증은 성인 중등도에서 중증 급성통증이다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S15",
-      "S16"
-     ],
-     "note": "미국 외 승인은 확인하지 못했다."
-    },
-    "variant_ids": [
-     "V1"
-    ]
-   },
-   {
-    "name": "통증성 당뇨병성 말초신경병증(DPN)",
-    "stage": "임상",
-    "regions": [
-     "미국"
-    ],
-    "basis": {
-     "text": "suzetrigine 3상 3건(NCT06628908, NCT07231419, NCT06696443)이 진행 중이다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S24",
-      "S25",
-      "S26"
-     ]
-    },
-    "variant_ids": [
-     "V2"
-    ]
-   },
-   {
-    "name": "통증성 요천추 신경근병증(요통 방사통)",
-    "stage": "임상",
-    "regions": [
-     "미국"
-    ],
-    "basis": {
-     "text": "2상(NCT06176196) 완료, 3상 등록은 CT.gov에서 확인하지 못했다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S23"
-     ]
-    },
-    "variant_ids": [
-     "V3"
-    ]
-   },
-   {
-    "name": "일반 요통(방사통 없음)",
-    "stage": "미확인",
-    "basis": {
-     "text": "CT.gov에서 NaV1.8 억제제의 일반 요통 시험을 찾지 못했다(검색어 low back pain suzetrigine, low back pain Nav1.8).",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S23"
-     ]
-    },
-    "variant_ids": [
-     "V3"
-    ]
-   }
-  ],
-  "therapeutic_principle": [
-   {
-    "text": "경구 소분자의 선택적 NaV1.8 차단으로 말초 통증 신호 전달을 억제한다(중추 작용과 오피오이드 수용체 비관여).",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S16",
-     "S7"
-    ]
-   }
-  ],
-  "modulation_effects": {
-   "direct_binders": [
-    {
-     "text": "SIGNOR: FGF11이 SCN10A에 결합해 활성을 낮춘다(점수 0.2).",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S41"
-     ],
-     "note": "낮은 점수."
-    }
-   ],
-   "pathways": [
-    {
-     "text": "Reactome: Phase 0 - rapid depolarisation, Interaction between L1 and Ankyrins. SIGNOR: SCN10A에서 sodium(1+) 유입(점수 0.8).",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S38",
-      "S39",
-      "S40"
-     ]
-    }
-   ],
-   "mouse_phenotypes": [
-    {
-     "text": "Open Targets 마우스 표현형: 비정상 통증 역치, 활동전위 발화 장애, 열과 기계 침해수용 이상(Scn10a 결손), Psm 점돌연변이 계통은 자세 이상과 무호흡 등.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S37"
-     ],
-     "note": "Psm 계통의 표현형은 결손과 달라 해석에 주의."
-    }
-   ],
-   "cell_line_dependency": [
-    {
-     "text": "세포주 의존성은 해당 없음(말초 감각 신경 특이 채널).",
-     "kind": "analysis",
-     "certainty": "estimate",
-     "source_ids": [
-      "S37"
-     ]
-    }
-   ],
-   "expected_by_modality": [
-    {
-     "text": "소분자 채널 차단이 유일한 임상 모달리티이다. 항체나 올리고 모달리티는 확인하지 못했다.",
-     "kind": "analysis",
-     "certainty": "estimate",
-     "source_ids": [
-      "S15",
-      "S37"
-     ]
-    }
-   ],
-   "key_downstream": [
-    {
-     "text": "나트륨 유입, DRG 활동전위 발화, 척수 통증 신호 전달.",
-     "kind": "analysis",
-     "certainty": "estimate",
-     "source_ids": [
-      "S16",
-      "S38"
-     ]
-    }
-   ],
-   "pd_marker_candidates": [
-    {
-     "text": "냉압박 시험, 미세신경기록.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S14",
-      "S36"
-     ]
-    }
-   ],
-   "bypass_and_compensation": [
-    {
-     "text": "NaV1.7과 NaV1.9가 같은 신경세포에서 병행 작용해 NaV1.8 단독 억제의 효과가 제한될 수 있다. 확인한 임상 근거는 없다.",
-     "kind": "analysis",
-     "certainty": "estimate",
-     "source_ids": [
-      "S4"
-     ],
-     "note": "일반론이며 근거 약함."
-    }
-   ]
-  },
-  "downstream_signaling": {
-   "core_axis": [
-    {
-     "text": "NaV1.8 개방, Na+ 유입, DRG 활동전위 상승, 척수 전달.",
-     "kind": "analysis",
-     "certainty": "estimate",
-     "source_ids": [
-      "S16",
-      "S38"
-     ]
-    }
-   ],
-   "auto_network": {
-    "generated_on": "2026-12-24",
-    "note": "Reactome(ContentService 버전 99, Open Targets dbXrefs의 경로 2건)과 SIGNOR(Q9Y5Y9)에서 확인한 항목만 수록했다. WikiPathways는 조회하지 않았다. SIGNOR 점수 0.7 이상 상, 0.4 이상 중, 미만 하(임시 규칙).",
-    "edges": [
-     {
-      "source": "SCN10A",
-      "target": "sodium(1+)",
-      "effect": "활성화",
-      "evidence_level": "상",
-      "db": "signor",
-      "context_dependent": false,
-      "db_id": "SIGNOR-253408",
-      "score": 0.8,
-      "interaction_type": "relocalization"
-     },
-     {
-      "source": "FGF11",
-      "target": "SCN10A",
-      "effect": "억제",
-      "evidence_level": "하",
-      "db": "signor",
-      "context_dependent": false,
-      "db_id": "SIGNOR-253442",
-      "score": 0.2,
-      "interaction_type": "binding"
-     },
-     {
-      "source": "SCN10A",
-      "target": "Phase 0 - rapid depolarisation",
-      "effect": "미확인",
-      "evidence_level": "수준 없음",
-      "db": "reactome",
-      "context_dependent": false,
-      "db_id": "R-HSA-5576892"
-     },
-     {
-      "source": "SCN10A",
-      "target": "Interaction between L1 and Ankyrins",
-      "effect": "미확인",
-      "evidence_level": "수준 없음",
-      "db": "reactome",
-      "context_dependent": false,
-      "db_id": "R-HSA-445095"
-     }
-    ]
-   },
-   "figure": {
-    "path": "미확인",
-    "caption": "정상에서는 NaV1.8이 DRG 활동전위 상승을 만들어 통증 신호를 척수로 전달하고, 병적 상태(기능획득 변이, 감작)에서는 문턱이 낮아져 과흥분한다. suzetrigine이 이를 차단한다.",
-    "status": "미작성"
-   }
-  }
- },
- "validity": {
-  "human_genetics": {
-   "grade": "하",
-   "rationale": [
-    {
-     "text": "통증성 소섬유 신경병증 104명 중 9명에서 Nav1.8 변이 7종을 확인했고 3종이 병원성 가능성 기준을 충족, 2종이 기능 실험에서 DRG 신경세포 과흥분성을 보였다(소규모 사례 연구).",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S1"
-     ]
-    },
-    {
-     "text": "이후 I1706V와 G1662S 보고가 이어졌으나 환자 1~2명 규모이고 독립 대규모 코호트 재현은 없다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S2",
-      "S3"
-     ]
-    },
-    {
-     "text": "Open Targets: familial episodic pain syndrome 2와 소섬유 신경병증 연관(점수 0.71, 0.63)은 유전 DB 중심이다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S37"
-     ]
-    }
-   ],
-   "counter_evidence": [
-    {
-     "text": "UK Biobank 50만 엑솜에서 NaV1.8 기능획득 변이(5개 중 4개 존재, 보유자 1,104명)는 만성통증이나 신경병증성 통증 위험을 높이지 않았다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S4"
-     ]
-    },
-    {
-     "text": "일본 FEPS 코호트 유전자 분석은 SCN11A 중심이고 SCN10A 기여는 제한적으로 보였다(초록 일부만 확인).",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S5"
-     ]
-    }
-   ],
-   "assessed_on": "2026-12-24",
-   "confirmed_by_user": false,
-   "note": "인과인지 적응증 지지인지: 소섬유 신경병증의 보고된 변이 근거이며 약물의 적응증(급성 수술 후 통증, DPN)을 직접 지지하지는 않는다. 심방세동 GWAS 신호(SCN10A)는 안전성 쪽 근거다. 재현 부재와 UK Biobank 반증으로 하로 적었다.",
-   "by_scope": [
-    {
-     "scope_type": "variant",
-     "scope": "SCN10A 기능획득 변이 소섬유 신경병증",
-     "variant_ids": [
-      "V4"
-     ],
-     "grade": "하",
-     "basis": [
-      {
-       "text": "소규모 사례 연구와 기능 실험, 대규모 코호트 반증.",
-       "kind": "fact",
-       "certainty": "confirmed",
-       "source_ids": [
-        "S1",
-        "S4"
-       ]
-      }
-     ],
-     "representative": true
-    },
-    {
-     "scope_type": "indication",
-     "scope": "DPN 통증",
-     "variant_ids": [
-      "V2"
-     ],
-     "grade": "자료 없음",
-     "basis": [
-      {
-       "text": "DPN과 SCN10A의 직접 유전적 연관을 확인하지 못했다.",
-       "kind": "fact",
-       "certainty": "unverified",
-       "source_ids": [
-        "S37"
-       ]
-      }
-     ],
-     "representative": false
-    }
-   ]
-  },
-  "preclinical": {
-   "grade": "중",
-   "rationale": [
-    {
-     "text": "유전적 제거: Scn10a 결손 마우스에서 열과 기계 침해수용 이상, 활동전위 발화 장애가 보고된다(Open Targets 마우스 표현형).",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S37"
-     ]
-    },
-    {
-     "text": "약리학적 억제: A-803467이 인간 Nav1.8을 8 nM IC50으로 차단하고 랫드 신경병증성과 염증성 통증을 완화했으며 척수 신경 활동을 줄였다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S11",
-      "S12"
-     ]
-    },
-    {
-     "text": "임상 PD: 건강인에서 냉압박 시험과 미세신경기록이 NaV1.8 억제 PD 지표로 검토되었다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S14",
-      "S36"
-     ]
-    }
-   ],
-   "counter_evidence": [
-    {
-     "text": "DPN 특이 동물모델에서의 NaV1.8 억제 근거는 본 조회에서 확인하지 못했고 DPN 2상은 용량 반응을 보이지 않았다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S22"
-     ]
-    }
-   ],
-   "assessed_on": "2026-12-24",
-   "confirmed_by_user": false,
-   "note": "유전적 제거와 약리학적 억제가 모두 있어 일반 통증에는 상에 가까우나, DPN 특이 모델을 확인하지 못해 낮은 쪽(중)으로 적었다. 동물 모델 한계는 별도 항목에 적었다."
-  },
-  "clinical_poc": {
-   "grade": "하",
-   "rationale": [
-    {
-     "text": "급성통증은 3상 2건과 승인으로 상이다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S8",
-      "S15"
-     ]
-    },
-    {
-     "text": "DPN 통증: 위약 대조 없는 2상에서 군 간 분리 없음, 3상 진행 중. 급성통증 2상(NCT05034952, NCT04977336)은 고용량만 위약 대비 유의했다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S22",
-      "S24",
-      "S20",
-      "S21",
-      "S7"
-     ]
-    },
-    {
-     "text": "요천추 신경근병증: 위약 대조 2상 완료, 결과 미확인.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S23",
-      "S49"
-     ]
-    }
-   ],
-   "counter_evidence": [
-    {
-     "text": "LTG-001의 위약 대조 2상b가 급성통증에서 같은 표적의 효과를 재현했다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S9"
-     ]
-    }
-   ],
-   "assessed_on": "2026-12-24",
-   "confirmed_by_user": false,
-   "note": "규칙 8에 따라 가장 낮은 범위(DPN, 요천추 신경근병증)를 대표로 둔다. 승인 범위(급성통증)는 상이다.",
-   "by_scope": [
-    {
-     "scope_type": "indication",
-     "scope": "급성통증(수술 후)",
-     "variant_ids": [
-      "V1"
-     ],
-     "grade": "상",
-     "basis": [
-      {
-       "text": "3상 2건 충족, FDA 승인.",
-       "kind": "fact",
-       "certainty": "confirmed",
-       "source_ids": [
         "S8",
+        "S15",
+        "S22",
+        "S24"
+      ],
+      "note": "제안, 사용자 확정 필요. 확정 전까지 certainty는 unverified."
+    },
+    "key_risks": [
+      {
+        "text": "DPN 2상에서 suzetrigine 3개 용량이 프레가발린과 거의 같은 변화(-2.09에서 -2.26)를 보였고 위약군이 없어 3상 성공이 확정되지 않았다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22"
+        ],
+        "note": "다른 임상 간 직접 비교 아님."
+      },
+      {
+        "text": "후발 약물의 급성통증 경쟁이 빠르게 형성되고 있다(LTG-001 3상 진입, Haisco 자산 AbbVie 라이선스 보도).",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S29",
+          "S44"
+        ]
+      },
+      {
+        "text": "만성 사용 장기 안전성(54주 공개 라벨)과 CYP3A 상호작용 부담. 심장 NaV1.8은 SCN10A GWAS 신호로 이론적 우려가 있다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S26",
+          "S16",
+          "S37"
+        ]
+      },
+      {
+        "text": "유전적 근거가 약하다. UK Biobank에서 보고된 기능획득 변이의 통증 표현형이 없었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "next_catalysts": [
+      {
+        "event": "suzetrigine DPN 3상 NCT07231419(위약 대조) 주 평가 완료",
+        "expected_date": "2027-04-06",
+        "basis": "CT.gov 추정 완료일(2026-12-21 갱신). 결과 발표 시점은 별개.",
+        "certainty": "estimate",
+        "source_ids": [
+          "S25"
+        ]
+      },
+      {
+        "event": "suzetrigine DPN 3상 NCT06628908(위약 및 프레가발린 대조) 주 평가 완료",
+        "expected_date": "2027-05-31",
+        "basis": "CT.gov 추정 완료일(2026-10-15 갱신).",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "event": "LTG-001 급성통증 3상(NCT08003021) 주 평가 완료",
+        "expected_date": "2027-07-03",
+        "basis": "CT.gov 추정 완료일, 시작 예정 2026-11-30.",
+        "certainty": "estimate",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "axes": {
+      "validation_level": {
+        "grade": "상",
+        "rationale": [
+          {
+            "text": "대표 범위를 가장 낮은 DPN 통증(하)으로 둔다. 같은 표적에서 급성통증은 3상 2건 충족과 FDA 승인으로 상이다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S8",
+              "S22"
+            ]
+          },
+          {
+            "text": "급성통증: SPID48 위약 대비 LS 평균 차이 48.4(95% CI 33.6 to 63.1, 복부성형술)와 29.3(95% CI 14.0 to 44.6, 건막류절제술).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S16"
+            ]
+          },
+          {
+            "text": "DPN 2상은 위약군이 없고 용량 간 구분이 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "두 3상 모두 HB/APAP 대비 우월성(주요 2차 평가변수)에 실패했고 건막류절제술에서는 SPID48이 HB/APAP보다 낮았다(-20.2, 95% CI -32.7 to -7.7, 라벨).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S16"
+            ]
+          },
+          {
+            "text": "UK Biobank에서 NaV1.8 기능획득 변이 보유자는 만성통증과 신경병증성 통증 위험이 증가하지 않았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S4"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "급성통증(수술 후)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "DPN 통증"
+          }
+        },
+        "note": "노드 등급은 범위 중 가장 앞선 범위(급성통증(수술 후), 상)의 등급이며, 가장 낮은 범위(DPN 통증, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 가장 앞선 범위(급성통증, 승인)의 등급은 상이다. 요천추 신경근병증은 결과가 확인되지 않은 것이지 자료 없음이 아니라서 대표 후보에 포함했다. 인간 유전학 기둥이 하라 상향 보정은 없다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "급성통증(수술 후)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "상",
+            "basis": [
+              {
+                "text": "무작위 이중맹검 3상 2건에서 1차 평가변수(SPID48 대 위약) 충족, FDA 승인(2025-01-30). LTG-001이 같은 표적에서 2상b 위약 대비 유의한 SPID48 개선(NEJM 2026)을 보여 독립 재현에 해당한다.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S8",
+                  "S15",
+                  "S9"
+                ]
+              }
+            ],
+            "representative": true,
+            "note": "승인 범위. 단 HB/APAP 대비 우월성은 두 시험 모두 입증하지 못했다."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "DPN 통증",
+            "variant_ids": [
+              "V2"
+            ],
+            "grade": "하",
+            "basis": [
+              {
+                "text": "2상(NCT05660538)은 프레가발린 대조 용량탐색이었고 위약군이 없으며, 12주 통증 변화 LS 평균이 저용량 -2.18, 중용량 -2.11, 고용량 -2.26, 프레가발린 -2.09로 군 간 차이가 작았다. 3상 3건은 결과 미게시.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S22",
+                  "S24"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "위약 대비 1차 평가변수 충족 자료가 없어 하로 둔다. 낮은 쪽 대표."
+          },
+          {
+            "scope_type": "indication",
+            "scope": "통증성 요천추 신경근병증(요통 방사통)",
+            "variant_ids": [
+              "V3"
+            ],
+            "grade": "하",
+            "basis": [
+              {
+                "text": "위약 대조 2상(NCT06176196, 218명)이 완료되었으나 CT.gov에 결과가 없다. 회사 보도 제목은 매체별로 상충(Scrip: 실망, TipRanks: 1차 평가변수 충족)하며 본문은 열람하지 못했다.",
+                "kind": "fact",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S23",
+                  "S49",
+                  "S50"
+                ]
+              }
+            ],
+            "representative": false,
+            "note": "충족 여부가 확인되지 않아 하로 둔다."
+          }
+        ]
+      },
+      "competition": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "급성통증: 승인 약물 1개(suzetrigine, 2025-01-30)와 3상 경쟁 프로그램 1개(LTG-001, NCT08003021, 2026-11-30 시작 예정, 모집 중 표기).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S15",
+              "S29"
+            ]
+          },
+          {
+            "text": "DPN 통증: 승인 약물 없음, 3상은 suzetrigine 3건뿐(약물 단위 1개). VX-993은 2상(NCT06619860).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S25",
+              "S28"
+            ]
+          },
+          {
+            "text": "Haisco의 NaV1.8 자산 2종은 AbbVie에 라이선스(2026-04 보도), 중국 2상 시험이 진행 중이나 표적 확인은 보도 제목 수준이다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S44",
+              "S32"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "승인 약물 1개에 3상 경쟁 프로그램이 1개라 상 기준(3상 경쟁 2개 이상)에는 미달한다. 기준 충족 여부가 갈려 낮은 쪽(중)으로 적었다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S15",
+              "S29"
+            ]
+          },
+          {
+            "text": "VX-993은 급성통증 2상 실패 보도 이후 개발이 중단되었다고 보도되어 경쟁자가 1개 줄었다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S42",
+              "S43"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "집계 기준 2026-12-24. 같은 약물의 여러 임상은 1개로 셌다. 연구자 주도 임상(suzetrigine 4상 다수)은 제외했다. 질의: CT.gov API v2 query.intr=suzetrigine, query.term=VX-993, LTG-001, NaV1.8 inhibitor. 대표는 신규 진입자에게 더 불리한(더 치열한) 범위로 급성통증(중)을 택했다. DPN 통증도 중(승인 없음, 3상 1개 약물), 요천추 신경근병증은 하(2상 1개 약물)다. 승인 범위(급성통증)의 등급은 중이다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "급성통증(수술 후)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 1개(suzetrigine)와 3상 경쟁 1개(LTG-001). 상 기준의 3상 경쟁 2개에 미달.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "indication",
+            "scope": "DPN 통증",
+            "variant_ids": [
+              "V2"
+            ],
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 없음. suzetrigine 3상 3건(약물 1개), VX-993 2상.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S24",
+                  "S25",
+                  "S28"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "통증성 요천추 신경근병증(요통 방사통)",
+            "variant_ids": [
+              "V3"
+            ],
+            "grade": "하",
+            "basis": [
+              {
+                "text": "최고 단계 2상(suzetrigine 1개 약물), 경쟁 프로그램 없음(확인한 범위).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S23"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "급성통증(수술 후)"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "통증성 요천추 신경근병증(요통 방사통)"
+          }
+        }
+      },
+      "safety": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "급성 사용(최대 48시간 시험)에서 이상반응에 의한 투약 중단 0.6%(위약 0.2%), 흔한 이상반응은 가려움 2.1%, 근육 경련 1.3%, CPK 증가 1.1%, 발진 1.1%. 박스형 경고 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          {
+            "text": "강한 CYP3A 억제제 병용 금기, 중등도 억제제는 감량, suzetrigine은 CYP3A 유도제여서 병용 약물과 일부 호르몬 피임제에 영향을 준다. 중등도 간 장애는 감량, 중증은 회피.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          {
+            "text": "라벨의 급성 사용은 14일을 넘는 연구가 없다. 만성 DPN 장기 안전성은 3상 공개 라벨(NCT06696443, 455명, 54주)이 진행 중이라 미확인.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S26"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "NaV1.8은 심근에서도 보고되며(SCN10A GWAS는 심방세동과 연관, Open Targets 점수 0.70) 승인 용량 2배 노출에서 임상적으로 유의한 QTc 연장은 없었다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S37",
+              "S13"
+            ]
+          },
+          {
+            "text": "Open Targets safetyLiabilities는 ClinPGx의 위장관 독성 1건뿐이고 SCN10A LoF 제약 oe는 0.95로 LoF 내성 신호가 약하다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S37"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "가장 낮은 범위인 만성 사용(DPN, 요천추 신경근병증)을 중으로 두었다. 급성 사용 범위는 상으로 제안한다(승인 라벨). 만성 장기 자료가 미확인이라는 이유로 낮추었다.",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "급성통증(수술 후, 승인 라벨, 최대 14일 연구 없음)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "상",
+            "basis": [
+              {
+                "text": "이상반응 중단 0.6%, 박스형 경고 없음, QTc 연장 없음(2배 노출).",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S16"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "만성 사용(DPN 통증, 요천추 신경근병증)",
+            "variant_ids": [
+              "V2",
+              "V3"
+            ],
+            "grade": "중",
+            "basis": [
+              {
+                "text": "장기 사용 안전성은 3상 공개 라벨 결과 대기, CYP3A 상호작용 부담.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S26",
+                  "S16"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "modality",
+            "scope": "후발 NaV1.8 억제제(LTG-001)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "중",
+            "basis": [
+              {
+                "text": "LTG-001 고용량에서 발열 7% 대 2%, 전실신 6% 대 1%.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S9"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "상",
+            "scope": "급성통증(수술 후, 승인 라벨, 최대 14일 연구 없음)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "만성 사용(DPN 통증, 요천추 신경근병증)"
+          }
+        }
+      },
+      "differentiation": {
+        "grade": "중",
+        "rationale": [
+          {
+            "text": "미충족: 급성통증에서 suzetrigine이 HB/APAP 대비 우월성을 입증하지 못했고 건막류절제술 시험에서 SPID48이 HB/APAP보다 낮았다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S8",
+              "S16"
+            ]
+          },
+          {
+            "text": "LTG-001 2상b 고용량이 SPID48 위약 대비 62.08 차이와 오피오이드 구조 요법 감소(11.00 MME 대 18.35 MME)를 보였으나 suzetrigine과 직접 비교는 아니다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          },
+          {
+            "text": "DPN은 승인된 NaV1.8 억제제가 없고 suzetrigine이 3상으로 선점하고 있다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S24",
+              "S25"
+            ]
+          }
+        ],
+        "counter_evidence": [
+          {
+            "text": "suzetrigine이 승인되어 급성통증의 비오피오이드 경구 NaV1.8 공백을 채웠고 LTG-001이 3상에 들어와 후발 여지가 좁다.",
+            "kind": "analysis",
+            "certainty": "estimate",
+            "source_ids": [
+              "S15",
+              "S29"
+            ]
+          }
+        ],
+        "assessed_on": "2026-12-24",
+        "confirmed_by_user": false,
+        "note": "선점 상황 때문에 상 기준(비어 있는 적응증이나 모달리티 2개 이상)은 충족하지 못했다. 대표는 가장 낮은 범위로 같은 중이다. 모달리티 공백(주사제, 국소)은 확인하지 못했다(Haisco HSK55718은 주사제 시험이나 NaV1.8 표적 확인 불가).",
+        "by_scope": [
+          {
+            "scope_type": "indication",
+            "scope": "급성통증(수술 후)",
+            "variant_ids": [
+              "V1"
+            ],
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인 약물이 선점했고 후발 LTG-001이 3상에 진입.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S15",
+                  "S29"
+                ]
+              }
+            ],
+            "representative": true
+          },
+          {
+            "scope_type": "indication",
+            "scope": "DPN 통증",
+            "variant_ids": [
+              "V2"
+            ],
+            "grade": "중",
+            "basis": [
+              {
+                "text": "미충족은 명확하나 suzetrigine 3상이 선점.",
+                "kind": "fact",
+                "certainty": "confirmed",
+                "source_ids": [
+                  "S24",
+                  "S25"
+                ]
+              }
+            ],
+            "representative": false
+          },
+          {
+            "scope_type": "indication",
+            "scope": "통증성 요천추 신경근병증(요통 방사통)",
+            "variant_ids": [
+              "V3"
+            ],
+            "grade": "중",
+            "basis": [
+              {
+                "text": "승인약 없고 후발 3상 없음, 단 2상 결과가 불확실.",
+                "kind": "fact",
+                "certainty": "unverified",
+                "source_ids": [
+                  "S23",
+                  "S49"
+                ]
+              }
+            ],
+            "representative": false
+          }
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "급성통증(수술 후)"
+          },
+          "lowest": {
+            "grade": "중",
+            "scope": "급성통증(수술 후)"
+          }
+        }
+      }
+    }
+  },
+  "target_understanding": {
+    "identity": [
+      {
+        "text": "SCN10A는 NaV1.8을 암호화하는 전압의존 나트륨 채널 알파 소단위로, 테트로도톡신 저항성이며 말초 감각 신경(DRG)에서 통증 신호 전달에 관여한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S37",
+          "S16"
+        ]
+      },
+      {
+        "text": "PDB 구조(7WE4, 7WEL, 9DBK 등)와 승인 소분자가 있어 구조 기반 설계가 가능하다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S37"
+        ]
+      }
+    ],
+    "physiological_role": [
+      {
+        "text": "활동전위 상승을 이끄는 나트륨 전류를 생성하고, 라벨은 suzetrigine이 NaV1.8을 차단해 통증 신호의 척수와 뇌 전달을 억제한다고 설명한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "text": "마우스 Scn10a 결손에서 열과 기계 침해수용 이상과 활동전위 발화 장애가 보고된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S37"
+        ]
+      }
+    ],
+    "pathologic_mechanism": [
+      {
+        "text": "기능획득 변이가 활성화 문턱을 낮추거나 불활성화를 방해해 DRG 신경세포를 과흥분시킨다(I1706V 활성화 과분극 이동, G1662S 빠른 불활성화 약화).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "text": "DPN에서는 NaV1.8 발현 또는 기능 변화가 말초 감작에 기여한다는 가설이 있으나 본 조회에서 인간 근거를 확인하지 못했다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S22"
+        ],
+        "note": "가설 수준."
+      }
+    ],
+    "causal_diseases": [
+      {
+        "name": "가족성 삽화성 통증 증후군 2형(FEPS2, Open Targets 연관)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "Open Targets는 FEPS2와 SCN10A 연관 점수 0.71을 제시하며 근거는 유전 DB(Genomics England, UniProt 변이, EVA)다. 일본 FEPS 코호트 분석은 SCN11A 중심이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S5"
+          ],
+          "note": "재현이 약해 하로 적었다."
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      },
+      {
+        "name": "통증성 소섬유 신경병증(Nav1.8 기능획득 변이 보유 아집단)",
+        "evidence_level": "하",
+        "basis": {
+          "text": "104명 중 9명에서 변이를 보고했으나 병원성 확정은 일부이고 UK Biobank에서 통증 표현형이 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1",
+            "S4"
+          ],
+          "note": "인과 확립 아님."
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      },
+      {
+        "name": "심방세동과 심장 전도(안전성 쪽 연관)",
+        "evidence_level": "중",
+        "basis": {
+          "text": "SCN10A는 심방세동 GWAS 신호(Open Targets 점수 0.70)와 연관되며 공통과 희귀 변이가 위험을 조절한다는 보고가 있다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37",
+            "S6"
+          ],
+          "note": "약물 적응증이 아니라 안전성 쪽 근거."
+        },
+        "variant_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "therapeutic_indications": [
+      {
+        "name": "성인 중등도에서 중증 급성통증(수술 후 통증 포함)",
+        "stage": "승인",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "FDA가 suzetrigine(JOURNAVX)을 2025-01-30 승인했다. 라벨 적응증은 성인 중등도에서 중증 급성통증이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S15",
+            "S16"
+          ],
+          "note": "미국 외 승인은 확인하지 못했다."
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      },
+      {
+        "name": "통증성 당뇨병성 말초신경병증(DPN)",
+        "stage": "임상",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "suzetrigine 3상 3건(NCT06628908, NCT07231419, NCT06696443)이 진행 중이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S26"
+          ]
+        },
+        "variant_ids": [
+          "V2"
+        ]
+      },
+      {
+        "name": "통증성 요천추 신경근병증(요통 방사통)",
+        "stage": "임상",
+        "regions": [
+          "미국"
+        ],
+        "basis": {
+          "text": "2상(NCT06176196) 완료, 3상 등록은 CT.gov에서 확인하지 못했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      },
+      {
+        "name": "일반 요통(방사통 없음)",
+        "stage": "미확인",
+        "basis": {
+          "text": "CT.gov에서 NaV1.8 억제제의 일반 요통 시험을 찾지 못했다(검색어 low back pain suzetrigine, low back pain Nav1.8).",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S23"
+          ]
+        },
+        "variant_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "therapeutic_principle": [
+      {
+        "text": "경구 소분자의 선택적 NaV1.8 차단으로 말초 통증 신호 전달을 억제한다(중추 작용과 오피오이드 수용체 비관여).",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S7"
+        ]
+      }
+    ],
+    "modulation_effects": {
+      "direct_binders": [
+        {
+          "text": "SIGNOR: FGF11이 SCN10A에 결합해 활성을 낮춘다(점수 0.2).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S41"
+          ],
+          "note": "낮은 점수."
+        }
+      ],
+      "pathways": [
+        {
+          "text": "Reactome: Phase 0 - rapid depolarisation, Interaction between L1 and Ankyrins. SIGNOR: SCN10A에서 sodium(1+) 유입(점수 0.8).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S38",
+            "S39",
+            "S40"
+          ]
+        }
+      ],
+      "mouse_phenotypes": [
+        {
+          "text": "Open Targets 마우스 표현형: 비정상 통증 역치, 활동전위 발화 장애, 열과 기계 침해수용 이상(Scn10a 결손), Psm 점돌연변이 계통은 자세 이상과 무호흡 등.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37"
+          ],
+          "note": "Psm 계통의 표현형은 결손과 달라 해석에 주의."
+        }
+      ],
+      "cell_line_dependency": [
+        {
+          "text": "세포주 의존성은 해당 없음(말초 감각 신경 특이 채널).",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S37"
+          ]
+        }
+      ],
+      "expected_by_modality": [
+        {
+          "text": "소분자 채널 차단이 유일한 임상 모달리티이다. 항체나 올리고 모달리티는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S15",
+            "S37"
+          ]
+        }
+      ],
+      "key_downstream": [
+        {
+          "text": "나트륨 유입, DRG 활동전위 발화, 척수 통증 신호 전달.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16",
+            "S38"
+          ]
+        }
+      ],
+      "pd_marker_candidates": [
+        {
+          "text": "냉압박 시험, 미세신경기록.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S14",
+            "S36"
+          ]
+        }
+      ],
+      "bypass_and_compensation": [
+        {
+          "text": "NaV1.7과 NaV1.9가 같은 신경세포에서 병행 작용해 NaV1.8 단독 억제의 효과가 제한될 수 있다. 확인한 임상 근거는 없다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S4"
+          ],
+          "note": "일반론이며 근거 약함."
+        }
+      ]
+    },
+    "downstream_signaling": {
+      "core_axis": [
+        {
+          "text": "NaV1.8 개방, Na+ 유입, DRG 활동전위 상승, 척수 전달.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S16",
+            "S38"
+          ]
+        }
+      ],
+      "auto_network": {
+        "generated_on": "2026-12-24",
+        "note": "Reactome(ContentService 버전 99, Open Targets dbXrefs의 경로 2건)과 SIGNOR(Q9Y5Y9)에서 확인한 항목만 수록했다. WikiPathways는 조회하지 않았다. SIGNOR 점수 0.7 이상 상, 0.4 이상 중, 미만 하(임시 규칙).",
+        "edges": [
+          {
+            "source": "SCN10A",
+            "target": "sodium(1+)",
+            "effect": "활성화",
+            "evidence_level": "상",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-253408",
+            "score": 0.8,
+            "interaction_type": "relocalization"
+          },
+          {
+            "source": "FGF11",
+            "target": "SCN10A",
+            "effect": "억제",
+            "evidence_level": "하",
+            "db": "signor",
+            "context_dependent": false,
+            "db_id": "SIGNOR-253442",
+            "score": 0.2,
+            "interaction_type": "binding"
+          },
+          {
+            "source": "SCN10A",
+            "target": "Phase 0 - rapid depolarisation",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-5576892"
+          },
+          {
+            "source": "SCN10A",
+            "target": "Interaction between L1 and Ankyrins",
+            "effect": "미확인",
+            "evidence_level": "수준 없음",
+            "db": "reactome",
+            "context_dependent": false,
+            "db_id": "R-HSA-445095"
+          }
+        ]
+      },
+      "figure": {
+        "path": "미확인",
+        "caption": "정상에서는 NaV1.8이 DRG 활동전위 상승을 만들어 통증 신호를 척수로 전달하고, 병적 상태(기능획득 변이, 감작)에서는 문턱이 낮아져 과흥분한다. suzetrigine이 이를 차단한다.",
+        "status": "미작성"
+      }
+    }
+  },
+  "validity": {
+    "human_genetics": {
+      "grade": "하",
+      "rationale": [
+        {
+          "text": "통증성 소섬유 신경병증 104명 중 9명에서 Nav1.8 변이 7종을 확인했고 3종이 병원성 가능성 기준을 충족, 2종이 기능 실험에서 DRG 신경세포 과흥분성을 보였다(소규모 사례 연구).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "text": "이후 I1706V와 G1662S 보고가 이어졌으나 환자 1~2명 규모이고 독립 대규모 코호트 재현은 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "text": "Open Targets: familial episodic pain syndrome 2와 소섬유 신경병증 연관(점수 0.71, 0.63)은 유전 DB 중심이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "UK Biobank 50만 엑솜에서 NaV1.8 기능획득 변이(5개 중 4개 존재, 보유자 1,104명)는 만성통증이나 신경병증성 통증 위험을 높이지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S4"
+          ]
+        },
+        {
+          "text": "일본 FEPS 코호트 유전자 분석은 SCN11A 중심이고 SCN10A 기여는 제한적으로 보였다(초록 일부만 확인).",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S5"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "인과인지 적응증 지지인지: 소섬유 신경병증의 보고된 변이 근거이며 약물의 적응증(급성 수술 후 통증, DPN)을 직접 지지하지는 않는다. 심방세동 GWAS 신호(SCN10A)는 안전성 쪽 근거다. 재현 부재와 UK Biobank 반증으로 하로 적었다.",
+      "by_scope": [
+        {
+          "scope_type": "variant",
+          "scope": "SCN10A 기능획득 변이 소섬유 신경병증",
+          "variant_ids": [
+            "V4"
+          ],
+          "grade": "하",
+          "basis": [
+            {
+              "text": "소규모 사례 연구와 기능 실험, 대규모 코호트 반증.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S1",
+                "S4"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "indication",
+          "scope": "DPN 통증",
+          "variant_ids": [
+            "V2"
+          ],
+          "grade": "자료 없음",
+          "basis": [
+            {
+              "text": "DPN과 SCN10A의 직접 유전적 연관을 확인하지 못했다.",
+              "kind": "fact",
+              "certainty": "unverified",
+              "source_ids": [
+                "S37"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "하",
+          "scope": "SCN10A 기능획득 변이 소섬유 신경병증"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "SCN10A 기능획득 변이 소섬유 신경병증"
+        }
+      }
+    },
+    "preclinical": {
+      "grade": "중",
+      "rationale": [
+        {
+          "text": "유전적 제거: Scn10a 결손 마우스에서 열과 기계 침해수용 이상, 활동전위 발화 장애가 보고된다(Open Targets 마우스 표현형).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S37"
+          ]
+        },
+        {
+          "text": "약리학적 억제: A-803467이 인간 Nav1.8을 8 nM IC50으로 차단하고 랫드 신경병증성과 염증성 통증을 완화했으며 척수 신경 활동을 줄였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S11",
+            "S12"
+          ]
+        },
+        {
+          "text": "임상 PD: 건강인에서 냉압박 시험과 미세신경기록이 NaV1.8 억제 PD 지표로 검토되었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S14",
+            "S36"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "DPN 특이 동물모델에서의 NaV1.8 억제 근거는 본 조회에서 확인하지 못했고 DPN 2상은 용량 반응을 보이지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "유전적 제거와 약리학적 억제가 모두 있어 일반 통증에는 상에 가까우나, DPN 특이 모델을 확인하지 못해 낮은 쪽(중)으로 적었다. 동물 모델 한계는 별도 항목에 적었다."
+    },
+    "clinical_poc": {
+      "grade": "상",
+      "rationale": [
+        {
+          "text": "급성통증은 3상 2건과 승인으로 상이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S15"
+          ]
+        },
+        {
+          "text": "DPN 통증: 위약 대조 없는 2상에서 군 간 분리 없음, 3상 진행 중. 급성통증 2상(NCT05034952, NCT04977336)은 고용량만 위약 대비 유의했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S22",
+            "S24",
+            "S20",
+            "S21",
+            "S7"
+          ]
+        },
+        {
+          "text": "요천추 신경근병증: 위약 대조 2상 완료, 결과 미확인.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S23",
+            "S49"
+          ]
+        }
+      ],
+      "counter_evidence": [
+        {
+          "text": "LTG-001의 위약 대조 2상b가 급성통증에서 같은 표적의 효과를 재현했다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ]
+        }
+      ],
+      "assessed_on": "2026-12-24",
+      "confirmed_by_user": false,
+      "note": "노드 등급은 범위 중 가장 앞선 범위(급성통증(수술 후), 상)의 등급이며, 가장 낮은 범위(DPN 통증, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 승인 범위(급성통증)는 상이다.",
+      "by_scope": [
+        {
+          "scope_type": "indication",
+          "scope": "급성통증(수술 후)",
+          "variant_ids": [
+            "V1"
+          ],
+          "grade": "상",
+          "basis": [
+            {
+              "text": "3상 2건 충족, FDA 승인.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S8",
+                "S15"
+              ]
+            }
+          ],
+          "representative": true
+        },
+        {
+          "scope_type": "indication",
+          "scope": "DPN 통증",
+          "variant_ids": [
+            "V2"
+          ],
+          "grade": "하",
+          "basis": [
+            {
+              "text": "위약 대조 없는 2상, 군 간 분리 없음.",
+              "kind": "fact",
+              "certainty": "confirmed",
+              "source_ids": [
+                "S22"
+              ]
+            }
+          ],
+          "representative": false
+        },
+        {
+          "scope_type": "indication",
+          "scope": "통증성 요천추 신경근병증(요통 방사통)",
+          "variant_ids": [
+            "V3"
+          ],
+          "grade": "하",
+          "basis": [
+            {
+              "text": "위약 대조 2상 결과 미확인.",
+              "kind": "fact",
+              "certainty": "unverified",
+              "source_ids": [
+                "S23",
+                "S49"
+              ]
+            }
+          ],
+          "representative": false
+        }
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "상",
+          "scope": "급성통증(수술 후)"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "DPN 통증"
+        }
+      }
+    },
+    "animal_model_limits": [
+      {
+        "text": "급성 수술 통증 모델과 인간 수술 후 통증 시험의 일치는 확인되었으나, DPN 같은 만성 신경병증성 통증에서 랫드 신경병증 모델의 효과가 인간 2상에서 재현되지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S11",
+          "S22"
+        ],
+        "note": "해석은 분석 의견이다."
+      },
+      {
+        "text": "마우스 Nav1.8 결손 표현형은 침해수용 이상 중심이고 심장 표현형은 보고되지 않았다(확인한 범위).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S37"
+        ]
+      }
+    ],
+    "cross_species": [
+      {
+        "text": "A-803467은 인간 Nav1.8에 8 nM로 작용하고 랫드 DRG에서도 활성이 있어 종간 활성이 확인된 초기 도구 화합물이다. suzetrigine 개별 종간 교차반응성은 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S11"
+        ],
+        "note": "suzetrigine 자체의 종간 자료는 미확인."
+      }
+    ],
+    "pd_markers": [
+      {
+        "text": "건강인 냉압박 시험이 NaV1.8 억제제 PD 지표로 평가되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S14"
+        ]
+      },
+      {
+        "text": "미세신경기록으로 건강인에서 NaV1.8 억제를 직접 측정한 1상이 있다(결과 미확인).",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S36"
+        ]
+      }
+    ],
+    "conflicting_evidence": [
+      {
+        "text": "UK Biobank에서 NaV1.8 기능획득 변이는 통증 표현형이 없었으나 소규모 사례 연구는 과흥분성을 보고한다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S4",
+          "S1"
+        ]
+      },
+      {
+        "text": "DPN 2상: suzetrigine 3개 용량과 프레가발린이 거의 같은 12주 변화(-2.09에서 -2.26)여서 활성 대조로만 해석된다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22"
+        ]
+      },
+      {
+        "text": "요천추 신경근병증 2상 결과가 매체별로 상충한다.",
+        "kind": "fact",
+        "certainty": "unverified",
+        "source_ids": [
+          "S49",
+          "S50"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "DPN 3상(위약 및 프레가발린 대조)이 위약 대비 1차 평가변수를 충족하는가. 주 평가 완료는 2027-04-06에서 2027-05-31로 추정된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S25"
+        ]
+      },
+      {
+        "text": "유전형(SCN10A 기능획득 변이)으로 반응자를 선별하면 효과가 큰가. 시험은 선별하지 않았다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S1",
+          "S24"
+        ]
+      },
+      {
+        "text": "후발 약물이 suzetrigine보다 효과 크기나 심장 안전성에서 앞서는가(LTG-001은 직접 비교 없음).",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9",
+          "S8"
+        ]
+      }
+    ]
+  },
+  "druggability": {
+    "modality_fit": [
+      {
+        "modality": "경구 소분자(suzetrigine, VX-993, LTG-001, JKN2306, KR25102)",
+        "binding_site": "NaV1.8 전압 감지 도메인 등(세부 부위 미확인), PDB 구조 존재",
+        "resistance": "내성 기전 확인되지 않음",
+        "assessment": {
+          "text": "suzetrigine은 NaV1.1에서 1.9 중 NaV1.8에 선택적이라고 라벨에 기재, 승인되었다. 후발 LTG-001, JKN2306, KR25102도 소분자다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S9",
+            "S10",
+            "S34"
+          ]
+        },
+        "variant_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "modality": "주사제 소분자(Haisco HSK55718로 추정)",
+        "binding_site": "미확인",
+        "resistance": "미확인",
+        "assessment": {
+          "text": "HSK55718 주사제 2상이 진행 중이나 NaV1.8 표적 여부는 CT.gov에 기재가 없고 AbbVie 거래 보도는 제목 수준이다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S32",
+            "S33",
+            "S45"
+          ]
+        },
+        "variant_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "safety": {
+      "normal_tissue_expression": [
+        {
+          "text": "말초 감각 신경(DRG)에서 발현하며(라벨), 심장 발현과 SCN10A의 심방세동 연관 신호가 보고된다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S37",
+            "S6"
+          ]
+        },
+        {
+          "text": "조직별 발현량 수치(HPA, GTEx)는 본 조회에서 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S37"
+          ]
+        }
+      ],
+      "on_target_toxicity": [
+        {
+          "text": "라벨 이상반응은 가려움, 근육 경련, CPK 증가, 발진 등이며 on-target 중대 독성은 보고되지 않았다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "text": "승인 용량 2배 노출에서 임상적으로 유의한 QTc 연장은 없었다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S35"
+          ]
+        }
+      ],
+      "class_toxicity": [
+        {
+          "text": "후발 LTG-001 고용량에서 발열과 전실신이 위약보다 많았다(7% 대 2%, 6% 대 1%).",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S9"
+          ],
+          "note": "다른 임상 간 직접 비교 아님."
+        },
+        {
+          "text": "VX-993의 급성통증 2상 실패는 효능 부족이며 안전성 사유는 확인하지 못했다.",
+          "kind": "analysis",
+          "certainty": "unverified",
+          "source_ids": [
+            "S42"
+          ]
+        }
+      ],
+      "therapeutic_window": {
+        "text": "미확인. 동물 NOAEL 대비 임상 노출 비율을 산출할 자료는 확보하지 못했다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S16"
+        ],
+        "note": "치료역 수치는 만들지 않았다."
+      },
+      "toxicity_items": [
+        {
+          "event": "가려움",
+          "rate": "2.1%(위약 1.6%)",
+          "drug": "suzetrigine",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 표 2(3상 2건 합산, 874명 대 위약 438명).",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "근육 경련",
+          "rate": "1.3%(위약 0.5%)",
+          "drug": "suzetrigine",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "라벨 표 2.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "CPK 증가(검사값, 정상 상한 3배 초과)",
+          "rate": "2.9%(위약 1.2%)",
+          "drug": "suzetrigine",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "수술 후 환경에서만 보고, 증상 없음, 투약 중단 없음.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "발열",
+          "rate": "7%(위약 2%, 고용량)",
+          "drug": "LTG-001",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "2상b 고용량군.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "event": "전실신",
+          "rate": "6%(위약 1%, 고용량)",
+          "drug": "LTG-001",
+          "attribution": "unresolved",
+          "basis": {
+            "text": "2상b 고용량군.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          },
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    },
+    "indication_and_selection": {
+      "prevalence": [
+        {
+          "name": "Nav1.8 변이 보유 환자 비율(통증성 소섬유 신경병증)",
+          "value": "9",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "통증성 소섬유 신경병증 104명",
+          "trial_id": "미확인",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "effect_measure": "count",
+          "note": "변이 7종, 병원성 가능성 기준 충족 3종, 기능 이상 2종.",
+          "variant_ids": [
+            "V4"
+          ]
+        },
+        {
+          "name": "통증성 DPN 환자 수",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "통증성 DPN 성인",
+          "trial_id": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "유병률 문헌 미확인.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "통증성 요천추 신경근병증 환자 수",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "통증성 요천추 신경근병증 성인",
+          "trial_id": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "유병률 문헌 미확인.",
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "biomarker_criteria": [
+        {
+          "program": "suzetrigine(JOURNAVX)",
+          "criterion": "성인 중등도에서 중증 급성통증, 시험 기준은 NPRS 4 이상과 VRS 중등도 이상",
+          "assay": "환자 보고 통증 11점 척도(NPRS), 유전 검사 없음",
+          "source_ids": [
+            "S16",
+            "S17"
+          ],
+          "variant_ids": [
+            "V1"
+          ]
+        },
+        {
+          "program": "suzetrigine DPN 3상",
+          "criterion": "통증성 DPN 성인(세부 기준 미확인)",
+          "assay": "주간 평균 통증 NPRS",
+          "source_ids": [
+            "S24",
+            "S25"
+          ],
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "companion_diagnostics": [
+        {
+          "text": "승인 라벨과 3상 모두 동반진단 요건이 없다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S16",
+            "S24"
+          ]
+        }
+      ],
+      "addressable_patients": [
+        {
+          "name": "연간 치료 대상 환자 수(DPN 통증)",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "통증성 DPN 성인",
+          "trial_id": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "산출식(인구 x 유병률 x 치료율)에 쓸 자료를 확보하지 못했다.",
+          "variant_ids": [
+            "V2"
+          ]
+        },
+        {
+          "name": "연간 치료 대상 환자 수(수술 후 급성통증)",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "수술 후 급성통증 성인",
+          "trial_id": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "수술 건수 자료 미확인.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ]
+    }
+  },
+  "competition": {
+    "pipeline": {
+      "as_of": "2026-12-24",
+      "note": "CT.gov API v2 질의어: query.intr=suzetrigine, query.term=VX-993, LTG-001, HSK44459, NaV1.8 inhibitor, Nav1.8, SCN10A. 후보 파일의 HSK44459는 폐섬유증과 피부 적응증 약물이라 NaV1.8과 무관해 제외했다.",
+      "programs": [
+        {
+          "drug": "suzetrigine (JOURNAVX, VX-548)",
+          "company": "Vertex Pharmaceuticals",
+          "modality": "경구 소분자, NaV1.8 선택적 차단",
+          "highest_phase": "승인",
+          "indication": "성인 급성통증(승인), DPN 통증(3상), 요천추 신경근병증(2상 완료)",
+          "status": "FDA 승인 2025-01-30(우선심사). 라벨 효력 2026-10-02. DPN 3상 3건 진행 중.",
+          "source_ids": [
+            "S15",
+            "S16",
+            "S24",
+            "S25",
+            "S26",
+            "S23"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2",
+            "V3"
+          ],
+          "line": "급성통증 단기 사용",
+          "key_trials": [
+            "NCT05558410",
+            "NCT05553366",
+            "NCT06628908",
+            "NCT07231419",
+            "NCT06696443",
+            "NCT06176196"
+          ],
+          "approved_regions": [
+            "미국"
+          ],
+          "note": "연구자 주도 4상과 3상 다수는 집계에서 제외하고 약물 1개로 셈."
+        },
+        {
+          "drug": "VX-993",
+          "company": "Vertex Pharmaceuticals",
+          "modality": "경구 소분자, NaV1.8",
+          "highest_phase": "2상",
+          "indication": "급성통증(2상 실패 보도), DPN 통증(2상 모집 중)",
+          "status": "급성통증 2상(NCT06619847, 367명) 완료, 매체는 효능 부재와 급성통증 개발 중단 보도(제목 수준). DPN 2상 NCT06619860은 CT.gov 모집 중 표기.",
+          "source_ids": [
+            "S27",
+            "S28",
+            "S42",
+            "S43"
+          ],
+          "variant_ids": [
+            "V1",
+            "V2"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT06619847",
+            "NCT06619860"
+          ],
+          "note": "후보 파일의 VX-993 실패 이력과 일치(제목 수준 확인)."
+        },
+        {
+          "drug": "LTG-001",
+          "company": "Latigo Biotherapeutics",
+          "modality": "경구 소분자, NaV1.8",
+          "highest_phase": "3상",
+          "indication": "급성통증(건막류절제술 3상, 복부성형술 2상b, 사랑니 2상)",
+          "status": "2상b NEJM 게재(2026-07-30). 3상 NCT08003021 모집 중(시작 예정 2026-11-30).",
+          "source_ids": [
+            "S9",
+            "S29",
+            "S30",
+            "S31"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "급성통증 단기 사용",
+          "key_trials": [
+            "NCT07102459",
+            "NCT06774625",
+            "NCT08003021"
+          ],
+          "note": "후보 파일의 LTGO-33 표기는 확인하지 못했다. CT.gov와 문헌의 Latigo 후보는 LTG-001이며 LTG-321(1상 DDI)도 있다. LTGO는 회사 티커로 추정."
+        },
+        {
+          "drug": "Haisco NaV1.8 자산 2종(HSK55718 포함 가능, 미확정)",
+          "company": "Haisco Pharmaceutical Group(AbbVie에 라이선스 보도)",
+          "modality": "미확인(HSK55718은 주사제 시험)",
+          "highest_phase": "2상",
+          "indication": "수술 후 통증(HSK55718 2상, 중국)",
+          "status": "HSK55718 2상 2건(NCT07533786 모집 중, NCT07551739 모집 예정). NaV1.8 표적 확인은 보도 제목 수준.",
+          "source_ids": [
+            "S32",
+            "S33",
+            "S44",
+            "S45"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT07533786",
+            "NCT07551739"
+          ],
+          "note": "후보 파일의 HSK 계열 NaV1.8 표기는 CT.gov 요약에 없다. 거래 원문 미열람."
+        },
+        {
+          "drug": "JKN2306",
+          "company": "Joincare Pharmaceutical Group Industry",
+          "modality": "경구 소분자, NaV1.8",
+          "highest_phase": "1상",
+          "indication": "급성통증",
+          "status": "건강인 1상 완료(PMID 42290196, NCT07412938 인용).",
+          "source_ids": [
+            "S10"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT07412938"
+          ],
+          "note": "NCT07412938은 논문 초록 인용이며 CT.gov를 직접 확인하지 않았다."
+        },
+        {
+          "drug": "KR25102",
+          "company": "미확인(CT.gov 기관: The Third Xiangya Hospital of Central South University)",
+          "modality": "경구 소분자, NaV1.8",
+          "highest_phase": "1상",
+          "indication": "급성통증",
+          "status": "건강인 1상 시작 예정(2026-12-31).",
+          "source_ids": [
+            "S34"
+          ],
+          "variant_ids": [
+            "V1"
+          ],
+          "line": "미확인",
+          "key_trials": [
+            "NCT07956559"
+          ]
+        }
+      ]
+    },
+    "lead_assets": [
+      {
+        "drug": "suzetrigine",
+        "trial_id": "NCT05558410",
+        "metrics": [
+          {
+            "name": "SPID48 위약 대비 LS 평균 차이(복부성형술)",
+            "value": "48.4",
+            "unit": "점",
+            "arm": "suzetrigine 100 mg 후 50 mg q12h",
+            "population": "수술 후 급성통증, n=1,118",
+            "trial_id": "NCT05558410",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S8"
+            ],
+            "ci": "95% CI 33.6 to 63.1",
+            "effect_measure": "other",
+            "comparator": "위약 SPID48 LS 평균 70.1, suzetrigine 118.4",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "SPID48 HB/APAP 대비 LS 평균 차이(복부성형술)",
+            "value": "6.6",
+            "unit": "점",
+            "arm": "suzetrigine",
+            "population": "수술 후 급성통증, n=1,118",
+            "trial_id": "NCT05558410",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "ci": "95% CI -5.4 to 18.7",
+            "effect_measure": "other",
+            "comparator": "HB/APAP 111.8",
+            "note": "우월성 미입증.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "이상반응 중단 0.6%(위약 0.2%, HB/APAP 0.6%), 흔한 이상반응은 가려움, 근육 경련, CPK 증가, 발진.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "suzetrigine",
+        "trial_id": "NCT05553366",
+        "metrics": [
+          {
+            "name": "SPID48 위약 대비 LS 평균 차이(건막류절제술)",
+            "value": "29.3",
+            "unit": "점",
+            "arm": "suzetrigine",
+            "population": "수술 후 급성통증, n=1,073",
+            "trial_id": "NCT05553366",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S8"
+            ],
+            "ci": "95% CI 14.0 to 44.6",
+            "effect_measure": "other",
+            "comparator": "위약 70.6, suzetrigine 99.9",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "SPID48 HB/APAP 대비 LS 평균 차이(건막류절제술)",
+            "value": "-20.2",
+            "unit": "점",
+            "arm": "suzetrigine",
+            "population": "수술 후 급성통증, n=1,073",
+            "trial_id": "NCT05553366",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "ci": "95% CI -32.7 to -7.7",
+            "effect_measure": "other",
+            "comparator": "HB/APAP 120.1",
+            "note": "HB/APAP보다 낮음.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "두 3상 합산 이상반응은 위 항목과 같다. 단일군 3상(NCT05661734, 258명)이 다양한 급성통증에서 안전성을 지지한다.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16",
+              "S19"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "suzetrigine (DPN 2상)",
+        "trial_id": "NCT05660538",
+        "metrics": [
+          {
+            "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(저용량)",
+            "value": "-2.18",
+            "unit": "점",
+            "arm": "suzetrigine 저용량",
+            "population": "통증성 DPN, 총 194명, 프레가발린 대조",
+            "trial_id": "NCT05660538",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI -2.94 to -1.41",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(중용량)",
+            "value": "-2.11",
+            "unit": "점",
+            "arm": "suzetrigine 중용량",
+            "population": "통증성 DPN",
+            "trial_id": "NCT05660538",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI -2.67 to -1.55",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(고용량)",
+            "value": "-2.26",
+            "unit": "점",
+            "arm": "suzetrigine 고용량",
+            "population": "통증성 DPN",
+            "trial_id": "NCT05660538",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI -2.82 to -1.70",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V2"
+            ]
+          },
+          {
+            "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(프레가발린)",
+            "value": "-2.09",
+            "unit": "점",
+            "arm": "프레가발린",
+            "population": "통증성 DPN",
+            "trial_id": "NCT05660538",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI -2.65 to -1.52",
+            "effect_measure": "other",
+            "note": "위약군 없음.",
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "CT.gov 결과 게시본은 1차 평가변수만 읽었고 이상반응은 확인하지 않았다.",
+            "kind": "fact",
+            "certainty": "unverified",
+            "source_ids": [
+              "S22"
+            ]
+          }
+        ]
+      },
+      {
+        "drug": "LTG-001 (2상b)",
+        "trial_id": "NCT07102459",
+        "metrics": [
+          {
+            "name": "SPID48 위약 대비 LS 평균 차이(고용량)",
+            "value": "62.08",
+            "unit": "점",
+            "arm": "LTG-001 450 mg 후 300 mg q12h",
+            "population": "복부성형술 후 급성통증, n=343",
+            "trial_id": "NCT07102459",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약 SPID48 123.22(95% CI 105.23 to 141.21)",
+            "note": "P<0.001. suzetrigine 3상과 직접 비교 아님.",
+            "variant_ids": [
+              "V1"
+            ]
+          },
+          {
+            "name": "SPID48 위약 대비 LS 평균 차이(저용량)",
+            "value": "37.82",
+            "unit": "점",
+            "arm": "LTG-001 300 mg 후 150 mg q12h",
+            "population": "복부성형술",
+            "trial_id": "NCT07102459",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ],
+            "effect_measure": "other",
+            "comparator": "위약",
+            "note": "P=0.003.",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "toxicity": [
+          {
+            "text": "고용량 발열 7% 대 2%, 전실신 6% 대 1%.",
+            "kind": "fact",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      }
+    ],
+    "standard_of_care": [
+      {
+        "regimen": "HB/APAP(히드로코돈 5 mg/아세트아미노펜 325 mg q6h, 급성 수술 후 통증의 활성 대조)",
+        "trial_id": "NCT05558410",
+        "metrics": [
+          {
+            "name": "SPID48 LS 평균(복부성형술)",
+            "value": "111.8",
+            "unit": "점",
+            "arm": "HB/APAP",
+            "population": "수술 후 급성통증",
+            "trial_id": "NCT05558410",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S16"
+            ],
+            "effect_measure": "other",
+            "comparator": "suzetrigine 118.4, 위약 70.1",
+            "variant_ids": [
+              "V1"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "regimen": "프레가발린(DPN 통증 활성 대조)",
+        "trial_id": "NCT05660538",
+        "metrics": [
+          {
+            "name": "12주 통증 NPRS 변화",
+            "value": "-2.09",
+            "unit": "점",
+            "arm": "프레가발린",
+            "population": "통증성 DPN",
+            "trial_id": "NCT05660538",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S22"
+            ],
+            "ci": "95% CI -2.65 to -1.52",
+            "effect_measure": "other",
+            "variant_ids": [
+              "V2"
+            ]
+          }
+        ],
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "program": "VX-993 급성통증 2상",
+        "stage_stopped": "2상",
+        "reason": {
+          "text": "Vertex가 급성통증 개발을 중단했다는 보도와 효능 입증 실패 보도가 있다(제목 수준). 수치와 원문은 열람하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S42",
+            "S43",
+            "S27"
+          ],
+          "note": "원문 미열람."
+        },
+        "source_ids": [
+          "S42",
+          "S43",
+          "S27"
+        ]
+      },
+      {
+        "program": "suzetrigine DPN 2상(NCT05660538) 용량 반응 부재",
+        "stage_stopped": "2상 완료, 3상 진행",
+        "reason": {
+          "text": "용량 간 구분이 없고 프레가발린과 유사해 3상을 위약 대조로 설계했다는 해석은 분석 의견이다.",
+          "kind": "analysis",
+          "certainty": "estimate",
+          "source_ids": [
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S22"
+        ]
+      }
+    ],
+    "entry_window": [
+      {
+        "text": "급성통증은 승인 약물과 3상 후발이 있어 신규 진입 여지가 좁다. 신규 진입의 남은 여지는 효능 크기와 심장 안전성 차별화다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S15",
+          "S29"
+        ]
+      },
+      {
+        "text": "DPN 통증 승인 NaV1.8 억제제가 아직 없고 3상 결과가 2027년 상반기 추정이라, 결과가 긍정이면 후발은 급성통증과 같은 선점 구도에 놓인다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S25"
+        ]
+      },
+      {
+        "text": "요통은 일반 요통 시험이 없고 신경근병증 2상 결과가 불명확하다.",
+        "kind": "analysis",
+        "certainty": "unverified",
+        "source_ids": [
+          "S23",
+          "S49"
+        ]
+      }
+    ]
+  },
+  "value_and_return": {
+    "value_inflections": [
+      {
+        "event": "suzetrigine DPN 3상(NCT07231419, NCT06628908) 결과",
+        "why_it_matters": "NaV1.8의 만성 신경병증성 통증 가설을 위약 대조로 입증하거나 기각한다. 급성통증 외 가치를 결정한다.",
+        "expected_date": "2027년 상반기 추정(주 평가 완료 2027-04-06, 2027-05-31)",
+        "source_ids": [
+          "S24",
+          "S25"
+        ]
+      },
+      {
+        "event": "LTG-001 급성통증 3상(NCT08003021) 결과",
+        "why_it_matters": "후발 약물이 suzetrigine 대비 효능 크기에서 앞서는지 가늠한다.",
+        "expected_date": "2027-07-03 주 평가 완료 추정",
+        "source_ids": [
+          "S29"
+        ]
+      }
+    ],
+    "private_developers": [
+      {
+        "company": "Latigo Biotherapeutics",
+        "country": "미국(Thousand Oaks)",
+        "stage": "LTG-001 3상, LTG-321 1상",
+        "funding": {
+          "text": "회사 제목에 티커(LTGO)와 2026년 2분기 실적 발표가 있어 상장사로 보이나 본문은 열람하지 못했다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S51",
+            "S9"
+          ],
+          "note": "조달 내역 미확인."
+        },
+        "source_ids": [
+          "S51",
+          "S29",
+          "S9"
+        ],
+        "listing": "상장"
+      },
+      {
+        "company": "Haisco Pharmaceutical Group",
+        "country": "중국",
+        "stage": "NaV1.8 자산 AbbVie 라이선스 보도, HSK55718 2상",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S44"
+          ]
+        },
+        "source_ids": [
+          "S44",
+          "S32"
+        ],
+        "listing": "미확인"
+      },
+      {
+        "company": "Joincare Pharmaceutical Group Industry",
+        "country": "중국(Shenzhen)",
+        "stage": "JKN2306 1상 완료",
+        "funding": {
+          "text": "자금 조달 내역은 확인하지 않았다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S10"
+          ]
+        },
+        "source_ids": [
+          "S10"
+        ],
+        "listing": "미확인"
+      }
+    ],
+    "deals": [
+      {
+        "date": "2026-04",
+        "licensor": "Haisco Pharmaceutical Group",
+        "licensee": "AbbVie",
+        "asset": "NaV1.8 급성통증 자산 2종(이름 미확인)",
+        "upfront": "미확인(후보 파일: 선급 3,000만 달러, 원문 미열람)",
+        "milestones": "미확인",
+        "terms_disclosed": true,
+        "certainty": "unverified",
+        "source_ids": [
+          "S44",
+          "S45",
+          "S46",
+          "S47"
+        ],
+        "deal_type": "license",
+        "value_total": "최대 7.45억 달러(후보 파일, 매체 제목 3건 일치. BioSpace 제목은 7.15억 달러)",
+        "date_precision": "month",
+        "note": "원문 미열람(WebFetch 한도 소진, 1차 출처 접근 불가). 2자산 패키지 거래라 총액이 SCN10A 타깃 단독 가치가 아니다. 매체 제목 사이에 7.45억과 7.15억이 갈린다. 딜 금액 주의 표에 이 거래는 없다."
+      }
+    ],
+    "patents": [],
+    "patents_status": {
+      "status": "접근 불가",
+      "note": "Amass PatentCore와 Firecrawl 사용 한도 소진으로 조회하지 않았다. Orange Book, Purple Book, Google Patents는 시도하지 않았거나 접근하지 못함."
+    },
+    "thesis_breakers": [
+      {
+        "text": "DPN 3상이 위약 대비 1차 평가변수를 충족하지 못하면 NaV1.8은 급성통증 한정 타깃이 되어 상업적 가치가 좁아진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S24",
+          "S25"
+        ]
+      },
+      {
+        "text": "장기 사용에서 심장 전도 이상(QTc, 심방세동)이나 간 이상이 나타나면 만성 적응증 가치가 훼손된다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S26",
+          "S37"
+        ]
+      },
+      {
+        "text": "후발 약물이 효능 크기에서 suzetrigine을 크게 넘으면 선도 약물의 선점 이점이 약해진다.",
+        "kind": "analysis",
+        "certainty": "estimate",
+        "source_ids": [
+          "S9"
+        ]
+      }
+    ],
+    "calendar_12m": [
+      {
+        "event": "suzetrigine DPN 3상 NCT06696443 장기 안전성 주 평가 완료",
+        "expected_date": "2027-01-25",
+        "source_ids": [
+          "S26"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "VX-993 DPN 2상 NCT06619860 주 평가 완료",
+        "expected_date": "2027-03-25",
+        "source_ids": [
+          "S28"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "suzetrigine DPN 3상 NCT07231419 주 평가 완료",
+        "expected_date": "2027-04-06",
+        "source_ids": [
+          "S25"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "suzetrigine DPN 3상 NCT06628908 주 평가 완료",
+        "expected_date": "2027-05-31",
+        "source_ids": [
+          "S24"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "LTG-001 급성통증 3상 NCT08003021 주 평가 완료",
+        "expected_date": "2027-07-03",
+        "source_ids": [
+          "S29"
+        ],
+        "certainty": "estimate"
+      }
+    ]
+  },
+  "reference": {
+    "dd_questions": [
+      "DPN 3상의 위약 대비 1차 평가변수(12주 통증 NPRS)와 효과 크기, 프레가발린 대비 위치는 어떠한가.",
+      "급성통증에서 HB/APAP 대비 우월성이 없고 건막류절제술에서 낮았던 점이 후발 약물의 개발 설계에 어떤 기준이 되는가.",
+      "AbbVie와 Haisco 거래의 두 자산 이름, 표적 확인, 선급과 마일스톤의 1차 출처 수치는 무엇인가.",
+      "VX-993 실패 원인(효능, 노출, 선택성)과 DPN 2상 지속 여부는 무엇인가.",
+      "SCN10A 유전 근거가 약한 상태(UK Biobank 반증)에서 환자 선별 전략 없이 개발하는 위험을 어떻게 볼 것인가.",
+      "심장 NaV1.8 연관(심방세동 GWAS)과 장기 QTc 및 전도 안전성 자료는 충분한가.",
+      "요천추 신경근병증 2상 결과와 3상 진행 여부는 무엇인가."
+    ],
+    "exchange_qa": [
+      {
+        "question": "NaV1.8은 임상적으로 검증된 표적인가.",
+        "answer_logic": {
+          "text": "급성 수술 후 통증에서는 그렇다. suzetrigine이 3상 2건에서 SPID48 위약 대비 48.4와 29.3 개선으로 승인되었다(2025-01-30). 단 HB/APAP 대비 우월성은 입증되지 않았고 DPN과 요통 방사통은 위약 대비 입증 전이다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S8",
+            "S15",
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S8",
+          "S15",
+          "S22"
+        ]
+      },
+      {
+        "question": "신경병증성 통증으로 확장 가능성은.",
+        "answer_logic": {
+          "text": "DPN 3상 3건이 진행 중이고 주 평가 완료가 2027년 상반기로 추정된다. 2상은 위약 없이 프레가발린과 유사한 변화를 보였다.",
+          "kind": "fact",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S24",
+            "S25",
+            "S22"
+          ]
+        },
+        "source_ids": [
+          "S24",
+          "S25",
+          "S22"
+        ]
+      },
+      {
+        "question": "AbbVie-Haisco 거래 금액을 타깃 가치로 써도 되는가.",
+        "answer_logic": {
+          "text": "쓰지 않는다. 2자산 패키지이고 원문을 열람하지 못했으며 매체별 총액이 7.45억과 7.15억으로 갈린다.",
+          "kind": "fact",
+          "certainty": "unverified",
+          "source_ids": [
+            "S44",
+            "S47"
+          ]
+        },
+        "source_ids": [
+          "S44",
+          "S47"
+        ]
+      }
+    ],
+    "research_tools": [
+      {
+        "name": "A-803467",
+        "type": "도구 화합물",
+        "vendor_or_source": "공개 문헌(Abbott)",
+        "note": "선택적 Nav1.8 차단제, 인간 Nav1.8 IC50 8 nM.",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "name": "냉압박 시험, 미세신경기록",
+        "type": "PD 평가법",
+        "vendor_or_source": "공개 문헌과 CT.gov",
+        "note": "NaV1.8 억제 PD 지표.",
+        "source_ids": [
+          "S14",
+          "S36"
+        ]
+      },
+      {
+        "name": "Reactome Phase 0 - rapid depolarisation",
+        "type": "경로 데이터베이스",
+        "vendor_or_source": "Reactome",
+        "note": "나트륨 채널 활동전위 상승 단계.",
+        "source_ids": [
+          "S38"
+        ]
+      }
+    ],
+    "key_papers": [
+      {
+        "pmid": "40117446",
+        "title": "Suzetrigine 3상 2건(Anesthesiology 2025)",
+        "why": "승인 근거. SPID48 효과 크기와 HB/APAP 비우월",
+        "source_ids": [
+          "S8"
+        ]
+      },
+      {
+        "pmid": "37530822",
+        "title": "Selective Inhibition of NaV1.8 with VX-548 for Acute Pain (NEJM 2023)",
+        "why": "2상 용량 반응. 고용량만 유의",
+        "source_ids": [
+          "S7"
+        ]
+      },
+      {
+        "pmid": "42526026",
+        "title": "Phase 2b Trial of a NaV1.8 Inhibitor for Acute Pain (NEJM 2026)",
+        "why": "후발 LTG-001의 위약 대비 효과",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      {
+        "pmid": "23115331",
+        "title": "Gain-of-function Nav1.8 mutations in painful neuropathy (PNAS 2012)",
+        "why": "인간 유전학 근거, 소섬유 신경병증",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "pmid": "42909906",
+        "title": "NaV1.7, 1.8 and 1.9 mutations ... no pain phenotype in UK Biobank (Brain Commun 2026)",
+        "why": "기능획득 변이 반증",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      {
+        "pmid": "17483457",
+        "title": "A-803467 attenuates neuropathic and inflammatory pain in the rat (PNAS 2007)",
+        "why": "전임상 약리 근거",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "pmid": "25691686",
+        "title": "Common and rare variants in SCN10A modulate the risk of atrial fibrillation (2015)",
+        "why": "심장 안전성 쪽 유전 근거",
+        "source_ids": [
+          "S6"
+        ]
+      },
+      {
+        "pmid": "23986244",
+        "title": "Small-fiber neuropathy Nav1.8 mutation I1706V (J Neurosci 2013)",
+        "why": "기능획득 변이 기능 연구",
+        "source_ids": [
+          "S2"
+        ]
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "V1",
+      "name": "급성통증(수술 후, 침해수용성)",
+      "category": "기타",
+      "description": {
+        "text": "수술 후 중등도에서 중증 급성통증 성인. 승인 근거(복부성형술, 건막류절제술 3상)가 모두 이 집단에서 나왔다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "수술 후 급성통증 환자 수",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "수술 후 급성통증 성인",
+          "trial_id": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "수술 건수와 진통제 처방 자료를 확인하지 않았다.",
+          "variant_ids": [
+            "V1"
+          ]
+        }
+      ],
+      "biomarker": "바이오마커 요건 없음. 라벨 적응증은 성인 중등도에서 중증 급성통증(수술 후 통증 포함)이다.",
+      "modalities": [
+        "경구 소분자"
+      ],
+      "source_ids": [
+        "S16",
+        "S17",
+        "S18",
         "S15"
-       ]
-      }
-     ],
-     "representative": false
+      ],
+      "note": "변이가 아니라 적응증 단위 구분이다(스키마상 category를 기타로 둠)."
     },
     {
-     "scope_type": "indication",
-     "scope": "DPN 통증",
-     "variant_ids": [
-      "V2"
-     ],
-     "grade": "하",
-     "basis": [
-      {
-       "text": "위약 대조 없는 2상, 군 간 분리 없음.",
-       "kind": "fact",
-       "certainty": "confirmed",
-       "source_ids": [
-        "S22"
-       ]
-      }
-     ],
-     "representative": true
+      "id": "V2",
+      "name": "통증성 당뇨병성 말초신경병증(DPN)",
+      "category": "기타",
+      "description": {
+        "text": "DPN 통증 환자. 2상(프레가발린 대조, 위약군 없음)은 용량 간 구분이 없었고 3상 3건이 진행 중이다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S22",
+          "S24",
+          "S25"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "통증성 DPN 환자 수",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "통증성 DPN 성인",
+          "trial_id": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "유병률 문헌을 확인하지 않았다.",
+          "variant_ids": [
+            "V2"
+          ]
+        }
+      ],
+      "biomarker": "CT.gov 3상은 DPN 통증 환자를 등록한다. 유전자형 선별 기준은 확인하지 못했다.",
+      "modalities": [
+        "경구 소분자"
+      ],
+      "source_ids": [
+        "S22",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "note": "적응증 단위 구분."
     },
     {
-     "scope_type": "indication",
-     "scope": "통증성 요천추 신경근병증(요통 방사통)",
-     "variant_ids": [
-      "V3"
-     ],
-     "grade": "하",
-     "basis": [
-      {
-       "text": "위약 대조 2상 결과 미확인.",
-       "kind": "fact",
-       "certainty": "unverified",
-       "source_ids": [
+      "id": "V3",
+      "name": "통증성 요천추 신경근병증(요통 방사통)",
+      "category": "기타",
+      "description": {
+        "text": "요천추 신경근병증에 의한 다리 통증 환자. VX-548 2상(218명)이 완료되었으나 CT.gov 결과가 게시되지 않았고 3상 등록은 확인하지 못했다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S23"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "통증성 요천추 신경근병증 환자 수",
+          "value": "미확인",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "통증성 요천추 신경근병증 성인",
+          "trial_id": "미확인",
+          "comparability": "cross_trial_not_comparable",
+          "certainty": "unverified",
+          "source_ids": [],
+          "note": "유병률 문헌을 확인하지 않았다.",
+          "variant_ids": [
+            "V3"
+          ]
+        }
+      ],
+      "biomarker": "바이오마커 요건 없음(확인한 범위).",
+      "modalities": [
+        "경구 소분자"
+      ],
+      "source_ids": [
         "S23",
-        "S49"
-       ]
-      }
-     ],
-     "representative": false
+        "S48"
+      ],
+      "note": "요통 범위는 CT.gov에서 NaV1.8 억제제의 요통(방사통 없는 일반 요통) 시험을 찾지 못해 신경근병증 시험으로 대표했다."
+    },
+    {
+      "id": "V4",
+      "name": "SCN10A 기능획득 변이 소섬유 신경병증",
+      "category": "변이",
+      "description": {
+        "text": "통증성 소섬유 신경병증 환자에서 SCN10A 기능획득 변이(I1706V, G1662S 등)가 보고되었다. 기능 실험에서 DRG 신경세포 과흥분성이 확인되었다.",
+        "kind": "fact",
+        "certainty": "confirmed",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      "prevalence": [
+        {
+          "name": "Nav1.8 변이 보유 환자 비율(통증성 소섬유 신경병증 코호트)",
+          "value": "9",
+          "unit": "명",
+          "arm": "해당 없음",
+          "population": "통증성 주로 소섬유 신경병증 환자 104명 중 9명(변이 7종)",
+          "trial_id": "미확인",
+          "comparability": "single_arm",
+          "certainty": "confirmed",
+          "source_ids": [
+            "S1"
+          ],
+          "effect_measure": "count",
+          "note": "9명이 보유한 7개 변이 중 병원성 가능성 기준을 충족한 것은 3개, 기능 실험에서 과흥분성을 보인 것은 2개다.",
+          "variant_ids": [
+            "V4"
+          ],
+          "numerator": "9",
+          "denominator": "104"
+        }
+      ],
+      "biomarker": "SCN10A 기능획득 변이 유전자 검사. 치료 선별에 쓰는 승인된 기준은 없다.",
+      "modalities": [
+        "경구 소분자"
+      ],
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "note": "약물 시험은 이 유전형으로 환자를 선별하지 않았다. UK Biobank 분석에서 보고된 기능획득 변이 보유자의 만성통증 위험 증가는 없었다."
     }
-   ]
-  },
-  "animal_model_limits": [
-   {
-    "text": "급성 수술 통증 모델과 인간 수술 후 통증 시험의 일치는 확인되었으나, DPN 같은 만성 신경병증성 통증에서 랫드 신경병증 모델의 효과가 인간 2상에서 재현되지 않았다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S11",
-     "S22"
-    ],
-    "note": "해석은 분석 의견이다."
-   },
-   {
-    "text": "마우스 Nav1.8 결손 표현형은 침해수용 이상 중심이고 심장 표현형은 보고되지 않았다(확인한 범위).",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S37"
-    ]
-   }
-  ],
-  "cross_species": [
-   {
-    "text": "A-803467은 인간 Nav1.8에 8 nM로 작용하고 랫드 DRG에서도 활성이 있어 종간 활성이 확인된 초기 도구 화합물이다. suzetrigine 개별 종간 교차반응성은 확인하지 못했다.",
-    "kind": "fact",
-    "certainty": "unverified",
-    "source_ids": [
-     "S11"
-    ],
-    "note": "suzetrigine 자체의 종간 자료는 미확인."
-   }
-  ],
-  "pd_markers": [
-   {
-    "text": "건강인 냉압박 시험이 NaV1.8 억제제 PD 지표로 평가되었다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S14"
-    ]
-   },
-   {
-    "text": "미세신경기록으로 건강인에서 NaV1.8 억제를 직접 측정한 1상이 있다(결과 미확인).",
-    "kind": "fact",
-    "certainty": "unverified",
-    "source_ids": [
-     "S36"
-    ]
-   }
-  ],
-  "conflicting_evidence": [
-   {
-    "text": "UK Biobank에서 NaV1.8 기능획득 변이는 통증 표현형이 없었으나 소규모 사례 연구는 과흥분성을 보고한다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S4",
-     "S1"
-    ]
-   },
-   {
-    "text": "DPN 2상: suzetrigine 3개 용량과 프레가발린이 거의 같은 12주 변화(-2.09에서 -2.26)여서 활성 대조로만 해석된다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S22"
-    ]
-   },
-   {
-    "text": "요천추 신경근병증 2상 결과가 매체별로 상충한다.",
-    "kind": "fact",
-    "certainty": "unverified",
-    "source_ids": [
-     "S49",
-     "S50"
-    ]
-   }
-  ],
-  "open_questions": [
-   {
-    "text": "DPN 3상(위약 및 프레가발린 대조)이 위약 대비 1차 평가변수를 충족하는가. 주 평가 완료는 2027-04-06에서 2027-05-31로 추정된다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S24",
-     "S25"
-    ]
-   },
-   {
-    "text": "유전형(SCN10A 기능획득 변이)으로 반응자를 선별하면 효과가 큰가. 시험은 선별하지 않았다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S1",
-     "S24"
-    ]
-   },
-   {
-    "text": "후발 약물이 suzetrigine보다 효과 크기나 심장 안전성에서 앞서는가(LTG-001은 직접 비교 없음).",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S9",
-     "S8"
-    ]
-   }
   ]
- },
- "druggability": {
-  "modality_fit": [
-   {
-    "modality": "경구 소분자(suzetrigine, VX-993, LTG-001, JKN2306, KR25102)",
-    "binding_site": "NaV1.8 전압 감지 도메인 등(세부 부위 미확인), PDB 구조 존재",
-    "resistance": "내성 기전 확인되지 않음",
-    "assessment": {
-     "text": "suzetrigine은 NaV1.1에서 1.9 중 NaV1.8에 선택적이라고 라벨에 기재, 승인되었다. 후발 LTG-001, JKN2306, KR25102도 소분자다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S16",
-      "S9",
-      "S10",
-      "S34"
-     ]
-    },
-    "variant_ids": [
-     "V1",
-     "V2",
-     "V3"
-    ]
-   },
-   {
-    "modality": "주사제 소분자(Haisco HSK55718로 추정)",
-    "binding_site": "미확인",
-    "resistance": "미확인",
-    "assessment": {
-     "text": "HSK55718 주사제 2상이 진행 중이나 NaV1.8 표적 여부는 CT.gov에 기재가 없고 AbbVie 거래 보도는 제목 수준이다.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S32",
-      "S33",
-      "S45"
-     ]
-    },
-    "variant_ids": [
-     "V1"
-    ]
-   }
-  ],
-  "safety": {
-   "normal_tissue_expression": [
-    {
-     "text": "말초 감각 신경(DRG)에서 발현하며(라벨), 심장 발현과 SCN10A의 심방세동 연관 신호가 보고된다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S16",
-      "S37",
-      "S6"
-     ]
-    },
-    {
-     "text": "조직별 발현량 수치(HPA, GTEx)는 본 조회에서 확인하지 못했다.",
-     "kind": "analysis",
-     "certainty": "unverified",
-     "source_ids": [
-      "S37"
-     ]
-    }
-   ],
-   "on_target_toxicity": [
-    {
-     "text": "라벨 이상반응은 가려움, 근육 경련, CPK 증가, 발진 등이며 on-target 중대 독성은 보고되지 않았다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S16"
-     ]
-    },
-    {
-     "text": "승인 용량 2배 노출에서 임상적으로 유의한 QTc 연장은 없었다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S16",
-      "S35"
-     ]
-    }
-   ],
-   "class_toxicity": [
-    {
-     "text": "후발 LTG-001 고용량에서 발열과 전실신이 위약보다 많았다(7% 대 2%, 6% 대 1%).",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S9"
-     ],
-     "note": "다른 임상 간 직접 비교 아님."
-    },
-    {
-     "text": "VX-993의 급성통증 2상 실패는 효능 부족이며 안전성 사유는 확인하지 못했다.",
-     "kind": "analysis",
-     "certainty": "unverified",
-     "source_ids": [
-      "S42"
-     ]
-    }
-   ],
-   "therapeutic_window": {
-    "text": "미확인. 동물 NOAEL 대비 임상 노출 비율을 산출할 자료는 확보하지 못했다.",
-    "kind": "analysis",
-    "certainty": "unverified",
-    "source_ids": [
-     "S16"
-    ],
-    "note": "치료역 수치는 만들지 않았다."
-   },
-   "toxicity_items": [
-    {
-     "event": "가려움",
-     "rate": "2.1%(위약 1.6%)",
-     "drug": "suzetrigine",
-     "attribution": "unresolved",
-     "basis": {
-      "text": "라벨 표 2(3상 2건 합산, 874명 대 위약 438명).",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ]
-     },
-     "variant_ids": [
-      "V1"
-     ]
-    },
-    {
-     "event": "근육 경련",
-     "rate": "1.3%(위약 0.5%)",
-     "drug": "suzetrigine",
-     "attribution": "unresolved",
-     "basis": {
-      "text": "라벨 표 2.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ]
-     },
-     "variant_ids": [
-      "V1"
-     ]
-    },
-    {
-     "event": "CPK 증가(검사값, 정상 상한 3배 초과)",
-     "rate": "2.9%(위약 1.2%)",
-     "drug": "suzetrigine",
-     "attribution": "unresolved",
-     "basis": {
-      "text": "수술 후 환경에서만 보고, 증상 없음, 투약 중단 없음.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ]
-     },
-     "variant_ids": [
-      "V1"
-     ]
-    },
-    {
-     "event": "발열",
-     "rate": "7%(위약 2%, 고용량)",
-     "drug": "LTG-001",
-     "attribution": "unresolved",
-     "basis": {
-      "text": "2상b 고용량군.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S9"
-      ]
-     },
-     "variant_ids": [
-      "V1"
-     ]
-    },
-    {
-     "event": "전실신",
-     "rate": "6%(위약 1%, 고용량)",
-     "drug": "LTG-001",
-     "attribution": "unresolved",
-     "basis": {
-      "text": "2상b 고용량군.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S9"
-      ]
-     },
-     "variant_ids": [
-      "V1"
-     ]
-    }
-   ]
-  },
-  "indication_and_selection": {
-   "prevalence": [
-    {
-     "name": "Nav1.8 변이 보유 환자 비율(통증성 소섬유 신경병증)",
-     "value": "9",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "통증성 소섬유 신경병증 104명",
-     "trial_id": "미확인",
-     "comparability": "single_arm",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S1"
-     ],
-     "effect_measure": "count",
-     "note": "변이 7종, 병원성 가능성 기준 충족 3종, 기능 이상 2종.",
-     "variant_ids": [
-      "V4"
-     ]
-    },
-    {
-     "name": "통증성 DPN 환자 수",
-     "value": "미확인",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "통증성 DPN 성인",
-     "trial_id": "미확인",
-     "comparability": "cross_trial_not_comparable",
-     "certainty": "unverified",
-     "source_ids": [],
-     "note": "유병률 문헌 미확인.",
-     "variant_ids": [
-      "V2"
-     ]
-    },
-    {
-     "name": "통증성 요천추 신경근병증 환자 수",
-     "value": "미확인",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "통증성 요천추 신경근병증 성인",
-     "trial_id": "미확인",
-     "comparability": "cross_trial_not_comparable",
-     "certainty": "unverified",
-     "source_ids": [],
-     "note": "유병률 문헌 미확인.",
-     "variant_ids": [
-      "V3"
-     ]
-    }
-   ],
-   "biomarker_criteria": [
-    {
-     "program": "suzetrigine(JOURNAVX)",
-     "criterion": "성인 중등도에서 중증 급성통증, 시험 기준은 NPRS 4 이상과 VRS 중등도 이상",
-     "assay": "환자 보고 통증 11점 척도(NPRS), 유전 검사 없음",
-     "source_ids": [
-      "S16",
-      "S17"
-     ],
-     "variant_ids": [
-      "V1"
-     ]
-    },
-    {
-     "program": "suzetrigine DPN 3상",
-     "criterion": "통증성 DPN 성인(세부 기준 미확인)",
-     "assay": "주간 평균 통증 NPRS",
-     "source_ids": [
-      "S24",
-      "S25"
-     ],
-     "variant_ids": [
-      "V2"
-     ]
-    }
-   ],
-   "companion_diagnostics": [
-    {
-     "text": "승인 라벨과 3상 모두 동반진단 요건이 없다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S16",
-      "S24"
-     ]
-    }
-   ],
-   "addressable_patients": [
-    {
-     "name": "연간 치료 대상 환자 수(DPN 통증)",
-     "value": "미확인",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "통증성 DPN 성인",
-     "trial_id": "미확인",
-     "comparability": "cross_trial_not_comparable",
-     "certainty": "unverified",
-     "source_ids": [],
-     "note": "산출식(인구 x 유병률 x 치료율)에 쓸 자료를 확보하지 못했다.",
-     "variant_ids": [
-      "V2"
-     ]
-    },
-    {
-     "name": "연간 치료 대상 환자 수(수술 후 급성통증)",
-     "value": "미확인",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "수술 후 급성통증 성인",
-     "trial_id": "미확인",
-     "comparability": "cross_trial_not_comparable",
-     "certainty": "unverified",
-     "source_ids": [],
-     "note": "수술 건수 자료 미확인.",
-     "variant_ids": [
-      "V1"
-     ]
-    }
-   ]
-  }
- },
- "competition": {
-  "pipeline": {
-   "as_of": "2026-12-24",
-   "note": "CT.gov API v2 질의어: query.intr=suzetrigine, query.term=VX-993, LTG-001, HSK44459, NaV1.8 inhibitor, Nav1.8, SCN10A. 후보 파일의 HSK44459는 폐섬유증과 피부 적응증 약물이라 NaV1.8과 무관해 제외했다.",
-   "programs": [
-    {
-     "drug": "suzetrigine (JOURNAVX, VX-548)",
-     "company": "Vertex Pharmaceuticals",
-     "modality": "경구 소분자, NaV1.8 선택적 차단",
-     "highest_phase": "승인",
-     "indication": "성인 급성통증(승인), DPN 통증(3상), 요천추 신경근병증(2상 완료)",
-     "status": "FDA 승인 2025-01-30(우선심사). 라벨 효력 2026-10-02. DPN 3상 3건 진행 중.",
-     "source_ids": [
-      "S15",
-      "S16",
-      "S24",
-      "S25",
-      "S26",
-      "S23"
-     ],
-     "variant_ids": [
-      "V1",
-      "V2",
-      "V3"
-     ],
-     "line": "급성통증 단기 사용",
-     "key_trials": [
-      "NCT05558410",
-      "NCT05553366",
-      "NCT06628908",
-      "NCT07231419",
-      "NCT06696443",
-      "NCT06176196"
-     ],
-     "approved_regions": [
-      "미국"
-     ],
-     "note": "연구자 주도 4상과 3상 다수는 집계에서 제외하고 약물 1개로 셈."
-    },
-    {
-     "drug": "VX-993",
-     "company": "Vertex Pharmaceuticals",
-     "modality": "경구 소분자, NaV1.8",
-     "highest_phase": "2상",
-     "indication": "급성통증(2상 실패 보도), DPN 통증(2상 모집 중)",
-     "status": "급성통증 2상(NCT06619847, 367명) 완료, 매체는 효능 부재와 급성통증 개발 중단 보도(제목 수준). DPN 2상 NCT06619860은 CT.gov 모집 중 표기.",
-     "source_ids": [
-      "S27",
-      "S28",
-      "S42",
-      "S43"
-     ],
-     "variant_ids": [
-      "V1",
-      "V2"
-     ],
-     "line": "미확인",
-     "key_trials": [
-      "NCT06619847",
-      "NCT06619860"
-     ],
-     "note": "후보 파일의 VX-993 실패 이력과 일치(제목 수준 확인)."
-    },
-    {
-     "drug": "LTG-001",
-     "company": "Latigo Biotherapeutics",
-     "modality": "경구 소분자, NaV1.8",
-     "highest_phase": "3상",
-     "indication": "급성통증(건막류절제술 3상, 복부성형술 2상b, 사랑니 2상)",
-     "status": "2상b NEJM 게재(2026-07-30). 3상 NCT08003021 모집 중(시작 예정 2026-11-30).",
-     "source_ids": [
-      "S9",
-      "S29",
-      "S30",
-      "S31"
-     ],
-     "variant_ids": [
-      "V1"
-     ],
-     "line": "급성통증 단기 사용",
-     "key_trials": [
-      "NCT07102459",
-      "NCT06774625",
-      "NCT08003021"
-     ],
-     "note": "후보 파일의 LTGO-33 표기는 확인하지 못했다. CT.gov와 문헌의 Latigo 후보는 LTG-001이며 LTG-321(1상 DDI)도 있다. LTGO는 회사 티커로 추정."
-    },
-    {
-     "drug": "Haisco NaV1.8 자산 2종(HSK55718 포함 가능, 미확정)",
-     "company": "Haisco Pharmaceutical Group(AbbVie에 라이선스 보도)",
-     "modality": "미확인(HSK55718은 주사제 시험)",
-     "highest_phase": "2상",
-     "indication": "수술 후 통증(HSK55718 2상, 중국)",
-     "status": "HSK55718 2상 2건(NCT07533786 모집 중, NCT07551739 모집 예정). NaV1.8 표적 확인은 보도 제목 수준.",
-     "source_ids": [
-      "S32",
-      "S33",
-      "S44",
-      "S45"
-     ],
-     "variant_ids": [
-      "V1"
-     ],
-     "line": "미확인",
-     "key_trials": [
-      "NCT07533786",
-      "NCT07551739"
-     ],
-     "note": "후보 파일의 HSK 계열 NaV1.8 표기는 CT.gov 요약에 없다. 거래 원문 미열람."
-    },
-    {
-     "drug": "JKN2306",
-     "company": "Joincare Pharmaceutical Group Industry",
-     "modality": "경구 소분자, NaV1.8",
-     "highest_phase": "1상",
-     "indication": "급성통증",
-     "status": "건강인 1상 완료(PMID 42290196, NCT07412938 인용).",
-     "source_ids": [
-      "S10"
-     ],
-     "variant_ids": [
-      "V1"
-     ],
-     "line": "미확인",
-     "key_trials": [
-      "NCT07412938"
-     ],
-     "note": "NCT07412938은 논문 초록 인용이며 CT.gov를 직접 확인하지 않았다."
-    },
-    {
-     "drug": "KR25102",
-     "company": "미확인(CT.gov 기관: The Third Xiangya Hospital of Central South University)",
-     "modality": "경구 소분자, NaV1.8",
-     "highest_phase": "1상",
-     "indication": "급성통증",
-     "status": "건강인 1상 시작 예정(2026-12-31).",
-     "source_ids": [
-      "S34"
-     ],
-     "variant_ids": [
-      "V1"
-     ],
-     "line": "미확인",
-     "key_trials": [
-      "NCT07956559"
-     ]
-    }
-   ]
-  },
-  "lead_assets": [
-   {
-    "drug": "suzetrigine",
-    "trial_id": "NCT05558410",
-    "metrics": [
-     {
-      "name": "SPID48 위약 대비 LS 평균 차이(복부성형술)",
-      "value": "48.4",
-      "unit": "점",
-      "arm": "suzetrigine 100 mg 후 50 mg q12h",
-      "population": "수술 후 급성통증, n=1,118",
-      "trial_id": "NCT05558410",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16",
-       "S8"
-      ],
-      "ci": "95% CI 33.6 to 63.1",
-      "effect_measure": "other",
-      "comparator": "위약 SPID48 LS 평균 70.1, suzetrigine 118.4",
-      "variant_ids": [
-       "V1"
-      ]
-     },
-     {
-      "name": "SPID48 HB/APAP 대비 LS 평균 차이(복부성형술)",
-      "value": "6.6",
-      "unit": "점",
-      "arm": "suzetrigine",
-      "population": "수술 후 급성통증, n=1,118",
-      "trial_id": "NCT05558410",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ],
-      "ci": "95% CI -5.4 to 18.7",
-      "effect_measure": "other",
-      "comparator": "HB/APAP 111.8",
-      "note": "우월성 미입증.",
-      "variant_ids": [
-       "V1"
-      ]
-     }
-    ],
-    "toxicity": [
-     {
-      "text": "이상반응 중단 0.6%(위약 0.2%, HB/APAP 0.6%), 흔한 이상반응은 가려움, 근육 경련, CPK 증가, 발진.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ]
-     }
-    ]
-   },
-   {
-    "drug": "suzetrigine",
-    "trial_id": "NCT05553366",
-    "metrics": [
-     {
-      "name": "SPID48 위약 대비 LS 평균 차이(건막류절제술)",
-      "value": "29.3",
-      "unit": "점",
-      "arm": "suzetrigine",
-      "population": "수술 후 급성통증, n=1,073",
-      "trial_id": "NCT05553366",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16",
-       "S8"
-      ],
-      "ci": "95% CI 14.0 to 44.6",
-      "effect_measure": "other",
-      "comparator": "위약 70.6, suzetrigine 99.9",
-      "variant_ids": [
-       "V1"
-      ]
-     },
-     {
-      "name": "SPID48 HB/APAP 대비 LS 평균 차이(건막류절제술)",
-      "value": "-20.2",
-      "unit": "점",
-      "arm": "suzetrigine",
-      "population": "수술 후 급성통증, n=1,073",
-      "trial_id": "NCT05553366",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ],
-      "ci": "95% CI -32.7 to -7.7",
-      "effect_measure": "other",
-      "comparator": "HB/APAP 120.1",
-      "note": "HB/APAP보다 낮음.",
-      "variant_ids": [
-       "V1"
-      ]
-     }
-    ],
-    "toxicity": [
-     {
-      "text": "두 3상 합산 이상반응은 위 항목과 같다. 단일군 3상(NCT05661734, 258명)이 다양한 급성통증에서 안전성을 지지한다.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16",
-       "S19"
-      ]
-     }
-    ]
-   },
-   {
-    "drug": "suzetrigine (DPN 2상)",
-    "trial_id": "NCT05660538",
-    "metrics": [
-     {
-      "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(저용량)",
-      "value": "-2.18",
-      "unit": "점",
-      "arm": "suzetrigine 저용량",
-      "population": "통증성 DPN, 총 194명, 프레가발린 대조",
-      "trial_id": "NCT05660538",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S22"
-      ],
-      "ci": "95% CI -2.94 to -1.41",
-      "effect_measure": "other",
-      "variant_ids": [
-       "V2"
-      ]
-     },
-     {
-      "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(중용량)",
-      "value": "-2.11",
-      "unit": "점",
-      "arm": "suzetrigine 중용량",
-      "population": "통증성 DPN",
-      "trial_id": "NCT05660538",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S22"
-      ],
-      "ci": "95% CI -2.67 to -1.55",
-      "effect_measure": "other",
-      "variant_ids": [
-       "V2"
-      ]
-     },
-     {
-      "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(고용량)",
-      "value": "-2.26",
-      "unit": "점",
-      "arm": "suzetrigine 고용량",
-      "population": "통증성 DPN",
-      "trial_id": "NCT05660538",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S22"
-      ],
-      "ci": "95% CI -2.82 to -1.70",
-      "effect_measure": "other",
-      "variant_ids": [
-       "V2"
-      ]
-     },
-     {
-      "name": "12주 주간 평균 통증 NPRS 기저 대비 변화(프레가발린)",
-      "value": "-2.09",
-      "unit": "점",
-      "arm": "프레가발린",
-      "population": "통증성 DPN",
-      "trial_id": "NCT05660538",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S22"
-      ],
-      "ci": "95% CI -2.65 to -1.52",
-      "effect_measure": "other",
-      "note": "위약군 없음.",
-      "variant_ids": [
-       "V2"
-      ]
-     }
-    ],
-    "toxicity": [
-     {
-      "text": "CT.gov 결과 게시본은 1차 평가변수만 읽었고 이상반응은 확인하지 않았다.",
-      "kind": "fact",
-      "certainty": "unverified",
-      "source_ids": [
-       "S22"
-      ]
-     }
-    ]
-   },
-   {
-    "drug": "LTG-001 (2상b)",
-    "trial_id": "NCT07102459",
-    "metrics": [
-     {
-      "name": "SPID48 위약 대비 LS 평균 차이(고용량)",
-      "value": "62.08",
-      "unit": "점",
-      "arm": "LTG-001 450 mg 후 300 mg q12h",
-      "population": "복부성형술 후 급성통증, n=343",
-      "trial_id": "NCT07102459",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S9"
-      ],
-      "effect_measure": "other",
-      "comparator": "위약 SPID48 123.22(95% CI 105.23 to 141.21)",
-      "note": "P<0.001. suzetrigine 3상과 직접 비교 아님.",
-      "variant_ids": [
-       "V1"
-      ]
-     },
-     {
-      "name": "SPID48 위약 대비 LS 평균 차이(저용량)",
-      "value": "37.82",
-      "unit": "점",
-      "arm": "LTG-001 300 mg 후 150 mg q12h",
-      "population": "복부성형술",
-      "trial_id": "NCT07102459",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S9"
-      ],
-      "effect_measure": "other",
-      "comparator": "위약",
-      "note": "P=0.003.",
-      "variant_ids": [
-       "V1"
-      ]
-     }
-    ],
-    "toxicity": [
-     {
-      "text": "고용량 발열 7% 대 2%, 전실신 6% 대 1%.",
-      "kind": "fact",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S9"
-      ]
-     }
-    ]
-   }
-  ],
-  "standard_of_care": [
-   {
-    "regimen": "HB/APAP(히드로코돈 5 mg/아세트아미노펜 325 mg q6h, 급성 수술 후 통증의 활성 대조)",
-    "trial_id": "NCT05558410",
-    "metrics": [
-     {
-      "name": "SPID48 LS 평균(복부성형술)",
-      "value": "111.8",
-      "unit": "점",
-      "arm": "HB/APAP",
-      "population": "수술 후 급성통증",
-      "trial_id": "NCT05558410",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S16"
-      ],
-      "effect_measure": "other",
-      "comparator": "suzetrigine 118.4, 위약 70.1",
-      "variant_ids": [
-       "V1"
-      ]
-     }
-    ],
-    "source_ids": [
-     "S16"
-    ]
-   },
-   {
-    "regimen": "프레가발린(DPN 통증 활성 대조)",
-    "trial_id": "NCT05660538",
-    "metrics": [
-     {
-      "name": "12주 통증 NPRS 변화",
-      "value": "-2.09",
-      "unit": "점",
-      "arm": "프레가발린",
-      "population": "통증성 DPN",
-      "trial_id": "NCT05660538",
-      "comparability": "within_trial",
-      "certainty": "confirmed",
-      "source_ids": [
-       "S22"
-      ],
-      "ci": "95% CI -2.65 to -1.52",
-      "effect_measure": "other",
-      "variant_ids": [
-       "V2"
-      ]
-     }
-    ],
-    "source_ids": [
-     "S22"
-    ]
-   }
-  ],
-  "failures": [
-   {
-    "program": "VX-993 급성통증 2상",
-    "stage_stopped": "2상",
-    "reason": {
-     "text": "Vertex가 급성통증 개발을 중단했다는 보도와 효능 입증 실패 보도가 있다(제목 수준). 수치와 원문은 열람하지 못했다.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S42",
-      "S43",
-      "S27"
-     ],
-     "note": "원문 미열람."
-    },
-    "source_ids": [
-     "S42",
-     "S43",
-     "S27"
-    ]
-   },
-   {
-    "program": "suzetrigine DPN 2상(NCT05660538) 용량 반응 부재",
-    "stage_stopped": "2상 완료, 3상 진행",
-    "reason": {
-     "text": "용량 간 구분이 없고 프레가발린과 유사해 3상을 위약 대조로 설계했다는 해석은 분석 의견이다.",
-     "kind": "analysis",
-     "certainty": "estimate",
-     "source_ids": [
-      "S22"
-     ]
-    },
-    "source_ids": [
-     "S22"
-    ]
-   }
-  ],
-  "entry_window": [
-   {
-    "text": "급성통증은 승인 약물과 3상 후발이 있어 신규 진입 여지가 좁다. 신규 진입의 남은 여지는 효능 크기와 심장 안전성 차별화다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S15",
-     "S29"
-    ]
-   },
-   {
-    "text": "DPN 통증 승인 NaV1.8 억제제가 아직 없고 3상 결과가 2027년 상반기 추정이라, 결과가 긍정이면 후발은 급성통증과 같은 선점 구도에 놓인다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S24",
-     "S25"
-    ]
-   },
-   {
-    "text": "요통은 일반 요통 시험이 없고 신경근병증 2상 결과가 불명확하다.",
-    "kind": "analysis",
-    "certainty": "unverified",
-    "source_ids": [
-     "S23",
-     "S49"
-    ]
-   }
-  ]
- },
- "value_and_return": {
-  "value_inflections": [
-   {
-    "event": "suzetrigine DPN 3상(NCT07231419, NCT06628908) 결과",
-    "why_it_matters": "NaV1.8의 만성 신경병증성 통증 가설을 위약 대조로 입증하거나 기각한다. 급성통증 외 가치를 결정한다.",
-    "expected_date": "2027년 상반기 추정(주 평가 완료 2027-04-06, 2027-05-31)",
-    "source_ids": [
-     "S24",
-     "S25"
-    ]
-   },
-   {
-    "event": "LTG-001 급성통증 3상(NCT08003021) 결과",
-    "why_it_matters": "후발 약물이 suzetrigine 대비 효능 크기에서 앞서는지 가늠한다.",
-    "expected_date": "2027-07-03 주 평가 완료 추정",
-    "source_ids": [
-     "S29"
-    ]
-   }
-  ],
-  "private_developers": [
-   {
-    "company": "Latigo Biotherapeutics",
-    "country": "미국(Thousand Oaks)",
-    "stage": "LTG-001 3상, LTG-321 1상",
-    "funding": {
-     "text": "회사 제목에 티커(LTGO)와 2026년 2분기 실적 발표가 있어 상장사로 보이나 본문은 열람하지 못했다.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S51",
-      "S9"
-     ],
-     "note": "조달 내역 미확인."
-    },
-    "source_ids": [
-     "S51",
-     "S29",
-     "S9"
-    ],
-    "listing": "상장"
-   },
-   {
-    "company": "Haisco Pharmaceutical Group",
-    "country": "중국",
-    "stage": "NaV1.8 자산 AbbVie 라이선스 보도, HSK55718 2상",
-    "funding": {
-     "text": "자금 조달 내역은 확인하지 않았다.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S44"
-     ]
-    },
-    "source_ids": [
-     "S44",
-     "S32"
-    ],
-    "listing": "미확인"
-   },
-   {
-    "company": "Joincare Pharmaceutical Group Industry",
-    "country": "중국(Shenzhen)",
-    "stage": "JKN2306 1상 완료",
-    "funding": {
-     "text": "자금 조달 내역은 확인하지 않았다.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S10"
-     ]
-    },
-    "source_ids": [
-     "S10"
-    ],
-    "listing": "미확인"
-   }
-  ],
-  "deals": [
-   {
-    "date": "2026-04",
-    "licensor": "Haisco Pharmaceutical Group",
-    "licensee": "AbbVie",
-    "asset": "NaV1.8 급성통증 자산 2종(이름 미확인)",
-    "upfront": "미확인(후보 파일: 선급 3,000만 달러, 원문 미열람)",
-    "milestones": "미확인",
-    "terms_disclosed": true,
-    "certainty": "unverified",
-    "source_ids": [
-     "S44",
-     "S45",
-     "S46",
-     "S47"
-    ],
-    "deal_type": "license",
-    "value_total": "최대 7.45억 달러(후보 파일, 매체 제목 3건 일치. BioSpace 제목은 7.15억 달러)",
-    "date_precision": "month",
-    "note": "원문 미열람(WebFetch 한도 소진, 1차 출처 접근 불가). 2자산 패키지 거래라 총액이 SCN10A 타깃 단독 가치가 아니다. 매체 제목 사이에 7.45억과 7.15억이 갈린다. 딜 금액 주의 표에 이 거래는 없다."
-   }
-  ],
-  "patents": [],
-  "patents_status": {
-   "status": "접근 불가",
-   "note": "Amass PatentCore와 Firecrawl 사용 한도 소진으로 조회하지 않았다. Orange Book, Purple Book, Google Patents는 시도하지 않았거나 접근하지 못함."
-  },
-  "thesis_breakers": [
-   {
-    "text": "DPN 3상이 위약 대비 1차 평가변수를 충족하지 못하면 NaV1.8은 급성통증 한정 타깃이 되어 상업적 가치가 좁아진다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S24",
-     "S25"
-    ]
-   },
-   {
-    "text": "장기 사용에서 심장 전도 이상(QTc, 심방세동)이나 간 이상이 나타나면 만성 적응증 가치가 훼손된다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S26",
-     "S37"
-    ]
-   },
-   {
-    "text": "후발 약물이 효능 크기에서 suzetrigine을 크게 넘으면 선도 약물의 선점 이점이 약해진다.",
-    "kind": "analysis",
-    "certainty": "estimate",
-    "source_ids": [
-     "S9"
-    ]
-   }
-  ],
-  "calendar_12m": [
-   {
-    "event": "suzetrigine DPN 3상 NCT06696443 장기 안전성 주 평가 완료",
-    "expected_date": "2027-01-25",
-    "source_ids": [
-     "S26"
-    ],
-    "certainty": "estimate"
-   },
-   {
-    "event": "VX-993 DPN 2상 NCT06619860 주 평가 완료",
-    "expected_date": "2027-03-25",
-    "source_ids": [
-     "S28"
-    ],
-    "certainty": "estimate"
-   },
-   {
-    "event": "suzetrigine DPN 3상 NCT07231419 주 평가 완료",
-    "expected_date": "2027-04-06",
-    "source_ids": [
-     "S25"
-    ],
-    "certainty": "estimate"
-   },
-   {
-    "event": "suzetrigine DPN 3상 NCT06628908 주 평가 완료",
-    "expected_date": "2027-05-31",
-    "source_ids": [
-     "S24"
-    ],
-    "certainty": "estimate"
-   },
-   {
-    "event": "LTG-001 급성통증 3상 NCT08003021 주 평가 완료",
-    "expected_date": "2027-07-03",
-    "source_ids": [
-     "S29"
-    ],
-    "certainty": "estimate"
-   }
-  ]
- },
- "reference": {
-  "dd_questions": [
-   "DPN 3상의 위약 대비 1차 평가변수(12주 통증 NPRS)와 효과 크기, 프레가발린 대비 위치는 어떠한가.",
-   "급성통증에서 HB/APAP 대비 우월성이 없고 건막류절제술에서 낮았던 점이 후발 약물의 개발 설계에 어떤 기준이 되는가.",
-   "AbbVie와 Haisco 거래의 두 자산 이름, 표적 확인, 선급과 마일스톤의 1차 출처 수치는 무엇인가.",
-   "VX-993 실패 원인(효능, 노출, 선택성)과 DPN 2상 지속 여부는 무엇인가.",
-   "SCN10A 유전 근거가 약한 상태(UK Biobank 반증)에서 환자 선별 전략 없이 개발하는 위험을 어떻게 볼 것인가.",
-   "심장 NaV1.8 연관(심방세동 GWAS)과 장기 QTc 및 전도 안전성 자료는 충분한가.",
-   "요천추 신경근병증 2상 결과와 3상 진행 여부는 무엇인가."
-  ],
-  "exchange_qa": [
-   {
-    "question": "NaV1.8은 임상적으로 검증된 표적인가.",
-    "answer_logic": {
-     "text": "급성 수술 후 통증에서는 그렇다. suzetrigine이 3상 2건에서 SPID48 위약 대비 48.4와 29.3 개선으로 승인되었다(2025-01-30). 단 HB/APAP 대비 우월성은 입증되지 않았고 DPN과 요통 방사통은 위약 대비 입증 전이다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S8",
-      "S15",
-      "S22"
-     ]
-    },
-    "source_ids": [
-     "S8",
-     "S15",
-     "S22"
-    ]
-   },
-   {
-    "question": "신경병증성 통증으로 확장 가능성은.",
-    "answer_logic": {
-     "text": "DPN 3상 3건이 진행 중이고 주 평가 완료가 2027년 상반기로 추정된다. 2상은 위약 없이 프레가발린과 유사한 변화를 보였다.",
-     "kind": "fact",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S24",
-      "S25",
-      "S22"
-     ]
-    },
-    "source_ids": [
-     "S24",
-     "S25",
-     "S22"
-    ]
-   },
-   {
-    "question": "AbbVie-Haisco 거래 금액을 타깃 가치로 써도 되는가.",
-    "answer_logic": {
-     "text": "쓰지 않는다. 2자산 패키지이고 원문을 열람하지 못했으며 매체별 총액이 7.45억과 7.15억으로 갈린다.",
-     "kind": "fact",
-     "certainty": "unverified",
-     "source_ids": [
-      "S44",
-      "S47"
-     ]
-    },
-    "source_ids": [
-     "S44",
-     "S47"
-    ]
-   }
-  ],
-  "research_tools": [
-   {
-    "name": "A-803467",
-    "type": "도구 화합물",
-    "vendor_or_source": "공개 문헌(Abbott)",
-    "note": "선택적 Nav1.8 차단제, 인간 Nav1.8 IC50 8 nM.",
-    "source_ids": [
-     "S11"
-    ]
-   },
-   {
-    "name": "냉압박 시험, 미세신경기록",
-    "type": "PD 평가법",
-    "vendor_or_source": "공개 문헌과 CT.gov",
-    "note": "NaV1.8 억제 PD 지표.",
-    "source_ids": [
-     "S14",
-     "S36"
-    ]
-   },
-   {
-    "name": "Reactome Phase 0 - rapid depolarisation",
-    "type": "경로 데이터베이스",
-    "vendor_or_source": "Reactome",
-    "note": "나트륨 채널 활동전위 상승 단계.",
-    "source_ids": [
-     "S38"
-    ]
-   }
-  ],
-  "key_papers": [
-   {
-    "pmid": "40117446",
-    "title": "Suzetrigine 3상 2건(Anesthesiology 2025)",
-    "why": "승인 근거. SPID48 효과 크기와 HB/APAP 비우월",
-    "source_ids": [
-     "S8"
-    ]
-   },
-   {
-    "pmid": "37530822",
-    "title": "Selective Inhibition of NaV1.8 with VX-548 for Acute Pain (NEJM 2023)",
-    "why": "2상 용량 반응. 고용량만 유의",
-    "source_ids": [
-     "S7"
-    ]
-   },
-   {
-    "pmid": "42526026",
-    "title": "Phase 2b Trial of a NaV1.8 Inhibitor for Acute Pain (NEJM 2026)",
-    "why": "후발 LTG-001의 위약 대비 효과",
-    "source_ids": [
-     "S9"
-    ]
-   },
-   {
-    "pmid": "23115331",
-    "title": "Gain-of-function Nav1.8 mutations in painful neuropathy (PNAS 2012)",
-    "why": "인간 유전학 근거, 소섬유 신경병증",
-    "source_ids": [
-     "S1"
-    ]
-   },
-   {
-    "pmid": "42909906",
-    "title": "NaV1.7, 1.8 and 1.9 mutations ... no pain phenotype in UK Biobank (Brain Commun 2026)",
-    "why": "기능획득 변이 반증",
-    "source_ids": [
-     "S4"
-    ]
-   },
-   {
-    "pmid": "17483457",
-    "title": "A-803467 attenuates neuropathic and inflammatory pain in the rat (PNAS 2007)",
-    "why": "전임상 약리 근거",
-    "source_ids": [
-     "S11"
-    ]
-   },
-   {
-    "pmid": "25691686",
-    "title": "Common and rare variants in SCN10A modulate the risk of atrial fibrillation (2015)",
-    "why": "심장 안전성 쪽 유전 근거",
-    "source_ids": [
-     "S6"
-    ]
-   },
-   {
-    "pmid": "23986244",
-    "title": "Small-fiber neuropathy Nav1.8 mutation I1706V (J Neurosci 2013)",
-    "why": "기능획득 변이 기능 연구",
-    "source_ids": [
-     "S2"
-    ]
-   }
-  ]
- },
- "variants": [
-  {
-   "id": "V1",
-   "name": "급성통증(수술 후, 침해수용성)",
-   "category": "기타",
-   "description": {
-    "text": "수술 후 중등도에서 중증 급성통증 성인. 승인 근거(복부성형술, 건막류절제술 3상)가 모두 이 집단에서 나왔다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S16",
-     "S17",
-     "S18"
-    ]
-   },
-   "prevalence": [
-    {
-     "name": "수술 후 급성통증 환자 수",
-     "value": "미확인",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "수술 후 급성통증 성인",
-     "trial_id": "미확인",
-     "comparability": "cross_trial_not_comparable",
-     "certainty": "unverified",
-     "source_ids": [],
-     "note": "수술 건수와 진통제 처방 자료를 확인하지 않았다.",
-     "variant_ids": [
-      "V1"
-     ]
-    }
-   ],
-   "biomarker": "바이오마커 요건 없음. 라벨 적응증은 성인 중등도에서 중증 급성통증(수술 후 통증 포함)이다.",
-   "modalities": [
-    "경구 소분자"
-   ],
-   "source_ids": [
-    "S16",
-    "S17",
-    "S18",
-    "S15"
-   ],
-   "note": "변이가 아니라 적응증 단위 구분이다(스키마상 category를 기타로 둠)."
-  },
-  {
-   "id": "V2",
-   "name": "통증성 당뇨병성 말초신경병증(DPN)",
-   "category": "기타",
-   "description": {
-    "text": "DPN 통증 환자. 2상(프레가발린 대조, 위약군 없음)은 용량 간 구분이 없었고 3상 3건이 진행 중이다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S22",
-     "S24",
-     "S25"
-    ]
-   },
-   "prevalence": [
-    {
-     "name": "통증성 DPN 환자 수",
-     "value": "미확인",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "통증성 DPN 성인",
-     "trial_id": "미확인",
-     "comparability": "cross_trial_not_comparable",
-     "certainty": "unverified",
-     "source_ids": [],
-     "note": "유병률 문헌을 확인하지 않았다.",
-     "variant_ids": [
-      "V2"
-     ]
-    }
-   ],
-   "biomarker": "CT.gov 3상은 DPN 통증 환자를 등록한다. 유전자형 선별 기준은 확인하지 못했다.",
-   "modalities": [
-    "경구 소분자"
-   ],
-   "source_ids": [
-    "S22",
-    "S24",
-    "S25",
-    "S26"
-   ],
-   "note": "적응증 단위 구분."
-  },
-  {
-   "id": "V3",
-   "name": "통증성 요천추 신경근병증(요통 방사통)",
-   "category": "기타",
-   "description": {
-    "text": "요천추 신경근병증에 의한 다리 통증 환자. VX-548 2상(218명)이 완료되었으나 CT.gov 결과가 게시되지 않았고 3상 등록은 확인하지 못했다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S23"
-    ]
-   },
-   "prevalence": [
-    {
-     "name": "통증성 요천추 신경근병증 환자 수",
-     "value": "미확인",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "통증성 요천추 신경근병증 성인",
-     "trial_id": "미확인",
-     "comparability": "cross_trial_not_comparable",
-     "certainty": "unverified",
-     "source_ids": [],
-     "note": "유병률 문헌을 확인하지 않았다.",
-     "variant_ids": [
-      "V3"
-     ]
-    }
-   ],
-   "biomarker": "바이오마커 요건 없음(확인한 범위).",
-   "modalities": [
-    "경구 소분자"
-   ],
-   "source_ids": [
-    "S23",
-    "S48"
-   ],
-   "note": "요통 범위는 CT.gov에서 NaV1.8 억제제의 요통(방사통 없는 일반 요통) 시험을 찾지 못해 신경근병증 시험으로 대표했다."
-  },
-  {
-   "id": "V4",
-   "name": "SCN10A 기능획득 변이 소섬유 신경병증",
-   "category": "변이",
-   "description": {
-    "text": "통증성 소섬유 신경병증 환자에서 SCN10A 기능획득 변이(I1706V, G1662S 등)가 보고되었다. 기능 실험에서 DRG 신경세포 과흥분성이 확인되었다.",
-    "kind": "fact",
-    "certainty": "confirmed",
-    "source_ids": [
-     "S1",
-     "S2",
-     "S3"
-    ]
-   },
-   "prevalence": [
-    {
-     "name": "Nav1.8 변이 보유 환자 비율(통증성 소섬유 신경병증 코호트)",
-     "value": "9",
-     "unit": "명",
-     "arm": "해당 없음",
-     "population": "통증성 주로 소섬유 신경병증 환자 104명 중 9명(변이 7종)",
-     "trial_id": "미확인",
-     "comparability": "single_arm",
-     "certainty": "confirmed",
-     "source_ids": [
-      "S1"
-     ],
-     "effect_measure": "count",
-     "note": "9명이 보유한 7개 변이 중 병원성 가능성 기준을 충족한 것은 3개, 기능 실험에서 과흥분성을 보인 것은 2개다.",
-     "variant_ids": [
-      "V4"
-     ],
-     "numerator": "9",
-     "denominator": "104"
-    }
-   ],
-   "biomarker": "SCN10A 기능획득 변이 유전자 검사. 치료 선별에 쓰는 승인된 기준은 없다.",
-   "modalities": [
-    "경구 소분자"
-   ],
-   "source_ids": [
-    "S1",
-    "S2",
-    "S3",
-    "S4"
-   ],
-   "note": "약물 시험은 이 유전형으로 환자를 선별하지 않았다. UK Biobank 분석에서 보고된 기능획득 변이 보유자의 만성통증 위험 증가는 없었다."
-  }
- ]
 }

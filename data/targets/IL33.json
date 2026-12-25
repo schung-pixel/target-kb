@@ -733,7 +733,7 @@
     ],
     "axes": {
       "validation_level": {
-        "grade": "하",
+        "grade": "중",
         "rationale": [
           {
             "text": "COPD 무작위 3상 3건(OBERON, TITANIA, MIRANDA)에서 tozorakimab이 1차 평가변수를 충족했고 FDA가 BLA를 우선심사로 수리했다. 이는 가장 앞선 범위이며 등급은 중(제안)이다.",
@@ -788,7 +788,7 @@
         ],
         "assessed_on": "2026-12-24",
         "confirmed_by_user": false,
-        "note": "적응증별로 갈린다. 대표 범위는 가장 낮은 아토피 피부염(하)이며, 가장 앞선 범위인 COPD는 중(제안)이다. 승인 시 COPD는 상으로 오를 수 있다. 수용체(IL1RL1) 약물 astegolimab은 ALIENTO 2b상에서 q2w 비 0.85(P 0.049)였으나 ARNASA 3상 q2w는 비 0.85(P 0.068)로 1차 평가변수 미충족이며 리간드 파일 범위 밖이라 등급에서 제외했다(IL1RL1 파일 교차 참조)",
+        "note": "노드 등급은 범위 중 가장 앞선 범위(COPD (tozorakimab 중심), 중)의 등급이며, 가장 낮은 범위(아토피 피부염, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 적응증별로 갈린다. 승인 시 COPD는 상으로 오를 수 있다. 수용체(IL1RL1) 약물 astegolimab은 ALIENTO 2b상에서 q2w 비 0.85(P 0.049)였으나 ARNASA 3상 q2w는 비 0.85(P 0.068)로 1차 평가변수 미충족이며 리간드 파일 범위 밖이라 등급에서 제외했다(IL1RL1 파일 교차 참조)",
         "by_scope": [
           {
             "scope_type": "indication",
@@ -809,7 +809,7 @@
                 "note": "OBERON과 TITANIA는 같은 스폰서의 반복 설계 시험이라 문서 기준의 독립 재현인지 판단이 갈린다. 승인 전이므로 낮은 쪽(중)으로 둔다. 승인되면 상 후보"
               }
             ],
-            "representative": false,
+            "representative": true,
             "note": "승인 전이라 중. FDA 우선심사 수리(PDUFA 2027년 1분기 예상)"
           },
           {
@@ -848,7 +848,7 @@
                 ]
               }
             ],
-            "representative": true,
+            "representative": false,
             "note": "대표 범위. 가장 낮은 등급을 대표로 둔다(브리프 추가 규칙)"
           },
           {
@@ -968,7 +968,17 @@
             "representative": false,
             "note": "TSLP 파일과 교차 참조. 후발이나 대형사(GSK) 소유"
           }
-        ]
+        ],
+        "grade_range": {
+          "highest": {
+            "grade": "중",
+            "scope": "단일 IL-33 중화 항체"
+          },
+          "lowest": {
+            "grade": "하",
+            "scope": "IL-33 포함 다중특이 항체"
+          }
+        }
       },
       "safety": {
         "grade": "중",
@@ -1643,7 +1653,7 @@
       "note": "판단이 갈려 낮은 쪽(중)으로 적었다. 사람 임상에서 약리학적 억제의 효과가 COPD에서 확인된 점은 임상 PoC 기둥에서 평가한다"
     },
     "clinical_poc": {
-      "grade": "하",
+      "grade": "중",
       "rationale": [
         {
           "text": "COPD에서 tozorakimab 무작위 3상 3건이 1차 평가변수를 충족했다(OBERON 비 0.71, TITANIA 비 0.66, 모두 P 0.002 이하).",
@@ -1678,7 +1688,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "적응증별로 갈린다. 대표 범위는 가장 낮은 아토피 피부염(하)이다. 가장 앞선 COPD는 중(제안, 승인 시 상 후보), 천식은 중, 비용종은 하다",
+      "note": "노드 등급은 범위 중 가장 앞선 범위(COPD, 중)의 등급이며, 가장 낮은 범위(아토피 피부염, 하)는 grade_range에 병기한다(2026-12-25 사용자 결정: 축별 규범). 적응증별로 갈린다. 가장 앞선 COPD는 중(제안, 승인 시 상 후보), 천식은 중, 비용종은 하다",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1696,7 +1706,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "note": "승인 시 상"
         },
         {
@@ -1733,7 +1743,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "note": "대표 범위"
         },
         {
@@ -1754,7 +1764,17 @@
           "representative": false,
           "note": "해당 없음"
         }
-      ]
+      ],
+      "grade_range": {
+        "highest": {
+          "grade": "중",
+          "scope": "COPD"
+        },
+        "lowest": {
+          "grade": "하",
+          "scope": "아토피 피부염"
+        }
+      }
     },
     "animal_model_limits": [
       {
