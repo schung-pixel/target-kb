@@ -4,7 +4,8 @@
 
 - 우선 검증 대상 거래를 회사 보도자료 원문(또는 그 게재본)으로 대조해 10건을 `confirmed`로 바꿨습니다. KCNQ2는 기존 `confirmed`를 유지하고 합산액에 "자체 계산" 표시를 더했습니다.
 - 19개 타깃에 FDA Orange Book 등재 특허 53건(약물 단위 항목)을 기록했습니다.
-- 항체 등 생물의약품 특허는 조회하지 못했습니다.
+- 생물의약품 특허 8건(alirocumab, evolocumab, dupilumab, efgartigimod, nipocalimab, lecanemab, donanemab, patritumab deruxtecan)은 별도 검토(PR 4)의 Google Patents 조회값을 옮겼습니다. 재확인하지 않아 `unverified`입니다.
+- icotrokinra(IL23R, IL23A)는 Orange Book에서 추가 조회했습니다.
 - 등급과 `confirmed_by_user` 값은 바꾸지 않았습니다. 전체 파일 strict 검사는 오류 0, 경고 0입니다.
 
 ## 1. 후보 파일이나 기존 기재와 원문의 불일치
@@ -53,9 +54,15 @@ SciNeuro와 Novartis(1.65억, 최대 15억 달러), Alnylam과 Regeneron(선급 
 - 보유자는 NDA 보유자이며 특허권자는 확인하지 않았습니다.
 - 청구항, 특허기간 연장, 소송과 제네릭 진입 합의는 확인하지 않았습니다. 자유실시 분석이 아닙니다.
 
-## 3. 확인하지 못한 항목
+## 3. PR 4와의 대조
 
-- 생물의약품(BLA)과 미승인 후보의 특허: Google Patents, USPTO, WIPO, EPO, Purple Book 접근이 네트워크 설정에서 차단되었고 Amass 특허 검색은 2027-01-22까지 한도가 소진되었습니다.
+- suzetrigine(2040-12-04), olezarsen(US 9163239, 2034-05-01), plozasiran(US 10597657, 2038-09-10), setmelanotide(US 8039435, 2032-08-21)는 PR 4의 Google Patents 값과 Orange Book 등재 특허가 일치합니다.
+- evolocumab의 EP2844285B1은 제형 특허이며 물질특허가 아닙니다.
+- PR 4의 비생물의약품 항목(paltusotine EP3317278B1, azetukalner US8993593B2, icotrokinra EP4090670B1, inclisiran CA2892160C)은 옮기지 않았습니다.
+
+## 4. 확인하지 못한 항목
+
+- 위 8건 외 생물의약품과 미승인 후보의 특허, 옮긴 8건의 원문 재확인: Google Patents, USPTO, WIPO, EPO, Purple Book 접근이 네트워크 설정에서 차단되었고 Amass 특허 검색은 2027-01-22까지 한도가 소진되었습니다.
 - SK바이오팜 공시 원문(DART)은 열람하지 않았습니다.
 - SciNeuro와 Novartis 거래의 종결 여부, Vertex의 Crinetics 인수 완료일.
 - 우선 대상이 아닌 거래(Zai Lab, HanAll, Momenta, BioNTech, SystImmune, Partner Therapeutics 등)는 `unverified`로 남아 있습니다.
