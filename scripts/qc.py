@@ -337,7 +337,8 @@ def check_variants(data: dict, filename: str, findings: list[Finding]) -> None:
             findings.append(Finding("error", filename, f"{path}.by_scope",
                                     f"대표 범위 등급({reps[0].get('grade')})과 grade({node.get('grade')})가 다름"))
         elif graded and gr and not path.endswith("human_genetics"):
-            # 인간 유전학 기둥은 인과와 적응증 지지가 섞여 있어 규범 적용을 보류함(검토 보고서 3절 6번).
+            # 인간 유전학 기둥의 grade는 유전자와 질환의 인과이며(2026-12-25 사용자 결정) 적응증 지지는
+            # indication_support에 따로 적는다. 인과 기준 등급이 범위의 최고와 다를 수 있어 규범 검사에서 제외한다.
             # 2026-12-25 사용자 결정: 축별 규범. 가설 입증을 묻는 축은 가장 앞선 범위,
             # 위험을 묻는 축은 가장 낮은 범위(경쟁 강도는 가장 치열한 범위)를 노드에 둔다.
             axis = path.rsplit(".", 1)[-1]

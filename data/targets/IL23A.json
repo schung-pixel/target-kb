@@ -1148,7 +1148,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "중",
+      "grade": "하",
       "rationale": [
         {
           "text": "IL23R의 Arg381Gln은 크론병에 강한 보호를 주고(Duerr 2006), IL23R 저빈도 코딩 변이의 보호 효과가 독립적으로 재현되었다(Momozawa 2011, Rivas 2011). R381Q는 STAT3 인산화가 감소하는 기능 상실 대립유전자로 확인되어 억제 방향과 일치한다(Pidasheva 2011).",
@@ -1196,7 +1196,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인간 유전학 기둥은 유전자와 질환의 인과(IL23R 경로)이며 적응증 지지 근거로 쓴다. 판단이 갈려 낮은 쪽인 중을 대표로 두었다(IL23R 경로 상, IL23A 자체 하). 상 후보이므로 상위 모델 검토 필요. 검증 수준 상향 보정에는 쓰지 않았다.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 인간 유전학 기둥은 유전자와 질환의 인과(IL23R 경로)이며 적응증 지지 근거로 쓴다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1234,7 +1234,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1"
           ]
@@ -1254,7 +1254,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ]
@@ -1269,6 +1269,10 @@
           "grade": "하",
           "scope": "IL23A 유전자 자체의 변이"
         }
+      },
+      "indication_support": {
+        "value": "지지",
+        "note": "IL23A 자체의 변이 근거는 약하나, 수용체 IL23R의 R381Q 보호 변이가 건선과 IBD 적응증에서 IL-23 차단 방향을 지지한다."
       }
     },
     "preclinical": {

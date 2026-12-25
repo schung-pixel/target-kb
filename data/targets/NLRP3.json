@@ -1768,7 +1768,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "하",
+      "grade": "상",
       "rationale": [
         {
           "text": "CAPS 생식세포 변이는 인과가 확립되어 단독으로는 상이다(by_scope 참조).",
@@ -1809,7 +1809,7 @@
       ],
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
-      "note": "인간 유전학 기둥은 생식세포 인과(CAPS 상 후보)와 일반 적응증 지지(하)로 갈려 낮은 쪽을 대표로 제안한다. 노드 note: 이 기둥은 'CAPS에 대한 유전자와 질환의 인과'는 상, '일반 적응증 지지'는 하다. 상위 모델 검토 필요.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 노드 note: 이 기둥은 'CAPS에 대한 유전자와 질환의 인과'는 상, '일반 적응증 지지'는 하다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1828,7 +1828,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "variant_ids": [
             "V1",
             "V2"
@@ -1849,7 +1849,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V3"
           ],
@@ -1865,6 +1865,10 @@
           "grade": "하",
           "scope": "일반 적응증 지지 (통풍, 심혈관, 대사, 신경퇴행)"
         }
+      },
+      "indication_support": {
+        "value": "없음",
+        "note": "통풍, 심혈관, 대사, 신경퇴행 적응증에 재현된 유전 인과가 없다. CAPS는 인과이나 승인 약물은 IL-1β 하류를 겨냥한다."
       }
     },
     "preclinical": {

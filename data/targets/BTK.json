@@ -2522,7 +2522,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "하",
+      "grade": "상",
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
       "rationale": [
@@ -2557,7 +2557,7 @@
           ]
         }
       ],
-      "note": "v1.1 규칙에 따라 유전자와 질환의 인과(XLA 생식세포 기능 상실, 상)와 적응증 지지(하)를 by_scope로 나누고 대표는 낮은 쪽인 적응증 지지로 두었다. 검증 수준 축의 상향 보정에는 쓰지 않았다.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 검증 수준 축의 상향 보정에는 쓰지 않았다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -2574,7 +2574,7 @@
               ]
             }
           ],
-          "representative": false
+          "representative": true
         },
         {
           "scope_type": "indication",
@@ -2591,7 +2591,7 @@
               ]
             }
           ],
-          "representative": true
+          "representative": false
         }
       ],
       "grade_range": {
@@ -2603,6 +2603,10 @@
           "grade": "하",
           "scope": "치료 적응증 지지(CLL, MCL, 자가면역, MS 등)"
         }
+      },
+      "indication_support": {
+        "value": "없음",
+        "note": "치료 적응증(CLL, MCL, 자가면역)을 직접 지지하는 인간 유전학은 확인되지 않았다. XLA는 인과이나 적응증이 다르다."
       }
     },
     "preclinical": {

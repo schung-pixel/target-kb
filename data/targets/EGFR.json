@@ -1907,7 +1907,7 @@
   },
   "validity": {
     "human_genetics": {
-      "grade": "중",
+      "grade": "상",
       "assessed_on": "2026-12-24",
       "confirmed_by_user": false,
       "rationale": [
@@ -1944,7 +1944,7 @@
           ]
         }
       ],
-      "note": "상과 중 사이에서 판단이 갈렸다. 생식세포 기능 상실 재현과 체세포 드라이버 재현을 모두 상 기준으로 볼 수 있으나, 생식세포 근거가 치료 방향(억제)과 반대 방향의 기능 상실이라 낮은 쪽인 중으로 적었다. Cancer Gene Census 등재 여부는 확인하지 못했다. Open Targets 점수는 근거량 요약이며 임상 성공확률이 아니다.",
+      "note": "등급은 유전자와 질환의 인과를 가리킨다(2026-12-25 사용자 결정). 치료 적응증을 지지하는지는 indication_support에 따로 적는다. 상과 중 사이에서 판단이 갈렸다. Cancer Gene Census 등재 여부는 확인하지 못했다. Open Targets 점수는 근거량 요약이며 임상 성공확률이 아니다.",
       "by_scope": [
         {
           "scope_type": "indication",
@@ -1962,7 +1962,7 @@
               ]
             }
           ],
-          "representative": false,
+          "representative": true,
           "note": "기준 5-1이 인과와 적응증 지지 중 무엇을 묻는지 정해야 한다."
         },
         {
@@ -1981,7 +1981,7 @@
               ]
             }
           ],
-          "representative": true,
+          "representative": false,
           "variant_ids": [
             "V1"
           ]
@@ -1996,6 +1996,10 @@
           "grade": "중",
           "scope": "체세포 드라이버(활성화 변이)"
         }
+      },
+      "indication_support": {
+        "value": "지지",
+        "note": "체세포 활성화 변이가 폐선암의 드라이버로 독립 코호트에서 반복 확인되어 억제 적응증을 지지한다."
       }
     },
     "preclinical": {
