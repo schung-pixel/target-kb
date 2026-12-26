@@ -6,7 +6,7 @@
 ## 구조
 
 ```
-index.html, sw.js, manifest.webmanifest  조회 전용 웹앱(PWA)
+index.html, ot.js, sw.js       조회 전용 웹앱(PWA). ot.js는 전 타깃 검색과 실시간 조회
 CLAUDE.md                     작업 규칙의 단일 기준
 docs/grading-criteria.md      4개 축과 타당성 3개 기둥의 판정 기준
 docs/schema.md                JSON 구조 설명
