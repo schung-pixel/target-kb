@@ -12,6 +12,10 @@ docs/grading-criteria.md      4개 축과 타당성 3개 기둥의 판정 기준
 docs/schema.md                JSON 구조 설명
 schema/target.schema.json     기계 검증용 JSON Schema (draft 2020-12)
 data/targets/<SYMBOL>.json    타깃당 파일 1개. HGNC 유전자 기호가 기준 키
+data/ot/                      Open Targets 전 타깃 검색 색인(자동 생성, 손으로 고치지 않음)
+scripts/build_ot_index.py     검색 색인 생성(pyarrow 필요)
+.github/workflows/            새 릴리스 감지 후 색인 갱신 PR
+DATA-LICENSE.md               외부 자료의 출처와 이용조건
 scripts/qc.py                 데이터 검사 스크립트
 .claude/agents/               target-research, competitive-scan, data-qc
 .claude/settings.json         로컬 CLI용 기본 모델과 권한
@@ -32,9 +36,21 @@ python3 scripts/qc.py --json                       기계 판독용 출력
 pip install jsonschema
 ```
 
+## 검색 색인 갱신
+
+```
+pip install pyarrow
+python3 scripts/build_ot_index.py            API의 현재 릴리스로 다시 생성
+python3 scripts/build_ot_index.py --check    새 릴리스 여부만 확인
+```
+
+매주 월요일 워크플로가 새 릴리스를 확인해 PR을 엽니다. main에는 직접 푸시하지 않습니다.
+처음 한 번 Settings > Actions > General에서 "Allow GitHub Actions to create and approve
+pull requests"를 켜야 합니다.
+
 ## 현재 수록 타깃
 
-54개(스키마 v1.1). 전체 목록과 등급 제안은 앱 홈과 비교표에서 본다. 타깃 파일은 `data/targets/<SYMBOL>.json`, 목록 요약은 `data/index.json`이다.
+94개(스키마 v1.1). 전체 목록과 등급 제안은 앱 홈과 비교표에서 본다. 타깃 파일은 `data/targets/<SYMBOL>.json`, 목록 요약은 `data/index.json`이다.
 CLDN18의 4개 축 등급만 사용자가 확정했고, 나머지 등급과 모든 한 줄 판단은 제안이며 초안 상태다.
 
 ## 앱
