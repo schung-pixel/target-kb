@@ -172,7 +172,7 @@ async function view(app,id,alive){
   await load();if(!alive())return;
   const r=byId.get(id),sym=r?r.s:id;
   document.title=sym+" - Target KB";
-  app.innerHTML=`<div class="wrap otv" style="max-width:920px;padding-top:8px"><a class="back" href="#/">${ICON.back}목록</a>
+  app.innerHTML=`<div class="wrap otv" style="padding-top:8px"><a class="back" href="#/">${ICON.back}목록</a>
   <div class="top"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted" id="ot-nm">${esc(r?r.n:"")}</span>${QB}${link(SITE+id,"Open Targets 원문")}</div>
   <div class="sub">${r&&r.al.length?`별칭 ${esc(r.al.join(", "))}. `:""}${esc(id)}${r?`, ${esc(r.b)}`:""}</div>
   ${r&&r.kb?`<div class="st"><a href="#/t/${esc(encodeURIComponent(r.s))}">정리 완료 페이지 보기</a></div>`:""}
