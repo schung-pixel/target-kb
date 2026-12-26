@@ -71,6 +71,7 @@ function combo(input,box,kbList){
     else if(e.key==="ArrowUp"){e.preventDefault();mark(at-1)}
     else if(e.key==="Enter"){const o=box.querySelectorAll("[role=option]")[at];if(o){e.preventDefault();location.hash=o.getAttribute("href");close()}}
   });
+  box.addEventListener("pointermove",e=>{const o=e.target.closest("[role=option]");if(o){const i=[...box.querySelectorAll("[role=option]")].indexOf(o);if(i!==at)mark(i)}});
   box.addEventListener("mousedown",e=>e.preventDefault());
   input.addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement!==input)close()},150));
 }
@@ -167,15 +168,15 @@ const relText=d=>`Open Targets ${d.meta.dataVersion.year}.${d.meta.dataVersion.m
 
 // 조회 타깃 상세. 색인 정보는 조회가 실패해도 남는다.
 async function view(app,id,alive){
-  app.innerHTML=`<div class="muted" role="status">불러오는 중</div>`;
+  app.innerHTML=`<div class="wrap muted" role="status">불러오는 중</div>`;
   await load();if(!alive())return;
   const r=byId.get(id),sym=r?r.s:id;
   document.title=sym+" - Target KB";
-  app.innerHTML=`<a class="back" href="#/">‹ 목록</a>
-  <div class="top" style="justify-content:flex-start"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted" id="ot-nm">${esc(r?r.n:"")}</span>${QB}${link(SITE+id,"Open Targets 원문")}</div>
+  app.innerHTML=`<div class="wrap otv" style="max-width:920px;padding-top:8px"><a class="back" href="#/">${ICON.back}목록</a>
+  <div class="top"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted" id="ot-nm">${esc(r?r.n:"")}</span>${QB}${link(SITE+id,"Open Targets 원문")}</div>
   <div class="sub">${r&&r.al.length?`별칭 ${esc(r.al.join(", "))}. `:""}${esc(id)}${r?`, ${esc(r.b)}`:""}</div>
   ${r&&r.kb?`<div class="st"><a href="#/t/${esc(encodeURIComponent(r.s))}">정리 완료 페이지 보기</a></div>`:""}
-  <div class="sub" id="ot-rel" style="margin-top:8px">정리와 검토를 거치지 않은 원자료입니다.</div><div id="ot"></div>`;
+  <div class="sub" id="ot-rel" style="margin-top:8px">정리와 검토를 거치지 않은 원자료입니다.</div><div id="ot"></div></div>`;
   app.querySelector("h1").focus({preventScroll:true});window.scrollTo(0,0);
   panel(app.querySelector("#ot"),id,d=>{
     if(!alive())return;

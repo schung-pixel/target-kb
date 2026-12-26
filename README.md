@@ -11,6 +11,7 @@ CLAUDE.md                     작업 규칙의 단일 기준
 docs/grading-criteria.md      4개 축과 타당성 3개 기둥의 판정 기준
 docs/schema.md                JSON 구조 설명
 schema/target.schema.json     기계 검증용 JSON Schema (draft 2020-12)
+fonts/                        화면 글꼴 Pretendard(SIL OFL 1.1, fonts/LICENSE.txt)
 data/targets/<SYMBOL>.json    타깃당 파일 1개. HGNC 유전자 기호가 기준 키
 data/ot/                      Open Targets 전 타깃 검색 색인(자동 생성, 손으로 고치지 않음)
 scripts/build_ot_index.py     검색 색인 생성(pyarrow 필요)
@@ -50,7 +51,7 @@ pull requests"를 켜야 합니다.
 
 ## 현재 수록 타깃
 
-94개(스키마 v1.1). 전체 목록과 등급 제안은 앱 홈과 비교표에서 본다. 타깃 파일은 `data/targets/<SYMBOL>.json`, 목록 요약은 `data/index.json`이다.
+94개(스키마 v1.1). 전체 목록과 등급 제안은 앱 홈의 한 줄 목록에서 본다. 타깃 파일은 `data/targets/<SYMBOL>.json`, 목록 요약은 `data/index.json`이다.
 CLDN18의 4개 축 등급만 사용자가 확정했고, 나머지 등급과 모든 한 줄 판단은 제안이며 초안 상태다.
 
 ## 앱
