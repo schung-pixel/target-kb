@@ -1,0 +1,196 @@
+"use strict";
+// Open Targets 전 타깃 검색(정적 색인)과 실시간 조회. index.html의 $, esc를 함께 쓴다.
+const OT=(()=>{
+const API="https://api.platform.opentargets.org/graphql";
+const SITE="https://platform.opentargets.org/target/";
+const LIMIT=30;
+const OKB='<span class="bd ok">정리 완료</span>',QB='<span class="bd q">조회</span>';
+let rows=null,byId=new Map(),kbAl=new Map(),loading=null,release="",kb=new Set();
+
+// ---- 색인 ----
+function setKb(symbols){kb=new Set(symbols)}
+function load(){
+  if(rows)return Promise.resolve(true);
+  if(!loading)loading=fetch("data/ot/targets.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+    release=j.release;const n=new Map();j.targets.forEach(t=>n.set(t[1],(n.get(t[1])||0)+1));
+    rows=j.targets.map(t=>{const coding=j.biotypes[t[3]]==="protein_coding";
+      return {id:t[0],s:t[1],n:t[2],b:j.biotypes[t[3]],al:t[4],coding,ls:t[1].toLowerCase(),ln:t[2].toLowerCase(),la:t[4].map(a=>a.toLowerCase()),kb:kb.has(t[1])&&(n.get(t[1])===1||coding)}});
+    rows.forEach(r=>{byId.set(r.id,r);if(r.kb)kbAl.set(r.s,r.la)});
+    return true}).catch(()=>{loading=null;return false});
+  return loading;
+}
+const kbAlias=(sym,q)=>(kbAl.get(sym)||[]).some(a=>a===q||(q.length>1&&a.startsWith(q)));
+function match(r,q){
+  if(r.ls===q)return 0;
+  if(r.la.includes(q))return 1;
+  if(r.ls.startsWith(q))return 2;
+  if(q.length>1&&r.la.some(a=>a.startsWith(q)))return 3;
+  if(q.length>1&&r.ls.includes(q))return 4;
+  if(q.length>2&&r.ln.includes(q))return 5;
+  return -1;
+}
+function search(q){
+  const hit=[];
+  for(const r of rows){const m=match(r,q);if(m>=0)hit.push([m<2?0:1,r.kb?0:1,m,r.coding?0:1,r.s.length,r])}
+  hit.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]||a[3]-b[3]||a[4]-b[4]||a[5].s.localeCompare(b[5].s));
+  return hit.map(h=>h[5]);
+}
+
+// ---- 자동완성 목록 ----
+function combo(input,box,kbList){
+  let at=0,items=[],tm,seq=0;
+  input.setAttribute("role","combobox");input.setAttribute("aria-expanded","false");input.setAttribute("aria-controls",box.id);input.setAttribute("aria-autocomplete","list");
+  const close=()=>{++seq;box.hidden=true;input.setAttribute("aria-expanded","false");input.removeAttribute("aria-activedescendant")};
+  const mark=i=>{const o=box.querySelectorAll("[role=option]");if(!o.length)return;at=(i+o.length)%o.length;o.forEach((e,j)=>e.setAttribute("aria-selected",j===at));input.setAttribute("aria-activedescendant",o[at].id);o[at].scrollIntoView({block:"nearest"})};
+  const opt=(x,i)=>`<a role="option" id="ac${i}" tabindex="-1" href="${x.href}" aria-selected="false"><b>${esc(x.s)}</b><span class="nm">${esc(x.n)}${x.via?` <span class="via">별칭 ${esc(x.via)}</span>`:""}</span>${x.kb?OKB:QB}</a>`;
+  async function show(){
+    const q=input.value.trim().toLowerCase(),my=++seq;
+    if(!q){close();return}
+    if(!rows){box.hidden=false;box.innerHTML=`<div class="ac-n" role="status">전 타깃 색인을 불러오는 중</div>`}
+    const ok=await load();if(my!==seq)return;
+    let total,nkb,note="";
+    if(ok){
+      const hit=search(q);total=hit.length;nkb=hit.filter(r=>r.kb).length;
+      items=hit.slice(0,LIMIT).map(r=>{const via=r.ls.includes(q)||r.ln.includes(q)?"":r.al[r.la.findIndex(a=>a.startsWith(q))];return {s:r.s,n:r.n,kb:r.kb,via,href:r.kb?"#/t/"+encodeURIComponent(r.s):"#/o/"+r.id}});
+    }else{
+      const hit=kbList().filter(t=>t.s.toLowerCase().includes(q)||t.n.toLowerCase().includes(q));total=nkb=hit.length;
+      items=hit.slice(0,LIMIT).map(t=>({s:t.s,n:t.n,kb:true,href:"#/t/"+encodeURIComponent(t.s)}));
+      note="전 타깃 색인을 불러오지 못해 정리 완료 타깃만 보입니다. ";
+    }
+    box.hidden=false;input.setAttribute("aria-expanded","true");
+    box.innerHTML=`<div role="listbox" aria-label="검색 결과">${items.map(opt).join("")}</div><div class="ac-n" role="status">${note}${total?`정리 ${nkb} / 조회 ${total-nkb}개${total>items.length?`. 앞의 ${items.length}개만 표시, 더 입력하면 좁혀집니다`:""}`:"일치하는 타깃이 없습니다"}</div>`;
+    mark(0);
+  }
+  input.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(show,100)});
+  input.addEventListener("focus",()=>{load();if(input.value.trim())show()});
+  input.addEventListener("keydown",e=>{
+    if(e.isComposing)return;
+    if(e.key==="Escape"){if(!box.hidden){e.preventDefault();close()}return}
+    if(box.hidden){if(e.key==="ArrowDown")show();return}
+    if(e.key==="ArrowDown"){e.preventDefault();mark(at+1)}
+    else if(e.key==="ArrowUp"){e.preventDefault();mark(at-1)}
+    else if(e.key==="Enter"){const o=box.querySelectorAll("[role=option]")[at];if(o){e.preventDefault();location.hash=o.getAttribute("href");close()}}
+  });
+  box.addEventListener("mousedown",e=>e.preventDefault());
+  input.addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement!==input)close()},150));
+}
+
+// ---- 실시간 조회 ----
+const Q={
+  profile:`query($id:String!){meta{dataVersion{year month}} target(ensemblId:$id){approvedSymbol approvedName functionDescriptions tractability{label modality value} safetyLiabilities{event datasource literature effects{direction}} geneticConstraint{constraintType oe oeLower oeUpper} prioritisation{items{key value}}}}`,
+  drugs:`query($id:String!){target(ensemblId:$id){drugAndClinicalCandidates(page:{index:0,size:200}){count rows{maxClinicalStage drug{id name drugType}}}}}`,
+  diseases:`query($id:String!){target(ensemblId:$id){associatedDiseases(page:{index:0,size:200}){count rows{score disease{id name} datatypeScores{id score}}}}}`
+};
+const cache=new Map();
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function gql(name,id){
+  const key=name+id;if(cache.has(key))return cache.get(key);
+  for(let i=0;;i++){
+    const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);let retry=false;
+    try{
+      const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:Q[name],variables:{id}}),signal:c.signal});
+      if(!r.ok){retry=r.status===429||r.status>=500;throw new Error("HTTP "+r.status)}
+      const j=await r.json();if(j.errors||!j.data)throw new Error("질의 오류");
+      cache.set(key,j.data);return j.data;
+    }catch(e){
+      if(!(e.message||"").startsWith("HTTP")&&e.message!=="질의 오류")retry=navigator.onLine;
+      if(!retry||i>=2)throw e;
+      await wait(1000*3**i);
+    }finally{clearTimeout(t)}
+  }
+}
+const STAGE={APPROVAL:"승인",PHASE_4:"4상",PREAPPROVAL:"허가 심사",PHASE_3:"3상",PHASE_2_3:"2/3상",PHASE_2:"2상",PHASE_1_2:"1/2상",PHASE_1:"1상",EARLY_PHASE_1:"초기 1상",IND:"IND",PRECLINICAL:"전임상",WITHDRAWAL:"철회",UNKNOWN:"미확인"};
+const MOD={SM:"저분자",AB:"항체",PR:"PROTAC",OC:"기타 모달리티"};
+const DT={genetic_association:"유전 연관",somatic_mutation:"체세포 변이",clinical:"임상",affected_pathway:"경로",literature:"문헌",rna_expression:"RNA 발현",animal_model:"동물 모델",genetic_literature:"유전 문헌"};
+const CON={lof:"LoF",mis:"Missense",syn:"동의 변이"};
+const none=t=>`<div class="empty">${t||"자료 없음"}</div>`;
+const num=(v,d=2)=>typeof v==="number"?v.toFixed(d):"자료 없음";
+const link=(href,text)=>`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`;
+function table(h,body){return `<div class="tbw"><table><thead><tr>${h.map(x=>`<th scope="col">${x}</th>`).join("")}</tr></thead><tbody>${body.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${h[i]}">${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
+const scoreNote=`<div class="sub" style="margin-top:6px">Open Targets 연관 점수는 근거의 양과 강도를 모은 값이며 임상 성공확률이 아닙니다.</div>`;
+function diseaseTable(list,score){
+  return table(["질환","점수","근거 유형"],list.map(x=>[link("https://platform.opentargets.org/disease/"+x.disease.id,x.disease.name),`<span class="bar-s"><i style="width:${Math.round(score(x)*60)}px"></i>${num(score(x))}</span>`,esc(x.datatypeScores.map(d=>DT[d.id]||d.id).join(", "))]));
+}
+const TABS=[
+  ["약물화","profile",d=>{
+    const t=d.target,yes=(t.tractability||[]).filter(x=>x.value);
+    const mods=Object.keys(MOD).filter(m=>yes.some(x=>x.modality===m));
+    const pr=(t.prioritisation&&t.prioritisation.items)||[];
+    return (mods.length?mods.map(m=>`<div class="mod"><b>${MOD[m]}</b>${yes.filter(x=>x.modality===m).map(x=>`<span class="yes">${esc(x.label)}</span>`).join("")}</div>`).join(""):none("충족하는 약물화 근거 항목이 없습니다"))
+      +((t.functionDescriptions||[]).length?`<h3>기능 (UniProt)</h3>${t.functionDescriptions.map(x=>`<div class="st">${esc(x)}</div>`).join("")}`:"")
+      +(pr.length?`<details><summary>Open Targets 우선순위 지표(원값)</summary>${table(["지표","값"],pr.map(x=>[esc(x.key),esc(x.value)]))}</details>`:"");
+  }],
+  ["약물","drugs",d=>{
+    const x=d.target.drugAndClinicalCandidates;
+    if(!x||!x.rows.length)return none();
+    return `<div class="sub" style="margin-bottom:8px">${x.count}건${x.count>x.rows.length?` 중 ${x.rows.length}건 표시`:""}. 승인 여부와 단계는 FDA 라벨과 ClinicalTrials.gov로 다시 확인하십시오.</div>`
+      +table(["약물","유형","최고 단계"],x.rows.map(r=>[r.drug?link("https://platform.opentargets.org/drug/"+r.drug.id,r.drug.name):"미확인",esc(r.drug&&r.drug.drugType||"미확인"),esc(STAGE[r.maxClinicalStage]||r.maxClinicalStage)]));
+  }],
+  ["연관 질환","diseases",d=>{
+    const x=d.target.associatedDiseases;
+    if(!x||!x.rows.length)return none();
+    return `<div class="sub" style="margin-bottom:8px">${x.count}건 중 점수 상위 ${Math.min(30,x.rows.length)}건</div>${diseaseTable(x.rows.slice(0,30),r=>r.score)}${scoreNote}`;
+  }],
+  ["안전성","profile",d=>{
+    const s=d.target.safetyLiabilities||[];
+    if(!s.length)return none("자료 없음. 안전성 문제가 없다는 뜻이 아닙니다");
+    return table(["이벤트","자료원","조절 방향","문헌"],s.map(x=>[esc(x.event),esc(x.datasource),esc((x.effects||[]).map(e=>e.direction).join(", ")),x.literature&&/^\d+$/.test(x.literature)?link("https://pubmed.ncbi.nlm.nih.gov/"+x.literature+"/","PMID "+x.literature):esc(x.literature||"")]));
+  }],
+  ["유전학","diseases",(d,p)=>{
+    const x=d.target.associatedDiseases,score=r=>(r.datatypeScores.find(t=>t.id==="genetic_association")||{}).score;
+    const g=((x&&x.rows)||[]).filter(r=>score(r)!=null).sort((a,b)=>score(b)-score(a)).slice(0,20);
+    const c=(p&&p.target.geneticConstraint)||[];
+    return `<h3 style="margin-top:0">유전적 제약 (gnomAD)</h3>${!p?none("불러오지 못했습니다"):c.length?table(["변이 유형","o/e","신뢰구간"],c.map(v=>[esc(CON[v.constraintType]||v.constraintType),num(v.oe),v.oeLower!=null?`${num(v.oeLower)}~${num(v.oeUpper)}`:"자료 없음"])):none()}
+      <h3>유전 연관 질환</h3><div class="sub" style="margin-bottom:8px">전체 점수 상위 ${(x&&x.rows.length)||0}개 질환 중 유전 연관 근거가 있는 것을 점수순으로 보입니다.</div>${g.length?diseaseTable(g,score)+scoreNote:none()}`;
+  }]
+];
+function panel(root,id,onProfile){
+  const got={},err={};let at=0;
+  root.innerHTML=`<div class="ot-tabs" role="tablist" aria-label="Open Targets 항목">${TABS.map((t,i)=>`<button type="button" role="tab" id="ot-t${i}" aria-controls="ot-p" data-i="${i}">${t[0]}</button>`).join("")}</div><div id="ot-p" role="tabpanel"></div>`;
+  const body=root.querySelector("#ot-p"),tabs=[...root.querySelectorAll("[role=tab]")];
+  function draw(){
+    tabs.forEach((b,i)=>{b.setAttribute("aria-selected",i===at);b.tabIndex=i===at?0:-1});
+    body.setAttribute("aria-labelledby","ot-t"+at);
+    const [,name,render]=TABS[at];
+    if(err[name]){body.innerHTML=`<div class="warn" role="alert">Open Targets 자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.</div><button type="button" class="btn">다시 시도</button>`;body.querySelector("button").onclick=()=>{fetchOne(name);draw()};return}
+    if(!got[name]){body.innerHTML=`<div class="muted" role="status">불러오는 중</div>`;return}
+    body.innerHTML=got[name].target?render(got[name],got.profile):none("Open Targets에 해당 타깃 자료가 없습니다");
+  }
+  function fetchOne(name){
+    delete err[name];
+    gql(name,id).then(d=>{got[name]=d;if(name==="profile"&&onProfile)onProfile(d)}).catch(()=>{err[name]=true}).then(()=>{if(body.isConnected)draw()});
+  }
+  tabs.forEach((b,i)=>{b.onclick=()=>{at=i;draw()};b.onkeydown=e=>{const n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();at=(n+tabs.length)%tabs.length;draw();tabs[at].focus()}});
+  draw();Object.keys(Q).forEach(fetchOne);
+}
+const relText=d=>`Open Targets ${d.meta.dataVersion.year}.${d.meta.dataVersion.month} 실시간 조회`;
+
+// 조회 타깃 상세. 색인 정보는 조회가 실패해도 남는다.
+async function view(app,id,alive){
+  app.innerHTML=`<div class="muted" role="status">불러오는 중</div>`;
+  await load();if(!alive())return;
+  const r=byId.get(id),sym=r?r.s:id;
+  document.title=sym+" - Target KB";
+  app.innerHTML=`<a class="back" href="#/">‹ 목록</a>
+  <div class="top" style="justify-content:flex-start"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted" id="ot-nm">${esc(r?r.n:"")}</span>${QB}${link(SITE+id,"Open Targets 원문")}</div>
+  <div class="sub">${r&&r.al.length?`별칭 ${esc(r.al.join(", "))}. `:""}${esc(id)}${r?`, ${esc(r.b)}`:""}</div>
+  ${r&&r.kb?`<div class="st"><a href="#/t/${esc(encodeURIComponent(r.s))}">정리 완료 페이지 보기</a></div>`:""}
+  <div class="sub" id="ot-rel" style="margin-top:8px">정리와 검토를 거치지 않은 원자료입니다.</div><div id="ot"></div>`;
+  app.querySelector("h1").focus({preventScroll:true});window.scrollTo(0,0);
+  panel(app.querySelector("#ot"),id,d=>{
+    if(!alive())return;
+    app.querySelector("#ot-rel").textContent=`${relText(d)}. 정리와 검토를 거치지 않은 원자료입니다.`;
+    if(!r&&d.target){app.querySelector("h1").textContent=d.target.approvedSymbol;app.querySelector("#ot-nm").textContent=d.target.approvedName}
+  });
+}
+// 정리 완료 타깃 페이지에 붙이는 실시간 자료. 펼칠 때만 조회한다.
+function attach(el,id){
+  if(!el||!id)return;
+  el.addEventListener("toggle",()=>{
+    if(!el.open||el.dataset.done)return;el.dataset.done="1";
+    panel(el.querySelector(".ot-in"),id,d=>{el.querySelector(".ot-rel").textContent=`${relText(d)}. 아래 정리 내용과 기준일이 다를 수 있습니다.`});
+  });
+}
+const idOfSymbol=async s=>{if(!await load())return null;const m=rows.filter(r=>r.s===s);return (m.find(r=>r.coding)||m[0]||{}).id||null};
+return {setKb,load,combo,view,attach,kbAlias,idOfSymbol,OKB};
+})();

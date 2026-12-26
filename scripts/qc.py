@@ -21,6 +21,7 @@
     9. 등급 값과 사용자 확정 플래그
    10. PMID, NCT, 날짜 형식
    11. 약물명과 해외 기업명의 한글 표기(경고)
+   12. Open Targets 검색 색인(data/ot): 복제 범위, 형식, 행 수, 릴리스 일치, 기존 타깃과의 대조
 """
 
 from __future__ import annotations
@@ -35,6 +36,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TARGET_DIR = ROOT / "data" / "targets"
 SCHEMA_PATH = ROOT / "schema" / "target.schema.json"
+OT_DIR = ROOT / "data" / "ot"
+# 설계안 12-1절: 저장소에 복제하는 Open Targets 파일과 열은 아래로 한정한다
+OT_FILES = {"targets.json", "version.json"}
+OT_COLUMNS = ["ensembl_id", "symbol", "name", "biotype", "aliases"]
 
 # 가운뎃점 계열 문자
 MIDDLE_DOTS = {
@@ -351,6 +356,64 @@ def check_variants(data: dict, filename: str, findings: list[Finding]) -> None:
                 findings.append(Finding("error", filename, f"{path}.by_scope", f"variant 범위인데 variant_ids가 없음: {s.get('scope')}"))
 
 
+def check_ot_index(findings: list[Finding]) -> None:
+    def err(file: str, path: str, message: str) -> None:
+        findings.append(Finding("error", file, path, message))
+
+    if not OT_DIR.exists():
+        err("data/ot", "", "색인이 없음. scripts/build_ot_index.py를 실행할 것")
+        return
+    extra = sorted(p.name for p in OT_DIR.iterdir() if p.name not in OT_FILES)
+    if extra:
+        err("data/ot", "", f"복제 범위(설계안 12-1절) 밖의 파일: {', '.join(extra)}")
+
+    loaded = {}
+    for name in sorted(OT_FILES):
+        try:
+            text = (OT_DIR / name).read_text(encoding="utf-8")
+            loaded[name] = json.loads(text)
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+            err(f"data/ot/{name}", "", f"읽을 수 없음: {exc}")
+            continue
+        if unicodedata.normalize("NFC", text) != text:
+            err(f"data/ot/{name}", "", "NFC가 아닌 문자열이 있음")
+    if len(loaded) != len(OT_FILES):
+        return
+
+    index, version = loaded["targets.json"], loaded["version.json"]
+    name = "data/ot/targets.json"
+    if index.get("columns") != OT_COLUMNS:
+        err(name, "$.columns", "열 구성이 다름. 복제 범위를 넓히지 말 것")
+        return
+    if index.get("release") != version.get("release"):
+        err(name, "$.release", "version.json의 릴리스와 다름")
+    rows = index.get("targets", [])
+    if len(rows) != version.get("count") or len(rows) < 60_000:
+        err(name, "$.targets", f"행 수 이상: {len(rows)}")
+    biotypes = index.get("biotypes", [])
+    by_id = {}
+    for i, row in enumerate(rows):
+        if not (isinstance(row, list) and len(row) == len(OT_COLUMNS)
+                and re.fullmatch(r"ENSG\d{11}", str(row[0])) and row[1]
+                and isinstance(row[3], int) and 0 <= row[3] < len(biotypes)
+                and isinstance(row[4], list) and len(row[4]) <= 8):
+            err(name, f"$.targets[{i}]", "행 형식이 맞지 않음")
+            return
+        by_id[row[0]] = row[1]
+    if len(by_id) != len(rows):
+        err(name, "$.targets", "Ensembl ID 중복")
+
+    for path in sorted(TARGET_DIR.glob("*.json")):
+        try:
+            target = json.loads(path.read_text(encoding="utf-8"))["target"]
+            gene_id, symbol = target.get("ensembl_gene_id"), target["hgnc_symbol"]
+        except (OSError, ValueError, KeyError, TypeError):
+            continue  # 파일 자체의 오류는 앞의 검사가 보고한다
+        if by_id.get(gene_id) != symbol:
+            findings.append(Finding("warn", display_name(path), "$.target.ensembl_gene_id",
+                                    f"검색 색인과 불일치: {gene_id} = {by_id.get(gene_id)}, 파일 기호 {symbol}"))
+
+
 def display_name(path: Path) -> str:
     try:
         return str(path.relative_to(ROOT))
@@ -410,6 +473,8 @@ def main() -> int:
             findings.append(Finding("error", str(path), "", "파일이 없음"))
             continue
         check_file(path, findings, seen)
+    if not args.files:
+        check_ot_index(findings)
 
     errors = [f for f in findings if f.level == "error"]
     warnings = [f for f in findings if f.level == "warn"]

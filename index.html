@@ -132,6 +132,28 @@ dialog .act a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .mx td{vertical-align:middle;padding-top:2px;padding-bottom:2px}
 .tbw:not(.mx) td a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 .foot{margin-top:28px;font-size:12px;color:var(--mut)}
+.bd{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:0 8px;line-height:1.7;white-space:nowrap;border:1px solid var(--acc)}
+.bd.ok{background:var(--acc);color:#fff}.bd.q{background:#fff;color:var(--acc)}
+.card .hd{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ac-w{position:relative;flex:1 1 260px;min-width:0}
+.ac-w input[type=search]{width:100%;min-height:44px}
+.ac{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:#fff;border:1px solid var(--rule);border-radius:10px;box-shadow:0 10px 24px #0002}
+.ac [role=listbox]{max-height:min(420px,55vh);overflow:auto}
+.ac [role=option]{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 12px;border-bottom:1px solid #ebe7dc;text-decoration:none;color:inherit}
+.ac [role=option][aria-selected=true],.ac [role=option]:hover{background:#e9eef6}
+.ac [role=option] b{flex:0 0 auto;min-width:88px}
+.ac .nm{flex:1;min-width:0;font-size:13px;color:var(--mut)}
+.ac .via{color:var(--acc)}
+.ac-n{padding:8px 12px;font-size:12px;color:var(--mut)}
+.ot-tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--rule);margin:12px 0 14px}
+.ot-tabs button{flex:0 0 auto;border:0;background:none;padding:10px 14px;min-height:44px;color:var(--mut);border-bottom:2px solid transparent}
+.ot-tabs button[aria-selected=true]{color:var(--acc);border-bottom-color:var(--acc);font-weight:700}
+.mod{margin:8px 0}.mod b{margin-right:6px}
+.yes{display:inline-block;border:1px solid var(--mid);background:var(--lo);border-radius:999px;padding:1px 10px;font-size:12px;margin:2px}
+.warn{background:#fff3d6;border:1px solid #e2c98a;border-radius:10px;padding:8px 12px;font-size:13px;color:#4a3b10;margin:8px 0}
+.bar-s{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.bar-s i{display:block;height:8px;background:var(--mid);border-radius:4px}
+.ot-live{margin-top:14px}
+.attr{padding-top:0;padding-bottom:12px;margin-top:-48px}
 @media (min-width:900px){.tools .tabs{display:none}}
 @media (max-width:899px){
   .wrap{padding:14px 14px 60px}
@@ -164,7 +186,8 @@ dialog .act a.btn{display:inline-flex;align-items:center;text-decoration:none}
   @page{margin:14mm}
   body{background:#fff;font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .wrap{max-width:none;padding:0}
-  .tools,.acts,.nav,.back,.foot,.skip,dialog,.bar,.chips{display:none!important}
+  .tools,.acts,.nav,.back,.foot:not(.attr),.skip,dialog,.bar,.chips,.ot-live{display:none!important}
+  .attr{margin:0}
   body.m section.sec,section.sec{display:block!important;padding:14px 0}
   .src{min-width:0;min-height:0;text-decoration:none}
   details{border:0;padding:0}
@@ -179,8 +202,10 @@ dialog .act a.btn{display:inline-flex;align-items:center;text-decoration:none}
 <a class="skip" href="#app" id="skip">본문으로 건너뛰기</a>
 <div class="banner">등급과 한 줄 판단은 모두 제안이며 사용자 확정 전 상태(초안)입니다. 조회 전용 화면입니다.</div>
 <main class="wrap" id="app" tabindex="-1"></main>
-<div class="wrap foot" id="off" role="status" style="padding-top:0;margin-top:-48px"></div>
+<footer class="wrap foot attr">자료: <a href="https://platform.opentargets.org/" target="_blank" rel="noopener noreferrer">Open Targets Platform</a> (CC0 1.0), Ensembl, UniProt (CC BY 4.0). <a href="https://github.com/schung-pixel/target-kb/blob/main/DATA-LICENSE.md" target="_blank" rel="noopener noreferrer">자료 이용조건</a></footer>
+<div class="wrap foot" id="off" role="status" style="padding-top:0;margin-top:0;padding-bottom:16px"></div>
 <dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<script src="ot.js"></script>
 <script>
 "use strict";
 const AX=[["v","검증 수준","상=높음"],["c","경쟁 강도","상=치열"],["sf","안전성","상=양호"],["df","차별화 여지","상=여지 큼"]];
@@ -372,9 +397,11 @@ async function detail(sym){
   <div class="tools"><div class="tabs" role="tablist" aria-label="절">${SEC.map((n,j)=>`<button role="tab" id="tb${j}" aria-controls="s${j}" data-i="${j}" aria-selected="false">${n}</button>`).join("")}</div>
   <div class="find" role="search"><input type="search" id="fq" placeholder="이 타깃 안에서 검색" aria-label="이 타깃의 전체 절에서 검색" autocomplete="off"><span class="n" id="fn" role="status"></span><button type="button" class="btn" id="fp" aria-label="이전 검색 결과" disabled>▲</button><button type="button" class="btn" id="fx" aria-label="다음 검색 결과" disabled>▼</button></div></div>
   <div class="acts"><button type="button" class="btn" id="ex">모두 펼치기</button><button type="button" class="btn" id="co">모두 접기</button><button type="button" class="btn" id="pr">인쇄</button></div>
+  <details class="ot-live"><summary>Open Targets 실시간 자료</summary><div class="sub ot-rel">조회 중</div><div class="ot-in"></div></details>
   <div class="dtl"><nav class="nav" aria-label="절 이동">${SEC.map((n,j)=>`<a href="#s${j}" data-i="${j}"><span>${j+1}. ${n}</span></a>`).join("")}<div class="pn">${pv?`<a href="#/t/${esc(pv.s)}">‹ ${esc(pv.s)}</a>`:""}${nx?`<a href="#/t/${esc(nx.s)}">${esc(nx.s)} ›</a>`:""}</div></nav>
   <div class="main">${ss.map((h,j)=>`<section class="sec" id="s${j}" aria-label="${SEC[j]}"><h2><span class="no">${j+1}</span>${SEC[j]}</h2>${h}</section>`).join("")}</div></div>`;
   enhance(app);
+  OT.attach(app.querySelector(".ot-live"),d.target.ensembl_gene_id);
   const tabs=[...app.querySelectorAll(".tabs button")];
   tabs.forEach((b,j)=>{b.onclick=()=>showSec(j,false);b.onkeydown=e=>{const n={ArrowRight:j+1,ArrowLeft:j-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();const k=(n+tabs.length)%tabs.length;showSec(k,false);tabs[k].focus()}});
   app.querySelectorAll(".nav a[data-i]").forEach(a=>a.onclick=e=>{e.preventDefault();const j=+a.dataset.i;showSec(j,true);const h=document.querySelector(`#s${j} h2`);h.tabIndex=-1;h.focus({preventScroll:true})});
@@ -386,7 +413,7 @@ async function detail(sym){
   document.body.classList.toggle("m",mq.matches);showSec(0,null);window.scrollTo(0,0);$("h1").focus({preventScroll:true});
 }
 let PRINT=null;
-window.addEventListener("beforeprint",()=>{if(PRINT)return;const a=[...document.querySelectorAll("details")];PRINT=a.map(d=>[d,d.open]);a.forEach(d=>d.open=true)});
+window.addEventListener("beforeprint",()=>{if(PRINT)return;const a=[...document.querySelectorAll("details:not(.ot-live)")];PRINT=a.map(d=>[d,d.open]);a.forEach(d=>d.open=true)});
 window.addEventListener("afterprint",()=>{(PRINT||[]).forEach(([d,o])=>d.open=o);PRINT=null});
 document.addEventListener("click",e=>{
   const c=e.target.closest("[data-src]");if(c){showSrc(c.dataset.src);return}
@@ -396,7 +423,7 @@ $("#skip").onclick=e=>{e.preventDefault();$("#app").focus()};
 function filtered(){
   let a=IDX.targets.filter(t=>{
     const q=F.q.trim().toLowerCase();
-    if(q&&!(t.s.toLowerCase().includes(q)||t.n.toLowerCase().includes(q)))return false;
+    if(q&&!(t.s.toLowerCase().includes(q)||t.n.toLowerCase().includes(q)||OT.kbAlias(t.s,q)))return false;
     for(const [k,g] of Object.entries(F.f)){if(g==="ap"){if(!t.ap)return false}else if(t[k]!==g)return false}
     return true});
   const rank={상:0,중:1,하:2};
@@ -411,12 +438,14 @@ function home(){
   const app=$("#app");
   const mkChips=[["v","상","검증 수준 상"],["c","상","경쟁 강도 상"],["sf","상","안전성 상"],["df","상","차별화 여지 상"],["ap","ap","승인 약물 있음"]];
   app.innerHTML=`<div class="top"><h1>Target KB</h1><span class="muted" id="cnt" role="status"></span></div>
-  <div class="bar"><input type="search" id="q" placeholder="HGNC 기호 또는 이름 검색" aria-label="검색" value="${esc(F.q)}">
+  <div class="bar"><div class="ac-w"><input type="search" id="q" placeholder="전 타깃 검색 (기호, 별칭, 명칭)" aria-label="전 타깃 검색" autocomplete="off" value="${esc(F.q)}"><div class="ac" id="ac" hidden></div></div>
   <select id="so" aria-label="정렬"><option value="s">정렬: 기호순</option><option value="v">검증 수준 높은 순</option><option value="c">경쟁 강도 높은 순</option><option value="sf">안전성 좋은 순</option><option value="df">차별화 여지 큰 순</option></select>
   <div class="seg" role="group" aria-label="보기"><button data-v="cards" aria-pressed="${F.v==="cards"}">카드</button><button data-v="matrix" aria-pressed="${F.v==="matrix"}">비교표</button></div></div>
   <div class="chips">${mkChips.map(([k,g,l])=>`<button class="chip" data-k="${k}" data-g="${g}">${l}</button>`).join("")}<button class="chip" id="rst">필터 초기화</button></div><div id="res"></div>`;
   $("#so").value=F.sort;
   $("#q").oninput=e=>{F.q=e.target.value;res()};
+  OT.combo($("#q"),$("#ac"),()=>IDX.targets);
+  if(F.q)OT.load().then(()=>{if($("#res"))res()});
   $("#so").onchange=e=>{F.sort=e.target.value;res()};
   app.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{F.v=b.dataset.v;app.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));res()});
   app.querySelectorAll(".chip[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(F.f[k]===b.dataset.g)delete F.f[k];else F.f[k]=b.dataset.g;res()});
@@ -426,9 +455,9 @@ function home(){
 function res(){
   const a=filtered();$("#cnt").textContent=`${a.length} / ${IDX.count}개 타깃`;
   document.querySelectorAll(".chip[data-k]").forEach(b=>b.setAttribute("aria-pressed",F.f[b.dataset.k]===b.dataset.g));
-  const r=$("#res"),none=`<p class="muted">조건에 맞는 타깃이 없습니다.</p>`;
+  const r=$("#res"),none=`<p class="muted">${F.q.trim()?"정리 완료 타깃 중에는 조건에 맞는 것이 없습니다. 그 밖의 타깃은 검색창 아래 목록에서 선택하십시오.":"조건에 맞는 타깃이 없습니다."}</p>`;
   if(F.v==="cards"){
-    r.innerHTML=a.length?`<div class="grid">${a.map(t=>`<a class="card" data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><div class="sym">${esc(t.s)}</div><div class="nm">${esc(t.n)}</div><div class="mini">${AX.map(([k,l])=>`<div><span class="l">${l}</span>${pill(t[k])}${rng(t,k)}</div>`).join("")}</div><div class="rg">적응증 유전 지지: ${esc(t.is||"미확인")}</div></a>`).join("")}</div>`:none;
+    r.innerHTML=a.length?`<div class="grid">${a.map(t=>`<a class="card" data-s="${esc(t.s)}" href="#/t/${esc(t.s)}"><div class="hd"><span class="sym">${esc(t.s)}</span>${OT.OKB}</div><div class="nm">${esc(t.n)}</div><div class="mini">${AX.map(([k,l])=>`<div><span class="l">${l}</span>${pill(t[k])}${rng(t,k)}</div>`).join("")}</div><div class="rg">적응증 유전 지지: ${esc(t.is||"미확인")}</div></a>`).join("")}</div>`:none;
     return;
   }
   const old=r.querySelector(".mx"),sx=old?old.scrollLeft:0,foc=document.activeElement&&document.activeElement.dataset.fk;
@@ -442,14 +471,18 @@ function res(){
 }
 async function route(){
   if(!IDX){try{const r=await fetch("data/index.json");if(!r.ok)throw 0;IDX=await r.json()}catch(e){$("#app").innerHTML=`<p role="alert">자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.</p>`;return}}
+  OT.setKb(IDX.targets.map(t=>t.s));
   if($("#dlg").open)$("#dlg").close();
-  const m=location.hash.match(/^#\/t\/([^/?]+)/);
-  if(m){if($("#res"))HOMEY=window.scrollY;const sym=decodeURIComponent(m[1]);CUR=sym;await detail(sym)}
+  const m=location.hash.match(/^#\/t\/([^/?]+)/),o=location.hash.match(/^#\/o\/(ENSG\d{11})/);
+  if(o){if($("#res"))HOMEY=window.scrollY;const my=++SEQ;await OT.view($("#app"),o[1],()=>my===SEQ)}
+  else if(m){if($("#res"))HOMEY=window.scrollY;const sym=decodeURIComponent(m[1]);
+    if(!IDX.targets.some(t=>t.s===sym)){const my=++SEQ,id=await OT.idOfSymbol(sym);if(my!==SEQ)return;if(id){location.replace("#/o/"+id);return}}
+    CUR=sym;await detail(sym)}
   else{home();if(CUR){window.scrollTo(0,HOMEY);const e=document.querySelector(`#res a[data-s="${CSS.escape(CUR)}"]`);if(e)e.focus({preventScroll:true})}}
 }
 window.addEventListener("hashchange",route);
 mq.addEventListener("change",()=>{document.body.classList.toggle("m",mq.matches);if(document.querySelector("section.sec")){const i=[...document.querySelectorAll("section.sec")].findIndex(e=>e.classList.contains("act"));showSec(Math.max(i,0),null)}});
-const CACHE="tkb-v3";
+const CACHE="tkb-v4";
 async function saveAll(){
   if(!IDX||!("caches" in window))return;
   const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;
