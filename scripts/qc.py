@@ -414,6 +414,39 @@ def check_ot_index(findings: list[Finding]) -> None:
                                     f"검색 색인과 불일치: {gene_id} = {by_id.get(gene_id)}, 파일 기호 {symbol}"))
 
 
+def check_en_text(findings: list[Finding]) -> None:
+    """영어 본문(data/en). 키는 타깃 파일의 한국어 원문, 값은 영어다."""
+    en_dir = ROOT / "data" / "en"
+    if not en_dir.exists():
+        return
+    try:
+        symbols = json.loads((en_dir / "index.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        findings.append(Finding("error", "data/en/index.json", "", f"읽을 수 없음: {exc}"))
+        return
+    files = sorted(p.stem for p in en_dir.glob("*.json") if p.name != "index.json")
+    if sorted(symbols) != files:
+        findings.append(Finding("error", "data/en/index.json", "$", "목록이 파일과 다름"))
+    for symbol in files:
+        name = f"data/en/{symbol}.json"
+        try:
+            text = json.loads((en_dir / f"{symbol}.json").read_text(encoding="utf-8"))
+            target = json.loads((TARGET_DIR / f"{symbol}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            findings.append(Finding("error", name, "", f"읽을 수 없음: {exc}"))
+            continue
+        source = {node for _, node in walk(target) if isinstance(node, str)}
+        for key, value in text.items():
+            if not isinstance(value, str) or not value.strip():
+                findings.append(Finding("error", name, key[:40], "영어 값이 비어 있음"))
+            elif re.search("[\u00b7\u30fb]", value):
+                findings.append(Finding("error", name, key[:40], "가운뎃점이 있음"))
+            elif re.search("[\uac00-\ud7a3]", value):
+                findings.append(Finding("error", name, key[:40], "영어 값에 한글이 있음"))
+            if key not in source:
+                findings.append(Finding("warn", name, key[:40], "원문이 바뀌어 화면에 쓰이지 않음. 영어를 다시 확인할 것"))
+
+
 def display_name(path: Path) -> str:
     try:
         return str(path.relative_to(ROOT))
@@ -475,6 +508,7 @@ def main() -> int:
         check_file(path, findings, seen)
     if not args.files:
         check_ot_index(findings)
+        check_en_text(findings)
 
     errors = [f for f in findings if f.level == "error"]
     warnings = [f for f in findings if f.level == "warn"]
