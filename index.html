@@ -83,7 +83,7 @@ table.list{width:calc(100% + 24px);margin:0 -12px;border-collapse:separate;borde
 .list th{position:sticky;top:var(--bar);z-index:5;background:#fff;border-bottom:1px solid var(--line2);height:40px;padding:0 8px;text-align:left;font-size:12px;font-weight:600;color:var(--mut);white-space:nowrap}
 .list th button{display:inline-flex;align-items:center;gap:4px;min-height:40px;min-width:40px;border:0;background:none;padding:0;font-size:12px;font-weight:600;color:var(--mut)}
 .list th[aria-sort] button{color:var(--ink)}
-.list td{height:52px;padding:10px 8px 8px;border-bottom:1px solid var(--line);font-size:13px;line-height:20px;vertical-align:top;transition:background var(--fast)}
+.list td{height:48px;padding:8px;border-bottom:1px solid var(--line);font-size:13px;line-height:20px;vertical-align:middle;transition:background var(--fast)}
 .list tbody tr{cursor:pointer}
 .list tbody tr:hover td{background:var(--hover)}
 .list tbody tr:active td{background:var(--acc-soft)}
@@ -95,13 +95,12 @@ table.list{width:calc(100% + 24px);margin:0 -12px;border-collapse:separate;borde
 .list .m{vertical-align:top}
 .none-row{padding:32px 8px;color:var(--mut)}
 
-/* 등급 표시: 채움은 대표 등급, 아래 선은 범위 */
+/* 등급 표시: 채움은 대표 등급 */
 .m{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;white-space:nowrap}
 .m .s{position:relative;display:inline-grid;grid-template-columns:repeat(3,8px);gap:2px;height:13px}
 .m .s i{border-radius:2px;background:var(--seg)}
 .m .s i.f{background:var(--acc)}
 .m.no b{font-weight:500;color:var(--mut)}
-.rg{display:block;font-size:11px;line-height:14px;color:var(--mut)}
 .m b{font-size:12px;font-weight:650}
 .pill{display:inline-block;min-width:26px;text-align:center;padding:0 7px;border-radius:6px;font-size:12px;font-weight:700;line-height:1.75;white-space:nowrap}
 .g-상{background:var(--acc);color:#fff}.g-중{background:#b9c8e2;color:#0f2142}.g-하{background:var(--acc-soft);color:#0f2142}
@@ -148,13 +147,22 @@ table.list{width:calc(100% + 24px);margin:0 -12px;border-collapse:separate;borde
 .ids{margin-top:2px;font-size:12px;color:var(--mut)}
 .ids summary{cursor:pointer;min-height:28px;display:inline-flex;align-items:center;gap:4px}
 .axes{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:16px 0 8px}
-.axes button{display:block;width:100%;text-align:left;border:0;background:none;padding:12px 14px;min-height:76px;border-left:1px solid var(--line);transition:background var(--fast)}
+.axes button{display:block;width:100%;text-align:left;border:0;background:none;padding:12px 14px;border-left:1px solid var(--line);transition:background var(--fast)}
 .axes button:first-child{border-left:0}
 .axes button:hover{background:var(--hover)}
 .axes .l{display:block;font-size:12px;color:var(--mut);margin-bottom:4px}
 .axes .m .s{grid-template-columns:repeat(3,12px);height:16px}
 .axes .m b{font-size:15px}
-.axes .r{display:block;font-size:11px;color:var(--mut);margin-top:4px;min-height:17px}
+.spread{margin:0 0 8px}
+.spread>div{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:12px;padding:6px 0;border-top:1px solid var(--line)}
+.spread>div:first-child{border-top:0}
+.spread dt{color:var(--mut);font-size:12px;line-height:22px}
+.spread dd{margin:0;min-width:0}
+.ranges{margin:6px 0}
+.rrow{display:grid;grid-template-columns:28px 26px minmax(0,1fr);column-gap:8px;align-items:baseline;font-size:13px;line-height:22px}
+.rrow .w{color:var(--mut);font-size:12px}
+.rrow .pill{line-height:1.6}
+.rrow .nm{overflow-wrap:anywhere}
 .tabs{position:sticky;top:var(--bar);z-index:10;background:#fff;border-bottom:1px solid var(--line)}
 .tabs .sc{position:relative;display:flex;overflow-x:auto;scrollbar-width:none;max-width:808px;margin:0 auto;padding:0 12px}
 .tabs .sc::-webkit-scrollbar{display:none}
@@ -299,7 +307,7 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
   .list .cn,.list .ci,.list .cx{display:none}
   .list .cs{width:auto}
   .list .cg{width:64px}
-  .list td{padding-top:9px}
+  .list td{height:52px;padding-top:9px;vertical-align:top}
   .list .gi{display:inline;margin-left:6px;font-size:11px;font-weight:500;color:var(--mut);white-space:nowrap}
   .list td.cs{overflow:hidden}
   .list td.cs a{display:block;margin:-9px 0 0;padding:9px 0 0;font-size:15px;line-height:20px}
@@ -315,10 +323,9 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
   .detail.finding{--findh:54px}
   .detail .tabs{top:calc(var(--bar) + var(--findh,0px));transition:top var(--mid-t) var(--ease)}
   .tabs .sc{padding:0 2px}
-  .axes button{padding:8px 6px 8px 10px;min-height:66px}
+  .axes button{padding:8px 6px 8px 10px}
   .axes .l{font-size:11px;white-space:nowrap}
   .axes .m .s{grid-template-columns:repeat(3,8px);height:13px}
-  .axes .r{font-size:10px}
   .judg .st{font-size:16px}
   body.tabmode section.sec{display:none;border:0;min-height:60vh}
   body.tabmode section.sec.act{display:block}
@@ -339,12 +346,12 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
 @keyframes vt-to-right{to{opacity:0;transform:translateX(48%)}}
 @keyframes vt-from-left{from{opacity:0;transform:translateX(-24%)}}
 @media (max-width:599px){
+  .spread>div{display:block}
   .list .cg{width:42px;padding-left:0;padding-right:0;text-align:center}
   .list th.cg button{min-width:42px;justify-content:center}
   .list .cg .m{display:flex;flex-direction:column;gap:3px;padding-top:3px}
   .list .cg .m .s{grid-template-columns:repeat(3,6px);height:11px}
   .list .cg .m b{font-size:11px;line-height:12px;color:var(--mut)}
-  .list .cg .rg{font-size:10px;line-height:12px}
 }
 @media (max-width:399px){
   .fbar select{flex:1 1 140px}
@@ -396,7 +403,6 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
 "use strict";
 const AX=[["v","검증 수준","상=높음","검증"],["c","경쟁 강도","상=치열","경쟁"],["sf","안전성","상=양호","안전"],["df","차별화 여지","상=여지 큼","차별"]];
 const PL=[["g","인간 유전학"],["p","전임상"],["pc","임상 PoC"]];
-const RK={v:"vr",c:"cr",sf:"sfr",df:"dfr",g:"gr",p:"pr",pc:"pcr"};
 function support(x){return x?`<div class="st" style="margin-top:8px"><b>적응증 유전 지지: ${esc(x.value)}</b>${chips(x.source_ids)}<div class="sub">${esc(x.note)}</div></div>`:""}
 const SEC=["요약","타깃 이해","타당성","약물화 가능성","경쟁","가치와 회수","참고"];
 const AXKEY={v:"validation_level",c:"competition",sf:"safety",df:"differentiation"};
@@ -419,11 +425,11 @@ const reduced=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const gcls=g=>g==="상"||g==="중"||g==="하"?"g-"+g:"g-none";
 const pill=(g,lg)=>`<span class="pill ${gcls(g)}${lg?" lg":""}">${esc(g)}</span>`;
 const LV={하:1,중:2,상:3};
-// 등급 표시: 막대와 글자는 대표 등급, 아래 작은 글자는 최고에서 최저까지의 범위
-function meter(g,r,noRange){
-  const n=LV[g]||0,range=r&&r[0]!==r[1]?`${r[0]}~${r[1]}`:"",label=range?`${g}, 범위 ${range}`:g;
-  if(!n)return `<span class="m no" role="img" aria-label="${esc(label)}"><b aria-hidden="true">${esc(g)}</b></span>`;
-  return `<span class="m" role="img" aria-label="${esc(label)}"><span class="s" aria-hidden="true">${[1,2,3].map(i=>`<i${i<=n?' class="f"':""}></i>`).join("")}</span><b aria-hidden="true">${esc(g)}</b></span>${range&&!noRange?`<span class="rg" aria-hidden="true">${esc(range)}</span>`:""}`;
+// 등급 표시: 막대와 글자는 대표 등급. 범위별 차이는 상세에서 해당 이름과 함께 보인다.
+function meter(g){
+  const n=LV[g]||0;
+  if(!n)return `<span class="m no" role="img" aria-label="${esc(g)}"><b aria-hidden="true">${esc(g)}</b></span>`;
+  return `<span class="m" role="img" aria-label="${esc(g)}"><span class="s" aria-hidden="true">${[1,2,3].map(i=>`<i${i<=n?' class="f"':""}></i>`).join("")}</span><b aria-hidden="true">${esc(g)}</b></span>`;
 }
 function chips(ids){return (ids||[]).map(i=>`<button type="button" class="src" data-src="${esc(i)}" aria-haspopup="dialog" aria-label="출처 ${esc(i)} 보기">[${esc(i)}]</button>`).join("")}
 
@@ -481,7 +487,13 @@ function scopeTbl(bs){
   if(!bs||!bs.length)return "";
   return `<h4>범위별 등급</h4>`+tbl(["범위","등급","근거","대표"],bs.map(b=>[esc(b.scope),pill(b.grade),(b.basis||[]).map(st).join("")+(b.note?`<div class="sub">${esc(b.note)}</div>`:""),b.representative?"대표":""]));
 }
-function rangeHtml(n){const r=n&&n.grade_range;return r?`<div class="sub" style="margin-top:6px">범위 ${pill(r.highest.grade)} ~ ${pill(r.lowest.grade)}<br>최고: ${esc(r.highest.scope)}<br>최저: ${esc(r.lowest.scope)}</div>`:""}
+// 최고와 최저를 해당 적응증, 변이, 모달리티 이름과 함께 보인다. shown을 주면 그 등급의 줄에 대표 표시를 붙인다.
+function rangeRows(r,shown){return [["최고",r.highest],["최저",r.lowest]].map(([w,x])=>`<div class="rrow"><span class="w">${w}</span>${pill(x.grade)}<span class="nm">${esc(x.scope)}${x.grade===shown?` <span class="tag">대표</span>`:""}</span></div>`).join("")}
+function rangeHtml(n){const r=n&&n.grade_range;return r?`<div class="ranges">${rangeRows(r)}</div>`:""}
+function spreadHtml(d){
+  const rows=AX.map(([k,l])=>{const n=d.summary.axes[AXKEY[k]],r=n.grade_range;return r&&r.highest.grade!==r.lowest.grade?`<div><dt>${l}</dt><dd>${rangeRows(r,n.grade)}</dd></div>`:""}).join("");
+  return rows?`<dl class="spread" aria-label="적응증, 변이, 모달리티에 따라 갈리는 등급">${rows}</dl>`:"";
+}
 function axisFull(n,lab,hint){
   return `<div class="box nest"><div class="l">${lab}${hint?` (${hint})`:""}</div><div style="margin:6px 0">${pill(n.grade,1)} <span class="sub">제안, 사용자 확정 전</span></div>${rangeHtml(n)}${list(n.rationale)}${(n.counter_evidence||[]).length?`<h4>반대 근거</h4>${list(n.counter_evidence)}`:""}${n.note?`<div class="sub">${esc(n.note)}</div>`:""}${scopeTbl(n.by_scope)}</div>`;
 }
@@ -648,7 +660,7 @@ function setFinding(on){
   if(on)q.focus();else{const had=q.closest(".find").contains(document.activeElement);q.value="";find("");if(had&&mq.matches)$("#fo").focus({preventScroll:true})}
 }
 function axisRow(t){
-  return `<div class="axes">${AX.map(([k,l,h,sh])=>{const r=t[RK[k]];return `<div><button type="button" data-ax="${k}" aria-label="${l} ${esc(t[k])}${r&&r[0]!==r[1]?`, 범위 ${esc(r[0])}~${esc(r[1])}`:""}, ${h}, 근거 보기"><span class="l"><span class="only-d">${l} (${h})</span><span class="only-m">${l}</span></span>${meter(t[k],r,true)}<span class="r">${r&&r[0]!==r[1]?`범위 ${esc(r[0])}~${esc(r[1])}`:""}</span></button></div>`}).join("")}</div>`;
+  return `<div class="axes">${AX.map(([k,l,h,sh])=>`<div><button type="button" data-ax="${k}" aria-label="${l} ${esc(t[k])}, ${h}, 근거 보기"><span class="l"><span class="only-d">${l} (${h})</span><span class="only-m">${l}</span></span>${meter(t[k])}</button></div>`).join("")}</div>`;
 }
 function openAxis(k){
   const el=$("#ax-"+k);if(!el)return;markSec(0);
@@ -670,7 +682,7 @@ function paintDetail(sym,d){
   </div></div>
   <div class="dmain head"><div class="t"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted">${esc(d.target.approved_name)}</span><span class="tag">${esc(d.review.status)} / 미확정</span></div>
     <details class="ids" style="border:0;padding:0;margin:2px 0 0"><summary>별칭과 식별자</summary><div>별칭 ${esc((d.target.aliases||[]).join(", "))}. ${esc(d.target.hgnc_id)}, UniProt ${esc((d.target.uniprot||[]).join(", "))}</div></details>
-    ${t?axisRow(t):""}</div>
+    ${t?axisRow(t):""}${spreadHtml(d)}</div>
   <div class="tabs"><div class="sc" aria-label="절">${SEC.map((n,j)=>`<button type="button" id="tb${j}" data-i="${j}">${n}</button>`).join("")}<span class="ind" aria-hidden="true"></span></div></div>
   <div class="dmain main" style="padding-top:0">${ss.map((h,j)=>`<section class="sec" id="s${j}"><h2 id="h${j}" tabindex="-1"><span class="no">${j+1}</span>${SEC[j]}</h2>${h}</section>`).join("")}
     <details class="ot-live"><summary>Open Targets 실시간 자료</summary><div class="sub ot-rel">조회 중</div><div class="ot-in"></div></details></div></div>`;
@@ -760,7 +772,7 @@ function home(){
   <span class="count" id="cnt" role="status"></span></div></header>
   <div class="wrap"><div class="fbar" id="fbar"></div>
   <div id="res"></div>
-  <p class="legend">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 등급 아래 작은 글자(예: 상~중)는 적응증, 변이, 모달리티별 최고와 최저 등급입니다.</p></div></div>`;
+  <p class="legend">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 적응증, 변이, 모달리티에 따라 등급이 다르면 목록에는 대표 등급만 보입니다. 최고와 최저 등급은 타깃 상세에서 확인합니다.</p></div></div>`;
   $("#q").oninput=e=>{F.q=e.target.value;res()};
   OT.combo($("#q"),$("#ac"),()=>IDX.targets);
   if(F.q)OT.load().then(()=>{if($("#res"))res()});
@@ -791,7 +803,7 @@ function res(){
   const cls=k=>k==="s"?"cs":k==="is"?"ci":["g","p","pc"].includes(k)?"cg cx":"cg";
   const th=([k,l,sh])=>{const sortable=SORTS.some(s=>s[0]===k),inner=sh?`<span class="only-d">${l}</span><span class="only-m">${sh}</span>`:l;
     return `<th scope="col" class="${cls(k)}"${F.sort===k?` aria-sort="${k==="s"?"ascending":"descending"}"`:""}>${sortable?`<button type="button" data-sort="${k}" aria-label="${l} 순으로 정렬">${inner}${F.sort===k?ICON[k==="s"?"up":"down"]:""}</button>`:inner}</th>`};
-  const row=t=>`<tr data-s="${esc(t.s)}"><td class="cs"><a href="#/t/${esc(t.s)}" data-s="${esc(t.s)}"><span class="sym">${esc(t.s)}</span><span class="gi">유전: ${esc(t.is||"미확인")}</span><span class="sn">${esc(t.n)}</span></a></td><td class="cn">${esc(t.n)}</td>${["v","c","sf","df","g"].map(k=>`<td class="${cls(k)}">${meter(t[k],t[RK[k]])}</td>`).join("")}<td class="ci">${esc(t.is||"미확인")}</td>${["p","pc"].map(k=>`<td class="${cls(k)}">${meter(t[k],t[RK[k]])}</td>`).join("")}</tr>`;
+  const row=t=>`<tr data-s="${esc(t.s)}"><td class="cs"><a href="#/t/${esc(t.s)}" data-s="${esc(t.s)}"><span class="sym">${esc(t.s)}</span><span class="gi">유전: ${esc(t.is||"미확인")}</span><span class="sn">${esc(t.n)}</span></a></td><td class="cn">${esc(t.n)}</td>${["v","c","sf","df","g"].map(k=>`<td class="${cls(k)}">${meter(t[k])}</td>`).join("")}<td class="ci">${esc(t.is||"미확인")}</td>${["p","pc"].map(k=>`<td class="${cls(k)}">${meter(t[k])}</td>`).join("")}</tr>`;
   r.innerHTML=a.length?`<table class="list"><thead><tr>${th(COLS[0])}<th scope="col" class="cn">명칭</th>${COLS.slice(1).map(th).join("")}</tr></thead><tbody>${a.map(row).join("")}</tbody></table>`
     :`<div class="none-row">${F.q.trim()?"정리 완료 타깃 중에는 조건에 맞는 것이 없습니다. 그 밖의 타깃은 검색창 아래 목록에서 선택하십시오.":"조건에 맞는 타깃이 없습니다. 필터를 하나 해제해 보십시오."}</div>`;
   r.querySelectorAll("tbody tr").forEach(tr=>tr.onclick=e=>{if(!e.target.closest("a")&&!String(window.getSelection()))location.hash="#/t/"+tr.dataset.s});
@@ -870,7 +882,7 @@ mq.addEventListener("change",()=>{
   if($(".detail")&&$("#fq").value){$(".detail").classList.toggle("finding",mq.matches);$("#fo").setAttribute("aria-expanded",mq.matches)}
 });
 document.fonts&&document.fonts.ready.then(()=>{if($(".detail"))indicator()});
-const CACHE="tkb-v6";
+const CACHE="tkb-v7";
 async function saveAll(){
   if(!IDX||!("caches" in window))return;
   const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;
