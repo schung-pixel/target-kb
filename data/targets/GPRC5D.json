@@ -696,7 +696,7 @@
         }
       },
       "competition": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "승인 약물은 talquetamab 1개이며 이 약물의 3상은 MonumenTAL-3(충족), MonumenTAL-6, MajesTEC-7(신규 진단)로 여러 개다.",
@@ -723,12 +723,12 @@
         ],
         "counter_evidence": [
           {
-            "text": "상 기준(승인 1개 이상 + 3상 경쟁 2개 이상)은 IBI3003 3상 반영으로 승인 약물 외 3상이 2개(arlo-cel, IBI3003)가 되어 충족된다. 현재 적힌 중은 1개였을 때의 제안이며 상향을 검토 중이다.",
+            "text": "3상 경쟁은 타깃 전체로 센 값이다. 승인 약물과 같은 CD3 이중특이만 보면 talquetamab 외 다른 회사의 3상 이중특이는 확인하지 못했고, IBI3003은 BCMA를 함께 표적하는 삼중특이다.",
             "kind": "analysis",
             "certainty": "estimate",
             "source_ids": [
-              "S4",
-              "S29",
+              "S38",
+              "S39",
               "S47"
             ]
           },
@@ -741,22 +741,24 @@
             ]
           }
         ],
-        "assessed_on": "2026-12-25",
+        "assessed_on": "2026-12-27",
         "confirmed_by_user": false,
-        "note": "제안: 중(상향 검토 중). IBI3003 3상 반영 전의 제안값이다. 상 기준을 충족하게 되어 사용자 확인을 기다린다.",
+        "note": "제안: 상. 승인 1개(talquetamab)와 승인 약물 외 3상 2개(arlo-cel, IBI3003)로 상 기준을 충족한다. 타깃 단위 집계를 대표 범위(CD3 이중특이)에 적었다. CAR-T와 삼중특이 범위는 승인 약물이 없어 중이다.",
         "by_scope": [
           {
             "scope_type": "modality",
             "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종",
-            "grade": "중",
+            "grade": "상",
             "basis": [
               {
-                "text": "승인 1개(talquetamab)와 그 병용 3상 다수. 다른 회사의 3상 이중특이는 확인하지 못했다. TQB2029와 QLS32015는 1상 이하다.",
+                "text": "타깃 전체로 승인 1개(talquetamab)와 승인 약물 외 3상 2개(arlo-cel, IBI3003)다. 이중특이 안에서는 talquetamab의 병용 3상이 다수이고 다른 회사의 3상 이중특이는 확인하지 못했다. TQB2029와 QLS32015는 1상 이하다.",
                 "kind": "fact",
                 "certainty": "confirmed",
                 "source_ids": [
                   "S4",
                   "S23",
+                  "S29",
+                  "S47",
                   "S38",
                   "S39"
                 ]
@@ -835,7 +837,7 @@
         ],
         "grade_range": {
           "highest": {
-            "grade": "중",
+            "grade": "상",
             "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
           },
           "lowest": {
