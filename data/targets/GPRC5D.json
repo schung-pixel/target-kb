@@ -419,6 +419,30 @@
       "title": "UB-VV500(BCMA와 GPRC5D 표적 생체 내 CAR-T 유전자 치료) + rapamycin 1상",
       "url": "https://clinicaltrials.gov/api/v2/studies/NCT07735546",
       "accessed": "2026-12-25"
+    },
+    {
+      "id": "S47",
+      "type": "nct",
+      "value": "NCT07623798",
+      "title": "IBI3003 대 연구자 선택 요법(DPd, PVd, SVd), 재발 또는 불응 다발골수종 3상",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07623798",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "S48",
+      "type": "nct",
+      "value": "NCT07336472",
+      "title": "IBI3003 1/2상(미국 시험기관)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07336472",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "S49",
+      "type": "nct",
+      "value": "NCT06083207",
+      "title": "IBI3003 1/2상(호주 시험기관)",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06083207",
+      "accessed": "2026-12-27"
     }
   ],
   "summary": {
@@ -494,6 +518,15 @@
         "basis": "NCT07911748 등록 일정(모집 전)",
         "source_ids": [
           "S34"
+        ],
+        "certainty": "estimate"
+      },
+      {
+        "event": "IBI3003 3상(NCT07623798) 1차 완료",
+        "expected_date": "2029-05-31",
+        "basis": "ClinicalTrials.gov 등록 1차 완료 예정일",
+        "source_ids": [
+          "S47"
         ],
         "certainty": "estimate"
       }
@@ -613,11 +646,13 @@
             "grade": "하",
             "basis": [
               {
-                "text": "삼중특이는 1상 이하 단계로 등록되어 있고 대조군 비교 자료가 없다(MBS-314 1/2상 모집 전, SIM0500 1상).",
+                "text": "삼중특이는 IBI3003이 3상(NCT07623798, 모집 중)에 들어갔으나 결과가 없고, 나머지는 1상에서 2상 단계다. 대조군 비교 결과는 아직 없다.",
                 "kind": "fact",
                 "certainty": "confirmed",
                 "source_ids": [
+                  "S47",
                   "S34",
+                  "S36",
                   "S37"
                 ]
               }
@@ -661,7 +696,7 @@
         }
       },
       "competition": {
-        "grade": "중",
+        "grade": "상",
         "rationale": [
           {
             "text": "승인 약물은 talquetamab 1개이며 이 약물의 3상은 MonumenTAL-3(충족), MonumenTAL-6, MajesTEC-7(신규 진단)로 여러 개다.",
@@ -675,26 +710,26 @@
             ]
           },
           {
-            "text": "다른 3상 경쟁은 arlo-cel의 QUINTESSENTIAL-2(NCT06615479) 1개이고, 2상 이하에서 CAR-T, 삼중특이, ADC 등 16개 안팎의 프로그램이 등록되어 있다.",
+            "text": "승인 약물을 뺀 3상 경쟁은 arlo-cel의 QUINTESSENTIAL-2(NCT06615479)와 IBI3003의 3상(NCT07623798) 2개다. 이 밖에 2상 이하 단계의 CAR-T, 삼중특이, ADC 등 13개 프로그램을 파이프라인에 적었다.",
             "kind": "fact",
             "certainty": "confirmed",
             "source_ids": [
               "S29",
+              "S47",
               "S34",
-              "S35",
               "S40"
             ]
           }
         ],
         "counter_evidence": [
           {
-            "text": "상 기준(승인 1개 이상 + 3상 경쟁 2개 이상)의 3상 경쟁을 승인 약물 외 프로그램으로 세면 1개(arlo-cel)이고 같은 약물의 병용 3상까지 세면 2개 이상이라 판단이 갈린다. 낮은 쪽인 중으로 적었다.",
+            "text": "3상 경쟁은 타깃 전체로 센 값이다. 승인 약물과 같은 CD3 이중특이만 보면 talquetamab 외 다른 회사의 3상 이중특이는 확인하지 못했고, IBI3003은 BCMA를 함께 표적하는 삼중특이다.",
             "kind": "analysis",
             "certainty": "estimate",
             "source_ids": [
-              "S23",
-              "S25",
-              "S29"
+              "S38",
+              "S39",
+              "S47"
             ]
           },
           {
@@ -706,22 +741,24 @@
             ]
           }
         ],
-        "assessed_on": "2026-12-25",
+        "assessed_on": "2026-12-27",
         "confirmed_by_user": false,
-        "note": "제안: 중. 경쟁 강도는 신규 진입자에게 더 불리한 범위를 노드에 두는 규범에 따라 가장 치열한 이중특이 범위를 대표로 했다. 판단이 갈려 낮은 쪽(중)을 택했으며, 같은 약물의 병용 3상을 경쟁으로 세면 상이다.",
+        "note": "제안: 상. 승인 1개(talquetamab)와 승인 약물 외 3상 2개(arlo-cel, IBI3003)로 상 기준을 충족한다. 타깃 단위 집계를 대표 범위(CD3 이중특이)에 적었다. CAR-T와 삼중특이 범위는 승인 약물이 없어 중이다.",
         "by_scope": [
           {
             "scope_type": "modality",
             "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종",
-            "grade": "중",
+            "grade": "상",
             "basis": [
               {
-                "text": "승인 1개(talquetamab)와 그 병용 3상 다수. 다른 회사의 3상 이중특이는 확인하지 못했다. TQB2029와 QLS32015는 1상 이하다.",
+                "text": "타깃 전체로 승인 1개(talquetamab)와 승인 약물 외 3상 2개(arlo-cel, IBI3003)다. 이중특이 안에서는 talquetamab의 병용 3상이 다수이고 다른 회사의 3상 이중특이는 확인하지 못했다. TQB2029와 QLS32015는 1상 이하다.",
                 "kind": "fact",
                 "certainty": "confirmed",
                 "source_ids": [
                   "S4",
                   "S23",
+                  "S29",
+                  "S47",
                   "S38",
                   "S39"
                 ]
@@ -760,12 +797,12 @@
             "grade": "중",
             "basis": [
               {
-                "text": "삼중특이는 MBS-314(1/2상), IBI3003과 QLS4131(2상, 모집 전), SIM0500(1상) 등 4개 이상이며 최고 단계가 2상이다.",
+                "text": "삼중특이는 MBS-314(1/2상), IBI3003(3상, 모집 중), QLS4131(2상, 모집 전), SIM0500(1상) 등 4개 이상이며 최고 단계가 3상이다.",
                 "kind": "fact",
                 "certainty": "confirmed",
                 "source_ids": [
                   "S34",
-                  "S35",
+                  "S47",
                   "S36",
                   "S37"
                 ]
@@ -800,7 +837,7 @@
         ],
         "grade_range": {
           "highest": {
-            "grade": "중",
+            "grade": "상",
             "scope": "CD3 이중특이 T 세포 접합체(talquetamab, forimtamig 등), 다발골수종"
           },
           "lowest": {
@@ -1224,12 +1261,13 @@
         "name": "재발 또는 불응 다발골수종, 삼중특이(BCMA 동시 표적)",
         "stage": "임상",
         "basis": {
-          "text": "MBS-314(1/2상 모집 전), IBI3003(2상 모집 전), SIM0500(1상), QLS4131(2상 모집 전)이 등록되어 있다. BCMA 쪽 서술은 TNFRSF17.json을 참조.",
+          "text": "IBI3003은 3상(NCT07623798, 모집 중)과 2상(NCT07764861, 모집 전, 신규 진단 코호트 포함)이 등록되어 있다. MBS-314(1/2상 모집 전), SIM0500(1상), QLS4131(2상 모집 전)도 등록되어 있다. BCMA 쪽 서술은 TNFRSF17.json을 참조.",
           "kind": "fact",
           "certainty": "confirmed",
           "source_ids": [
-            "S34",
+            "S47",
             "S35",
+            "S34",
             "S36",
             "S37"
           ]
@@ -1726,12 +1764,12 @@
         "binding_site": "GPRC5D, BCMA, CD3 동시 결합. 약물별 구조는 미확인",
         "resistance": "한쪽 항원 소실을 보완하려는 설계(입증 전)",
         "assessment": {
-          "text": "이들은 1상 또는 2상 단계이며 모두 BCMA를 함께 표적한다(BCMA 쪽은 TNFRSF17.json 참조).",
+          "text": "이들은 1상에서 3상 단계이며 모두 BCMA를 함께 표적한다(BCMA 쪽은 TNFRSF17.json 참조).",
           "kind": "fact",
           "certainty": "confirmed",
           "source_ids": [
             "S34",
-            "S35",
+            "S47",
             "S36",
             "S37"
           ]
@@ -2055,7 +2093,7 @@
   "competition": {
     "pipeline": {
       "as_of": "2026-12-25",
-      "note": "집계 기준일 2026-12-25. 약물 단위로 센다. ClinicalTrials.gov의 GPRC5D 검색(83건)과 talquetamab, arlo-cel 검색으로 확인했으며 연구자 주도 시험과 병행 CAR-T 시험 다수는 집계에서 제외했다. 1/2상은 highest_phase에 값이 없어 1상으로 적고 status에 설명한다. 승인 약물은 1개(talquetamab)다.",
+      "note": "집계 기준일 2026-12-25. 약물 단위로 센다. ClinicalTrials.gov의 GPRC5D 검색(83건)과 talquetamab, arlo-cel 검색으로 확인했으며 연구자 주도 시험과 병행 CAR-T 시험 다수는 집계에서 제외했다. 1/2상은 highest_phase에 값이 없어 1상으로 적고 status에 설명한다. 승인 약물은 1개(talquetamab)다. IBI3003 3상은 2026-12-27에 추가 확인했다.",
       "programs": [
         {
           "drug": "talquetamab (TALVEY)",
@@ -2213,15 +2251,21 @@
           "drug": "IBI3003",
           "company": "Innovent Biologics",
           "modality": "GPRC5D/BCMA/CD3 삼중특이",
-          "highest_phase": "2상",
-          "line": "1회 이상 치료 후, 항CD38 항체 병용",
-          "indication": "재발 또는 불응 다발골수종",
+          "highest_phase": "3상",
+          "line": "3상은 재발 또는 불응(대조 DPd, PVd, SVd). 2상은 항CD38 항체 병용(안전성 도입부는 1회 이상 치료 후, 두 코호트는 신규 진단)",
+          "indication": "재발 또는 불응 다발골수종, 신규 진단 다발골수종(2상)",
           "key_trials": [
-            "NCT07764861"
+            "NCT07623798",
+            "NCT07764861",
+            "NCT07336472",
+            "NCT06083207"
           ],
-          "status": "2상 등록, 모집 전. BCMA 쪽 교차 참조는 TNFRSF17.json",
+          "status": "3상 모집 중(2026-06 개시, 중국, 목표 255명, 1차 평가변수 PFS). 2상은 모집 전. 1/2상 2건 등록",
           "source_ids": [
-            "S35"
+            "S47",
+            "S35",
+            "S48",
+            "S49"
           ],
           "variant_ids": [
             "V1"
@@ -3128,12 +3172,13 @@
       {
         "question": "CAR-T와 삼중특이는 이미 검증되었는가.",
         "answer_logic": {
-          "text": "Arlo-cel은 등록용 2상 1차 평가변수 충족이 발표되었으나 수치는 미확인이고 대조군 비교 3상이 진행 중이다. 삼중특이는 1상 이하다.",
+          "text": "Arlo-cel은 등록용 2상 1차 평가변수 충족이 발표되었으나 수치는 미확인이고 대조군 비교 3상이 진행 중이다. 삼중특이는 IBI3003이 3상(NCT07623798)에 들어갔으나 결과가 없다.",
           "kind": "company",
           "certainty": "confirmed",
           "source_ids": [
             "S6",
-            "S29"
+            "S29",
+            "S47"
           ]
         },
         "source_ids": [
