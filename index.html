@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -70,7 +70,8 @@ input[type=search]:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3
 /* 홈 */
 .home .bar .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px) minmax(0,1fr);column-gap:16px}
 .home .ac-w{position:relative;min-width:0}
-.count{justify-self:end}
+.hr{justify-self:end;display:flex;align-items:center;gap:8px}
+[data-lang]{white-space:nowrap;font-size:13px}
 .count{font-size:13px;color:var(--mut);white-space:nowrap;text-align:right}
 .fbar{display:flex;align-items:center;gap:8px;padding:12px 0;flex-wrap:wrap}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--line2);border-radius:var(--r);background:var(--surface);box-shadow:var(--sh-s);font-size:13px;white-space:nowrap;transition:background var(--fast),color var(--fast),border-color var(--fast),transform var(--fast)}
@@ -110,6 +111,8 @@ table.list{width:100%;border-collapse:separate;border-spacing:0;table-layout:fix
 .m.no b{font-weight:500;color:var(--mut)}
 .m b{font-size:12px;font-weight:650}
 .pill{display:inline-block;min-width:26px;text-align:center;padding:0 7px;border-radius:6px;font-size:12px;font-weight:700;line-height:1.75;white-space:nowrap}
+html[lang=en] .banner::before{content:"Draft"}
+html[lang=en] .rrow{grid-template-columns:30px 62px minmax(0,1fr)}
 .g-상{background:var(--acc);color:#fff}.g-중{background:var(--mid);color:var(--mid-ink)}.g-하{background:var(--acc-soft);color:var(--mid-ink)}
 .g-none{background:var(--surface);color:var(--mut);border:1px dashed #9a9ba6}
 .pill.lg{font-size:14px;padding:1px 10px}
@@ -360,9 +363,14 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
   .list .cg .m{display:flex;flex-direction:column;gap:3px;padding-top:3px}
   .list .cg .m .s{grid-template-columns:repeat(3,6px);height:11px}
   .list .cg .m b{font-size:11px;line-height:12px;color:var(--mut)}
+  html[lang=en] .list .cg .m b{font-size:9.5px;letter-spacing:-.02em}
 }
 @media (max-width:399px){
   .fbar select{flex:1 1 140px}
+  html[lang=en] .axes button{padding-left:8px;padding-right:2px}
+  html[lang=en] .axes .m{gap:4px}
+  html[lang=en] .axes .m .s{grid-template-columns:repeat(3,6px)}
+  html[lang=en] .axes .m b{font-size:13px}
 }
 @media (max-width:359px){
   .here{display:none}
@@ -400,23 +408,32 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
 </style>
 </head>
 <body>
-<a class="skip" href="#app" id="skip">본문으로 건너뛰기</a>
+<a class="skip" href="#app" id="skip">Skip to content</a>
 <div class="progress" id="prog" aria-hidden="true"></div>
-<div class="banner">등급과 한 줄 판단은 모두 제안이며 사용자 확정 전 상태(초안)입니다. 조회 전용 화면입니다.</div>
+<div class="banner" id="banner">Grades and one-line judgements are proposals pending confirmation. View only.</div>
 <main id="app" tabindex="-1"></main>
-<footer class="wrap foot attr">자료: <a href="https://platform.opentargets.org/" target="_blank" rel="noopener noreferrer">Open Targets Platform</a> (CC0 1.0), Ensembl, UniProt (CC BY 4.0). <a href="https://github.com/schung-pixel/target-kb/blob/main/DATA-LICENSE.md" target="_blank" rel="noopener noreferrer">자료 이용조건</a></footer>
+<footer class="wrap foot attr"><span id="srcl">Data:</span> <a href="https://platform.opentargets.org/" target="_blank" rel="noopener noreferrer">Open Targets Platform</a> (CC0 1.0), Ensembl, UniProt (CC BY 4.0). <a href="https://github.com/schung-pixel/target-kb/blob/main/DATA-LICENSE.md" target="_blank" rel="noopener noreferrer" id="lic">Data license</a></footer>
 <div class="wrap off" id="off" role="status"></div>
 <dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<script src="i18n.js"></script>
 <script src="ot.js"></script>
 <script>
 "use strict";
-const AX=[["v","검증 수준","상=높음","검증"],["c","경쟁 강도","상=치열","경쟁"],["sf","안전성","상=양호","안전"],["df","차별화 여지","상=여지 큼","차별"]];
-const PL=[["g","인간 유전학"],["p","전임상"],["pc","임상 PoC"]];
-function support(x){return x?`<div class="st" style="margin-top:8px"><b>적응증 유전 지지: ${esc(x.value)}</b>${chips(x.source_ids)}<div class="sub">${esc(x.note)}</div></div>`:""}
-const SEC=["요약","타깃 이해","타당성","약물화 가능성","경쟁","가치와 회수","참고"];
+if(!I18N.en){
+  document.querySelector("#skip").textContent="본문으로 건너뛰기";
+  document.querySelector("#banner").textContent="등급과 한 줄 판단은 모두 제안이며 사용자 확정 전 상태(초안)입니다. 조회 전용 화면입니다.";
+  document.querySelector("#srcl").textContent="자료:";
+  document.querySelector("#lic").textContent="자료 이용조건";
+}
+const tr=I18N.tr;
+const AX=[["v",L("검증 수준","Validation"),L("상=높음","High=strong"),L("검증","Val")],["c",L("경쟁 강도","Competition"),L("상=치열","High=crowded"),L("경쟁","Comp")],["sf",L("안전성","Safety"),L("상=양호","High=favorable"),L("안전","Safe")],["df",L("차별화 여지","Differentiation"),L("상=여지 큼","High=more room"),L("차별","Diff")]];
+const PL=[["g",L("인간 유전학","Human genetics")],["p",L("전임상","Preclinical")],["pc",L("임상 PoC","Clinical PoC")]];
+const LANGBTN=()=>`<button type="button" class="btn ghost" data-lang lang="${I18N.en?"ko":"en"}" aria-label="${I18N.en?"한국어로 보기":"View in English"}">${I18N.en?"한국어":"EN"}</button>`;
+function support(x){return x?`<div class="st" style="margin-top:8px"><b>${L("적응증 유전 지지","Genetic support for indications")}: ${esc(x.value)}</b>${chips(x.source_ids)}<div class="sub">${esc(x.note)}</div></div>`:""}
+const SEC=L(["요약","타깃 이해","타당성","약물화 가능성","경쟁","가치와 회수","참고"],["Summary","Target","Validity","Druggability","Competition","Value","References"]);
 const AXKEY={v:"validation_level",c:"competition",sf:"safety",df:"differentiation"};
-const LBL={holder:"권리자",subject:"대상",expiry:"만료",number_or_family:"번호 또는 패밀리",name:"이름",stage:"단계",regions:"지역",evidence_level:"근거 수준",drug:"약물",company:"회사",modality:"모달리티",highest_phase:"최고 단계",line:"치료 라인",indication:"적응증",status:"상태",event:"사건",expected_date:"예상 시기",basis:"근거",licensor:"양도",licensee:"양수",date:"일자",asset:"자산",upfront:"선급금",milestones:"마일스톤",value_total:"총액",deal_type:"구조",rate:"빈도",attribution:"귀속",country:"국가",funding:"자금",trial_id:"시험",regimen:"요법",question:"질문",answer_logic:"답변 논리",binding_site:"결합 부위",resistance:"내성",assessment:"평가",program:"프로그램",reason:"사유",stage_stopped:"중단 단계",value:"값",unit:"단위",arm:"투여군",population:"대상",comparator:"대조",ci:"신뢰구간",certainty:"확실성",note:"비고",pmid:"PMID",title:"제목",why:"의의",tool:"도구",purpose:"용도",limit:"한계",kind:"구분",text:"내용",source_ids:"출처",metrics:"지표",comparability:"비교 범위",effect_measure:"효과 지표",toxicity:"독성",criterion:"기준",assay:"검사법",type:"유형",vendor_or_source:"공급사 또는 출처",listing:"상장 여부",numerator:"분자",denominator:"분모",open_targets:"Open Targets",clinicaltrials_gov_accessed:"ClinicalTrials.gov 조회일",pubmed_searched:"PubMed 검색일",fda_label_effective:"FDA 라벨 기준일",pathway_db:"경로 DB",reactome:"Reactome",signor:"SIGNOR",wikipathways:"WikiPathways"};
-const CMP={within_trial:"같은 임상 안의 비교",cross_trial_not_comparable:"임상 간 직접 비교 불가",single_arm:"단일군 수치"};
+const LBL=L({holder:"권리자",subject:"대상",expiry:"만료",number_or_family:"번호 또는 패밀리",name:"이름",stage:"단계",regions:"지역",evidence_level:"근거 수준",drug:"약물",company:"회사",modality:"모달리티",highest_phase:"최고 단계",line:"치료 라인",indication:"적응증",status:"상태",event:"사건",expected_date:"예상 시기",basis:"근거",licensor:"양도",licensee:"양수",date:"일자",asset:"자산",upfront:"선급금",milestones:"마일스톤",value_total:"총액",deal_type:"구조",rate:"빈도",attribution:"귀속",country:"국가",funding:"자금",trial_id:"시험",regimen:"요법",question:"질문",answer_logic:"답변 논리",binding_site:"결합 부위",resistance:"내성",assessment:"평가",program:"프로그램",reason:"사유",stage_stopped:"중단 단계",value:"값",unit:"단위",arm:"투여군",population:"대상",comparator:"대조",ci:"신뢰구간",certainty:"확실성",note:"비고",pmid:"PMID",title:"제목",why:"의의",tool:"도구",purpose:"용도",limit:"한계",kind:"구분",text:"내용",source_ids:"출처",metrics:"지표",comparability:"비교 범위",effect_measure:"효과 지표",toxicity:"독성",criterion:"기준",assay:"검사법",type:"유형",vendor_or_source:"공급사 또는 출처",listing:"상장 여부",numerator:"분자",denominator:"분모",open_targets:"Open Targets",clinicaltrials_gov_accessed:"ClinicalTrials.gov 조회일",pubmed_searched:"PubMed 검색일",fda_label_effective:"FDA 라벨 기준일",pathway_db:"경로 DB",reactome:"Reactome",signor:"SIGNOR",wikipathways:"WikiPathways"},{holder:"Holder",subject:"Subject",expiry:"Expiry",number_or_family:"Number or family",name:"Name",stage:"Stage",regions:"Regions",evidence_level:"Evidence level",drug:"Drug",company:"Company",modality:"Modality",highest_phase:"Highest phase",line:"Line of therapy",indication:"Indication",status:"Status",event:"Event",expected_date:"Expected timing",basis:"Basis",licensor:"Licensor",licensee:"Licensee",date:"Date",asset:"Asset",upfront:"Upfront",milestones:"Milestones",value_total:"Total value",deal_type:"Structure",rate:"Rate",attribution:"Attribution",country:"Country",funding:"Funding",trial_id:"Trial",regimen:"Regimen",question:"Question",answer_logic:"Answer logic",binding_site:"Binding site",resistance:"Resistance",assessment:"Assessment",program:"Program",reason:"Reason",stage_stopped:"Stage stopped",value:"Value",unit:"Unit",arm:"Arm",population:"Population",comparator:"Comparator",ci:"Confidence interval",certainty:"Certainty",note:"Note",pmid:"PMID",title:"Title",why:"Why it matters",tool:"Tool",purpose:"Purpose",limit:"Limitation",kind:"Kind",text:"Text",source_ids:"Sources",metrics:"Metrics",comparability:"Comparability",effect_measure:"Effect measure",toxicity:"Toxicity",criterion:"Criterion",assay:"Assay",type:"Type",vendor_or_source:"Vendor or source",listing:"Listing",numerator:"Numerator",denominator:"Denominator",open_targets:"Open Targets",clinicaltrials_gov_accessed:"ClinicalTrials.gov accessed",pubmed_searched:"PubMed searched",fda_label_effective:"FDA label effective",pathway_db:"Pathway databases",reactome:"Reactome",signor:"SIGNOR",wikipathways:"WikiPathways"});
+const CMP=L({within_trial:"같은 임상 안의 비교",cross_trial_not_comparable:"임상 간 직접 비교 불가",single_arm:"단일군 수치"},{within_trial:"Comparison within one trial",cross_trial_not_comparable:"Cross-trial figures, not directly comparable",single_arm:"Single-arm figure"});
 const ICON={
   back:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>',
   next:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>',
@@ -429,7 +446,8 @@ const ICON={
 };
 let IDX=null,CUR=null,SRC={},F={q:"",f:{},sort:"s"};
 const $=s=>document.querySelector(s);
-const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const raw=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc=s=>raw(tr(s==null?"":s));
 const reduced=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const gcls=g=>g==="상"||g==="중"||g==="하"?"g-"+g:"g-none";
 const pill=(g,lg)=>`<span class="pill ${gcls(g)}${lg?" lg":""}">${esc(g)}</span>`;
@@ -440,7 +458,7 @@ function meter(g){
   if(!n)return `<span class="m no" role="img" aria-label="${esc(g)}"><b aria-hidden="true">${esc(g)}</b></span>`;
   return `<span class="m" role="img" aria-label="${esc(g)}"><span class="s" aria-hidden="true">${[1,2,3].map(i=>`<i${i<=n?' class="f"':""}></i>`).join("")}</span><b aria-hidden="true">${esc(g)}</b></span>`;
 }
-function chips(ids){return (ids||[]).map(i=>`<button type="button" class="src" data-src="${esc(i)}" aria-haspopup="dialog" aria-label="출처 ${esc(i)} 보기">[${esc(i)}]</button>`).join("")}
+function chips(ids){return (ids||[]).map(i=>`<button type="button" class="src" data-src="${esc(i)}" aria-haspopup="dialog" aria-label="${L(`출처 ${esc(i)} 보기`,`View source ${esc(i)}`)}">[${esc(i)}]</button>`).join("")}
 
 // ---- 대화창. 뒤로 가기를 누르면 화면은 두고 창만 닫는다 ----
 function openDlg(html,cls){
@@ -456,30 +474,31 @@ $("#dlg").addEventListener("close",()=>{
 window.addEventListener("popstate",()=>{if(!(history.state&&history.state.dlg))closeDlg()});
 function showSrc(id){
   const x=SRC[id]||{};
-  openDlg(`<h2 id="dlgt">출처 ${esc(id)}</h2><p>${esc(x.title||"출처 정보가 없습니다.")}</p><dl class="kv"><dt>유형</dt><dd>${esc(x.type||"미확인")}</dd><dt>식별자</dt><dd>${esc(x.value||"미확인")}</dd><dt>조회일</dt><dd>${esc(x.accessed||"미확인")}</dd></dl><div class="act">${x.url?`<a class="btn pri" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">원문 열기 (새 창)</a>`:""}<button type="button" class="btn" data-close>닫기</button></div>`);
+  openDlg(`<h2 id="dlgt">${L("출처","Source")} ${esc(id)}</h2><p>${esc(x.title||L("출처 정보가 없습니다.","No source information."))}</p><dl class="kv"><dt>${L("유형","Type")}</dt><dd>${esc(x.type||"미확인")}</dd><dt>${L("식별자","Identifier")}</dt><dd>${esc(x.value||"미확인")}</dd><dt>${L("조회일","Accessed")}</dt><dd>${esc(x.accessed||"미확인")}</dd></dl><div class="act">${x.url?`<a class="btn pri" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${L("원문 열기 (새 창)","Open original (new window)")}</a>`:""}<button type="button" class="btn" data-close>${L("닫기","Close")}</button></div>`);
 }
 
-const KIND={fact:"사실",company:"회사 발표",analysis:"분석"};
+const KIND=L({fact:"사실",company:"회사 발표",analysis:"분석"},{fact:"Fact",company:"Company claim",analysis:"Analysis"});
 function st(x){
   if(x==null)return"";
   if(typeof x==="string")return `<div class="st">${esc(x)}</div>`;
   if(x.text!==undefined&&x.kind){
     let t="";
     if(x.kind!=="fact")t+=`<span class="tag">${KIND[x.kind]||x.kind}</span>`;
-    if(x.certainty==="estimate")t+=`<span class="tag e">추정</span>`;
-    if(x.certainty==="unverified")t+=`<span class="tag u">미확인</span>`;
+    if(x.certainty==="estimate")t+=`<span class="tag e">${L("추정","Estimate")}</span>`;
+    if(x.certainty==="unverified")t+=`<span class="tag u">${L("미확인","Unverified")}</span>`;
     return `<div class="st">${t}${esc(x.text)}${chips(x.source_ids)}${x.note?`<div class="sub">${esc(x.note)}</div>`:""}</div>`;
   }
   return "";
 }
-const CERT={confirmed:"확인",estimate:"추정",unverified:"미확인"};const cert=c=>esc(CERT[c]||c);
+const CERT={confirmed:"확인",estimate:"추정",unverified:"미확인"};// 영어 표시는 tr이 맡는다
+const cert=c=>esc(CERT[c]||c);
 const isSt=x=>x&&typeof x==="object"&&x.text!==undefined&&x.kind;
 function any(x,d=0){
   if(x==null||x==="")return "";
   if(typeof x!=="object")return `<span>${esc(x)}</span>`;
   if(isSt(x))return st(x);
   if(Array.isArray(x)){
-    if(!x.length)return `<div class="empty">없음</div>`;
+    if(!x.length)return `<div class="empty">${L("없음","None")}</div>`;
     if(x.every(e=>typeof e!=="object"))return `<ul class="l">${x.map(e=>`<li>${esc(e)}</li>`).join("")}</ul>`;
     return x.map(e=>`<div class="box nest">${any(e,d+1)}</div>`).join("");
   }
@@ -487,71 +506,71 @@ function any(x,d=0){
   const sid=x.source_ids?chips(x.source_ids):"";
   // 안쪽에 묶음이 있는 값은 좁은 값 칸 대신 전체 폭에 둔다.
   const wide=v=>typeof v==="object"&&!isSt(v)&&(!Array.isArray(v)||v.some(e=>typeof e==="object"&&!isSt(e)));
-  return `<dl class="kv">${rows.map(([k,v])=>{const c=wide(v)?' class="full"':"";return `<dt${c}>${esc(LBL[k]||k)}</dt><dd${c}>${k==="certainty"?cert(v):k==="comparability"?esc(CMP[v]||v):d>3?esc(JSON.stringify(v)):any(v,d+1)}</dd>`}).join("")}${sid?`<dt>출처</dt><dd>${sid}</dd>`:""}</dl>`;
+  return `<dl class="kv">${rows.map(([k,v])=>{const c=wide(v)?' class="full"':"";return `<dt${c}>${esc(LBL[k]||k)}</dt><dd${c}>${k==="certainty"?cert(v):k==="comparability"?esc(CMP[v]||v):d>3?esc(JSON.stringify(v)):any(v,d+1)}</dd>`}).join("")}${sid?`<dt>${L("출처","Sources")}</dt><dd>${sid}</dd>`:""}</dl>`;
 }
-function list(arr){return (arr||[]).map(st).join("")||`<div class="empty">자료 없음</div>`}
+function list(arr){return (arr||[]).map(st).join("")||`<div class="empty">${L("자료 없음","No data")}</div>`}
 function tbl(h,rows){return `<div class="tbw"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
 function details(title,inner,open,attr){return `<details${open?" open":""}${attr||""}><summary>${title}</summary><div style="padding-top:4px">${inner}</div></details>`}
 function scopeTbl(bs){
   if(!bs||!bs.length)return "";
-  return `<h4>범위별 등급</h4>`+tbl(["범위","등급","근거","대표"],bs.map(b=>[esc(b.scope),pill(b.grade),(b.basis||[]).map(st).join("")+(b.note?`<div class="sub">${esc(b.note)}</div>`:""),b.representative?"대표":""]));
+  return `<h4>${L("범위별 등급","Grades by scope")}</h4>`+tbl(L(["범위","등급","근거","대표"],["Scope","Grade","Basis","Representative"]),bs.map(b=>[esc(b.scope),pill(b.grade),(b.basis||[]).map(st).join("")+(b.note?`<div class="sub">${esc(b.note)}</div>`:""),b.representative?L("대표","Yes"):""]));
 }
 // 최고와 최저를 해당 적응증, 변이, 모달리티 이름과 함께 보인다. shown을 주면 그 등급의 줄에 대표 표시를 붙인다.
-function rangeRows(r,shown){return [["최고",r.highest],["최저",r.lowest]].map(([w,x])=>`<div class="rrow"><span class="w">${w}</span>${pill(x.grade)}<span class="nm">${esc(x.scope)}${x.grade===shown?` <span class="tag">대표</span>`:""}</span></div>`).join("")}
+function rangeRows(r,shown){return [[L("최고","Max"),r.highest],[L("최저","Min"),r.lowest]].map(([w,x])=>`<div class="rrow"><span class="w">${w}</span>${pill(x.grade)}<span class="nm">${esc(x.scope)}${x.grade===shown?` <span class="tag">${L("대표","Shown")}</span>`:""}</span></div>`).join("")}
 function rangeHtml(n){const r=n&&n.grade_range;return r?`<div class="ranges">${rangeRows(r)}</div>`:""}
 function spreadHtml(d){
   const rows=AX.map(([k,l])=>{const n=d.summary.axes[AXKEY[k]],r=n.grade_range;return r&&r.highest.grade!==r.lowest.grade?`<div><dt>${l}</dt><dd>${rangeRows(r,n.grade)}</dd></div>`:""}).join("");
-  return rows?`<dl class="spread" aria-label="적응증, 변이, 모달리티에 따라 갈리는 등급">${rows}</dl>`:"";
+  return rows?`<dl class="spread" aria-label="${L("적응증, 변이, 모달리티에 따라 갈리는 등급","Grades that differ by indication, variant or modality")}">${rows}</dl>`:"";
 }
 function axisFull(n,lab,hint){
-  return `<div class="box nest"><div class="l">${lab}${hint?` (${hint})`:""}</div><div style="margin:6px 0">${pill(n.grade,1)} <span class="sub">제안, 사용자 확정 전</span></div>${rangeHtml(n)}${list(n.rationale)}${(n.counter_evidence||[]).length?`<h4>반대 근거</h4>${list(n.counter_evidence)}`:""}${n.note?`<div class="sub">${esc(n.note)}</div>`:""}${scopeTbl(n.by_scope)}</div>`;
+  return `<div class="box nest"><div class="l">${lab}${hint?` (${hint})`:""}</div><div style="margin:6px 0">${pill(n.grade,1)} <span class="sub">${L("제안, 사용자 확정 전","Proposed, not yet confirmed")}</span></div>${rangeHtml(n)}${list(n.rationale)}${(n.counter_evidence||[]).length?`<h4>${L("반대 근거","Counter-evidence")}</h4>${list(n.counter_evidence)}`:""}${n.note?`<div class="sub">${esc(n.note)}</div>`:""}${scopeTbl(n.by_scope)}</div>`;
 }
 function secs(d){
   const s=d.summary,tu=d.target_understanding,v=d.validity,dr=d.druggability,c=d.competition,vr=d.value_and_return,rf=d.reference;
   const out=[];
   // 1
-  out.push(`<div class="judg"><div class="sub">한 줄 판단 (제안, 사용자 확정 필요)</div>${st(Object.assign({},s.one_line_judgment,{text:String(s.one_line_judgment.text).replace(/^제안, 사용자 확정 필요: /,"")}))}</div>
-  <h3>주요 위험</h3>${list(s.key_risks)}<h3>다음 촉매</h3>${tbl(["사건","시기","확실성"],(s.next_catalysts||[]).map(e=>[esc(e.event)+chips(e.source_ids),esc(e.expected_date),cert(e.certainty)]))}
-  <h3>축별 근거</h3>${AX.map(([k,l,h])=>details(`${l} ${pill(s.axes[AXKEY[k]].grade)}`,axisFull(s.axes[AXKEY[k]],l,h),false,` id="ax-${k}"`)).join("")}
-  ${d.variants&&d.variants.length?`<h3>변이 목록</h3>`+tbl(["ID","이름","구분","설명"],d.variants.map(x=>[esc(x.id),esc(x.name),esc(x.category),st(x.description)])):""}`);
+  out.push(`<div class="judg"><div class="sub">${L("한 줄 판단 (제안, 사용자 확정 필요)","One-line judgement (proposed, needs confirmation)")}</div>${st(Object.assign({},s.one_line_judgment,{text:String(tr(s.one_line_judgment.text)).replace(/^(제안, 사용자 확정 필요|Proposed, user confirmation required): /,"")}))}</div>
+  <h3>${L("주요 위험","Key risks")}</h3>${list(s.key_risks)}<h3>${L("다음 촉매","Next catalysts")}</h3>${tbl(L(["사건","시기","확실성"],["Event","Timing","Certainty"]),(s.next_catalysts||[]).map(e=>[esc(e.event)+chips(e.source_ids),esc(e.expected_date),cert(e.certainty)]))}
+  <h3>${L("축별 근거","Evidence by axis")}</h3>${AX.map(([k,l,h])=>details(`${l} ${pill(s.axes[AXKEY[k]].grade)}`,axisFull(s.axes[AXKEY[k]],l,h),false,` id="ax-${k}"`)).join("")}
+  ${d.variants&&d.variants.length?`<h3>${L("변이 목록","Variants")}</h3>`+tbl(L(["ID","이름","구분","설명"],["ID","Name","Category","Description"]),d.variants.map(x=>[esc(x.id),esc(x.name),esc(x.category),st(x.description)])):""}`);
   // 2
   const ms=tu.modulation_effects||{};
-  out.push(`<h3 style="margin-top:0">정체</h3>${list(tu.identity)}<h3>생리 기능</h3>${list(tu.physiological_role)}<h3>병리 기전</h3>${list(tu.pathologic_mechanism)}
-  <h3>원인 질환 (유전적 근거)</h3>${tbl(["질환","근거 수준","근거"],(tu.causal_diseases||[]).map(x=>[esc(x.name),esc(x.evidence_level),st(x.basis)]))||""}
-  <h3>치료 적응증</h3>${tbl(["적응증","단계","근거"],(tu.therapeutic_indications||[]).map(x=>[esc(x.name),esc(x.stage)+(x.regions?`<div class="sub">${esc(x.regions.join(", "))}</div>`:""),st(x.basis)]))}
-  <h3>치료 원리</h3>${list(tu.therapeutic_principle)}
-  <h3>조절 효과</h3>${Object.entries(ms).map(([k,a])=>details(esc(LBL[k]||{direct_binders:"직접 결합체",pathways:"경로",mouse_phenotypes:"마우스 표현형",cell_line_dependency:"세포주 의존성",expected_by_modality:"모달리티별 기대 효과",key_downstream:"주요 하위 인자",pd_marker_candidates:"PD 마커 후보",bypass_and_compensation:"우회와 보상"}[k]||k),any(a))).join("")}
-  <h3>하위 신호 경로</h3>${list(tu.downstream_signaling&&tu.downstream_signaling.core_axis)}${tu.downstream_signaling&&tu.downstream_signaling.auto_network&&(tu.downstream_signaling.auto_network.edges||[]).length?details("자동 생성 간선 ("+tu.downstream_signaling.auto_network.edges.length+"건, "+esc(tu.downstream_signaling.auto_network.note||"")+")",tbl(["출발","도착","효과","DB"],tu.downstream_signaling.auto_network.edges.map(e=>[esc(e.source),esc(e.target),esc(e.effect),esc(e.db)+" "+esc(e.db_id||"")]))):""}`);
+  out.push(`<h3 style="margin-top:0">${L("정체","Identity")}</h3>${list(tu.identity)}<h3>${L("생리 기능","Physiological role")}</h3>${list(tu.physiological_role)}<h3>${L("병리 기전","Pathologic mechanism")}</h3>${list(tu.pathologic_mechanism)}
+  <h3>${L("원인 질환 (유전적 근거)","Causal diseases (genetic evidence)")}</h3>${tbl(L(["질환","근거 수준","근거"],["Disease","Evidence level","Basis"]),(tu.causal_diseases||[]).map(x=>[esc(x.name),esc(x.evidence_level),st(x.basis)]))||""}
+  <h3>${L("치료 적응증","Therapeutic indications")}</h3>${tbl(L(["적응증","단계","근거"],["Indication","Stage","Basis"]),(tu.therapeutic_indications||[]).map(x=>[esc(x.name),esc(x.stage)+(x.regions?`<div class="sub">${esc(x.regions.map(tr).join(", "))}</div>`:""),st(x.basis)]))}
+  <h3>${L("치료 원리","Therapeutic principle")}</h3>${list(tu.therapeutic_principle)}
+  <h3>${L("조절 효과","Effects of modulation")}</h3>${Object.entries(ms).map(([k,a])=>details(esc(LBL[k]||L({direct_binders:"직접 결합체",pathways:"경로",mouse_phenotypes:"마우스 표현형",cell_line_dependency:"세포주 의존성",expected_by_modality:"모달리티별 기대 효과",key_downstream:"주요 하위 인자",pd_marker_candidates:"PD 마커 후보",bypass_and_compensation:"우회와 보상"},{direct_binders:"Direct binders",pathways:"Pathways",mouse_phenotypes:"Mouse phenotypes",cell_line_dependency:"Cell line dependency",expected_by_modality:"Expected effect by modality",key_downstream:"Key downstream nodes",pd_marker_candidates:"PD marker candidates",bypass_and_compensation:"Bypass and compensation"})[k]||k),any(a))).join("")}
+  <h3>${L("하위 신호 경로","Downstream signaling")}</h3>${list(tu.downstream_signaling&&tu.downstream_signaling.core_axis)}${tu.downstream_signaling&&tu.downstream_signaling.auto_network&&(tu.downstream_signaling.auto_network.edges||[]).length?details(L("자동 생성 간선 (","Auto-generated edges (")+tu.downstream_signaling.auto_network.edges.length+L("건, ",", ")+esc(tu.downstream_signaling.auto_network.note||"")+")",tbl(L(["출발","도착","효과","DB"],["From","To","Effect","DB"]),tu.downstream_signaling.auto_network.edges.map(e=>[esc(e.source),esc(e.target),esc(e.effect),esc(e.db)+" "+esc(e.db_id||"")]))):""}`);
   // 3
-  out.push(`<div class="sub" style="margin-bottom:8px">인간 유전학 등급은 유전자와 질환의 인과를 뜻합니다. 치료 적응증을 지지하는 유전 근거는 따로 표시합니다.</div><div class="boxes">${PL.map(([k,l])=>{const p=v[{g:"human_genetics",p:"preclinical",pc:"clinical_poc"}[k]];return `<div class="box"><div class="l">${l}</div><div style="margin-top:6px">${pill(p.grade,1)}</div>${rangeHtml(p)}${support(p.indication_support)}</div>`}).join("")}</div>
-  ${PL.map(([k,l])=>{const p=v[{g:"human_genetics",p:"preclinical",pc:"clinical_poc"}[k]];return details(`${l} ${pill(p.grade)} 근거`,axisFull(p,l,""))}).join("")}
-  <h3>상충 근거</h3>${list(v.conflicting_evidence)}<h3>열린 질문</h3>${list(v.open_questions)}<h3>동물 모델 한계</h3>${list(v.animal_model_limits)}<h3>종간 차이</h3>${list(v.cross_species)}<h3>PD 마커</h3>${list(v.pd_markers)}`);
+  out.push(`<div class="sub" style="margin-bottom:8px">${L("인간 유전학 등급은 유전자와 질환의 인과를 뜻합니다. 치료 적응증을 지지하는 유전 근거는 따로 표시합니다.","The human genetics grade refers to gene-disease causality. Genetic support for therapeutic indications is shown separately.")}</div><div class="boxes">${PL.map(([k,l])=>{const p=v[{g:"human_genetics",p:"preclinical",pc:"clinical_poc"}[k]];return `<div class="box"><div class="l">${l}</div><div style="margin-top:6px">${pill(p.grade,1)}</div>${rangeHtml(p)}${support(p.indication_support)}</div>`}).join("")}</div>
+  ${PL.map(([k,l])=>{const p=v[{g:"human_genetics",p:"preclinical",pc:"clinical_poc"}[k]];return details(`${l} ${pill(p.grade)} ${L("근거","evidence")}`,axisFull(p,l,""))}).join("")}
+  <h3>${L("상충 근거","Conflicting evidence")}</h3>${list(v.conflicting_evidence)}<h3>${L("열린 질문","Open questions")}</h3>${list(v.open_questions)}<h3>${L("동물 모델 한계","Animal model limitations")}</h3>${list(v.animal_model_limits)}<h3>${L("종간 차이","Cross-species differences")}</h3>${list(v.cross_species)}<h3>${L("PD 마커","PD markers")}</h3>${list(v.pd_markers)}`);
   // 4
   const sf=dr.safety||{},is=dr.indication_and_selection||{};
-  out.push(`<h3 style="margin-top:0">모달리티 적합성</h3>${(dr.modality_fit||[]).map(m=>details(esc(m.modality),any(Object.fromEntries(Object.entries(m).filter(([k])=>k!=="modality")))) ).join("")}
-  <h3>안전성</h3><h4>정상 조직 발현</h4>${list(sf.normal_tissue_expression)}<h4>표적 기인 독성</h4>${list(sf.on_target_toxicity)}<h4>계열 독성</h4>${list(sf.class_toxicity)}<h4>치료역</h4>${any(sf.therapeutic_window)}
-  <h4>독성 항목</h4>${tbl(["항목","빈도","귀속","약물"],(sf.toxicity_items||[]).map(t=>[esc(t.event)+(t.basis?st(t.basis):""),esc(t.rate),esc(t.attribution),esc(t.drug)]))}
-  <h3>적응증과 환자 선택</h3><h4>유병률</h4>${tbl(["항목","값","대상","확실성"],(is.prevalence||[]).map(m=>[esc(m.name)+chips(m.source_ids),esc(m.value)+" "+esc(m.unit||""),esc(m.population),cert(m.certainty)]))}<h4>바이오마커 기준</h4>${any(is.biomarker_criteria)}<h4>동반진단</h4>${list(is.companion_diagnostics)}<h4>접근 가능 환자</h4>${list(is.addressable_patients)}`);
+  out.push(`<h3 style="margin-top:0">${L("모달리티 적합성","Modality fit")}</h3>${(dr.modality_fit||[]).map(m=>details(esc(m.modality),any(Object.fromEntries(Object.entries(m).filter(([k])=>k!=="modality")))) ).join("")}
+  <h3>${L("안전성","Safety")}</h3><h4>${L("정상 조직 발현","Normal tissue expression")}</h4>${list(sf.normal_tissue_expression)}<h4>${L("표적 기인 독성","On-target toxicity")}</h4>${list(sf.on_target_toxicity)}<h4>${L("계열 독성","Class toxicity")}</h4>${list(sf.class_toxicity)}<h4>${L("치료역","Therapeutic window")}</h4>${any(sf.therapeutic_window)}
+  <h4>${L("독성 항목","Toxicity items")}</h4>${tbl(L(["항목","빈도","귀속","약물"],["Event","Rate","Attribution","Drug"]),(sf.toxicity_items||[]).map(t=>[esc(t.event)+(t.basis?st(t.basis):""),esc(t.rate),esc(t.attribution),esc(t.drug)]))}
+  <h3>${L("적응증과 환자 선택","Indications and patient selection")}</h3><h4>${L("유병률","Prevalence")}</h4>${tbl(L(["항목","값","대상","확실성"],["Item","Value","Population","Certainty"]),(is.prevalence||[]).map(m=>[esc(m.name)+chips(m.source_ids),esc(m.value)+" "+esc(m.unit||""),esc(m.population),cert(m.certainty)]))}<h4>${L("바이오마커 기준","Biomarker criteria")}</h4>${any(is.biomarker_criteria)}<h4>${L("동반진단","Companion diagnostics")}</h4>${list(is.companion_diagnostics)}<h4>${L("접근 가능 환자","Addressable patients")}</h4>${list(is.addressable_patients)}`);
   // 5
   const pg=(c.pipeline&&c.pipeline.programs)||[];
-  out.push(`<div class="sub">기준일 ${esc(c.pipeline.as_of)}. ${esc(c.pipeline.note||"")}</div><h3>파이프라인 (${pg.length}건)</h3>${tbl(["약물","회사","모달리티","단계","상태"],pg.map(p=>[esc(p.drug),esc(p.company),esc(p.modality),esc(p.highest_phase),esc(p.status)+chips(p.source_ids)]))}
-  <h3>선도 자산</h3>${(c.lead_assets||[]).map(a=>details(esc(a.drug)+" "+esc(a.trial_id||""),any(a))).join("")}
-  <h3>표준 치료</h3>${(c.standard_of_care||[]).map(a=>details(esc(a.regimen||""),any(a))).join("")||'<div class="empty">자료 없음</div>'}
-  <h3>실패 사례</h3>${(c.failures||[]).map(a=>details(esc(a.program),any(a))).join("")||'<div class="empty">없음</div>'}<h3>진입 여지</h3>${list(c.entry_window)}`);
+  out.push(`<div class="sub">${L("기준일","As of")} ${esc(c.pipeline.as_of)}. ${esc(c.pipeline.note||"")}</div><h3>${L(`파이프라인 (${pg.length}건)`,`Pipeline (${pg.length})`)}</h3>${tbl(L(["약물","회사","모달리티","단계","상태"],["Drug","Company","Modality","Phase","Status"]),pg.map(p=>[esc(p.drug),esc(p.company),esc(p.modality),esc(p.highest_phase),esc(p.status)+chips(p.source_ids)]))}
+  <h3>${L("선도 자산","Lead assets")}</h3>${(c.lead_assets||[]).map(a=>details(esc(a.drug)+" "+esc(a.trial_id||""),any(a))).join("")}
+  <h3>${L("표준 치료","Standard of care")}</h3>${(c.standard_of_care||[]).map(a=>details(esc(a.regimen||""),any(a))).join("")||`<div class="empty">${L("자료 없음","No data")}</div>`}
+  <h3>${L("실패 사례","Failures")}</h3>${(c.failures||[]).map(a=>details(esc(a.program),any(a))).join("")||`<div class="empty">${L("없음","None")}</div>`}<h3>${L("진입 여지","Room for entry")}</h3>${list(c.entry_window)}`);
   // 6
-  out.push(`<h3 style="margin-top:0">가치 변곡점</h3>${list(vr.value_inflections)}<h3>비상장 개발사</h3>${(vr.private_developers||[]).map(a=>details(esc(a.company)+" ("+esc(a.country||"")+")",any(a))).join("")||'<div class="empty">없음</div>'}
-  <h3>딜</h3>${tbl(["일자","양도","양수","구조","선급금","총액","확실성"],(vr.deals||[]).map(x=>[esc(x.date),esc(x.licensor),esc(x.licensee),esc(x.deal_type||""),esc(x.upfront),esc(x.value_total||""),cert(x.certainty)+chips(x.source_ids)]))}
-  <div class="sub" style="margin-top:6px">딜 자산 설명과 마일스톤은 각 항목의 원자료를 확인하십시오. 패키지 거래와 회사 전체 인수는 타깃 단독 가치가 아닙니다.</div>
+  out.push(`<h3 style="margin-top:0">${L("가치 변곡점","Value inflection points")}</h3>${list(vr.value_inflections)}<h3>${L("비상장 개발사","Private developers")}</h3>${(vr.private_developers||[]).map(a=>details(esc(a.company)+" ("+esc(a.country||"")+")",any(a))).join("")||`<div class="empty">${L("없음","None")}</div>`}
+  <h3>${L("딜","Deals")}</h3>${tbl(L(["일자","양도","양수","구조","선급금","총액","확실성"],["Date","Licensor","Licensee","Structure","Upfront","Total","Certainty"]),(vr.deals||[]).map(x=>[esc(x.date),esc(x.licensor),esc(x.licensee),esc(x.deal_type||""),esc(x.upfront),esc(x.value_total||""),cert(x.certainty)+chips(x.source_ids)]))}
+  <div class="sub" style="margin-top:6px">${L("딜 자산 설명과 마일스톤은 각 항목의 원자료를 확인하십시오. 패키지 거래와 회사 전체 인수는 타깃 단독 가치가 아닙니다.","Check the original source of each deal for asset descriptions and milestones. Package deals and whole-company acquisitions do not represent the value of this target alone.")}</div>
   ${(vr.deals||[]).map(x=>details(esc(x.date)+" "+esc(x.licensor)+" / "+esc(x.licensee),any({asset:x.asset,milestones:x.milestones})) ).join("")}
-  <h3>특허</h3><div class="st"><span class="tag u">${esc(vr.patents_status.status)}</span>${esc(vr.patents_status.note)}</div>${(vr.patents||[]).length?any(vr.patents):""}
-  <h3>논지 훼손 요인</h3>${list(vr.thesis_breakers)}<h3>향후 12개월 일정</h3>${tbl(["사건","시기","확실성"],(vr.calendar_12m||[]).map(e=>[esc(e.event)+chips(e.source_ids),esc(e.expected_date),cert(e.certainty)]))}`);
+  <h3>${L("특허","Patents")}</h3><div class="st"><span class="tag u">${esc(vr.patents_status.status)}</span>${esc(vr.patents_status.note)}</div>${(vr.patents||[]).length?any(vr.patents):""}
+  <h3>${L("논지 훼손 요인","Thesis breakers")}</h3>${list(vr.thesis_breakers)}<h3>${L("향후 12개월 일정","Next 12 months")}</h3>${tbl(L(["사건","시기","확실성"],["Event","Timing","Certainty"]),(vr.calendar_12m||[]).map(e=>[esc(e.event)+chips(e.source_ids),esc(e.expected_date),cert(e.certainty)]))}`);
   // 7
-  out.push(`<h3 style="margin-top:0">확인 질문</h3>${list(rf.dd_questions&&rf.dd_questions.map?rf.dd_questions.map(q=>typeof q==="string"?q:{text:q.question||JSON.stringify(q),kind:"analysis",certainty:"estimate",source_ids:q.source_ids}):[])}
-  <h3>예상 질의와 답변 논리</h3>${(rf.exchange_qa||[]).map(q=>details(esc(q.question),st(q.answer_logic))).join("")}
-  <h3>핵심 논문</h3>${tbl(["PMID","제목","의의"],(rf.key_papers||[]).map(k=>[`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(k.pmid)}/" target="_blank" rel="noopener noreferrer">${esc(k.pmid)}</a>`,esc(k.title),esc(k.why)]))}
-  <h3>조사 도구</h3>${any(rf.research_tools)}
-  <h3>출처 목록 (${d.sources.length}건)</h3>${details("전체 보기",tbl(["ID","유형","제목","조회일"],d.sources.map(s=>[esc(s.id),esc(s.type),s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`:esc(s.title),esc(s.accessed)])))}
-  <h3>자료 기준</h3>${any(d.data_versions)}<div class="sub">상태: ${esc(d.review.status)}. ${esc(d.review.note)}</div>`);
+  out.push(`<h3 style="margin-top:0">${L("확인 질문","Diligence questions")}</h3>${list(rf.dd_questions&&rf.dd_questions.map?rf.dd_questions.map(q=>typeof q==="string"?q:{text:q.question||JSON.stringify(q),kind:"analysis",certainty:"estimate",source_ids:q.source_ids}):[])}
+  <h3>${L("예상 질의와 답변 논리","Anticipated questions and answer logic")}</h3>${(rf.exchange_qa||[]).map(q=>details(esc(q.question),st(q.answer_logic))).join("")}
+  <h3>${L("핵심 논문","Key papers")}</h3>${tbl(L(["PMID","제목","의의"],["PMID","Title","Why it matters"]),(rf.key_papers||[]).map(k=>[`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(k.pmid)}/" target="_blank" rel="noopener noreferrer">${esc(k.pmid)}</a>`,esc(k.title),esc(k.why)]))}
+  <h3>${L("조사 도구","Research tools")}</h3>${any(rf.research_tools)}
+  <h3>${L(`출처 목록 (${d.sources.length}건)`,`Sources (${d.sources.length})`)}</h3>${details(L("전체 보기","View all"),tbl(L(["ID","유형","제목","조회일"],["ID","Type","Title","Accessed"]),d.sources.map(s=>[esc(s.id),esc(s.type),s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`:esc(s.title),esc(s.accessed)])))}
+  <h3>${L("자료 기준","Data versions")}</h3>${any(d.data_versions)}<div class="sub">${L("상태","Status")}: ${esc(d.review.status)}. ${esc(d.review.note)}</div>`);
   return out;
 }
 
@@ -626,8 +645,8 @@ function enhance(root){
       while(n&&n.nodeName!=="H3"){const nx=n.nextSibling;body.appendChild(n);n=nx}
       sm.appendChild(h);d.append(sm,body);
       const len=body.textContent.length;
-      d.open=si===0||len<=1800;
-      if(!d.open)sm.insertAdjacentHTML("beforeend",`<span class="hint">긴 내용, 눌러서 펼치기</span>`);
+      d.open=si===0||len<=L(1800,3600);
+      if(!d.open)sm.insertAdjacentHTML("beforeend",`<span class="hint">${L("긴 내용, 눌러서 펼치기","Long, select to expand")}</span>`);
     });
   });
 }
@@ -641,7 +660,7 @@ function find(q){
   const all=[...document.querySelectorAll("section.sec details")];
   if(OPEN0){instantly(()=>all.forEach((d,i)=>d.open=OPEN0[i]));OPEN0=null}
   const info=$("#fn"),pv=$("#fp"),nx=$("#fx");
-  if(q.length<2){info.textContent=q?"2자 이상":"";pv.disabled=nx.disabled=true;indicator();return}
+  if(q.length<2){info.textContent=q?L("2자 이상","2+ chars"):"";pv.disabled=nx.disabled=true;indicator();return}
   OPEN0=all.map(d=>d.open);
   secsEl().forEach((sec,si)=>{
     const w=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT),nodes=[];
@@ -652,7 +671,7 @@ function find(q){
     if(c)document.querySelectorAll(`.tabs button[data-i="${si}"]`).forEach(e=>e.insertAdjacentHTML("beforeend",`<span class="hit">${c}</span>`));
   });
   pv.disabled=nx.disabled=!HITS.length;
-  if(HITS.length)go(0);else{info.textContent="일치 없음";indicator()}
+  if(HITS.length)go(0);else{info.textContent=L("일치 없음","No match");indicator()}
 }
 function go(i){
   if(!HITS.length)return;
@@ -669,7 +688,7 @@ function setFinding(on){
   if(on)q.focus();else{const had=q.closest(".find").contains(document.activeElement);q.value="";find("");if(had&&mq.matches)$("#fo").focus({preventScroll:true})}
 }
 function axisRow(t){
-  return `<div class="axes">${AX.map(([k,l,h,sh])=>`<div><button type="button" data-ax="${k}" aria-label="${l} ${esc(t[k])}, ${h}, 근거 보기"><span class="l"><span class="only-d">${l} (${h})</span><span class="only-m">${l}</span></span>${meter(t[k])}</button></div>`).join("")}</div>`;
+  return `<div class="axes">${AX.map(([k,l,h,sh])=>`<div><button type="button" data-ax="${k}" aria-label="${l} ${esc(t[k])}, ${h}, ${L("근거 보기","view evidence")}"><span class="l"><span class="only-d">${l} (${h})</span><span class="only-m">${I18N.en&&k==="df"?"Differ.":l}</span></span>${meter(t[k])}</button></div>`).join("")}</div>`;
 }
 function openAxis(k){
   const el=$("#ax-"+k);if(!el)return;markSec(0);
@@ -681,21 +700,23 @@ function paintDetail(sym,d){
   const app=$("#app");
   document.title=sym+" - Target KB";SRC={};d.sources.forEach(s=>SRC[s.id]=s);HITS=[];HI=-1;OPEN0=null;
   const ss=secs(d),i=IDX.targets.findIndex(t=>t.s===sym),t=IDX.targets[i],pv=IDX.targets[i-1],nx=IDX.targets[i+1];
-  const pn=(x,dir)=>x?`<a class="btn ghost" data-pn="${dir}" href="#/t/${esc(x.s)}" aria-label="${dir<0?"이전":"다음"} 타깃 ${esc(x.s)}">${dir<0?ICON.back:""}<span class="only-d">${esc(x.s)}</span>${dir>0?ICON.next:""}</a>`:"";
+  const pn=(x,dir)=>x?`<a class="btn ghost" data-pn="${dir}" href="#/t/${esc(x.s)}" aria-label="${dir<0?L("이전 타깃","Previous target"):L("다음 타깃","Next target")} ${esc(x.s)}">${dir<0?ICON.back:""}<span class="only-d">${esc(x.s)}</span>${dir>0?ICON.next:""}</a>`:"";
   app.innerHTML=`<div class="detail">
-  <div class="bar dbar"><div class="in"><a class="back" href="#/">${ICON.back}목록</a><span class="here" aria-hidden="true">${esc(sym)}</span><span class="grow"></span>
-    <div class="find" role="search"><input type="search" id="fq" placeholder="이 타깃 안에서 검색" aria-label="이 타깃의 전체 절에서 검색" autocomplete="off" enterkeyhint="search"><span class="n" id="fn" role="status"></span><button type="button" class="btn ghost" id="fp" aria-label="이전 검색 결과" disabled>${ICON.up}</button><button type="button" class="btn ghost" id="fx" aria-label="다음 검색 결과" disabled>${ICON.down}</button></div>
-    <button type="button" class="btn ghost only-m" id="fo" aria-label="이 타깃 안에서 검색" aria-expanded="false">${ICON.search}</button>
+  <div class="bar dbar"><div class="in"><a class="back" href="#/">${ICON.back}${L("목록","List")}</a><span class="here" aria-hidden="true">${esc(sym)}</span><span class="grow"></span>
+    <div class="find" role="search"><input type="search" id="fq" placeholder="${L("이 타깃 안에서 검색","Search this target")}" aria-label="${L("이 타깃의 전체 절에서 검색","Search all sections of this target")}" autocomplete="off" enterkeyhint="search"><span class="n" id="fn" role="status"></span><button type="button" class="btn ghost" id="fp" aria-label="${L("이전 검색 결과","Previous match")}" disabled>${ICON.up}</button><button type="button" class="btn ghost" id="fx" aria-label="${L("다음 검색 결과","Next match")}" disabled>${ICON.down}</button></div>
+    <button type="button" class="btn ghost only-m" id="fo" aria-label="${L("이 타깃 안에서 검색","Search this target")}" aria-expanded="false">${ICON.search}</button>
     <span class="pn">${pn(pv,-1)}${pn(nx,1)}</span>
-    <details class="menu"><summary class="btn ghost" aria-label="더보기">${ICON.more}</summary><div class="pop"><button type="button" id="ex">모두 펼치기</button><button type="button" id="co">모두 접기</button><button type="button" id="lv">Open Targets 실시간 자료</button><button type="button" id="pr">인쇄</button></div></details>
+    ${LANGBTN()}
+    <details class="menu"><summary class="btn ghost" aria-label="${L("더보기","More")}">${ICON.more}</summary><div class="pop"><button type="button" id="ex">${L("모두 펼치기","Expand all")}</button><button type="button" id="co">${L("모두 접기","Collapse all")}</button><button type="button" id="lv">${L("Open Targets 실시간 자료","Open Targets live data")}</button><button type="button" id="pr">${L("인쇄","Print")}</button></div></details>
   </div></div>
-  <div class="dmain head"><div class="t"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted">${esc(d.target.approved_name)}</span><span class="tag">${esc(d.review.status)} / 미확정</span></div>
-    <details class="ids" style="border:0;padding:0;margin:2px 0 0"><summary>별칭과 식별자</summary><div>별칭 ${esc((d.target.aliases||[]).join(", "))}. ${esc(d.target.hgnc_id)}, UniProt ${esc((d.target.uniprot||[]).join(", "))}</div></details>
-    ${t?axisRow(t):""}${spreadHtml(d)}</div>
-  <div class="tabs"><div class="sc" aria-label="절">${SEC.map((n,j)=>`<button type="button" id="tb${j}" data-i="${j}">${n}</button>`).join("")}<span class="ind" aria-hidden="true"></span></div></div>
+  <div class="dmain head"><div class="t"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted">${esc(d.target.approved_name)}</span><span class="tag">${esc(d.review.status)} / ${L("미확정","Unconfirmed")}</span></div>
+    <details class="ids" style="border:0;padding:0;margin:2px 0 0"><summary>${L("별칭과 식별자","Aliases and identifiers")}</summary><div>${L("별칭","Aliases")} ${esc((d.target.aliases||[]).map(tr).join(", "))}. ${esc(d.target.hgnc_id)}, UniProt ${esc((d.target.uniprot||[]).join(", "))}</div></details>
+    ${t?axisRow(t):""}${spreadHtml(d)}${I18N.en&&!I18N.hasDict()?`<div class="warn" role="note">English text for this target has not been written yet. The text below is shown in Korean.</div>`:""}</div>
+  <div class="tabs"><div class="sc" aria-label="${L("절","Sections")}">${SEC.map((n,j)=>`<button type="button" id="tb${j}" data-i="${j}">${n}</button>`).join("")}<span class="ind" aria-hidden="true"></span></div></div>
   <div class="dmain main" style="padding-top:0">${ss.map((h,j)=>`<section class="sec" id="s${j}"><h2 id="h${j}" tabindex="-1"><span class="no">${j+1}</span>${SEC[j]}</h2>${h}</section>`).join("")}
-    <details class="ot-live"><summary>Open Targets 실시간 자료</summary><div class="sub ot-rel">조회 중</div><div class="ot-in"></div></details></div></div>`;
+    <details class="ot-live"><summary>${L("Open Targets 실시간 자료","Open Targets live data")}</summary><div class="sub ot-rel">${L("조회 중","Loading")}</div><div class="ot-in"></div></details></div></div>`;
   enhance(app);
+  I18N.mark(app,I18N.hasDict());
   OT.attach(app.querySelector(".ot-live"),d.target.ensembl_gene_id);
   const tabs=[...app.querySelectorAll(".tabs button")];
   tabs.forEach((b,j)=>{b.onclick=()=>{showSec(j,true);if(!mq.matches)$("#h"+j).focus({preventScroll:true})};b.onkeydown=e=>{if(!mq.matches)return;const n={ArrowRight:j+1,ArrowLeft:j-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();const k=(n+tabs.length)%tabs.length;showSec(k,true);tabs[k].focus({preventScroll:true})}});
@@ -712,12 +733,13 @@ function paintDetail(sym,d){
   applyMode();
 }
 function afterDetail(){markSec(0);tabFades();window.scrollTo(0,0);const h=$("h1");if(h)h.focus({preventScroll:true})}
-function paintError(sym){$("#app").innerHTML=`<div class="wrap err" style="padding-top:16px"><a class="back" href="#/">${ICON.back}목록</a><p role="alert">${esc(sym)} 자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.</p></div>`}
+function paintError(sym){$("#app").innerHTML=`<div class="wrap err" style="padding-top:16px"><a class="back" href="#/">${ICON.back}${L("목록","List")}</a><p role="alert">${L(`${esc(sym)} 자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.`,`Could not load ${esc(sym)}. Check your connection.`)}</p></div>`}
 let PRINT=null;
 window.addEventListener("beforeprint",()=>{if(PRINT)return;const a=[...document.querySelectorAll("details:not(.ot-live,.menu)")];PRINT=a.map(d=>[d,d.open]);instantly(()=>a.forEach(d=>d.open=true))});
 window.addEventListener("afterprint",()=>{instantly(()=>(PRINT||[]).forEach(([d,o])=>d.open=o));PRINT=null});
 document.addEventListener("click",e=>{
   const c=e.target.closest("[data-src]");if(c){showSrc(c.dataset.src);return}
+  if(e.target.closest("[data-lang]")){I18N.toggle();return}
   if(e.target.closest("[data-close]")||e.target===$("#dlg")){closeDlg();return}
   const m=$(".menu[open]");if(m&&!m.contains(e.target))m.open=false;
   if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;
@@ -737,9 +759,9 @@ $("#skip").onclick=e=>{e.preventDefault();$("#app").focus()};
 
 // ---- 목록 ----
 const GR=["상","중","하","자료 없음"],ISV=["지지","부분","없음","미확인"];
-const COLS=[["s","타깃"],["v","검증 수준","검증"],["c","경쟁 강도","경쟁"],["sf","안전성","안전"],["df","차별화 여지","차별"],["g","인간 유전학"],["is","유전 지지"],["p","전임상"],["pc","임상 PoC"]];
-const SORTS=[["s","기호순"],["v","검증 수준 높은 순"],["c","경쟁 강도 높은 순"],["sf","안전성 좋은 순"],["df","차별화 여지 큰 순"]];
-const flabel=(k,g)=>k==="is"?`유전 지지 ${g}`:`${COLS.find(c=>c[0]===k)[1]} ${g}`;
+const COLS=[["s",L("타깃","Target")],...AX.map(([k,l,,sh])=>[k,l,sh]),["g",L("인간 유전학","Genetics")],["is",L("유전 지지","Support")],["p",L("전임상","Preclinical")],["pc",L("임상 PoC","Clinical PoC")]];
+const SORTS=L([["s","기호순"],["v","검증 수준 높은 순"],["c","경쟁 강도 높은 순"],["sf","안전성 좋은 순"],["df","차별화 여지 큰 순"]],[["s","By symbol"],["v","Validation, high first"],["c","Competition, high first"],["sf","Safety, best first"],["df","Differentiation, most first"]]);
+const flabel=(k,g)=>k==="is"?`${L("유전 지지","Genetic support")} ${tr(g)}`:`${COLS.find(c=>c[0]===k)[1]} ${tr(g)}`;
 function match(t,skip){
   const q=F.q.trim().toLowerCase();
   if(q&&!(t.s.toLowerCase().includes(q)||t.n.toLowerCase().includes(q)||OT.kbAlias(t.s,q)))return false;
@@ -756,10 +778,10 @@ function sheetHtml(){
   const groups=COLS.slice(1).map(([k,l])=>{
     const base=IDX.targets.filter(t=>match(t,k));
     const opts=(k==="is"?ISV:GR).filter(g=>IDX.targets.some(t=>(k==="is"?t[k]||"미확인":t[k])===g));
-    const chip=(v,label,n)=>`<button type="button" class="chip" data-fk="${k}" data-fv="${esc(v)}" aria-pressed="${v?F.f[k]===v:!F.f[k]}"${v&&!n&&F.f[k]!==v?" disabled":""}>${label}${v?` <span class="n">${n}</span>`:""}</button>`;
-    return `<div class="fg" role="group" aria-label="${l}"><span class="l">${l}</span><div class="o">${chip("","전체")}${opts.map(g=>chip(g,g,base.filter(t=>(k==="is"?t[k]||"미확인":t[k])===g).length)).join("")}</div></div>`;
+    const chip=(v,label,n)=>`<button type="button" class="chip" data-fk="${k}" data-fv="${raw(v)}" aria-pressed="${v?F.f[k]===v:!F.f[k]}"${v&&!n&&F.f[k]!==v?" disabled":""}>${esc(label)}${v?` <span class="n">${n}</span>`:""}</button>`;
+    return `<div class="fg" role="group" aria-label="${l}"><span class="l">${l}</span><div class="o">${chip("",L("전체","All"))}${opts.map(g=>chip(g,g,base.filter(t=>(k==="is"?t[k]||"미확인":t[k])===g).length)).join("")}</div></div>`;
   }).join("");
-  return `<h2 id="dlgt">필터</h2><div class="sub">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 숫자는 고르면 남는 타깃 수입니다.</div>${groups}<div class="act"><button type="button" class="btn" data-clear>초기화</button><button type="button" class="btn pri" data-close>${filtered().length}개 보기</button></div>`;
+  return `<h2 id="dlgt">${L("필터","Filters")}</h2><div class="sub">${L("검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 숫자는 고르면 남는 타깃 수입니다.","High means strong validation, crowded competition, favorable safety and more room to differentiate. Numbers show how many targets remain if selected.")}</div>${groups}<div class="act"><button type="button" class="btn" data-clear>${L("초기화","Reset")}</button><button type="button" class="btn pri" data-close>${L(`${filtered().length}개 보기`,`Show ${filtered().length}`)}</button></div>`;
 }
 function openSheet(){
   openDlg(sheetHtml(),"sheet");
@@ -774,14 +796,14 @@ $("#dlg").addEventListener("click",e=>{
   if(f)f.focus({preventScroll:true});
 });
 function home(){
-  ++SEQ;document.title="Target KB";
+  ++SEQ;I18N.use(null);document.title="Target KB";
   const app=$("#app");
   app.innerHTML=`<div class="home"><header class="bar"><div class="in"><h1 class="logo">Target KB</h1>
-  <div class="ac-w"><input type="search" id="q" placeholder="전 타깃 검색 (기호, 별칭, 명칭)" aria-label="전 타깃 검색" autocomplete="off" value="${esc(F.q)}"><div class="ac" id="ac" hidden></div></div>
-  <span class="count" id="cnt" role="status"></span></div></header>
+  <div class="ac-w"><input type="search" id="q" placeholder="${L("전 타깃 검색 (기호, 별칭, 명칭)","Search all targets (symbol, alias, name)")}" aria-label="${L("전 타깃 검색","Search all targets")}" autocomplete="off" value="${raw(F.q)}"><div class="ac" id="ac" hidden></div></div>
+  <span class="hr"><span class="count" id="cnt" role="status"></span>${LANGBTN()}</span></div></header>
   <div class="wrap"><div class="fbar" id="fbar"></div>
   <div id="res"></div>
-  <p class="legend">검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 적응증, 변이, 모달리티에 따라 등급이 다르면 목록에는 대표 등급만 보입니다. 최고와 최저 등급은 타깃 상세에서 확인합니다.</p></div></div>`;
+  <p class="legend">${L("검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 적응증, 변이, 모달리티에 따라 등급이 다르면 목록에는 대표 등급만 보입니다. 최고와 최저 등급은 타깃 상세에서 확인합니다.","High means strong validation, crowded competition, favorable safety and more room to differentiate. Where grades differ by indication, variant or modality, the list shows the representative grade only. See the target page for the highest and lowest.")}</p></div></div>`;
   $("#q").oninput=e=>{F.q=e.target.value;res()};
   OT.combo($("#q"),$("#ac"),()=>IDX.targets);
   if(F.q)OT.load().then(()=>{if($("#res"))res()});
@@ -791,11 +813,11 @@ function paintBar(){
   const n=Object.keys(F.f).filter(k=>k!=="ap").length,apn=IDX.targets.filter(t=>match(t,"ap")&&t.ap).length;
   const bar=$("#fbar"),x=bar.scrollLeft,foc=bar.contains(document.activeElement)&&document.activeElement.dataset.id;
   // 좁은 화면에서는 정렬을 첫 줄에 두고, 화면 순서와 문서 순서를 같게 한다.
-  const sort=`<select id="so" data-id="so" aria-label="정렬">${SORTS.map(([k,l])=>`<option value="${k}"${F.sort===k?" selected":""}>${l}</option>`).join("")}</select>`;
-  bar.innerHTML=`<button type="button" class="chip${n?" sel":""}" data-id="open" aria-haspopup="dialog">${ICON.filter}필터${n?` ${n}`:""}</button>
-  <button type="button" class="chip" data-id="ap" aria-pressed="${!!F.f.ap}">승인 약물 있음 <span class="n">${apn}</span></button>${mq.matches?sort:""}
-  ${Object.entries(F.f).filter(([k])=>k!=="ap").map(([k,g])=>`<button type="button" class="chip sel" data-id="rm-${k}" aria-label="${esc(flabel(k,g))} 필터 해제">${esc(flabel(k,g))} ${ICON.x}</button>`).join("")}
-  ${Object.keys(F.f).length||F.q?`<button type="button" class="chip" data-id="reset">초기화</button>`:""}
+  const sort=`<select id="so" data-id="so" aria-label="${L("정렬","Sort")}">${SORTS.map(([k,l])=>`<option value="${k}"${F.sort===k?" selected":""}>${l}</option>`).join("")}</select>`;
+  bar.innerHTML=`<button type="button" class="chip${n?" sel":""}" data-id="open" aria-haspopup="dialog">${ICON.filter}${L("필터","Filters")}${n?` ${n}`:""}</button>
+  <button type="button" class="chip" data-id="ap" aria-pressed="${!!F.f.ap}">${L("승인 약물 있음","Has approved drug")} <span class="n">${apn}</span></button>${mq.matches?sort:""}
+  ${Object.entries(F.f).filter(([k])=>k!=="ap").map(([k,g])=>`<button type="button" class="chip sel" data-id="rm-${k}" aria-label="${L(`${esc(flabel(k,g))} 필터 해제`,`Remove filter ${esc(flabel(k,g))}`)}">${esc(flabel(k,g))} ${ICON.x}</button>`).join("")}
+  ${Object.keys(F.f).length||F.q?`<button type="button" class="chip" data-id="reset">${L("초기화","Reset")}</button>`:""}
   ${mq.matches?"":sort}`;
   bar.scrollLeft=x;
   bar.querySelectorAll("button").forEach(b=>b.onclick=()=>{const id=b.dataset.id;
@@ -806,15 +828,15 @@ function paintBar(){
 }
 function res(){
   if(!$("#res"))return;
-  const a=filtered();$("#cnt").textContent=`${a.length} / ${IDX.count}개 타깃`;
+  const a=filtered();$("#cnt").textContent=L(`${a.length} / ${IDX.count}개 타깃`,`${a.length} / ${IDX.count} targets`);
   paintBar();
   const r=$("#res"),foc=r.contains(document.activeElement)&&document.activeElement.dataset.sort;
   const cls=k=>k==="s"?"cs":k==="is"?"ci":["g","p","pc"].includes(k)?"cg cx":"cg";
   const th=([k,l,sh])=>{const sortable=SORTS.some(s=>s[0]===k),inner=sh?`<span class="only-d">${l}</span><span class="only-m">${sh}</span>`:l;
-    return `<th scope="col" class="${cls(k)}"${F.sort===k?` aria-sort="${k==="s"?"ascending":"descending"}"`:""}>${sortable?`<button type="button" data-sort="${k}" aria-label="${l} 순으로 정렬">${inner}${F.sort===k?ICON[k==="s"?"up":"down"]:""}</button>`:inner}</th>`};
-  const row=t=>`<tr data-s="${esc(t.s)}"><td class="cs"><a href="#/t/${esc(t.s)}" data-s="${esc(t.s)}"><span class="sym">${esc(t.s)}</span><span class="gi">유전: ${esc(t.is||"미확인")}</span><span class="sn">${esc(t.n)}</span></a></td><td class="cn">${esc(t.n)}</td>${["v","c","sf","df","g"].map(k=>`<td class="${cls(k)}">${meter(t[k])}</td>`).join("")}<td class="ci">${esc(t.is||"미확인")}</td>${["p","pc"].map(k=>`<td class="${cls(k)}">${meter(t[k])}</td>`).join("")}</tr>`;
-  r.innerHTML=a.length?`<table class="list"><thead><tr>${th(COLS[0])}<th scope="col" class="cn">명칭</th>${COLS.slice(1).map(th).join("")}</tr></thead><tbody>${a.map(row).join("")}</tbody></table>`
-    :`<div class="none-row">${F.q.trim()?"정리 완료 타깃 중에는 조건에 맞는 것이 없습니다. 그 밖의 타깃은 검색창 아래 목록에서 선택하십시오.":"조건에 맞는 타깃이 없습니다. 필터를 하나 해제해 보십시오."}</div>`;
+    return `<th scope="col" class="${cls(k)}"${F.sort===k?` aria-sort="${k==="s"?"ascending":"descending"}"`:""}>${sortable?`<button type="button" data-sort="${k}" aria-label="${L(`${l} 순으로 정렬`,`Sort by ${l}`)}">${inner}${F.sort===k?ICON[k==="s"?"up":"down"]:""}</button>`:inner}</th>`};
+  const row=t=>`<tr data-s="${esc(t.s)}"><td class="cs"><a href="#/t/${esc(t.s)}" data-s="${esc(t.s)}"><span class="sym">${esc(t.s)}</span><span class="gi">${L("유전","Genetic")}: ${esc(t.is||"미확인")}</span><span class="sn">${esc(t.n)}</span></a></td><td class="cn">${esc(t.n)}</td>${["v","c","sf","df","g"].map(k=>`<td class="${cls(k)}">${meter(t[k])}</td>`).join("")}<td class="ci">${esc(t.is||"미확인")}</td>${["p","pc"].map(k=>`<td class="${cls(k)}">${meter(t[k])}</td>`).join("")}</tr>`;
+  r.innerHTML=a.length?`<table class="list"><thead><tr>${th(COLS[0])}<th scope="col" class="cn">${L("명칭","Name")}</th>${COLS.slice(1).map(th).join("")}</tr></thead><tbody>${a.map(row).join("")}</tbody></table>`
+    :`<div class="none-row">${F.q.trim()?L("정리 완료 타깃 중에는 조건에 맞는 것이 없습니다. 그 밖의 타깃은 검색창 아래 목록에서 선택하십시오.","No curated target matches. Pick other targets from the list under the search box."):L("조건에 맞는 타깃이 없습니다. 필터를 하나 해제해 보십시오.","No target matches. Try removing a filter.")}</div>`;
   r.querySelectorAll("tbody tr").forEach(tr=>tr.onclick=e=>{if(!e.target.closest("a")&&!String(window.getSelection()))location.hash="#/t/"+tr.dataset.s});
   r.querySelectorAll("th button").forEach(b=>b.onclick=()=>{F.sort=b.dataset.sort;res()});
   if(foc){const e=r.querySelector(`[data-sort="${foc}"]`);if(e)e.focus({preventScroll:true})}
@@ -851,10 +873,13 @@ function transition(dir,paint,name){
   vt.ready.catch(()=>{});vt.finished.then(done,done);
   return vt.updateCallbackDone;
 }
+let ENS=null;
+async function enList(){if(!ENS){try{const r=await fetch("data/en/index.json");if(r.ok)ENS=await r.json()}catch(e){}}return ENS||[]}
+async function enText(sym){if(!(await enList()).includes(sym))return null;try{const r=await fetch("data/en/"+encodeURIComponent(sym)+".json");return r.ok?await r.json():null}catch(e){return null}}
 const busy=on=>$("#prog").classList.toggle("on",on);
 async function route(forced){
   const my=++ROUTE,live=()=>my===ROUTE;
-  if(!IDX){try{const r=await fetch("data/index.json");if(!r.ok)throw 0;IDX=await r.json()}catch(e){$("#app").innerHTML=`<p class="wrap" role="alert">자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.</p>`;return}}
+  if(!IDX){try{const r=await fetch("data/index.json");if(!r.ok)throw 0;IDX=await r.json()}catch(e){$("#app").innerHTML=`<p class="wrap" role="alert">${L("자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.","Could not load data. Check your connection.")}</p>`;return}}
   OT.setKb(IDX.targets.map(t=>t.s));
   closeDlg();
   const hash=location.hash;
@@ -873,8 +898,10 @@ async function route(forced){
     const seq=++SEQ;CUR=sym;let d=null;
     const slow=setTimeout(()=>busy(true),120);
     try{const r=await fetch("data/targets/"+encodeURIComponent(sym)+".json");if(!r.ok)throw 0;d=await r.json()}catch(e){}
+    const en=d&&I18N.en?await enText(sym):null;
     clearTimeout(slow);busy(false);
     if(!live()||seq!==SEQ)return;
+    I18N.use(en);
     await transition(dir,()=>{if(d){paintDetail(sym,d);afterDetail()}else paintError(sym)},dir==="fwd"&&leavingHome?sym:null);
     indicator();
   }else{
@@ -891,13 +918,14 @@ mq.addEventListener("change",()=>{
   if($(".detail")&&$("#fq").value){$(".detail").classList.toggle("finding",mq.matches);$("#fo").setAttribute("aria-expanded",mq.matches)}
 });
 document.fonts&&document.fonts.ready.then(()=>{if($(".detail"))indicator()});
-const CACHE="tkb-v8";
+const CACHE="tkb-v9";
 async function saveAll(){
   if(!IDX||!("caches" in window))return;
   const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;
   const q=IDX.targets.map(t=>"data/targets/"+encodeURIComponent(t.s)+".json");
   await Promise.all(Array.from({length:4},async()=>{while(i<q.length){const u=q[i++];try{if(navigator.onLine){const r=await fetch(u,{cache:"no-cache"});if(r.ok){await c.put(u,r);n++;continue}}if(await c.match(u))n++}catch(e){if(await c.match(u))n++}}}));
-  el.textContent=`오프라인 저장 ${n} / ${q.length}개`;
+  for(const u of (await enList()).map(s=>"data/en/"+encodeURIComponent(s)+".json")){try{const r=await fetch(u,{cache:"no-cache"});if(r.ok)await c.put(u,r)}catch(e){}}
+  el.textContent=L(`오프라인 저장 ${n} / ${q.length}개`,`Saved offline ${n} / ${q.length}`);
 }
 const ready=route();
 if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){navigator.serviceWorker.register("sw.js").then(()=>navigator.serviceWorker.ready).then(()=>ready).then(saveAll).catch(()=>{})}

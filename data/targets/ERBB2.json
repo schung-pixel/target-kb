@@ -793,14 +793,15 @@
         ]
       },
       {
-        "text": "위식도암에서 pertuzumab(JACOB), trastuzumab emtansine(GATSBY), lapatinib(TyTAN)이 총생존기간 개선에 실패했고 trastuzumab 병용 pembrolizumab(KEYNOTE-811)도 중간 분석에서 총생존기간이 유의하지 않았다. 유방암의 성공을 위식도암으로 그대로 옮길 수 없다.",
+        "text": "위식도암에서 pertuzumab(JACOB), trastuzumab emtansine(GATSBY), lapatinib(TyTAN)이 총생존기간 개선에 실패했고 trastuzumab 병용 pembrolizumab(KEYNOTE-811)도 중간 분석에서는 총생존기간이 유의하지 않았다(최종 분석 위험비 0.80, 95% CI 0.67-0.94). 유방암의 성공을 위식도암으로 그대로 옮길 수 없다.",
         "kind": "fact",
         "certainty": "confirmed",
         "source_ids": [
           "S41",
           "S43",
           "S45",
-          "S18"
+          "S18",
+          "S19"
         ]
       }
     ],
@@ -1939,7 +1940,7 @@
             "db": "reactome",
             "db_id": "R-HSA-8863804",
             "context_dependent": false,
-            "note": "Tyr1248 탈인산화. SIGNOR-277038 점수 0.634."
+            "note": "Tyr1248 탈인산화(Reactome). SIGNOR-277038은 Tyr1196 탈인산화로 기록한다. 점수 0.635."
           },
           {
             "source": "TFAP2",
@@ -2362,11 +2363,12 @@
         ]
       },
       {
-        "text": "KEYNOTE-811은 pembrolizumab 추가로 무진행생존이 개선됐으나(위험비 0.72) 중간 분석에서 총생존기간은 유의하지 않았다(위험비 0.84).",
+        "text": "KEYNOTE-811은 pembrolizumab 추가로 무진행생존이 개선됐으나(위험비 0.72) 중간 분석에서 총생존기간은 유의하지 않았다(위험비 0.84). 등록 자료의 최종 분석에서는 총생존기간 위험비 0.80(95% CI 0.67-0.94, p=0.004), 중앙값 20.0개월 대 16.8개월이다.",
         "kind": "fact",
         "certainty": "confirmed",
         "source_ids": [
-          "S18"
+          "S18",
+          "S19"
         ]
       },
       {
@@ -3539,6 +3541,33 @@
             "certainty": "confirmed",
             "source_ids": [
               "S18"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값(최종 분석)",
+            "value": "20.0",
+            "unit": "개월",
+            "ci": "위험비 0.80, 95% CI 0.67-0.94",
+            "arm": "pembrolizumab 병용",
+            "population": "HER2 양성 위식도암 1차",
+            "trial_id": "NCT03615326",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          {
+            "name": "전체생존 중앙값(최종 분석)",
+            "value": "16.8",
+            "unit": "개월",
+            "arm": "placebo 병용",
+            "population": "같은 시험",
+            "trial_id": "NCT03615326",
+            "comparability": "within_trial",
+            "certainty": "confirmed",
+            "source_ids": [
+              "S19"
             ]
           }
         ]
