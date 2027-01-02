@@ -231,6 +231,19 @@ details.fold{background:none;border:0;border-radius:0;padding:0;margin:18px 0 0}
 .nest{margin:8px 0}
 details:not(.fold) .box{background:none;margin:0;border:0;border-radius:0;padding:0}
 details:not(.fold) .box+.box{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.pw-svg{max-width:520px;border:1px solid var(--line);border-radius:var(--card);overflow:hidden;background:#fff}
+.pw-svg svg{display:block;width:100%;height:auto;font-family:Pretendard,system-ui,sans-serif}
+.pw-lg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin:8px 0 2px}.pw-lg i{display:inline-block;width:9px;height:9px;border-radius:9px;margin-right:5px}
+.pw-list{max-width:760px}
+.pw-row{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;min-height:44px;padding:8px 2px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font-size:14px}
+.pw-row em{font-style:normal;color:var(--acc);white-space:nowrap;font-size:13px}
+.pw-row:hover{background:var(--hover)}
+.pw-more{margin-top:10px}
+.pw-dlg{width:min(1100px,100%);max-width:100%;height:92vh;height:92dvh;max-height:100dvh;padding:0;border:0;border-radius:var(--card);background:var(--surface);color:var(--ink);box-shadow:var(--sh-pop)}
+.pw-dlg[open]{display:flex;flex-direction:column}.pw-dlg::backdrop{background:#0006}
+.pw-top{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}.pw-top b{flex:1;min-width:0;font-size:14px;line-height:1.35}.pw-top .btn{min-width:40px}
+.pw-note,.pw-foot{padding:6px 12px}
+.pw-view{flex:1;min-height:0;overflow:auto;background:#fff;border-block:1px solid var(--line)}.pw-view img{display:block;max-width:none}
 .tbw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--card)}
 .tbw table{border-collapse:collapse;width:100%;min-width:560px}
 .tbw th,.tbw td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px}
@@ -428,6 +441,7 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
 <dialog id="dlg" aria-labelledby="dlgt"></dialog>
 <script src="i18n.js"></script>
 <script src="ot.js"></script>
+<script src="pathway.js"></script>
 <script>
 "use strict";
 if(!I18N.en){
@@ -546,7 +560,7 @@ function secs(d){
   ${d.variants&&d.variants.length?`<h3>${L("변이 목록","Variants")}</h3>`+tbl(L(["ID","이름","구분","설명"],["ID","Name","Category","Description"]),d.variants.map(x=>[esc(x.id),esc(x.name),esc(x.category),st(x.description)])):""}`);
   // 2
   const ms=tu.modulation_effects||{};
-  out.push(`<h3 style="margin-top:0">${L("정체","Identity")}</h3>${list(tu.identity)}<h3>${L("생리 기능","Physiological role")}</h3>${list(tu.physiological_role)}<h3>${L("병리 기전","Pathologic mechanism")}</h3>${list(tu.pathologic_mechanism)}
+  out.push(`<h3 style="margin-top:0">${L("경로 다이어그램","Pathway diagram")}</h3>${PW.block()}<h3>${L("정체","Identity")}</h3>${list(tu.identity)}<h3>${L("생리 기능","Physiological role")}</h3>${list(tu.physiological_role)}<h3>${L("병리 기전","Pathologic mechanism")}</h3>${list(tu.pathologic_mechanism)}
   <h3>${L("원인 질환 (유전적 근거)","Causal diseases (genetic evidence)")}</h3>${tbl(L(["질환","근거 수준","근거"],["Disease","Evidence level","Basis"]),(tu.causal_diseases||[]).map(x=>[esc(x.name),esc(x.evidence_level),st(x.basis)]))||""}
   <h3>${L("치료 적응증","Therapeutic indications")}</h3>${tbl(L(["적응증","단계","근거"],["Indication","Stage","Basis"]),(tu.therapeutic_indications||[]).map(x=>[esc(x.name),esc(x.stage)+(x.regions?`<div class="sub">${esc(x.regions.map(tr).join(", "))}</div>`:""),st(x.basis)]))}
   <h3>${L("치료 원리","Therapeutic principle")}</h3>${list(tu.therapeutic_principle)}
@@ -728,6 +742,7 @@ function paintDetail(sym,d){
     <details class="ot-live"><summary>${L("Open Targets 실시간 자료","Open Targets live data")}</summary><div class="sub ot-rel">${L("조회 중","Loading")}</div><div class="ot-in"></div></details></div></div>`;
   enhance(app);
   I18N.mark(app,I18N.hasDict());
+  PW.curated(app.querySelector(".pw"),d,sym);
   OT.attach(app.querySelector(".ot-live"),d.target.ensembl_gene_id);
   const tabs=[...app.querySelectorAll(".tabs button")];
   tabs.forEach((b,j)=>{b.onclick=()=>{showSec(j,true);if(!mq.matches)$("#h"+j).focus({preventScroll:true})};b.onkeydown=e=>{if(!mq.matches)return;const n={ArrowRight:j+1,ArrowLeft:j-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();const k=(n+tabs.length)%tabs.length;showSec(k,true);tabs[k].focus({preventScroll:true})}});
@@ -932,7 +947,7 @@ mq.addEventListener("change",()=>{
   if($(".detail")&&$("#fq").value){$(".detail").classList.toggle("finding",mq.matches);$("#fo").setAttribute("aria-expanded",mq.matches)}
 });
 document.fonts&&document.fonts.ready.then(()=>{if($(".detail"))indicator()});
-const CACHE="tkb-v10";
+const CACHE="tkb-v11";
 async function saveAll(){
   if(!IDX||!("caches" in window))return;
   const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;

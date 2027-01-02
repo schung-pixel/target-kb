@@ -37,7 +37,14 @@ ChEMBL에서 유래한 약물, 약물화 정보를 다시 쓰는 경우에는 CC
 논문 그림과 문장은 옮기지 않고 직접 정리합니다. 경로 자료는 Reactome, SIGNOR,
 WikiPathways만 쓰며 KEGG는 쓰지 않습니다.
 
-## 5. 유의 사항
+## 5. 경로 다이어그램
+
+| 항목 | 방식 | 조건 |
+|---|---|---|
+| Reactome 경로 목록, 경로도 | 화면을 열 때 reactome.org에서 실시간으로 받음. 저장소에 복제하지 않음 | 자료는 CC0, 그림은 CC BY 4.0. [License](https://reactome.org/license). 타깃 강조 테두리는 이 앱에서 덧그렸다고 표시함 |
+| `data/pathway/nodes.json` | 조절 관계에 나오는 이름의 세포 내 위치(`scripts/build_pathway.py`) | UniProt, CC BY 4.0 |
+
+## 6. 유의 사항
 
 - Open Targets 점수는 임상 성공확률이 아닙니다.
 - 자료는 조회 시점 기준이며 정확성을 보증하지 않습니다.
