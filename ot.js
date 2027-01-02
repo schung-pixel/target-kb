@@ -176,8 +176,10 @@ async function view(app,id,alive){
   <div class="top"><h1 tabindex="-1">${esc(sym)}</h1><span class="muted" id="ot-nm">${esc(r?r.n:"")}</span>${QB}${link(SITE+id,L("Open Targets 원문","Open Targets page"))}${LANGBTN()}</div>
   <div class="sub">${r&&r.al.length?`${L("별칭","Aliases")} ${esc(r.al.join(", "))}. `:""}${esc(id)}${r?`, ${esc(r.b)}`:""}</div>
   ${r&&r.kb?`<div class="st"><a href="#/t/${esc(encodeURIComponent(r.s))}">${L("정리 완료 페이지 보기","View curated page")}</a></div>`:""}
+  <h3>${L("경로","Pathways")}</h3>${PW.block()}<h3>Open Targets</h3>
   <div class="sub" id="ot-rel" style="margin-top:8px">${L("정리와 검토를 거치지 않은 원자료입니다.","Raw data that has not been curated or reviewed.")}</div><div id="ot"></div></div>`;
   app.querySelector("h1").focus({preventScroll:true});window.scrollTo(0,0);
+  PW.live(app.querySelector(".pw"),id);
   panel(app.querySelector("#ot"),id,d=>{
     if(!alive())return;
     app.querySelector("#ot-rel").textContent=`${relText(d)}. ${L("정리와 검토를 거치지 않은 원자료입니다.","Raw data that has not been curated or reviewed.")}`;
