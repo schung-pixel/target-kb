@@ -249,6 +249,17 @@ mark.cur{background:#ffb627;outline:2px solid #6b4b00}
 @keyframes pop{from{opacity:0;transform:translateY(-4px) scale(.98)}}
 @keyframes fade-in{from{opacity:0}}
 .ot-wrap{padding:8px 0 0}
+/* 질환 기점 */
+.dz .wrap,.dz-home .wrap{max-width:1240px}
+.dz-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.dz-grid{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;margin-top:12px;align-items:start}
+.dz-f{background:var(--surface);border:1px solid var(--line);border-radius:var(--card);padding:0 14px;margin:0}
+.dz-fb{padding-bottom:14px}
+.dz-grid .tbw{box-shadow:var(--sh)}
+.dz .dz-fb .fg .chip{min-height:36px}
+.dz-home h2{margin-top:0}
+.dz-home .ac [role=option]{min-height:44px}
+@media (max-width:899px){.dz-grid{grid-template-columns:1fr;gap:10px}}
 
 /* Open Targets 조회 화면 */
 .otv .top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline}
@@ -800,7 +811,7 @@ function home(){
   const app=$("#app");
   app.innerHTML=`<div class="home"><header class="bar"><div class="in"><h1 class="logo">Target KB</h1>
   <div class="ac-w"><input type="search" id="q" placeholder="${L("전 타깃 검색 (기호, 별칭, 명칭)","Search all targets (symbol, alias, name)")}" aria-label="${L("전 타깃 검색","Search all targets")}" autocomplete="off" value="${raw(F.q)}"><div class="ac" id="ac" hidden></div></div>
-  <span class="hr"><span class="count" id="cnt" role="status"></span>${LANGBTN()}</span></div></header>
+  <span class="hr"><a class="btn ghost" href="#/d">${L("질환으로 찾기","By disease")}</a><span class="count" id="cnt" role="status"></span>${LANGBTN()}</span></div></header>
   <div class="wrap"><div class="fbar" id="fbar"></div>
   <div id="res"></div>
   <p class="legend">${L("검증 수준 상=높음, 경쟁 강도 상=치열, 안전성 상=양호, 차별화 여지 상=여지 큼. 적응증, 변이, 모달리티에 따라 등급이 다르면 목록에는 대표 등급만 보입니다. 최고와 최저 등급은 타깃 상세에서 확인합니다.","High means strong validation, crowded competition, favorable safety and more room to differentiate. Where grades differ by indication, variant or modality, the list shows the representative grade only. See the target page for the highest and lowest.")}</p></div></div>`;
@@ -885,11 +896,14 @@ async function route(forced){
   const hash=location.hash;
   if(forced!=="next"&&forced!=="prev"&&hash===PREV)return;
   const dir=forced||direction();
-  const m=hash.match(/^#\/t\/([^/?]+)/),o=hash.match(/^#\/o\/(ENSG\d{11})/);
+  const m=hash.match(/^#\/t\/([^/?]+)/),o=hash.match(/^#\/o\/(ENSG\d{11})/),dz=hash.match(/^#\/d(?:\/([\w:.-]+))?\/?$/);
   const leavingHome=!!$("#res");if(leavingHome)HOMEY=window.scrollY;
   const prevSym=$(".detail")?CUR:null;
   PREV=hash;
-  if(o){
+  if(dz){
+    const seq=++SEQ;
+    await transition(dir,()=>OT.disease($("#app"),dz[1]||null,()=>seq===SEQ));
+  }else if(o){
     ++SEQ;const seq=SEQ;await OT.load();if(!live())return;
     await transition(dir,()=>OT.view($("#app"),o[1],()=>seq===SEQ));
   }else if(m){
@@ -918,7 +932,7 @@ mq.addEventListener("change",()=>{
   if($(".detail")&&$("#fq").value){$(".detail").classList.toggle("finding",mq.matches);$("#fo").setAttribute("aria-expanded",mq.matches)}
 });
 document.fonts&&document.fonts.ready.then(()=>{if($(".detail"))indicator()});
-const CACHE="tkb-v9";
+const CACHE="tkb-v10";
 async function saveAll(){
   if(!IDX||!("caches" in window))return;
   const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;
