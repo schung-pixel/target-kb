@@ -192,6 +192,75 @@ function attach(el,id){
     panel(el.querySelector(".ot-in"),id,d=>{el.querySelector(".ot-rel").textContent=`${relText(d)}. ${L("아래 정리 내용과 기준일이 다를 수 있습니다.","Its date may differ from the curated content below.")}`});
   });
 }
+
+// ---- 질환 기점: 질환을 정하면 연관 타깃 순위표를 실시간으로 받아온다 ----
+Q.dsearch=`query($id:String!){search(queryString:$id,entityNames:["disease"],page:{index:0,size:10}){hits{id name description}}}`;
+Q.dis=`query($id:String!){meta{dataVersion{year month}} disease(efoId:$id){id name therapeuticAreas{name} associatedTargets(page:{index:0,size:100}){count rows{score datatypeScores{id score} target{id approvedSymbol approvedName tractability{modality value}}}}}}`;
+Q.dcand=`query($id:String!){disease(efoId:$id){drugAndClinicalCandidates(page:{index:0,size:400}){count rows{maxClinicalStage drug{mechanismsOfAction{rows{targets{id}}}}}}}}`;
+const ORDER=["APPROVAL","PHASE_4","PREAPPROVAL","PHASE_3","PHASE_2_3","PHASE_2","PHASE_1_2","PHASE_1","EARLY_PHASE_1","IND","PRECLINICAL"];
+const grp=k=>k==null?"none":["APPROVAL","PHASE_4"].includes(k)?"appr":["PREAPPROVAL","PHASE_3","PHASE_2_3"].includes(k)?"p3":"early";
+const DGRP=L({appr:"승인",p3:"3상 이상",early:"2상 이하",none:"약물 없음"},{appr:"Approved",p3:"Phase 3 or later",early:"Phase 2 or earlier",none:"No drug"});
+const EVT=["genetic_association","somatic_mutation","literature","clinical","affected_pathway","animal_model","rna_expression"];
+const dhead=()=>`<header class="bar"><div class="in"><a class="back" href="#/">${ICON.back}<span class="only-d">${L("목록","List")}</span></a><h1 class="logo">Target KB</h1><span class="grow" style="flex:1"></span>${LANGBTN()}</div></header>`;
+function diseaseSearch(app){
+  document.title=L("질환으로 찾기","Find targets by disease")+" - Target KB";
+  app.innerHTML=`<div class="dz-home">${dhead()}<div class="wrap" style="padding-top:20px;max-width:808px"><h2>${L("질환으로 타깃 찾기","Find targets by disease")}</h2>
+  <p class="sub">${L("질환을 고르면 Open Targets 연관 점수 상위 타깃을 실시간으로 보여 줍니다.","Pick a disease to see its top associated targets from Open Targets, queried live.")}</p>
+  <div class="ac-w" style="position:relative;max-width:520px"><input type="search" id="dq" placeholder="${L("질환명 (영어)","Disease name")}" aria-label="${L("질환 검색","Search diseases")}" autocomplete="off"><div class="ac" id="dac" hidden></div></div></div></div>`;
+  const input=app.querySelector("#dq"),box=app.querySelector("#dac");let tm,seq=0;
+  input.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(async()=>{
+    const q=input.value.trim(),my=++seq;if(q.length<2){box.hidden=true;return}
+    box.hidden=false;box.innerHTML=`<div class="ac-n" role="status">${L("검색 중","Searching")}</div>`;
+    try{const d=await gql("dsearch",q);if(my!==seq)return;const h=d.search.hits;
+      box.innerHTML=h.length?`<div role="listbox">${h.map(x=>`<a role="option" href="#/d/${esc(x.id)}"><b style="min-width:0">${esc(x.name)}</b></a>`).join("")}</div>`:`<div class="ac-n">${L("일치하는 질환이 없습니다","No matching disease")}</div>`;
+    }catch(e){if(my===seq)box.innerHTML=`<div class="ac-n" role="alert">${L("Open Targets 자료를 불러오지 못했습니다","Could not load Open Targets data")}</div>`}
+  },250)});
+  input.focus({preventScroll:true});
+}
+async function disease(app,id,alive){
+  if(!id)return diseaseSearch(app);
+  app.innerHTML=`<div>${dhead()}<div class="wrap muted" role="status" style="padding-top:20px">${L("불러오는 중","Loading")}</div></div>`;
+  let d,c=null;
+  try{[d,c]=await Promise.all([gql("dis",id),gql("dcand",id).catch(()=>null)])}catch(e){
+    if(!alive())return;
+    app.innerHTML=`<div>${dhead()}<div class="wrap" style="max-width:808px;padding-top:20px"><div class="warn" role="alert">${L("Open Targets 자료를 불러오지 못했습니다. 연결 상태를 확인하십시오.","Could not load Open Targets data. Check your connection.")}</div><a class="btn" href="#/d">${L("질환 다시 고르기","Choose another disease")}</a></div></div>`;return;
+  }
+  if(!alive())return;
+  const ds=d.disease;
+  if(!ds){app.innerHTML=`<div>${dhead()}<div class="wrap" style="max-width:808px;padding-top:20px">${none(L("해당 질환 자료가 없습니다","No data for this disease"))}<a class="btn" href="#/d">${L("질환 다시 고르기","Choose another disease")}</a></div></div>`;return}
+  document.title=ds.name+" - Target KB";
+  const best=new Map();
+  if(c&&c.disease)c.disease.drugAndClinicalCandidates.rows.forEach(r=>{const ts=new Set();((r.drug&&r.drug.mechanismsOfAction&&r.drug.mechanismsOfAction.rows)||[]).forEach(m=>m.targets.forEach(t=>ts.add(t.id)));ts.forEach(t=>{const o=best.get(t);if(o==null||ORDER.indexOf(r.maxClinicalStage)<ORDER.indexOf(o))best.set(t,r.maxClinicalStage)})});
+  const haveDrugs=!!c&&!!c.disease;
+  const rows=ds.associatedTargets.rows.map((r,i)=>({i:i+1,id:r.target.id,s:r.target.approvedSymbol,n:r.target.approvedName,score:r.score,dt:Object.fromEntries(r.datatypeScores.map(x=>[x.id,x.score])),mod:new Set(r.target.tractability.filter(x=>x.value).map(x=>x.modality)),stage:best.get(r.target.id),g:grp(best.get(r.target.id)),kb:kb.has(r.target.approvedSymbol)}));
+  const F={ev:new Set(),mod:new Set(),g:new Set(),kb:false};
+  const chip=(k,v,t)=>`<button type="button" class="chip" data-k="${k}" data-v="${v}" aria-pressed="false">${t}</button>`;
+  app.innerHTML=`<div class="dz">${dhead()}<div class="wrap" style="padding-top:16px"><div class="dz-top"><h1 tabindex="-1">${esc(ds.name)}</h1>${link("https://platform.opentargets.org/disease/"+ds.id,L("Open Targets 원문","Open Targets page"))}</div>
+  <div class="sub">${esc(ds.id)}${ds.therapeuticAreas.length?", "+esc(ds.therapeuticAreas.map(x=>x.name).join(", ")):""}. ${relText(d)}. ${L("정리와 검토를 거치지 않은 원자료입니다.","Raw data that has not been curated or reviewed.")}</div>
+  <div class="warn" role="note">${L("Open Targets 연관 점수는 근거의 양과 강도를 모은 값이며 임상 성공확률이 아닙니다.","Open Targets association scores aggregate the amount and strength of evidence. They are not probabilities of clinical success.")}</div>
+  <div class="dz-grid"><details class="dz-f" id="dzf"><summary>${L("필터","Filters")} <span id="dzn" class="muted"></span></summary><div class="dz-fb">
+  <div class="fg"><span class="l">${L("근거 유형 (모두 충족)","Evidence type (all must apply)")}</span><div class="o">${EVT.map(k=>chip("ev",k,DT[k])).join("")}</div></div>
+  <div class="fg"><span class="l">${L("약물화 모달리티 (하나라도 충족)","Tractability modality (any)")}</span><div class="o">${Object.keys(MOD).map(k=>chip("mod",k,MOD[k])).join("")}</div></div>
+  ${haveDrugs?`<div class="fg"><span class="l">${L("이 질환 약물의 최고 단계","Highest stage of drugs for this disease")}</span><div class="o">${["appr","p3","early","none"].map(k=>chip("g",k,DGRP[k])).join("")}</div></div>`:""}
+  <div class="fg"><span class="l">${L("정리 여부","Curation")}</span><div class="o">${chip("kb","1",L("정리 완료만","Curated only"))}</div></div>
+  <button type="button" class="btn" id="dzr">${L("필터 지우기","Clear filters")}</button></div></details>
+  <div><div class="sub" id="dzc" role="status"></div><div id="dzt"></div></div></div></div></div>`;
+  app.querySelector("h1").focus({preventScroll:true});window.scrollTo(0,0);
+  const f=app.querySelector("#dzf");if(matchMedia("(min-width:900px)").matches)f.open=true;
+  function paint(){
+    const list=rows.filter(r=>[...F.ev].every(k=>r.dt[k]>0)&&(!F.mod.size||[...F.mod].some(m=>r.mod.has(m)))&&(!F.g.size||F.g.has(r.g))&&(!F.kb||r.kb));
+    const n=F.ev.size+F.mod.size+F.g.size+(F.kb?1:0);app.querySelector("#dzn").textContent=n?`(${n})`:"";
+    app.querySelector("#dzc").textContent=L(`연관 타깃 ${ds.associatedTargets.count.toLocaleString()}개 중 점수 상위 ${rows.length}개에서 ${list.length}개 표시. 필터는 이 ${rows.length}개 안에서만 적용됩니다.`,`Showing ${list.length} of the top ${rows.length} by score, out of ${ds.associatedTargets.count.toLocaleString()} associated targets. Filters apply within these ${rows.length} only.`)+(haveDrugs?"":" "+L("약물 단계는 불러오지 못했습니다.","Drug stages could not be loaded."));
+    app.querySelector("#dzt").innerHTML=list.length?table(L(["#","타깃","연관 점수","근거 유형","이 질환 약물","구분"],["#","Target","Score","Evidence types","Drugs for this disease",""]),list.map(r=>[String(r.i),`<a href="${r.kb?"#/t/"+encodeURIComponent(r.s):"#/o/"+r.id}"><b>${esc(r.s)}</b></a><div class="sub">${esc(r.n)}</div>`,`<span class="bar-s"><i style="width:${Math.round(r.score*60)}px"></i>${num(r.score)}</span>`,`<span class="sub">${esc(EVT.filter(k=>r.dt[k]>0).map(k=>DT[k]).join(", "))}</span>`,haveDrugs?esc(r.stage?STAGE[r.stage]||r.stage:DGRP.none):L("미확인","Unverified"),r.kb?OKB:QB])):none(L("조건에 맞는 타깃이 없습니다","No target matches"));
+  }
+  app.querySelectorAll(".dz-fb .chip").forEach(b=>b.onclick=()=>{
+    const k=b.dataset.k,v=b.dataset.v;
+    if(k==="kb")F.kb=!F.kb;else{const s=F[k];s.has(v)?s.delete(v):s.add(v)}
+    b.setAttribute("aria-pressed",k==="kb"?F.kb:F[k].has(v));paint();
+  });
+  app.querySelector("#dzr").onclick=()=>{F.ev.clear();F.mod.clear();F.g.clear();F.kb=false;app.querySelectorAll(".dz-fb .chip").forEach(b=>b.setAttribute("aria-pressed","false"));paint()};
+  paint();
+}
 const idOfSymbol=async s=>{if(!await load())return null;const m=rows.filter(r=>r.s===s);return (m.find(r=>r.coding)||m[0]||{}).id||null};
-return {setKb,load,combo,view,attach,kbAlias,idOfSymbol,OKB};
+return {setKb,load,combo,view,disease,attach,kbAlias,idOfSymbol,OKB};
 })();
