@@ -234,6 +234,24 @@ details:not(.fold) .box+.box{border-top:1px solid var(--line);margin-top:12px;pa
 .pw-svg{max-width:520px;border:1px solid var(--line);border-radius:var(--card);overflow:hidden;background:#fff}
 .pw-svg svg{display:block;width:100%;height:auto;font-family:Pretendard,system-ui,sans-serif}
 .pw-lg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin:8px 0 2px}.pw-lg i{display:inline-block;width:9px;height:9px;border-radius:9px;margin-right:5px}
+.ppi{max-width:520px}
+.ppi-hub{margin:10px auto 0;width:max-content;min-width:132px;padding:6px 16px;text-align:center;background:#3f3fae;border:2.5px solid #1d1d6e;color:#fff;border-radius:22px;font-weight:800;font-size:16px}
+.ppi-stem{width:2px;height:14px;background:#9a9ba6;margin:0 auto}
+.ppi-tier{background:var(--surface);border:1px solid var(--line);border-radius:var(--card);padding:10px 12px}
+.ppi-tier h4{margin:0 0 8px}
+.ppi-nodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.ppi-nd{min-height:44px;min-width:0;padding:4px 2px;border:1.4px solid #3b3f8f;background:#eef0fb;color:#2a2e70;border-radius:7px;font-size:13px;font-weight:650;line-height:1.3;overflow-wrap:anywhere}
+.ppi-nd small{display:block;font-size:11px;font-weight:500}
+.t1 .ppi-nd{background:#fff;border-color:#8a8da0;color:#3b3d4d}
+.t2 .ppi-nd,.t3 .ppi-nd{background:#fff;border-style:dashed;border-color:#8a8da0;color:#3b3d4d}
+.ppi-nd[aria-expanded=true]{box-shadow:0 0 0 3px var(--acc);border-color:var(--acc)}
+.ppi-info{grid-column:1/-1;background:var(--hover);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.ppi-info .k{color:var(--mut)}
+.ppi-info a{display:inline-block;min-height:24px}
+.ppi-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.ppi-top b{font-size:15px}
+.ppi-one{margin:0 0 8px;font-size:12px;line-height:1.5}
+.ppi-more{display:block;width:100%;min-height:44px;margin-top:4px;border:0;background:none;color:var(--acc);font-size:13px;text-align:left;padding:0}
+.ppi-foot{margin-top:8px}
 .pw-list{max-width:760px}
 .pw-row{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;min-height:44px;padding:8px 2px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font-size:14px}
 .pw-row em{font-style:normal;color:var(--acc);white-space:nowrap;font-size:13px}
@@ -442,6 +460,7 @@ html[data-nav=back]::view-transition-new(root){animation:fade-in .24s ease both}
 <script src="i18n.js"></script>
 <script src="ot.js"></script>
 <script src="pathway.js"></script>
+<script src="ppi.js"></script>
 <script>
 "use strict";
 if(!I18N.en){
@@ -560,7 +579,7 @@ function secs(d){
   ${d.variants&&d.variants.length?`<h3>${L("변이 목록","Variants")}</h3>`+tbl(L(["ID","이름","구분","설명"],["ID","Name","Category","Description"]),d.variants.map(x=>[esc(x.id),esc(x.name),esc(x.category),st(x.description)])):""}`);
   // 2
   const ms=tu.modulation_effects||{};
-  out.push(`<h3 style="margin-top:0">${L("경로 다이어그램","Pathway diagram")}</h3>${PW.block()}<h3>${L("정체","Identity")}</h3>${list(tu.identity)}<h3>${L("생리 기능","Physiological role")}</h3>${list(tu.physiological_role)}<h3>${L("병리 기전","Pathologic mechanism")}</h3>${list(tu.pathologic_mechanism)}
+  out.push(`<h3 style="margin-top:0">${L("경로 다이어그램","Pathway diagram")}</h3>${PW.block()}<h3>${L("단백질 상호작용 (PPI)","Protein interactions (PPI)")}</h3>${PPI.block()}<h3>${L("정체","Identity")}</h3>${list(tu.identity)}<h3>${L("생리 기능","Physiological role")}</h3>${list(tu.physiological_role)}<h3>${L("병리 기전","Pathologic mechanism")}</h3>${list(tu.pathologic_mechanism)}
   <h3>${L("원인 질환 (유전적 근거)","Causal diseases (genetic evidence)")}</h3>${tbl(L(["질환","근거 수준","근거"],["Disease","Evidence level","Basis"]),(tu.causal_diseases||[]).map(x=>[esc(x.name),esc(x.evidence_level),st(x.basis)]))||""}
   <h3>${L("치료 적응증","Therapeutic indications")}</h3>${tbl(L(["적응증","단계","근거"],["Indication","Stage","Basis"]),(tu.therapeutic_indications||[]).map(x=>[esc(x.name),esc(x.stage)+(x.regions?`<div class="sub">${esc(x.regions.map(tr).join(", "))}</div>`:""),st(x.basis)]))}
   <h3>${L("치료 원리","Therapeutic principle")}</h3>${list(tu.therapeutic_principle)}
@@ -743,6 +762,7 @@ function paintDetail(sym,d){
   enhance(app);
   I18N.mark(app,I18N.hasDict());
   PW.curated(app.querySelector(".pw"),d,sym);
+  PPI.attach(app.querySelector(".ppi"),d.target.ensembl_gene_id,sym,IDX.targets.map(t=>t.s));
   OT.attach(app.querySelector(".ot-live"),d.target.ensembl_gene_id);
   const tabs=[...app.querySelectorAll(".tabs button")];
   tabs.forEach((b,j)=>{b.onclick=()=>{showSec(j,true);if(!mq.matches)$("#h"+j).focus({preventScroll:true})};b.onkeydown=e=>{if(!mq.matches)return;const n={ArrowRight:j+1,ArrowLeft:j-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();const k=(n+tabs.length)%tabs.length;showSec(k,true);tabs[k].focus({preventScroll:true})}});
@@ -947,7 +967,7 @@ mq.addEventListener("change",()=>{
   if($(".detail")&&$("#fq").value){$(".detail").classList.toggle("finding",mq.matches);$("#fo").setAttribute("aria-expanded",mq.matches)}
 });
 document.fonts&&document.fonts.ready.then(()=>{if($(".detail"))indicator()});
-const CACHE="tkb-v11";
+const CACHE="tkb-v12";
 async function saveAll(){
   if(!IDX||!("caches" in window))return;
   const c=await caches.open(CACHE),el=$("#off");let n=0,i=0;
